@@ -5,7 +5,7 @@ eyebrow: Pasatiempo, CA
 order: 50
 image: /images/locations/santa-cruz-plumber.webp
 imageAlt: Pasatiempo hillside homes overlooking the golf course in Santa Cruz County
-updated: "2026-11-27"
+updated: "2026-11-28"
 ---
 
 Pasatiempo is a hillside community built around one of California's classic golf courses, winding roads, custom homes with canyon and fairway views, and a character distinct from both Santa Cruz below and Scotts Valley above. Developed in the 1920s and refined over decades, Pasatiempo attracts homeowners who care about their properties and expect plumbing work that respects older architecture, tight setbacks, and the quirks of homes that have been remodeled more than once.
@@ -51,7 +51,7 @@ Many Pasatiempo homes have been renovated multiple times. Kitchen and bath upgra
 
 Wade's septic work in Pasatiempo is system installation, including engineered systems done alongside your engineer. We do not pump tanks.
 
-Typical Pasatiempo jobs include [drain cleaning](/service-offerings/drain-cleaning), [leak detection](/service-offerings/leak-detection), [water heater installation](/service-offerings/water-heater-installation), and [engineered septic installation](/service-offerings/engineered-septic-system-installation) when a conventional system will not fit.
+Most Pasatiempo homes are on sewer, so we see [drain cleaning](/service-offerings/drain-cleaning) and [sewer camera inspection](/service-offerings/sewer-camera-inspection) for recurring backups, plus [leak detection](/service-offerings/leak-detection) after kitchen and bath remodels. Septic work is the exception on edge parcels.
 
 ## Frequently Asked Questions
 

@@ -72,7 +72,7 @@ Water Quality Solutions
 
 Experience the benefits of clean, safe drinking water with our expert water filtration system installation in Santa Cruz County.
 
-[Call Us Now](tel:+18312254344)
+[Call 831.225.4344](tel:+18312254344)
 
 Wade's Plumbing & Septic is a licensed California contractor, CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System), ensuring top-quality service and expertise.
 

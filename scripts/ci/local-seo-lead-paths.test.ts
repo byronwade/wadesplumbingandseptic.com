@@ -239,6 +239,47 @@ test("town hubs keep nearby towns, services, and a quote path", () => {
 	assert.ok(html.includes("/service-offerings/drain-cleaning"), html)
 })
 
+test("town hubs do not share a copy-paste typical-jobs sentence", () => {
+	const files = fs.readdirSync(townDir).filter((name) => name.endsWith(".md"))
+	const typical = files.flatMap((file) => {
+		const body = splitFrontmatter(
+			fs.readFileSync(path.join(townDir, file), "utf8"),
+		).body
+		return [...body.matchAll(/^Typical .+ jobs include .+$/gm)].map(
+			(match) => match[0]!,
+		)
+	})
+	assert.equal(new Set(typical).size, typical.length, typical.join("\n"))
+	assert.equal(
+		typical.filter((line) =>
+			/drain cleaning.*leak detection.*water heater installation.*engineered septic installation/i.test(
+				line,
+			),
+		).length,
+		0,
+		typical.join("\n"),
+	)
+})
+
+test("septic service copy does not claim Wade's designs the system", () => {
+	const files = fs
+		.readdirSync(servicesDir)
+		.filter((name) => name.endsWith(".md"))
+	for (const file of files) {
+		const { frontmatter, body } = splitFrontmatter(
+			fs.readFileSync(path.join(servicesDir, file), "utf8"),
+		)
+		if (categoryOf(frontmatter) !== "Septic") continue
+		assert.doesNotMatch(body, /\bWe design\b/i, file)
+		assert.doesNotMatch(
+			body,
+			/Our team secures all necessary permits and designs/i,
+			file,
+		)
+		assert.doesNotMatch(body, /^[-*]\s+System design tailored/im, file)
+	}
+})
+
 test("town pages keep a visible call path and free quote in the markdown", () => {
 	const files = fs.readdirSync(townDir).filter((name) => name.endsWith(".md"))
 	assert.equal(files.length, serviceAreaLocations.length)

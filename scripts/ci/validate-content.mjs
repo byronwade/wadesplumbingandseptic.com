@@ -261,6 +261,11 @@ for (const collection of COLLECTIONS) {
 				`${file}: "Need Help Now" heading; use non-emergency wording such as "Ready for a Free Quote?"`,
 			)
 		}
+		if (/\bCall Us Now\b/i.test(source)) {
+			errors.push(
+				`${file}: "Call Us Now" CTA; use "Call 831.225.4344" without urgency wording`,
+			)
+		}
 		if (/\bSatisfaction guaranteed\b/i.test(source)) {
 			errors.push(`${file}: banned phrase "Satisfaction guaranteed"`)
 		}

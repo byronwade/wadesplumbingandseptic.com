@@ -43,6 +43,8 @@ test("unconfigured lead actions make Call primary and hide the quote form link",
 	assert.equal(html.includes(`href="${freeQuoteHref}"`), false, html)
 	assert.ok(html.includes(`href="${contactInfo.phoneHref}"`), html)
 	assert.ok(html.includes(contactInfo.phoneDisplay), html)
+	assert.ok(html.includes(`href="${contactInfo.emailHref}"`), html)
+	assert.ok(html.includes(contactInfo.email), html)
 	assert.ok(html.includes(callForFreeQuoteLabel), html)
 	assert.doesNotMatch(html, new RegExp(`>${freeQuoteCtaLabel}<`))
 })
@@ -75,6 +77,7 @@ test("catalog heroes stay Quote-first when email is configured and Call-first wh
 	)
 	assert.equal(paused.includes(`href="${freeQuoteHref}"`), false, paused)
 	assert.ok(paused.includes(`href="${siteConfig.phoneHref}"`), paused)
+	assert.ok(paused.includes(`href="${contactInfo.emailHref}"`), paused)
 	assert.ok(paused.includes(callForFreeQuoteLabel), paused)
 })
 
@@ -118,6 +121,7 @@ test("page-end conversion bands swap Quote-first for Call-first", () => {
 	)
 	assert.equal(paused.includes(`href="${freeQuoteHref}"`), false, paused)
 	assert.ok(paused.includes(`href="${contactInfo.phoneHref}"`), paused)
+	assert.ok(paused.includes(`href="${contactInfo.emailHref}"`), paused)
 	assert.ok(paused.includes(callForFreeQuoteLabel), paused)
 })
 
@@ -156,6 +160,8 @@ test("compact facts keep the quote form link only when email can send", () => {
 	assert.equal(paused.includes(`href="${freeQuoteHref}"`), false, paused)
 	assert.equal(paused.includes("request a free quote"), false, paused)
 	assert.ok(paused.includes(`href="${siteConfig.phoneHref}"`), paused)
+	assert.ok(paused.includes(`href="${contactInfo.emailHref}"`), paused)
+	assert.ok(paused.includes(siteConfig.email), paused)
 	assert.ok(paused.includes("min-h-11"), paused)
 	assert.ok(paused.includes("for a free quote"), paused)
 })
@@ -188,6 +194,7 @@ test("article heroes put Call and Free Quote above the fold on guides", () => {
 	)
 	assert.equal(paused.includes(`href="${freeQuoteHref}"`), false, paused)
 	assert.ok(paused.includes(`href="${siteConfig.phoneHref}"`), paused)
+	assert.ok(paused.includes(`href="${contactInfo.emailHref}"`), paused)
 	assert.ok(paused.includes(callForFreeQuoteLabel), paused)
 })
 

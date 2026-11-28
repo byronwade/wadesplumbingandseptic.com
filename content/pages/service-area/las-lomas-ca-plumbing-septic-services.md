@@ -5,7 +5,7 @@ eyebrow: Las Lomas, CA
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: Rural south county landscape near Las Lomas, California
-updated: "2026-11-27"
+updated: "2026-11-28"
 ---
 
 Las Lomas is a small census-designated place in the far south of Santa Cruz County, residential pockets and rural parcels near the Watsonville city limits and the agricultural lands of the Pajaro Valley. It is not a place with a downtown or a shopping center; it is a collection of streets and lanes where families, farmworkers, and long-term residents live on septic, draw from wells, and depend on local contractors who actually show up.
@@ -51,7 +51,7 @@ Hard well water accelerates scale in water heaters and leaves stains on fixtures
 
 Wade's septic work in Las Lomas is system installation, including engineered systems done alongside your engineer. We do not pump tanks.
 
-Typical Las Lomas jobs include [drain cleaning](/service-offerings/drain-cleaning), [leak detection](/service-offerings/leak-detection), [water heater installation](/service-offerings/water-heater-installation), and [engineered septic installation](/service-offerings/engineered-septic-system-installation) when a conventional system will not fit.
+Las Lomas calls often include [water heater installation](/service-offerings/water-heater-installation) on hard well water, [septic tank inspection](/service-offerings/septic-tank-inspection-and-assessment) after a bedroom or ADU addition, and [leak detection](/service-offerings/leak-detection) on longer rural supply lines.
 
 ## Frequently Asked Questions
 

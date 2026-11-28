@@ -66,6 +66,6 @@ Santa Cruz County's Trusted Sewer Experts
 
 Minimize disruption to your property with our seamless trenchless sewer replacement service.
 
-[Call Us Now](tel:+18312254344)
+[Call 831.225.4344](tel:+18312254344)
 
 Licensed Contractor: California CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System)

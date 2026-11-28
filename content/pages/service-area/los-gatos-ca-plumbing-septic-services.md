@@ -5,7 +5,7 @@ eyebrow: Los Gatos, CA
 order: 50
 image: /images/locations/river-and-redwoods.webp
 imageAlt: Hillside homes in the Los Gatos foothills near the Santa Cruz County border
-updated: "2026-11-27"
+updated: "2026-11-28"
 ---
 
 Los Gatos sits in the western Santa Clara Valley, upscale hillside neighborhoods, older downtown charm, and mountain-adjacent properties where Santa Clara County meets the Santa Cruz Mountains. Wade's Plumbing & Septic is based in Santa Cruz County, and our work in Los Gatos is **selected coverage only**: plumbing and project service for properties **near the Santa Cruz County line**, not blanket service across all of Los Gatos or Santa Clara County.
@@ -54,7 +54,7 @@ Properties near the border often feel more like Santa Cruz Mountain communities 
 
 Wade's septic work in Los Gatos is system installation, including engineered systems done alongside your engineer. We do not pump tanks.
 
-Typical Los Gatos jobs include [drain cleaning](/service-offerings/drain-cleaning), [leak detection](/service-offerings/leak-detection), [water heater installation](/service-offerings/water-heater-installation), and [engineered septic installation](/service-offerings/engineered-septic-system-installation) when a conventional system will not fit.
+On the Los Gatos addresses we do serve, typical work is [drain cleaning](/service-offerings/drain-cleaning) and [leak detection](/service-offerings/leak-detection) on older hillside laterals, plus [water heater installation](/service-offerings/water-heater-installation). Confirm the address first; coverage is selected properties only.
 
 ## Frequently Asked Questions
 

@@ -84,6 +84,6 @@ Quick & Accurate Diagnostics
 
 Uncover hidden plumbing issues with precision using our advanced sewer camera inspections in Santa Cruz County, CA.
 
-[Call Us Now](tel:+18312254344)
+[Call 831.225.4344](tel:+18312254344)
 
 Licensed Contractor: California CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System)

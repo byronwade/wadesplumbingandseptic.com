@@ -1,7 +1,13 @@
 import type { Route } from "next"
 import Link from "next/link"
 
+import { Mail } from "@/components/icons"
+
 import { CallButton } from "@/components/call-button"
+import {
+	EmailAddress,
+	ProtectedContactLink,
+} from "@/components/protected-contact"
 import { buttonVariants } from "@/components/ui/button"
 import { contactInfo } from "@/lib/contact"
 import {
@@ -125,9 +131,25 @@ export function TownPageLinks({
 								{freeQuoteCtaLabel}
 							</Link>
 						) : (
-							<p className="text-muted-foreground text-sm">
-								{callForFreeQuoteLabel}
-							</p>
+							<>
+								<ProtectedContactLink
+									className={cn(
+										buttonVariants({
+											variant: "outline",
+											size: "lg",
+											wrap: true,
+										}),
+										"w-full sm:w-auto",
+									)}
+									kind="email"
+								>
+									<Mail aria-hidden="true" className="size-4 shrink-0" />
+									Email <EmailAddress />
+								</ProtectedContactLink>
+								<p className="text-muted-foreground text-sm">
+									{callForFreeQuoteLabel}
+								</p>
+							</>
 						)}
 					</div>
 					<p className="text-muted-foreground mt-4 text-sm">

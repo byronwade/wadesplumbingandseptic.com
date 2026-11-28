@@ -5,7 +5,7 @@ eyebrow: Amesti, CA
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: South Santa Cruz County rural property near Amesti, California
-updated: "2026-11-27"
+updated: "2026-11-28"
 ---
 
 Amesti is a quiet census-designated place tucked between Watsonville and the rolling agricultural lands south of the city, modest homes, small farms, and rural lots threaded by Amesti Creek and the county roads that connect Freedom, Las Lomas, and the Pajaro Valley floor. It is not a town center with a main street; it is a patchwork of residential parcels where septic systems, well pumps, and aging plumbing are part of daily life.
@@ -51,7 +51,7 @@ Well water hardness and iron staining are frequent complaints. Addressing the wa
 
 Wade's septic work in Amesti is system installation, including engineered systems done alongside your engineer. We do not pump tanks.
 
-Typical Amesti jobs include [drain cleaning](/service-offerings/drain-cleaning), [leak detection](/service-offerings/leak-detection), [water heater installation](/service-offerings/water-heater-installation), and [engineered septic installation](/service-offerings/engineered-septic-system-installation) when a conventional system will not fit.
+On Amesti lots we often quote [septic tank inspection](/service-offerings/septic-tank-inspection-and-assessment), [water heater installation](/service-offerings/water-heater-installation) when well water is hard, and [drain cleaning](/service-offerings/drain-cleaning) for older kitchen lines. If the field cannot be replaced in kind, see [engineered septic installation](/service-offerings/engineered-septic-system-installation).
 
 ## Frequently Asked Questions
 

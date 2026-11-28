@@ -1,8 +1,12 @@
 import type { Route } from "next"
 import Link from "next/link"
-import { ArrowRight } from "@/components/icons"
+import { ArrowRight, Mail } from "@/components/icons"
 
 import { CallButton } from "@/components/call-button"
+import {
+	EmailAddress,
+	ProtectedContactLink,
+} from "@/components/protected-contact"
 import { buttonVariants } from "@/components/ui/button"
 import { contactInfo } from "@/lib/contact"
 import {
@@ -59,6 +63,20 @@ export function LeadActions({
 					desktopLabel={`Call ${contactInfo.phoneDisplay}`}
 					size={size}
 				/>
+				<ProtectedContactLink
+					className={cn(
+						buttonVariants({
+							variant: callVariantWhenQuotePrimary,
+							size,
+							wrap: true,
+						}),
+						actionClassName,
+					)}
+					kind="email"
+				>
+					<Mail aria-hidden="true" className="size-4 shrink-0" />
+					Email <EmailAddress />
+				</ProtectedContactLink>
 				<p className={fallbackTextClassName}>{callForFreeQuoteLabel}</p>
 			</>
 		)

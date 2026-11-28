@@ -1,6 +1,7 @@
 import type { Route } from "next"
 import Link from "next/link"
 
+import { contactInfo } from "@/lib/contact"
 import {
 	compactFactRows,
 	factLinks,
@@ -91,7 +92,14 @@ export function CompactBusinessFacts({
 									.
 								</>
 							) : (
-								<> for a free quote.</>
+								<>
+									{" "}
+									or email{" "}
+									<a className={tapLinkClass} href={contactInfo.emailHref}>
+										{siteConfig.email}
+									</a>{" "}
+									for a free quote.
+								</>
 							)}
 						</dd>
 					</div>

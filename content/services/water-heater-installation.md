@@ -1,59 +1,55 @@
 ---
 title: Water Heater Installation in Santa Cruz County
 description: >-
-  Tank and tankless water heater installation for Santa Cruz County homes.
-  Code-compliant installs and clear options. Call 831.225.4344. Quotes are free.
+  Water heater replacement and installation for Santa Cruz County homes. Tank
+  and tankless options. Call 831.225.4344. Quotes are free.
 category: Plumbing
 order: 25
 image: /images/work/water-heater-installation.webp
 imageAlt: Water heater installation on a residential job
-updated: "2026-07-30"
+updated: "2026-11-28"
 ---
 
-Wade's Plumbing & Septic handles water heater installation for Santa Cruz County homes and selected nearby foothill addresses, including conventional tank and tankless units. We help you compare practical options, explain venting, connections, and permit needs, and install to code. Quotes are free, and the price is a flat rate quoted on site.
+Wade's Plumbing & Septic handles water heater replacement and installation for Santa Cruz County homes and selected nearby foothill addresses, including conventional tank and tankless units. We help you compare practical options, explain venting, connections, and permit needs, and install to code. Quotes are free, and the price is a flat rate quoted on site.
 
-California efficiency rules and local code requirements change over time. We
-install current, compliant equipment and will explain venting, electrical or gas
-connections, and permit needs for your property before work begins.
+## When a water heater needs replacement
 
-## Why Choose Wade's Plumbing & Septic for Water Heater Installation?
+Common reasons to replace rather than repair:
 
-At Wade's Plumbing & Septic, we complete water heater work to code. As a licensed and locally respected company, we understand the unique plumbing needs of Santa Cruz County residents. Our team is responsive and dedicated to providing top-notch service, ensuring that your water heater installation is seamless and efficient.
+- No hot water, or water that will not stay hot
+- Water at the base of the tank
+- Rumbling or popping that points to heavy sediment
+- A unit that has already been repaired more than once
 
-## Signs You Need a New Water Heater
+Age is only a guide. Condition and water quality matter more. We look at the unit on site and quote replacement as a flat rate before work begins.
 
-Recognizing the signs that your water heater may need replacement can save you from unexpected failures and costly repairs. Common indicators include inconsistent water temperatures, unusual noises, leaks, and increased energy bills. If you're experiencing any of these issues, it might be time to consider a new water heater installation.
+For tankless-specific sizing, gas supply, and scale, see [tankless water heater installation](/service-offerings/tankless-water-heater-installation).
 
-## The Water Heater Installation Process
+## How installation works
 
-### Step-by-Step Overview
+1. **Look at what is there.** Fuel type, venting, electrical or gas supply, drain pan, and seismic strapping for a tank unit.
+2. **Remove the old unit.** We shut down utilities, disconnect, and haul the failed heater.
+3. **Install the new one.** Connections, venting, and code items for the property.
+4. **Test.** We confirm it fires, heats, and shuts off as designed.
 
-Our expert technicians follow a comprehensive process to ensure your new water heater is installed correctly:
-
-- **Assessment:** We evaluate your current system and discuss your needs to recommend the best water heater for your home.
-- **Removal:** Our team safely removes the old unit, minimizing disruption to your household.
-- **Installation:** We install the new water heater, ensuring all connections are secure and the system is functioning properly.
-- **Testing:** We test the new heater after install to confirm it fires, heats, and shuts off as designed.
+California efficiency rules and local code change over time. We install current, compliant equipment and explain permit needs before work begins.
 
 ## What affects your quote
 
-Quotes are free. Flat-rate pricing, quoted on site before work begins. Our team will provide a detailed estimate and work with you to find a solution quoted as a flat rate on site.
+Quotes are free. Flat-rate pricing, quoted on site before work begins. Scope depends on tank versus tankless, fuel type, venting, and whether the location or gas line has to change.
 
-Flat-rate pricing, quoted on site before work begins.
+## Frequently Asked Questions
 
-## Preventing Future Water Heater Issues
+### Should I repair or replace my water heater?
 
-Regular maintenance and timely repairs can extend the lifespan of your water heater. Consider investing in water softeners to combat hard water issues, which can lead to sediment buildup. Additionally, routine inspections can help identify potential problems before they become major issues.
+If leaks, no hot water, or repeat repairs are the issue, replacement is often the clearer path. We will say so on site. See [repair versus replace a water heater](/compare/repair-vs-replace-water-heater).
 
-## Frequently Asked Questions About Water Heater Installation
+### Do you install tankless water heaters?
 
-**Should I repair or replace my water heater?** If your water heater is more than 10 years old or requires frequent repairs, replacement is often the better path.
+Yes. We install tank and tankless units. Tankless jobs often need gas, vent, or electrical changes that a like-for-like tank swap does not.
 
-**How long does the installation take?** Most installations can be completed in 2-4 hours, depending on the complexity of the setup.
+### How do I get a water heater replacement quote?
 
-**What types of water heaters do you install?** We install both traditional tank water heaters and tankless models, working with all major brands to meet your specific needs.
+Call [831.225.4344](tel:+18312254344) Monday to Friday, 9:00 AM to 5:00 PM, or [Get a Free Quote](/contact#quote). Quotes are free.
 
-Ready for a clear recommendation? [Contact Wade's](/contact) or call
-[831.225.4344](tel:+18312254344). You can also review
-[tankless water heater installation](/service-offerings/tankless-water-heater-installation)
-and other [plumbing services](/service-category/plumbing).
+Ready for a clear recommendation? [Contact Wade's](/contact) or call [831.225.4344](tel:+18312254344). Other [plumbing services](/service-category/plumbing) are listed on the catalog.

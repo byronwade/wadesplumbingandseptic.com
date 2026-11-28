@@ -146,8 +146,8 @@ export const proofPoints = [
  */
 export const processSteps = [
 	{
-		title: "Call or send a message",
-		text: `Talk to a real person at ${siteConfig.phone} during office hours, or send a message any time.`,
+		title: "Call or email",
+		text: `Talk to a real person at ${siteConfig.phone} during office hours, or email ${siteConfig.email}.`,
 	},
 	{
 		title: "On-site look and a flat-rate quote",

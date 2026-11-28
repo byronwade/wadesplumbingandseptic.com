@@ -63,7 +63,7 @@ For septic system certification in Santa Cruz County, call during office hours t
 
 Call during office hours if a buyer, seller, or lender needs a written septic inspection. Quotes are free. Flat-rate pricing, quoted on site before work begins.
 
-[Call Us Now](tel:+18312254344)
+[Call 831.225.4344](tel:+18312254344)
 
 ## Trusted by Santa Cruz County Residents for Septic Certification Compliance
 

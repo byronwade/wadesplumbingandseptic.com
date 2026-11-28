@@ -96,7 +96,7 @@ Our office hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and S
 
 Safeguard your home with our advanced sewer inspection services, identifying potential issues before they become costly repairs.
 
-[Call Us Now](tel:+18312254344)
+[Call 831.225.4344](tel:+18312254344)
 
 ### Why Santa Cruz County Trusts Us for Sewer Inspections
 

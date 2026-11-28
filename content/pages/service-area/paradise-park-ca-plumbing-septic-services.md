@@ -8,12 +8,12 @@ eyebrow: "Paradise Park, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp
 imageAlt: "San Lorenzo River and redwood cabin community near Paradise Park, California"
-updated: "2026-11-27"
+updated: "2026-11-28"
 ---
 
 Paradise Park follows the San Lorenzo River, a narrow ribbon of homes and cabins between Felton and the forest, where the road shares space with redwoods and the sound of water is never far away. Some places are year-round residences; many are weekend retreats that wake up in summer and go quiet in winter. That pattern shapes every plumbing and septic decision Wade's Plumbing & Septic makes here.
 
-We're a family-owned Santa Cruz County company. Paradise Park isn't a volume market for us. It's a community where one backed-up toilet can ruin a holiday, and a septic tank that wasn't pumped before the rainy season can turn a river-adjacent lot into a problem nobody wants.
+We're a family-owned Santa Cruz County company. Paradise Park isn't a volume market for us. It's a community of cabins and year-round homes where a backed-up toilet can ruin a holiday, and a drainfield that cannot take more water in the rainy season can turn a river-adjacent lot into a problem nobody wants. Wade's installs and inspects septic systems with your engineer. We do not pump tanks.
 
 ## River-corridor plumbing
 

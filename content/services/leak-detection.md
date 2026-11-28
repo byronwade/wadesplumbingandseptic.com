@@ -1,91 +1,52 @@
 ---
 title: Leak Detection in Santa Cruz County
 description: >-
-  Plumbing and septic leak detection for Santa Cruz County homes. Find hidden
-  leaks before they damage floors and soils. Call 831.225.4344. Quotes are free.
+  Plumbing leak detection for Santa Cruz County homes. Find hidden leaks before
+  they damage floors and soils. Call 831.225.4344. Quotes are free.
 category: Plumbing
 order: 41
 featured: true
 image: >-
   /images/wordpress/detailed-view-of-a-pressure-gauge-attached-to-a-red-industrial-pipe-measuring-psi-and-kpa-fab4a1.webp
 imageAlt: Pressure gauge on an industrial pipe
-updated: "2026-07-30"
+updated: "2026-11-28"
 ---
 
 Leak detection for Santa Cruz County homes covers wet spots, the sound of running water, and unusually high water bills. Wade's Plumbing & Septic comes to the property, works through the likely sources, and gives you a flat-rate quote before any repair begins. Quotes are free. We look for hidden leaks behind walls and under floors with methods that avoid unnecessary demolition.
 
-## Signs You Might Need Leak Detection in Santa Cruz
+## Signs you may have a hidden leak
 
-Identifying the early signs of a leak can save you significant hassle. Look out for these indicators:
+- Water use that jumped without a matching change in habits
+- Mold or mildew in a room that should be dry
+- Wet spots or stains on ceilings, walls, or floors
+- Musty odors
+- The sound of running water when every fixture is off
+- Warm spots on a slab floor (a possible slab leak)
 
-- Unexplained spikes in your water bill
-- Visible mold or mildew growth
-- Wet spots or water stains on ceilings and walls
-- Musty odors around your home
-- Sound of running water when all fixtures are off
-- Cracks in the foundation or walls
+If you already see a broken pipe, go to [pipe repair and replacement](/service-offerings/pipe-repair-and-replacement). This page is for finding the leak first.
 
-If you notice any of these signs, it's crucial to seek professional **leak detection in Santa Cruz** to prevent further damage to your property.
+## How leak detection works
 
-## Common Causes of Plumbing Leaks
-
-Understanding the root causes of leaks can help in preventing them. Some common causes include:
-
-1. **Corrosion:** Over time, pipes can corrode, leading to leaks.
-2. **High Water Pressure:** Excessive pressure can strain pipes and cause them to burst.
-3. **Tree Root Intrusion:** Roots can invade and damage pipes, especially older ones.
-4. **Age of Pipes:** Older pipes are more prone to wear and tear, leading to potential leaks.
-
-### The Leak Detection Process
-
-At Wade's Plumbing & Septic, our **leak detection process** is thorough and effective. Here's how it works:
-
-- **Initial Inspection:** We start with a visual inspection to assess potential leak sites.
-- **Advanced Diagnostics:** Using acoustic listening devices, thermal imaging, and pressure testing, we identify leaks with precision.
-- **Location and Assessment:** Once located, we assess the severity and provide you with the best repair options.
-
-This comprehensive approach ensures that leaks are identified without unnecessary disruption to your property.
+1. **Walk the house.** Fixtures, water heater, visible piping, and the meter.
+2. **Narrow it down.** Pressure tests, listening, and thermal clues when they help, without opening walls until we know where to open.
+3. **Show you the location.** Then a flat-rate quote for the repair.
 
 ## What affects your quote
 
-Flat-rate pricing, quoted on site before work begins.
+Quotes are free. Flat-rate pricing, quoted on site before work begins. Finding a leak under a slab or in a buried line takes more locating work than a dripping supply stop.
 
-Scope depends on:
+## Frequently Asked Questions
 
-- **Location of the leak:** buried or slab leaks take longer to find
-- **Severity and size:** more than one leak can mean a longer visit
-- **Type of leak:** some leaks, such as slab leaks, take more locating work
+### Do I need to prepare the house?
 
-Quotes are free. Flat-rate pricing, quoted on site before work begins.
+Clear access to the water heater, the main shutoff, and the rooms that are wet. You do not need to tear out finishes first.
 
-## Preventing Future Plumbing Leaks
+### Is this septic leak detection?
 
-Prevention is key to maintaining a leak-free home. Regular maintenance and inspections, such as our [commercial plumbing maintenance services](/service-offerings/commercial-plumbing-maintenance), can help identify potential issues before they become major problems. Additionally, installing a [backflow prevention system](/service-offerings/backflow-prevention-installation) can safeguard your plumbing from pressure-related leaks.
+This page is plumbing supply and waste leaks in the house and yard. For septic tank and drainfield problems, see [septic tank inspection](/service-offerings/septic-tank-inspection-and-assessment). Wade's does not pump tanks.
 
-## FAQs About Leak Detection in Santa Cruz
+### How do I get a free quote?
 
-**How long does the leak detection process take?**
+Call [831.225.4344](tel:+18312254344) Monday to Friday, 9:00 AM to 5:00 PM, or [Get a Free Quote](/contact#quote).
 
-The duration depends on the complexity of the leak but generally takes a few hours.
-
-**Do I need to prepare my home for leak detection?**
-
-No special preparation is needed. Our team will handle everything efficiently.
-
-Choosing Wade's Plumbing & Septic ensures you're working with a licensed, experienced local provider in Santa Cruz County. Our professional team is responsive and dedicated to delivering top-notch service. If you suspect a leak, don’t wait until it becomes a bigger issue. Contact us today to schedule your leak detection service and protect your home from potential water damage.
-
-## Serving Santa Cruz County, CA
-
-At Wade's Plumbing & Septic, we proudly serve the entire Santa Cruz County, including Santa Cruz, Watsonville, Scotts Valley, Capitola, Aptos, and surrounding communities. Our team is dedicated to providing reliable leak detection for septic systems, ensuring peace of mind for homeowners and businesses alike.
-
-We are fully licensed under California contractor license CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System), ensuring professional and compliant services. Our office hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday.
-
-Expert Leak Detection
-
-## Septic Leak Detection Pros in Santa Cruz County, CA
-
-Detect and resolve septic leaks swiftly with our cutting-edge technology and expertise.
-
-[Call Us Now](tel:+18312254344)
-
-We are a licensed California contractor, CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System), ensuring quality and compliance with local standards.
+California CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System). Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday.

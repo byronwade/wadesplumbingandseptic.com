@@ -9,62 +9,42 @@ featured: true
 image: >-
   /images/wordpress/close-up-view-of-an-industrial-plumbing-system-featuring-a-pressure-gauge-and-steel-pipes-040c6c.webp
 imageAlt: Industrial plumbing with pressure gauge
-updated: "2026-07-30"
+updated: "2026-11-28"
 ---
 
 Hydro jetting for Santa Cruz County homes and businesses uses high-pressure water to clear grease, scale, and roots that keep coming back after snaking. Wade's Plumbing & Septic cameras the line when the pipe history is unknown, then quotes a flat rate before work begins. Quotes are free. This is drain and sewer cleaning, not septic tank pumping.
 
-## Why Choose Hydro Jetting Drain Cleaning?
+## When hydro jetting is the right cleaning
 
-Hydro jetting drain cleaning is a highly effective method that not only clears blockages but also scours the pipe walls to remove debris, grease, scale, and even stubborn tree roots. This meticulous cleaning restores pipes to near-original condition and significantly reduces the chance of clogs reoccurring.
+Snaking punches a hole through a clog. Hydro jetting washes the pipe wall. It fits grease-heavy kitchen lines, scale, and roots that return after a cable.
 
-- **Comprehensive Cleaning:** Unlike snaking, which merely punctures through blockages, hydro jetting completely clears the pipe.
-- **Eco-Friendly:** Uses only water, avoiding harsh chemicals.
-- **Preventative Maintenance:** Keeps your pipes clean for longer, preventing future issues.
+- Slow sinks or tubs that clog again quickly
+- Repeated toilet or floor-drain backups
+- Odors that stay after a basic drain cleaning
+- Restaurant or commercial lines that load with grease
 
-## Signs You Need Hydro Jetting Drain Cleaning
+Start with [drain cleaning](/service-offerings/drain-cleaning) when the clog is simple. For septic effluent lines (not the tank), see [high-pressure jetting for septic lines](/service-offerings/high-pressure-jetting-for-septic-lines). Wade's does not pump tanks.
 
-Recognizing the signs of a clogged drain can help you address issues before they escalate. Here are some common indicators:
+## How hydro jetting works
 
-- Slow draining sinks or tubs
-- Frequent backups in toilets or drains
-- Unpleasant odors emanating from your drains
-- Water pooling around basement drains
+1. **Inspect first** when we do not know the pipe. A [drain line inspection](/service-offerings/drain-line-inspection) shows breaks, bellies, and whether the line can take jetting.
+2. **Jet the line.** High-pressure water, not chemicals.
+3. **Confirm flow.** We check that fixtures drain before we leave.
 
-If you notice any of these signs, it's time to consider a professional [drain cleaning](/service-offerings/drain-cleaning) service.
-
-## Understanding the Hydro Jetting Process
-
-Hydro jetting involves the use of a specialized nozzle connected to a high-pressure hose. This nozzle propels water at pressures up to 4,000 PSI, effectively clearing blockages and cleaning the inner surfaces of your pipes. The process begins with a thorough [drain line inspection](/service-offerings/drain-line-inspection) to assess the condition of your pipes and identify the exact location of blockages.
-
-### What affects your quote
+## What affects your quote
 
 Visit length depends on the blockage and the length of the line. Quotes are free. Flat-rate pricing, quoted on site before work begins.
 
-## Preventing Future Drain Clogs
-
-After a successful hydro jetting service, there are steps you can take to maintain clean drains:
-
-- Regularly dispose of grease and food waste in the trash, not the sink.
-- Install drain strainers to catch debris.
-- Schedule routine maintenance with a professional plumber.
-
-For businesses, consider our [commercial drain cleaning](/service-offerings/commercial-drain-cleaning) services to keep your systems in top shape.
-
-## Why Trust Wade's Plumbing & Septic?
-
-Wade's Plumbing & Septic provides hydro jetting for Santa Cruz County homes and businesses. Quotes are free. See also [high-pressure jetting for septic lines](/service-offerings/high-pressure-jetting-for-septic-lines).
-
-## Clear Your Drains Today with Expert Hydro Jetting!
-
-Clear stubborn drain and sewer lines with professional hydro jetting in Santa Cruz County. [Call Us Now](tel:+18312254344) [Get a Free Quote](/contact#quote)
-
 ## Frequently Asked Questions
 
-### How much does hydro jetting for drain clearing cost in Santa Cruz County?
+### How much does hydro jetting cost in Santa Cruz County?
 
-Flat-rate pricing, quoted on site before work begins.
+Flat-rate pricing, quoted on site before work begins. Quotes are free.
 
-### What should I expect during the hydro jetting service?
+### What should I expect during hydro jetting?
 
-During the hydro jetting service, our skilled technicians will use high-pressure water jets to thoroughly clean your drain lines. This process effectively removes blockages and buildup, ensuring optimal flow and function.
+We will tell you if a camera is needed first, then run the jet and check flow. Access to a cleanout helps. If the pipe is broken, jetting will not be the repair; see [pipe repair and replacement](/service-offerings/pipe-repair-and-replacement) or [trenchless sewer line replacement](/service-offerings/trenchless-sewer-line-replacement).
+
+### How do I get a free quote?
+
+Call [831.225.4344](tel:+18312254344) Monday to Friday, 9:00 AM to 5:00 PM, or [Get a Free Quote](/contact#quote).

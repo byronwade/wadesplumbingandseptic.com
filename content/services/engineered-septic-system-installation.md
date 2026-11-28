@@ -1,15 +1,16 @@
 ---
 title: Engineered Septic System Installation in Santa Cruz County
-heroTitle: Septic System Design and Build in Santa Cruz County
+heroTitle: Engineered Septic Installation in Santa Cruz County
 description: >-
-  Engineered septic design and installation for difficult Santa Cruz County
-  lots. ATU and advanced treatment support. Call 831.225.4344. Quotes are free.
+  Engineered septic installation for difficult Santa Cruz County lots. ATU and
+  advanced treatment, installed alongside your engineer. Call 831.225.4344.
+  Quotes are free.
 category: Septic
 order: 1
 image: /images/work/completed-multi-tank.webp
 imageAlt: Completed multi-tank engineered septic installation on a hillside
 featured: true
-updated: "2026-10-20"
+updated: "2026-11-28"
 ---
 
 When a conventional tank and leach field will not work, that is our specialty. Wade's Plumbing & Septic installs **engineered septic systems** on Santa Cruz County lots where slope, soil, setbacks, or a sensitive site make a standard design a poor fit. We install to the engineered plan and the county permit, including advanced treatment systems, and we work alongside your engineer. We do not pump tanks.
