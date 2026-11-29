@@ -154,7 +154,7 @@ export const townGuideLinks = [
 		title: "Plumbing and septic maintenance schedule",
 	},
 	{
-		href: "/how-to-locate-trustworthy-plumbing-services-nearby",
-		title: "How to choose a plumber",
+		href: "/winter-plumbing-checklist-santa-cruz-homes",
+		title: "Winter plumbing checklist",
 	},
 ] as const

@@ -5,7 +5,7 @@ description: >-
   on EPA maintenance guidance and county rainy season rules for septic work.
 category: Plumbing Tips
 date: "2026-04-11"
-updated: "2026-11-28"
+updated: "2026-11-29"
 tags:
   - santa cruz county
   - septic maintenance
@@ -39,7 +39,7 @@ Our [rainy season septic and drain prep guide](/rainy-season-septic-and-drain-pr
 
 - **Spread out water use.** EPA recommends spreading laundry through the week instead of doing it all in one day, which can flood the drainfield. This matters most when the soil is already wet. The [New Year plumbing reset](/new-year-plumbing-reset-santa-cruz-homes) is a January checklist for that inspection plan plus indoor plumbing checks.
 - **Fix leaks and running toilets.** EPA notes that one leaky or running toilet can add as much as 200 gallons a day, all of which goes to the septic system.
-- **Watch for warning signs.** Slow drains, gurgling, odors or soggy ground over the drainfield after storms can point to a problem. Our post on [septic trouble signs](/septic-trouble-signs-santa-cruz) explains what each can mean.
+- **Watch for warning signs.** Slow drains, gurgling, odors or soggy ground over the drainfield after storms can point to a problem. Our post on [septic trouble signs](/septic-trouble-signs-santa-cruz) explains what each can mean. [Saturated drainfield care](/saturated-drainfield-rainy-season-santa-cruz) covers lingering wet spots and when a replacement needs a county permit.
 - **If the ground floods, use as little water as you can and do not pump the tank.** Our [flood safety guide](/septic-safety-during-floods-santa-cruz) covers what to do during and after flooding.
 - **Plan ahead for new systems.** When the county requires it, the seasonal high water table for a new system is observed during the rainy season, after enough rain has fallen. If you are planning a new system or a major upgrade, the qualified professional may need to observe groundwater during the winter. Our guide to [how Santa Cruz County terrain affects septic systems](/how-santa-cruz-countys-unique-geography-affects-septic-systems) explains the rule.
 

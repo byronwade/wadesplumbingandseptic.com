@@ -5,7 +5,7 @@ description: >-
   drain field trouble, and how to protect it, with EPA guidance.
 category: Septic Maintenance
 date: "2025-07-08"
-updated: "2026-10-25"
+updated: "2026-11-29"
 tags:
   - plumbing services
   - santa cruz plumbing
@@ -73,7 +73,7 @@ Local soil and terrain also matter. See [how Santa Cruz County's geography affec
 
 ### Can a drain field recover on its own?
 
-Sometimes a field that was briefly overloaded, for example after heavy rain or a day of heavy water use, recovers once water use drops. A field clogged with solids or damaged by roots or vehicles usually needs inspection and repair.
+Sometimes a field that was briefly overloaded, for example after heavy rain or a day of heavy water use, recovers once water use drops. A field clogged with solids or damaged by roots or vehicles usually needs inspection and repair. Our [saturated drainfield rainy season guide](/saturated-drainfield-rainy-season-santa-cruz) covers that difference during Santa Cruz County storms, and when a replacement needs an engineer and a county permit.
 
 ### Does green grass over the drain field always mean a problem?
 

@@ -8,7 +8,7 @@ order: 38
 image: >-
   /images/wordpress/rusty-outdoor-plumbing-pipes-with-pressure-gauges-and-warning-signs-on-a-wall-70277e.webp
 imageAlt: Outdoor plumbing pipes with gauges
-updated: "2026-11-28"
+updated: "2026-11-29"
 ---
 
 Sump pump installation for Santa Cruz County homes is a new or replacement pump in a wet basement or crawl space, including the discharge line and a function test. Wade's Plumbing & Septic sizes the pump to the pit and existing piping. This is a groundwater sump pump, not a septic tank pump-out.
@@ -26,7 +26,7 @@ Common reasons to install or replace one:
 - A pump that no longer starts, or starts and does not move water
 - A discharge line that dumps water back toward the foundation
 
-Keep roof drains and sump discharge pointed away from any septic drainfield. See [drain cleaning](/service-offerings/drain-cleaning) if the wet area is from a plumbing leak instead of groundwater.
+Keep roof drains and sump discharge pointed away from any septic drainfield. See the [winter plumbing checklist](/winter-plumbing-checklist-santa-cruz-homes) and [saturated drainfield care](/saturated-drainfield-rainy-season-santa-cruz). See [drain cleaning](/service-offerings/drain-cleaning) if the wet area is from a plumbing leak instead of groundwater.
 
 ## How installation works
 

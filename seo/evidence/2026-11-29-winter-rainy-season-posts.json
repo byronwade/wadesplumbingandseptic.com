@@ -1,0 +1,139 @@
+{
+	"schema_version": "1.0",
+	"run_id": "manual-winter-rainy-season-posts-2026-11-29",
+	"collected_at": "2026-11-29T00:53:00+00:00",
+	"source": "us-epa-scceh-noaa-sfpuc-us-doe-american-red-cross",
+	"source_url_or_tool": "https://www.epa.gov/septic/how-care-your-septic-system",
+	"scope": "Two evidence-backed Expert Tips posts for the Santa Cruz County rainy season and winter plumbing checklist",
+	"classification": "LIVE_VERIFIED",
+	"redaction": "NO_SECRETS_OR_PERSONAL_DATA",
+	"retention_class": "VERSIONED_MINIMAL_PUBLIC_SUMMARY",
+	"sha256": "3bb4f06aae7a8803b756981d58ce17a09703b2a0195aa3b555a84d7036f830d7",
+	"payload": {
+		"posts": [
+			"content/posts/saturated-drainfield-rainy-season-santa-cruz.md",
+			"content/posts/winter-plumbing-checklist-santa-cruz-homes.md"
+		],
+		"observations": [
+			{
+				"id": "epa-septic-care-drainfield",
+				"source_url": "https://www.epa.gov/septic/how-care-your-septic-system",
+				"http_status": 200,
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "LIVE_VERIFIED",
+				"summary": "Keep roof drains, sump pumps, and other rainwater drainage away from the drainfield; excess water slows or stops treatment. Do not park or drive on the field. A leaky toilet can add as much as 200 gallons per day. Spread laundry. Inspect typical systems at least every three years.",
+				"inference_limit": "National homeowner guidance; not a Santa Cruz County code requirement.",
+				"collected_at": "2026-11-29T00:53:00+00:00"
+			},
+			{
+				"id": "epa-septicsmart-infographic",
+				"source_url": "https://www.epa.gov/septic/do-your-part-get-septicsmart-infographic",
+				"http_status": 200,
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "LIVE_VERIFIED",
+				"summary": "Shield Your Field: divert rain and surface water, avoid parking and planting trees on the drainfield.",
+				"inference_limit": "National homeowner guidance.",
+				"collected_at": "2026-11-29T00:53:00+00:00"
+			},
+			{
+				"id": "epa-septic-after-flood",
+				"source_url": "https://www.epa.gov/ground-water-and-drinking-water/septic-systems-what-do-after-flood",
+				"http_status": 200,
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "LIVE_VERIFIED",
+				"summary": "Do not pump a tank during flooded or saturated drainfield conditions; an empty tank can try to float. Reduce water use. Do not compact wet soil over the field. High water table raises backup risk.",
+				"inference_limit": "National flood guidance.",
+				"collected_at": "2026-11-29T00:53:00+00:00"
+			},
+			{
+				"id": "scceh-owts-repair-upgrades",
+				"source_url": "https://scceh.com/NewHome/Programs/LandUse/OWTSRepairUpgrades.aspx",
+				"http_status": 200,
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "LIVE_VERIFIED",
+				"summary": "Repair is replacement of an old or malfunctioning permitted, correctly sized OWTS. Upgrade includes partial or total replacement, added dispersal or treatment, remodel support, or an ADU system. Repair vs upgrade depends on permitted bedrooms, square footage, and structures. Unpermitted systems meet new-development standards. Slopes over 30 percent need a technical report.",
+				"inference_limit": "County Environmental Health pages as of fetch; bedroom and habitable-space thresholds are stated on those pages, not restated as a single number in the new post because the Repair and Upgrade pages differ on the 500 square foot wording.",
+				"collected_at": "2026-11-29T00:53:00+00:00"
+			},
+			{
+				"id": "scceh-owts-repair",
+				"source_url": "https://scceh.com/NewHome/Programs/LandUse/OWTSRepairUpgrades/OWTSRepair.aspx",
+				"http_status": 200,
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "LIVE_VERIFIED",
+				"summary": "Operational problems include surfacing effluent, graywater discharge, plumbing backing up, or nearby water-quality degradation. Minor maintenance (tees, filters, lids) needs no permit. Minor repairs need a Minor Repair Permit. Major repairs start with a Site Evaluation, then a complete system design for a sewage disposal permit.",
+				"inference_limit": "Unincorporated Santa Cruz County Environmental Health process.",
+				"collected_at": "2026-11-29T00:53:00+00:00"
+			},
+			{
+				"id": "scceh-site-evaluation",
+				"source_url": "https://scceh.com/NewHome/Programs/LandUse/SiteEvaluation.aspx",
+				"http_status": 200,
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "LIVE_VERIFIED",
+				"summary": "Site evaluation is conducted by the qualified professional the owner hires, with Environmental Health staff. Components can include records review, site visit, soil pits, perc tests, and groundwater checks. Not all components are required if existing data remains relevant.",
+				"inference_limit": "County process; Wade's does not run perc tests.",
+				"collected_at": "2026-11-29T00:53:00+00:00"
+			},
+			{
+				"id": "scceh-qualified-professionals",
+				"source_url": "https://scceh.com/NewHome/Programs/LandUse/QualifiedProfessionals.aspx",
+				"http_status": 200,
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "LIVE_VERIFIED",
+				"summary": "Site evaluation and design: California civil engineer, professional geologist, CEG, or REHS. Installation: CSLB Class A, B, C-36, or C-42; Class B only with new construction.",
+				"inference_limit": "County split of roles. Wade's is the installer, not the designer.",
+				"collected_at": "2026-11-29T00:53:00+00:00"
+			},
+			{
+				"id": "noaa-santa-cruz-normals",
+				"source_url": "https://www.ncei.noaa.gov/cdo-web/datasets/NORMAL_MLY/stations/GHCND:USC00047916/detail",
+				"http_status": 200,
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "LIVE_VERIFIED",
+				"summary": "NOAA 1991 to 2020 monthly normals for Santa Cruz, CA US (USC00047916): January average low 41.4 F, December 40.9 F, January precipitation 6.42 inches, December 6.01 inches. Values confirmed from the NCEI normals API for the same station.",
+				"inference_limit": "Coastal cooperative station only. Cite those monthly values as station records. Do not claim December and January are most of the annual rain. Mountain freeze counts were not cited because a matching NOAA mountain-station freeze series was not verified in this run.",
+				"collected_at": "2026-11-29T00:53:00+00:00"
+			},
+			{
+				"id": "sfpuc-shutoff",
+				"source_url": "https://www.sfpuc.gov/learning/emergency-preparedness/home-water-shutoff-valve",
+				"http_status": 200,
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "LIVE_VERIFIED",
+				"summary": "SFPUC describes two common valve types: a round-handle gate valve that closes clockwise until it stops, and a ball valve that is off at a right angle to the pipe. It also describes San Francisco layouts, including some homes with a tank in a garage, basement, or closet.",
+				"inference_limit": "San Francisco utility guidance used only for gate vs ball valve operation. Do not treat SFPUC tank or sidewalk-meter layouts as Santa Cruz County house facts.",
+				"collected_at": "2026-11-29T00:53:00+00:00"
+			},
+			{
+				"id": "redcross-frozen-pipes",
+				"source_url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/winter-storm/frozen-pipes.html",
+				"http_status": 200,
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "LIVE_VERIFIED",
+				"summary": "Remove, drain, and store outdoor hoses. Close indoor valves supplying outdoor hose bibs and open the outdoor faucet to drain. Insulate unheated-space pipes. Keep thermostat steady; 55 F when away. Trickle cold water on very cold nights. Thaw with gentle heat, never an open flame.",
+				"inference_limit": "National cold-weather guidance. Coastal Santa Cruz freezes are uncommon; mountain homes are more likely to need the freeze steps.",
+				"collected_at": "2026-11-29T00:53:00+00:00"
+			},
+			{
+				"id": "doe-energy-saver-guide",
+				"source_url": "https://www.energy.gov/sites/default/files/2022-08/energy-saver-guide-2022.pdf",
+				"http_status": 200,
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "LIVE_VERIFIED",
+				"summary": "Set water heater to 120 F, described as safe for most people. Drain a quart from a tank heater every three months for sediment, following manufacturer directions.",
+				"inference_limit": "National efficiency guidance. energy.gov/energysaver/water-heating returned 404 in this run, so the 2022 PDF is the cited page.",
+				"collected_at": "2026-11-29T00:53:00+00:00"
+			},
+			{
+				"id": "repository-facts",
+				"source_url": "lib/site.ts",
+				"source_tier": "REPOSITORY_FACT",
+				"classification": "MOCK_VERIFIED",
+				"summary": "Office hours Monday to Friday 9:00 AM to 5:00 PM. Flat rate pricing quoted on site. Quotes are free. Wade's does not pump septic tanks. Wade's installs septic systems with the project's engineer. Phone, address, and CSLB #1087260 were not changed.",
+				"inference_limit": "Business facts from site config.",
+				"collected_at": "2026-11-29T00:53:00+00:00"
+			}
+		]
+	}
+}

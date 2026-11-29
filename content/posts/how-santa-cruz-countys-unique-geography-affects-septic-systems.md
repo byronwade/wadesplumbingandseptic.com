@@ -6,7 +6,7 @@ description: >-
   sewage disposal ordinance and site evaluation rules.
 category: Plumbing Tips
 date: "2026-04-11"
-updated: "2026-10-30"
+updated: "2026-11-29"
 tags:
   - santa cruz county
   - santa cruz septic
@@ -63,7 +63,7 @@ Karst is ground with caves, sinkholes or channels that can carry effluent quickl
 
 ## What this means for your system
 
-These rules are why many county properties need more than a tank and a gravity drainfield. Sites with shallow groundwater, fast or slow soils, steep slopes or nearby creeks often need [engineered or enhanced treatment systems](/what-you-need-to-know-about-engineered-septic-systems). Our guide to [septic system types](/septic-system-types-santa-cruz) explains the options, and the [rainy season septic guide](/rainy-season-septic-and-drain-prep-santa-cruz) covers what to watch for each winter.
+These rules are why many county properties need more than a tank and a gravity drainfield. Sites with shallow groundwater, fast or slow soils, steep slopes or nearby creeks often need [engineered or enhanced treatment systems](/what-you-need-to-know-about-engineered-septic-systems). Our guide to [septic system types](/septic-system-types-santa-cruz) explains the options, the [rainy season septic guide](/rainy-season-septic-and-drain-prep-santa-cruz) covers what to watch for each winter, and [saturated drainfield care](/saturated-drainfield-rainy-season-santa-cruz) covers when a wet field needs an evaluation or a permitted replacement.
 
 ## Frequently asked questions
 

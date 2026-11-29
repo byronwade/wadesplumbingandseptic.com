@@ -10,7 +10,7 @@ order: 1
 image: /images/work/completed-multi-tank.webp
 imageAlt: Completed multi-tank engineered septic installation on a hillside
 featured: true
-updated: "2026-11-28"
+updated: "2026-11-29"
 ---
 
 When a conventional tank and leach field will not work, that is our specialty. Wade's Plumbing & Septic installs **engineered septic systems** on Santa Cruz County lots where slope, soil, setbacks, or a sensitive site make a standard design a poor fit. We install to the engineered plan and the county permit, including advanced treatment systems, and we work alongside your engineer. We do not pump tanks.
@@ -35,7 +35,7 @@ Call us when you are dealing with:
 
 - A failed or noncompliant conventional system that cannot be replaced in kind
 - A vacant lot or rebuild that will not perk for a standard leach field. See [perc tests and site evaluation](/perc-test-site-evaluation-santa-cruz-septic).
-- Surfacing effluent, odors after laundry, or backups tied to a stressed drainfield
+- Surfacing effluent, odors after laundry, or backups tied to a stressed drainfield. See [saturated drainfield care](/saturated-drainfield-rainy-season-santa-cruz).
 - An ADU, bedroom addition, or higher occupancy that outgrows the old system. See [adding an ADU on a Santa Cruz County septic](/adding-adu-bedroom-septic-santa-cruz).
 - Steep San Lorenzo Valley or foothill parcels with limited usable area
 - Real estate contingencies that require a path to a permitted system

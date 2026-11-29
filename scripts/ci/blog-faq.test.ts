@@ -31,6 +31,8 @@ const newPostSlugs = [
 	"enhanced-septic-operating-permit-santa-cruz",
 	"water-service-line-repair-santa-cruz",
 	"new-year-plumbing-reset-santa-cruz-homes",
+	"saturated-drainfield-rainy-season-santa-cruz",
+	"winter-plumbing-checklist-santa-cruz-homes",
 ]
 
 test("faqSectionBody reads FAQ and Frequently asked questions headings", () => {

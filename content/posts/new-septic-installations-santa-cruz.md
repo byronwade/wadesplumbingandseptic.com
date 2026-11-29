@@ -6,7 +6,7 @@ description: >-
   the sewage disposal permit and county inspections.
 category: Septic Issues in Santa Cruz County
 date: "2026-04-13"
-updated: "2026-11-26"
+updated: "2026-11-29"
 tags:
   - santa cruz county
   - new septic installations
@@ -67,7 +67,7 @@ A new system needs regular checks from the start. Systems with enhanced treatmen
 
 ### Do I need a permit to replace a septic system in Santa Cruz County?
 
-Yes. The county requires a sewage disposal permit to install, replace, repair, upgrade or destroy a septic system.
+Yes. The county requires a sewage disposal permit to install, replace, repair, upgrade or destroy a septic system. Our [saturated drainfield rainy season guide](/saturated-drainfield-rainy-season-santa-cruz) covers when a failing field in wet weather turns into that permit path.
 
 ### Does adding a bedroom or ADU affect my septic system?
 
