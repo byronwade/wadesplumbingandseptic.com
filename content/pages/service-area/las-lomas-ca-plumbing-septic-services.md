@@ -65,7 +65,7 @@ Private septic systems serve virtually every Las Lomas residence, and tank size 
 
 ### Should I rethink tank capacity after adding an ADU in Las Lomas?
 
-Yes. If you have added bedrooms, an ADU, or regular guests to a Las Lomas home, system capacity deserves a second look, because extra daily water use puts more load on septic systems than original designs anticipated. Santa Cruz County Environmental Health reviews those changes. Wade's does not pump tanks.
+Yes. Extra guests raise daily water use, so tank capacity and the emptying interval (done by a hauler) deserve a second look. Santa Cruz County Environmental Health reviews the system when an ADU or bedroom is added, not because guests stay over. Wade's does not pump tanks.
 
 ### Why do Las Lomas water heaters wear out early?
 
