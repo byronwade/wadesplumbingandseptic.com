@@ -196,7 +196,7 @@ export const faqs = [
 	{
 		question: "How long does a water heater typically last?",
 		answer:
-			"Tank water heaters commonly last 8 to 12 years. Tankless units often last 15 to 20 years with regular maintenance. Age is only a guide; condition and water quality matter more.",
+			"The U.S. Department of Energy says most storage water heaters last 10 to 15 years, and tankless water heaters can last more than 20 years. Age is only a guide; condition and water quality matter more.",
 	},
 	{
 		question: "What areas do you serve?",

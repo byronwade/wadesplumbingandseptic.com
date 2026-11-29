@@ -76,6 +76,17 @@ test("assistant questions match how people ask ChatGPT and Perplexity", () => {
 	assert.match(faqs[1]!.answer, /not tank pumping/)
 })
 
+test("homepage water heater FAQ matches DOE storage and tankless lifespan", () => {
+	const faq = faqs.find((item) =>
+		/water heater typically last/i.test(item.question),
+	)
+	assert.ok(faq, "homepage should answer how long a water heater lasts")
+	assert.match(faq.answer, /10 to 15 years/)
+	assert.match(faq.answer, /more than 20 years/)
+	assert.match(faq.answer, /Department of Energy/)
+	assert.doesNotMatch(faq.answer, /8 to 12|15 to 20/)
+})
+
 test("foothill town assistant answers require an address", () => {
 	for (const slug of ["los-gatos", "saratoga"]) {
 		const location = serviceAreaLocations.find((item) => item.slug === slug)

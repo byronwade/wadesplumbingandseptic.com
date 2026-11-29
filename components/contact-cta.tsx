@@ -11,7 +11,7 @@ import { cn } from "@/lib/utils"
 
 export function ContactCta({
 	title = "Ready to get started?",
-	description = "Call or request a free quote. Clear options, no pressure.",
+	description,
 	compact = false,
 	/** Big Call button. Off by default in compact sidebars so pages do not stack Call on Call. */
 	showCall,
@@ -23,6 +23,11 @@ export function ContactCta({
 	showCall?: boolean
 	quoteEmailReady?: boolean
 }) {
+	const lead =
+		description ??
+		(quoteEmailReady
+			? "Call or request a free quote. Clear options, no pressure."
+			: "Call or email for a free quote. Clear options, no pressure.")
 	/*
 	 * Give banner copy a text-sized basis and wrap whole columns before they
 	 * compete for space. Actions also wrap within their available width.
@@ -65,7 +70,7 @@ export function ContactCta({
 							compact ? "text-sm leading-relaxed" : "type-lead",
 						)}
 					>
-						{description}
+						{lead}
 					</p>
 					{compact ? (
 						<ProtectedContactLink

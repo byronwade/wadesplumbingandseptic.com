@@ -464,6 +464,18 @@ async function main() {
 			`${name} Santa Cruz town page`,
 		)
 	}
+	if (!quoteEmailConfigured()) {
+		const header = llms.body.split("## Services")[0] ?? ""
+		assert.ok(
+			header.includes(`or email ${contactInfo.email}`),
+			"llms.txt booking line should name email when the quote form is hidden",
+		)
+		assert.equal(
+			header.includes("request a free quote at"),
+			false,
+			"llms.txt booking line should not point at the hidden contact form",
+		)
+	}
 
 	const htmlEntries = entries.filter((entry) => {
 		const pathname = new URL(entry.loc).pathname
@@ -539,6 +551,7 @@ async function main() {
 
 		const nodes = blocks.flatMap((block) => collectJsonLdNodes(block))
 		const visible = visiblePageText(body)
+		const formBooking = `request a free quote at ${expectedUrl}/contact`
 		for (const node of nodes) {
 			if (!nodeHasType(node, "FAQPage")) continue
 			const questions = Array.isArray(node.mainEntity) ? node.mainEntity : []
@@ -548,7 +561,30 @@ async function main() {
 				if (typeof question !== "string" || !question) continue
 				if (!visible.includes(question))
 					issues.push(`${pathname}: FAQPage question not visible: ${question}`)
+				if (!quoteEmailConfigured()) {
+					const accepted = (item as JsonLdNode).acceptedAnswer
+					const answerText =
+						accepted &&
+						typeof accepted === "object" &&
+						"text" in accepted &&
+						typeof (accepted as JsonLdNode).text === "string"
+							? ((accepted as JsonLdNode).text as string)
+							: ""
+					if (answerText.includes(formBooking))
+						issues.push(
+							`${pathname}: FAQ answer still points at the contact form while quote email is unconfigured: ${question}`,
+						)
+				}
 			}
+		}
+		if (
+			!quoteEmailConfigured() &&
+			pathname === "/facts" &&
+			/request a quote on the contact page/i.test(visible)
+		) {
+			issues.push(
+				`${pathname}: facts still tell assistants to use the contact page while quote email is unconfigured`,
+			)
 		}
 		if (pathname.startsWith("/service-offerings/")) {
 			const service = nodes.find(

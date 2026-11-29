@@ -512,8 +512,9 @@ export function HomeBelowFold({
 							Ready to get started?
 						</h2>
 						<p className="type-lead text-on-dark-muted text-pretty">
-							Call or request a free quote. We explain the options with no
-							pressure. The price is set before any work begins.
+							{quoteEmailReady
+								? "Call or request a free quote. We explain the options with no pressure. The price is set before any work begins."
+								: "Call or email for a free quote. We explain the options with no pressure. The price is set before any work begins."}
 						</p>
 					</div>
 					<div className="surface-float min-w-0 rounded-xl p-[min(1.75rem,28px)] sm:p-8">
