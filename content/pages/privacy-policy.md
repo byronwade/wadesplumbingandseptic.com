@@ -13,7 +13,7 @@ Last updated: July 30, 2026
 
 Wade's Plumbing & Septic ("Wade's," "we," "us," or "our") respects your privacy.
 This Privacy Policy explains what information we collect when you use
-[wadesplumbingandseptic.com](https://wadesplumbingandseptic.com), contact us, or
+[wadesplumbingandseptic.com](https://www.wadesplumbingandseptic.com), contact us, or
 request plumbing and septic service, how we use that information, and the choices
 you have.
 

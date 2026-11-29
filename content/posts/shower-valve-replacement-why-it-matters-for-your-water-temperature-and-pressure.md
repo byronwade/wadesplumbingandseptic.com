@@ -68,7 +68,6 @@ No. A clogged showerhead from mineral buildup is a common cause. Our [hard water
 ## Sources
 
 - U.S. Consumer Product Safety Commission, [Tap Water Scalds](https://www.cpsc.gov/s3fs-public/5098-Tap-Water-Scalds.pdf)
-- Town of Truckee Building Division, [Water Temperature Limiting Devices](https://www.townoftruckee.gov/DocumentCenter/View/118)
 
 ## Request a free quote
 

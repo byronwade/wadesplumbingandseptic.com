@@ -194,6 +194,10 @@ for (const page of cityServicePages) {
 	const location = getCityLocation(page.citySlug)
 	assert.ok(location, page.citySlug)
 	const title = `${page.serviceTitle} in ${location!.name}, CA`
+	assert.ok(
+		title.length <= TITLE_MAX,
+		`${page.citySlug}/${page.serviceSlug}: title is ${title.length} characters, over ${TITLE_MAX}: ${title}`,
+	)
 	assert.ok(title.includes(location!.name), title)
 	assert.ok(
 		title

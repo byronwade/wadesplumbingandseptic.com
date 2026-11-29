@@ -123,6 +123,16 @@ export function visibleLead(html: string) {
 
 const skipHref = /^(?:mailto:|javascript:|data:|blob:|#$)/i
 
+export const SITE_HOST = "wadesplumbingandseptic.com"
+export const SITE_WWW_HOST = "www.wadesplumbingandseptic.com"
+
+export function siteHostKind(hostname: string) {
+	const host = hostname.toLowerCase()
+	if (host === SITE_WWW_HOST) return "www" as const
+	if (host === SITE_HOST) return "apex" as const
+	return "other" as const
+}
+
 export function classifyHref(href: string) {
 	const trimmed = href.trim()
 	if (!trimmed) return { kind: "empty" as const }
@@ -166,8 +176,19 @@ export function resolveInternalHref(
 		return { pathname: href, hash: "", invalid: true as const }
 	}
 
-	if (url.origin !== origin && classified.kind === "absolute") {
-		return { pathname: url.pathname, hash: url.hash.slice(1), external: true }
+	if (classified.kind === "absolute") {
+		const hostKind = siteHostKind(url.hostname)
+		if (hostKind !== "other") {
+			return {
+				pathname: url.pathname || "/",
+				hash: url.hash.slice(1),
+				search: url.search,
+				...(hostKind === "apex" ? { apex: true as const } : {}),
+			}
+		}
+		if (url.origin !== origin) {
+			return { pathname: url.pathname, hash: url.hash.slice(1), external: true }
+		}
 	}
 
 	return {

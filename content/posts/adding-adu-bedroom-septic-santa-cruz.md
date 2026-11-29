@@ -113,7 +113,7 @@ Flat rate, quoted on site before work begins. Quotes are free.
 - Santa Cruz County Environmental Health, [OWTS Upgrade](https://scceh.com/NewHome/Programs/LandUse/OWTSRepairUpgrades/OWTSUpgrade.aspx)
 - Santa Cruz County Environmental Health, [Qualified Professionals](https://scceh.com/NewHome/Programs/LandUse/QualifiedProfessionals.aspx)
 - Santa Cruz County Environmental Health, [EH Files](https://scceh.com/NewHome/EnvironmentalHealthDocuments.aspx)
-- Santa Cruz County Code, [Chapter 7.38 Sewage Disposal](https://ecode360.com/47525224)
+- Santa Cruz County Local Agency Management Program, [Appendix A: Sewage Disposal Ordinance](https://www.scceh.org/Portals/6/Env_Health/LAMP/FinalDocuments/AppASewageOrdinance%2010-25-22.pdf) (PDF)
 - Santa Cruz County Local Agency Management Program, [Appendix C: Summary of OWTS Requirements](https://scceh.org/Portals/6/Env_Health/LAMP/FinalDocuments/LAMPAppendixCSummaryofLAMPRequirements8_23_22.pdf) (PDF)
 
 ## Request a free quote

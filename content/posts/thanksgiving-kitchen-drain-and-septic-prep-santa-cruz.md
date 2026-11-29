@@ -6,7 +6,7 @@ description: >-
   homes can prep before Thanksgiving.
 category: Septic Issues in Santa Cruz County
 date: "2026-10-25"
-updated: "2026-11-24"
+updated: "2026-11-29"
 tags:
   - santa cruz
   - thanksgiving
@@ -28,7 +28,7 @@ Thanksgiving puts three loads on your plumbing at once: grease and food scraps f
 
 ## Grease: the biggest Thanksgiving clog
 
-Turkey drippings, gravy, butter and fryer oil are liquid when hot and solid once they cool in the pipe. Clemson University's Home and Garden Information Center, citing EPA, reports that grease is the most common cause of reported sewer blockages, at 47 percent, and warns that hot water and soap do not get rid of it because it hardens again farther down the line.
+Turkey drippings, gravy, butter and fryer oil are liquid when hot and solid once they cool in the pipe. Hot water and soap do not get rid of grease; it cools, sticks to the pipe, and collects more solids.
 
 The Santa Cruz County Sanitation District asks residents to never pour fats, oil or grease down sink drains or toilets, because sewer spills pollute Monterey Bay and harm marine life. Its guidance:
 
@@ -101,7 +101,6 @@ If a drain has been slow for weeks, a toilet runs, or your septic system has sho
 
 ## Sources
 
-- Clemson Cooperative Extension, Home and Garden Information Center, [F.O.G.: Fats, Oils and Grease Pollution](https://hgic.clemson.edu/factsheet/f-o-g-fats-oils-and-grease-pollution/)
 - Santa Cruz County Sanitation District, [Fats, Oil and Grease](https://cdi.santacruzcountyca.gov/Portals/19/pdfs/Env-FOG-Fats-Oil-Grease.pdf)
 - U.S. EPA, [How to Care for Your Septic System](https://www.epa.gov/septic/how-care-your-septic-system)
 

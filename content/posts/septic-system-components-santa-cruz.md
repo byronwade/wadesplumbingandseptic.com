@@ -107,7 +107,7 @@ Check the septic permit records for your parcel through County Environmental Hea
 
 ## Sources
 
-- U.S. EPA, [How Your Septic System Works](https://www.epa.gov/septic/how-your-septic-system-works)
+- U.S. EPA, [How Your Septic System Works](https://www.epa.gov/septic/how-septic-systems-work)
 - U.S. EPA, [Types of Septic Systems](https://www.epa.gov/septic/types-septic-systems)
 - U.S. EPA, [How to Care for Your Septic System](https://www.epa.gov/septic/how-care-your-septic-system)
 - Santa Cruz County Environmental Health, [OWTS Repair and Upgrades](https://scceh.com/NewHome/Programs/LandUse/OWTSRepairUpgrades.aspx)

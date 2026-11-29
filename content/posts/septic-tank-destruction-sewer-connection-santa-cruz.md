@@ -100,7 +100,7 @@ Flat rate, quoted on site before work begins. Quotes are free. Sewer connection,
 - Santa Cruz County Environmental Health, [Septic Tank Destruction](https://www.scceh.org/NewHome/Programs/LandUse/SepticTankDestruction.aspx)
 - Santa Cruz County Environmental Health, [Septic Tank Destruction Procedure](https://www.scceh.org/Portals/6/Septic%20tank%20destruction%20procedure%20%2012-2-21%20.pdf) (PDF)
 - Santa Cruz County Public Works, [Sewer Lateral Resources](https://cdi.santacruzcountyca.gov/PublicWorks/SewerWater/SewerLateralResources.aspx)
-- Santa Cruz County Code, [Chapter 7.38 Sewage Disposal](https://ecode360.com/47525224)
+- Santa Cruz County Local Agency Management Program, [Appendix A: Sewage Disposal Ordinance](https://www.scceh.org/Portals/6/Env_Health/LAMP/FinalDocuments/AppASewageOrdinance%2010-25-22.pdf) (PDF)
 
 ## Request a free quote
 

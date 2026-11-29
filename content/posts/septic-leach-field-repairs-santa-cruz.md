@@ -108,7 +108,7 @@ Long periods of rain can saturate the soil so it accepts less water, which slows
 
 ## Sources
 
-- U.S. EPA, [How Septic Systems Work](https://www.epa.gov/septic/how-your-septic-system-works)
+- U.S. EPA, [How Septic Systems Work](https://www.epa.gov/septic/how-septic-systems-work)
 - U.S. EPA, [How to Care for Your Septic System](https://www.epa.gov/septic/how-care-your-septic-system)
 - Santa Cruz County Environmental Health, [The Harmful Effects of Water Softener Discharge on Your Septic System](https://scceh.org/Portals/6/Env_Health/consumer_protection/Septic/Water%20Softener%20Effects%20on%20Septic%20System%20Handout.pdf)
 - Santa Cruz County Environmental Health, [OWTS Repair and Upgrades](https://scceh.com/NewHome/Programs/LandUse/OWTSRepairUpgrades.aspx)

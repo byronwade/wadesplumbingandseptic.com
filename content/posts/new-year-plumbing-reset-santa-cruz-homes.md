@@ -132,7 +132,7 @@ Flat rate pricing, quoted on site before work begins.
 ## Sources
 
 - San Francisco Public Utilities Commission, [Home Water Shutoff Valve](https://www.sfpuc.gov/learning/emergency-preparedness/home-water-shutoff-valve)
-- Oatey (manufacturer), [When Should I Change My Washing Machine Hose?](https://oatey.com/faqs-blog-videos-case-studies/blog/when-should-i-change-my-washing-machine-hose)
+- Oatey (manufacturer), [When Should I Change My Washing Machine Hose?](https://www.oatey.com/faqs-blog-videos-case-studies/blog/when-should-i-change-my-washing-machine-hose)
 - U.S. Department of Energy, [Energy Saver Guide](https://www.energy.gov/sites/default/files/2022-08/energy-saver-guide-2022.pdf)
 - U.S. EPA WaterSense, [Fix a Leak Week](https://www.epa.gov/watersense/fix-leak-week)
 - U.S. EPA, [How to Care for Your Septic System](https://www.epa.gov/septic/how-care-your-septic-system)

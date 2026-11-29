@@ -70,7 +70,7 @@ Flat rate, quoted on site before work begins.
 
 - U.S. EPA, [How to Care for Your Septic System](https://www.epa.gov/septic/how-care-your-septic-system)
 - Santa Cruz County Local Agency Management Program, [Appendix A: Sewage Disposal Ordinance](https://scceh.org/Portals/6/App%20A%20Sewage%20Ordinance%208_2_2021%20v2_1.pdf)
-- Oregon State University Extension Small Farms Program, [Septic System Additives: More Harm Than Help](https://smallfarms.oregonstate.edu/septic-system-additives-more-harm-help)
+- Oregon State University Extension Small Farms Program, [Septic System Additives: More Harm Than Help](https://smallfarms.oregonstate.edu/smallfarms/septic-system-additives-more-harm-help)
 
 ## Request a free quote
 

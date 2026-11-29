@@ -13,6 +13,7 @@ import {
 	metaDescription,
 	pageTitle,
 	resolveInternalHref,
+	siteHostKind,
 	visiblePageText,
 } from "./html-crawl"
 
@@ -147,4 +148,28 @@ test("internal hrefs resolve hashes against the current page", () => {
 			?.external,
 		true,
 	)
+	assert.deepEqual(
+		resolveInternalHref(
+			"https://wadesplumbingandseptic.com/privacy-policy",
+			"/",
+			"http://127.0.0.1:3000",
+		),
+		{
+			pathname: "/privacy-policy",
+			hash: "",
+			search: "",
+			apex: true,
+		},
+	)
+	assert.deepEqual(
+		resolveInternalHref(
+			"https://www.wadesplumbingandseptic.com/contact",
+			"/",
+			"http://127.0.0.1:3000",
+		),
+		{ pathname: "/contact", hash: "", search: "" },
+	)
+	assert.equal(siteHostKind("www.wadesplumbingandseptic.com"), "www")
+	assert.equal(siteHostKind("wadesplumbingandseptic.com"), "apex")
+	assert.equal(siteHostKind("example.com"), "other")
 })

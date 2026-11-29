@@ -95,7 +95,7 @@ Flat rate, quoted on site before work begins. Quotes are free. The perc test and
 - Santa Cruz County Environmental Health, [Qualified Professionals](https://scceh.com/NewHome/Programs/LandUse/QualifiedProfessionals.aspx)
 - Santa Cruz County Environmental Health, [EH Files](https://scceh.com/NewHome/EnvironmentalHealthDocuments.aspx)
 - Santa Cruz County Local Agency Management Program, [Appendix F: Site Evaluation and Testing Procedures](https://scceh.com/Portals/6/App%20F%20SITE%20Eval%20and%20Testing%20Procedures%208_9_2021%20v2_1.pdf) (PDF)
-- Santa Cruz County Code, [Chapter 7.38 Sewage Disposal](https://ecode360.com/47525224)
+- Santa Cruz County Local Agency Management Program, [Appendix A: Sewage Disposal Ordinance](https://www.scceh.org/Portals/6/Env_Health/LAMP/FinalDocuments/AppASewageOrdinance%2010-25-22.pdf) (PDF)
 
 ## Request a free quote
 
