@@ -1,7 +1,8 @@
 import type { ReactNode } from "react"
 
-import { Button } from "@/components/ui/button"
+import { buttonVariants } from "@/components/ui/button-variants"
 import { siteConfig } from "@/lib/site"
+import { cn } from "@/lib/utils"
 
 export const googleReviewCtaLabel = "Review us on Google"
 
@@ -13,18 +14,17 @@ export function GoogleReviewButton({
 	children?: ReactNode
 }) {
 	return (
-		<Button
-			asChild
-			className={
+		<a
+			className={cn(
+				buttonVariants({ variant: "outline", wrap: true }),
 				onDark
 					? "focus-visible:ring-offset-ink text-on-dark border-white/30 bg-transparent hover:border-white/50 hover:bg-white/10 focus-visible:ring-white"
-					: undefined
-			}
-			variant="outline"
-			wrap
+					: undefined,
+			)}
+			href={siteConfig.googleReviewUrl}
 		>
-			<a href={siteConfig.googleReviewUrl}>{children}</a>
-		</Button>
+			{children}
+		</a>
 	)
 }
 

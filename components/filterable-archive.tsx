@@ -6,7 +6,7 @@ import { ArrowLeft, ArrowRight, ChevronDown } from "@/components/icons"
 import { startTransition, useEffect, useMemo, type ReactNode } from "react"
 
 import { ContentCard } from "@/components/content-card"
-import { buttonVariants } from "@/components/ui/button"
+import { buttonVariants } from "@/components/ui/button-variants"
 import {
 	type ArchiveItem,
 	buildArchiveFilters,

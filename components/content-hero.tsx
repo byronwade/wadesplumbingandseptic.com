@@ -5,9 +5,10 @@ import { BadgeCheck, ChevronRight } from "@/components/icons"
 
 import { CallButton } from "@/components/call-button"
 import { LeadActions } from "@/components/lead-actions"
+import { LocalImage } from "@/components/local-image"
 import { contactInfo } from "@/lib/contact"
 import { quoteEmailConfigured } from "@/lib/quote-request"
-import { lcpPreloads, pictureSources } from "@/lib/responsive-image"
+import { lcpPreloads } from "@/lib/responsive-image"
 import { siteConfig } from "@/lib/site"
 import { cn } from "@/lib/utils"
 
@@ -27,7 +28,6 @@ function ContentHeroImage({
 	priority?: boolean
 }) {
 	const preloads = lcpPreloads(src)
-	const sources = pictureSources(src)
 
 	return (
 		<>
@@ -44,26 +44,15 @@ function ContentHeroImage({
 						/>
 					))
 				: null}
-			<picture>
-				{sources.map((source) => (
-					<source
-						key={`${source.type ?? "img"}:${source.media ?? "all"}:${source.srcSet}`}
-						media={source.media}
-						srcSet={source.srcSet}
-						type={source.type}
-					/>
-				))}
-				<img
-					alt={alt}
-					className="absolute inset-0 size-full object-cover"
-					decoding={priority ? "sync" : "async"}
-					fetchPriority={priority ? "high" : "low"}
-					height={900}
-					loading={priority ? "eager" : "lazy"}
-					src={src}
-					width={1600}
-				/>
-			</picture>
+			<LocalImage
+				alt={alt}
+				className="object-cover"
+				decoding={priority ? "sync" : "async"}
+				fetchPriority={priority ? "high" : "low"}
+				fill
+				loading={priority ? "eager" : "lazy"}
+				src={src}
+			/>
 		</>
 	)
 }

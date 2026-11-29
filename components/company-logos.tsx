@@ -1,5 +1,3 @@
-import Image from "next/image"
-
 // Existing SVGL artwork lives in static files so its paths are not repeated in
 // every page's HTML and RSC payload. The surrounding link supplies the name.
 export const companyLogos = {
@@ -17,14 +15,16 @@ export type CompanyLogoProps = {
 
 export function CompanyLogo({ name, className }: CompanyLogoProps) {
 	return (
-		<Image
+		// Static SVGs. next/image is unoptimized here and still adds client JS.
+		// eslint-disable-next-line @next/next/no-img-element
+		<img
 			alt=""
 			aria-hidden="true"
 			className={className}
+			decoding="async"
 			height={20}
 			loading="lazy"
 			src={companyLogos[name]}
-			unoptimized
 			width={20}
 		/>
 	)

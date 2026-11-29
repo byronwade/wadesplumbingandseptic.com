@@ -1,5 +1,4 @@
 import type { Route } from "next"
-import Image from "next/image"
 import Link from "next/link"
 import ReactMarkdown, {
 	defaultUrlTransform,
@@ -7,6 +6,7 @@ import ReactMarkdown, {
 } from "react-markdown"
 import remarkGfm from "remark-gfm"
 
+import { LocalImage } from "@/components/local-image"
 import {
 	EmailAddress,
 	ProtectedContactLink,
@@ -38,11 +38,11 @@ function MarkdownImage({ src, alt }: { src?: string; alt?: string }) {
 		// Markdown images can occur inside paragraphs, links, and emphasis.
 		// Keep the wrapper phrasing content so HTML parsing preserves the tree.
 		<span className="bg-muted my-8 block overflow-hidden rounded-lg">
-			<Image
+			<LocalImage
 				alt={alt?.trim() || "Wade's Plumbing & Septic project photo"}
 				className="h-auto w-full object-cover"
 				height={900}
-				sizes="(min-width: 1024px) 40rem, 100vw"
+				preferNarrow
 				src={src}
 				width={1600}
 			/>

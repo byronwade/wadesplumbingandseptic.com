@@ -5,7 +5,7 @@ import {
 	EmailAddress,
 	ProtectedContactLink,
 } from "@/components/protected-contact"
-import { buttonVariants } from "@/components/ui/button"
+import { buttonVariants } from "@/components/ui/button-variants"
 import { contactInfo } from "@/lib/contact"
 import { weekdayHoursPhrase } from "@/lib/public-facts"
 import { cn } from "@/lib/utils"

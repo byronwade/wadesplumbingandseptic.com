@@ -3,7 +3,7 @@
 import { CallLabel } from "@/components/call-label"
 import { Phone } from "@/components/icons"
 import { ProtectedContactLink } from "@/components/protected-contact"
-import { buttonVariants } from "@/components/ui/button"
+import { buttonVariants } from "@/components/ui/button-variants"
 import {
 	Sheet,
 	SheetContent,

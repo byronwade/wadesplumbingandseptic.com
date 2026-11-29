@@ -16,6 +16,7 @@ const root = resolve(__dirname, "../..")
 const entries = [
 	"app/layout.tsx",
 	"app/(home)/layout.tsx",
+	"app/(home)/page.tsx",
 	"app/(site)/layout.tsx",
 	"components/virtual-business-card.tsx",
 	"components/contact-lead.tsx",
@@ -25,11 +26,13 @@ const bannedPackages = [
 	"sonner",
 	"next-themes",
 	"@radix-ui/react-dialog",
+	"@radix-ui/react-slot",
 ]
 const bannedModules = [
 	"components/command-menu.tsx",
 	"components/ui/command.tsx",
 	"components/ui/sheet.tsx",
+	"components/ui/button.tsx",
 	"components/save-contact-prompt.tsx",
 	"components/site-header-nav.tsx",
 	"components/site-header-mobile-menu.tsx",
@@ -136,6 +139,15 @@ assert.match(
 assert.ok(
 	existsSync(join(root, "public/fonts/inter-latin.woff2")),
 	"public/fonts/inter-latin.woff2 is the preloaded face. Do not point the preload at a hashed /_next/static/media URL.",
+)
+
+const nextImageImporters = [...seen].filter((file) =>
+	readFileSync(file, "utf8").includes('from "next/image"'),
+)
+assert.deepEqual(
+	nextImageImporters.map((file) => relative(root, file).replaceAll("\\", "/")),
+	[],
+	"First-load modules must not import next/image. Local files skip /_next/image, and the next/image runtime still ships as client JS.",
 )
 
 console.log(

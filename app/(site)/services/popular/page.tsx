@@ -5,7 +5,7 @@ import Link from "next/link"
 import { ContactCta } from "@/components/contact-cta"
 import { ContentHero } from "@/components/content-hero"
 import { RankedContentArchive } from "@/components/ranked-content-archive"
-import { buttonVariants } from "@/components/ui/button"
+import { buttonVariants } from "@/components/ui/button-variants"
 import { buildPageMetadata } from "@/lib/seo"
 import { cn } from "@/lib/utils"
 

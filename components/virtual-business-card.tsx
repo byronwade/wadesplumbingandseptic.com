@@ -1,14 +1,13 @@
-import Image from "next/image"
-import { Mail } from "@/components/icons"
-
+import { BrandMark } from "@/components/brand-mark"
 import { CallButton } from "@/components/call-button"
+import { Mail } from "@/components/icons"
 import {
 	ProtectedContactLink,
 	ProtectedEmailText,
 	ProtectedPhoneText,
 } from "@/components/protected-contact"
 import { SaveContactButton } from "@/components/save-contact-button"
-import { buttonVariants } from "@/components/ui/button"
+import { buttonVariants } from "@/components/ui/button-variants"
 import { contactInfo } from "@/lib/contact"
 import { cn } from "@/lib/utils"
 
@@ -42,12 +41,9 @@ export function VirtualBusinessCard({
 			<div className="flex flex-col sm:flex-row sm:flex-wrap sm:items-stretch">
 				<div className="flex min-w-0 flex-1 flex-col gap-5 p-5 px-[min(1.25rem,20px,max(12px,100vw_-_18rem))] sm:basis-64 sm:gap-6 sm:p-7 sm:px-[min(1.75rem,32px)]">
 					<div className="flex flex-wrap items-center gap-3.5">
-						<Image
-							alt="Wade's Plumbing & Septic logo"
+						<BrandMark
 							className="size-12 shrink-0 rounded-md sm:size-14"
-							height={56}
-							src="/images/brand/wades-mark-sm.webp"
-							width={56}
+							size={56}
 						/>
 						<div className="min-w-0 flex-1 basis-32">
 							<p

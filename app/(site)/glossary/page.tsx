@@ -1,6 +1,5 @@
 import type { Metadata } from "next"
 import type { Route } from "next"
-import Image from "next/image"
 import Link from "next/link"
 import { cacheLife, cacheTag } from "next/cache"
 
@@ -9,7 +8,8 @@ import { ArrowRight } from "@/components/icons"
 import { ContactCta } from "@/components/contact-cta"
 import { ContentHero } from "@/components/content-hero"
 import { JsonLd } from "@/components/json-ld"
-import { buttonVariants } from "@/components/ui/button"
+import { LocalImage } from "@/components/local-image"
+import { buttonVariants } from "@/components/ui/button-variants"
 import {
 	getGlossaryTerms,
 	glossaryHubPath,
@@ -81,11 +81,11 @@ async function GlossaryIndexBody() {
 							key={hub.topic}
 						>
 							<div className="bg-muted relative aspect-[16/7]">
-								<Image
+								<LocalImage
 									alt={hub.imageAlt}
 									className="object-cover"
 									fill
-									sizes="(min-width: 768px) 36rem, 100vw"
+									preferNarrow
 									src={hub.image}
 								/>
 							</div>

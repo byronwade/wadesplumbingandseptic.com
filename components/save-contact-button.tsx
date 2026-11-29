@@ -12,7 +12,7 @@ import { IdentificationCard } from "@/components/icons"
 
 import { ProtectedContactLink } from "@/components/protected-contact"
 import type { SaveContactPrompt } from "@/components/save-contact-prompt"
-import { buttonVariants } from "@/components/ui/button"
+import { buttonVariants } from "@/components/ui/button-variants"
 import { cn } from "@/lib/utils"
 
 /**

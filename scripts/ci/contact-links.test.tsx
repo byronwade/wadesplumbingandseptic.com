@@ -7,7 +7,7 @@ import { renderToStaticMarkup } from "react-dom/server"
 
 import { CallButton } from "../../components/call-button"
 import { CallLabel } from "../../components/call-label"
-import { buttonVariants } from "../../components/ui/button"
+import { buttonVariants } from "../../components/ui/button-variants"
 import { MobileCallBar } from "../../components/mobile-call-bar"
 import {
 	EmailAddress,

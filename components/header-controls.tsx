@@ -4,7 +4,7 @@ import dynamic from "next/dynamic"
 import { useRef, useState } from "react"
 import { Menu, Search } from "@/components/icons"
 
-import { Button } from "@/components/ui/button"
+import { buttonVariants } from "@/components/ui/button-variants"
 import { prefetchSearchIndex } from "@/lib/search-client"
 import { openGlobalSearch } from "@/lib/search-events"
 import { cn } from "@/lib/utils"
@@ -22,18 +22,20 @@ const searchButtonClass =
 
 export function HeaderSearchButton({ className }: { className?: string }) {
 	return (
-		<Button
+		<button
 			type="button"
-			variant="ghost"
-			size="icon"
-			className={cn(searchButtonClass, className)}
+			className={cn(
+				buttonVariants({ variant: "ghost", size: "icon" }),
+				searchButtonClass,
+				className,
+			)}
 			aria-label="Search services, tips, and pages"
 			onMouseEnter={() => void prefetchSearchIndex()}
 			onFocus={() => void prefetchSearchIndex()}
 			onClick={openGlobalSearch}
 		>
 			<Search aria-hidden="true" className="size-5" />
-		</Button>
+		</button>
 	)
 }
 
@@ -53,12 +55,14 @@ export function HeaderMobileMenuButton({
 
 	return (
 		<>
-			<Button
+			<button
 				ref={triggerRef}
 				type="button"
-				variant="ghost"
-				size="icon"
-				className={cn(searchButtonClass, "size-[44px] [&_svg]:size-[16px]")}
+				className={cn(
+					buttonVariants({ variant: "ghost", size: "icon" }),
+					searchButtonClass,
+					"size-[44px] [&_svg]:size-[16px]",
+				)}
 				aria-label="Open main menu"
 				aria-expanded={open}
 				aria-haspopup="dialog"
@@ -68,7 +72,7 @@ export function HeaderMobileMenuButton({
 				}}
 			>
 				<Menu aria-hidden="true" className="size-5" />
-			</Button>
+			</button>
 			{ready ? (
 				<SiteHeaderMobileMenu
 					open={open}
