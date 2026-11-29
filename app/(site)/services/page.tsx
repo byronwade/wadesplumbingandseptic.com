@@ -2,6 +2,7 @@ import type { Metadata, Route } from "next"
 import Link from "next/link"
 import { ArrowRight } from "@/components/icons"
 
+import { AnswerFirst } from "@/components/answer-first"
 import { ContactCta } from "@/components/contact-cta"
 import { ContentHero } from "@/components/content-hero"
 import { JsonLd } from "@/components/json-ld"
@@ -17,6 +18,7 @@ import {
 	serviceCategories,
 	serviceCategorySlugs,
 } from "@/lib/service-categories"
+import { siteConfig } from "@/lib/site"
 
 const description =
 	"Residential plumbing, commercial plumbing, and septic installation across Santa Cruz County and selected Santa Clara County communities. Quotes are free."
@@ -42,6 +44,12 @@ export default async function ServicesPage() {
 				indexKind="service"
 				title="Plumbing & Septic Services"
 				variant="index"
+			/>
+
+			<AnswerFirst
+				includeSepticNote
+				place={siteConfig.serviceArea}
+				work="plumbing and septic service"
 			/>
 
 			<nav

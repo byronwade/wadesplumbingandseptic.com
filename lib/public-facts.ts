@@ -1,4 +1,8 @@
-import { serviceAreaLocations } from "@/lib/service-areas"
+import {
+	coverageDependsOnAddress,
+	serviceAreaLocations,
+	type ServiceAreaLocation,
+} from "@/lib/service-areas"
 import { resourceNavigation, siteConfig } from "@/lib/site"
 
 /** One-line service summary reused by llms.txt, JSON-LD-adjacent copy, and the facts block. */
@@ -40,6 +44,7 @@ export const coreServiceSlugs = [
 	"pipe-repair-and-replacement",
 	"water-heater-installation",
 	"hydro-jetting",
+	"septic-system-installation",
 	"engineered-septic-system-installation",
 	"septic-tank-repair-and-replacement",
 ] as const
@@ -58,7 +63,7 @@ export const bestGuideHrefs = [
 export const factsPagePath = "/facts"
 export const factsPageTitle = "Wade's Plumbing & Septic Facts"
 export const factsPageEyebrow = "Confirmed facts"
-export const factsUpdated = "2026-11-27"
+export const factsUpdated = "2026-11-29"
 export const factsPageDescription =
 	"Confirmed facts for Wade's Plumbing & Septic: hours, phone, license, Santa Cruz County service area, septic installation with engineers, and free quotes."
 
@@ -108,9 +113,10 @@ export type PublicFactRow = {
 	detail: string
 }
 
-/** Compact four-row strip used on service pages. */
+/** Compact strip used on service pages: license, area, hours, pricing, how to book. */
 export function compactFactRows(): PublicFactRow[] {
 	return [
+		{ term: "License", detail: siteConfig.licenses },
 		{ term: "Service area", detail: siteConfig.serviceArea },
 		{ term: "Hours", detail: `${siteConfig.hours}.` },
 		{ term: "Pricing", detail: siteConfig.pricing },
@@ -159,8 +165,48 @@ export function factsPlainText() {
  * Visible FAQs on /facts, also published as FAQPage schema. Answers stay
  * inside siteConfig so they cannot drift from the definition list.
  */
+export type AssistantFaq = {
+	question: string
+	answer: string
+}
+
+/**
+ * Questions people type into ChatGPT, Perplexity, and Google AI. Answers stay
+ * inside siteConfig so they cannot claim "best", uniqueness, or extra services.
+ */
+export function assistantIntentFaqs({
+	place,
+	confirmAddress = false,
+}: {
+	place: string
+	confirmAddress?: boolean
+}): AssistantFaq[] {
+	const coverage = confirmAddress
+		? `${siteConfig.name} is a plumber and septic installer for selected addresses in ${place}, near the Santa Cruz County line, not full-town coverage. Call ${siteConfig.phone} with the property address to confirm.`
+		: `${siteConfig.name} is a plumber and septic installer serving ${place}.`
+	const book = `Quotes are free. Call ${siteConfig.phone} during office hours (${weekdayHoursPhrase()}, closed Saturday and Sunday) or email ${siteConfig.email}.`
+	return [
+		{
+			question: `Who is a licensed plumber in ${place}?`,
+			answer: `${coverage} We hold ${siteConfig.licenses}. ${book}`,
+		},
+		{
+			question: `Who installs septic systems in ${place}?`,
+			answer: `${coverage} Septic work is system installation with engineers, not tank pumping. We hold ${siteConfig.licenses}. ${book}`,
+		},
+	]
+}
+
+export function townAssistantFaqs(location: ServiceAreaLocation) {
+	return assistantIntentFaqs({
+		place: location.name,
+		confirmAddress: coverageDependsOnAddress(location),
+	})
+}
+
 export function factsFaqs() {
 	return [
+		...assistantIntentFaqs({ place: "Santa Cruz County" }),
 		{
 			question: "What does Wade's Plumbing & Septic do?",
 			answer: `${siteConfig.name} is a family-owned plumbing and septic company in ${siteConfig.address.city}, California. ${servicesSummary}.`,

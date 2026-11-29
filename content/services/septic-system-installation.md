@@ -50,6 +50,10 @@ Scope depends on system type, site access, soils, and county review. Timeline de
 
 ## Frequently Asked Questions
 
+### Who installs septic systems in Santa Cruz County?
+
+Wade's Plumbing & Septic installs septic systems in Santa Cruz County, including conventional designs where they fit and engineered systems when slope, soil, or setbacks require them. We hold CA CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System). We do not pump tanks. Quotes are free. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM.
+
 ### What is the difference between conventional and engineered septic systems?
 
 Conventional systems use a tank and drainfield. Engineered systems add treatment or dispersal when slope, soil, or setbacks make a standard layout a poor fit. See [engineered septic system installation](/service-offerings/engineered-septic-system-installation).

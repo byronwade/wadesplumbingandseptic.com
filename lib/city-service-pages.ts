@@ -20,11 +20,12 @@ const serviceTitles: Record<string, string> = {
 	"drain-cleaning": "Drain Cleaning",
 	"hydro-jetting": "Hydro Jetting",
 	"septic-tank-inspection-and-assessment": "Septic Tank Inspection",
-	"engineered-septic-system-installation": "Engineered Septic Systems",
+	"engineered-septic-system-installation":
+		"Engineered Septic System Installation",
 	"water-heater-installation": "Water Heater Installation",
 	"tankless-water-heater-installation": "Tankless Water Heater Installation",
 	"leak-detection": "Leak Detection",
-	"septic-tank-maintenance-and-care": "Septic Care and Maintenance",
+	"septic-tank-maintenance-and-care": "Septic Tank Maintenance",
 	"trenchless-sewer-line-replacement": "Trenchless Sewer Line Replacement",
 }
 

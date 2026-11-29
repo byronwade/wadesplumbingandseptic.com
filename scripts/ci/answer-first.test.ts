@@ -37,6 +37,8 @@ test("answer-first copy names the business, area, free quote and hours", () => {
 	assert.ok(text.includes(siteConfig.serviceArea), text)
 	assert.ok(text.includes("Quotes are free"), text)
 	assert.ok(text.includes(siteConfig.phone), text)
+	assert.ok(text.includes(siteConfig.licenses), text)
+	assert.ok(text.includes("1087260"), text)
 	assert.ok(text.includes(weekdayHoursPhrase()), text)
 	assert.ok(text.includes("closed Saturday and Sunday"), text)
 	assert.doesNotMatch(text, /Satisfaction guaranteed|Since 2005|Fast response/)
@@ -104,6 +106,8 @@ test("the visible answer-first block matches the plain sentence", () => {
 	assert.ok(html.includes("Septic"), html)
 	assert.ok(html.includes(siteConfig.phone), html)
 	assert.ok(html.includes(siteConfig.phoneHref), html)
+	assert.ok(html.includes(siteConfig.licenses), html)
+	assert.ok(html.includes("1087260"), html)
 	assert.ok(
 		html.includes(`href="${siteConfig.phoneHref}"`) &&
 			html.includes("min-h-11"),
@@ -125,6 +129,9 @@ test("answer-first omits the quote form link when email cannot send", () => {
 	assert.equal(html.includes("request a free quote"), false, html)
 	assert.ok(html.includes("Quotes are free"), html)
 	assert.ok(html.includes(siteConfig.phoneHref), html)
+	assert.ok(html.includes(siteConfig.email), html)
+	assert.ok(html.includes(`mailto:${siteConfig.email}`), html)
+	assert.ok(html.includes(siteConfig.licenses), html)
 	assert.ok(html.includes(weekdayHoursPhrase()), html)
 })
 

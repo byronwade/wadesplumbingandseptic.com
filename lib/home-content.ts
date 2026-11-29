@@ -1,3 +1,4 @@
+import { assistantIntentFaqs } from "@/lib/public-facts"
 import { siteConfig } from "@/lib/site"
 
 export const serviceGroups = [
@@ -169,6 +170,7 @@ export const processSteps = [
  * from siteConfig so they cannot drift from the rest of the site.
  */
 export const faqs = [
+	...assistantIntentFaqs({ place: "Santa Cruz County" }),
 	{
 		question: "What does Wade's Plumbing & Septic do?",
 		answer: `Wade's Plumbing & Septic is a family-owned plumbing and septic company in ${siteConfig.address.city}, California. We serve Santa Cruz County and selected Santa Clara County communities, licensed under ${siteConfig.licenses}. Work includes residential and commercial plumbing, drains, sewer and water heaters, plus new and engineered septic installation alongside engineers.`,

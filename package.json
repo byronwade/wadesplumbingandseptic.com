@@ -28,7 +28,7 @@
 		"ci:service-area-schema": "tsx --test scripts/ci/service-area-schema.test.ts",
 		"ci:city-faq": "tsx --test scripts/ci/city-faq.test.ts scripts/ci/blog-faq.test.ts",
 		"ci:town-pages": "tsx --test scripts/ci/town-page-links.test.ts",
-		"ci:answer-first": "tsx --test scripts/ci/answer-first.test.ts",
+		"ci:answer-first": "tsx --test scripts/ci/answer-first.test.ts scripts/ci/ai-answer-readiness.test.ts",
 		"ci:internal-links": "tsx --test scripts/ci/internal-links.test.ts",
 		"ci:service-schema": "tsx --test scripts/ci/service-schema.test.ts",
 		"ci:glossary": "node scripts/ci/validate-glossary.mjs",

@@ -5,7 +5,7 @@ eyebrow: Freedom, CA
 order: 50
 image: /images/locations/river-and-redwoods.webp
 imageAlt: Rural south Santa Cruz County landscape near Freedom, California
-updated: "2026-11-28"
+updated: "2026-11-29"
 ---
 
 Freedom sits in the heart of south Santa Cruz County farm country, flat Pajaro Valley bottomlands mixed with older residential pockets along Freedom Boulevard and scattered rural parcels west toward the foothills. Most properties here are not on municipal sewer. Wells, septic systems, and agricultural water lines are everyday infrastructure, and when something fails, you need a crew that understands how this corridor actually works.
@@ -50,7 +50,7 @@ We factor these conditions into every Freedom service call, not generic advice, 
 
 Wade's septic work in Freedom is system installation, including engineered systems done alongside your engineer. We do not pump tanks.
 
-Freedom homes on well water often need [water heater installation](/service-offerings/water-heater-installation) for scale-related failures, [septic tank inspection](/service-offerings/septic-tank-inspection-and-assessment) before a sale, and [drain cleaning](/service-offerings/drain-cleaning) when kitchen lines load up during harvest season.
+Freedom homes on well water often need [water heater installation](/service-offerings/water-heater-installation) for scale-related failures, [septic tank inspection](/service-offerings/septic-tank-inspection-and-assessment) before a sale, and [drain cleaning](/service-offerings/drain-cleaning) when kitchen lines load up during harvest season. If a field has to be replaced, see [septic system installation](/service-offerings/septic-system-installation).
 
 ## Frequently Asked Questions
 
