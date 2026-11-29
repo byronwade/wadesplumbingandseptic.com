@@ -8,7 +8,7 @@
 	"classification": "LIVE_VERIFIED",
 	"redaction": "NO_SECRETS_OR_PERSONAL_DATA",
 	"retention_class": "VERSIONED_MINIMAL_PUBLIC_SUMMARY",
-	"sha256": "df94fb409497812d20e96c4f91d04da59689ec025493a37a2888f4f535c0f0a7",
+	"sha256": "3bb4f06aae7a8803b756981d58ce17a09703b2a0195aa3b555a84d7036f830d7",
 	"payload": {
 		"posts": [
 			"content/posts/saturated-drainfield-rainy-season-santa-cruz.md",
@@ -92,7 +92,7 @@
 				"source_tier": "GOVERNMENT_OR_STANDARD",
 				"classification": "LIVE_VERIFIED",
 				"summary": "NOAA 1991 to 2020 monthly normals for Santa Cruz, CA US (USC00047916): January average low 41.4 F, December 40.9 F, January precipitation 6.42 inches, December 6.01 inches. Values confirmed from the NCEI normals API for the same station.",
-				"inference_limit": "Coastal cooperative station only. Mountain freeze counts were not cited because a matching NOAA mountain-station freeze series was not verified in this run.",
+				"inference_limit": "Coastal cooperative station only. Cite those monthly values as station records. Do not claim December and January are most of the annual rain. Mountain freeze counts were not cited because a matching NOAA mountain-station freeze series was not verified in this run.",
 				"collected_at": "2026-11-29T00:53:00+00:00"
 			},
 			{
@@ -101,8 +101,8 @@
 				"http_status": 200,
 				"source_tier": "GOVERNMENT_OR_STANDARD",
 				"classification": "LIVE_VERIFIED",
-				"summary": "Main shutoff is often outside or just inside the property in line with the water meter, or on a tank in a garage, basement, or closet. Gate valves close clockwise until they stop. Ball valves are off at a right angle to the pipe.",
-				"inference_limit": "San Francisco utility guidance used as general homeowner guidance, not a Santa Cruz County rule.",
+				"summary": "SFPUC describes two common valve types: a round-handle gate valve that closes clockwise until it stops, and a ball valve that is off at a right angle to the pipe. It also describes San Francisco layouts, including some homes with a tank in a garage, basement, or closet.",
+				"inference_limit": "San Francisco utility guidance used only for gate vs ball valve operation. Do not treat SFPUC tank or sidewalk-meter layouts as Santa Cruz County house facts.",
 				"collected_at": "2026-11-29T00:53:00+00:00"
 			},
 			{

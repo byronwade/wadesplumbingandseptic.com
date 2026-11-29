@@ -22,7 +22,7 @@ Wade's Plumbing & Septic serves Santa Cruz County and nearby Santa Clara County 
 
 ## Quick answer
 
-A Santa Cruz County winter plumbing checklist is a short list you can finish before the next storm or cold night. Find the main water shutoff. Protect exposed pipes and hose bibs where mountain nights can drop near freezing. Look over the water heater. Point roof, yard, and sump water away from the foundation and any septic drainfield. NOAA's 1991 to 2020 monthly normals for the Santa Cruz cooperative station (USC00047916) show a mild coast: January's average low is 41.4°F and December's is 40.9°F, with most of the year's rain in those months. Higher elevations in the San Lorenzo Valley and Santa Cruz Mountains are typically colder than that coastal station, so exposed pipes need more attention there.
+A Santa Cruz County winter plumbing checklist is a short list you can finish before the next storm or cold night. Find the main water shutoff. Protect exposed pipes and hose bibs where mountain nights can drop near freezing. Look over the water heater. Point roof, yard, and sump water away from the foundation and any septic drainfield. NOAA's 1991 to 2020 monthly normals for the Santa Cruz cooperative station (USC00047916) show a mild coast: January's average low is 41.4°F and December's is 40.9°F. That same station records 6.42 inches of precipitation in January and 6.01 inches in December. Higher elevations in the San Lorenzo Valley and Santa Cruz Mountains are typically colder than that coastal station, so exposed pipes need more attention there.
 
 - Find the main shutoff and make sure you can reach it and turn it.
 - Disconnect garden hoses. Close indoor valves that supply outdoor faucets, then open the outdoor faucet so the line can drain.
@@ -44,15 +44,14 @@ Use the coastal half of this list everywhere. Add the freeze steps if your house
 
 When a pipe splits or a supply line bursts, the main shutoff is what stops the water. Everyone in the house should know where it is before a storm week.
 
-The San Francisco Public Utilities Commission's homeowner guidance describes where to look, and the same layout shows up on Santa Cruz County houses:
+Look near the water meter, where the supply line enters the house, or in a garage or crawl space. On a private well, also know how to shut down the pump and pressure tank. Layouts vary by house, so do not expect a fixture that is not there.
 
-- Most main shutoffs are on the exterior or just inside the property line, in line with the water meter.
-- Some homes have a tank in the garage, basement, or a closet. The shutoff is on that tank.
-- The valve is usually a round-handle gate valve, which closes by turning clockwise until it stops, or a ball valve with a lever that is off when it sits at a right angle to the pipe.
+The San Francisco Public Utilities Commission's homeowner page is a useful description of the two common valve types, not a map of Santa Cruz County houses:
+
+- A round-handle gate valve closes by turning clockwise until it stops.
+- A ball valve with a lever is off when the handle sits at a right angle to the pipe.
 
 Clear anything stored in front of it. Close it partway and open it again. If it is stuck or leaks at the stem, do not force it. A valve that breaks while you are testing it can leave you with no way to stop the water. Fixture shutoffs under sinks, behind toilets, and at the washing machine let you isolate one fixture without shutting off the house. Our [pipe repair and replacement](/service-offerings/pipe-repair-and-replacement) service covers valves that will not turn.
-
-On a private well, also know how to shut down the pump and pressure tank.
 
 ## 2. Hose bibs and exposed pipes
 
@@ -114,7 +113,7 @@ Checking the temperature setting, looking for water or rust around the base and 
 
 ### Where is the main water shutoff?
 
-Often outside, or just inside the property line in line with the water meter. In some homes it is on a tank in the garage, basement, or a closet. Look for a round-handle gate valve or a lever-handle ball valve.
+Often near the water meter, where the supply line enters the house, or in a garage or crawl space. On a well, look at the pump and pressure tank. Look for a round-handle gate valve or a lever-handle ball valve. Layouts vary, so do not expect a tank or valve that is not there.
 
 ### How is plumbing work priced?
 

@@ -49,7 +49,7 @@ A wet field is not automatically a failed field. Many systems slow during a long
 EPA's SepticSmart drainfield rules are the ones that matter in a Santa Cruz winter:
 
 - **Roof water.** Follow each downspout. If it empties toward the tank or drainfield, extend it or add a splash block so the water leaves that area. Gutters that overflow next to the field are the same problem.
-- **Sump and yard drains.** A groundwater [sump pump](/service-offerings/sump-pump-installation) is not a septic pump. Its discharge still has to leave the drainfield area. Point it downhill and away from the field, not into a swale that crosses the trenches. A blocked [storm drain](/service-offerings/storm-drain-cleaning) can pond water back toward the field until it is cleared.
+- **Sump and yard drains.** A groundwater sump pump is not a septic pump. Keep its discharge off the drainfield, as EPA's care page says to do for sump pumps and other rainwater drainage. Point it downhill and away from the field, not into a swale that crosses the trenches. A blocked [storm drain](/service-offerings/storm-drain-cleaning) can pond water back toward the field until it is cleared.
 - **Driveways and hillside runoff.** Look for a channel of water that crosses the drainfield after a storm. A small berm or swale that sends water around the area can help. On steep or unstable ground, get advice before regrading.
 - **Weight on wet soil.** EPA warns not to drive or operate equipment over a drainfield. Saturated soil compacts easily, which reduces the soil's ability to treat wastewater and can crush pipes.
 
