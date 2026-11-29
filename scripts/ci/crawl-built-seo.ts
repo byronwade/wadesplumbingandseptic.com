@@ -12,6 +12,7 @@ import {
 } from "../../lib/llms"
 import { weekdayHoursPhrase } from "../../lib/public-facts"
 import { quoteEmailConfigured } from "../../lib/quote-request"
+import { META_DESCRIPTION_MAX, TITLE_MAX } from "../../lib/seo"
 import { serviceAreaLocations } from "../../lib/service-areas"
 import { jsonLdBusinessFactIssues } from "./business-facts"
 import {
@@ -657,7 +658,11 @@ async function main() {
 		if (!description) issues.push(`${pathname}: missing meta description`)
 		const decodedTitle = decodeHtmlText(title)
 		const decodedDescription = decodeHtmlText(description)
-		if (decodedDescription && decodedDescription.length > 160)
+		if (decodedTitle.length > TITLE_MAX)
+			issues.push(
+				`${pathname}: title is ${decodedTitle.length} characters (max ${TITLE_MAX})`,
+			)
+		if (decodedDescription && decodedDescription.length > META_DESCRIPTION_MAX)
 			issues.push(
 				`${pathname}: meta description is ${decodedDescription.length} characters`,
 			)
@@ -733,6 +738,8 @@ async function main() {
 				continue
 			}
 			if ("external" in resolved) continue
+			if ("apex" in resolved && resolved.apex)
+				issues.push(`${pathname}: internal link uses apex host ${link.href}`)
 			addHop(pathname, resolved.pathname)
 			noteTarget(resolved.pathname, pathname, resolved.hash)
 		}
@@ -777,6 +784,19 @@ async function main() {
 			issues.push(
 				`${pathname}: redirected to ${location}${fromSitemap ? " (sitemap)" : ""}`,
 			)
+			if (location) {
+				const nextUrl = new URL(location, fetched.url).href
+				try {
+					const second = await fetchOnce(nextUrl, "manual")
+					if (second.response.status >= 300 && second.response.status < 400) {
+						issues.push(
+							`${pathname}: redirect chain ${location} -> ${second.location}`,
+						)
+					}
+				} catch {
+					// The first hop is already recorded; a failed follow-up is not a chain.
+				}
+			}
 			pages.set(pathname, record)
 			return
 		}

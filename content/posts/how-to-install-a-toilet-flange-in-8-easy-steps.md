@@ -77,7 +77,7 @@ Often, yes. A repair ring or extension kit can fix a cracked or low flange witho
 
 ## Sources
 
-- Oatey (manufacturer), [How to Install a Toilet Flange](https://oatey.com/resources/project-guides/install-toilet-flange)
+- Oatey (manufacturer), [How to Install a Toilet Flange](https://www.oatey.com/resources/project-guides/install-toilet-flange)
 
 ## Request a free quote
 

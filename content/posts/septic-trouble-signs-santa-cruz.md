@@ -79,7 +79,7 @@ Flat rate pricing, quoted on site before work begins.
 
 ## Sources
 
-- U.S. EPA, [How Your Septic System Works](https://www.epa.gov/septic/how-your-septic-system-works)
+- U.S. EPA, [How Your Septic System Works](https://www.epa.gov/septic/how-septic-systems-work)
 - U.S. EPA, [How to Care for Your Septic System](https://www.epa.gov/septic/how-care-your-septic-system)
 - U.S. EPA, [Why Maintain Your Septic System](https://www.epa.gov/septic/why-maintain-your-septic-system)
 - U.S. EPA, [Septic Systems: What to Do after the Flood](https://www.epa.gov/ground-water-and-drinking-water/septic-systems-what-do-after-flood)

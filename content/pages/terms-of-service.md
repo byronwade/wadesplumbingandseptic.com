@@ -12,7 +12,7 @@ updated: "2026-07-30"
 Last updated: July 30, 2026
 
 These Terms of Service ("Terms") govern your use of
-[wadesplumbingandseptic.com](https://wadesplumbingandseptic.com) (the "Site"),
+[wadesplumbingandseptic.com](https://www.wadesplumbingandseptic.com) (the "Site"),
 operated by Wade's Plumbing & Septic ("Wade's," "we," "us," or "our"). By using
 the Site, you agree to these Terms. If you do not agree, do not use the Site.
 

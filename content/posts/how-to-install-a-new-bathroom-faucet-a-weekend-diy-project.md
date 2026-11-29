@@ -5,7 +5,7 @@ description: >-
   check flow rate and lead free labels, fix common leaks, and know when to call.
 category: DIY Projects
 date: "2025-05-11"
-updated: "2026-10-26"
+updated: "2026-11-29"
 tags:
   - Santa Cruz County plumbing
   - bathroom faucet installation
@@ -103,7 +103,7 @@ Flat rate pricing, quoted on site before work begins.
 
 - California Energy Commission, [California Code of Regulations, Title 20, Appliance Efficiency Regulations, section 1605.3(h)(2)](https://www.energy.ca.gov/sites/default/files/2021-07/Title%2020%20Updated%20July%2023,%202021.pdf)
 - U.S. EPA WaterSense, [Bathroom Sink Faucets technical sheet](https://www.epa.gov/system/files/documents/2023-08/ws-homes-TRM-3-BathroomSinkFaucetsTechSheet.pdf)
-- U.S. EPA, [How does the Safe Drinking Water Act limit lead in pipes, plumbing fittings, fixtures, faucets, solder and flux?](https://www.epa.gov/lead/how-does-safe-drinking-water-act-limit-lead-pipes-plumbing-fittings-fixtures-faucets-solder)
+- U.S. EPA, [Basic Information about Lead in Drinking Water](https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water)
 
 ## Request a free quote
 

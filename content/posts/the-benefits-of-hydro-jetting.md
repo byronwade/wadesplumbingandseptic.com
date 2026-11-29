@@ -6,7 +6,7 @@ description: >-
   coming back in Santa Cruz County homes.
 category: Plumbing Tips
 date: "2025-05-11"
-updated: "2026-11-24"
+updated: "2026-11-29"
 tags:
   - santa cruz county
   - plumbing services
@@ -60,9 +60,9 @@ When the camera finds damage, the fix is [pipe repair and replacement](/service-
 
 ## Grease: the clog that keeps coming back
 
-Clemson University's Home and Garden Information Center notes that fats, oils and grease can solidify and build up inside underground sewer pipes, and it cites EPA in reporting that grease from restaurants, homes and industry is the most common cause of reported sewer blockages, at 47 percent. It also warns that hot water and soap do not get rid of grease, because it reforms and hardens farther down the pipe.
+Fats, oils and grease cool and stick to pipe walls, then collect more solids. Hot water and soap do not get rid of grease; it hardens again farther down the line.
 
-Locally, the Santa Cruz County Sanitation District asks residents to never pour fats, oil or grease down sink drains or toilets, because sewer spills pollute Monterey Bay and harm marine life. Its advice for the kitchen:
+The Santa Cruz County Sanitation District asks residents to never pour fats, oil or grease down sink drains or toilets, because sewer spills pollute Monterey Bay and harm marine life. Its advice for the kitchen:
 
 - Let grease cool, pour it into a covered disposable container, and put it in the garbage.
 - Wipe or scrape pans and plates into the trash before washing.
@@ -99,7 +99,7 @@ No. Jetting can cut and flush root hair, but roots got in through a crack or joi
 
 ### Does hot water and dish soap keep grease from clogging pipes?
 
-Not reliably. Clemson's Home and Garden Information Center notes that grease reforms and hardens farther down the pipe. The trash is the right place for it.
+Not reliably. Grease cools and sticks farther down the pipe. The trash is the right place for it.
 
 ### How is pricing quoted for hydro jetting?
 
@@ -107,7 +107,6 @@ Flat rate, quoted on site before work begins.
 
 ## Sources
 
-- Clemson Cooperative Extension, Home and Garden Information Center, [F.O.G.: Fats, Oils and Grease Pollution](https://hgic.clemson.edu/factsheet/f-o-g-fats-oils-and-grease-pollution/)
 - Santa Cruz County Sanitation District, [Fats, Oil and Grease](https://cdi.santacruzcountyca.gov/Portals/19/pdfs/Env-FOG-Fats-Oil-Grease.pdf)
 - U.S. EPA, [How to Care for Your Septic System](https://www.epa.gov/septic/how-care-your-septic-system)
 

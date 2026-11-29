@@ -139,7 +139,7 @@ Flat rate pricing, quoted on site before work begins.
 - U.S. Geological Survey, [Hardness of Water](https://www.usgs.gov/water-science-school/science/hardness-water)
 - U.S. EPA WaterSense, [Residential Toilets](https://www.epa.gov/watersense/residential-toilets)
 - IAPMO, [Notice on the California Energy Commission toilet and faucet regulation](https://iapmo.org/newsroom/press-releases/important-notification-re-governor-brown-s-executive-order-cec-new-regulation)
-- U.S. EPA, [How Septic Systems Work](https://www.epa.gov/septic/how-your-septic-system-works)
+- U.S. EPA, [How Septic Systems Work](https://www.epa.gov/septic/how-septic-systems-work)
 - California Plumbing Code Chapter 15 excerpt, [Graywater](https://www.ebmud.com/application/files/3217/6721/2033/California_Plumbing_Code_-_Graywater.pdf), published by EBMUD
 - Santa Cruz County Public Works, [Preventing Sewer Overflows](https://cdi.santacruzcountyca.gov/Portals/19/pdfs/PreventingOverflow.pdf)
 

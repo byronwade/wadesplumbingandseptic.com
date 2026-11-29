@@ -40,7 +40,7 @@ Step by step fixture clogs: [how to clear a clogged drain](/how-to-properly-clea
 
 ## Water heaters: repair, replace, strap, permit
 
-Repair makes sense when the tank is sound and a part failed. Replacement makes sense when the tank is leaking, rusty inside, or failing often. California Health and Safety Code section 19211 requires residential water heaters to be braced, anchored or strapped against earthquakes. In unincorporated Santa Cruz County, replacing a water heater requires a plumbing permit.
+Repair makes sense when the tank is sound and a part failed. Replacement makes sense when the tank is leaking, rusty inside, or failing often. A replacement install should include seismic strapping so the tank cannot fall. In unincorporated Santa Cruz County, replacing a water heater requires a plumbing permit.
 
 Full decision guide: [repair or replace a water heater](/should-you-repair-or-replace-your-water-heater). Service: [water heater installation](/service-offerings/water-heater-installation).
 
@@ -87,7 +87,7 @@ No. Wade's installs septic systems alongside engineers and inspects or repairs t
 
 - U.S. EPA WaterSense, [Fix a Leak Week](https://www.epa.gov/watersense/fix-leak-week)
 - U.S. EPA, [How to Care for Your Septic System](https://www.epa.gov/septic/how-care-your-septic-system)
-- ENERGY STAR, [Plumbing products](https://www.energystar.gov/products/plumbing_products)
+- ENERGY STAR, [Find ENERGY STAR products](https://www.energystar.gov/products/products-list)
 - Santa Cruz County Building Permits, [When is a Plumbing Permit Required?](https://cdi.santacruzcountyca.gov/UPC/BuildingPermitsSafety/BuildingPermitsIndex/FrequentlyAskedQuestionsAboutBuildingPermits/WhenisaPlumbingPermitRequired.aspx)
 
 ## Request a free quote

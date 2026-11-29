@@ -85,7 +85,7 @@ It depends on what an inspection finds. Wade's pricing is flat rate, quoted on s
 
 ## Sources
 
-- U.S. EPA, [How Your Septic System Works](https://www.epa.gov/septic/how-your-septic-system-works)
+- U.S. EPA, [How Your Septic System Works](https://www.epa.gov/septic/how-septic-systems-work)
 - U.S. EPA, [How to Care for Your Septic System](https://www.epa.gov/septic/how-care-your-septic-system)
 
 ## Request a free quote

@@ -6,7 +6,7 @@ description: >-
   before you call.
 category: Plumbing Tips
 date: "2025-05-11"
-updated: "2026-11-24"
+updated: "2026-11-29"
 tags:
   - santa cruz county
   - plumbing issues
@@ -36,7 +36,7 @@ One slow drain is usually a local clog. When the tub, toilet and sinks are all s
 
 Rumbling or popping, rusty hot water, a leak at the base of the tank, or a temperature and pressure relief valve that keeps dripping are all reasons to call. A leaking tank rarely repairs itself, and the relief valve exists for safety, so do not plug or cap it.
 
-**Check first:** look at the age on the label and note whether the leak is from a fitting at the top or from the tank itself. If you smell gas, stop: this is not a plumbing appointment. Federal pipeline safety guidance and PG&E both say to leave on foot right away, stay upwind, avoid switches, phones or anything that could spark until you are away from the building, and call 911 from a safe distance, then PG&E. Our guide to [repairing or replacing a water heater](/should-you-repair-or-replace-your-water-heater) explains the decision.
+**Check first:** look at the age on the label and note whether the leak is from a fitting at the top or from the tank itself. If you smell gas, stop: this is not a plumbing appointment. PG&E says to leave on foot right away, stay upwind, avoid switches, phones or anything that could spark until you are away from the building, and call 911 from a safe distance, then PG&E. Our guide to [repairing or replacing a water heater](/should-you-repair-or-replace-your-water-heater) explains the decision.
 
 ## 4. Water stains, warped floors or a musty smell
 
@@ -76,7 +76,6 @@ Flat rate pricing, quoted on site before work begins.
 
 - U.S. EPA WaterSense, [Fix a Leak Week](https://www.epa.gov/watersense/fix-leak-week)
 - U.S. EPA, [A Brief Guide to Mold, Moisture and Your Home](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home)
-- U.S. Pipeline and Hazardous Materials Safety Administration, [Pipeline Leak Recognition and What to Do](https://www.phmsa.dot.gov/safety-awareness/pipeline/pipeline-leak-recognition-and-what-do)
 - PG&E, [Gas safety](https://www.pge.com/en/outages-and-safety/safety/gas-safety.html)
 - Santa Cruz County Public Works, [Preventing Sewer Overflows](https://cdi.santacruzcountyca.gov/Portals/19/pdfs/PreventingOverflow.pdf)
 

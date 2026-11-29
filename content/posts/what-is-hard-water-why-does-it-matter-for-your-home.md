@@ -85,7 +85,7 @@ Not always. It depends on how hard your water is, how much scale bothers you, an
 
 ## Sources
 
-- USGS, [Do you have information about water hardness in the United States?](https://www.usgs.gov/faqs/do-you-have-information-about-water-hardness-united-states)
+- U.S. Geological Survey, [Hardness of Water](https://www.usgs.gov/water-science-school/science/hardness-water)
 - Soquel Creek Water District, [Water Hardness](https://www.soquelcreekwater.org/238/Water-Hardness)
 - U.S. EPA, [Consumer Confidence Reports](https://www.epa.gov/ccr)
 - Santa Cruz County Environmental Health, [The Harmful Effects of Water Softener Discharge on Your Septic System](https://scceh.org/Portals/6/Env_Health/consumer_protection/Septic/Water%20Softener%20Effects%20on%20Septic%20System%20Handout.pdf)

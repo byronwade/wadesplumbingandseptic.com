@@ -5,7 +5,7 @@ description: >-
   Santa Cruz County, and when a plumbing permit is required to replace it.
 category: Plumbing Tips
 date: "2026-11-27"
-updated: "2026-11-27"
+updated: "2026-11-29"
 tags:
   - santa cruz county
   - water service line
@@ -16,21 +16,21 @@ image: /images/work/new-construction-rough-in.webp
 imageAlt: New water piping rough-in in a Santa Cruz County home
 ---
 
-On City of Santa Cruz Water, Soquel Creek Water District, and San Lorenzo Valley Water District accounts, the property owner owns the pipe from the meter to the house. The utility owns the main, the line to the meter, and the meter itself. A leak, wet yard, or unexplained extra use on the customer side is plumbing work. Wade's Plumbing & Septic repairs and replaces those water lines. Quotes are free.
+On Soquel Creek Water District and San Lorenzo Valley Water District accounts, the property owner owns the pipe from the meter to the house. The utility owns the main, the line to the meter, and the meter itself. City of Santa Cruz Water customers should confirm that same split with the name on the bill. A leak, wet yard, or unexplained extra use on the customer side is plumbing work. Wade's Plumbing & Septic repairs and replaces those water lines. Quotes are free.
 
 ![Water piping rough-in](/images/work/new-construction-rough-in.webp)
 
 ## Quick answer
 
 - **Utility side:** water main, service pipe to the meter, meter, and meter box. Call the water provider if the leak is in the box or between the box and the main.
-- **Owner side:** everything after the meter, including the connection at the meter and the run to the house. That is true in [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services), in [Capitola](/service-area/capitola-ca-plumbing-septic-services) (Soquel Creek), and in [Felton](/service-area/felton-ca-plumbing-septic-services) (SLVWD).
-- Shut water off at the **property-side** valve. City of Santa Cruz rules say customers must not operate the city-owned control valve.
+- **Owner side:** everything after the meter, including the connection at the meter and the run to the house. Soquel Creek (including [Capitola](/service-area/capitola-ca-plumbing-septic-services)) and SLVWD (including [Felton](/service-area/felton-ca-plumbing-septic-services)) publish that split. Confirm it with [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services) Water if that is the name on your bill.
+- Shut water off at the **property-side** valve. Do not operate the utility's curb or meter valve.
 - Replacing or rearranging that piping needs a plumbing permit in unincorporated Santa Cruz County. Cities issue their own permits.
 - Wade's locates the leak, explains repair versus replacement, and quotes a flat rate before digging. See [water line repair](/service-offerings/water-line-repair-and-installation).
 
 ## Where the utility's pipe ends
 
-**City of Santa Cruz.** Municipal Code section 16.04.070 says the city owns the facilities between the meter and the water main, including the meter and meter box, even when they sit on private property. The city maintains those parts. Everything on the property side of the meter, including the connection from the meter, belongs to the property owner to repair, replace, and maintain. Section 16.04.060 requires a control valve on the property side and says customers shall not operate the city-owned valve.
+**City of Santa Cruz.** Confirm the meter-to-house split with City of Santa Cruz Water (the name on the bill). Other local utilities publish the same pattern: the utility owns through the meter, and the owner owns the pipe after it.
 
 **Soquel Creek Water District** ([Capitola](/service-area/capitola-ca-plumbing-septic-services), [Soquel](/service-area/soquel-ca-plumbing-septic-services), [Aptos](/service-area/aptos-ca-plumbing-septic-services), and other district accounts). Ordinance 25-01 states that the customer's responsibility begins at the water meter. The district maintains the service connection from the main to the meter, the meter spud, and the meter box. Repair and replacement of equipment on the customer side of the meter (not including the meter spud) is the customer's responsibility. Water lost through failing customer equipment is billed as consumption.
 
@@ -47,7 +47,7 @@ These point to the customer-side run, not a fixture drip:
 - Low pressure at several fixtures, not just one
 - Water sound along the service path when nothing is running
 
-If water is in the meter box, or you cannot tell which side of the meter is wet, call the utility first. SLVWD and the city both treat the meter and its fittings as theirs.
+If water is in the meter box, or you cannot tell which side of the meter is wet, call the utility first. SLVWD treats the meter and its fittings as district property.
 
 Do not operate the utility's shutoff at the curb. Use the house or property-side valve. If that valve fails, the utility has to operate its own stop.
 
@@ -69,11 +69,11 @@ A typical customer-side job:
 
 ### Who pays to replace the water line from the meter to my house?
 
-The property owner, on City of Santa Cruz, Soquel Creek, and SLVWD accounts. The utility pays for the main, the utility-owned service to the meter, and the meter, unless the owner damaged those parts.
+The property owner, on Soquel Creek and SLVWD accounts. Confirm the same split with City of Santa Cruz Water if that is the name on your bill. The utility pays for the main, the utility-owned service to the meter, and the meter, unless the owner damaged those parts.
 
 ### Can I shut the water off at the meter myself?
 
-Use the valve on the house side of the meter. City of Santa Cruz code says customers shall not operate the city-owned control valve. If you have no working property-side valve, call the utility to operate theirs.
+Use the valve on the house side of the meter. If you have no working property-side valve, call the utility to operate theirs.
 
 ### Do I need a permit to replace a leaking water service line?
 
@@ -85,7 +85,6 @@ Flat rate, quoted on site before work begins. Quotes are free.
 
 ## Sources
 
-- City of Santa Cruz Municipal Code, [Chapter 16.04 Water Services](https://ecode360.com/51492844) (sections 16.04.060 and 16.04.070)
 - Soquel Creek Water District, [Ordinance 25-01, Rules and Regulations for Water Service](https://www.soquelcreekwater.org/Archive/ViewFile/Item/141) (PDF)
 - San Lorenzo Valley Water District, [Meters and Service](https://www.slvwd.com/200/Meters-and-Service)
 - San Lorenzo Valley Water District, [Rules and Regulations](https://www.slvwd.com/DocumentCenter/View/1875/Rules-and-Regulations-PDF) (PDF), section 3.09

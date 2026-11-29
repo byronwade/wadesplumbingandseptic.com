@@ -95,7 +95,7 @@ Flat rate, quoted on site before work begins. Quotes are free.
 
 - U.S. Department of Energy, Building America, [Measure Guideline: Transitioning to a Tankless Water Heater](https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/measure_guide_tanklesswh.pdf) (PDF)
 - ENERGY STAR, [Water Heater Key Product Criteria](https://www.energystar.gov/products/water_heaters/residential_water_heaters_key_product_criteria)
-- USGS, [Do you have information about water hardness in the United States?](https://www.usgs.gov/faqs/do-you-have-information-about-water-hardness-united-states)
+- U.S. Geological Survey, [Hardness of Water](https://www.usgs.gov/water-science-school/science/hardness-water)
 - Soquel Creek Water District, [Water Hardness](https://www.soquelcreekwater.org/238/Water-Hardness)
 - Santa Cruz County Building Permits, [When is a Plumbing Permit Required?](https://cdi.santacruzcountyca.gov/UPC/BuildingPermitsSafety/BuildingPermitsIndex/FrequentlyAskedQuestionsAboutBuildingPermits/WhenisaPlumbingPermitRequired.aspx)
 - Santa Cruz County Environmental Health, [The Harmful Effects of Water Softener Discharge on Your Septic System](https://scceh.org/Portals/6/Env_Health/consumer_protection/Septic/Water%20Softener%20Effects%20on%20Septic%20System%20Handout.pdf) (PDF)

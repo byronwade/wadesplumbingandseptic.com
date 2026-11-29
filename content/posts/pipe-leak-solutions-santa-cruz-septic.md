@@ -108,7 +108,7 @@ No. Many problems are found with a camera and fixed at one spot. When the line n
 
 ## Sources
 
-- U.S. EPA, [How Septic Systems Work](https://www.epa.gov/septic/how-your-septic-system-works)
+- U.S. EPA, [How Septic Systems Work](https://www.epa.gov/septic/how-septic-systems-work)
 - U.S. EPA, [How to Care for Your Septic System](https://www.epa.gov/septic/how-care-your-septic-system)
 - U.S. EPA WaterSense, [Fix a Leak Week: Checking for Leaks](https://www.epa.gov/watersense/fix-leak-week)
 
