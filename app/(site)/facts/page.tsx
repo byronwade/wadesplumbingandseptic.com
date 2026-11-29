@@ -1,5 +1,6 @@
 import type { Metadata, Route } from "next"
 
+import { AnswerFirst } from "@/components/answer-first"
 import { CompanyFacts } from "@/components/business-facts"
 import { ContactCta } from "@/components/contact-cta"
 import { ContentHero } from "@/components/content-hero"
@@ -22,6 +23,7 @@ import {
 	faqPageJsonLd,
 	webPageJsonLd,
 } from "@/lib/seo"
+import { siteConfig } from "@/lib/site"
 
 export const metadata: Metadata = buildPageMetadata({
 	title: factsPageTitle,
@@ -57,6 +59,11 @@ export default function FactsPage() {
 				eyebrow={factsPageEyebrow}
 				title={factsPageTitle}
 				variant="page"
+			/>
+			<AnswerFirst
+				includeSepticNote
+				place={siteConfig.serviceArea}
+				work="plumbing and septic service"
 			/>
 			<CompanyFacts currentPath={factsPagePath} />
 			<section

@@ -5,7 +5,7 @@ eyebrow: Saratoga, CA
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: Hillside Saratoga homes in the western Santa Clara Valley foothills
-updated: "2026-11-28"
+updated: "2026-11-29"
 ---
 
 Saratoga occupies the wooded western edge of the Santa Clara Valley, custom homes on wooded lots, excellent schools, and a community that values privacy and property upkeep. Wade's Plumbing & Septic is a Santa Cruz County contractor, and our Saratoga coverage is **selected and address-specific**: we take plumbing and project work for properties **near the Santa Cruz County line and mountain foothills**, not across all of Saratoga or Santa Clara County.
@@ -54,7 +54,7 @@ Fire-season preparedness matters in the foothills. Exterior hose bibs and backup
 
 Wade's septic work in Saratoga is system installation, including engineered systems done alongside your engineer. We do not pump tanks.
 
-On the Saratoga addresses we cover, recurring backups often need [drain cleaning](/service-offerings/drain-cleaning) or a [sewer camera inspection](/service-offerings/sewer-camera-inspection) for roots. [Water heater installation](/service-offerings/water-heater-installation) is common on older hillside homes. Confirm the address; coverage is selected properties only.
+On the Saratoga addresses we cover, recurring backups often need [drain cleaning](/service-offerings/drain-cleaning) or a [sewer camera inspection](/service-offerings/sewer-camera-inspection) for roots. [Water heater installation](/service-offerings/water-heater-installation) is common on older hillside homes. Mountain-side septic parcels may need [septic system installation](/service-offerings/septic-system-installation). Confirm the address; coverage is selected properties only.
 
 ## Frequently Asked Questions
 

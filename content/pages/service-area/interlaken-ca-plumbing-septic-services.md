@@ -5,7 +5,7 @@ eyebrow: Interlaken, CA
 order: 50
 image: /images/locations/river-and-redwoods.webp
 imageAlt: Rural residential area near Interlaken in Santa Cruz County, California
-updated: "2026-11-28"
+updated: "2026-11-29"
 ---
 
 Interlaken is a small, unincorporated community on the eastern edge of the Watsonville area, residential streets and rural lanes where neighborhood houses sit close to strawberry fields, flower crops, and the open Pajaro Valley. Named for the Swiss lake country but firmly rooted in south Santa Cruz County, Interlaken is the kind of place where you know your neighbors and your plumber should know the difference between a municipal connection and a private septic system on the next parcel over.
@@ -51,7 +51,7 @@ Older homes may have plumbing vents that no longer meet code, or additions tied 
 
 Wade's septic work in Interlaken is system installation, including engineered systems done alongside your engineer. We do not pump tanks.
 
-Interlaken jobs mix [drain cleaning](/service-offerings/drain-cleaning) on older additions, [septic tank inspection](/service-offerings/septic-tank-inspection-and-assessment) to confirm what the parcel actually has, and [water heater installation](/service-offerings/water-heater-installation) when hard water has worn out the tank.
+Interlaken jobs mix [drain cleaning](/service-offerings/drain-cleaning) on older additions, [septic tank inspection](/service-offerings/septic-tank-inspection-and-assessment) to confirm what the parcel actually has, and [water heater installation](/service-offerings/water-heater-installation) when hard water has worn out the tank. When the existing field cannot stay, see [septic system installation](/service-offerings/septic-system-installation).
 
 ## Frequently Asked Questions
 

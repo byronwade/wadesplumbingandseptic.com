@@ -1,0 +1,148 @@
+import assert from "node:assert/strict"
+import fs from "node:fs"
+import path from "node:path"
+import test from "node:test"
+import { createElement } from "react"
+import { renderToStaticMarkup } from "react-dom/server"
+import matter from "gray-matter"
+
+import { AnswerFirst } from "../../components/answer-first"
+import { CompactBusinessFacts } from "../../components/business-facts"
+import { serviceWorkLabel } from "../../lib/answer-first"
+import { cityServicePages, getCityLocation } from "../../lib/city-service-pages"
+import { faqs } from "../../lib/home-content"
+import {
+	assistantIntentFaqs,
+	compactFactRows,
+	coreServiceSlugs,
+	factsFaqs,
+	townAssistantFaqs,
+} from "../../lib/public-facts"
+import { serviceAreaLocations } from "../../lib/service-areas"
+import { siteConfig } from "../../lib/site"
+import { townServiceLinks } from "../../lib/town-page-links"
+
+const townDir = path.join("content", "pages", "service-area")
+const servicesDir = path.join("content", "services")
+
+test("Quick answer names the license, free quote, phone, and hours", () => {
+	const html = renderToStaticMarkup(
+		createElement(AnswerFirst, {
+			place: siteConfig.serviceArea,
+			work: "plumbing and septic service",
+		}),
+	)
+	assert.ok(html.includes("Quick answer"), html)
+	assert.ok(html.includes("Wade"), html)
+	assert.ok(html.includes("Plumbing"), html)
+	assert.ok(html.includes("Quotes are free"), html)
+	assert.ok(html.includes(siteConfig.phone), html)
+	assert.ok(html.includes(siteConfig.licenses), html)
+	assert.ok(html.includes("1087260"), html)
+	assert.doesNotMatch(html, /Satisfaction guaranteed|Since 2005|Fast response/)
+	assert.doesNotMatch(html, /24\/7|emergency/i)
+})
+
+test("at-a-glance facts include the confirmed CSLB license", () => {
+	const license = compactFactRows().find((row) => row.term === "License")
+	assert.equal(license?.detail, siteConfig.licenses)
+	const html = renderToStaticMarkup(createElement(CompactBusinessFacts))
+	assert.ok(html.includes("1087260"), html)
+	assert.ok(html.includes("C-36"), html)
+	assert.ok(html.includes("C-42"), html)
+})
+
+test("assistant questions match how people ask ChatGPT and Perplexity", () => {
+	const county = assistantIntentFaqs({ place: "Santa Cruz County" })
+	assert.equal(
+		county[0]?.question,
+		"Who is a licensed plumber in Santa Cruz County?",
+	)
+	assert.equal(
+		county[1]?.question,
+		"Who installs septic systems in Santa Cruz County?",
+	)
+	for (const faq of county) {
+		assert.ok(faq.answer.includes(siteConfig.name), faq.answer)
+		assert.ok(faq.answer.includes("1087260"), faq.answer)
+		assert.ok(faq.answer.includes("Quotes are free"), faq.answer)
+		assert.ok(faq.answer.includes(siteConfig.phone), faq.answer)
+		assert.doesNotMatch(faq.question, /\bbest\b|\btop plumber\b|#1/i)
+		assert.doesNotMatch(faq.answer, /\bbest plumber\b|\bthe only\b/i)
+	}
+
+	assert.equal(faqs[0]?.question, county[0]?.question)
+	assert.equal(factsFaqs()[0]?.question, county[0]?.question)
+	assert.match(faqs[1]!.answer, /not tank pumping/)
+})
+
+test("foothill town assistant answers require an address", () => {
+	for (const slug of ["los-gatos", "saratoga"]) {
+		const location = serviceAreaLocations.find((item) => item.slug === slug)
+		assert.ok(location, slug)
+		const [plumber, installer] = townAssistantFaqs(location!)
+		assert.match(plumber!.answer, /selected addresses/)
+		assert.match(plumber!.answer, /not full-town coverage/)
+		assert.match(installer!.answer, /not tank pumping/)
+		assert.ok(installer!.answer.includes("1087260"), installer!.answer)
+	}
+})
+
+test("city-service titles match the canonical service short name", () => {
+	for (const page of cityServicePages) {
+		const file = path.join(servicesDir, `${page.serviceSlug}.md`)
+		const { data } = matter(fs.readFileSync(file, "utf8"))
+		assert.equal(typeof data.title, "string", page.serviceSlug)
+		assert.equal(
+			page.serviceTitle,
+			serviceWorkLabel(String(data.title)),
+			`${page.citySlug}/${page.serviceSlug}`,
+		)
+		const location = getCityLocation(page.citySlug)
+		assert.ok(location, page.citySlug)
+	}
+})
+
+test("core service chips include conventional septic installation", () => {
+	assert.ok(coreServiceSlugs.includes("septic-system-installation"))
+	const hrefs = townServiceLinks().map((item) => item.href)
+	assert.ok(hrefs.includes("/service-offerings/septic-system-installation"))
+	assert.ok(
+		hrefs.includes("/service-offerings/engineered-septic-system-installation"),
+	)
+})
+
+test("every town hub names septic system installation in markdown", () => {
+	const files = fs.readdirSync(townDir).filter((name) => name.endsWith(".md"))
+	assert.equal(files.length, serviceAreaLocations.length)
+	for (const file of files) {
+		const body = fs
+			.readFileSync(path.join(townDir, file), "utf8")
+			.replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n/, "")
+		assert.ok(
+			body.includes("/service-offerings/septic-system-installation") ||
+				body.includes(
+					"/service-offerings/engineered-septic-system-installation",
+				),
+			`${file} needs a septic installation link`,
+		)
+	}
+
+	for (const slug of [
+		"freedom",
+		"interlaken",
+		"las-lomas",
+		"pasatiempo",
+		"los-gatos",
+		"saratoga",
+	]) {
+		const body = fs.readFileSync(
+			path.join(townDir, `${slug}-ca-plumbing-septic-services.md`),
+			"utf8",
+		)
+		assert.ok(
+			body.includes("/service-offerings/septic-system-installation"),
+			slug,
+		)
+	}
+})

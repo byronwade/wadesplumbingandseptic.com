@@ -2,6 +2,7 @@ import type { Route } from "next"
 import Link from "next/link"
 
 import { type AnswerFirstInput } from "@/lib/answer-first"
+import { contactInfo } from "@/lib/contact"
 import { freeQuoteHref, weekdayHoursPhrase } from "@/lib/public-facts"
 import { quoteEmailConfigured } from "@/lib/quote-request"
 import { siteConfig } from "@/lib/site"
@@ -38,7 +39,7 @@ export function AnswerFirst({
 			<div className="container-shell py-5 sm:py-6">
 				<p className="spec-label">Quick answer</p>
 				<p className="mt-3 max-w-3xl text-sm leading-relaxed font-semibold sm:text-base">
-					{lead} Quotes are free. Call{" "}
+					{lead} Quotes are free. Licensed {siteConfig.licenses}. Call{" "}
 					<a className={tapLinkClass} href={siteConfig.phoneHref}>
 						{siteConfig.phone}
 					</a>{" "}
@@ -54,7 +55,14 @@ export function AnswerFirst({
 								request a free quote
 							</Link>
 						</>
-					) : null}
+					) : (
+						<>
+							, or email{" "}
+							<a className={tapLinkClass} href={contactInfo.emailHref}>
+								{siteConfig.email}
+							</a>
+						</>
+					)}
 					.
 				</p>
 			</div>

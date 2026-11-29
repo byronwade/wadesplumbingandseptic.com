@@ -44,7 +44,7 @@ function FactRows({
 	)
 }
 
-/** Four-row strip on service pages: area, hours, pricing, how to book. */
+/** Glance strip on service pages: license, area, hours, pricing, how to book. */
 export function CompactBusinessFacts({
 	quoteEmailReady = quoteEmailConfigured(),
 }: {
@@ -59,7 +59,7 @@ export function CompactBusinessFacts({
 			<h2 className="spec-label" id="service-facts-heading">
 				At a glance
 			</h2>
-			<dl className="mt-4 grid grid-cols-1 gap-x-8 gap-y-4 sm:grid-cols-2 lg:grid-cols-4">
+			<dl className="mt-4 grid grid-cols-1 gap-x-8 gap-y-4 sm:grid-cols-2 lg:grid-cols-5">
 				{rest.map((row) => (
 					<div key={row.term}>
 						<dt className="text-muted-foreground text-xs font-semibold">

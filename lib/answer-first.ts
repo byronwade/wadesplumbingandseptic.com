@@ -39,11 +39,15 @@ export function answerFirstPlain({
 	place,
 	includeSepticNote = false,
 	confirmAddress = false,
-}: AnswerFirstInput) {
+	quoteEmailReady = true,
+}: AnswerFirstInput & { quoteEmailReady?: boolean }) {
 	const septic = includeSepticNote
 		? " Septic work is system installation with engineers, not tank pumping."
 		: ""
-	return `${openingSentence({ work, place, confirmAddress })}${septic} Quotes are free. Call ${siteConfig.phone} ${weekdayHoursPhrase()} (closed Saturday and Sunday), or request a free quote.`
+	const booking = quoteEmailReady
+		? `, or request a free quote`
+		: `, or email ${siteConfig.email}`
+	return `${openingSentence({ work, place, confirmAddress })}${septic} Quotes are free. Licensed ${siteConfig.licenses}. Call ${siteConfig.phone} ${weekdayHoursPhrase()} (closed Saturday and Sunday)${booking}.`
 }
 
 function joinIssues(issues: string[]) {

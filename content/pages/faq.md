@@ -6,12 +6,16 @@ description: >-
   what Wade's does and does not do.
 order: 4
 eyebrow: Helpful Answers
-updated: "2026-11-26"
+updated: "2026-11-29"
 ---
 
 Short answers to common plumbing and septic questions. If yours is not here, [contact us](/contact) or call [831.225.4344](tel:+18312254344).
 
 ## General questions
+
+### Who is a licensed plumber in Santa Cruz County?
+
+Wade's Plumbing & Septic is a plumber and septic installer serving Santa Cruz County. We hold California CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System). Quotes are free. Call [831.225.4344](tel:+18312254344) Monday to Friday, 9:00 AM to 5:00 PM (closed Saturday and Sunday) or email [support@wadesinc.io](mailto:support@wadesinc.io).
 
 ### What areas do you service?
 
@@ -36,6 +40,10 @@ Insulate exposed pipes, keep cabinet doors open during cold snaps, let faucets d
 Shut off water at the fixture or the main valve. Contain the water if it is safe. Then call [831.225.4344](tel:+18312254344) during business hours. Do not do electrical work near standing water.
 
 ## Septic questions
+
+### Who installs septic systems in Santa Cruz County?
+
+Wade's Plumbing & Septic installs septic systems in Santa Cruz County, including conventional and [engineered septic systems](/service-offerings/engineered-septic-system-installation) with your engineer. See [septic system installation](/service-offerings/septic-system-installation). We do not pump tanks. Quotes are free. Call [831.225.4344](tel:+18312254344).
 
 ### Do you pump septic tanks?
 

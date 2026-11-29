@@ -28,6 +28,10 @@ export const townServiceCatalog: Record<
 		title: "Hydro jetting",
 		href: "/service-offerings/hydro-jetting",
 	},
+	"septic-system-installation": {
+		title: "Septic system installation",
+		href: "/service-offerings/septic-system-installation",
+	},
 	"engineered-septic-system-installation": {
 		title: "Engineered septic installation",
 		href: "/service-offerings/engineered-septic-system-installation",

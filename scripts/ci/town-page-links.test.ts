@@ -61,6 +61,10 @@ test("town hubs render nearby towns, core services, and a free-quote call path",
 	assert.ok(html.includes("Services Wade&#x27;s provides in Felton"), html)
 	assert.ok(html.includes("/service-offerings/drain-cleaning"), html)
 	assert.ok(
+		html.includes("/service-offerings/septic-system-installation"),
+		html,
+	)
+	assert.ok(
 		html.includes("/service-offerings/engineered-septic-system-installation"),
 		html,
 	)

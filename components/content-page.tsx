@@ -5,6 +5,7 @@ import type { ContentDocument } from "@/lib/content"
 import { faqSectionBody, splitContentBands } from "@/lib/content-conversion"
 import { resolveContentLayout } from "@/lib/content-layout"
 import type { PageViewStats } from "@/lib/page-views"
+import { townAssistantFaqs } from "@/lib/public-facts"
 import type { RelatedContent } from "@/lib/related-content"
 import {
 	articleJsonLd,
@@ -35,6 +36,7 @@ import { ContentGallery } from "@/components/content-gallery"
 import { ContentHero } from "@/components/content-hero"
 import { ContentSectionBands } from "@/components/content-section-bands"
 import { GoogleReviewInvite } from "@/components/google-reviews"
+import { HomeFaq } from "@/components/home-faq"
 import { JsonLd } from "@/components/json-ld"
 import { MarkdownContent } from "@/components/markdown-content"
 import { PageViewTracker } from "@/components/page-view-tracker"
@@ -101,7 +103,17 @@ export function ContentPage({
 			: isPost
 				? faqSectionBody(document.content)
 				: undefined
-	const faqPairs = faqContent ? extractFaqPairs(faqContent) : []
+	const townLocation = isServiceArea
+		? serviceAreaLocations.find((area) => area.href === `/${document.slug}`)
+		: undefined
+	const townFaqs = townLocation ? townAssistantFaqs(townLocation) : []
+	const markdownFaqs = faqContent ? extractFaqPairs(faqContent) : []
+	const faqPairs = [
+		...townFaqs,
+		...markdownFaqs.filter(
+			(faq) => !townFaqs.some((item) => item.question === faq.question),
+		),
+	]
 
 	const jsonLd = [
 		isPost
@@ -113,10 +125,12 @@ export function ContentPage({
 		...(faqPairs.length ? [faqPageJsonLd(faqPairs)] : []),
 	]
 
-	const showAnswerFirst = isPost || isServiceArea || document.slug === "contact"
-	const townLocation = isServiceArea
-		? serviceAreaLocations.find((area) => area.href === `/${document.slug}`)
-		: undefined
+	const showAnswerFirst =
+		isPost ||
+		isServiceArea ||
+		isFaq ||
+		document.slug === "contact" ||
+		document.slug.startsWith("compare/")
 	const answerPlace = isServiceArea
 		? cityNameFromServiceArea(document)
 		: siteConfig.serviceArea
@@ -198,12 +212,33 @@ export function ContentPage({
 					confirmAddress={confirmAddress}
 					includeSepticNote={
 						isServiceArea ||
+						isFaq ||
 						document.slug === "contact" ||
 						isSepticWork(document.title)
 					}
 					place={answerPlace}
 					work="plumbing and septic service"
 				/>
+			) : null}
+
+			{townLocation ? (
+				<section
+					aria-labelledby="town-intent-faqs-heading"
+					className="border-border bg-card border-b"
+				>
+					<div className="container-shell py-6 sm:py-8">
+						<h2 className="spec-label" id="town-intent-faqs-heading">
+							Questions people ask
+						</h2>
+						<p className="text-muted-foreground mt-3 max-w-3xl text-sm leading-relaxed">
+							Direct answers for plumbing and septic work in {townLocation.name}
+							. Quotes are free.
+						</p>
+						<div className="mt-5">
+							<HomeFaq faqs={townFaqs} />
+						</div>
+					</div>
+				</section>
 			) : null}
 
 			{document.slug === "about-us" ? <CompanyFacts /> : null}

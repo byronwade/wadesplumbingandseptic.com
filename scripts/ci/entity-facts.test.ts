@@ -555,6 +555,8 @@ test("facts page FAQs match confirmed hours, license, and septic installation", 
 	assert.match(answerTo(/license/i), /C-36/)
 	assert.match(answerTo(/license/i), /C-42/)
 	assert.match(answerTo(/what does wade's/i), /engineered septic/)
+	assert.match(answerTo(/^who is a licensed plumber/i), /1087260/)
+	assert.match(answerTo(/^who installs septic systems/i), /not tank pumping/)
 })
 
 test("homepage FAQ answers what Wade's does with confirmed facts", () => {
@@ -571,6 +573,14 @@ test("homepage FAQ answers what Wade's does with confirmed facts", () => {
 		assert.ok(faq, `homepage FAQ needs a question matching ${question}`)
 		return faq.answer
 	}
+	assert.match(
+		answerTo(/^who is a licensed plumber in santa cruz county\?$/i),
+		/1087260/,
+	)
+	assert.match(
+		answerTo(/^who installs septic systems in santa cruz county\?$/i),
+		/system installation with engineers, not tank pumping/,
+	)
 	assert.match(answerTo(/^what does wade's .* do\?$/i), /engineered septic/)
 	assert.match(
 		answerTo(/\bpump septic tanks\b/i),

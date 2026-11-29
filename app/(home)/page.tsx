@@ -14,6 +14,7 @@ import {
 	type IconComponent,
 } from "@/components/icons"
 
+import { AnswerFirst } from "@/components/answer-first"
 import { HomeBelowFold } from "@/components/home-below-fold"
 import { HomeHeroMedia } from "@/components/home-hero-media"
 import { JsonLd } from "@/components/json-ld"
@@ -27,6 +28,7 @@ import {
 import { finderProblems, finderSpokes, finderTowns } from "@/lib/problem-finder"
 import { quoteEmailConfigured } from "@/lib/quote-request"
 import { buildPageMetadata, faqPageJsonLd } from "@/lib/seo"
+import { siteConfig } from "@/lib/site"
 
 const ProblemFinder = dynamic(() =>
 	import("@/components/problem-finder").then((mod) => mod.ProblemFinder),
@@ -212,6 +214,13 @@ export default function HomePage() {
 					})}
 				</ul>
 			</section>
+
+			<AnswerFirst
+				includeSepticNote
+				place={siteConfig.serviceArea}
+				quoteEmailReady={quoteEmailReady}
+				work="plumbing and septic service"
+			/>
 
 			<ProblemFinder
 				problems={finderProblems}

@@ -183,6 +183,26 @@ function isCityServicePage(pathname: string) {
 	return /^\/service-area\/[^/]+\/[^/]+$/.test(pathname)
 }
 
+function isAnswerHub(pathname: string) {
+	return (
+		pathname === "/" ||
+		pathname === "/services" ||
+		pathname === "/service-areas" ||
+		pathname === "/facts" ||
+		pathname === "/faq" ||
+		pathname === "/contact" ||
+		pathname.startsWith("/compare/")
+	)
+}
+
+function needsQuickAnswer(pathname: string, nodes: JsonLdNode[]) {
+	return (
+		isAnswerHub(pathname) ||
+		isServiceOrTown(pathname) ||
+		nodes.some((node) => nodeHasType(node, "BlogPosting"))
+	)
+}
+
 function decodeHtmlText(text: string) {
 	return text
 		.replace(/&amp;/g, "&")
@@ -646,6 +666,14 @@ async function main() {
 				!pathname.startsWith("/service-area/")
 			)
 				issues.push(`${pathname}: missing service area in the top summary`)
+		}
+
+		if (needsQuickAnswer(pathname, nodes)) {
+			const lead = visibleLead(body)
+			if (!/Quick answer/.test(lead))
+				issues.push(`${pathname}: missing Quick answer near the top`)
+			if (!/1087260/.test(lead))
+				issues.push(`${pathname}: missing CSLB license in the top summary`)
 		}
 
 		for (const link of extractLinks(body)) {

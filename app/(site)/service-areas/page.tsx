@@ -2,6 +2,7 @@ import type { Metadata } from "next"
 import type { Route } from "next"
 import Link from "next/link"
 
+import { AnswerFirst } from "@/components/answer-first"
 import { ContactCta } from "@/components/contact-cta"
 import { ContentHero } from "@/components/content-hero"
 import { MapPin } from "@/components/icons"
@@ -18,6 +19,7 @@ import {
 	serviceAreasJsonLd,
 	webPageJsonLd,
 } from "@/lib/seo"
+import { siteConfig } from "@/lib/site"
 
 const description =
 	"Interactive map of Wade's Plumbing & Septic coverage across Santa Cruz County and the mountain foothills into Los Gatos and Saratoga, generally west of Highway 101."
@@ -93,6 +95,12 @@ export default function ServiceAreasPage() {
 				showActions={false}
 				title="Plumbing & septic service areas"
 				variant="page"
+			/>
+
+			<AnswerFirst
+				includeSepticNote
+				place={siteConfig.serviceArea}
+				work="plumbing and septic service"
 			/>
 
 			<section className="section-y overflow-x-clip">
