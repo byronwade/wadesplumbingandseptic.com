@@ -6,6 +6,7 @@ import {
 	bannedCitationUrlIssues,
 	emptyMarkdownAltIssues,
 	extractMarkdownHttpLinks,
+	followedCitationIssues,
 	sameCitationDocument,
 	skipLiveCitationHost,
 } from "./citation-links"
@@ -74,6 +75,25 @@ test("known dead citation URLs stay banned", () => {
 		),
 		[],
 	)
+	assert.ok(
+		bannedCitationUrlIssues(
+			"https://www.usgs.gov/faqs/do-you-have-information-about-water-hardness-united-states",
+		).includes(
+			"banned citation URL usgs.gov/faqs/do-you-have-information-about-water-hardness-united-states",
+		),
+	)
+	assert.ok(
+		bannedCitationUrlIssues(
+			"https://www.townoftruckee.gov/DocumentCenter/View/118",
+		).includes("banned citation URL townoftruckee.gov/DocumentCenter/View/118"),
+	)
+	assert.ok(
+		bannedCitationUrlIssues(
+			"https://www.epa.gov/lead/how-does-safe-drinking-water-act-limit-lead-pipes-plumbing-fittings-fixtures-faucets-solder",
+		).includes(
+			"banned citation URL how-does-safe-drinking-water-act-limit-lead-pipes",
+		),
+	)
 })
 
 test("host-only citation redirects are the same document", () => {
@@ -93,4 +113,23 @@ test("host-only citation redirects are the same document", () => {
 	)
 	assert.equal(skipLiveCitationHost("www.wadesplumbingandseptic.com"), true)
 	assert.equal(skipLiveCitationHost("www.epa.gov"), false)
+})
+
+test("followed citations must land on the same document after host-only hops", () => {
+	assert.deepEqual(
+		followedCitationIssues(
+			new URL("https://example.org/source"),
+			"https://www.example.org/",
+			200,
+		),
+		["https://example.org/source: redirects to https://www.example.org/"],
+	)
+	assert.deepEqual(
+		followedCitationIssues(
+			new URL("https://oatey.com/faqs"),
+			"https://www.oatey.com/faqs",
+			200,
+		),
+		[],
+	)
 })

@@ -14,11 +14,14 @@ export const bannedCitationNeedles = [
 	"phmsa.dot.gov",
 	"energystar.gov/products/plumbing_products",
 	"usgs.gov/faqs/q10102",
+	"usgs.gov/faqs/do-you-have-information-about-water-hardness-united-states",
 	"how-your-septic-system-works",
 	"pfwt.ssc.ca.gov",
+	"townoftruckee.gov/DocumentCenter/View/118",
 	"townoftruckee.com/DocumentCenter/View/118",
 	"smallfarms.oregonstate.edu/septic-system",
 	"basic-information-about-lead-drinking-water-safe-drinking-water-act",
+	"how-does-safe-drinking-water-act-limit-lead-pipes",
 ] as const
 
 const skipLiveHosts = new Set([
@@ -93,14 +96,6 @@ export function sameCitationDocument(from: URL, to: URL) {
 	)
 }
 
-export function walkContentMarkdown(root = "content") {
-	return fs
-		.readdirSync(root, { withFileTypes: true, recursive: true })
-		.filter((entry) => entry.isFile() && entry.name.endsWith(".md"))
-		.map((entry) => path.join(entry.parentPath, entry.name))
-		.sort()
-}
-
 function statusKind(status: number) {
 	if (status >= 200 && status < 300) return "ok" as const
 	if (status >= 300 && status < 400) return "redirect" as const
@@ -108,6 +103,48 @@ function statusKind(status: number) {
 	if (status === 404 || status === 410) return "missing" as const
 	if (status >= 500) return "server" as const
 	return "other" as const
+}
+
+/** After following redirects, the final URL must still be the cited document. */
+export function followedCitationIssues(
+	original: URL,
+	followedUrl: string,
+	status: number,
+) {
+	const kind = statusKind(status)
+	switch (kind) {
+		case "ok": {
+			let finalUrl: URL
+			try {
+				finalUrl = new URL(followedUrl)
+			} catch {
+				return [`${original.href}: malformed follow URL ${followedUrl}`]
+			}
+			if (!sameCitationDocument(original, finalUrl))
+				return [`${original.href}: redirects to ${finalUrl.href}`]
+			return []
+		}
+		case "blocked":
+			return []
+		case "redirect":
+			return [`${original.href}: redirect chain to ${followedUrl}`]
+		case "missing":
+		case "server":
+		case "other":
+			return [`${original.href}: HTTP ${status}`]
+		default: {
+			const exhaustive: never = kind
+			return [`${original.href}: unhandled follow status ${exhaustive}`]
+		}
+	}
+}
+
+export function walkContentMarkdown(root = "content") {
+	return fs
+		.readdirSync(root, { withFileTypes: true, recursive: true })
+		.filter((entry) => entry.isFile() && entry.name.endsWith(".md"))
+		.map((entry) => path.join(entry.parentPath, entry.name))
+		.sort()
 }
 
 function isNetworkFailure(error: unknown) {
@@ -198,22 +235,7 @@ export async function liveCitationIssues(url: string): Promise<string[]> {
 		]
 	}
 
-	const followedKind = statusKind(followed.status)
-	switch (followedKind) {
-		case "ok":
-		case "blocked":
-			return []
-		case "redirect":
-			return [`${url}: redirect chain to ${followed.url}`]
-		case "missing":
-		case "server":
-		case "other":
-			return [`${url}: HTTP ${followed.status}`]
-		default: {
-			const exhaustive: never = followedKind
-			return [`${url}: unhandled follow status ${exhaustive}`]
-		}
-	}
+	return followedCitationIssues(parsed, followed.url, followed.status)
 }
 
 async function checkContentCitations() {

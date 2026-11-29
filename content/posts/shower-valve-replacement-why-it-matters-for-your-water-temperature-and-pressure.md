@@ -2,10 +2,10 @@
 title: "Shower Valve Replacement: Fix Temperature and Pressure"
 description: >-
   How a shower valve controls temperature, the signs it is failing, the valve
-  types California's plumbing code allows, and why scald protection matters.
+  types that keep temperature steady, and why scald protection matters.
 category: Plumbing Tips
 date: "2025-08-05"
-updated: "2026-11-27"
+updated: "2026-11-29"
 tags:
   - santa cruz county
   - plumbing services
@@ -18,7 +18,7 @@ image: /images/wordpress/img-1840-1.webp
 imageAlt: Exploded diagram of a shower valve showing the cartridge, valve body, diverter and handle
 ---
 
-**Quick answer:** A shower valve, hidden behind the handle, mixes hot and cold water. When it wears out, you get sudden hot or cold bursts when someone flushes, a handle that barely changes the temperature, or drips from the showerhead. Often a new cartridge fixes it; an old valve without scald protection is usually worth replacing. Building departments note that the California Plumbing Code calls for an ASSE 1016 temperature limiting valve on showers and tub showers, with a 120°F maximum.
+**Quick answer:** A shower valve, hidden behind the handle, mixes hot and cold water. When it wears out, you get sudden hot or cold bursts when someone flushes, a handle that barely changes the temperature, or drips from the showerhead. Often a new cartridge fixes it; an old valve without scald protection is usually worth replacing. The U.S. Consumer Product Safety Commission urges households to set water heaters to 120°F because hotter tap water can scald quickly.
 
 ![Chrome shower faucet](/images/wordpress/a-detailed-view-of-a-sleek-chrome-shower-faucet-in-a-clean-bathroom-setting-7921d7.webp)
 
@@ -44,8 +44,6 @@ The valve body sits in the wall behind the handle. Inside it, a cartridge (or ol
 - **Pressure balancing valve.** Senses pressure changes on the hot and cold sides and adjusts the mix, so temperature stays steady when water is used elsewhere. The most common type in homes.
 - **Thermostatic valve.** Controls the actual water temperature, not just the ratio, and often allows separate control of volume and temperature.
 - **Diverter or transfer valve.** Sends water to the showerhead, tub spout or a hand shower. Often used with one of the above.
-
-As the Town of Truckee building department explains, the California Plumbing Code requires showers and tub shower combinations to use an ASSE 1016 valve, which it describes as pressure balancing, thermostatic mixing and temperature limiting, with a maximum delivered water temperature of 120°F, and the water heater thermostat cannot serve that role.
 
 ## Why scald protection matters
 
