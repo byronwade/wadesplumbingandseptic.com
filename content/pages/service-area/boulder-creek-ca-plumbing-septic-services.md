@@ -7,7 +7,7 @@ eyebrow: "Boulder Creek, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp
 imageAlt: Boulder Creek redwood canyon and San Lorenzo River upstream of Felton
-updated: "2026-11-27"
+updated: "2026-11-29"
 ---
 
 Highway 9 keeps climbing past Ben Lomond, the air cools, and Boulder Creek feels like the point where the San Lorenzo Valley turns genuinely rural. Mailboxes spaced farther apart. Driveways that switchback. Wells instead of water mains. Septic tanks you sometimes find on a pad you poured yourself because the original installer is three owners back in the chain of title.
@@ -32,13 +32,13 @@ After fire rebuilds, many Boulder Creek homes have new interior plumbing tied to
 
 ### Cold-weather reality
 
-Upstream canyons freeze harder than Felton. Hose bibs, crawlspace pipes, and uninsulated guest units need attention. We repair burst lines and help homeowners prevent the next freeze.
+Upstream canyons freeze harder than Felton. Hose bibs, crawlspace pipes, and uninsulated guest units need attention. We repair burst lines and help homeowners prevent the next freeze. The [winter plumbing checklist](/winter-plumbing-checklist-santa-cruz-homes) covers those steps.
 
 ## Septic: the backbone of Boulder Creek living
 
 If you're on city sewer in Boulder Creek, you're the exception. Most parcels depend on a tank-and-leach-field system sized for soils that can change within a single acre.
 
-**Failed or failing drainfields.** Boulder Creek's combination of clay, rock, and slope pushes effluent where it shouldn't go. Surfacing in the yard, odors after laundry, or backups when the dishwasher runs are warning signs, not quirks to live with.
+**Failed or failing drainfields.** Boulder Creek's combination of clay, rock, and slope pushes effluent where it shouldn't go. Surfacing in the yard, odors after laundry, or backups when the dishwasher runs are warning signs, not quirks to live with. See [saturated drainfield care](/saturated-drainfield-rainy-season-santa-cruz).
 
 **Permits and engineered systems.** When a standard leach field won't fit or won't perk, Santa Cruz County often requires an engineered alternative. We install [engineered septic systems](/service-offerings/engineered-septic-system-installation) to the plan, working with your engineer on mountain lots rather than copying a flat-farmland spec onto a hillside. We also handle [septic system installation](/service-offerings/septic-system-installation) where a conventional design still fits. We do not pump tanks.
 

@@ -6,7 +6,7 @@ description: >-
   homes, based on EPA and Department of Energy guidance.
 category: Plumbing Tips
 date: "2026-11-27"
-updated: "2026-11-28"
+updated: "2026-11-29"
 tags:
   - santa cruz
   - new year
@@ -100,7 +100,7 @@ In January the ground is often wet, so go easy on the system. EPA suggests sprea
 
 ## 6. Outdoors
 
-- **Hose bibs.** The American Red Cross suggests disconnecting and draining outdoor hoses in cold weather and closing any inside valves that supply outdoor faucets. Freezing nights are more common in the mountains than near the coast. Our [frozen pipe guide](/how-to-prevent-frozen-pipes-this-winter) has more.
+- **Hose bibs.** The American Red Cross suggests disconnecting and draining outdoor hoses in cold weather and closing any inside valves that supply outdoor faucets. Freezing nights are more common in the mountains than near the coast. Our [winter plumbing checklist](/winter-plumbing-checklist-santa-cruz-homes) and [frozen pipe guide](/how-to-prevent-frozen-pipes-this-winter) have more.
 - **Drainage.** Walk the house after a storm and note where gutters and downspouts send water. Water pooling near the foundation or over the drainfield is worth redirecting.
 
 ## Frequently asked questions

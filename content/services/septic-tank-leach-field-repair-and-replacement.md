@@ -8,7 +8,7 @@ category: Septic
 order: 6
 image: /images/wordpress/ai-engineered-septic-systems-santa-cruz-county-612d82.webp
 imageAlt: Santa Cruz County engineered septic system
-updated: "2026-11-28"
+updated: "2026-11-29"
 ---
 
 Leach field repair and replacement for Santa Cruz County septic systems is for fields that no longer accept effluent: wet ground, odors, or backups affecting the whole house. Wade's Plumbing & Septic inspects the field, explains options, and installs a replacement alongside your engineer when a conventional field will not fit. We do not pump tanks. Quotes are free.
@@ -20,7 +20,7 @@ Leach field repair and replacement for Santa Cruz County septic systems is for f
 - Slow drains or backups in more than one fixture
 - Unusually green grass over the field while nearby turf looks normal
 
-These signs do not prove the tank is full. Start with a [septic tank inspection](/service-offerings/septic-tank-inspection-and-assessment) so we know whether the tank, the piping, or the field is the problem.
+These signs do not prove the tank is full. Start with a [septic tank inspection](/service-offerings/septic-tank-inspection-and-assessment) so we know whether the tank, the piping, or the field is the problem. During the rainy season, see [saturated drainfield care](/saturated-drainfield-rainy-season-santa-cruz) for roof water, lingering wet spots, and when a replacement needs an engineer and a county permit.
 
 ## What usually causes leach field failures
 

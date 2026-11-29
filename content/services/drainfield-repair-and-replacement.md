@@ -9,7 +9,7 @@ order: 17
 image: >-
   /images/wordpress/detailed-image-of-a-chrome-sink-drain-showcasing-water-droplets-and-a-metallic-finish-6a140e.webp
 imageAlt: Chrome sink drain close-up
-updated: "2026-11-28"
+updated: "2026-11-29"
 ---
 
 Drainfield repair and replacement for Santa Cruz County septic systems is for wet spots, odors, and backups that start in the soil, not at a single fixture. Wade's Plumbing & Septic inspects the field, explains whether repair still makes sense, and installs a replacement alongside your engineer when the site needs an engineered design. We do not pump tanks. Quotes are free.
@@ -23,7 +23,7 @@ These signs often point at the soil side of the system, not a clogged toilet tra
 - Pooling water or soggy ground over the drainfield
 - Unusually lush grass over the field while the rest of the yard looks normal
 
-If the problem is the field rather than the tank, see also [septic leach field repair](/service-offerings/septic-tank-leach-field-repair-and-replacement). For a look at the tank first, start with [septic tank inspection](/service-offerings/septic-tank-inspection-and-assessment).
+If the problem is the field rather than the tank, see also [septic leach field repair](/service-offerings/septic-tank-leach-field-repair-and-replacement). For a look at the tank first, start with [septic tank inspection](/service-offerings/septic-tank-inspection-and-assessment). During the rainy season, [saturated drainfield care](/saturated-drainfield-rainy-season-santa-cruz) covers roof water and when a replacement needs a county permit.
 
 ## What usually causes drainfield failure
 

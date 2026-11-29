@@ -7,7 +7,7 @@ eyebrow: "Santa Cruz, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: Redwood-lined hillside near Santa Cruz with residential plumbing service area
-updated: "2026-11-27"
+updated: "2026-11-29"
 ---
 
 From the Westside flats along Mission Street to the redwood pockets above UC Santa Cruz, Santa Cruz homes sit in a tight band between ocean fog and canyon runoff. Wade's Plumbing & Septic works this mix of housing stock often enough to know that a Seabright bungalow from the 1920s and a Harvey West condo built in the 2000s rarely fail for the same reason, and that matters when a kitchen drain backs up or a hall floor is wet.
@@ -44,7 +44,7 @@ If you are buying or remodeling, knowing whether you are on sewer or septic chan
 
 ## Coastal Weather, Roots, and Rental Wear
 
-Santa Cruz's marine layer keeps soils damp much of the year. That moisture feeds root growth toward sewer and septic lines, especially on wooded streets between the San Lorenzo River and the freeway. Winter storms push debris into outdoor cleanouts and can expose undersized drainage where downspouts tie into older yard systems.
+Santa Cruz's marine layer keeps soils damp much of the year. That moisture feeds root growth toward sewer and septic lines, especially on wooded streets between the San Lorenzo River and the freeway. Winter storms push debris into outdoor cleanouts and can expose undersized drainage where downspouts tie into older yard systems. The [winter plumbing checklist](/winter-plumbing-checklist-santa-cruz-homes) covers shutoffs, hose bibs, and drainage for coastal homes.
 
 Salt air accelerates corrosion on exterior hose bibs and some tank hardware near the coast. High-turnover rentals (common near the beach and campus), often see garbage disposals pushed past their limits and water heaters die early from heavy use. We document what we see so property managers and owners can plan maintenance instead of reacting to the same repair twice a year.
 

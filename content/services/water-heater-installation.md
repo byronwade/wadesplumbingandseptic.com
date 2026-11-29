@@ -7,7 +7,7 @@ category: Plumbing
 order: 25
 image: /images/work/water-heater-installation.webp
 imageAlt: Water heater installation on a residential job
-updated: "2026-11-28"
+updated: "2026-11-29"
 ---
 
 Wade's Plumbing & Septic handles water heater replacement and installation for Santa Cruz County homes and selected nearby foothill addresses, including conventional tank and tankless units. We help you compare practical options, explain venting, connections, and permit needs, and install to code. Quotes are free, and the price is a flat rate quoted on site.
@@ -23,7 +23,7 @@ Common reasons to replace rather than repair:
 
 Age is only a guide. Condition and water quality matter more. We look at the unit on site and quote replacement as a flat rate before work begins.
 
-For tankless-specific sizing, gas supply, and scale, see [tankless water heater installation](/service-offerings/tankless-water-heater-installation).
+For tankless-specific sizing, gas supply, and scale, see [tankless water heater installation](/service-offerings/tankless-water-heater-installation). Homeowner-safe winter checks are in the [winter plumbing checklist](/winter-plumbing-checklist-santa-cruz-homes).
 
 ## How installation works
 

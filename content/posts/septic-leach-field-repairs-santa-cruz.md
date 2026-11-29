@@ -5,7 +5,7 @@ description: >-
   and how Santa Cruz County repair and upgrade rules affect a leach field repair.
 category: Septic Issues in Santa Cruz County
 date: "2026-04-25"
-updated: "2026-11-26"
+updated: "2026-11-29"
 tags:
   - santa cruz
   - septic
@@ -86,7 +86,7 @@ EPA's drainfield guidance comes down to a few habits:
 - **Mind the drains.** Only human waste and toilet paper belong in the toilet. Keep grease, wipes and chemicals out, and go easy on the garbage disposal.
 - **Inspect on schedule.** EPA recommends an inspection at least every three years for a typical household system, and about once a year for systems with pumps or other mechanical parts.
 
-The wet season is the hardest time for a leach field. Our [rainy season septic prep checklist](/rainy-season-septic-and-drain-prep-santa-cruz) covers what to do before and during long storms.
+The wet season is the hardest time for a leach field. Our [rainy season septic prep checklist](/rainy-season-septic-and-drain-prep-santa-cruz) covers what to do before and during long storms. [Saturated drainfield care](/saturated-drainfield-rainy-season-santa-cruz) covers roof water, lingering wet spots, and when a replacement needs an engineer and a county permit.
 
 ## Frequently asked questions
 

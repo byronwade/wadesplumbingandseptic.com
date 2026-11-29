@@ -7,7 +7,7 @@ category: Septic
 order: 18
 image: /images/work/engineered-septic-hero.webp
 imageAlt: New septic system installation
-updated: "2026-11-28"
+updated: "2026-11-29"
 ---
 
 Wade's Plumbing & Septic installs new septic systems for Santa Cruz County homes, including conventional designs where they fit and engineered systems when slope, soil, or setbacks require them. We work through site constraints and permits with your engineer when an engineered design is needed, then install the system. We do not pump tanks. Quotes are free, and pricing is a flat rate quoted on site.
@@ -35,7 +35,7 @@ These signs do not prove the tank is full. They can mean the field, tank, or pip
 - Standing water or unusually green patches over the field
 - Backups that return after a licensed hauler empties the tank
 
-If the existing system can still be repaired, see [septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement). Wade's does not pump tanks.
+If the existing system can still be repaired, see [septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement). A failing field in the rainy season is covered in [saturated drainfield care](/saturated-drainfield-rainy-season-santa-cruz). Wade's does not pump tanks.
 
 ## How installation works
 
