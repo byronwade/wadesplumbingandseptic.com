@@ -94,7 +94,7 @@ test("contact copy only names towns already on the service-area map", () => {
 	assert.match(contact, /service areas/)
 	assert.match(contact, /Los Gatos/)
 	assert.match(contact, /Saratoga/)
-	assert.match(contact, /Review us on Google/)
+	assert.match(contact, /Leave us a Google review/)
 	assert.doesNotMatch(contact, advertisedQuoteFormCopy)
 	for (const pair of extractFaqPairs(contact)) {
 		assert.doesNotMatch(pair.question, advertisedQuoteFormCopy)
@@ -109,12 +109,12 @@ test("contact copy only names towns already on the service-area map", () => {
 test("Google review CTA uses the confirmed listing URL and honest label", () => {
 	const button = renderToStaticMarkup(createElement(GoogleReviewButton))
 	assert.ok(button.includes(`href="${siteConfig.googleReviewUrl}"`), button)
-	assert.ok(button.includes("Review us on Google"), button)
+	assert.ok(button.includes("Leave us a Google review"), button)
 	assert.doesNotMatch(button, /★|star rating|AggregateRating|review count/i)
 
 	const invite = renderToStaticMarkup(createElement(GoogleReviewInvite))
 	assert.ok(invite.includes(`href="${siteConfig.googleReviewUrl}"`), invite)
-	assert.ok(invite.includes("Review us on Google"), invite)
+	assert.ok(invite.includes("Leave us a Google review"), invite)
 	assert.ok(invite.includes(siteConfig.googleBusinessUrl), invite)
 })
 
@@ -131,7 +131,7 @@ test("homepage points past customers to Google instead of invented quotes", () =
 
 test("footer review button and featured towns stay inside the mapped catalog", () => {
 	const html = renderToStaticMarkup(createElement(SiteFooter))
-	assert.ok(html.includes("Review us on Google"), html)
+	assert.ok(html.includes("Leave us a Google review"), html)
 	assert.ok(html.includes(`href="${siteConfig.googleReviewUrl}"`), html)
 	for (const location of serviceAreaLocations.filter(
 		(item) => item.featured || item.slug === "ben-lomond",

@@ -40,7 +40,7 @@ If you're on city sewer in Boulder Creek, you're the exception. Most parcels dep
 
 **Failed or failing drainfields.** Boulder Creek's combination of clay, rock, and slope pushes effluent where it shouldn't go. Surfacing in the yard, odors after laundry, or backups when the dishwasher runs are warning signs, not quirks to live with. See [saturated drainfield care](/saturated-drainfield-rainy-season-santa-cruz).
 
-**Permits and engineered systems.** When a standard leach field won't fit or won't perk, Santa Cruz County often requires an engineered alternative. We install [engineered septic systems](/service-offerings/engineered-septic-system-installation) to the plan, working with your engineer on mountain lots rather than copying a flat-farmland spec onto a hillside. We also handle [septic system installation](/service-offerings/septic-system-installation) where a conventional design still fits. We do not pump tanks.
+**Permits and engineered systems.** When a standard leach field won't fit or won't perk, Santa Cruz County Environmental Health often requires an engineered alternative through its septic (OWTS) program. We install [engineered septic systems](/service-offerings/engineered-septic-system-installation) to the plan, working with your engineer on mountain lots rather than copying a flat-farmland spec onto a hillside. We also handle [septic system installation](/service-offerings/septic-system-installation) where a conventional design still fits. We do not pump tanks.
 
 **Real estate and compliance.** Buying or selling? We provide inspections and certifications that reflect what inspectors actually look for in the SLV.
 

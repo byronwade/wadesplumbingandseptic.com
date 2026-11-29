@@ -38,7 +38,7 @@ We help Santa Cruz homeowners with:
 - Guidance on [engineered septic systems](/service-offerings/engineered-septic-system-installation) when slope or setback limits standard designs
 - [Failed septic repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when an aging system can no longer meet county requirements
 
-We install, repair, and inspect septic systems. We do not pump tanks.
+We install, repair, and inspect septic systems. We do not pump tanks. Remaining septic parcels inside and around the city still use Santa Cruz County Environmental Health's septic program for tank and field permits.
 
 If you are buying or remodeling, knowing whether you are on sewer or septic changes budget and timeline. We can clarify what is on your parcel before you commit to a major project.
 

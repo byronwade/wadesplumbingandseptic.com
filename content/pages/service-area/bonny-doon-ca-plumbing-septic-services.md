@@ -10,7 +10,7 @@ image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: >-
   Bonny Doon ridge roads, vineyards, and redwood forest in the Santa Cruz
   Mountains
-updated: "2026-11-27"
+updated: "2026-11-29"
 ---
 
 Bonny Doon is ridge country. Pine Flat Road, Bonny Doon Road, Empire Grade, names that mean switchbacks, ocean glimpses through fog, and properties where the driveway is longer than some people's commute. Wineries, homesteads, and post-fire rebuilds share one truth: you're on your own for water and waste, and the county permit folder is thick.
@@ -51,7 +51,7 @@ An undersized or failed system isn't a footnote on a rural property. It's a gate
 
 Bonny Doon connects mentally to the coast and the valley. We serve [Davenport](/service-area/davenport-ca-plumbing-septic-services) to the west, [Boulder Creek](/service-area/boulder-creek-ca-plumbing-septic-services) via the San Lorenzo drainage, and [Felton](/service-area/felton-ca-plumbing-septic-services) for the Highway 9 link, same county, different access roads, same need for technicians who don't get lost or give up at a locked gate.
 
-Wade's septic work in Bonny Doon is system installation, including engineered systems done alongside your engineer. We do not pump tanks.
+Wade's septic work in Bonny Doon is system installation, including engineered systems done alongside your engineer. We do not pump tanks. Ridge rebuilds and shallow-soil lots are permitted through the Santa Cruz County Environmental Health septic program, not a city building counter.
 
 ## Frequently Asked Questions
 

@@ -37,7 +37,7 @@ Wade's septic services include:
 - **County inspections and certifications** when you're buying, selling, or refinancing
 - **Filter service, risers, and alarm checks**, small upgrades that prevent expensive problems
 - **Leach field evaluation** when wet spots appear downhill from the tank or toilets back up during laundry
-- **System repair and [septic system installation](/service-offerings/septic-system-installation)**, including [engineered septic designs](/service-offerings/engineered-septic-system-installation) when Ben Lomond's slopes won't support a standard gravity layout. We work with your engineer on those designs. We do not pump tanks.
+- **System repair and [septic system installation](/service-offerings/septic-system-installation)**, including [engineered septic designs](/service-offerings/engineered-septic-system-installation) when Ben Lomond's slopes won't support a standard gravity layout. We work with your engineer on those designs. We do not pump tanks. Santa Cruz County Environmental Health reviews those hillside permits through its septic program.
 
 If your property was affected by wildfire rebuild requirements, septic setbacks and water supply upgrades often go hand in hand. We coordinate both sides so you're not solving plumbing in a vacuum.
 

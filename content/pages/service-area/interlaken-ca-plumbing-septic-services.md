@@ -49,7 +49,7 @@ The community sits between Watsonville city services and fully rural south count
 
 Older homes may have plumbing vents that no longer meet code, or additions tied into original drain lines without adequate slope. These details matter when you remodel or when recurring clogs suggest a design problem, not a one-time blockage.
 
-Wade's septic work in Interlaken is system installation, including engineered systems done alongside your engineer. We do not pump tanks.
+Wade's septic work in Interlaken is system installation, including engineered systems done alongside your engineer. We do not pump tanks. Streets that sit outside city sewer still use the Santa Cruz County Environmental Health septic program for tank and field permits.
 
 Interlaken jobs mix [drain cleaning](/service-offerings/drain-cleaning) on older additions, [septic tank inspection](/service-offerings/septic-tank-inspection-and-assessment) to confirm what the parcel actually has, and [water heater installation](/service-offerings/water-heater-installation) when hard water has worn out the tank. When the existing field cannot stay, see [septic system installation](/service-offerings/septic-system-installation).
 

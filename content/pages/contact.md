@@ -7,7 +7,7 @@ order: 7
 image: /images/team/wades-team.webp
 imageAlt: Wade's Plumbing & Septic team ready for service calls
 eyebrow: Call or Text 831.225.4344
-updated: "2026-11-26"
+updated: "2026-11-29"
 ---
 
 Call or text 831.225.4344, or email support@wadesinc.io. Quotes are free. Flat-rate pricing, quoted on site before work begins.
@@ -53,7 +53,7 @@ Look up the license on the [CSLB license check](https://www.cslb.ca.gov/OnlineSe
 
 ## Request a free quote
 
-Call or text the number on the card, or email the office. Quotes are free. Flat-rate pricing, quoted on site before work begins. If we recently finished work at your home, you can [Review us on Google](https://g.page/r/CblD5bImAMZtEAE/review).
+Call or text the number on the card, or email the office. Quotes are free. Flat-rate pricing, quoted on site before work begins. If we recently finished work at your home, [Leave us a Google review](https://g.page/r/CblD5bImAMZtEAE/review).
 
 ## Frequently Asked Questions
 

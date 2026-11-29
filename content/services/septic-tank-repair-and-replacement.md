@@ -8,82 +8,43 @@ order: 7
 image: >-
   /images/wordpress/stacked-concrete-pipes-in-an-outdoor-storage-area-surrounded-by-grass-ebc75f.webp
 imageAlt: Stacked concrete pipes for underground systems
-updated: "2026-07-30"
+updated: "2026-11-29"
 ---
 
 Wade's Plumbing & Septic repairs and replaces septic tanks for Santa Cruz County homes when a tank is cracked, outdated, or no longer meeting how the house is used. Replacements that need an engineered design are installed alongside your engineer. We do not pump tanks. Quotes are free, and pricing is a flat rate quoted on site.
 
-## Signs You Need Septic Tank Repair in Santa Cruz
+## Signs the tank needs repair or replacement
 
-Recognizing the early signs of septic tank issues can save you from more significant problems down the road. Look for these common indicators:
+- Slow drains or gurgling in more than one fixture
+- Odors at the tank or risers
+- A tank that was already emptied by a hauler and still backs up
+- Visible cracks, a collapsed lid, or a baffle that has failed
+- A bedroom or ADU addition that outgrows the permitted tank
 
-- Slow drains or gurgling sounds in pipes
-- Foul odors around your property or septic tank area
-- Lush, green grass growing rapidly over the drainfield
-- Standing water or damp spots near your septic system
+These signs do not prove the tank is full. Start with a [septic tank inspection](/service-offerings/septic-tank-inspection-and-assessment). Field problems are [leach field repair](/service-offerings/septic-tank-leach-field-repair-and-replacement). Wade's does not pump tanks.
 
-## Causes of Septic Tank Problems
+## How repair or replacement works
 
-Understanding what leads to septic tank issues can help in prevention. Common causes include:
-
-- Poor maintenance practices
-- Tree root intrusion into pipes
-- Flushing inappropriate items down the toilet
-- Excessive water usage overwhelming the system
-
-## Our Septic Tank Repair Process
-
-At Wade's Plumbing & Septic, we follow a comprehensive process to ensure effective septic tank repair or replacement:
-
-### Inspection and Diagnosis
-
-Our team conducts a thorough inspection to identify the root cause of the problem. We offer [septic tank inspection and assessment](/service-offerings/septic-tank-inspection-and-assessment) to determine the best course of action.
-
-### Repair or Replacement Decision
-
-Depending on the severity of the issue, we recommend either a repair or a complete tank replacement. We explain the options and quote a flat rate before work begins.
-
-Flat-rate pricing, quoted on site before work begins.
-
-### Implementation
-
-We handle everything from excavation to installation, ensuring that the process is smooth and causes minimal disruption to your daily life. Our team is experienced in [septic tank distribution box repair and replacement](/service-offerings/septic-tank-distribution-box-repair-and-replacement) and [pipe repair and replacement](/service-offerings/pipe-repair-and-replacement), ensuring a comprehensive service.
+1. **Inspect.** Tank, baffles, outlet, and whether the field can still accept effluent.
+2. **Decide repair versus replace.** A baffle or lid is a repair. A cracked or undersized tank is a replacement, often with Santa Cruz County Environmental Health review.
+3. **Install to the permitted plan.** Perc tests and design come from your engineer or a licensed designer when the county requires them. Wade's installs to that plan. See [septic system installation](/service-offerings/septic-system-installation).
 
 ## What affects your quote
 
-The timeline for a septic tank repair or replacement can vary based on the complexity of the issue. Most repairs are completed within a few days, while replacements might take longer. Cost factors include the extent of damage, tank size, and any additional services required such as [septic tank leach field repair and replacement](/service-offerings/septic-tank-leach-field-repair-and-replacement).
+Quotes are free. Flat-rate pricing, quoted on site before work begins. Access, tank size, whether the field stays, and county review all change the job. Timeline follows engineering and permits, not only the construction days.
 
-## Preventing Future Septic System Issues
+## Frequently Asked Questions
 
-Prevention is key to avoiding costly repairs. Consider the following tips:
+### Does Wade's empty the tank before a replacement?
 
-- Regularly schedule [septic tank maintenance and care](/service-offerings/septic-tank-maintenance-and-care)
-- Avoid flushing non-biodegradable items
-- Be mindful of water usage and fix leaks promptly
-- Consider installing a [septic tank alarm](/service-offerings/septic-tank-alarm-installation) for early warning of potential issues
+No. Wade's does not pump tanks. A licensed hauler empties the tank when that step is required. We coordinate so the install can proceed.
 
-## FAQs About Septic Tank Repair in Santa Cruz
+### Who designs a replacement tank?
 
-**How often should I have my septic tank inspected?**
+Your engineer or a licensed designer when the county requires a new plan. Wade's installs to that permitted plan and works alongside the engineer.
 
-It is recommended to have your septic system inspected every 3-5 years, depending on usage and system age.
+### How do I get a free quote?
 
-**What should I do if I notice foul odors?**
+Call [831.225.4344](tel:+18312254344) Monday to Friday, 9:00 AM to 5:00 PM, or [Get a Free Quote](/contact#quote).
 
-Call Wade's Plumbing & Septic during office hours for an inspection to determine the cause and necessary repairs.
-
-Choosing Wade's Plumbing & Septic means partnering with a trusted local expert in Santa Cruz County. Our licensed team is committed to providing responsive and reliable service. If you're facing septic system challenges, don’t wait for the problem to escalate. [Contact Wade's Plumbing & Septic](/contact) today for a consultation.
-
-## Serving Santa Cruz County, CA
-
-Wade's Plumbing & Septic proudly serves the entire Santa Cruz County area, including the communities of Santa Cruz, Watsonville, Scotts Valley, Capitola, and Aptos. Our team is committed to providing top-notch septic tank repair and replacement services to keep your systems running smoothly.
-
-We hold California contractor license CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System), ensuring that our work meets all state regulations and standards. Our office is open Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday.
-
-## Top Septic Repair & Replacement in Santa Cruz County
-
-Ensure your septic system is in top condition with our expert repair and replacement services.
-
-[Call 831.225.4344](tel:+18312254344) [Get a Free Quote](/contact#quote)
-
-Licensed Contractor: California CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System)
+California CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System). Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday. Towns are on [service areas](/service-areas).

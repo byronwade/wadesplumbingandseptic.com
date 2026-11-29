@@ -52,7 +52,7 @@ test("the received state invites a Google review without inventing ratings", () 
 	)
 	assert.ok(successHtml.includes(quoteSuccessCopy.title), successHtml)
 	assert.ok(successHtml.includes(siteConfig.googleReviewUrl), successHtml)
-	assert.ok(successHtml.includes("Review us on Google"), successHtml)
+	assert.ok(successHtml.includes("Leave us a Google review"), successHtml)
 	assert.ok(successHtml.includes(siteConfig.googleBusinessUrl), successHtml)
 	assert.doesNotMatch(
 		successHtml,

@@ -37,7 +37,7 @@ export const cityServicePages: CityServicePage[] = [
 		localAngle:
 			"Felton parcels along Highway 9 and Graham Hill often mix older tanks with redwood roots and steep access. Inspections here focus on riser access, filter condition, and whether the drainfield can still accept effluent on clay and hillside soils.",
 		commonIssues: [
-			"Missing or buried lids that make pumping hard after storms",
+			"Missing or buried lids that make tank access hard after storms",
 			"Root intrusion near older clay laterals",
 			"Uneven distribution on sloped drainfields",
 			"Real-estate deadlines needing inspection documentation",

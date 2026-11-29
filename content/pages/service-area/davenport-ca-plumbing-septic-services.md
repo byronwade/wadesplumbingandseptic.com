@@ -8,7 +8,7 @@ eyebrow: "Davenport, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: "Coastal North Coast landscape near Davenport, California along Highway 1"
-updated: "2026-11-27"
+updated: "2026-11-29"
 ---
 
 Davenport sits where the Santa Cruz Mountains meet the Pacific, Highway 1, coastal fog, winter wind, and a scatter of homes that range from historic beach cottages to hillside ranches looking down on the ocean. It doesn't feel like the San Lorenzo Valley, and it shouldn't be serviced like Felton with a salt-air discount. Metal corrodes faster. Foundations shift in marine clay. Septic systems perch on slopes above the dairy flats and creek drainages, permitted under rules that account for coastal soils and seasonal groundwater.
@@ -51,7 +51,7 @@ Wind exposure, salt air, and marine-layer humidity differentiate Davenport from 
 
 We also serve neighbors in [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services) to the south and Bonny Doon to the east, linked by Highway 1 and shared county permitting, distinct in daily living.
 
-Wade's septic work in Davenport is system installation, including engineered systems done alongside your engineer. We do not pump tanks.
+Wade's septic work in Davenport is system installation, including engineered systems done alongside your engineer. We do not pump tanks. North Coast parcels sit in unincorporated county, so tank and field permits go through Santa Cruz County Environmental Health's septic program, not a city sewer desk.
 
 ## Frequently Asked Questions
 

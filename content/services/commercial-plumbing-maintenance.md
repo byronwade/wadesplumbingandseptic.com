@@ -8,78 +8,45 @@ category: Commercial
 order: 20
 image: /images/work/commercial-plumbing-installation.webp
 imageAlt: Commercial plumbing installation
-updated: "2026-11-26"
+updated: "2026-11-29"
 ---
 
-Commercial plumbing maintenance for Santa Cruz County businesses is scheduled inspection and repair of the fixtures, drains, water heaters, and supply lines a shop or kitchen relies on. Wade's Plumbing & Septic walks the property, notes what is wearing out, and quotes a flat rate before any work begins.
+Commercial plumbing maintenance for Santa Cruz County businesses is scheduled inspection and repair of the fixtures, drains, water heaters, and supply lines a shop or kitchen relies on. Wade's Plumbing & Septic walks the property, notes what is wearing out, and quotes a flat rate before any work begins. Quotes are free.
 
-This service is for Santa Cruz County homes and selected nearby foothill addresses. Quotes are free.
+## Signs the business plumbing needs a maintenance visit
 
-## Signs You Need Business Plumbing Service
+- Slow drains or odors that return between cleanings
+- Water heaters that rumble, leak, or cannot keep up during a shift
+- Restroom fixtures that will not shut off
+- A water bill that jumped without a matching change in hours
+- A health or fire inspection that flagged plumbing, backflow, or floor drains
 
-Recognizing the signs of plumbing issues early can save time and money. Here are some indicators that it's time for a professional assessment:
+Related work: [commercial drain cleaning](/service-offerings/commercial-drain-cleaning), [grease trap cleaning](/service-offerings/grease-trap-cleaning), and [backflow prevention testing](/service-offerings/backflow-prevention-testing).
 
-- Unusual noises from pipes or fixtures
-- Slow drains or frequent clogs
-- Unexplained increases in water bills
-- Water discoloration or poor water pressure
-- Persistent odors from drains
+## How a maintenance visit works
 
-## Common Causes of Business Plumbing Problems
+1. **Walk the building.** Kitchens, restrooms, water heaters, hose bibs, and any backflow assemblies.
+2. **List what is due.** Cleaning, a failing fixture, or a heater that should be replaced, each as its own line item.
+3. **Quote, then do the agreed work.** Flat-rate before wrenches come out. No bundled "package" that hides extra jobs.
 
-Understanding the common causes of plumbing issues can help in preventing them. Frequent causes include:
-
-- **Clogged drains:** Build-up of grease, food particles, or foreign objects can lead to blockages.
-- **Corroded pipes:** Aging pipes may corrode, leading to leaks or bursts.
-- **Backflow issues:** Faulty backflow preventers can cause contamination of clean water supplies.
-- **High water pressure:** Excessive pressure can damage pipes and fixtures.
-
-## Our Business Plumbing Care Process
-
-At Wade's Plumbing & Septic, our comprehensive maintenance process includes:
-
-- **Inspection:** Thorough inspection of all plumbing fixtures, water heaters, and drainage systems.
-- **[Backflow prevention testing](/service-offerings/backflow-prevention-testing):** Ensuring backflow preventers are functioning correctly to prevent contamination.
-- **Cleaning:** Regular [commercial drain cleaning](/service-offerings/commercial-drain-cleaning) to maintain flow and prevent clogs.
-- **Repairs:** Immediate addressing of any detected issues such as leaks or faulty fixtures.
-- **Customized scheduling:** Maintenance schedules are tailored to your business's specific needs.
+Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday. We schedule around the hours you can shut equipment down.
 
 ## What affects your quote
 
-### How Often Should Maintenance Be Scheduled?
+Quotes are free. Flat-rate pricing, quoted on site before work begins. Building size, kitchen versus office, and whether the visit is inspection-only or includes repairs all change the scope.
 
-Regular maintenance should be scheduled annually, but high-usage facilities might require more frequent checks. Our experts will help determine the best timeline for your business.
+## Frequently Asked Questions
 
-Flat-rate pricing, quoted on site before work begins.
+### Do you offer a set annual contract?
 
-What goes into the quote:
+We can put visits on a calendar after we have seen the building. The work on each visit is still quoted as a flat rate before it starts.
 
-- Size and complexity of the plumbing system
-- Frequency of maintenance visits
-- Specific services required during each visit
+### Can you service a restaurant and an office in the same trip?
 
-## Preventing Plumbing Issues
+Yes, if both addresses are in the mapped [service area](/service-areas) and the schedule allows. Confirm both addresses when you call.
 
-Preventative measures are crucial in avoiding costly repairs. Here are some tips to maintain your plumbing system:
+### How do I get a free quote?
 
-- Regularly schedule [drain line inspections](/service-offerings/drain-line-inspection) to catch issues early.
-- Ensure employees are aware of proper disposal practices to prevent clogs.
-- Consider installing [backflow prevention devices](/service-offerings/backflow-prevention-installation) to safeguard your water supply.
+Call [831.225.4344](tel:+18312254344) Monday to Friday, 9:00 AM to 5:00 PM, or [Get a Free Quote](/contact#quote).
 
-## FAQs About Business Plumbing Care
-
-**Why is regular maintenance important?** Regular maintenance prevents major disruptions by catching small issues before they escalate.
-
-**How do I know if I need a plumber's help?** If you're experiencing any of the signs listed above, it’s time to [contact Wade's Plumbing & Septic](/contact).
-
-Choosing Wade's Plumbing & Septic for your commercial plumbing maintenance needs ensures expert service from experienced professionals. We are licensed, local, and always ready to respond to the unique demands of businesses across Santa Cruz County. Let us help you maintain a reliable plumbing system that supports your operations. For more information or to schedule a service, [contact us today](/contact).
-
-Professional Solutions for Your Business
-
-## Expert Commercial Plumbing Services
-
-Ensure your business operates smoothly with our reliable commercial plumbing solutions in Santa Cruz County.
-
-[Call 831.225.4344](tel:+18312254344) [Get a Free Quote](/contact#quote)
-
-Licensed Contractor: California CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System)
+California CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System). Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday.

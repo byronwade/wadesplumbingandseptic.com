@@ -5,7 +5,7 @@ eyebrow: Day Valley, CA
 order: 50
 image: /images/locations/river-and-redwoods.webp
 imageAlt: Oak-studded hills and equestrian properties in Day Valley, Santa Cruz County
-updated: "2026-11-28"
+updated: "2026-11-29"
 ---
 
 Day Valley occupies the oak-covered hills between Aptos and the Santa Cruz Mountains, a landscape of winding roads, horse properties, larger residential lots, and homes built to blend into the woodland rather than dominate it. Day Valley Road and connecting lanes serve a community where septic systems, private wells, and barn plumbing are as common as suburban sewer lines are elsewhere.
@@ -51,7 +51,7 @@ Access matters. Some Day Valley driveways are long, narrow, and steep. Service t
 
 The area sits between Aptos flatlands and mountain communities like Corralitos and the San Lorenzo Valley. Soil and elevation change quickly; what works on a valley lot may not apply on your hillside parcel.
 
-Wade's septic work in Day Valley is system installation, including engineered systems done alongside your engineer. We do not pump tanks.
+Wade's septic work in Day Valley is system installation, including engineered systems done alongside your engineer. We do not pump tanks. Horse-property setbacks from wells and creeks are reviewed by Santa Cruz County Environmental Health's septic program before a field can be replaced.
 
 Day Valley visits commonly cover [leak detection](/service-offerings/leak-detection) on long laterals, [drain cleaning](/service-offerings/drain-cleaning) on hillside drain lines, and [engineered septic installation](/service-offerings/engineered-septic-system-installation) when rock or slope rules out a standard field.
 

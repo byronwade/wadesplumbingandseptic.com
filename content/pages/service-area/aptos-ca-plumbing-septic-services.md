@@ -7,7 +7,7 @@ eyebrow: "Aptos, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp
 imageAlt: Redwood and creek landscape typical of Aptos hillside properties
-updated: "2026-11-27"
+updated: "2026-11-29"
 ---
 
 Aptos stretches from the Seascape bluffs and retail corridor along Aptos Creek Road up into redwood country toward the Forest of Nisene Marks and the hills above Valencia School. That range (flat coastal subdivisions, 1970s ranch neighborhoods, and wooded parcels on steep grades), means two houses on the same ZIP code can have completely different plumbing and wastewater setups.
@@ -40,7 +40,7 @@ We provide:
 - [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems
 - Coordination with [engineered septic solutions](/service-offerings/engineered-septic-system-installation) when slope, setbacks, or poor percolation limit standard trenches. We work with your engineer. We do not pump tanks.
 
-Sewer does exist along parts of the main corridors. If you are unsure what serves your parcel, we can help clarify before you budget a remodel or ADU.
+Sewer does exist along parts of the main corridors. If you are unsure what serves your parcel, we can help clarify before you budget a remodel or ADU. Septic permits and major repairs in Aptos go through the Santa Cruz County Environmental Health septic program, including hillside and Larkin Valley parcels.
 
 ## Roots, Slopes, and Winter Runoff
 

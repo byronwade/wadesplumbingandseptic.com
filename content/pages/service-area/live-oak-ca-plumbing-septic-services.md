@@ -9,7 +9,7 @@ image: /images/locations/river-and-redwoods.webp
 imageAlt: >-
   Live Oak neighborhood between Santa Cruz and Capitola with mixed residential
   housing
-updated: "2026-11-27"
+updated: "2026-11-29"
 ---
 
 Live Oak is the unincorporated stretch most people drive through without naming, until they own a house here. Soquel Drive and Portola Drive carry steady traffic past 1950s ranch homes, newer infill, and pockets that still feel rural a few blocks off the main roads. You are close enough to Seabright and Capitola for a short bike ride, but far enough from city hall that sewer versus septic answers come from county records, not a quick online map.
@@ -47,7 +47,7 @@ Live Oak's location means marine fog rolls in regularly, keeping crawlspaces dam
 
 Proximity to the coast adds mild salt exposure on exterior fixtures for homes west of the freeway. Winter storms test outdoor drains and downspout tie-ins, especially where owners added patio slabs without updating slope. We look at the whole path water takes, not just the fixture that complained first.
 
-Wade's septic work in Live Oak is system installation, including engineered systems done alongside your engineer. We do not pump tanks.
+Wade's septic work in Live Oak is system installation, including engineered systems done alongside your engineer. We do not pump tanks. Remaining septic parcels here are unincorporated county, so replacements go through the Santa Cruz County Environmental Health septic program rather than a city sewer extension by default.
 
 ## Frequently Asked Questions
 

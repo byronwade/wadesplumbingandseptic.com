@@ -8,85 +8,43 @@ order: 11
 image: >-
   /images/wordpress/close-up-view-of-an-industrial-plumbing-system-featuring-a-pressure-gauge-and-steel-pipes-040c6c.webp
 imageAlt: Industrial plumbing with pressure gauge
-updated: "2026-07-30"
+updated: "2026-11-29"
 ---
 
 High-pressure jetting of septic and effluent lines for Santa Cruz County homes clears roots, sludge, and buildup in the pipes, not the tank. Wade's Plumbing & Septic does not pump tanks. If the line problem points to a new or replacement system, we install it alongside your engineer. Quotes are free, and pricing is a flat rate quoted on site.
 
-## Understanding High Pressure Jetting for Septic Lines
+## Signs the septic lines need jetting
 
-High pressure jetting septic lines involves the use of advanced equipment that directs powerful jets of water into your septic lines. This method is highly effective in breaking down and washing away accumulated debris, including biomat, roots, and other obstructions. Regular jetting not only restores your system's efficiency but also prevents future backups and potential failures.
+- Slow drains in more than one fixture after the tank was recently serviced by a hauler
+- Gurgling at toilets when laundry runs
+- Odors at the tank outlet or along the field laterals
+- A camera that shows roots or sludge in the outlet or distribution lines
+- Recurring backups that snaking does not hold
 
-## Signs You Need High Pressure Jetting
+House drains on a sewer connection are [hydro jetting](/service-offerings/hydro-jetting). A failed field is [leach field repair](/service-offerings/septic-tank-leach-field-repair-and-replacement). Jetting a pipe does not repair soil that no longer percolates.
 
-Recognizing the signs that your septic system needs professional attention can save you from more severe issues. Look out for these indicators:
+## How septic-line jetting works
 
-- Slow draining sinks, toilets, or bathtubs
-- Unpleasant odors emanating from drains or the yard
-- Gurgling sounds in plumbing fixtures
-- Frequent backups or overflows
-
-If you notice any of these issues, it's time to consider high pressure jetting septic lines for your property.
-
-## Causes of Septic Line Blockages
-
-### Common Culprits
-
-Septic line blockages can occur due to several reasons, including:
-
-- Accumulation of grease, fats, and oils
-- Intrusion of tree roots into septic lines
-- Buildup of solid waste and biomat
-- Flushing non-biodegradable items like wipes and feminine products
-
-Addressing these issues with high pressure jetting can prevent the need for more invasive solutions like [septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement).
-
-## The High Pressure Jetting Process
-
-At Wade's Plumbing & Septic, our trained technicians follow a meticulous process to ensure thorough cleaning of your septic lines:
-
-- Initial inspection to assess the condition of your septic lines
-- Insertion of a high-pressure hose into the lines
-- Application of water jets to dislodge and wash away obstructions
-- Final inspection to confirm restored flow and system integrity
-
-This professional service is a cornerstone of effective [septic tank maintenance and care](/service-offerings/septic-tank-maintenance-and-care), ensuring your system operates smoothly.
+1. **Confirm it is the line, not the tank.** We look at the outlet, filter, and laterals. Wade's does not pump tanks.
+2. **Camera when we need a picture.** See [video inspections](/service-offerings/video-inspections).
+3. **Jet and re-check flow.** High-pressure water in the pipe, then a look at whether the field is still accepting effluent.
 
 ## What affects your quote
 
-Quotes are free. Flat-rate pricing, quoted on site before work begins. Clearing the lines can prevent a later [failed septic repair replacement](/service-offerings/septic-tank-leach-field-repair-and-replacement). The process typically takes a few hours.
+Quotes are free. Flat-rate pricing, quoted on site before work begins. Access, how far the blockage sits, and whether laterals have to be opened all change the visit.
 
-Flat-rate pricing, quoted on site before work begins.
+## Frequently Asked Questions
 
-## Preventing Future Blockages
+### Is jetting the same as pumping the tank?
 
-Regular maintenance and mindful usage can help maintain your septic system's health:
+No. Jetting cleans pipes. Emptying the tank is a different company. Wade's does not pump tanks.
 
-- Schedule periodic high pressure jetting services
-- Avoid flushing non-biodegradable items
-- Limit the use of chemical drain cleaners
-- Monitor water usage to prevent overloading the system
+### Can jetting fix a soggy drainfield?
 
-For comprehensive care, consider exploring [septic filter cleaning and replacement](/service-offerings/septic-filter-cleaning-and-replacement) services.
+Only if the laterals are blocked. If the soil is saturated or failed, the field needs repair or replacement, often with your engineer and Santa Cruz County Environmental Health.
 
-## FAQs About High Pressure Jetting
+### How do I get a free quote?
 
-**How often should I schedule high pressure jetting?**
+Call [831.225.4344](tel:+18312254344) Monday to Friday, 9:00 AM to 5:00 PM, or [Get a Free Quote](/contact#quote).
 
-It depends on your system's usage and condition, but generally every 1-3 years is recommended.
-
-**Is high pressure jetting safe for all septic systems?**
-
-Yes, it's safe for most systems, including engineered septic systems. Our team is equipped to handle the specific needs of your system.
-
-At Wade's Plumbing & Septic, we pride ourselves on providing reliable and efficient high pressure jetting septic lines services to Santa Cruz County residents. our licensed professionals are ready to help you maintain a healthy septic system. **Contact Wade's Plumbing & Septic** today to schedule your service or to learn more about how to maintain septic tank health. Trust us to keep your septic system running smoothly and efficiently.
-
-## Serving Santa Cruz County, CA
-
-Wade's Plumbing & Septic proudly serves the entire Santa Cruz County area, including the communities of Santa Cruz, Watsonville, Capitola, Scotts Valley, and Aptos. Our team is equipped to handle all your high-pressure septic jetting needs with precision and care.
-
-We are a licensed contractor with California contractor license CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System), ensuring that you receive the highest quality service from licensed crew.
-
-Our office hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday.
-
-Whether you're in the heart of Santa Cruz or the surrounding areas, Wade's Plumbing & Septic is your trusted partner for all septic services.
+California CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System). Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday.

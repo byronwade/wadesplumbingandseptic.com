@@ -5,7 +5,7 @@ eyebrow: Corralitos, CA
 order: 50
 image: /images/locations/santa-cruz-plumber.webp
 imageAlt: Corralitos orchard and hillside countryside in Santa Cruz County
-updated: "2026-11-28"
+updated: "2026-11-29"
 ---
 
 Corralitos is apple country, wine country, and quiet hillside living rolled into one, a rural corridor between Watsonville and Aptos where Corralitos Road winds past orchards, tasting rooms, horse properties, and homes on acreage tucked into oak and madrone woodland. Properties here are spread out, often on septic, frequently on wells, and built to take advantage of views that come with slopes, trees, and seasonal creeks.
@@ -51,7 +51,7 @@ Corralitos roads can be narrow and steep. We plan truck access for septic work a
 
 Fire-season awareness matters here too. Hose bibs, backup water supplies, and exterior plumbing should be maintained and tested before summer, not after a red-flag warning.
 
-Wade's septic work in Corralitos is system installation, including engineered systems done alongside your engineer. We do not pump tanks.
+Wade's septic work in Corralitos is system installation, including engineered systems done alongside your engineer. We do not pump tanks. Orchard and hillside replacements are permitted through the Santa Cruz County Environmental Health septic program, including setbacks from wells and seasonal creeks.
 
 Orchard and hillside Corralitos calls often start with a [sewer camera inspection](/service-offerings/sewer-camera-inspection) for root intrusion, [water heater installation](/service-offerings/water-heater-installation) on well water, or [engineered septic installation](/service-offerings/engineered-septic-system-installation) when slope or setbacks block a conventional field.
 

@@ -36,7 +36,7 @@ Wade's septic work in Felton includes:
 - **Inspections and certifications** for real estate, refinancing, or county requirements
 - **Riser installs, alarms, and effluent filters** so you can maintain the system without digging up the yard each time
 - **Drainfield troubleshooting**, surfacing effluent, slow drains throughout the house, or odors near the leach area. See [saturated drainfield care](/saturated-drainfield-rainy-season-santa-cruz)
-- **Repairs, replacements, and [septic system installation](/service-offerings/septic-system-installation)**, including coordination with [engineered septic systems](/service-offerings/engineered-septic-system-installation) when Felton's slopes and setbacks demand an alternative design. We work with your engineer. We do not pump tanks.
+- **Repairs, replacements, and [septic system installation](/service-offerings/septic-system-installation)**, including coordination with [engineered septic systems](/service-offerings/engineered-septic-system-installation) when Felton's slopes and setbacks demand an alternative design. We work with your engineer. We do not pump tanks. Those permits go through the Santa Cruz County Environmental Health septic program.
 
 Steep lots near the river corridor can limit conventional leach field placement. We explain what the county will approve and what your property can support, before you spend money on a plan that won't pass.
 

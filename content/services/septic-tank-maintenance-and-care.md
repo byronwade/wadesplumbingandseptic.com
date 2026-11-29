@@ -7,64 +7,53 @@ category: Septic
 order: 16
 image: /images/work/new-construction-rough-in.webp
 imageAlt: New construction plumbing rough-in
-updated: "2026-10-20"
+updated: "2026-11-29"
 ---
 
-Septic system care for Santa Cruz County homes includes inspections, filter service, troubleshooting, and repairs that protect the tank and drainfield. Wade's Plumbing & Septic does not pump septic tanks; for routine pumping you will need a pumping company. If you need an inspection, a repair, or help planning a replacement, including engineered installation with your engineer, call 831.225.4344 during office hours.
+Septic system care for Santa Cruz County homes includes inspections, filter service, troubleshooting, and repairs that protect the tank and drainfield. Wade's Plumbing & Septic does not pump septic tanks; for emptying you will need a pumping company. If you need an inspection, a repair, or help planning a replacement, including engineered installation with your engineer, call 831.225.4344 during office hours. Quotes are free.
 
-This service is for Santa Cruz County homes and selected nearby foothill addresses. Quotes are free.
+## What septic maintenance involves
 
-## Why Choose Wade's Plumbing & Septic for Septic Tank Maintenance?
-
-Wade's Plumbing & Septic cares for Santa Cruz County septic systems with inspections, filter service, and repairs. We do not pump tanks. Quotes are free.
-
-## Understanding Septic Tank Maintenance: What It Involves
-
-Septic tank maintenance involves a series of inspections, cleanings, and adjustments that keep your system running smoothly. Our maintenance program includes:
-
-- Thorough tank inspection
-- Effluent filter cleaning and replacement
+- Tank and baffle inspection
+- [Effluent filter cleaning or replacement](/service-offerings/septic-filter-cleaning-and-replacement)
 - Riser and lid checks
-- Pump and alarm testing for advanced systems
-- Drainfield evaluation
+- Pump and alarm testing on advanced systems
+- Drainfield look for wet ground or odors
 
-Regular maintenance extends the life of your septic system, prevents blockages, and ensures compliance with local regulations. For more detailed guidance, visit our [septic tank care and maintenance guide](/proper-care-and-maintenance-of-your-septic-tank-a-comprehensive-guide).
+EPA's homeowner guidance is a typical emptying interval of three to five years, based on household size and tank size. Wade's does not pump tanks. Book a licensed liquid waste hauler. Santa Cruz County Environmental Health publishes a list of permitted pumper companies.
 
-## Signs You Need Septic Tank Maintenance
+For a longer homeowner guide, see [how to maintain your septic tank](/how-to-maintain-your-septic-tank-for-long-term-performance).
 
-Recognizing the signs of a failing septic system can save you from costly repairs. Look for:
+## Signs the system needs a maintenance visit
 
-- Slow draining sinks and toilets
-- Unpleasant odors around the septic tank or drainfield
-- Standing water in the yard
-- Gurgling sounds in the plumbing system
+- Slow drains in more than one fixture
+- Odors at the tank or field
+- An alarm on a pumped or engineered system
+- No record of the last inspection or filter service
+- A sale or ADU that will put more load on the tank
 
-If you notice any of these signs, it's crucial to schedule a septic tank inspection promptly. Our [septic tank inspection and assessment](/service-offerings/septic-tank-inspection-and-assessment) services can diagnose and address issues before they escalate.
+## How a maintenance visit works
 
-### Causes of Septic System Failures
-
-Several factors can lead to septic system failures, including improper maintenance, excessive water usage, and flushing non-biodegradable items. Understanding these causes helps in preventing future issues and maintaining a healthy septic system.
+1. **Open what we can reach.** Risers make this faster; buried lids may need [riser installation](/service-offerings/septic-tank-riser-installation).
+2. **Service the filter and record levels.** We tell you if a hauler should empty the tank. We do not do that pumping.
+3. **Flag repairs.** Distribution box, field, or [septic system installation](/service-offerings/septic-system-installation) with your engineer when the existing system cannot stay.
 
 ## What affects your quote
 
-Quotes are free. Flat-rate pricing, quoted on site before work begins. Regular inspections and filter service protect the tank and field. We document the work and the system's condition. Wade's does not pump tanks.
+Quotes are free. Flat-rate pricing, quoted on site before work begins. Access, extra tanks, and whether a camera of the laterals is added all change the visit.
 
-Flat-rate pricing, quoted on site before work begins.
+## Frequently Asked Questions
 
-## Frequently Asked Questions About Septic Tank Maintenance
+### How often should I schedule septic maintenance?
 
-- **How often should I schedule septic tank maintenance?** Generally, every 3-5 years, but frequency may vary based on system usage and size.
-- **What are the benefits of regular septic maintenance?** It prevents system failures, extends system life, and ensures regulatory compliance.
-- **Can I perform maintenance myself?** While basic tasks can be done by homeowners, professional maintenance is recommended for thoroughness and safety.
+Inspections and filter service belong on a real calendar. Emptying is a separate hauler visit, often every three to five years. Wade's does not pump tanks.
 
-Regular septic tank maintenance is vital for the health and functionality of your system. Trust Wade's Plumbing & Septic to provide expert care and guidance. To learn more about how to maintain your septic tank, visit our [How to Maintain Your Septic Tank for Long-Term Performance](/how-to-maintain-your-septic-tank-for-long-term-performance).
+### Can I do this myself?
 
-For all your septic system needs in Santa Cruz County, California, contact Wade's Plumbing & Septic. Our dedicated team is ready to assist you with reliable service, expert advice, and customized maintenance plans. Call us today to schedule your septic tank maintenance and ensure your system is running at its best.
+Opening a tank has gas and structural risk. A wrong pull on the filter can send solids to the field. Hire a crew for the tank opening.
 
-## Expert Septic Maintenance in Santa Cruz County, CA
+### How do I get a free quote?
 
-Ensure the longevity and efficiency of your septic system with our professional maintenance services.
+Call [831.225.4344](tel:+18312254344) Monday to Friday, 9:00 AM to 5:00 PM, or [Get a Free Quote](/contact#quote).
 
-[Call 831.225.4344](tel:+18312254344) [Get a Free Quote](/contact#quote)
-
-Licensed Contractor: California CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System)
+California CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System). Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday.

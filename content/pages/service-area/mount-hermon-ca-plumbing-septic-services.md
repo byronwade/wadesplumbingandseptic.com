@@ -8,7 +8,7 @@ eyebrow: "Mount Hermon, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp
 imageAlt: Forested residential roads near Mount Hermon and Scotts Valley border
-updated: "2026-11-27"
+updated: "2026-11-29"
 ---
 
 Mount Hermon is its own pocket of the Santa Cruz Mountains, tucked off Graham Hill Road between Scotts Valley and the San Lorenzo Valley, shaded by second-growth redwoods, known to most outsiders for the conference grounds and to residents for quiet roads, dark nights, and infrastructure that doesn't behave like town.
@@ -47,7 +47,7 @@ Redwood root balls don't stop at the property pin on the map. We've replaced lat
 
 Mount Hermon draws mail from Scotts Valley but lives like the mountains. We routinely work in [Felton](/service-area/felton-ca-plumbing-septic-services), [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services), and [Zayante](/service-area/zayante-ca-plumbing-septic-services), neighbors who share wells, watershed, and septic realities.
 
-Wade's septic work in Mount Hermon is system installation, including engineered systems done alongside your engineer. We do not pump tanks.
+Wade's septic work in Mount Hermon is system installation, including engineered systems done alongside your engineer. We do not pump tanks. Conference-ground and hillside systems are still county septic work: Santa Cruz County Environmental Health reviews the permit, and Wade's installs to the plan.
 
 ## Frequently Asked Questions
 

@@ -7,70 +7,43 @@ category: Plumbing
 order: 39
 image: /images/work/tankless-water-heater-installation.webp
 imageAlt: Whole-home water equipment
-updated: "2026-11-26"
+updated: "2026-11-29"
 ---
 
-Water softener maintenance for Santa Cruz County homes is inspection and service of the brine tank, injector, and control head so a salt system keeps working. Wade's Plumbing & Septic checks the unit, cleans serviceable parts, and tells you if a repair or replacement is due.
+Water softener maintenance for Santa Cruz County homes is inspection and service of the brine tank, injector, and control head so a salt system keeps working. Wade's Plumbing & Septic checks the unit, cleans serviceable parts, and tells you if a repair or replacement is due. Quotes are free.
 
-This service is for Santa Cruz County homes and selected nearby foothill addresses. Quotes are free.
+## Signs the softener needs service
 
-## Signs You Need Water Softener Maintenance
+- Spots on dishes and fixtures that had been under control
+- Soap that will not lather
+- A salty taste at the tap
+- The unit not regenerating, or regenerating without softening
+- A brine tank with a salt bridge or standing water that does not drop
 
-Recognizing the signs that your water softener requires maintenance can prevent costly repairs. Common indicators include:
+New filtration (not softening) is [water filtration system installation](/service-offerings/water-filtration-system-installation). Santa Cruz County Environmental Health says softener brine shall not go to a septic system. If the house is on septic, confirm an approved discharge path before we service or add a salt system.
 
-- Hard water spots on dishes and fixtures
-- Reduced water pressure
-- Soap not lathering properly
-- Unusual salty taste in water
+## How a maintenance visit works
 
-These signs suggest that your system may not be functioning optimally and could benefit from professional attention.
-
-## Common Causes of Water Softener Issues
-
-Several factors can contribute to water softener problems, including:
-
-- **Salt bridges:** Hardened salt can form a crust, preventing proper regeneration.
-- **Resin bed contamination:** Over time, the resin bed may become clogged with minerals.
-- **Component wear:** Parts like the venturi valve may wear out and need cleaning or replacement.
-
-## Our Water Softener Maintenance Process
-
-At Wade's Plumbing & Septic, our water softener maintenance service involves a thorough inspection and cleaning process, ensuring every component is checked and serviced:
-
-### Step-by-Step Maintenance
-
-- **Inspection:** We start by inspecting all system components for wear and damage.
-- **Tank Cleaning:** The brine tank is emptied and cleaned to prevent salt bridges.
-- **Venturi Valve Cleaning:** We clean the venturi valve to ensure effective water flow.
-- **Cycle Testing:** All cycle times are tested to confirm proper operation.
-- **Resin Bed Sanitization:** The resin bed is sanitized to maintain efficiency.
+1. **Inspect the head, brine tank, and bypass.** Salt bridges, stuck valves, and failed injectors are the usual finds.
+2. **Clean what can be cleaned.** Brine tank, venturi or injector, and a regeneration cycle when the unit will run.
+3. **Tell you what is left.** A worn control head or a resin bed that will not recover is a replacement quote, not another cleaning.
 
 ## What affects your quote
 
-Water softener maintenance is typically recommended annually, although frequency may vary based on water hardness and usage. Costs can depend on the system's condition and specific requirements. Our team provides flat-rate pricing quoted on site and detailed estimates, ensuring no surprises.
+Quotes are free. Flat-rate pricing, quoted on site before work begins. Access, whether the brine tank has to be emptied, and whether parts have failed all change the visit.
 
-Flat-rate pricing, quoted on site before work begins.
+## Frequently Asked Questions
 
-## Preventing Water Softener Problems
+### Can a house on septic keep a salt softener?
 
-Preventative measures can prolong the life of your water softener. Regular maintenance, using high-quality salt, and ensuring proper system settings can make a significant difference. For more complex issues, our experts are equipped to handle [pipe repair and replacement](/service-offerings/pipe-repair-and-replacement) if needed.
+Only with an approved discharge that is not the septic tank. County Environmental Health documents why brine harms tanks and leach fields. We will not route softener waste into a septic system.
 
-## FAQs About Water Softener Maintenance
+### Do you add salt for me?
 
-**How often should water softener maintenance be performed?** Ideally, maintenance should occur annually, but this can vary based on specific conditions.
+We can fill the tank during a visit if you have salt on site. Ongoing salt delivery is not a Wade's service.
 
-**Can I perform maintenance myself?** While some basic tasks can be DIY, professional maintenance ensures a thorough check and avoids potential damage.
+### How do I get a free quote?
 
-**What if my water still feels hard?** There could be other plumbing issues. Consider our [leak detection service](/service-offerings/leak-detection) to rule out other problems.
+Call [831.225.4344](tel:+18312254344) Monday to Friday, 9:00 AM to 5:00 PM, or [Get a Free Quote](/contact#quote).
 
-Choose Wade's Plumbing & Septic for your water softener maintenance needs in Santa Cruz County, California. Our experienced and licensed team is dedicated to providing responsive and reliable service. Contact us today to schedule your maintenance, ensuring your system operates efficiently and effectively. Trust us to keep your water softener in top condition, supporting a smooth and hassle-free plumbing system.
-
-## Reliable Water Softener Maintenance
-
-Ensure your water treatment system operates at peak performance with our expert maintenance services in Santa Cruz County.
-
-[Call Us](tel:+18312254344) [Get a Free Quote](/contact#quote)
-
-Licensed Contractor: California CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System)
-
-Scheduling: Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday.
+California CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System). Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday.

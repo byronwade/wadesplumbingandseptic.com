@@ -8,7 +8,7 @@ eyebrow: "Lompico, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp
 imageAlt: Rural forest roads and mountain homes in the Lompico community near Zayante
-updated: "2026-11-27"
+updated: "2026-11-29"
 ---
 
 Lompico is one of those Santa Cruz County places you commit to. The road in, the community's own character, homes set back among madrone and redwood on parcels that were never meant for tract-housing infrastructure. There is no city water main waiting at the corner. Sewer doesn't exist. Your plumbing and septic system _is_ your utility company, and when it fails, you're not calling a municipal crew.
@@ -53,7 +53,7 @@ Steep lots send effluent where gravity prefers. A drainfield that worked at inst
 
 Residents share roads and watershed with [Zayante](/service-area/zayante-ca-plumbing-septic-services) and shop through [Boulder Creek](/service-area/boulder-creek-ca-plumbing-septic-services) for daily life. We cover both from the same mountain crew.
 
-Wade's septic work in Lompico is system installation, including engineered systems done alongside your engineer. We do not pump tanks.
+Wade's septic work in Lompico is system installation, including engineered systems done alongside your engineer. We do not pump tanks. Narrow canyon lots still need Santa Cruz County Environmental Health septic-program review when a field cannot be replaced in kind.
 
 ## Frequently Asked Questions
 

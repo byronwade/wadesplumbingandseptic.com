@@ -29,7 +29,7 @@ Hillside homes often have multiple levels, which means vent stacks, drain slopes
 
 ## Septic services in Pasatiempo
 
-The majority of Pasatiempo properties are on sewer service through the local sanitation district, not private septic. If your home is sewer-connected, septic pumping and tank maintenance do not apply; your focus is lateral line condition, cleanouts, and connection points where tree roots or ground movement can cause problems.
+The majority of Pasatiempo properties are on sewer service through the local sanitation district, not private septic. If your home is sewer-connected, tank emptying and septic maintenance do not apply; your focus is lateral line condition, cleanouts, and connection points where tree roots or ground movement can cause problems.
 
 A small number of Pasatiempo-area parcels on the community's edges or on adjacent undeveloped lots may still operate on septic. If you are unsure which system serves your address, we can verify during a service visit. For properties on septic, we provide:
 
@@ -49,7 +49,7 @@ The golf course and canyon drainage patterns influence storm runoff on some lots
 
 Many Pasatiempo homes have been renovated multiple times. Kitchen and bath upgrades without full drain reconfiguration can leave you with undersized lines or improper venting. We flag these issues when we see them.
 
-Wade's septic work in Pasatiempo is system installation, including engineered systems done alongside your engineer. We do not pump tanks.
+Wade's septic work in Pasatiempo is system installation, including engineered systems done alongside your engineer. We do not pump tanks. Edge parcels that are still onsite go through the Santa Cruz County Environmental Health septic program rather than the sanitation district.
 
 Most Pasatiempo homes are on sewer, so we see [drain cleaning](/service-offerings/drain-cleaning) and [sewer camera inspection](/service-offerings/sewer-camera-inspection) for recurring backups, plus [leak detection](/service-offerings/leak-detection) after kitchen and bath remodels. Septic work is the exception on edge parcels; those jobs go through [septic system installation](/service-offerings/septic-system-installation).
 
