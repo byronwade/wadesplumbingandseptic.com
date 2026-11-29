@@ -85,7 +85,7 @@ export default function FactsPage() {
 			</section>
 			<GoogleReviewInvite message="If we recently finished plumbing or septic work at your home, you can leave us a review on Google." />
 			<ContactCta
-				description="Call during office hours or request a free quote. Flat-rate pricing, quoted on site before work begins."
+				description="Call or email during office hours for a free quote. Flat-rate pricing, quoted on site before work begins."
 				title="Ready for a free quote?"
 			/>
 			<JsonLd

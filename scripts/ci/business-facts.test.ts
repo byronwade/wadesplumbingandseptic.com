@@ -203,3 +203,16 @@ test("a scheduling CTA is extracted without requiring a rating or testimonial", 
 	assert.equal(result.content.trim(), "Intro.")
 	assert.deepEqual(result.conversion.testimonials, [])
 })
+
+test("stripping Get a Free Quote does not leave Quotes are free colon", () => {
+	const result = extractContentConversion(
+		"Intro.\n\n## Schedule Service in Santa Cruz\n\nWade's Plumbing & Septic serves Santa Cruz and neighboring communities. For issues, call [831.225.4344](tel:+18312254344). Quotes are free: [Get a Free Quote](/contact#quote).\n",
+		{
+			description: "Santa Cruz plumbing and septic.",
+			slug: "service-area/santa-cruz-ca-plumbing-septic-services",
+			title: "Santa Cruz, CA Plumbing & Septic Services",
+		},
+	)
+	assert.doesNotMatch(result.conversion.description, /Quotes are free:/)
+	assert.match(result.conversion.description, /Quotes are free\./)
+})

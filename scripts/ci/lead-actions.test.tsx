@@ -4,6 +4,7 @@ import { createElement } from "react"
 import { renderToStaticMarkup } from "react-dom/server"
 
 import { CompactBusinessFacts } from "../../components/business-facts"
+import { ContactCta } from "../../components/contact-cta"
 import { ContactLead } from "../../components/contact-lead"
 import { ContentConversionCta } from "../../components/content-conversion-cta"
 import { ContentHero } from "../../components/content-hero"
@@ -164,6 +165,19 @@ test("compact facts keep the quote form link only when email can send", () => {
 	assert.ok(paused.includes(siteConfig.email), paused)
 	assert.ok(paused.includes("min-h-11"), paused)
 	assert.ok(paused.includes("for a free quote"), paused)
+})
+
+test("contact CTA copy names email instead of a form when quote email cannot send", () => {
+	const ready = renderToStaticMarkup(
+		createElement(ContactCta, { quoteEmailReady: true }),
+	)
+	assert.ok(ready.includes("Call or request a free quote"), ready)
+
+	const paused = renderToStaticMarkup(
+		createElement(ContactCta, { quoteEmailReady: false }),
+	)
+	assert.ok(paused.includes("Call or email for a free quote"), paused)
+	assert.equal(paused.includes("Call or request a free quote"), false, paused)
 })
 
 test("article heroes put Call and Free Quote above the fold on guides", () => {

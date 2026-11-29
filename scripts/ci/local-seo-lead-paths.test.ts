@@ -14,7 +14,10 @@ import {
 } from "../../components/google-reviews"
 import { SiteFooter } from "../../components/site-footer"
 import { TownPageLinks } from "../../components/town-page-links"
-import { normalizeConversion } from "../../lib/content-conversion"
+import {
+	extractContentConversion,
+	normalizeConversion,
+} from "../../lib/content-conversion"
 import {
 	callForFreeQuoteLabel,
 	freeQuoteCtaLabel,
@@ -354,6 +357,25 @@ test("FAQ page answers are direct and match FAQPage pairs", () => {
 	const hours = pairs.find((pair) => /business hours/i.test(pair.question))
 	assert.ok(hours, "FAQ should state office hours")
 	assert.match(hours.answer, /Monday to Friday, 9:00 AM to 5:00 PM/)
+})
+
+test("town conversion bands do not leave Quotes are free colon after stripping the quote link", () => {
+	const files = fs.readdirSync(townDir).filter((name) => name.endsWith(".md"))
+	assert.ok(files.length > 0)
+	for (const file of files) {
+		const raw = fs.readFileSync(path.join(townDir, file), "utf8")
+		const { body } = splitFrontmatter(raw)
+		const { conversion } = extractContentConversion(body, {
+			description: "Plumbing and septic services.",
+			slug: `service-area/${file.replace(/\.md$/, "")}`,
+			title: file.replace(/\.md$/, ""),
+		})
+		assert.doesNotMatch(
+			conversion.description,
+			/Quotes are free:/,
+			`${file}: ${conversion.description}`,
+		)
+	}
 })
 
 function escapeRegExp(value: string) {

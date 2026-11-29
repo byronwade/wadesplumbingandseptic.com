@@ -139,6 +139,15 @@ function parseTestimonials(text: string): ContentTestimonial[] {
 	return testimonials.slice(0, 3)
 }
 
+/** Drop leftover "Quotes are free:." after the quote markdown link is stripped. */
+function tidyConversionDescription(text: string) {
+	return text
+		.replace(/\s+/g, " ")
+		.trim()
+		.replace(/:\s*\.?\s*$/u, ".")
+		.replace(/\s+\./g, ".")
+}
+
 function firstParagraph(sectionBody: string) {
 	const lines = sectionBody
 		.split("\n")
@@ -156,11 +165,12 @@ function firstParagraph(sectionBody: string) {
 		if (line.length < 40) continue
 		// Rendered as plain text in the closing CTA: drop button links, keep the
 		// words of inline links (often the phone number) and bold markers.
-		return line
-			.replace(CTA_BUTTON_LINK, "")
-			.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
-			.replace(/\*\*|__/g, "")
-			.trim()
+		return tidyConversionDescription(
+			line
+				.replace(CTA_BUTTON_LINK, "")
+				.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
+				.replace(/\*\*|__/g, ""),
+		)
 	}
 
 	return ""

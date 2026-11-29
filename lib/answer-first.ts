@@ -1,4 +1,4 @@
-import { freeQuotePath, weekdayHoursPhrase } from "@/lib/public-facts"
+import { quoteBookingClause, weekdayHoursPhrase } from "@/lib/public-facts"
 import {
 	coverageDependsOnAddress,
 	type ServiceAreaLocation,
@@ -76,20 +76,22 @@ export function defaultCityServiceFaqs(
 	location: ServiceAreaLocation,
 	localAngle: string,
 	commonIssues: string[],
+	quoteEmailReady = true,
 ): FaqPair[] {
 	const service = serviceTitle.toLowerCase()
 	const town = location.name
+	const booking = quoteBookingClause(quoteEmailReady)
 	const servesTown = coverageDependsOnAddress(location)
 		? `Selected ${town} addresses near the Santa Cruz County line, not the whole town. Call ${siteConfig.phone} with the property address to confirm coverage.`
 		: `Yes. Wade's Plumbing & Septic provides ${service} for ${town} homes in ${location.county}.`
 	return [
 		{
 			question: `Does Wade's Plumbing & Septic provide ${service} in ${town}?`,
-			answer: `${servesTown} ${firstSentence(localAngle)} Quotes are free. Call ${siteConfig.phone} ${weekdayHoursPhrase()} (closed Saturday and Sunday), or request a free quote at ${siteConfig.url}${freeQuotePath}.`,
+			answer: `${servesTown} ${firstSentence(localAngle)} Quotes are free. Call ${siteConfig.phone} ${weekdayHoursPhrase()} (closed Saturday and Sunday), ${booking}.`,
 		},
 		{
 			question: "How do I get a free quote?",
-			answer: `Call ${siteConfig.phone} ${weekdayHoursPhrase()} (closed Saturday and Sunday), or request a free quote at ${siteConfig.url}${freeQuotePath}. Quotes are free. ${siteConfig.pricing}`,
+			answer: `Call ${siteConfig.phone} ${weekdayHoursPhrase()} (closed Saturday and Sunday), ${booking}. Quotes are free. ${siteConfig.pricing}`,
 		},
 		{
 			question: `What ${service} issues come up in ${town}?`,
@@ -104,12 +106,14 @@ export function cityServiceFaqs(
 	localAngle: string,
 	commonIssues: string[],
 	authored: FaqPair[] = [],
+	quoteEmailReady = true,
 ): FaqPair[] {
 	const required = defaultCityServiceFaqs(
 		serviceTitle,
 		location,
 		localAngle,
 		commonIssues,
+		quoteEmailReady,
 	)
 	const merged: FaqPair[] = [required[0]!, required[1]!]
 	for (const item of authored) {

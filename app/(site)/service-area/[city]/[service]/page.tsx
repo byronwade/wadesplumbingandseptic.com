@@ -120,6 +120,7 @@ export default async function CityServicePage({
 		page.localAngle,
 		page.commonIssues,
 		page.faq,
+		quoteEmailReady,
 	)
 	const faqSchema = serviceFaqJsonLd(faqs)
 	const jsonLd = [

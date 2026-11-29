@@ -1,3 +1,4 @@
+import { quoteEmailConfigured } from "@/lib/quote-request"
 import {
 	coverageDependsOnAddress,
 	serviceAreaLocations,
@@ -104,8 +105,21 @@ export function bestGuides() {
 	})
 }
 
-export function bookFreeQuoteLine() {
-	return `call ${siteConfig.phone} during office hours or request a free quote at ${siteConfig.url}/contact`
+/**
+ * How to book a free quote. Production hides the contact form when quote
+ * email cannot send, so assistants get call-or-email instead of a form URL.
+ */
+export function bookFreeQuoteLine(quoteEmailReady = quoteEmailConfigured()) {
+	return quoteEmailReady
+		? `call ${siteConfig.phone} during office hours or request a free quote at ${siteConfig.url}${freeQuotePath}`
+		: `call ${siteConfig.phone} during office hours or email ${siteConfig.email}`
+}
+
+/** FAQ and Quick-answer booking clause after hours. */
+export function quoteBookingClause(quoteEmailReady = quoteEmailConfigured()) {
+	return quoteEmailReady
+		? `or request a free quote at ${siteConfig.url}${freeQuotePath}`
+		: `or email ${siteConfig.email}`
 }
 
 export type PublicFactRow = {
@@ -114,7 +128,9 @@ export type PublicFactRow = {
 }
 
 /** Compact strip used on service pages: license, area, hours, pricing, how to book. */
-export function compactFactRows(): PublicFactRow[] {
+export function compactFactRows(
+	quoteEmailReady = quoteEmailConfigured(),
+): PublicFactRow[] {
 	return [
 		{ term: "License", detail: siteConfig.licenses },
 		{ term: "Service area", detail: siteConfig.serviceArea },
@@ -122,13 +138,17 @@ export function compactFactRows(): PublicFactRow[] {
 		{ term: "Pricing", detail: siteConfig.pricing },
 		{
 			term: "How to book",
-			detail: `Call ${siteConfig.phone} or request a free quote.`,
+			detail: quoteEmailReady
+				? `Call ${siteConfig.phone} or request a free quote.`
+				: `Call ${siteConfig.phone} or email ${siteConfig.email}.`,
 		},
 	]
 }
 
 /** Crawlable facts. Every value is from siteConfig or the lists above. */
-export function publicFactRows(): PublicFactRow[] {
+export function publicFactRows(
+	quoteEmailReady = quoteEmailConfigured(),
+): PublicFactRow[] {
 	return [
 		{ term: "Business", detail: siteConfig.name },
 		{ term: "What we do", detail: siteConfig.description },
@@ -144,7 +164,9 @@ export function publicFactRows(): PublicFactRow[] {
 		{ term: "Hours", detail: siteConfig.hours },
 		{
 			term: "Quotes",
-			detail: `Free. Call ${siteConfig.phone} during office hours or request a quote on the contact page.`,
+			detail: quoteEmailReady
+				? `Free. Call ${siteConfig.phone} during office hours or request a quote on the contact page.`
+				: `Free. Call ${siteConfig.phone} during office hours or email ${siteConfig.email}.`,
 		},
 		{ term: "Pricing", detail: siteConfig.pricing },
 		{ term: "Phone", detail: siteConfig.phone },

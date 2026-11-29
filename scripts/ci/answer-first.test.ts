@@ -135,6 +135,31 @@ test("answer-first omits the quote form link when email cannot send", () => {
 	assert.ok(html.includes(weekdayHoursPhrase()), html)
 })
 
+test("city-service FAQs name email instead of the contact form when quote email cannot send", () => {
+	const location = getCityLocation("santa-cruz")
+	assert.ok(location)
+	const faqs = defaultCityServiceFaqs(
+		"Drain Cleaning",
+		location!,
+		"Santa Cruz neighborhoods mix older laterals with newer ABS.",
+		["Kitchen grease", "Roots in clay laterals", "Shared condo lines"],
+		false,
+	)
+	for (const faq of faqs.slice(0, 2)) {
+		assert.match(faq.answer, new RegExp(siteConfig.email))
+		assert.doesNotMatch(faq.answer, /request a free quote at/)
+	}
+	const ready = defaultCityServiceFaqs(
+		"Drain Cleaning",
+		location!,
+		"Santa Cruz neighborhoods mix older laterals with newer ABS.",
+		["Kitchen grease", "Roots in clay laterals", "Shared condo lines"],
+		true,
+	)
+	assert.match(ready[1]!.answer, /request a free quote at/)
+	assert.doesNotMatch(ready[1]!.answer, new RegExp(siteConfig.email))
+})
+
 test("every city x service page shows at least three FAQs and FAQPage schema", () => {
 	assert.ok(cityServicePages.length > 0)
 	for (const page of cityServicePages) {

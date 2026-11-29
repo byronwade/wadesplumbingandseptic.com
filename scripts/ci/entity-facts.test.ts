@@ -20,10 +20,12 @@ import {
 } from "../../lib/llms"
 import {
 	bestGuideHrefs,
+	bookFreeQuoteLine,
 	coreServiceSlugs,
 	factsFaqs,
 	factsPagePath,
 	publicFactRows,
+	quoteBookingClause,
 } from "../../lib/public-facts"
 import { crawlerDisallow, welcomedCrawlers } from "../../lib/robots"
 import {
@@ -491,6 +493,18 @@ test("JSON-LD for the business, articles, services and homepage FAQ matches conf
 		facts.find((row) => row.term === "Email")?.detail,
 		siteConfig.email,
 	)
+
+	const pausedQuotes = publicFactRows(false).find(
+		(row) => row.term === "Quotes",
+	)
+	assert.ok(pausedQuotes, "expected a Quotes fact row")
+	assert.ok(pausedQuotes.detail.includes(siteConfig.email), pausedQuotes.detail)
+	assert.doesNotMatch(pausedQuotes.detail, /contact page/)
+	assert.ok(bookFreeQuoteLine(false).includes(siteConfig.email))
+	assert.doesNotMatch(bookFreeQuoteLine(false), /request a free quote at/)
+	assert.match(bookFreeQuoteLine(true), /request a free quote at/)
+	assert.equal(quoteBookingClause(false), `or email ${siteConfig.email}`)
+	assert.match(quoteBookingClause(true), /request a free quote at/)
 
 	const schema = [
 		localBusinessJsonLd(),
