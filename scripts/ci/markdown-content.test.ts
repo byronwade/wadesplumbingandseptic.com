@@ -27,6 +27,10 @@ function assertValidParagraphs(html: string) {
 }
 
 for (const [name, content] of [
+	[
+		"standalone image with a phone-width sibling",
+		"![Pipe inspection](/images/services/drain-clearing.webp)",
+	],
 	["standalone image", image],
 	["image between text", `Before ${image} after.`],
 	["linked image", `[${image}](/contact)`],
@@ -40,8 +44,14 @@ for (const [name, content] of [
 		const html = render(content)
 		assertValidParagraphs(html)
 		assert.match(html, /<img\s[^>]*alt="Pipe inspection"/)
-		assert.match(decodeURIComponent(html), /\/images\/inspection\.webp/)
 		assert.match(html, /loading="lazy"/)
+		if (name === "standalone image with a phone-width sibling") {
+			assert.match(html, /<picture>/)
+			assert.match(html, /srcSet="[^"]*drain-clearing-640/)
+			assert.match(decodeURIComponent(html), /drain-clearing-640\.webp/)
+		} else {
+			assert.match(decodeURIComponent(html), /\/images\/inspection\.webp/)
+		}
 		if (name === "linked image") {
 			assert.match(html, /href="\/contact"/)
 		}

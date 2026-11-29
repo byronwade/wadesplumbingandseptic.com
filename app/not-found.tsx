@@ -10,7 +10,7 @@ import {
 } from "@/components/icons"
 
 import { CallLabel } from "@/components/call-label"
-import { buttonVariants } from "@/components/ui/button"
+import { buttonVariants } from "@/components/ui/button-variants"
 import { siteConfig } from "@/lib/site"
 import { cn } from "@/lib/utils"
 

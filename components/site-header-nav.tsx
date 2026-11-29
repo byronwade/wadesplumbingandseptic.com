@@ -1,7 +1,6 @@
 "use client"
 
 import type { Route } from "next"
-import Image from "next/image"
 import Link from "next/link"
 import {
 	ArrowRight,
@@ -21,7 +20,8 @@ import {
 } from "@/components/icons"
 
 import { CallButton } from "@/components/call-button"
-import { buttonVariants } from "@/components/ui/button"
+import { LocalImage } from "@/components/local-image"
+import { buttonVariants } from "@/components/ui/button-variants"
 import { contactInfo } from "@/lib/contact"
 import {
 	NavigationMenu,
@@ -219,11 +219,11 @@ function CompanyMegaMenu({ quoteEmailReady }: { quoteEmailReady: boolean }) {
 						href={"/service-areas" as Route}
 					>
 						<div className="relative aspect-16/10 lg:aspect-auto lg:h-full lg:min-h-56">
-							<Image
+							<LocalImage
 								alt="Coastal redwoods in Wade's Santa Cruz County service area"
 								className="object-cover"
 								fill
-								sizes="(min-width: 1024px) 24rem, 100vw"
+								preferNarrow
 								src="/images/locations/santa-cruz-redwoods.webp"
 							/>
 							<div className="bg-dark-3/70 absolute inset-0" />

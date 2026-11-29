@@ -1,5 +1,4 @@
-import Image from "next/image"
-
+import { LocalImage } from "@/components/local-image"
 import type { ContentImage } from "@/lib/content"
 
 export function ContentGallery({
@@ -36,7 +35,7 @@ export function ContentGallery({
 							<li key={image.src}>
 								<figure className="surface-float overflow-hidden rounded-lg">
 									<div className="bg-muted relative aspect-4/3">
-										<Image
+										<LocalImage
 											alt={
 												image.alt?.trim() ||
 												image.caption?.trim() ||
@@ -44,8 +43,7 @@ export function ContentGallery({
 											}
 											className="object-cover"
 											fill
-											quality={75}
-											sizes="(min-width: 640px) 30vw, 76vw"
+											preferNarrow
 											src={image.src}
 										/>
 									</div>
@@ -73,7 +71,7 @@ export function ContentGallery({
 					key={image.src}
 				>
 					<div className="bg-muted relative aspect-4/3 overflow-hidden rounded-lg">
-						<Image
+						<LocalImage
 							alt={
 								image.alt?.trim() ||
 								image.caption?.trim() ||
@@ -81,8 +79,7 @@ export function ContentGallery({
 							}
 							className="object-cover"
 							fill
-							quality={75}
-							sizes="(min-width: 640px) 50vw, 100vw"
+							preferNarrow
 							src={image.src}
 						/>
 					</div>

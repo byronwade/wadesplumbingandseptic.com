@@ -1,6 +1,5 @@
 "use client"
 
-import Image from "next/image"
 import { useRouter } from "next/navigation"
 import * as React from "react"
 import {
@@ -17,6 +16,7 @@ import {
 	X,
 } from "@/components/icons"
 
+import { LocalImage } from "@/components/local-image"
 import {
 	Dialog,
 	DialogClose,
@@ -132,12 +132,12 @@ function ResultCard({
 				)}
 			>
 				{hit.image ? (
-					<Image
-						src={hit.image}
+					<LocalImage
 						alt={hit.title}
-						fill
 						className="object-cover"
-						sizes="120px"
+						fill
+						preferNarrow
+						src={hit.image}
 					/>
 				) : (
 					<div className="absolute inset-0 flex items-center justify-center">

@@ -1,7 +1,7 @@
 import type { Route } from "next"
-import Image from "next/image"
 import Link from "next/link"
 
+import { BrandMark } from "@/components/brand-mark"
 import { CompanyLogo } from "@/components/company-logos"
 import { GoogleReviewButton } from "@/components/google-reviews"
 import { serviceAreaLocations } from "@/lib/service-areas"
@@ -65,13 +65,7 @@ export function SiteFooter() {
 							className="flex items-center gap-3"
 							href="/"
 						>
-							<Image
-								alt="Wade's Plumbing & Septic logo"
-								className="size-11 shrink-0 rounded-md"
-								height={44}
-								src="/images/brand/wades-mark-sm.webp"
-								width={44}
-							/>
+							<BrandMark className="size-11 shrink-0 rounded-md" size={44} />
 							<span>
 								<span className="font-display block text-lg leading-tight font-semibold tracking-[-0.03em]">
 									Wade&apos;s Plumbing

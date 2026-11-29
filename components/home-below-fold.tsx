@@ -1,5 +1,4 @@
 import type { Route } from "next"
-import Image from "next/image"
 import Link from "next/link"
 import {
 	ArrowRight,
@@ -18,11 +17,12 @@ import { CallButton } from "@/components/call-button"
 import { GoogleReviewButton } from "@/components/google-reviews"
 import { HomeFaq } from "@/components/home-faq"
 import { LeadActions } from "@/components/lead-actions"
+import { LocalImage } from "@/components/local-image"
 import {
 	EmailAddress,
 	ProtectedContactLink,
 } from "@/components/protected-contact"
-import { buttonVariants } from "@/components/ui/button"
+import { buttonVariants } from "@/components/ui/button-variants"
 import { contactInfo } from "@/lib/contact"
 import {
 	faqs,
@@ -136,14 +136,12 @@ export function HomeBelowFold({
 						*/}
 						<figure className="surface-panel flex flex-col overflow-hidden p-2">
 							<div className="bg-muted relative aspect-4/3 overflow-hidden rounded-md lg:aspect-auto lg:min-h-[24rem] lg:flex-1">
-								<Image
+								<LocalImage
 									alt="Completed three-tank septic system installation on a hillside property"
 									className="object-cover"
 									fill
-									quality={58}
-									sizes="(min-width: 1024px) 45vw, 100vw"
+									preferNarrow
 									src="/images/work/completed-multi-tank.webp"
-									loading="lazy"
 								/>
 								<span className="bg-ink/85 text-on-dark absolute top-3 left-3 rounded-md px-2.5 py-1.5 text-xs">
 									Engineered ATU
@@ -222,14 +220,12 @@ export function HomeBelowFold({
 						{workGallery.map((image) => (
 							<figure key={image.src}>
 								<div className="bg-panel-elevated relative aspect-4/5 overflow-hidden rounded-lg">
-									<Image
+									<LocalImage
 										alt={image.alt}
 										className="object-cover"
 										fill
-										quality={55}
-										sizes="(min-width: 640px) 25vw, 50vw"
+										preferNarrow
 										src={image.src}
-										loading="lazy"
 									/>
 								</div>
 								<figcaption className="text-on-dark-subtle mt-3 text-sm font-semibold">
@@ -282,14 +278,12 @@ export function HomeBelowFold({
 								key={group.title}
 							>
 								<div className="bg-muted relative aspect-4/3 overflow-hidden">
-									<Image
+									<LocalImage
 										alt=""
 										className="object-cover"
 										fill
-										quality={60}
-										sizes="(min-width: 1024px) 400px, (min-width: 640px) 33vw, 76vw"
+										preferNarrow
 										src={group.image}
-										loading="lazy"
 									/>
 									<div className="absolute inset-0 bg-black/50" />
 									<h3 className="font-display text-on-dark absolute inset-x-0 bottom-0 p-5 text-[1.375rem] leading-tight font-semibold tracking-[-0.02em]">
@@ -394,12 +388,13 @@ export function HomeBelowFold({
 								className="relative mx-auto h-12 w-full max-w-36 opacity-70 grayscale transition duration-200 hover:opacity-100 hover:grayscale-0"
 								key={brand.src}
 							>
-								<Image
+								{/* Brand wordmarks are already small SVGs/PNGs. */}
+								{/* eslint-disable-next-line @next/next/no-img-element */}
+								<img
 									alt={brand.alt}
-									className="object-contain"
-									fill
-									quality={80}
-									sizes="144px"
+									className="absolute inset-0 size-full object-contain"
+									decoding="async"
+									loading="lazy"
 									src={brand.src}
 								/>
 							</div>

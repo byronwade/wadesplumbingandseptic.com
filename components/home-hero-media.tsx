@@ -1,5 +1,3 @@
-import { getImageProps } from "next/image"
-
 const MOBILE_HERO = "/images/work/engineered-septic-hero-portrait.webp"
 const MOBILE_HERO_AVIF = "/images/work/engineered-septic-hero-portrait.avif"
 const DESKTOP_HERO = "/images/team/byron-working.webp"
@@ -18,41 +16,15 @@ const DESKTOP_HERO_AVIF = "/images/team/byron-working.avif"
  * One alt for both sources, since <picture> has a single <img>: it has to be
  * true of whichever photograph is served.
  *
- * With `images.unoptimized` there is no srcSet, so each source falls back to
- * its plain file; without that the desktop <source> was empty and desktop got
- * the portrait. The <img> is the homepage LCP, so it loads eagerly; <picture>
- * still fetches only the one matching source. AVIF is listed first so supporting
- * browsers skip the heavier WebP.
+ * Local files skip `/_next/image`, so this is a plain <picture> rather than
+ * next/image getImageProps. The <img> is the homepage LCP, so it loads eagerly;
+ * <picture> still fetches only the one matching source. AVIF is listed first so
+ * supporting browsers skip the heavier WebP.
  */
-const HERO_SIZES = "100vw"
+const HERO_ALT =
+	"Recent Wade's Plumbing & Septic work on a Santa Cruz County property"
 
 export function HomeHeroMedia() {
-	const common = {
-		alt: "Recent Wade's Plumbing & Septic work on a Santa Cruz County property",
-		sizes: HERO_SIZES,
-	} as const
-
-	const {
-		props: { srcSet: desktopSrcSet, src: desktopSrc },
-	} = getImageProps({
-		...common,
-		width: 1200,
-		height: 900,
-		quality: 52,
-		src: DESKTOP_HERO,
-	})
-
-	const {
-		props: { srcSet: portrait, src: portraitSrc, ...rest },
-	} = getImageProps({
-		...common,
-		/* Match the compressed source; avoid asking the optimizer for 768px. */
-		width: 640,
-		height: 853,
-		quality: 52,
-		src: MOBILE_HERO,
-	})
-
 	return (
 		<>
 			{/*
@@ -84,16 +56,12 @@ export function HomeHeroMedia() {
 				/>
 				<source
 					media="(min-width: 640px)"
-					srcSet={desktopSrcSet ?? desktopSrc}
-					sizes={HERO_SIZES}
+					srcSet={DESKTOP_HERO}
 					type="image/webp"
 				/>
 				<source srcSet={MOBILE_HERO_AVIF} type="image/avif" />
 				<img
-					{...rest}
-					src={portraitSrc}
-					srcSet={portrait}
-					alt={common.alt}
+					alt={HERO_ALT}
 					className="absolute inset-0 size-full object-cover object-[50%_62%]"
 					/*
 					  Sync decode: async decoding left the LCP image loaded but unpainted
@@ -101,7 +69,10 @@ export function HomeHeroMedia() {
 					*/
 					decoding="sync"
 					fetchPriority="high"
+					height={853}
 					loading="eager"
+					src={MOBILE_HERO}
+					width={640}
 				/>
 			</picture>
 		</>

@@ -1,11 +1,11 @@
 import assert from "node:assert/strict"
-import { existsSync } from "node:fs"
+import { existsSync, readFileSync } from "node:fs"
 import { join } from "node:path"
 import { createElement } from "react"
-import { imageConfigDefault } from "next/dist/shared/lib/image-config"
 import { renderToStaticMarkup } from "react-dom/server"
 
 import { HomeHeroMedia } from "../../components/home-hero-media"
+import { LocalImage } from "../../components/local-image"
 import {
 	avifFor,
 	lcpPreload,
@@ -28,16 +28,9 @@ assert.equal(
 
 /*
  * The homepage hero is the first-screen LCP image. It must load eagerly, and
- * the desktop <source> must name a file: with unoptimized delivery there is no
- * srcSet, and an empty <source> silently sent desktop the phone portrait.
- *
- * Next's build inlines the merged image config as __NEXT_IMAGE_OPTS; provide
- * the same object here so getImageProps renders as it does in production.
+ * the desktop <source> must name a file. An empty <source> silently sent
+ * desktop the phone portrait.
  */
-process.env = {
-	...process.env,
-	__NEXT_IMAGE_OPTS: { ...imageConfigDefault, ...images },
-} as unknown as NodeJS.ProcessEnv
 const hero = renderToStaticMarkup(createElement(HomeHeroMedia))
 const img = hero.match(/<img\b[^>]*>/)?.[0] ?? ""
 
@@ -135,6 +128,53 @@ for (const src of [septicHero, aptosHero, drainHero]) {
 		`missing LCP preload file ${preload.href} for ${src}`,
 	)
 }
+
+const drainfieldPost = "/images/wordpress/img-2109.webp"
+const drainfieldNarrow = narrowFor(drainfieldPost)
+assert.ok(
+	drainfieldNarrow,
+	"Drain-field blog hero needs a phone-width file so phones skip the original WordPress photo",
+)
+assert.ok(existsSync(publicFile(drainfieldNarrow)))
+const drainfieldNarrowAvif = avifFor(drainfieldNarrow)
+assert.ok(
+	drainfieldNarrowAvif,
+	"Drain-field blog hero needs a phone-width AVIF",
+)
+assert.ok(existsSync(publicFile(drainfieldNarrowAvif)))
+assert.equal(lcpPreload(drainfieldPost).href, drainfieldNarrowAvif)
+
+const local = renderToStaticMarkup(
+	createElement(LocalImage, {
+		alt: "Drain cleaning",
+		src: drainHero,
+		preferNarrow: true,
+		width: 640,
+		height: 400,
+	}),
+)
+assert.match(
+	local,
+	/srcSet="[^"]*drain-clearing-640\.avif/,
+	`LocalImage must offer the 640px AVIF: ${local}`,
+)
+assert.match(
+	local,
+	/src="[^"]*drain-clearing-640\.webp/,
+	`LocalImage fallback must be the phone-width WebP: ${local}`,
+)
+assert.match(local, /loading="lazy"/)
+
+const headerSource = readFileSync(
+	join(__dirname, "../../components/site-header.tsx"),
+	"utf8",
+)
+assert.doesNotMatch(
+	headerSource,
+	/from ["']next\/image["']/,
+	"Header mark must stay a native img so next/image is not in the first-load JS",
+)
+assert.match(headerSource, /BrandMark/)
 
 console.log(
 	"Image delivery policy passes: local images bypass /_next/image; homepage hero loads eagerly with sync decode, both sources, and a mobile preload.",

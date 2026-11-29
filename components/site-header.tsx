@@ -1,6 +1,6 @@
-import Image from "next/image"
 import Link from "next/link"
 
+import { BrandMark } from "@/components/brand-mark"
 import { DeferredHeaderNav } from "@/components/deferred-header-nav"
 import { HeaderToolbar } from "@/components/header-toolbar"
 import { OfficeHoursStatus } from "@/components/office-status"
@@ -40,14 +40,11 @@ export function SiteHeader() {
 							href="/"
 							aria-label="Wade's Plumbing & Septic home"
 						>
-							<Image
-								alt="Wade's Plumbing & Septic logo"
+							<BrandMark
 								className="size-10 shrink-0 rounded-md sm:size-11"
 								fetchPriority="low"
-								height={44}
 								loading="eager"
-								src="/images/brand/wades-mark-sm.webp"
-								width={44}
+								size={44}
 							/>
 							<span className="min-w-0 leading-none @max-[7.5rem]:hidden">
 								<span className="font-display text-on-dark block text-[0.9375rem] leading-tight font-semibold tracking-[-0.03em] sm:text-lg @min-[64rem]/header:whitespace-nowrap">

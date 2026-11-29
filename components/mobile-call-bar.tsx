@@ -1,7 +1,7 @@
 import { CallLabel } from "@/components/call-label"
 import { Phone } from "@/components/icons"
 import { OfficeHoursStatus } from "@/components/office-status"
-import { buttonVariants } from "@/components/ui/button"
+import { buttonVariants } from "@/components/ui/button-variants"
 import { callForFreeQuoteLabel } from "@/lib/public-facts"
 import { quoteEmailConfigured } from "@/lib/quote-request"
 import { siteConfig } from "@/lib/site"

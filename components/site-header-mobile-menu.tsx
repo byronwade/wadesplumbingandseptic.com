@@ -1,14 +1,14 @@
 "use client"
 
 import type { Route } from "next"
-import Image from "next/image"
 import Link from "next/link"
 import { useRouter } from "next/navigation"
 import type { ReactNode } from "react"
 
-import { ArrowRight } from "@/components/icons"
+import { BrandMark } from "@/components/brand-mark"
 import { CallButton } from "@/components/call-button"
-import { buttonVariants } from "@/components/ui/button"
+import { ArrowRight } from "@/components/icons"
+import { buttonVariants } from "@/components/ui/button-variants"
 import { contactInfo } from "@/lib/contact"
 import { Separator } from "@/components/ui/separator"
 import {
@@ -133,13 +133,7 @@ export function SiteHeaderMobileMenu({
 			>
 				<SheetHeader className="shrink-0 shadow-[inset_0_-1px_0_0_var(--border)]">
 					<div className="flex items-center gap-3">
-						<Image
-							alt="Wade's Plumbing & Septic logo"
-							className="size-9 rounded-md"
-							height={36}
-							src="/images/brand/wades-mark-sm.webp"
-							width={36}
-						/>
+						<BrandMark className="size-9 rounded-md" size={36} />
 						<div>
 							<SheetTitle className="text-base">
 								Wade&apos;s Plumbing &amp; Septic

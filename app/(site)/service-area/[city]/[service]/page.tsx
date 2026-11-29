@@ -10,7 +10,7 @@ import { ContactCta } from "@/components/contact-cta"
 import { ContentHero } from "@/components/content-hero"
 import { GoogleReviewInvite } from "@/components/google-reviews"
 import { JsonLd } from "@/components/json-ld"
-import { buttonVariants } from "@/components/ui/button"
+import { buttonVariants } from "@/components/ui/button-variants"
 import { cityServiceFaqs, isSepticWork } from "@/lib/answer-first"
 import { contactInfo } from "@/lib/contact"
 import {
