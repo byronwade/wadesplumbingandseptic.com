@@ -8,79 +8,45 @@ order: 40
 image: >-
   /images/wordpress/close-up-view-of-an-industrial-plumbing-system-featuring-a-pressure-gauge-and-steel-pipes-040c6c.webp
 imageAlt: Industrial plumbing system
-updated: "2026-11-26"
+updated: "2026-11-29"
 ---
 
-Wade's Plumbing & Septic installs backflow preventers for Santa Cruz County homes and businesses so irrigation, fire, or commercial lines cannot push used water back into the potable supply. We set pressure vacuum breakers, double-check valves, and reduced-pressure devices to local code, then test the assembly.
+Wade's Plumbing & Septic installs backflow preventers for Santa Cruz County homes and businesses so irrigation, fire, or commercial lines cannot push used water back into the potable supply. We set pressure vacuum breakers, double-check valves, and reduced-pressure devices to local code, then test the assembly. Quotes are free.
 
-This service is for Santa Cruz County homes and selected nearby foothill addresses. Quotes are free.
+## Signs you may need a backflow preventer
 
-## Understanding Backflow Prevention Installation
+- A new irrigation, pool, or fire-sprinkler connection on potable water
+- A water purveyor or fire inspector asking for an assembly at the service
+- Discolored water or odor after a pressure drop (that still needs diagnosis, not only a device)
+- An older hose bib or irrigation tie-in with no vacuum breaker
+- A failed assembly that has to be replaced rather than rebuilt
 
-Backflow prevention is a critical component of any plumbing system, designed to safeguard your water supply from contamination. Backflow can occur when there's a sudden change in water pressure, causing water to flow in the opposite direction. This can introduce contaminants from different sources into your potable water. Our backflow prevention installation services ensure that your system is protected against these potentially hazardous situations, offering peace of mind and safety for your home.
+Testing of an existing device is [backflow prevention testing](/service-offerings/backflow-prevention-testing).
 
-## Signs You Need Backflow Prevention
+## How installation works
 
-Recognizing the signs that you need a backflow prevention device is crucial in maintaining a safe water supply. Common indicators include:
+1. **See the cross-connection.** Irrigation, a boiler, a fire line, or a hose-bib risk.
+2. **Choose the assembly.** Pressure vacuum breaker, double-check, or reduced-pressure, based on the hazard and the water system's rules.
+3. **Install and test.** We set it with access for later tests, then record the result.
 
-- Discolored water coming from your faucets
-- Unusual tastes or odors in your water
-- Visible debris or sediments in your water
-- Sudden changes in water pressure
-
-If you notice any of these signs, it's imperative to contact a professional for an assessment.
-
-## Causes of Backflow
-
-Backflow can be caused by various factors, including:
-
-- **Backpressure:** Occurs when the pressure in your plumbing system exceeds that of the water supply, pushing water back into the mains.
-- **Backsiphonage:** Happens when a drop in supply pressure causes a vacuum effect, pulling contaminants into the water system.
-
-Understanding these causes can help in implementing effective preventive measures.
-
-## The Backflow Prevention Installation Process
-
-Our installation process is thorough and efficient, ensuring minimal disruption to your daily life. Here's a typical timeline:
-
-### Initial Assessment
-
-We begin with a comprehensive assessment of your plumbing system to determine the most suitable type of backflow preventer for your needs.
-
-### Installation
-
-Once we have identified the right solution, our skilled technicians will proceed with the installation, ensuring compliance with all local codes and standards.
-
-### Testing and Certification
-
-After installation, we conduct rigorous testing to certify the proper functioning of the device, providing you with documentation for your records.
+We do not claim a tester listing. Santa Cruz County Environmental Health publishes a public list of backflow prevention device testers as a reference; the water system decides whose results it accepts.
 
 ## What affects your quote
 
-Quotes are free. Flat-rate pricing, quoted on site before work begins. At Wade's Plumbing & Septic, we provide flat-rate pricing quoted on site and detailed estimates to help you make informed decisions.
+Quotes are free. Flat-rate pricing, quoted on site before work begins. Device type, whether the line has to be cut in under a slab or in a vault, and any downstream reconnection all change the job.
 
-Flat-rate pricing, quoted on site before work begins.
+## Frequently Asked Questions
 
-For homeowners exploring other options, we also offer [alternative septic system installation](/service-offerings/engineered-septic-system-installation) and comprehensive [drain cleaning services](/service-offerings/drain-cleaning) to ensure your entire plumbing system functions optimally.
+### Is a hose-bib vacuum breaker the same as a backflow assembly?
 
-## FAQs About Backflow Prevention
+No. A hose-bib breaker is a small device on a spigot. Assemblies for irrigation or fire lines are larger, testable, and usually required by the water system.
 
-**What types of systems require backflow prevention?** Most residential and commercial plumbing systems benefit from backflow prevention, especially those with irrigation systems, pools, or other cross-connections.
+### Who sets the test interval after install?
 
-**How often should backflow preventers be tested?** It's recommended to test backflow preventers annually to ensure they are functioning correctly.
+The water purveyor or fire authority, not Wade's. Confirm the interval with the name on your water bill.
 
-**Can I install a backflow preventer myself?** While some homeowners may attempt DIY installation, professional installation is recommended to ensure compliance with local regulations and proper functionality.
+### How do I get a free quote?
 
-## Choose Wade's Plumbing & Septic for Your Backflow Needs
+Call [831.225.4344](tel:+18312254344) Monday to Friday, 9:00 AM to 5:00 PM, or [Get a Free Quote](/contact#quote).
 
-Wade's Plumbing & Septic is your trusted partner for backflow prevention installation. Our licensed and responsive team is dedicated to providing top-notch service, ensuring your water supply remains safe and secure. Whether you need a new installation, regular maintenance, or [backflow prevention testing](/service-offerings/backflow-prevention-testing), we've got you covered.
-
-Contact us today to schedule your backflow prevention service and protect your home's water supply with confidence.
-
-## Protect Your Home with Expert Backflow Prevention
-
-Ensure the safety and purity of your water supply with our professional backflow prevention installation in Santa Cruz County.
-
-[Call Us](tel:+18312254344)
-
-Licensed Contractor: California CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System)
+California CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System). Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday.

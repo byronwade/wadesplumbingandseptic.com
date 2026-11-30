@@ -78,10 +78,10 @@ test("service FAQs use section headings that the page and schema can discover", 
 	assert.deepEqual(nested, [], "FAQ sections must use H2 headings")
 
 	const expected = new Map([
-		["commercial-drain-cleaning", 2],
+		["commercial-drain-cleaning", 3],
 		["septic-system-abandonment", 3],
-		["septic-system-certification", 2],
-		["septic-tank-system-upgrades", 2],
+		["septic-system-certification", 3],
+		["septic-tank-system-upgrades", 3],
 		["engineered-septic-system-installation", 3],
 	])
 	for (const [slug, count] of expected) {

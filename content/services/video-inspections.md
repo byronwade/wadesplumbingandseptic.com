@@ -7,77 +7,43 @@ category: Septic
 order: 1
 image: /images/work/drain-cleaning-equipment.webp
 imageAlt: Sewer and drain service equipment
-updated: "2026-11-26"
+updated: "2026-11-29"
 ---
 
 Video pipe inspections for Santa Cruz County drains, sewers, and septic lines let you see roots, breaks, and buildup before anyone digs. Wade's Plumbing & Septic records the run and explains cleaning versus repair. For septic tanks we inspect and install alongside your engineer; we do not pump tanks. Quotes are free.
 
-## Signs You Need a Sewer Line Video Inspection
+## Signs a video inspection is the right next step
 
-Recognizing when to schedule a sewer line video inspection can save you time, money, and stress. Common indicators include:
+- Recurring clogs after snaking
+- Odors, wet spots, or lush patches over a buried line
+- A septic alarm or whole-house slowdown that might be the outlet line, not the tank
+- A sale, ADU, or landscaping plan that needs the pipe documented
+- A request to confirm whether [hydro jetting](/service-offerings/hydro-jetting) or replacement is the fit
 
-- Frequent drain clogs or slow drainage
-- Unpleasant odors emanating from your drains
-- Unexplained patches of lush grass or water pooling in your yard
-- Sudden increase in water bills
+House drains: [drain line inspection](/service-offerings/drain-line-inspection). Building sewer: [sewer camera inspection](/service-offerings/sewer-camera-inspection). Tank and field: [septic tank inspection](/service-offerings/septic-tank-inspection-and-assessment).
 
-If you notice any of these signs, a video inspection can pinpoint the root cause, allowing for targeted repairs.
+## How a video inspection works
 
-## Understanding the Causes of Sewer Line Issues
-
-Sewer line problems can arise from various sources. Common causes include:
-
-- **Tree Root Intrusion:** Roots can penetrate and obstruct pipes, leading to blockages and damage.
-- **Pipe Age and Deterioration:** Older pipes are more susceptible to cracks and breaks.
-- **Ground Shifting:** Natural shifts in the earth can misalign pipes or cause structural damage.
-- **Poor Installation:** Incorrectly installed pipes can lead to a range of issues over time.
-
-## Our Sewer Line Video Inspection Process
-
-At Wade's Plumbing & Septic, our sewer line video inspection process is thorough and non-invasive. Here's what you can expect:
-
-### Initial Assessment
-
-We begin with a comprehensive evaluation of your plumbing system to identify potential issues. This helps us determine the best entry point for our cameras.
-
-### Video Examination
-
-Using high-resolution, waterproof cameras, we navigate through your sewer lines. This allows us to inspect the interior condition without needing to excavate your yard.
-
-### Analysis and Documentation
-
-We provide you with recorded video documentation and a detailed assessment of our findings. This includes identifying any blockages, breaks, or intrusions.
-
-### Professional Recommendations
-
-Based on our analysis, we offer expert advice and solutions tailored to your specific situation. Whether it's a simple [drain cleaning](/service-offerings/drain-cleaning) or more extensive [pipe repair and replacement](/service-offerings/pipe-repair-and-replacement), we have you covered.
+1. **Choose the line.** Drain, building sewer, or septic outlet and laterals.
+2. **Record the run.** We mark defects at grade so a later repair is not a guess.
+3. **Walk the footage with you.** Cleaning, [high-pressure jetting for septic lines](/service-offerings/high-pressure-jetting-for-septic-lines), or a repair quote, all flat-rate before work begins.
 
 ## What affects your quote
 
-A typical sewer line video inspection can be completed in a few hours, depending on the complexity and length of your sewer system. Cost factors include the extent of the inspection, any additional services required, and the state of your current plumbing system.
-
-Flat-rate pricing, quoted on site before work begins.
-
-## Preventing Future Sewer Line Issues
-
-Preventive maintenance is key to avoiding costly repairs. Regular inspections, proper waste disposal, and maintaining tree roots away from underground pipes can significantly reduce the risk of sewer line problems.
+Quotes are free. Flat-rate pricing, quoted on site before work begins. Access, which line we are inspecting, and whether debris has to be moved before the camera can pass all change the visit.
 
 ## Frequently Asked Questions
 
-### How often should I get a sewer line video inspection?
+### Does a video inspection replace a septic tank inspection?
 
-It's advisable to schedule an inspection every 1-2 years, or immediately if you suspect an issue.
+No. Video shows the pipes. A tank inspection looks at baffles, levels, the filter, and the field. Wade's does not pump tanks.
 
-### Is video inspection safe for my pipes?
+### Can you inspect a line on a steep Santa Cruz County lot?
 
-Yes, our equipment is designed to safely navigate your pipes without causing damage.
+Yes, when there is access. Steep driveways and buried lids change how we stage the camera. Tell us about access when you book.
 
-Choosing Wade's Plumbing & Septic means choosing reliability and expertise. Serving Santa Cruz County, California, we are committed to delivering prompt, professional service with a focus on long-term solutions. Contact us today to schedule your **sewer line video inspection** and ensure the health of your plumbing system. Trust our licensed and experienced team to keep your home running smoothly.
+### How do I get a free quote?
 
-## Ensure Clear Pipes with Video Inspections
+Call [831.225.4344](tel:+18312254344) Monday to Friday, 9:00 AM to 5:00 PM, or [Get a Free Quote](/contact#quote).
 
-Experience peace of mind with our state-of-the-art video inspections, ensuring your plumbing system in Santa Cruz County operates flawlessly.
-
-[Call Us](tel:+18312254344) [Get a Free Quote](/contact#quote)
-
-Licensed Contractor: California CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System)
+California CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System). Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday.

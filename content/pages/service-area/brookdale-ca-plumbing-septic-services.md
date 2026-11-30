@@ -8,7 +8,7 @@ eyebrow: "Brookdale, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: Brookdale canyon community along Highway 9 in the Santa Cruz Mountains
-updated: "2026-11-27"
+updated: "2026-11-29"
 ---
 
 Brookdale is small enough to miss if you're not paying attention, a tight bend in Highway 9 between Boulder Creek and Ben Lomond, redwoods pressing close to the road, the historic lodge anchoring a community that has always lived with canyon constraints. There is no municipal sewer grid threading through these lots. Water often arrives from a well or a shared supply. Septic systems sit on hillsides where every square foot of leach line was fought for during the original install.
@@ -52,7 +52,7 @@ We're family-owned and based in the county. We know the difference between a Bro
 
 Brookdale sits between [Boulder Creek](/service-area/boulder-creek-ca-plumbing-septic-services) and [Ben Lomond](/service-area/ben-lomond-ca-plumbing-septic-services). We serve both, the same San Lorenzo River watershed, the same septic-and-well fundamentals.
 
-Wade's septic work in Brookdale is system installation, including engineered systems done alongside your engineer. We do not pump tanks.
+Wade's septic work in Brookdale is system installation, including engineered systems done alongside your engineer. We do not pump tanks. Canyon lots here still go through the Santa Cruz County Environmental Health septic program, the same office that reviews the rest of the San Lorenzo Valley.
 
 ## Frequently Asked Questions
 

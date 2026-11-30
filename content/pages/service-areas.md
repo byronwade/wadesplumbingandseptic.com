@@ -21,12 +21,12 @@ gallery:
     width: 1280
     height: 720
     caption: Local plumbing and septic service
-updated: "2026-11-26"
+updated: "2026-11-29"
 ---
 
 ## Local knowledge matters
 
-Mountain roads, coastal soils, older piping, steep lots, private water systems, and septic regulations can change how a project should be diagnosed and completed. Wade's combines broad plumbing experience with local knowledge of the communities it serves.
+Mountain roads, coastal soils, older piping, steep lots, private water systems, and septic regulations can change how a project should be diagnosed and completed. In unincorporated Santa Cruz County, septic permits and major repairs go through the county Environmental Health septic (OWTS) program. Wade's combines broad plumbing experience with local knowledge of the communities it serves.
 
 ## Santa Cruz County, California
 

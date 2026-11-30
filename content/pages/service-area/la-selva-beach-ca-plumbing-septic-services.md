@@ -7,7 +7,7 @@ eyebrow: "La Selva Beach, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp
 imageAlt: La Selva Beach coastal community with wooded residential lots
-updated: "2026-11-27"
+updated: "2026-11-29"
 ---
 
 La Selva Beach trades boardwalk crowds for a quieter rhythm, surf in the morning, fog by afternoon, and neighborhoods where people know which streets flood first when January rains arrive. The community stretches from beach-adjacent homes near San Andreas Road to wooded lots blending toward Corralitos and Watsonville. Housing ranges from mid-century beach houses to larger parcels where the septic tank is as important as the water heater.
@@ -47,7 +47,7 @@ Wooded inland lots face different stress: root growth, debris-filled gutters, an
 
 La Selva Beach's proximity to Watsonville and Corralitos also means some owners commute south for work while maintaining a coastal lifestyle here. That split schedule can delay noticing slow leaks or septic alarms until a Friday arrival. Another reason we prioritize clear written summaries after each visit.
 
-Wade's septic work in La Selva Beach is system installation, including engineered systems done alongside your engineer. We do not pump tanks.
+Wade's septic work in La Selva Beach is system installation, including engineered systems done alongside your engineer. We do not pump tanks. Coastal groundwater and older onsite systems are reviewed by Santa Cruz County Environmental Health when a tank or field has to change.
 
 ## Frequently Asked Questions
 

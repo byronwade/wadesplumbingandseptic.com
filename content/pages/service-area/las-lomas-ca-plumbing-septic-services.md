@@ -45,7 +45,7 @@ Las Lomas sits low in the watershed. Winter groundwater rise is real, and a drai
 
 Las Lomas borders active agricultural land. Dust, seasonal field work, and irrigation on adjacent parcels are part of the environment. Drainage on your lot may change over time as neighboring land use shifts or as road grading redirects runoff.
 
-Many homes here support extended families, higher daily water use and more load on septic systems than original designs anticipated. If you have added bedrooms, an ADU, or regular guests, your pumping interval and system capacity deserve a second look.
+Many homes here support extended families, higher daily water use and more load on septic systems than original designs anticipated. If you have added bedrooms, an ADU, or regular guests, tank capacity and the emptying interval (done by a hauler; Wade's does not pump tanks) deserve a second look. Santa Cruz County Environmental Health reviews those capacity changes when an ADU or bedroom is added.
 
 Hard well water accelerates scale in water heaters and leaves stains on fixtures. Plumbing maintenance in Las Lomas works best when water quality is part of the conversation, not an afterthought.
 
@@ -63,9 +63,9 @@ Yes. Wade's Plumbing & Septic serves Las Lomas as part of its south county cover
 
 Private septic systems serve virtually every Las Lomas residence, and tank size depends on bedroom count and when the home was built.
 
-### Should I rethink my septic pumping schedule after adding an ADU in Las Lomas?
+### Should I rethink tank capacity after adding an ADU in Las Lomas?
 
-Yes. If you have added bedrooms, an ADU, or regular guests to a Las Lomas home, your pumping interval and system capacity deserve a second look, because extra daily water use puts more load on septic systems than original designs anticipated.
+Yes. Extra guests raise daily water use, so tank capacity and the emptying interval (done by a hauler) deserve a second look. Santa Cruz County Environmental Health reviews the system when an ADU or bedroom is added, not because guests stay over. Wade's does not pump tanks.
 
 ### Why do Las Lomas water heaters wear out early?
 

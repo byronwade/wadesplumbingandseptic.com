@@ -7,7 +7,7 @@ eyebrow: "Twin Lakes, CA"
 order: 50
 image: /images/locations/santa-cruz-plumber.webp
 imageAlt: Twin Lakes coastal community between Santa Cruz and Capitola
-updated: "2026-11-27"
+updated: "2026-11-29"
 ---
 
 Twin Lakes is easy to miss on a commute, until a winter storm pushes surf close to the beach flats or a summer rental week ends with a plumbing surprise. Sandwiched between Santa Cruz and Capitola, this small beach neighborhood mixes narrow ocean-side lots, modest single-story homes, and a few properties climbing the bluff where wastewater setups change with elevation.
@@ -47,7 +47,7 @@ Twin Lakes also sees concentrated use during holiday weekends. Systems that cope
 
 The neighborhood's position between two larger cities means some owners assume Santa Cruz or Capitola rules apply to permits and sewer extensions. They do not always. We clarify county versus city jurisdiction when work touches laterals near the municipal boundary so you are not surprised mid-project.
 
-Wade's septic work in Twin Lakes is system installation, including engineered systems done alongside your engineer. We do not pump tanks.
+Wade's septic work in Twin Lakes is system installation, including engineered systems done alongside your engineer. We do not pump tanks. Bluff-top systems that are still onsite are reviewed by Santa Cruz County Environmental Health, separate from city sewer rules a block away.
 
 ## Frequently Asked Questions
 

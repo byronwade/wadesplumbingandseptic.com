@@ -4,7 +4,7 @@ import { buttonVariants } from "@/components/ui/button-variants"
 import { siteConfig } from "@/lib/site"
 import { cn } from "@/lib/utils"
 
-export const googleReviewCtaLabel = "Review us on Google"
+export const googleReviewCtaLabel = "Leave us a Google review"
 
 export function GoogleReviewButton({
 	onDark = false,

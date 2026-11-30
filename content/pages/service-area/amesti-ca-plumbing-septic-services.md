@@ -5,7 +5,7 @@ eyebrow: Amesti, CA
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: South Santa Cruz County rural property near Amesti, California
-updated: "2026-11-28"
+updated: "2026-11-29"
 ---
 
 Amesti is a quiet census-designated place tucked between Watsonville and the rolling agricultural lands south of the city, modest homes, small farms, and rural lots threaded by Amesti Creek and the county roads that connect Freedom, Las Lomas, and the Pajaro Valley floor. It is not a town center with a main street; it is a patchwork of residential parcels where septic systems, well pumps, and aging plumbing are part of daily life.
@@ -39,7 +39,7 @@ Our septic work in Amesti includes:
 - Leach field assessment when water pools near the drainfield after rain
 - Repair and replacement planning when systems reach end of life
 
-Santa Cruz County permitting applies to major septic work in Amesti. We help you understand what requires a county application and what can be handled as routine maintenance.
+Santa Cruz County Environmental Health's septic (OWTS) program reviews major tank and field work on Amesti parcels. We help you understand what requires a county application and what can be handled as routine maintenance.
 
 ## Local conditions in Amesti
 

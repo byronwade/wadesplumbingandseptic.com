@@ -8,96 +8,45 @@ order: 43
 image: >-
   /images/wordpress/stacked-concrete-pipes-in-an-outdoor-storage-area-surrounded-by-grass-ebc75f-1.webp
 imageAlt: Stacked concrete pipes ready for installation
-updated: "2026-11-26"
+updated: "2026-11-29"
 ---
 
-A sewer line inspection for Santa Cruz County homes is a camera and condition check before repair, a property sale, or major landscaping. Wade's Plumbing & Septic documents roots, cracks, bellies, and offsets so you can decide on cleaning, lining, or replacement with the footage in hand.
+A sewer line inspection for Santa Cruz County homes is a camera and condition check of the building sewer before repair, a property sale, or major landscaping. Wade's Plumbing & Septic documents roots, cracks, bellies, and offsets so you can decide on cleaning, lining, or replacement with the footage in hand. Quotes are free.
 
-This service is for Santa Cruz County homes and selected nearby foothill addresses. Quotes are free.
+## Signs you need a sewer line inspection
 
-## Why Sewer Line Inspection is Essential for Homeowners
+- Slow drains or backups in more than one fixture
+- Recurring clogs after cleaning
+- Odors along the yard line or at a floor drain
+- A buyer, seller, or lender asking for the sewer's condition
+- Plans to add a patio, driveway, or trees over the buried line
 
-Sewer line inspections are a proactive measure to prevent costly repairs and ensure the longevity of your plumbing system. By detecting issues early, homeowners can avoid major disruptions and costly problems. Regular inspections help identify:
+If the question is only "what is inside this drain," start with [drain line inspection](/service-offerings/drain-line-inspection). The camera tool itself is described on [sewer camera inspection](/service-offerings/sewer-camera-inspection).
 
-- Blockages and clogs
-- Cracks or collapses in the pipes
-- Tree root intrusions
-- Offset joints
+## How a sewer line inspection works
 
-Choosing Wade's Plumbing & Septic for your [sewer line inspection](/service-offerings/sewer-line-inspection) in Santa Cruz County means trusting a team with extensive experience and local expertise.
+1. **Walk the symptoms.** Which fixtures back up, and whether the house is on sewer or septic.
+2. **Camera the building sewer.** We record the run from a cleanout toward the street or tank.
+3. **Hand you the findings.** Footage plus a plain-language note on cleaning versus [pipe repair](/service-offerings/pipe-repair-and-replacement) or [trenchless replacement](/service-offerings/trenchless-sewer-line-replacement).
 
-## Signs You Need a Sewer Line Inspection
-
-Recognizing the signs of sewer line issues can save you from significant damage and expenses. If you notice any of the following symptoms, it may be time for an inspection:
-
-- Slow draining sinks or tubs
-- Frequent clogs in your drains
-- Unpleasant odors from drains or the yard
-- Unexplained patches of lush grass in your yard
-- Gurgling sounds from the pipes
-
-Our team is equipped to handle these issues efficiently, ensuring peace of mind for homeowners across Santa Cruz County.
-
-## Understanding the Sewer Line Inspection Process
-
-At Wade's Plumbing & Septic, our inspection process is straightforward yet thorough. Here’s what you can expect:
-
-### Initial Assessment
-
-Our team begins with a preliminary assessment, discussing any symptoms or concerns you may have noticed. This helps us tailor our inspection to your specific needs.
-
-### Camera Inspection
-
-Using advanced camera technology, we conduct a detailed inspection of your sewer lines. This allows us to visualize the condition of your pipes and identify any potential issues.
-
-### Report and Recommendations
-
-After the inspection, we provide a comprehensive report, complete with video evidence. Our team will explain the findings and offer recommendations for any necessary repairs or maintenance.
+On septic parcels the building sewer still matters, but tank and field questions belong on [septic tank inspection](/service-offerings/septic-tank-inspection-and-assessment). Wade's does not pump tanks.
 
 ## What affects your quote
 
-Quotes are free. Flat-rate pricing, quoted on site before work begins. Scope depends on:
+Quotes are free. Flat-rate pricing, quoted on site before work begins. Access, line length, and whether the pipe has to be cleared before the camera can pass all change the visit.
 
-- The length and accessibility of the sewer line
-- The complexity of the inspection
-- Additional services required, such as [drain cleaning](/service-offerings/drain-cleaning) or pipe repair
+## Frequently Asked Questions
 
-## Preventive Measures to Avoid Sewer Line Issues
+### Do I need this before I sell the house?
 
-Regular maintenance and preventive measures can prolong the life of your sewer lines. Consider the following tips:
+Many buyers ask for it. It is not a substitute for a septic inspection on a tank-and-field property.
 
-- Schedule regular [drain line inspections](/service-offerings/drain-line-inspection)
-- Avoid flushing non-biodegradable items
-- Monitor and manage tree roots near sewer lines
+### What if the camera cannot get through?
 
-By following these steps, you can minimize the risk of severe sewer line problems.
+We stop, explain the blockage, and quote cleaning or a different access point. We do not guess past a wall of roots.
 
-## Frequently Asked Questions About Sewer Line Inspection
+### How do I get a free quote?
 
-**How often should I have my sewer line inspected?**
+Call [831.225.4344](tel:+18312254344) Monday to Friday, 9:00 AM to 5:00 PM, or [Get a Free Quote](/contact#quote).
 
-We recommend having a sewer line inspection every 1-2 years to catch potential issues early and ensure optimal performance.
-
-**What happens if problems are found during the inspection?**
-
-If we identify issues during the inspection, our team will provide a detailed report and recommend the best course of action, which may include services like [hydro jetting for drain clearing](/service-offerings/hydro-jetting) or pipe repair.
-
-For reliable and professional sewer line inspection services in Santa Cruz County, trust the experts at Wade's Plumbing & Septic. Contact us today to schedule your inspection and ensure your plumbing system remains in top condition. Our friendly and knowledgeable team is here to help you every step of the way.
-
-## Serving Santa Cruz County, CA
-
-At Wade's Plumbing & Septic, we proudly serve the communities of Santa Cruz, Capitola, Watsonville, Scotts Valley, and the surrounding areas in Santa Cruz County, California. Our team is committed to ensuring your home's safety with comprehensive sewer inspections.
-
-We hold California contractor license CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System), ensuring that our services meet the highest standards of quality and professionalism.
-
-Our office hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday.
-
-## Ensure Home Safety with Santa Cruz Sewer Inspections
-
-Safeguard your home with our advanced sewer inspection services, identifying potential issues before they become costly repairs.
-
-[Call 831.225.4344](tel:+18312254344)
-
-### Why Santa Cruz County Trusts Us for Sewer Inspections
-
-Licensed Contractor: California CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System)
+California CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System). Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday.

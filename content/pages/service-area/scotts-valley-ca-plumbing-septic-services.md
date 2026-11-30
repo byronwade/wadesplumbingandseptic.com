@@ -7,7 +7,7 @@ eyebrow: "Scotts Valley, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: Redwood hillside near Scotts Valley residential neighborhoods
-updated: "2026-11-27"
+updated: "2026-11-29"
 ---
 
 Scotts Valley reads suburban on a map but behaves like a mountain town once you leave the Highway 17 corridor. Granite Creek, Skypark, and the neighborhoods threading toward Mount Hermon and Felton mix 1970s tract homes, 1990s builds, and wooded lots where the sewer main ends and septic responsibility begins. Elevation and pine-redwood root systems shape plumbing problems as much as pipe age.
@@ -38,7 +38,7 @@ Our wastewater services include:
 - [Septic system installation](/service-offerings/septic-system-installation) when a new or replacement system is the right path
 - [Engineered septic designs](/service-offerings/engineered-septic-system-installation) for steep or rocky sites common on hillside lots
 
-We install septic systems with your engineer when the site needs that design. We do not pump tanks.
+We install septic systems with your engineer when the site needs that design. We do not pump tanks. Hillside lots on the city edge that stay on septic are permitted through the Santa Cruz County Environmental Health septic program.
 
 Knowing your connection type before a kitchen expansion saves rework. We help owners map tank locations, cleanouts, and lateral paths when records are thin.
 

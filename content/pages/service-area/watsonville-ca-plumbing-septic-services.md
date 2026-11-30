@@ -7,7 +7,7 @@ eyebrow: "Watsonville, CA"
 order: 50
 image: /images/locations/santa-cruz-plumber.webp
 imageAlt: Watsonville Pajaro Valley area homes served by Wade's Plumbing and Septic
-updated: "2026-11-27"
+updated: "2026-11-29"
 ---
 
 Watsonville sits at the broad end of the Pajaro Valley, where agriculture, established neighborhoods, and newer subdivisions share the same groundwater basin. Downtown Victorians near Main Street, post-war homes south of Lake Watsonville, and rural parcels toward Freedom and Corralitos each carry different pipe materials, foundation types, and wastewater rules.
@@ -45,7 +45,7 @@ The Pajaro River basin and local aquifer mean high groundwater in wet winters. Y
 
 Agricultural dust and debris find their way into outdoor cleanouts on properties bordering fields. We clear lines and explain maintenance habits that reduce repeat calls. For rental and multi-family housing near downtown, high tenant turnover accelerates wear on water heaters and kitchen drains. We prioritize durable repairs where it makes sense.
 
-Wade's septic work in Watsonville is system installation, including engineered systems done alongside your engineer. We do not pump tanks.
+Wade's septic work in Watsonville is system installation, including engineered systems done alongside your engineer. We do not pump tanks. Rural and ag-adjacent parcels outside city sewer use the Santa Cruz County Environmental Health septic program for tank and field permits.
 
 ## Frequently Asked Questions
 

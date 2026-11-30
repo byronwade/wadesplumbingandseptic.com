@@ -245,10 +245,10 @@ export function ContentPage({
 
 			{document.slug === "testimonials" ? <GoogleReviewInvite /> : null}
 			{document.slug === "about-us" ? (
-				<GoogleReviewInvite message="If we recently finished plumbing or septic work at your home, you can leave us a review on Google." />
+				<GoogleReviewInvite message="If we recently finished plumbing or septic work at your home, leave us a Google review." />
 			) : null}
 			{document.slug === "thank-you" ? (
-				<GoogleReviewInvite message="If we recently finished plumbing or septic work at your home, the most helpful place to leave a review is Google." />
+				<GoogleReviewInvite message="If we recently finished plumbing or septic work at your home, leave us a Google review." />
 			) : null}
 
 			{marketing ? (
@@ -284,14 +284,14 @@ export function ContentPage({
 			)}
 
 			{document.slug === "contact" ? (
-				<GoogleReviewInvite message="If we recently finished work at your home, you can leave us a review on Google." />
+				<GoogleReviewInvite message="If we recently finished work at your home, leave us a Google review." />
 			) : null}
 
 			{isServiceArea ? (
 				<>
 					<TownPageLinks pathname={`/${document.slug}`} />
 					<CityServiceGuides pathname={`/${document.slug}`} />
-					<GoogleReviewInvite message="If we recently finished plumbing or septic work at your home, you can leave us a review on Google." />
+					<GoogleReviewInvite message="If we recently finished plumbing or septic work at your home, leave us a Google review." />
 				</>
 			) : null}
 

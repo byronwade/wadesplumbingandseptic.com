@@ -101,7 +101,7 @@ export function ServiceLandingPage({
 					servicesTitle="Related services"
 				/>
 			) : null}
-			<GoogleReviewInvite message="If we recently finished this work at your home, you can leave us a review on Google." />
+			<GoogleReviewInvite message="If we recently finished this work at your home, leave us a Google review." />
 			<ContentConversionCta conversion={service.conversion} />
 			<JsonLd
 				data={[

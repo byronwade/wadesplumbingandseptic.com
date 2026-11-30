@@ -8,7 +8,7 @@ eyebrow: "Zayante, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: Remote redwood roads and rural homes in the Zayante area of Santa Cruz County
-updated: "2026-11-27"
+updated: "2026-11-29"
 ---
 
 Zayante doesn't show up on every map the same way twice. The name covers a scatter of homes off East Zayante Road, Old Felton Road, and the side lanes that branch into forest, places where GPS confidence drops and the plumber you hire needs to know how to find a tank lid under duff and fir needles.
@@ -48,7 +48,7 @@ Forest fire history in the wider SLV changed how some owners think about access 
 
 **Neighbors.** Zayante ties to [Lompico](/service-area/lompico-ca-plumbing-septic-services) to the north, [Felton](/service-area/felton-ca-plumbing-septic-services) to the west, and [Mount Hermon](/service-area/mount-hermon-ca-plumbing-septic-services) toward Scotts Valley. Same county permits, same soils, same root problems.
 
-Wade's septic work in Zayante is system installation, including engineered systems done alongside your engineer. We do not pump tanks.
+Wade's septic work in Zayante is system installation, including engineered systems done alongside your engineer. We do not pump tanks. Same Santa Cruz County Environmental Health septic program as Felton and Lompico, applied to canyon soils and well setbacks.
 
 ## Frequently Asked Questions
 

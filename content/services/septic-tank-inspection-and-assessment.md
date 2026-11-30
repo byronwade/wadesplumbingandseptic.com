@@ -7,73 +7,55 @@ category: Septic
 order: 2
 image: /images/work/engineered-septic-hero.webp
 imageAlt: Engineered septic system work in Santa Cruz County
-updated: "2026-11-27"
+updated: "2026-11-29"
 ---
 
-Septic tank inspection and assessment for Santa Cruz County homes covers sales, maintenance questions, and early problem detection. Wade's Plumbing & Septic inspects the system and explains findings in plain language. We do not pump tanks. If the inspection points to a new or engineered system, we install it alongside your engineer.
+Septic tank inspection and assessment for Santa Cruz County homes covers sales, maintenance questions, and early problem detection. Wade's Plumbing & Septic inspects the system and explains findings in plain language. We do not pump tanks. If the inspection points to a new or engineered system, we install it alongside your engineer. Quotes are free.
 
-County and lender requirements change over time. We inspect to current
-practical standards for your property and explain findings in plain language so
-you can decide what to do next.
+County and lender requirements change. We inspect to practical standards for your property and write what we found so you can decide the next step. Santa Cruz County Environmental Health runs the septic (OWTS) program for unincorporated parcels; we tell you when a finding belongs in that process.
 
-This service is for Santa Cruz County homes and selected nearby foothill addresses. Quotes are free.
+## What a septic inspection covers
 
-## Septic tank inspection and assessment
+A full look at the parts we can reach:
 
-### Know what is happening underground before it becomes a problem
+- Tank condition, baffles, and the outlet tee
+- Sludge and scum levels, so you know whether a licensed hauler should empty the tank
+- Effluent filter, when one is installed
+- Drainfield warning signs: wet ground, odors, or slow absorption
+- Distribution box, when it is accessible
 
-Your septic system is one of the most expensive systems on your property, and
-most of it is out of sight.
+Wade's does not pump tanks. If levels say the tank is due, we say so and you book a pumping company. Filter work is [septic filter cleaning](/service-offerings/septic-filter-cleaning-and-replacement).
 
-Our inspection service gives you a clear, honest understanding of your system's
-condition so you can make the right decisions before small issues turn into
-major repairs.
+## Signs you need an inspection
 
-Whether you are buying a home, planning maintenance, or noticing early warning
-signs, we help you get answers you can trust.
+- A sale, refinance, or ADU question
+- Slow drains in more than one fixture
+- Odors at the tank or field
+- An alarm on a pumped or engineered system
+- No records of when the system was last looked at
 
-## **What We Do**
+## How the visit works
 
-We perform a **full evaluation of your septic system’s key components**, focusing on performance, condition, and risk factors.
+1. **Locate lids and access.** Buried lids may need [risers](/service-offerings/septic-tank-riser-installation) before a thorough look is possible.
+2. **Open, measure, and photograph.** You get a written report, not a verbal shrug.
+3. **Explain options.** Maintenance, repair, or [septic system installation](/service-offerings/septic-system-installation) with your engineer when the existing system cannot stay.
 
-### **Complete System Check Includes:**
+## What affects your quote
 
-- **Septic Tank Condition** We inspect the tank for structural issues, deterioration, or signs of failure.
-- **Baffle & Outlet Tee Inspection** These protect your drainfield from solids. If they fail, your system is at risk. We make sure they’re intact and doing their job.
-- **Sludge & Scum Level Measurement** We measure buildup inside the tank to determine if pumping is needed and evaluate overall system health.
-- **Drainfield Evaluation** We check for warning signs like standing water, slow absorption, or odors that indicate problems below the surface.
-- **Distribution Box Inspection (When Accessible)** Ensures wastewater is being distributed evenly across your drainfield, critical for long-term performance.
-
-## **Why This Service Matters**
-
-Most septic failures don’t happen suddenly. They build up over time.
-
-The problem is, without a proper inspection, you won’t know there’s an issue until it’s already expensive.
-
-This service helps you:
-
-- **Avoid costly system failures**
-- **Catch problems early while they’re still manageable**
-- **Understand exactly what you’re buying (for real estate transactions)**
-- **Plan maintenance instead of dealing with problems**
-- **Protect your property value**
+Quotes are free. Flat-rate pricing, quoted on site before work begins. Buried lids, extra tanks, and whether a camera of the laterals is added all change the visit.
 
 ## Frequently Asked Questions
 
-### How much does a thorough septic inspection cost in Santa Cruz County?
+### How much does a septic inspection cost?
 
-We understand that cost is an important factor, but pricing can vary based on specific needs and system conditions. We encourage you to call us for a free quote tailored to your situation.
+Quotes are free. Flat-rate pricing, quoted on site before work begins. Call 831.225.4344 with the address and whether the visit is for a sale.
 
-Flat-rate pricing, quoted on site before work begins.
+### What should I expect during the inspection?
 
-### What should I expect during a septic inspection with Wade's Plumbing & Septic?
+We assess the tank, baffles, levels, and field signs we can see, then write findings in plain language. Wade's does not pump tanks.
 
-During a septic inspection, we assess the system's components, check for signs of wear or damage, and write findings against local rules. You get a written report of what we found and what we recommend.
+### How do I get a free quote?
 
-## Thorough Septic Inspections in Santa Cruz County, CA
+Call [831.225.4344](tel:+18312254344) Monday to Friday, 9:00 AM to 5:00 PM, or [Get a Free Quote](/contact#quote).
 
-Request a free quote for a septic inspection in Santa Cruz County.
-
-[Call Us Today](tel:+18312254344) [Get a Free Quote](/contact#quote)
-
-Licensed Contractor: California CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System)
+California CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System). Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday.

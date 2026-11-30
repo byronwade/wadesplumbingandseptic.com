@@ -83,7 +83,7 @@ export default function FactsPage() {
 					</div>
 				</div>
 			</section>
-			<GoogleReviewInvite message="If we recently finished plumbing or septic work at your home, you can leave us a review on Google." />
+			<GoogleReviewInvite message="If we recently finished plumbing or septic work at your home, leave us a Google review." />
 			<ContactCta
 				description="Call or email during office hours for a free quote. Flat-rate pricing, quoted on site before work begins."
 				title="Ready for a free quote?"

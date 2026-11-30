@@ -8,88 +8,43 @@ order: 45
 image: >-
   /images/wordpress/water-pipe-system-in-a-park-with-surrounding-greenery-and-autumn-leaves-7552d7.webp
 imageAlt: Outdoor plumbing pipe system
-updated: "2026-11-27"
+updated: "2026-11-29"
 ---
 
-Garbage disposal installation for Santa Cruz County kitchens is the swap or new install of the unit under the sink, including the drain fit and a function test. Wade's Plumbing & Septic matches the disposal to the sink and existing plumbing rather than forcing a unit that does not fit.
+Garbage disposal installation for Santa Cruz County kitchens is the swap or new install of the unit under the sink, including the drain fit and a function test. Wade's Plumbing & Septic matches the disposal to the sink and existing plumbing rather than forcing a unit that does not fit. Quotes are free.
 
-This service is for Santa Cruz County homes and selected nearby foothill addresses. Quotes are free.
+## Signs the disposal needs replacement
 
-## Why Choose Garbage Disposal Installation?
+- Jams that return after a reset
+- Noise that was not there when the unit was new
+- Odors that stay after you clean the splash guard
+- Water under the sink at the mount or discharge
+- A sink that drains slowly only when the disposal runs
 
-Garbage disposals are a modern kitchen essential, reducing food waste and preventing drain clogs. By grinding food scraps into tiny particles, they keep your kitchen clean and odor-free. Whether you're upgrading an old unit or adding one for the first time, a properly installed garbage disposal can transform your kitchen experience.
+If the kitchen line is the problem, not the unit, see [drain cleaning](/service-offerings/drain-cleaning). On septic, grinders add solids to the tank; we will say so before installing one.
 
-## Signs You Need a New Garbage Disposal
+## How installation works
 
-Recognizing when it's time for a garbage disposal installation can save you from larger plumbing issues. Here are some signs:
-
-- Frequent clogs or jams
-- Unusual noises during operation
-- Persistent odors despite cleaning
-- Water leaks under your sink
-- Slow draining sink
-
-If you notice these issues, it might be time to consider a new unit.
-
-## Wade's Plumbing & Septic: Your Trusted Partner
-
-Choosing Wade's Plumbing & Septic for your garbage disposal installation means opting for expertise and reliability. Our licensed technicians have extensive experience in Santa Cruz County, ensuring your installation is handled with precision. We're committed to providing friendly, local service you can trust.
-
-### Our Garbage Disposal Installation Process
-
-At Wade's Plumbing & Septic, our installation process is straightforward and efficient:
-
-- **Assessment and Removal:** We start by assessing your current setup and removing the old unit if necessary.
-- **Installation:** Our experts install your new disposal, ensuring all plumbing connections are secure.
-- **Testing:** We test the unit to ensure it's functioning properly.
-- **Guidance:** Finally, we provide tips on proper usage and maintenance.
+1. **Check the sink and wiring.** Flange size, drain alignment, and a dedicated switch or air gap as the layout requires.
+2. **Quote the job.** Flat-rate, on site, before the old unit comes out.
+3. **Install and test.** Mount, plumb, and confirm grind and drain before we leave.
 
 ## What affects your quote
 
-Quotes are free. Flat-rate pricing, quoted on site before work begins. Our team provides flat-rate pricing quoted on site and a timeline tailored to your needs, usually completing installations within a few hours.
-
-Flat-rate pricing, quoted on site before work begins.
-
-## Preventing Future Issues
-
-To extend the life of your garbage disposal, follow these tips:
-
-- Avoid grinding fibrous foods that can cause jams.
-- Run cold water while using the disposal.
-- Regularly clean with baking soda and vinegar.
-
-For more extensive maintenance needs, consider our [drain cleaning services](/service-offerings/drain-cleaning) to keep your plumbing system in top shape.
+Quotes are free. Flat-rate pricing, quoted on site before work begins. A like-for-like swap is simpler than a first-time install that needs a new switch or drain tailpiece.
 
 ## Frequently Asked Questions
 
-### Can I install a garbage disposal myself?
+### Should a home on septic have a garbage disposal?
 
-While some may attempt DIY installation, it's best to hire professionals to ensure safety and proper function.
+It is your call. A disposal sends more solids and water to the tank. Wade's does not pump tanks. If you add one, keep [septic filter](/service-offerings/septic-filter-cleaning-and-replacement) and inspection visits on a real calendar.
 
-### What types of garbage disposals do you install?
+### Do you install the unit I already bought?
 
-We install all major brands and models, from economy to premium units, to suit your budget and needs.
+Yes, when it fits the sink and the drain. Bring the box or the model number so we can confirm the flange.
 
-## Contact Us for Your Garbage Disposal Installation Today!
+### How do I get a free quote?
 
-If you're ready to enhance your kitchen with a new garbage disposal, contact Wade's Plumbing & Septic. Our team in Santa Cruz County is ready to assist you with expert installation and friendly service. Experience the convenience of a professionally installed garbage disposal by reaching out to our team today!
+Call [831.225.4344](tel:+18312254344) Monday to Friday, 9:00 AM to 5:00 PM, or [Get a Free Quote](/contact#quote).
 
-##
-
-## Serving Santa Cruz County, CA
-
-Wade's Plumbing & Septic proudly serves the entire Santa Cruz County area, including the communities of Santa Cruz, Watsonville, Scotts Valley, and Capitola. Our team is committed to delivering top-quality garbage disposal installation services to all local residents.
-
-Contractor License: California CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System)
-
-Our office hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday. Call 831.225.4344 during business hours to schedule service.
-
-For more details on our service areas, visit our [main service-area overview](/service-areas).
-
-## Ready for a free quote?
-
-Experience seamless waste management with our expert installation services, ensuring your kitchen runs smoothly and efficiently.
-
-[Call 831.225.4344](tel:+18312254344)
-
-Licensed Contractor: California CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System)
+California CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System). Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday.

@@ -9,81 +9,43 @@ featured: true
 image: >-
   /images/wordpress/stacked-concrete-pipes-in-an-outdoor-storage-area-surrounded-by-grass-ebc75f-1.webp
 imageAlt: Stacked concrete pipes ready for installation
-updated: "2026-11-26"
+updated: "2026-11-29"
 ---
 
-A sewer camera inspection for Santa Cruz County homes is a video look through the building sewer to find roots, offsets, collapses, or grease. Wade's Plumbing & Septic shows you the footage and explains whether cleaning, [sewer line inspection](/service-offerings/sewer-line-inspection) follow-up, or replacement is next.
+A sewer camera inspection for Santa Cruz County homes is a video look through the building sewer to find roots, offsets, collapses, or grease. Wade's Plumbing & Septic shows you the footage and explains whether cleaning, lining, or replacement is next. Quotes are free.
 
-This service is for Santa Cruz County homes and selected nearby foothill addresses. Quotes are free.
+## Signs you need a sewer camera inspection
 
-## Why a Sewer Camera Inspection is Essential
+- Clogs that return after snaking
+- Gurgling in more than one fixture
+- Odors at a floor drain or in the yard along the sewer path
+- Wet spots or unusually green patches over the buried line
+- A sale, remodel, or landscaping job that needs the line documented first
 
-When you suspect a problem with your sewer line, whether it's a clogged drain or a mysterious leak, a sewer camera inspection is an effective, non-invasive solution. Our advanced high-definition waterproof cameras allow us to visually inspect the interior of your pipes, identifying blockages, tree root intrusions, pipe breaks, and more, without the need for excavation.
+A camera is the tool. The broader condition check is on [sewer line inspection](/service-offerings/sewer-line-inspection). Interior drains only are on [drain line inspection](/service-offerings/drain-line-inspection).
 
-## Common Signs You Need a Sewer Camera Inspection
+## How a sewer camera inspection works
 
-Knowing when to schedule a sewer camera inspection can save you time and money. Here are some common signs:
-
-- Frequent drain clogs or slow drainage
-- Unpleasant odors coming from drains
-- Unexplained wet patches in your yard
-- Gurgling noises in your plumbing system
-
-If you experience any of these issues, it may be time to contact us for a thorough [drain line inspection](/service-offerings/drain-line-inspection) or a comprehensive sewer camera inspection.
-
-## Causes of Sewer Line Problems
-
-Sewer line issues can arise from a variety of sources. Common causes include:
-
-- Tree root intrusion
-- Corroded or deteriorating pipes
-- Grease buildup and debris
-- Misaligned pipe segments
-
-Understanding these common causes can help in taking preventive measures and scheduling regular maintenance.
-
-### Our Sewer Camera Inspection Process
-
-At Wade's Plumbing & Septic, we make the inspection process as straightforward as possible. Our team will insert a small, flexible camera into your sewer line, transmitting real-time video to our technicians. This allows us to pinpoint the exact location and nature of any issues, which can inform the appropriate solution, whether it’s [pipe repair and replacement](/service-offerings/pipe-repair-and-replacement) or another service.
+1. **Find an access point.** A cleanout is best. If the house has none, see [main line cleanout installation](/service-offerings/main-line-cleanout-installation).
+2. **Run the camera.** We record roots, cracks, bellies, and offsets and mark the location at grade.
+3. **Show you the footage.** Then a flat-rate quote for cleaning, [hydro jetting](/service-offerings/hydro-jetting), [trenchless replacement](/service-offerings/trenchless-sewer-line-replacement), or open repair when that is the fit.
 
 ## What affects your quote
 
-Most sewer camera inspections are completed in under an hour, providing a quick and efficient diagnostic solution. Costs can vary depending on the complexity of the sewer line system and the extent of the issues found. However, investing in an inspection can prevent costlier repairs down the line.
+Quotes are free. Flat-rate pricing, quoted on site before work begins. Access, line length, and whether we also need to clear the pipe before the camera can pass all change the visit.
 
-## How to Prevent Future Sewer Line Problems
+## Frequently Asked Questions
 
-Prevention is key to avoiding frequent sewer line issues. Regular maintenance, such as [drain cleaning](/service-offerings/drain-cleaning) and [high-pressure jetting](/service-offerings/high-pressure-jetting-for-septic-lines) for septic lines, can keep your system in top shape. Additionally, being mindful of what is flushed or poured down the drains can greatly reduce the risk of blockages.
+### Is a camera inspection the same as a sewer line inspection?
 
-## FAQs About Sewer Camera Inspections
+The camera is how we see the pipe. A sewer line inspection is the full condition report, including that footage, used before a sale or a repair decision.
 
-### How often should I have a sewer camera inspection?
+### Will the camera damage the pipe?
 
-It’s recommended to have an inspection every one to two years, especially if you live in an area prone to tree root intrusion or have an older plumbing system.
+No. The camera follows the pipe from a cleanout or fixture. If the line is blocked, we clear enough to pass the camera rather than forcing it.
 
-### Are sewer camera inspections safe?
+### How do I get a free quote?
 
-Yes, they are completely safe for your pipes and the environment, offering a non-invasive way to diagnose issues.
+Call [831.225.4344](tel:+18312254344) Monday to Friday, 9:00 AM to 5:00 PM, or [Get a Free Quote](/contact#quote).
 
-## Why Choose Wade's Plumbing & Septic?
-
-Wade's Plumbing & Septic provides sewer camera inspections in Santa Cruz County. We are licensed for the plumbing work we perform and deliver a written report of what the camera finds.
-
-If you suspect an issue with your sewer line, don’t wait until it becomes a major problem. Contact Wade's Plumbing & Septic today to schedule your professional sewer camera inspection and ensure peace of mind.
-
-## Serving Santa Cruz County, CA
-
-Wade's Plumbing & Septic proudly serves the entire Santa Cruz County, including the communities of Santa Cruz, Capitola, Scotts Valley, Watsonville, and Aptos. Our team is committed to providing top-notch sewer camera inspection services to ensure your drains are clear and functioning efficiently.
-
-We hold California contractor license CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System), ensuring that our services meet the highest standards of quality and safety.
-
-Our office hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday.
-
-Quick & Accurate Diagnostics
-
-## Swift Sewer Camera Inspections
-
-Uncover hidden plumbing issues with precision using our advanced sewer camera inspections in Santa Cruz County, CA.
-
-[Call 831.225.4344](tel:+18312254344)
-
-Licensed Contractor: California CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System)
+California CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System). Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday. Town coverage is on the [service areas](/service-areas) page.

@@ -48,7 +48,7 @@ Hard water from local wells is common, which accelerates scale buildup in water 
 
 We factor these conditions into every Freedom service call, not generic advice, but recommendations shaped by what we see in south county every week.
 
-Wade's septic work in Freedom is system installation, including engineered systems done alongside your engineer. We do not pump tanks.
+Wade's septic work in Freedom is system installation, including engineered systems done alongside your engineer. We do not pump tanks. Pajaro Valley clay and groundwater make many replacements a Santa Cruz County Environmental Health septic-program review, not a like-for-like backyard swap.
 
 Freedom homes on well water often need [water heater installation](/service-offerings/water-heater-installation) for scale-related failures, [septic tank inspection](/service-offerings/septic-tank-inspection-and-assessment) before a sale, and [drain cleaning](/service-offerings/drain-cleaning) when kitchen lines load up during harvest season. If a field has to be replaced, see [septic system installation](/service-offerings/septic-system-installation).
 

@@ -8,52 +8,45 @@ category: Commercial
 order: 21
 image: /images/work/commercial-plumbing-installation.webp
 imageAlt: Commercial plumbing installation
-updated: "2026-11-27"
+updated: "2026-11-29"
 ---
 
-Commercial drain cleaning for Santa Cruz County restaurants, shops, and offices covers kitchen lines, restrooms, and floor drains that clog under daily use. Wade's Plumbing & Septic clears the blockage and, when the line history is unclear, cameras it before recommending the next step. See also [residential drain cleaning](/service-offerings/drain-cleaning).
+Commercial drain cleaning for Santa Cruz County restaurants, shops, and offices covers kitchen lines, restrooms, and floor drains that clog under daily use. Wade's Plumbing & Septic clears the blockage and, when the line history is unclear, cameras it before recommending the next step. See also [residential drain cleaning](/service-offerings/drain-cleaning). Quotes are free.
 
-This service is for Santa Cruz County homes and selected nearby foothill addresses. Quotes are free.
+## Signs business drains need service
 
-## Why Business Drain Cleaning Matters
+- Kitchen sinks or dishwashers that slow during a shift
+- Floor drains that gurgle or hold water
+- Restroom backups that hit more than one fixture
+- Odors from a grease line or a floor sink
+- A health inspector note about standing water or slow drains
 
-Commercial drain cleaning is essential for businesses that rely on the efficient disposal of waste and water. Whether you operate a restaurant, hotel, office building, or retail establishment, clean drains prevent costly downtime and maintain a sanitary environment for employees and customers.
+Grease interceptors are [grease trap cleaning](/service-offerings/grease-trap-cleaning). Recurring kitchen clogs after cleaning often need [hydro jetting](/service-offerings/hydro-jetting).
 
-## Signs Your Business Drains Need Attention
+## How a commercial drain visit works
 
-Recognizing the signs that your drains need cleaning is vital. Look out for slow drainage, unpleasant odors, and frequent clogs. If dirty water is backing up, it could indicate a significant blockage that requires professional intervention. Identifying these signs early can prevent more severe issues down the line.
+1. **Walk the kitchen and restrooms.** Which fixtures, and whether the clog is one branch or the main.
+2. **Clear and, if needed, camera.** Snaking or jetting, then a look inside when the clog returns or the pipe may be broken.
+3. **Quote any follow-up.** A cleanout, a grease trap, or [commercial plumbing maintenance](/service-offerings/commercial-plumbing-maintenance), all flat-rate before extra work.
 
-### Common Causes of Drain Blockages
+Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday. We schedule around the hours you can shut a kitchen down.
 
-- Accumulation of grease and food particles in restaurant drains.
-- Flushing of non-degradable materials in office and retail restrooms.
-- Build-up of hair and soap scum in hotel bathrooms.
+## What affects your quote
 
-## Our Business Drain Cleaning Process
+Quotes are free. Flat-rate pricing, quoted on site before work begins. Kitchen versus restroom, grease load, and whether a camera is needed all change the visit.
 
-At Wade’s Plumbing & Septic, we utilize state-of-the-art equipment to handle clogged drains effectively. Our process includes a thorough [drain line inspection](/service-offerings/drain-line-inspection) to identify the source of the blockage, followed by targeted cleaning techniques such as [hydro jetting](/service-offerings/hydro-jetting), which uses high-pressure water jets to clear stubborn clogs.
+## Frequently Asked Questions
 
-### What affects your quote
+### How often should a restaurant drain be cleaned?
 
-Quotes are free. Flat-rate pricing, quoted on site before work begins. Timeline depends on blockage severity, system size, and how often the drains need service.
+There is no single calendar. High-grease kitchens need more frequent service than an office restroom. We set an interval after we see the line, not before.
 
-## Preventive Drain Care and Benefits
+### Can you work while the shop is open?
 
-Investing in [commercial plumbing maintenance](/service-offerings/commercial-plumbing-maintenance) can prevent future drain issues and extend the lifespan of your plumbing systems. Regular maintenance not only minimizes repairs but also ensures compliance with health and safety standards, which is particularly crucial in food service industries.
+Sometimes, if the clogged line can be isolated. Tell us about hours and access when you book.
 
-## FAQs About Business Drain Cleaning
+### How do I get a free quote?
 
-- **How often should commercial drains be cleaned?** This depends on the nature of your business. High-use environments like restaurants may require monthly cleanings, while other businesses might need quarterly services.
-- **What should I do if I notice a clogged drain?** If you notice signs of a clog, contact us to avoid further damage and potential business interruptions.
+Call [831.225.4344](tel:+18312254344) Monday to Friday, 9:00 AM to 5:00 PM, or [Get a Free Quote](/contact#quote).
 
-Choosing Wade's Plumbing & Septic means partnering with a team of licensed professionals dedicated to quality and efficiency. Serving Santa Cruz County, we bring local expertise and responsive service to every job. If you're experiencing drain issues or want to discuss a preventative maintenance plan, contact us today to ensure your business operates smoothly. Trust Wade's Plumbing & Septic for reliable commercial drain cleaning solutions.
-
-## Efficient Commercial Drain Cleaning in Santa Cruz County
-
-Ensure uninterrupted operations with our expert drain cleaning services tailored for commercial environments.
-
-[Call Us](tel:+18312254344)
-
-Licensed Contractor: California CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System)
-
-Scheduling: Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday.
+California CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System). Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday.

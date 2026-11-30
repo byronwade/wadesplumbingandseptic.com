@@ -7,7 +7,7 @@ eyebrow: "Capitola, CA"
 order: 50
 image: /images/locations/santa-cruz-plumber.webp
 imageAlt: Capitola coastal neighborhood served by Wade's Plumbing and Septic
-updated: "2026-11-27"
+updated: "2026-11-29"
 ---
 
 Capitola packs a lot of plumbing personality into a small footprint. The Village and Esplanade sit a few blocks from the wharf, where cottages and duplexes date to eras when pipes were smaller and bathrooms were added one at a time. Climb toward Upper Capitola and Capitola Road, and you find 1960s to 80s ranches on larger lots, some on city sewer, some still on septic as you approach the Soquel border.
@@ -38,7 +38,7 @@ Our wastewater work includes:
 - [Septic system installation](/service-offerings/septic-system-installation) when a parcel still needs a new or replacement system
 - [Engineered septic designs](/service-offerings/engineered-septic-system-installation) when setback or soil limits rule out a standard layout, installed with your engineer
 
-We do not pump tanks. If the job is routine pumping, you will need a pumping company.
+We do not pump tanks. If the job is tank emptying, you will need a pumping company. The few Capitola parcels still on septic are reviewed by Santa Cruz County Environmental Health's septic program when a tank or field has to be replaced.
 
 Honest assessment matters here. A sewer backup in the Village is a different fix than a saturated drainfield above New Brighton, confusing the two wastes money.
 

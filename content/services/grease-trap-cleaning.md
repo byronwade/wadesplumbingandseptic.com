@@ -8,88 +8,43 @@ order: 22
 image: >-
   /images/wordpress/industrial-building-facade-with-large-machinery-components-and-pipes-visible-314393.webp
 imageAlt: Industrial building with machinery and pipes
-updated: "2026-11-26"
+updated: "2026-11-29"
 ---
 
-Grease trap cleaning for Santa Cruz County restaurants and commercial kitchens removes fats, oils, and grease so kitchen drains stay open and inspections stay straightforward. Wade's Plumbing & Septic services the interceptor, checks flow, and notes if the trap itself needs repair or replacement.
+Grease trap cleaning for Santa Cruz County restaurants and commercial kitchens removes fats, oils, and grease so kitchen drains stay open and inspections stay straightforward. Wade's Plumbing & Septic services the interceptor, checks flow, and notes if the trap itself needs repair or replacement. Quotes are free.
 
-This service is for Santa Cruz County homes and selected nearby foothill addresses. Quotes are free.
+## Signs the grease trap needs cleaning
 
-## Signs You Need Grease Trap Cleaning
+- Kitchen sinks or dishwashers that slow during a shift
+- Odors from the floor sink or the interceptor lid
+- FOG at the baffles when you open the trap
+- Backups that start in the kitchen and spare the restrooms
+- A health inspector asking for proof the interceptor was serviced
 
-Regular maintenance of grease traps is essential, but knowing the signs that indicate a need for cleaning can save you from unexpected troubles. Common indicators include:
+New interceptors are [grease trap installation](/service-offerings/grease-trap-installation). Kitchen lines beyond the trap are [commercial drain cleaning](/service-offerings/commercial-drain-cleaning).
 
-- Slow drainage in sinks and dishwashers
-- Unpleasant odors emanating from drains
-- Frequent grease trap overflows
-- Backups in sewer lines
+## How a grease trap cleaning visit works
 
-Noticing these signs early can prevent more severe plumbing issues and regulatory violations.
-
-## Causes of Grease Trap Issues
-
-Grease trap problems often arise from a buildup of FOG, which can lead to clogs and backups. Misuse of kitchen drains, such as disposing of excessive food waste or non-biodegradable substances, can exacerbate these issues. Understanding [how to properly clear a clogged drain](/service-offerings/drain-cleaning) and prevent FOG buildup is crucial for maintaining a functional grease trap.
-
-## The Grease Trap Cleaning Process
-
-Our team at Wade's Plumbing & Septic follows a comprehensive cleaning process:
-
-### Inspection and Assessment
-
-The first step involves inspecting the grease trap to assess the level of FOG accumulation and identify any structural issues.
-
-Next, we carefully remove the grease and accumulated waste, ensuring proper disposal according to environmental regulations. The interior of the trap is thoroughly cleaned, including scraping and washing baffles and interceptor components.
-
-## How Often Should You Clean Your Grease Trap?
-
-The frequency of **grease trap cleaning Santa Cruz** depends on the size of the trap and the volume of FOG produced. Typically, restaurants and commercial kitchens require cleaning every one to three months. Our experts can help determine the ideal schedule for your specific needs.
+1. **Open and assess.** We look at FOG depth, baffles, and whether the trap is undersized for the kitchen.
+2. **Remove the FOG and clean the baffles.** Waste is hauled for proper disposal, not dumped on site.
+3. **Check flow and quote what is next.** A damaged tank, missing baffle, or a drain past the trap is a separate flat-rate job.
 
 ## What affects your quote
 
-Flat-rate pricing, quoted on site before work begins.
+Quotes are free. Flat-rate pricing, quoted on site before work begins. Trap size, how full it is, and indoor versus in-ground access all change the visit.
 
-Scope depends on:
+## Frequently Asked Questions
 
-- The size and design of the grease trap
-- The amount of FOG buildup
-- Accessibility of the trap
-- How often the trap needs service
+### How often should a restaurant trap be cleaned?
 
-Quotes are free. Flat-rate pricing, quoted on site before work begins.
+It depends on the kitchen's FOG load and the trap size. Many kitchens need service on a short calendar; an office break-room interceptor does not. We set the interval after we see the trap.
 
-## Prevention Tips for Grease Trap Maintenance
+### Is this septic pumping?
 
-To minimize FOG accumulation and prolong the life of your grease trap, consider these preventive measures:
+No. This is a grease interceptor. Wade's does not pump septic tanks. Kitchen FOG and a septic tank are different systems.
 
-- Avoid pouring oils and fats down the drain
-- Use sink strainers to catch food particles
-- Train staff on proper waste disposal practices
-- Schedule regular inspections and maintenance
+### How do I get a free quote?
 
-Implementing these practices can help keep your kitchen running smoothly and prevent costly repairs.
+Call [831.225.4344](tel:+18312254344) Monday to Friday, 9:00 AM to 5:00 PM, or [Get a Free Quote](/contact#quote).
 
-## Why Choose Wade's Plumbing & Septic for Grease Trap Cleaning?
-
-Wade's Plumbing & Septic is your trusted local expert in Santa Cruz County, California. We are licensed, experienced, and committed to delivering responsive and reliable service. Our team understands the unique needs of our community and offers comprehensive solutions tailored to your specific requirements.
-
-## FAQs About Grease Trap Cleaning
-
-### What happens if I neglect grease trap cleaning?
-
-Neglecting cleaning can lead to clogs, backups, foul odors, and potential fines for non-compliance with health regulations.
-
-### Can I clean my grease trap myself?
-
-While DIY cleaning is possible, hiring professionals ensures thorough cleaning and proper waste disposal, preventing potential health hazards and operational disruptions.
-
-For dependable **grease trap cleaning Santa Cruz** services, contact Wade's Plumbing & Septic today. Our team is ready to assist you with all your plumbing needs, from [commercial drain cleaning](/service-offerings/commercial-drain-cleaning) to [leak detection](/service-offerings/leak-detection). Call us to schedule an appointment and experience the difference of working with a trusted local provider!
-
-## Serving Santa Cruz County, CA
-
-Wade's Plumbing & Septic proudly serves the entire Santa Cruz County, including the communities of Santa Cruz, Capitola, Watsonville, Scotts Valley, and Aptos. Our team is dedicated to providing efficient grease trap cleaning services to ensure the smooth operation of your commercial kitchen.
-
-Licensed Contractor: California CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System).
-
-Our office hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday.
-
-From the bustling streets of Santa Cruz to the serene neighborhoods of Aptos, Wade's Plumbing & Septic is your trusted partner for all plumbing and septic needs in Santa Cruz County, CA.
+California CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System). Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday.

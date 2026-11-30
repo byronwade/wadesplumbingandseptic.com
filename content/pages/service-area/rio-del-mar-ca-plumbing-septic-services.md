@@ -7,7 +7,7 @@ eyebrow: "Rio Del Mar, CA"
 order: 50
 image: /images/locations/santa-cruz-plumber.webp
 imageAlt: Rio Del Mar beach neighborhood near Aptos with coastal residential homes
-updated: "2026-11-27"
+updated: "2026-11-29"
 ---
 
 Rio Del Mar is a beach town in practice if not on every map label. The flat grid near Rio Del Mar Beach and the Esplanade area holds 1960s to 80s homes, weekend retreats, and full-time families who chose the flat walk to sand over hillside views. Climb toward the bluff or inland toward Aptos and lots widen, septic tanks replace sewer mains, and plumbing access gets more interesting.
@@ -47,7 +47,7 @@ Winter storms push sand and debris into outdoor drains and test whether downspou
 
 The State Park border and Aptos Creek outlet nearby mean some streets see more foot traffic and parked visitors than typical residential blocks. That extra activity does not change pipe sizing, but it does mean exterior cleanouts and hose bibs take more abuse, worth checking before listing a home or opening a short-term rental.
 
-Wade's septic work in Rio Del Mar is system installation, including engineered systems done alongside your engineer. We do not pump tanks.
+Wade's septic work in Rio Del Mar is system installation, including engineered systems done alongside your engineer. We do not pump tanks. Bluff and slope parcels that are still on septic are reviewed by Santa Cruz County Environmental Health when a field has to move or be replaced.
 
 ## Frequently Asked Questions
 
