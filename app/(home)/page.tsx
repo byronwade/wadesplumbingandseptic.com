@@ -19,6 +19,7 @@ import { HomeBelowFold } from "@/components/home-below-fold"
 import { HomeHeroMedia } from "@/components/home-hero-media"
 import { JsonLd } from "@/components/json-ld"
 import { LeadActions } from "@/components/lead-actions"
+import { getCollection } from "@/lib/content"
 import {
 	faqs,
 	heroQuickLinks,
@@ -26,8 +27,14 @@ import {
 	proofPoints,
 } from "@/lib/home-content"
 import { finderProblems, finderSpokes, finderTowns } from "@/lib/problem-finder"
+import { coreServiceSlugs } from "@/lib/public-facts"
 import { quoteEmailConfigured } from "@/lib/quote-request"
-import { buildPageMetadata, faqPageJsonLd } from "@/lib/seo"
+import {
+	breadcrumbJsonLd,
+	buildPageMetadata,
+	faqPageJsonLd,
+	listedServicesJsonLd,
+} from "@/lib/seo"
 import { siteConfig } from "@/lib/site"
 
 const ProblemFinder = dynamic(() =>
@@ -61,8 +68,23 @@ const proofIcons: Record<(typeof proofPoints)[number]["icon"], IconComponent> =
 		handshake: Handshake,
 	}
 
-export default function HomePage() {
+export default async function HomePage() {
 	const quoteEmailReady = quoteEmailConfigured()
+	const catalog = await getCollection("services")
+	const listedServices = coreServiceSlugs.flatMap((slug) => {
+		const service = catalog.find(
+			(entry) => entry.slug === slug && !entry.noindex,
+		)
+		return service
+			? [
+					{
+						slug: service.slug,
+						title: service.title,
+						description: service.description,
+					},
+				]
+			: []
+	})
 
 	return (
 		<main id="main-content">
@@ -225,7 +247,13 @@ export default function HomePage() {
 			/>
 
 			<HomeBelowFold />
-			<JsonLd data={faqPageJsonLd(faqs)} />
+			<JsonLd
+				data={[
+					faqPageJsonLd(faqs),
+					breadcrumbJsonLd([{ name: "Home", path: "/" }]),
+					listedServicesJsonLd(listedServices),
+				]}
+			/>
 		</main>
 	)
 }

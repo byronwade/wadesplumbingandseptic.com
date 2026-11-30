@@ -6,6 +6,7 @@ import {
 	breadcrumbJsonLd,
 	companyFactsJsonLd,
 	faqPageJsonLd,
+	listedServicesJsonLd,
 	localBusinessJsonLd,
 	serviceJsonLd,
 } from "../../lib/seo"
@@ -46,6 +47,14 @@ test("site JSON-LD generators include the required fields", () => {
 		breadcrumbJsonLd([
 			{ name: "Home", path: "/" },
 			{ name: "Drain Cleaning", path: "/service-offerings/drain-cleaning" },
+		]),
+		breadcrumbJsonLd([{ name: "Home", path: "/" }]),
+		listedServicesJsonLd([
+			{
+				slug: "drain-cleaning",
+				title: "Drain Cleaning",
+				description: "Drain cleaning in Santa Cruz County.",
+			},
 		]),
 		companyFactsJsonLd(),
 	]

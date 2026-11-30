@@ -11,6 +11,7 @@ import {
 	getCityServicePage,
 } from "@/lib/city-service-pages"
 import {
+	type ContentDocument,
 	getCollection,
 	getDocument,
 	getPageOrPost,
@@ -34,7 +35,10 @@ import {
 	factsPageDescription,
 	factsPagePath,
 	factsPageTitle,
+	freeQuoteCtaLabel,
+	freeQuoteHash,
 	publicFactRows,
+	townAssistantFaqs,
 } from "@/lib/public-facts"
 import { quoteEmailConfigured } from "@/lib/quote-request"
 import { crawlerDisallow } from "@/lib/robots"
@@ -50,6 +54,7 @@ import {
 } from "@/lib/service-categories"
 import { siteConfig } from "@/lib/site"
 import { SITEMAP_EXCLUDED_PATHS } from "@/lib/sitemap"
+import { nearbyTownsFor, townServiceLinks } from "@/lib/town-page-links"
 
 export type MarkdownPage = {
 	title: string
@@ -225,12 +230,66 @@ async function markdownForService(slug: string): Promise<MarkdownPage | null> {
 	)
 }
 
+function markdownForTownHub(document: ContentDocument): MarkdownPage {
+	const location = serviceAreaLocations.find(
+		(area) => area.href === `/${document.slug}`,
+	)
+	if (!location) {
+		return wrapPage(document.title, `/${document.slug}`, document.content)
+	}
+
+	const quoteEmailReady = quoteEmailConfigured()
+	const services = townServiceLinks()
+		.map((service) => listedLink(service.title, service.href))
+		.join("\n")
+	const nearby = nearbyTownsFor(location)
+		.map((town) => listedLink(`${town.name} plumbing and septic`, town.href))
+		.join("\n")
+	const questions = faqMarkdown(townAssistantFaqs(location)).replace(
+		"## FAQs",
+		"## Questions people ask",
+	)
+	const body = `${answerFirstPlain({
+		work: "plumbing and septic service",
+		place: location.name,
+		includeSepticNote: true,
+		confirmAddress: coverageDependsOnAddress(location),
+		quoteEmailReady,
+	})}
+
+${questions}
+
+${document.content.trim()}
+
+## Services Wade's provides in ${location.name}
+
+${services}
+
+## Nearby communities we serve
+
+${nearby}
+
+- [All service areas](/service-areas)
+- [${freeQuoteCtaLabel}](/contact#${freeQuoteHash})
+
+Office hours: ${siteConfig.hours}. Call ${siteConfig.phone}. Quotes are free.
+`
+	return wrapPage(document.title, `/${document.slug}`, body)
+}
+
 async function markdownForContentSlug(
 	slug: string,
 ): Promise<MarkdownPage | null> {
 	const document = await getPageOrPost(slug)
 	if (!document || document.noindex) return null
+	if (locationFromTownHubSlug(document.slug)) {
+		return markdownForTownHub(document)
+	}
 	return wrapPage(document.title, `/${document.slug}`, document.content)
+}
+
+function locationFromTownHubSlug(slug: string) {
+	return serviceAreaLocations.find((area) => area.href === `/${slug}`)
 }
 
 async function markdownForServicesIndex(): Promise<MarkdownPage> {

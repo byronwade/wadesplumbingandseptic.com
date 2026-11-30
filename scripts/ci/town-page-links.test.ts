@@ -3,6 +3,7 @@ import fs from "node:fs"
 import path from "node:path"
 import test from "node:test"
 
+import matter from "gray-matter"
 import { createElement } from "react"
 import { renderToStaticMarkup } from "react-dom/server"
 
@@ -22,6 +23,40 @@ import {
 	townGuideLinks,
 	townServiceLinks,
 } from "../../lib/town-page-links"
+
+test("every town hub has a unique title and meta description", () => {
+	const dir = path.join("content", "pages", "service-area")
+	const titles = new Map<string, string>()
+	const descriptions = new Map<string, string>()
+	for (const location of serviceAreaLocations) {
+		const file = path.join(
+			dir,
+			`${location.slug}-ca-plumbing-septic-services.md`,
+		)
+		const { data } = matter(fs.readFileSync(file, "utf8"))
+		const title = String(data.title ?? "")
+		const description = String(data.description ?? "")
+			.replace(/\s+/g, " ")
+			.trim()
+		assert.ok(title, location.slug)
+		assert.ok(description, location.slug)
+		assert.ok(
+			title.toLowerCase().includes(location.name.toLowerCase()),
+			location.slug,
+		)
+		assert.ok(description.includes("831.225.4344"), location.slug)
+		assert.ok(
+			!titles.has(title),
+			`${location.slug} reuses title from ${titles.get(title)}`,
+		)
+		assert.ok(
+			!descriptions.has(description),
+			`${location.slug} reuses description from ${descriptions.get(description)}`,
+		)
+		titles.set(title, location.slug)
+		descriptions.set(description, location.slug)
+	}
+})
 
 test("every mapped town has a hub page and unique nearby towns from the facts list", () => {
 	const slugs = new Set(serviceAreaLocations.map((location) => location.slug))

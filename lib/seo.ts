@@ -158,6 +158,46 @@ export function openingHoursJsonLd() {
 	}
 }
 
+export function listedServiceEntry(service: {
+	slug: string
+	title: string
+	description: string
+}) {
+	return {
+		"@type": "Service",
+		name: service.title,
+		description: service.description,
+		url: absoluteUrl(`/service-offerings/${service.slug}`),
+		provider: { "@id": businessId },
+	}
+}
+
+/**
+ * Homepage catalog of the services already named in public facts. Nested
+ * Service nodes stay listings (no #service @id) so they do not duplicate the
+ * bookable Service page graph or repeat the full areaServed list.
+ */
+export function listedServicesJsonLd(
+	services: Array<{ slug: string; title: string; description: string }>,
+) {
+	const items = services.slice(0, 48)
+	return {
+		"@context": "https://schema.org",
+		"@type": "ItemList",
+		"@id": `${siteConfig.url}/#services`,
+		name: "Plumbing and septic services",
+		description: siteConfig.description,
+		numberOfItems: items.length,
+		itemListElement: items.map((service, index) => ({
+			"@type": "ListItem",
+			position: index + 1,
+			name: service.title,
+			url: absoluteUrl(`/service-offerings/${service.slug}`),
+			item: listedServiceEntry(service),
+		})),
+	}
+}
+
 export function localBusinessJsonLd(
 	services: Array<{ slug: string; title: string; description: string }> = [],
 ) {
@@ -168,13 +208,7 @@ export function localBusinessJsonLd(
 					name: "Plumbing and septic services",
 					itemListElement: services.slice(0, 48).map((service) => ({
 						"@type": "Offer",
-						itemOffered: {
-							"@type": "Service",
-							name: service.title,
-							description: service.description,
-							url: absoluteUrl(`/service-offerings/${service.slug}`),
-							provider: { "@id": businessId },
-						},
+						itemOffered: listedServiceEntry(service),
 					})),
 				}
 			: undefined
@@ -503,17 +537,20 @@ export function serviceAreaJsonLd(document: ContentDocument, cityName: string) {
 	const location = serviceAreaLocations.find(
 		(area) => area.href === `/${document.slug}`,
 	)
+	const url = absoluteUrl(`/${document.slug}`)
 	return {
 		"@context": "https://schema.org",
 		"@type": "Service",
+		"@id": `${url}#service`,
 		name: `${document.title}`,
 		description: document.description,
-		url: absoluteUrl(`/${document.slug}`),
+		url,
 		serviceType: "Plumbing and septic services",
 		provider: { "@id": businessId },
 		areaServed: location
 			? serviceAreaPlaceJsonLd(location)
 			: { "@type": "Place", name: cityName },
+		hoursAvailable: openingHoursJsonLd(),
 	}
 }
 

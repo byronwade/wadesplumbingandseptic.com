@@ -35,6 +35,7 @@ import {
 	collectionPageJsonLd,
 	companyFactsJsonLd,
 	faqPageJsonLd,
+	listedServicesJsonLd,
 	localBusinessJsonLd,
 	serviceJsonLd,
 	websiteId,
@@ -515,6 +516,13 @@ test("JSON-LD for the business, articles, services and homepage FAQ matches conf
 		websiteJsonLd(),
 		articleJsonLd(document),
 		serviceJsonLd(document),
+		listedServicesJsonLd([
+			{
+				slug: "drain-cleaning",
+				title: "Drain Cleaning",
+				description: "Drain cleaning in Santa Cruz County.",
+			},
+		]),
 		faqPageJsonLd(faqs),
 		faqPageJsonLd(factsFaqs()),
 		companyFactsJsonLd(),

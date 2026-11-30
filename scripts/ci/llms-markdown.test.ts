@@ -117,6 +117,28 @@ test("markdown copies exist for every sitemap HTML page", async () => {
 	assert.equal(await markdownForPathname("/thank-you"), null)
 	assert.equal(await markdownForPathname("../etc/passwd"), null)
 
+	const felton = await markdownForPathname(
+		"/service-area/felton-ca-plumbing-septic-services",
+	)
+	assert.ok(felton)
+	assert.ok(felton.body.includes(siteConfig.hours), felton.body)
+	assert.ok(
+		felton.body.includes("system installation with engineers"),
+		felton.body,
+	)
+	assert.ok(
+		felton.body.includes(markdownPageUrl("/service-offerings/drain-cleaning")),
+		"town markdown must link core services",
+	)
+	assert.ok(
+		felton.body.includes(
+			markdownPageUrl("/service-area/ben-lomond-ca-plumbing-septic-services"),
+		),
+		"town markdown must link a neighboring town",
+	)
+	assert.ok(felton.body.includes("Get a Free Quote"), felton.body)
+	assert.ok(felton.body.includes("What are Wade's office hours"), felton.body)
+
 	const glossaryTerm = await markdownForPathname(
 		"/glossary/septic/advanced-treatment-unit",
 	)

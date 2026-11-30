@@ -684,6 +684,7 @@ async function main() {
 				)
 		}
 		if (
+			pathname === "/" ||
 			isServicePage(pathname) ||
 			isTownHub(pathname) ||
 			isCityServicePage(pathname) ||
@@ -691,6 +692,34 @@ async function main() {
 		) {
 			if (!nodes.some((node) => nodeHasType(node, "BreadcrumbList")))
 				issues.push(`${pathname}: missing BreadcrumbList`)
+		}
+		if (pathname === "/") {
+			const listed = nodes.filter((node) => nodeHasType(node, "Service"))
+			if (listed.length === 0)
+				issues.push(`${pathname}: missing Service entries`)
+			for (const service of listed) {
+				if (typeof service.name !== "string" || !service.name.trim())
+					issues.push(`${pathname}: Service missing name`)
+				if (
+					typeof service.description !== "string" ||
+					!service.description.trim()
+				) {
+					issues.push(
+						`${pathname}: Service ${String(service.name)} missing description`,
+					)
+				}
+			}
+		}
+		if (isTownHub(pathname) || isCityServicePage(pathname)) {
+			const service = nodes.find(
+				(node) =>
+					nodeHasType(node, "Service") &&
+					typeof node["@id"] === "string" &&
+					node["@id"].endsWith("#service"),
+			)
+			if (!service) issues.push(`${pathname}: Service missing @id #service`)
+			else if (service["@id"] !== `${expectedUrl}${pathname}#service`)
+				issues.push(`${pathname}: Service @id ${String(service["@id"])}`)
 		}
 
 		const title = pageTitle(body)

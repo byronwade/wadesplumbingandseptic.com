@@ -87,6 +87,7 @@ export default async function CityServicePage({
 	const schema = {
 		"@context": "https://schema.org",
 		"@type": "Service",
+		"@id": `${siteConfig.url}${pathname}#service`,
 		name: `${page.serviceTitle} in ${location.name}`,
 		description: page.localAngle,
 		url: `${siteConfig.url}${pathname}`,

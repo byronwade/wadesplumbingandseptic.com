@@ -116,11 +116,16 @@ test("foothill town assistant answers require an address", () => {
 	for (const slug of ["los-gatos", "saratoga"]) {
 		const location = serviceAreaLocations.find((item) => item.slug === slug)
 		assert.ok(location, slug)
-		const [plumber, installer] = townAssistantFaqs(location!)
+		const [plumber, installer, hours, quote] = townAssistantFaqs(location!)
 		assert.match(plumber!.answer, /selected addresses/)
 		assert.match(plumber!.answer, /not full-town coverage/)
 		assert.match(installer!.answer, /not tank pumping/)
 		assert.ok(installer!.answer.includes("1087260"), installer!.answer)
+		assert.match(hours!.question, /office hours/)
+		assert.ok(hours!.answer.includes(siteConfig.hours), hours!.answer)
+		assert.match(quote!.question, /free quote/)
+		assert.match(quote!.answer, /Quotes are free/)
+		assert.doesNotMatch(quote!.answer, /Satisfaction guaranteed|Since 2005/)
 	}
 })
 
