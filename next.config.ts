@@ -50,6 +50,17 @@ const nextConfig: NextConfig = {
 	async redirects() {
 		return siteRedirects
 	},
+	async rewrites() {
+		return {
+			beforeFiles: [
+				{ source: "/index.md", destination: "/api/markdown" },
+				{
+					source: "/:path(.*).md",
+					destination: "/api/markdown/:path",
+				},
+			],
+		}
+	},
 	images: {
 		/*
 		 * Vercel Services currently serves the site assets but not Next's
@@ -124,6 +135,10 @@ const nextConfig: NextConfig = {
 					{
 						key: "Permissions-Policy",
 						value: "camera=(), microphone=(), geolocation=()",
+					},
+					{
+						key: "Link",
+						value: '</llms.txt>; rel="describedby"',
 					},
 				],
 			},

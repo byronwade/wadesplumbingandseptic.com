@@ -17,9 +17,6 @@ export const metadata: Metadata = {
 	applicationName: siteConfig.name,
 	alternates: {
 		canonical: "/",
-		types: {
-			"text/plain": "/llms.txt",
-		},
 	},
 	openGraph: {
 		type: "website",
@@ -75,6 +72,7 @@ export default function RootLayout({
 					type="font/woff2"
 					crossOrigin="anonymous"
 				/>
+				<link rel="describedby" href={`${siteConfig.url}/llms.txt`} />
 				<ThemeScript />
 			</head>
 			<body>

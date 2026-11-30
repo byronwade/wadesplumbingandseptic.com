@@ -70,6 +70,24 @@ assert.ok(
 	String(home.description).length <= OG_DESCRIPTION_MAX,
 	"homepage source copy should already fit social length",
 )
+assert.equal(home.alternates?.types?.["text/markdown"], "/index.md")
+assert.equal(
+	buildPageMetadata({
+		title: "Company Facts",
+		description: "Confirmed facts.",
+		pathname: "/facts",
+	}).alternates?.types?.["text/markdown"],
+	"/facts.md",
+)
+assert.equal(
+	buildPageMetadata({
+		title: "Hidden page",
+		description: "Not for crawlers.",
+		pathname: "/franchise",
+		noindex: true,
+	}).alternates?.types,
+	undefined,
+)
 
 // Short titles get the brand from the layout template.
 assert.equal(documentTitle("Drain Cleaning"), "Drain Cleaning")

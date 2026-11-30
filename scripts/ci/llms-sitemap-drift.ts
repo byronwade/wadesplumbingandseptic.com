@@ -41,7 +41,8 @@ function missingFrom(label: string, required: string[], haystack: Set<string>) {
 }
 
 async function main() {
-	const { extractLlmsSitePaths } = await import("../../lib/llms")
+	const { extractLlmsSitePaths, htmlPathnameFromMarkdown } =
+		await import("../../lib/llms")
 	const { siteConfig } = await import("../../lib/site")
 	const extracted = extractLlmsSitePaths(
 		`Website: ${siteConfig.url}
@@ -90,6 +91,10 @@ Source: ${siteConfig.url}/service-offerings/drain-cleaning`,
 	const llmsFull = await (await llmsFullGet()).text()
 	const llmsPaths = extractLlmsSitePaths(llms)
 	const llmsFullPaths = extractLlmsSitePaths(llmsFull)
+	const llmsHtmlPaths = new Set([...llmsPaths].map(htmlPathnameFromMarkdown))
+	const llmsFullHtmlPaths = new Set(
+		[...llmsFullPaths].map(htmlPathnameFromMarkdown),
+	)
 
 	const problems = [
 		...missingFrom("sitemap missing service", liveServices, sitemapPaths),
@@ -100,40 +105,46 @@ Source: ${siteConfig.url}/service-offerings/drain-cleaning`,
 			liveCityServices,
 			sitemapPaths,
 		),
-		...missingFrom("llms.txt missing service", liveServices, llmsPaths),
-		...missingFrom("llms.txt missing town", liveTowns, llmsPaths),
-		...missingFrom("llms.txt missing guide", liveGuides, llmsPaths),
+		...missingFrom("llms.txt missing service", liveServices, llmsHtmlPaths),
+		...missingFrom("llms.txt missing town", liveTowns, llmsHtmlPaths),
+		...missingFrom("llms.txt missing guide", liveGuides, llmsHtmlPaths),
 		...missingFrom(
 			"llms.txt missing city-service",
 			liveCityServices,
-			llmsPaths,
+			llmsHtmlPaths,
 		),
 		...missingFrom(
 			"llms-full.txt missing service",
 			liveServices,
-			llmsFullPaths,
+			llmsFullHtmlPaths,
 		),
-		...missingFrom("llms-full.txt missing town", liveTowns, llmsFullPaths),
-		...missingFrom("llms-full.txt missing guide", liveGuides, llmsFullPaths),
+		...missingFrom("llms-full.txt missing town", liveTowns, llmsFullHtmlPaths),
+		...missingFrom(
+			"llms-full.txt missing guide",
+			liveGuides,
+			llmsFullHtmlPaths,
+		),
 	]
 
 	const allowedLlmsOnly = new Set(["/llms.txt", "/llms-full.txt"])
 	for (const path of llmsPaths) {
-		if (allowedLlmsOnly.has(path)) continue
-		if (!sitemapPaths.has(path))
+		const htmlPath = htmlPathnameFromMarkdown(path)
+		if (allowedLlmsOnly.has(htmlPath)) continue
+		if (!sitemapPaths.has(htmlPath))
 			problems.push(`llms.txt names a URL that is not in the sitemap: ${path}`)
 		if (
-			path.startsWith("/services/") &&
-			path !== "/services/popular" &&
-			path !== "/services/trending"
+			htmlPath.startsWith("/services/") &&
+			htmlPath !== "/services/popular" &&
+			htmlPath !== "/services/trending"
 		)
 			problems.push(
 				`llms.txt names a /services alias instead of the canonical URL: ${path}`,
 			)
 	}
 	for (const path of llmsFullPaths) {
-		if (allowedLlmsOnly.has(path)) continue
-		if (!sitemapPaths.has(path))
+		const htmlPath = htmlPathnameFromMarkdown(path)
+		if (allowedLlmsOnly.has(htmlPath)) continue
+		if (!sitemapPaths.has(htmlPath))
 			problems.push(
 				`llms-full.txt names a URL that is not in the sitemap: ${path}`,
 			)

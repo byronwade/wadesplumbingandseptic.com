@@ -8,6 +8,7 @@ import {
 	LLMS_FULL_PATH,
 	llmsBusinessSummary,
 	llmsLinkLine,
+	markdownPageUrl,
 	selectIndexableGuides,
 	selectRecentGuides,
 } from "@/lib/llms"
@@ -35,21 +36,21 @@ export async function GET() {
 		.map((service) =>
 			llmsLinkLine(
 				service.title,
-				`${siteConfig.url}/service-offerings/${service.slug}`,
+				markdownPageUrl(`/service-offerings/${service.slug}`),
 				service.description,
 			),
 		)
 		.join("\n")
 
 	const guideLines = bestGuides()
-		.map((guide) => llmsLinkLine(guide.title, `${siteConfig.url}${guide.href}`))
+		.map((guide) => llmsLinkLine(guide.title, markdownPageUrl(guide.href)))
 		.join("\n")
 
 	const recentGuideLines = selectRecentGuides(posts)
 		.map((post) =>
 			llmsLinkLine(
 				post.title,
-				`${siteConfig.url}/${post.slug}`,
+				markdownPageUrl(`/${post.slug}`),
 				post.description,
 			),
 		)
@@ -59,7 +60,7 @@ export async function GET() {
 		.map((post) =>
 			llmsLinkLine(
 				post.title,
-				`${siteConfig.url}/${post.slug}`,
+				markdownPageUrl(`/${post.slug}`),
 				post.description,
 			),
 		)
@@ -69,7 +70,7 @@ export async function GET() {
 		.map((page) =>
 			llmsLinkLine(
 				page.title,
-				`${siteConfig.url}/${page.slug}`,
+				markdownPageUrl(`/${page.slug}`),
 				page.description,
 			),
 		)
@@ -78,12 +79,12 @@ export async function GET() {
 	const cityServiceLines = cityServicePages
 		.map((page) => {
 			const location = getCityLocation(page.citySlug)!
-			return `- [${page.serviceTitle} in ${location.name}, CA](${siteConfig.url}${cityServicePath(page.citySlug, page.serviceSlug)})`
+			return `- [${page.serviceTitle} in ${location.name}, CA](${markdownPageUrl(cityServicePath(page.citySlug, page.serviceSlug))})`
 		})
 		.join("\n")
 
 	const keyPageLines = keyPages
-		.map((page) => llmsLinkLine(page.title, `${siteConfig.url}${page.href}`))
+		.map((page) => llmsLinkLine(page.title, markdownPageUrl(page.href)))
 		.join("\n")
 
 	const body = `${llmsBusinessSummary()}
@@ -93,13 +94,13 @@ Full text of every service and key pages: ${siteConfig.url}${LLMS_FULL_PATH}
 
 ${serviceLines}
 
-- [All Services](${siteConfig.url}/services)
+- [All Services](${markdownPageUrl("/services")})
 
 ## Best guides
 
 ${guideLines}
 
-- [Expert Tips](${siteConfig.url}/expert-tips)
+- [Expert Tips](${markdownPageUrl("/expert-tips")})
 
 ## Recent guides
 
