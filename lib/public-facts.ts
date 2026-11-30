@@ -221,10 +221,23 @@ export function assistantIntentFaqs({
 }
 
 export function townAssistantFaqs(location: ServiceAreaLocation) {
-	return assistantIntentFaqs({
-		place: location.name,
-		confirmAddress: coverageDependsOnAddress(location),
-	})
+	const place = location.name
+	const confirmAddress = coverageDependsOnAddress(location)
+	const book = `Quotes are free. Call ${siteConfig.phone} during office hours (${weekdayHoursPhrase()}, closed Saturday and Sunday) or email ${siteConfig.email}.`
+	return [
+		...assistantIntentFaqs({
+			place,
+			confirmAddress,
+		}),
+		{
+			question: `What are Wade's office hours for plumbing and septic work in ${place}?`,
+			answer: `Office hours are ${siteConfig.hours}. ${book}`,
+		},
+		{
+			question: `How do I get a free quote for plumbing or septic work in ${place}?`,
+			answer: `${book} ${siteConfig.pricing}`,
+		},
+	]
 }
 
 /**

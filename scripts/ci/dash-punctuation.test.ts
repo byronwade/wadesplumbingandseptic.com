@@ -143,17 +143,25 @@ test("generated llms.txt and llms-full.txt have no dash punctuation", async () =
 
 test("business and site JSON-LD have no dash punctuation", async () => {
 	const {
+		listedServicesJsonLd,
 		localBusinessJsonLd,
 		openingHoursJsonLd,
+		serviceAreaJsonLd,
 		serviceAreasJsonLd,
 		websiteJsonLd,
 	} = await import("../../lib/seo")
 	const { getAllRoutes } = await import("../../lib/content")
-	const { services } = await getAllRoutes()
+	const { pages, services } = await getAllRoutes()
 	assert.ok(services.length > 0)
+	const town = pages.find((page) =>
+		page.slug.endsWith("-ca-plumbing-septic-services"),
+	)
+	assert.ok(town)
 	for (const [name, value] of Object.entries({
 		localBusinessJsonLd: localBusinessJsonLd(services),
+		listedServicesJsonLd: listedServicesJsonLd(services),
 		openingHoursJsonLd: openingHoursJsonLd(),
+		serviceAreaJsonLd: serviceAreaJsonLd(town, "Santa Cruz"),
 		serviceAreasJsonLd: serviceAreasJsonLd(),
 		websiteJsonLd: websiteJsonLd(),
 	}))

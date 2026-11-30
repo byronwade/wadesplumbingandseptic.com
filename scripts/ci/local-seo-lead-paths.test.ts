@@ -232,6 +232,12 @@ test("service and town heroes show Call and Free Quote without JavaScript", () =
 	assert.ok(endCta.includes(freeQuoteCtaLabel), endCta)
 })
 
+test("theme boot script does not toggle color scheme on a bare letter d", () => {
+	const src = fs.readFileSync("components/theme-script.tsx", "utf8")
+	assert.doesNotMatch(src, /addEventListener\("keydown"/)
+	assert.doesNotMatch(src, /e\.key.*["']d["']/)
+})
+
 test("town hubs keep nearby towns, services, and a quote path", () => {
 	const html = renderToStaticMarkup(
 		createElement(TownPageLinks, {

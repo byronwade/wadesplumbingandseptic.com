@@ -9,6 +9,7 @@ import { serviceAreaLocations } from "../../lib/service-areas"
 import {
 	cityNameFromServiceArea,
 	localBusinessJsonLd,
+	openingHoursJsonLd,
 	serviceAreaJsonLd,
 } from "../../lib/seo"
 import { siteConfig } from "../../lib/site"
@@ -63,6 +64,8 @@ test("community schema reuses its existing URL, name and county", () => {
 			cityNameFromServiceArea(document),
 		)
 		const area = schema.areaServed as Record<string, unknown>
+		assert.equal(schema["@id"], `${siteConfig.url}${location.href}#service`)
+		assert.deepEqual(schema.hoursAvailable, openingHoursJsonLd())
 		assert.equal(area.name, location.name)
 		assert.equal(area.url, `${siteConfig.url}${location.href}`)
 		assert.equal(area["@id"], `${siteConfig.url}${location.href}#area`)
