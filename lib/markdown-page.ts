@@ -27,6 +27,7 @@ import {
 import type { GlossaryTopic } from "@/lib/glossary/types"
 import { faqs as homeFaqs, processSteps, proofPoints } from "@/lib/home-content"
 import { agentPageLinks, llmsLinkLine, markdownPageUrl } from "@/lib/llms"
+import { finderProblems, problemBestFitPath } from "@/lib/problem-finder"
 import { postCategoryAliases } from "@/lib/post-categories"
 import {
 	factsFaqs,
@@ -100,6 +101,15 @@ async function markdownForHome(): Promise<MarkdownPage> {
 	const towns = serviceAreaLocations
 		.map((location) => listedLink(location.name, location.href))
 		.join("\n")
+	const symptoms = finderProblems
+		.map((problem) => {
+			const [best, ...others] = problem.services
+			const extra = others.length
+				? ` Also ${others.map((item) => item.label).join(", ")}.`
+				: ""
+			return `- [${problem.label}](${markdownPageUrl(problemBestFitPath(problem))}): ${best.label}.${extra}`
+		})
+		.join("\n")
 	const body = `${siteConfig.description}
 
 Phone: ${siteConfig.phone}
@@ -118,6 +128,12 @@ ${proofPoints.map((point) => `- **${point.title}:** ${point.detail}`).join("\n")
 ## How a job runs
 
 ${processSteps.map((step, index) => `${index + 1}. **${step.title}.** ${step.text}`).join("\n")}
+
+## What's going on?
+
+Pick the symptom. Each line is the service page that covers it.
+
+${symptoms}
 
 ${faqMarkdown(homeFaqs)}
 

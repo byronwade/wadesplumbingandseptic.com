@@ -565,6 +565,14 @@ async function main() {
 			issues.push(`${pathname}: missing Inter font preload`)
 		if (!/rel=["']describedby["']/.test(body) || !body.includes("/llms.txt"))
 			issues.push(`${pathname}: missing describedby link to /llms.txt`)
+		if (
+			pathname === "/" &&
+			!body.includes('href="/service-offerings/drain-cleaning"')
+		) {
+			issues.push(
+				`${pathname}: symptom list missing crawlable drain-cleaning link`,
+			)
+		}
 		for (const src of blockingScriptSrcs(body)) {
 			if (!src.startsWith("/_next/static/")) continue
 			const assetPath = src.split("?")[0] ?? src
