@@ -1,11 +1,7 @@
-import { CallLabel } from "@/components/call-label"
-import { Phone } from "@/components/icons"
+import { CallButton } from "@/components/call-button"
+import { FreeQuoteButton } from "@/components/free-quote-button"
 import { OfficeHoursStatus } from "@/components/office-status"
-import { buttonVariants } from "@/components/ui/button-variants"
-import { callForFreeQuoteLabel } from "@/lib/public-facts"
-import { quoteEmailConfigured } from "@/lib/quote-request"
-import { siteConfig } from "@/lib/site"
-import { cn } from "@/lib/utils"
+import { contactInfo } from "@/lib/contact"
 
 /**
  * Sticky in document flow so its full height also clears the footer.
@@ -15,39 +11,29 @@ import { cn } from "@/lib/utils"
  * bar instead of under it.
  *
  * The `@max-[20rem]` rules only apply when the bar is narrow for its text size
- * (enlarged text on a phone). The bar then drops to the call button alone, so it
- * cannot cover most of the screen; the hours stay readable to screen readers
- * here and visible in the footer.
+ * (enlarged text on a phone). Hours then stay readable to screen readers here
+ * and visible in the footer.
  */
-export function MobileCallBar({
-	quoteEmailReady = quoteEmailConfigured(),
-}: {
-	quoteEmailReady?: boolean
-}) {
+export function MobileCallBar() {
 	return (
 		<nav
-			aria-label="Call Wade's Plumbing & Septic"
+			aria-label="Call or request a free quote"
 			className="mobile-call-bar bg-card border-border @container sticky bottom-0 z-40 border-t pt-2 pb-[calc(0.5rem+env(safe-area-inset-bottom))] lg:hidden print:hidden"
 		>
 			<div className="container-shell flex flex-col gap-1.5">
-				<a
-					className={cn(
-						buttonVariants({ size: "lg" }),
-						"dark:bg-primary-bright dark:text-ink dark:hover:bg-primary-bright/90 h-auto min-h-12 px-4 py-2.5 whitespace-normal @max-[20rem]:px-2 @max-[20rem]:py-2",
-					)}
-					href={siteConfig.phoneHref}
-				>
-					<CallLabel
-						className="[overflow-wrap:anywhere]"
-						icon={<Phone aria-hidden="true" className="@max-[20rem]:hidden" />}
+				<div className="grid grid-cols-2 gap-2">
+					<CallButton
+						className="w-full @max-[20rem]:px-2"
+						desktopLabel={`Call ${contactInfo.phoneDisplay}`}
+						size="lg"
 					/>
-				</a>
+					<FreeQuoteButton
+						className="w-full @max-[20rem]:px-2"
+						size="lg"
+						variant="outline"
+					/>
+				</div>
 				<p className="text-muted-foreground text-center text-xs leading-4 @max-[20rem]:sr-only">
-					{quoteEmailReady ? null : (
-						<span className="text-foreground font-semibold">
-							{callForFreeQuoteLabel}.{" "}
-						</span>
-					)}
 					<OfficeHoursStatus className="justify-center" />
 				</p>
 			</div>

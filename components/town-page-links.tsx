@@ -1,22 +1,10 @@
 import type { Route } from "next"
 import Link from "next/link"
 
-import { Mail } from "@/components/icons"
-
 import { CallButton } from "@/components/call-button"
-import {
-	EmailAddress,
-	ProtectedContactLink,
-} from "@/components/protected-contact"
-import { buttonVariants } from "@/components/ui/button-variants"
+import { FreeQuoteButton } from "@/components/free-quote-button"
 import { contactInfo } from "@/lib/contact"
-import {
-	callForFreeQuoteLabel,
-	freeQuoteCtaLabel,
-	freeQuoteHref,
-	septicSummary,
-} from "@/lib/public-facts"
-import { quoteEmailConfigured } from "@/lib/quote-request"
+import { septicSummary } from "@/lib/public-facts"
 import { siteConfig } from "@/lib/site"
 import {
 	locationFromPathname,
@@ -24,18 +12,11 @@ import {
 	townGuideLinks,
 	townServiceLinks,
 } from "@/lib/town-page-links"
-import { cn } from "@/lib/utils"
 
 const chipClass =
 	"surface-panel inline-flex max-w-full px-[min(1rem,16px)] py-[min(0.5rem,8px)] text-sm font-semibold [overflow-wrap:anywhere]"
 
-export function TownPageLinks({
-	pathname,
-	quoteEmailReady = quoteEmailConfigured(),
-}: {
-	pathname: string
-	quoteEmailReady?: boolean
-}) {
+export function TownPageLinks({ pathname }: { pathname: string }) {
 	const location = locationFromPathname(pathname)
 	if (!location) return null
 
@@ -115,42 +96,7 @@ export function TownPageLinks({
 							desktopLabel={`Call ${contactInfo.phoneDisplay}`}
 							size="lg"
 						/>
-						{quoteEmailReady ? (
-							<Link
-								className={cn(
-									buttonVariants({
-										variant: "outline",
-										size: "lg",
-										wrap: true,
-									}),
-									"w-full sm:w-auto",
-								)}
-								href={freeQuoteHref as Route}
-								prefetch={false}
-							>
-								{freeQuoteCtaLabel}
-							</Link>
-						) : (
-							<>
-								<ProtectedContactLink
-									className={cn(
-										buttonVariants({
-											variant: "outline",
-											size: "lg",
-											wrap: true,
-										}),
-										"w-full sm:w-auto",
-									)}
-									kind="email"
-								>
-									<Mail aria-hidden="true" className="size-4 shrink-0" />
-									Email <EmailAddress />
-								</ProtectedContactLink>
-								<p className="text-muted-foreground text-sm">
-									{callForFreeQuoteLabel}
-								</p>
-							</>
-						)}
+						<FreeQuoteButton className="w-full sm:w-auto" variant="outline" />
 					</div>
 					<p className="text-muted-foreground mt-4 text-sm">
 						Office hours: {siteConfig.hours}.

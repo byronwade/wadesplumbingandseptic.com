@@ -6,7 +6,6 @@ import {
 	ProtectedEmailText,
 } from "@/components/protected-contact"
 import { contactInfo } from "@/lib/contact"
-import { quoteEmailConfigured } from "@/lib/quote-request"
 import { cn } from "@/lib/utils"
 
 export function ContactCta({
@@ -15,19 +14,14 @@ export function ContactCta({
 	compact = false,
 	/** Big Call button. Off by default in compact sidebars so pages do not stack Call on Call. */
 	showCall,
-	quoteEmailReady = quoteEmailConfigured(),
 }: {
 	title?: string
 	description?: string
 	compact?: boolean
 	showCall?: boolean
-	quoteEmailReady?: boolean
 }) {
 	const lead =
-		description ??
-		(quoteEmailReady
-			? "Call or request a free quote. Clear options, no pressure."
-			: "Call or email for a free quote. Clear options, no pressure.")
+		description ?? "Call or request a free quote. Clear options, no pressure."
 	/*
 	 * Give banner copy a text-sized basis and wrap whole columns before they
 	 * compete for space. Actions also wrap within their available width.
@@ -104,7 +98,6 @@ export function ContactCta({
 						actionClassName={actionWidth}
 						includeCallWhenQuotePrimary={includeCall}
 						quoteArrow
-						quoteEmailReady={quoteEmailReady}
 						size={compact ? "lg" : "xl"}
 					/>
 				</div>

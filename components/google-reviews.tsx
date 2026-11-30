@@ -6,6 +6,9 @@ import { cn } from "@/lib/utils"
 
 export const googleReviewCtaLabel = "Leave us a Google review"
 
+/** Same-origin short path. Permanently redirects to `siteConfig.googleReviewUrl`. */
+export const googleReviewPath = "/review"
+
 export function GoogleReviewButton({
 	onDark = false,
 	children = googleReviewCtaLabel,
@@ -21,7 +24,7 @@ export function GoogleReviewButton({
 					? "focus-visible:ring-offset-ink text-on-dark border-white/30 bg-transparent hover:border-white/50 hover:bg-white/10 focus-visible:ring-white"
 					: undefined,
 			)}
-			href={siteConfig.googleReviewUrl}
+			href={googleReviewPath}
 		>
 			{children}
 		</a>

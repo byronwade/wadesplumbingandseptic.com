@@ -25,11 +25,7 @@ const SiteHeaderNav = dynamic(
 	},
 )
 
-export function DeferredHeaderNav({
-	quoteEmailReady,
-}: {
-	quoteEmailReady: boolean
-}) {
+export function DeferredHeaderNav() {
 	const [ready, setReady] = useState(false)
 
 	useEffect(() => {
@@ -70,5 +66,5 @@ export function DeferredHeaderNav({
 	}, [])
 
 	if (!ready) return <StaticHeaderNav />
-	return <SiteHeaderNav quoteEmailReady={quoteEmailReady} />
+	return <SiteHeaderNav />
 }

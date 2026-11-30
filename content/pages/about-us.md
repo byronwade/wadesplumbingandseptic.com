@@ -107,4 +107,4 @@ Explore our [plumbing and septic services](/services), including [engineered sep
 
 [Get a Free Quote](/contact#quote) or [call 831.225.4344](tel:+18312254344) to discuss your project.
 
-If we recently finished plumbing or septic work at your home, you can [leave us a review on Google](https://g.page/r/CblD5bImAMZtEAE/review).
+If we recently finished plumbing or septic work at your home, you can [Leave us a Google review](https://g.page/r/CblD5bImAMZtEAE/review).

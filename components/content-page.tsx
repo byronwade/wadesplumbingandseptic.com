@@ -198,7 +198,7 @@ export function ContentPage({
 				image={document.image}
 				imageAlt={document.imageAlt}
 				meta={articleMeta}
-				pageCta="contact"
+				pageCta={document.slug === "contact" ? "call" : "contact"}
 				parent={parent}
 				title={document.heroTitle ?? document.title}
 				variant={isPost ? "article" : "page"}
@@ -246,6 +246,9 @@ export function ContentPage({
 			{document.slug === "about-us" ? <CompanyFacts /> : null}
 
 			{document.slug === "testimonials" ? <GoogleReviewInvite /> : null}
+			{document.slug === "faq" ? (
+				<GoogleReviewInvite message="If we recently finished plumbing or septic work at your home, leave us a Google review." />
+			) : null}
 			{document.slug === "about-us" ? (
 				<GoogleReviewInvite message="If we recently finished plumbing or septic work at your home, leave us a Google review." />
 			) : null}

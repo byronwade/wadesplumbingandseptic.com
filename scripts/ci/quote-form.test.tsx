@@ -32,6 +32,7 @@ test("the quote form is usable in server HTML before JavaScript", () => {
 	assert.ok(html.includes(freeQuoteCtaLabel), html)
 	assert.ok(html.includes("Quotes are free"), html)
 	assert.ok(html.includes(siteConfig.pricing.split(",")[0]!), html)
+	assert.ok(html.includes("aria-busy"), html)
 })
 
 test("quote form copy does not invent prices, hours claims, or pumping", () => {
@@ -51,7 +52,7 @@ test("the received state invites a Google review without inventing ratings", () 
 		}),
 	)
 	assert.ok(successHtml.includes(quoteSuccessCopy.title), successHtml)
-	assert.ok(successHtml.includes(siteConfig.googleReviewUrl), successHtml)
+	assert.ok(successHtml.includes('href="/review"'), successHtml)
 	assert.ok(successHtml.includes("Leave us a Google review"), successHtml)
 	assert.ok(successHtml.includes(siteConfig.googleBusinessUrl), successHtml)
 	assert.doesNotMatch(

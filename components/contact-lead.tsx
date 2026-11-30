@@ -1,7 +1,6 @@
 import dynamic from "next/dynamic"
 import { Suspense } from "react"
 
-import { QuoteCallEmail } from "@/components/quote-call-email"
 import { VirtualBusinessCard } from "@/components/virtual-business-card"
 import { callForFreeQuoteLabel, freeQuoteHash } from "@/lib/public-facts"
 import {
@@ -52,12 +51,16 @@ export function ContactLead({
 					</>
 				)}
 			</div>
-			<div className="grid grid-cols-1 items-start gap-6 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-10">
+			<div
+				className={
+					quoteEmailReady
+						? "grid grid-cols-1 items-start gap-6 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-10"
+						: "grid grid-cols-1 items-start gap-6"
+				}
+			>
 				{quoteEmailReady ? (
 					<QuoteForm initialError={initialError} towns={towns} />
-				) : (
-					<QuoteCallEmail />
-				)}
+				) : null}
 				<VirtualBusinessCard id="contact-business-card" />
 			</div>
 		</section>

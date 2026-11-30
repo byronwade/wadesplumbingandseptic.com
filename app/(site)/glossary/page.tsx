@@ -147,7 +147,6 @@ export default function GlossaryIndexPage() {
 				eyebrow="Reference"
 				image="/images/work/precision-valve-installation.webp"
 				imageAlt="Professional plumbing workmanship"
-				showActions={false}
 				title="Plumbing & Septic Glossary"
 				variant="page"
 			/>

@@ -6,13 +6,11 @@ import { ProtectedContactLink } from "@/components/protected-contact"
 import { buttonVariants } from "@/components/ui/button-variants"
 import type { ContentConversion } from "@/lib/content-conversion"
 import { contactInfo } from "@/lib/contact"
-import { quoteEmailConfigured } from "@/lib/quote-request"
 import { cn } from "@/lib/utils"
 
 export function ContentConversionCta({
 	conversion,
 	secondaryAction,
-	quoteEmailReady = quoteEmailConfigured(),
 }: {
 	conversion: ContentConversion
 	/** Override the secondary CTA (defaults to Contact / Get a Free Quote). */
@@ -23,7 +21,6 @@ export function ContentConversionCta({
 		/** Native contact link that also works before JavaScript loads. */
 		contact?: "email" | "phone" | "vcard"
 	}
-	quoteEmailReady?: boolean
 }) {
 	const secondary = secondaryAction
 	const secondaryClassName = cn(
@@ -61,7 +58,7 @@ export function ContentConversionCta({
 								</ProtectedContactLink>
 							</>
 						) : (
-							<LeadActions quoteArrow quoteEmailReady={quoteEmailReady} />
+							<LeadActions quoteArrow />
 						)}
 					</div>
 				</div>

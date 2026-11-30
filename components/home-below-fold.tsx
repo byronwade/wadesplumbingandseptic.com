@@ -14,6 +14,7 @@ import {
 } from "@/components/icons"
 
 import { CallButton } from "@/components/call-button"
+import { FreeQuoteButton } from "@/components/free-quote-button"
 import { GoogleReviewButton } from "@/components/google-reviews"
 import { HomeFaq } from "@/components/home-faq"
 import { LeadActions } from "@/components/lead-actions"
@@ -31,12 +32,6 @@ import {
 	trustedBrands,
 	workGallery,
 } from "@/lib/home-content"
-import {
-	callForFreeQuoteLabel,
-	freeQuoteCtaLabel,
-	freeQuoteHref,
-} from "@/lib/public-facts"
-import { quoteEmailConfigured } from "@/lib/quote-request"
 import { locationsByCounty } from "@/lib/service-areas"
 import { siteConfig } from "@/lib/site"
 import { cn } from "@/lib/utils"
@@ -64,11 +59,7 @@ const specialtyPoints = [
 	},
 ] as const
 
-export function HomeBelowFold({
-	quoteEmailReady = quoteEmailConfigured(),
-}: {
-	quoteEmailReady?: boolean
-}) {
+export function HomeBelowFold() {
 	return (
 		<>
 			<section className="section-y section-defer">
@@ -182,34 +173,7 @@ export function HomeBelowFold({
 								properties.
 							</p>
 						</div>
-						{quoteEmailReady ? (
-							<Link
-								prefetch={false}
-								className={cn(
-									buttonVariants({
-										variant: "default",
-										size: "lg",
-										wrap: true,
-									}),
-									"w-full shrink-0 sm:w-auto",
-								)}
-								href={freeQuoteHref as Route}
-							>
-								{freeQuoteCtaLabel}
-								<ArrowRight aria-hidden="true" />
-							</Link>
-						) : (
-							<div className="flex w-full min-w-0 shrink-0 flex-col gap-2 sm:w-auto">
-								<CallButton
-									className="w-full sm:w-auto"
-									desktopLabel={`Call ${contactInfo.phoneDisplay}`}
-									size="lg"
-								/>
-								<p className="text-on-dark-muted text-sm">
-									{callForFreeQuoteLabel}
-								</p>
-							</div>
-						)}
+						<FreeQuoteButton arrow className="w-full shrink-0 sm:w-auto" />
 					</div>
 					<div
 						aria-label="Project photos"
@@ -438,12 +402,7 @@ export function HomeBelowFold({
 							))}
 						</ol>
 						<div className="flex w-full min-w-0 flex-col flex-wrap gap-3 sm:flex-row">
-							<LeadActions
-								callVariantWhenQuotePrimary="outline"
-								fallbackTextClassName="text-muted-foreground text-sm"
-								quoteArrow
-								quoteEmailReady={quoteEmailReady}
-							/>
+							<LeadActions callVariantWhenQuotePrimary="outline" quoteArrow />
 						</div>
 					</div>
 
@@ -512,9 +471,8 @@ export function HomeBelowFold({
 							Ready to get started?
 						</h2>
 						<p className="type-lead text-on-dark-muted text-pretty">
-							{quoteEmailReady
-								? "Call or request a free quote. We explain the options with no pressure. The price is set before any work begins."
-								: "Call or email for a free quote. We explain the options with no pressure. The price is set before any work begins."}
+							Call or request a free quote. We explain the options with no
+							pressure. The price is set before any work begins.
 						</p>
 					</div>
 					<div className="surface-float min-w-0 rounded-xl p-[min(1.75rem,28px)] sm:p-8">
@@ -547,27 +505,7 @@ export function HomeBelowFold({
 								</ProtectedContactLink>
 							</li>
 						</ul>
-						{quoteEmailReady ? (
-							<Link
-								prefetch={false}
-								className={cn(
-									buttonVariants({
-										variant: "default",
-										size: "lg",
-										wrap: true,
-									}),
-									"mt-6 w-full",
-								)}
-								href={freeQuoteHref as Route}
-							>
-								{freeQuoteCtaLabel}
-								<ArrowRight aria-hidden="true" />
-							</Link>
-						) : (
-							<p className="text-on-dark-muted mt-6 text-sm">
-								{callForFreeQuoteLabel}
-							</p>
-						)}
+						<FreeQuoteButton arrow className="mt-6 w-full" />
 					</div>
 				</div>
 			</section>

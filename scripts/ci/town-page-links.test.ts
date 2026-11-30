@@ -9,8 +9,11 @@ import { renderToStaticMarkup } from "react-dom/server"
 import { CallButton } from "../../components/call-button"
 import { ServiceTownLinks } from "../../components/service-town-links"
 import { TownPageLinks } from "../../components/town-page-links"
-import { contactInfo } from "../../lib/contact"
-import { coreServiceSlugs, freeQuoteCtaLabel } from "../../lib/public-facts"
+import {
+	coreServiceSlugs,
+	freeQuoteCtaLabel,
+	freeQuoteHref,
+} from "../../lib/public-facts"
 import { serviceAreaLocations } from "../../lib/service-areas"
 import { siteConfig } from "../../lib/site"
 import {
@@ -79,16 +82,15 @@ test("town hubs render nearby towns, core services, and a free-quote call path",
 	assert.doesNotMatch(html, /Satisfaction guaranteed|Since 2005|Fast response/)
 })
 
-test("town hubs keep Call and mailto when quote email cannot send", () => {
+test("town hubs keep Call and Get a Free Quote when quote email cannot send", () => {
 	const html = renderToStaticMarkup(
 		createElement(TownPageLinks, {
 			pathname: "/service-area/felton-ca-plumbing-septic-services",
-			quoteEmailReady: false,
 		}),
 	)
 	assert.ok(html.includes(`href="${siteConfig.phoneHref}"`), html)
-	assert.ok(html.includes(`href="${contactInfo.emailHref}"`), html)
-	assert.equal(html.includes(freeQuoteCtaLabel), false, html)
+	assert.ok(html.includes(freeQuoteCtaLabel), html)
+	assert.ok(html.includes(`href="${freeQuoteHref}"`), html)
 })
 
 test("service pages link featured towns from the facts source", () => {

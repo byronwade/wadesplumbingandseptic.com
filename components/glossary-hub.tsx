@@ -55,7 +55,6 @@ export function GlossaryTopicHub({
 				eyebrow={hub.eyebrow}
 				image={hub.image}
 				imageAlt={hub.imageAlt}
-				showActions={false}
 				title={hub.title}
 				variant="page"
 			/>

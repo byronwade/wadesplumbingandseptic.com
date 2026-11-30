@@ -85,4 +85,4 @@ We are a family-owned local company that does both plumbing and septic installat
 
 ## Serving Santa Cruz County, CA
 
-Wade's Plumbing & Septic is based in Ben Lomond and works across Santa Cruz County and selected Santa Clara County communities. Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday. Call [831.225.4344](tel:+18312254344) or [request a free quote](/contact).
+Wade's Plumbing & Septic is based in Ben Lomond and works across Santa Cruz County and selected Santa Clara County communities. Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday. Call [831.225.4344](tel:+18312254344) or [Get a Free Quote](/contact#quote). If we recently finished work at your home, [Leave us a Google review](https://g.page/r/CblD5bImAMZtEAE/review). The short site address `/review` goes to the same form.

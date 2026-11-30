@@ -359,6 +359,7 @@ test("review pages and thank-you link the Google review URL", () => {
 		"content/pages/contact.md",
 		"content/pages/testimonials.md",
 		"content/pages/thank-you.md",
+		"content/pages/faq.md",
 	]) {
 		const text = fs.readFileSync(file, "utf8")
 		assert.ok(
@@ -872,6 +873,7 @@ test("TSX and lib hrefs point at pages that exist", async () => {
 		"/manifest.webmanifest",
 		"/icon.svg",
 		"/contact.vcf",
+		"/review",
 		"/api/quote",
 		"/api/page-view",
 		"/api/search-index",
