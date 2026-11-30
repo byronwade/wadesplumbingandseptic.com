@@ -1,6 +1,7 @@
 import type { Metadata } from "next"
 
 import type { ContentDocument } from "@/lib/content"
+import { markdownPathname } from "@/lib/llms"
 import { buildOgImagePath, defaultOgEyebrow } from "@/lib/og"
 import {
 	factsPageDescription,
@@ -103,7 +104,12 @@ export function buildPageMetadata({
 	return {
 		title: documentTitle(title),
 		description: metaDescription,
-		alternates: { canonical: pathname },
+		alternates: {
+			canonical: pathname,
+			...(noindex
+				? {}
+				: { types: { "text/markdown": markdownPathname(pathname) } }),
+		},
 		openGraph: {
 			title,
 			description: socialDescription,

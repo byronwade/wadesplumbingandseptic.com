@@ -158,7 +158,7 @@ function assertSitemapParser() {
 }
 
 function isHtmlPath(pathname: string) {
-	return !/\.(?:txt|xml|json|csv|vcf|webmanifest|svg|png|jpe?g|webp|gif|woff2?|css|js|map|ico)$/i.test(
+	return !/\.(?:txt|xml|json|csv|vcf|webmanifest|svg|png|jpe?g|webp|gif|woff2?|css|js|map|ico|md)$/i.test(
 		pathname,
 	)
 }
@@ -466,6 +466,37 @@ async function main() {
 			`${name} Santa Cruz town page`,
 		)
 	}
+	assert.ok(
+		llms.body.includes("Base URL: https://www.wadesplumbingandseptic.com/"),
+		"llms.txt should advertise the v2.1 Base URL",
+	)
+	assert.ok(
+		llms.body.includes("/service-offerings/septic-system-installation.md"),
+		"llms.txt should list markdown copies of service pages",
+	)
+	for (const mdPath of [
+		"/index.md",
+		"/facts.md",
+		"/service-offerings/septic-system-installation.md",
+	]) {
+		const markdown = await fetchOnce(mdPath, "manual")
+		if (markdown.response.status !== 200) {
+			issues.push(`${mdPath}: HTTP ${markdown.response.status}`)
+			continue
+		}
+		const contentType = markdown.response.headers.get("content-type") ?? ""
+		if (!contentType.includes("text/markdown"))
+			issues.push(
+				`${mdPath}: expected text/markdown, got ${contentType || "missing Content-Type"}`,
+			)
+		const robots = markdown.response.headers.get("x-robots-tag") ?? ""
+		if (!/noindex/i.test(robots))
+			issues.push(`${mdPath}: markdown should send X-Robots-Tag noindex`)
+		if (!markdown.body.includes("Source:"))
+			issues.push(`${mdPath}: markdown copy missing Source line`)
+		if (!markdown.body.includes(expectedName))
+			issues.push(`${mdPath}: markdown copy missing business name`)
+	}
 	if (!quoteEmailConfigured()) {
 		const header = llms.body.split("## Services")[0] ?? ""
 		assert.ok(
@@ -532,6 +563,8 @@ async function main() {
 	function inspectHtml(pathname: string, body: string) {
 		if (!hasInterFontPreload(body))
 			issues.push(`${pathname}: missing Inter font preload`)
+		if (!/rel=["']describedby["']/.test(body) || !body.includes("/llms.txt"))
+			issues.push(`${pathname}: missing describedby link to /llms.txt`)
 		for (const src of blockingScriptSrcs(body)) {
 			if (!src.startsWith("/_next/static/")) continue
 			const assetPath = src.split("?")[0] ?? src
@@ -655,6 +688,8 @@ async function main() {
 		const canonical = canonicalHref(body)
 		const expectedCanonical = `${expectedUrl}${pathname === "/" ? "" : pathname}`
 		const noindex = robotsNoindex(body)
+		if (!noindex && !/type=["']text\/markdown["']/.test(body))
+			issues.push(`${pathname}: missing text/markdown alternate`)
 		if (!title) issues.push(`${pathname}: missing title`)
 		if (!description) issues.push(`${pathname}: missing meta description`)
 		const decodedTitle = decodeHtmlText(title)
@@ -858,6 +893,18 @@ async function main() {
 		}
 		if (response.status !== 200)
 			issues.push(`${pathname}: asset HTTP ${response.status}`)
+		if (pathname.endsWith(".md") && response.status === 200) {
+			const contentType = response.headers.get("content-type") ?? ""
+			if (!contentType.includes("text/markdown"))
+				issues.push(
+					`${pathname}: expected text/markdown, got ${contentType || "missing Content-Type"}`,
+				)
+			const robots = response.headers.get("x-robots-tag") ?? ""
+			if (!/noindex/i.test(robots))
+				issues.push(`${pathname}: markdown should send X-Robots-Tag noindex`)
+			if (!body.includes("Source:"))
+				issues.push(`${pathname}: markdown copy missing Source line`)
+		}
 		if (blockingScripts.has(pathname) && body.length > 20_000) {
 			issues.push(
 				`${pathname}: render-blocking script is ${body.length} bytes (budget 20KB). Modern browsers should not download polyfill-nomodule.`,

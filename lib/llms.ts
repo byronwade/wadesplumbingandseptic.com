@@ -12,9 +12,37 @@ import { crawlerDisallow } from "@/lib/robots"
 import { siteConfig } from "@/lib/site"
 
 export const LLMS_FULL_PATH = "/llms-full.txt"
+export const LLMS_TXT_PATH = "/llms.txt"
+
+const STATIC_HREF =
+	/\.(?:webp|png|jpe?g|gif|svg|pdf|txt|vcf|webmanifest|mp4|xml|css|js)$/i
 
 /** Newest Expert Tips posts listed in llms.txt / llms-full.txt. */
 export const RECENT_GUIDE_COUNT = 8
+
+function normalizeSitePath(pathname: string) {
+	if (!pathname || pathname === "/") return "/"
+	const withSlash = pathname.startsWith("/") ? pathname : `/${pathname}`
+	return withSlash.replace(/\/+$/, "") || "/"
+}
+
+/** Public markdown copy of an HTML page: `/facts` to `/facts.md`, home to `/index.md`. */
+export function markdownPathname(pathname: string) {
+	const normalized = normalizeSitePath(pathname)
+	return normalized === "/" ? "/index.md" : `${normalized}.md`
+}
+
+export function markdownPageUrl(pathname: string) {
+	return `${siteConfig.url}${markdownPathname(pathname)}`
+}
+
+/** Map a `.md` listing URL back to the HTML path the sitemap advertises. */
+export function htmlPathnameFromMarkdown(pathname: string) {
+	const normalized = normalizeSitePath(pathname)
+	if (normalized === "/index.md") return "/"
+	if (normalized.endsWith(".md")) return normalized.slice(0, -3) || "/"
+	return normalized
+}
 
 type RecentGuideSource = {
 	slug: string
@@ -107,7 +135,9 @@ Not offered: ${notOfferedSummary}
 Book a free quote: ${bookFreeQuoteLine()}
 Google Business Profile: ${siteConfig.googleBusinessUrl}
 Google reviews: ${siteConfig.googleReviewUrl}
-Facts: ${siteConfig.url}${factsPagePath}`
+Facts: ${siteConfig.url}${factsPagePath}
+Markdown copies: same URL with .md appended (home is /index.md)
+Base URL: ${siteConfig.url}/`
 }
 
 /** Nest page headings one level under the section title. */
@@ -126,6 +156,29 @@ function unlinkBlockedPaths(markdown: string) {
 		/(?<!!)\[([^\]]+)\]\((\/[^)\s]*)\)/g,
 		(link, text: string, href: string) =>
 			crawlerDisallow.some((prefix) => href.startsWith(prefix)) ? text : link,
+	)
+}
+
+/**
+ * Point in-page links at the markdown copies assistants fetch, and leave
+ * images plus crawler files on their HTML or asset URLs.
+ */
+export function agentPageLinks(markdown: string) {
+	return unlinkBlockedPaths(markdown).replace(
+		/\]\((\/[^)\s]+)\)/g,
+		(match, href: string) => {
+			const [pathPart, hash] = href.split("#")
+			if (!pathPart) return match
+			if (
+				STATIC_HREF.test(pathPart) ||
+				pathPart === LLMS_TXT_PATH ||
+				pathPart === LLMS_FULL_PATH
+			) {
+				return `](${siteConfig.url}${href})`
+			}
+			const suffix = hash ? `#${hash}` : ""
+			return `](${siteConfig.url}${markdownPathname(pathPart)}${suffix})`
+		},
 	)
 }
 

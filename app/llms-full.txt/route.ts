@@ -4,6 +4,7 @@ import {
 	llmsFullPageSlugs,
 	llmsFullSection,
 	llmsLinkLine,
+	markdownPageUrl,
 	selectIndexableGuides,
 	selectRecentGuides,
 } from "@/lib/llms"
@@ -34,7 +35,7 @@ export async function GET() {
 		.map((post) =>
 			llmsLinkLine(
 				post.title,
-				`${siteConfig.url}/${post.slug}`,
+				markdownPageUrl(`/${post.slug}`),
 				post.description,
 			),
 		)
@@ -44,7 +45,7 @@ export async function GET() {
 		.map((post) =>
 			llmsLinkLine(
 				post.title,
-				`${siteConfig.url}/${post.slug}`,
+				markdownPageUrl(`/${post.slug}`),
 				post.description,
 			),
 		)
@@ -55,7 +56,7 @@ export async function GET() {
 		.map((page) =>
 			llmsLinkLine(
 				page.title,
-				`${siteConfig.url}/${page.slug}`,
+				markdownPageUrl(`/${page.slug}`),
 				page.description,
 			),
 		)

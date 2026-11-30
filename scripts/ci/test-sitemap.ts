@@ -225,6 +225,7 @@ async function main() {
 	)
 
 	const { GET } = await import("../../app/llms.txt/route")
+	const { markdownPageUrl } = await import("../../lib/llms")
 	const { serviceAreaLocations } = await import("../../lib/service-areas")
 	const { cityServicePages, cityServicePath, getCityLocation } =
 		await import("../../lib/city-service-pages")
@@ -251,20 +252,20 @@ async function main() {
 		(match) => match[1],
 	)
 	for (const location of serviceAreaLocations) {
-		const url = `${siteConfig.url}${location.href}`
+		const url = markdownPageUrl(location.href)
 		assert.equal(directoryUrls.filter((entry) => entry === url).length, 1, url)
 		assert.ok(
 			pathSet.has(location.href),
-			`Community missing from sitemap: ${url}`,
+			`Community missing from sitemap: ${location.href}`,
 		)
 	}
 	for (const page of cityServicePages) {
 		const location = getCityLocation(page.citySlug)
 		assert.ok(location, `Unknown community: ${page.citySlug}`)
 		const path = cityServicePath(page.citySlug, page.serviceSlug)
-		const url = `${siteConfig.url}${path}`
+		const url = markdownPageUrl(path)
 		assert.equal(directoryUrls.filter((entry) => entry === url).length, 1, url)
-		assert.ok(pathSet.has(path), `Local guide missing from sitemap: ${url}`)
+		assert.ok(pathSet.has(path), `Local guide missing from sitemap: ${path}`)
 		assert.ok(
 			directory.includes(
 				`[${page.serviceTitle} in ${location.name}, CA](${url})`,

@@ -1,0 +1,138 @@
+import assert from "node:assert/strict"
+import Module from "node:module"
+import test from "node:test"
+
+/*
+ * lib/content, lib/sitemap, and markdown-page are Next server modules.
+ * Stub runtime-only imports so this check can run under plain tsx.
+ */
+const load = (
+	Module as typeof Module & {
+		_load: (
+			request: string,
+			parent: NodeModule | null,
+			isMain: boolean,
+		) => unknown
+	}
+)._load
+
+;(
+	Module as typeof Module & {
+		_load: (
+			request: string,
+			parent: NodeModule | null,
+			isMain: boolean,
+		) => unknown
+	}
+)._load = function patchedLoad(request, parent, isMain) {
+	if (request === "server-only") return {}
+	if (request === "next/cache") {
+		return {
+			cacheLife() {},
+			cacheTag() {},
+		}
+	}
+	return load(request, parent, isMain)
+}
+
+test("markdown path helpers map home, nested pages, and back again", async () => {
+	const { htmlPathnameFromMarkdown, markdownPageUrl, markdownPathname } =
+		await import("../../lib/llms")
+	const { siteConfig } = await import("../../lib/site")
+
+	assert.equal(markdownPathname("/"), "/index.md")
+	assert.equal(markdownPathname("/facts"), "/facts.md")
+	assert.equal(markdownPathname("/facts/"), "/facts.md")
+	assert.equal(
+		markdownPathname("/service-area/felton/drain-cleaning"),
+		"/service-area/felton/drain-cleaning.md",
+	)
+	assert.equal(markdownPageUrl("/facts"), `${siteConfig.url}/facts.md`)
+	assert.equal(htmlPathnameFromMarkdown("/index.md"), "/")
+	assert.equal(htmlPathnameFromMarkdown("/facts.md"), "/facts")
+	assert.equal(htmlPathnameFromMarkdown("/facts"), "/facts")
+	assert.equal(htmlPathnameFromMarkdown("/llms.txt"), "/llms.txt")
+})
+
+test("in-page links become markdown URLs; images stay assets", async () => {
+	const { agentPageLinks, markdownPageUrl } = await import("../../lib/llms")
+	const { siteConfig } = await import("../../lib/site")
+	const converted = agentPageLinks(
+		"See [facts](/facts) and [contact](/contact#quote). ![Crew](/images/team/byron-working.webp)",
+	)
+	assert.ok(converted.includes(`](${markdownPageUrl("/facts")})`))
+	assert.ok(converted.includes(`](${markdownPageUrl("/contact")}#quote)`))
+	assert.ok(
+		converted.includes(`](${siteConfig.url}/images/team/byron-working.webp)`),
+	)
+})
+
+test("markdown copies exist for every sitemap HTML page", async () => {
+	const { markdownForPathname } = await import("../../lib/markdown-page")
+	const { buildSitemapEntries } = await import("../../lib/sitemap")
+	const { siteConfig } = await import("../../lib/site")
+	const { factsPagePath } = await import("../../lib/public-facts")
+
+	const missing: string[] = []
+	for (const entry of await buildSitemapEntries()) {
+		const pathname = entry.url.slice(siteConfig.url.length) || "/"
+		if (/\.(?:txt|xml|json)$/i.test(pathname)) continue
+		const page = await markdownForPathname(pathname)
+		if (!page) {
+			missing.push(pathname)
+			continue
+		}
+		assert.ok(
+			page.body.includes("Source:"),
+			`${pathname}: markdown missing Source`,
+		)
+		assert.ok(page.body.startsWith("# "), `${pathname}: markdown missing H1`)
+	}
+	assert.deepEqual(missing, [])
+
+	const home = await markdownForPathname("/")
+	assert.ok(home?.body.includes(siteConfig.phone))
+	assert.ok(home?.body.includes("1087260"))
+	const facts = await markdownForPathname(factsPagePath)
+	assert.ok(facts?.body.includes("Does Wade's pump septic tanks?"))
+	const septic = await markdownForPathname(
+		"/service-offerings/septic-system-installation",
+	)
+	assert.ok(septic?.body.includes("Source:"))
+	assert.equal(await markdownForPathname("/franchise"), null)
+	assert.equal(await markdownForPathname("/thank-you"), null)
+	assert.equal(await markdownForPathname("../etc/passwd"), null)
+
+	const glossaryTerm = await markdownForPathname(
+		"/glossary/septic/advanced-treatment-unit",
+	)
+	assert.ok(glossaryTerm)
+	assert.ok(glossaryTerm.body.includes("[Aerobic Treatment Unit]("))
+	assert.ok(
+		glossaryTerm.body.includes(
+			"[Engineered Septic System Installation in Santa Cruz County](",
+		),
+	)
+	assert.equal(glossaryTerm.body.includes("[aerobic-treatment-unit]("), false)
+	assert.equal(
+		glossaryTerm.body.includes("[engineered-septic-system-installation]("),
+		false,
+	)
+})
+
+test("llms.txt file lists point at markdown copies", async () => {
+	const { GET } = await import("../../app/llms.txt/route")
+	const { markdownPageUrl } = await import("../../lib/llms")
+	const { siteConfig } = await import("../../lib/site")
+	const response: Response = await GET()
+	const body = await response.text()
+	assert.ok(body.includes(`Base URL: ${siteConfig.url}/`))
+	assert.ok(body.includes(markdownPageUrl("/service-offerings/drain-cleaning")))
+	assert.ok(body.includes(markdownPageUrl("/facts")))
+	assert.ok(body.includes(markdownPageUrl("/expert-tips")))
+	assert.equal(
+		body.includes(`${siteConfig.url}/service-offerings/drain-cleaning)`),
+		false,
+		"service listings should use .md URLs, not HTML",
+	)
+})

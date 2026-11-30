@@ -13,6 +13,7 @@ import { faqs } from "../../lib/home-content"
 import {
 	LLMS_FULL_PATH,
 	RECENT_GUIDE_COUNT,
+	htmlPathnameFromMarkdown,
 	llmsFullPageSlugs,
 	oneLineSummary,
 	selectIndexableGuides,
@@ -265,6 +266,8 @@ const summaryLines = [
 	`Google reviews: ${siteConfig.googleReviewUrl}`,
 	`Facts: ${siteConfig.url}${factsPagePath}`,
 	`License: ${siteConfig.licenses}`,
+	"Markdown copies: same URL with .md appended (home is /index.md)",
+	`Base URL: ${siteConfig.url}/`,
 ]
 
 test("llms.txt opens with the business summary and links the full text", async () => {
@@ -800,9 +803,18 @@ test("llms.txt and llms-full.txt link only to live, indexable pages", async () =
 		const problems: string[] = []
 		for (const url of links) {
 			const pathname = url.slice(siteConfig.url.length) || "/"
-			const redirect = redirects.find((rule) => rule.matches(pathname))
+			const htmlPath = htmlPathnameFromMarkdown(pathname)
+			const htmlUrl =
+				htmlPath === "/" ? siteConfig.url : `${siteConfig.url}${htmlPath}`
+			const redirect = redirects.find(
+				(rule) => rule.matches(pathname) || rule.matches(htmlPath),
+			)
 			if (redirect) problems.push(`${pathname} redirects (${redirect.source})`)
-			else if (!live.has(url.replace(/\/$/, "")) && url !== siteConfig.url)
+			else if (
+				!live.has(url.replace(/\/$/, "")) &&
+				!live.has(htmlUrl.replace(/\/$/, "")) &&
+				url !== siteConfig.url
+			)
 				problems.push(`${pathname} is not in the sitemap`)
 		}
 		assert.deepEqual(problems, [], route)
