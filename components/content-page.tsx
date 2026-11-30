@@ -130,6 +130,7 @@ export function ContentPage({
 		isServiceArea ||
 		isFaq ||
 		document.slug === "contact" ||
+		document.slug === "about-us" ||
 		document.slug.startsWith("compare/")
 	const answerPlace = isServiceArea
 		? cityNameFromServiceArea(document)
@@ -214,6 +215,7 @@ export function ContentPage({
 						isServiceArea ||
 						isFaq ||
 						document.slug === "contact" ||
+						document.slug === "about-us" ||
 						isSepticWork(document.title)
 					}
 					place={answerPlace}

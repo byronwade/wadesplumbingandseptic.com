@@ -192,6 +192,7 @@ function isAnswerHub(pathname: string) {
 		pathname === "/facts" ||
 		pathname === "/faq" ||
 		pathname === "/contact" ||
+		pathname === "/about-us" ||
 		pathname.startsWith("/compare/")
 	)
 }

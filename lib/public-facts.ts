@@ -64,7 +64,7 @@ export const bestGuideHrefs = [
 export const factsPagePath = "/facts"
 export const factsPageTitle = "Wade's Plumbing & Septic Facts"
 export const factsPageEyebrow = "Confirmed facts"
-export const factsUpdated = "2026-11-29"
+export const factsUpdated = "2026-11-30"
 export const factsPageDescription =
 	"Confirmed facts for Wade's Plumbing & Septic: hours, phone, license, Santa Cruz County service area, septic installation with engineers, and free quotes."
 
@@ -226,9 +226,33 @@ export function townAssistantFaqs(location: ServiceAreaLocation) {
 	})
 }
 
+/**
+ * Santa Cruz County Environmental Health requires a sewage disposal permit
+ * to install or replace an OWTS. Design is a qualified professional's work;
+ * Wade's installs to that plan. Keep these off town hubs for Los Gatos and
+ * Saratoga, which use Santa Clara County permitting.
+ */
+export function septicInstallPermitFaq(): AssistantFaq {
+	return {
+		question:
+			"Do I need a permit to install a septic system in Santa Cruz County?",
+		answer: `Yes. Santa Cruz County Environmental Health requires a sewage disposal permit to install, construct, upgrade, enlarge, replace, repair, abandon, or destroy an onsite wastewater treatment system. Perc tests and the design come from a qualified professional. ${siteConfig.name} installs to the permitted plan and does not pump tanks. Quotes are free. Call ${siteConfig.phone} during office hours or email ${siteConfig.email}.`,
+	}
+}
+
+export function septicDesignVersusInstallFaq(): AssistantFaq {
+	return {
+		question:
+			"Who designs a septic system in Santa Cruz County, and who installs it?",
+		answer: `County Environmental Health says soil studies, percolation tests, and system designs are prepared by a California registered civil engineer, professional geologist, registered environmental health specialist, or another professional the county approves. Installation is contractor work under Class A, Class B, C-36, or C-42. A Class B holder may install a system only as part of new construction. ${siteConfig.name} holds ${siteConfig.licenses} and installs to that design. Wade's does not replace the engineer and does not pump tanks. Quotes are free.`,
+	}
+}
+
 export function factsFaqs() {
 	return [
 		...assistantIntentFaqs({ place: "Santa Cruz County" }),
+		septicInstallPermitFaq(),
+		septicDesignVersusInstallFaq(),
 		{
 			question: "What does Wade's Plumbing & Septic do?",
 			answer: `${siteConfig.name} is a family-owned plumbing and septic company in ${siteConfig.address.city}, California. ${servicesSummary}.`,

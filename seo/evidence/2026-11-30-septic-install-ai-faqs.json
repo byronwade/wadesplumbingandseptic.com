@@ -1,0 +1,34 @@
+{
+	"schema_version": "1.0",
+	"run_id": "manual-septic-install-ai-faqs-2026-11-30",
+	"collected_at": "2026-11-30T04:55:00+00:00",
+	"source": "scceh-owts-new-development",
+	"source_url_or_tool": "https://scceh.com/NewHome/Programs/LandUse/OWTSNewDevelopment.aspx",
+	"scope": "Confirm Santa Cruz County sewage disposal permit and qualified-professional split for crawlable septic-install FAQs",
+	"classification": "LIVE_VERIFIED",
+	"redaction": "NO_SECRETS_OR_PERSONAL_DATA",
+	"retention_class": "VERSIONED_MINIMAL_PUBLIC_SUMMARY",
+	"payload": {
+		"observations": [
+			{
+				"id": "scceh-owts-new-development-permit",
+				"source_url": "https://scceh.com/NewHome/Programs/LandUse/OWTSNewDevelopment.aspx",
+				"http_status": 200,
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "LIVE_VERIFIED",
+				"summary": "A sewage disposal permit is required for any person to install or construct an OWTS, or to upgrade, enlarge, replace, modify, repair, abandon, or destroy one, whether owner, contractor, company, or public agency. A qualified professional applies for a new OWTS after site evaluation.",
+				"inference_limit": "Unincorporated Santa Cruz County Environmental Health process. The page also named a dollar figure for enhanced systems; that figure was not copied into public copy. Los Gatos and Saratoga remain Santa Clara County permitting.",
+				"collected_at": "2026-11-30T04:55:00+00:00"
+			},
+			{
+				"id": "repo-qualified-professional-split",
+				"source_url": "content/posts/a-homeowners-guide-to-new-septic-systems-in-santa-cruz-county.md",
+				"source_tier": "REPOSITORY_FACT",
+				"classification": "MOCK_VERIFIED",
+				"summary": "Existing post already states site evaluation and design by a California registered civil engineer, professional geologist, registered environmental health specialist, or another professional the county approves, and installation by a contractor licensed in Class A, Class B, C-36, or C-42, with Class B only as part of new construction. Wade's holds CSLB #1087260 (C-36, C-42) and does not replace the engineer.",
+				"inference_limit": "Repository fact already used on the public site; this pass copies it onto home, facts, FAQ, About Us, and the septic installation service page.",
+				"collected_at": "2026-11-30T04:55:00+00:00"
+			}
+		]
+	}
+}

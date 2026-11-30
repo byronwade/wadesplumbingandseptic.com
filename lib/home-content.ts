@@ -1,4 +1,8 @@
-import { assistantIntentFaqs } from "@/lib/public-facts"
+import {
+	assistantIntentFaqs,
+	septicDesignVersusInstallFaq,
+	septicInstallPermitFaq,
+} from "@/lib/public-facts"
 import { siteConfig } from "@/lib/site"
 
 export const serviceGroups = [
@@ -165,12 +169,14 @@ export const processSteps = [
 ] as const
 
 /**
- * Homepage FAQ, also published as FAQPage schema. The first four answer what
- * Wade's does, in words an AI assistant can quote on their own; facts come
- * from siteConfig so they cannot drift from the rest of the site.
+ * Homepage FAQ, also published as FAQPage schema. The opening answers say
+ * who Wade's is and how Santa Cruz County septic installation is permitted
+ * and split between designer and installer, in words an assistant can quote.
  */
 export const faqs = [
 	...assistantIntentFaqs({ place: "Santa Cruz County" }),
+	septicInstallPermitFaq(),
+	septicDesignVersusInstallFaq(),
 	{
 		question: "What does Wade's Plumbing & Septic do?",
 		answer: `Wade's Plumbing & Septic is a family-owned plumbing and septic company in ${siteConfig.address.city}, California. We serve Santa Cruz County and selected Santa Clara County communities, licensed under ${siteConfig.licenses}. Work includes residential and commercial plumbing, drains, sewer and water heaters, plus new and engineered septic installation alongside engineers.`,

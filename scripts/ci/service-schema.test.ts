@@ -7,6 +7,7 @@ import type { ContentDocument } from "../../lib/content"
 import { normalizeConversion } from "../../lib/content-conversion"
 import {
 	businessId,
+	heldFaqClaim,
 	localBusinessJsonLd,
 	serviceFaqJsonLd,
 	serviceJsonLd,
@@ -121,6 +122,43 @@ test("engineered septic FAQs include engineer coordination and confirmed quote f
 	)
 })
 
+test("septic installation FAQ schema includes permit and designer answers", () => {
+	const service = services.find(
+		(item) => item.slug === "septic-system-installation",
+	)
+	assert.ok(service)
+	const visible = faqSectionsFor(service.body).flatMap(
+		(section) => section.faqs,
+	)
+	const permit = visible.find((faq) => /need a permit/i.test(faq.question))
+	assert.ok(permit, "septic installation should answer the permit question")
+	assert.match(permit.answer, /sewage disposal permit/)
+	assert.match(permit.answer, /does not pump tanks/)
+	const designer = visible.find((faq) =>
+		/who designs a septic system/i.test(faq.question),
+	)
+	assert.ok(
+		designer,
+		"septic installation should name designer versus installer",
+	)
+	assert.match(designer.answer, /registered civil engineer/)
+	assert.match(designer.answer, /1087260/)
+	const schema = serviceFaqJsonLd(visible)
+	assert.ok(schema)
+	const names = schema.mainEntity.map((entry) => entry.name)
+	assert.ok(names.includes(permit.question), names.join(" | "))
+	assert.ok(names.includes(designer.question), names.join(" | "))
+	const designFaq = visible.find((faq) =>
+		/does wade's design/i.test(faq.question),
+	)
+	assert.ok(designFaq)
+	assert.match(designFaq.answer, /licensed designer/)
+	assert.ok(
+		names.includes(designFaq.question),
+		"confirmed license language should stay in FAQ schema",
+	)
+})
+
 test("FAQ answers are clean text without links, markup or closing call prompts", () => {
 	const problems: string[] = []
 	for (const service of services) {
@@ -205,7 +243,7 @@ test("FAQPage schema repeats only visible pairs and skips held claims", () => {
 			assert.equal(entry.acceptedAnswer.text, match.answer)
 			assert.doesNotMatch(
 				`${entry.name} ${entry.acceptedAnswer.text}`,
-				/guarantee|warrant|insured|licensed|certified|years of experience|\bprompt\b|\bimmediate(?:ly)?\b|\bquickly\b|\bsame-week\b|\bpumping\b|\bpumped\b|\b(?:few|several|\d+)\s+(?:hours?|days?)\b/i,
+				heldFaqClaim,
 			)
 		}
 	}
@@ -237,7 +275,7 @@ test("FAQ schema does not promote unresolved timing claims or septic pumping", (
 		"Our team will provide prompt service.",
 		"Contact us for immediate assistance.",
 		"We offer septic pumping.",
-		"Our crew is licensed.",
+		"Our crew is certified.",
 	]) {
 		assert.equal(
 			serviceFaqJsonLd([{ question: "How can you help?", answer }]),
@@ -254,6 +292,30 @@ test("FAQ schema does not promote unresolved timing claims or septic pumping", (
 	])
 	assert.equal(schema?.mainEntity.length, 1)
 	assert.equal(schema?.mainEntity[0]?.acceptedAnswer.text, approved.answer)
+})
+
+test("FAQ schema keeps confirmed license copy and not-pumping answers", () => {
+	const license = {
+		question: "Does Wade's design the septic system?",
+		answer:
+			"No. Perc tests and design come from your engineer or a licensed designer. Wade's installs to the permitted plan.",
+	}
+	const notPumping = {
+		question: "Does Wade's pump septic tanks?",
+		answer:
+			"No. Wade's does not pump tanks. For routine pumping, contact a septic pumping company.",
+	}
+	const schema = serviceFaqJsonLd([
+		license,
+		notPumping,
+		{
+			question: "Do you pump tanks?",
+			answer: "We offer septic pumping.",
+		},
+	])
+	assert.equal(schema?.mainEntity.length, 2)
+	assert.equal(schema?.mainEntity[0]?.name, license.question)
+	assert.equal(schema?.mainEntity[1]?.name, notPumping.question)
 })
 
 test("Service schema books through the business phone, hours and contact page", () => {
