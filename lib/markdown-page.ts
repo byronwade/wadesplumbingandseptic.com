@@ -438,13 +438,26 @@ async function markdownForGlossaryTerm(
 	const aka = term.alsoKnownAs?.length
 		? `\n\nAlso known as: ${term.alsoKnownAs.join(", ")}`
 		: ""
+	const topicTerms = await getGlossaryTerms(topic)
 	const relatedTerms = term.relatedTermSlugs
-		.map((related) => listedLink(related, glossaryTermPath(topic, related)))
+		.flatMap((relatedSlug) => {
+			const related = topicTerms.find((item) => item.slug === relatedSlug)
+			return related
+				? [listedLink(related.term, glossaryTermPath(topic, related.slug))]
+				: []
+		})
 		.join("\n")
-	const relatedServices = term.relatedServiceSlugs
-		.map((serviceSlug) =>
-			listedLink(serviceSlug, `/service-offerings/${serviceSlug}`),
+	const relatedServices = (
+		await Promise.all(
+			term.relatedServiceSlugs.map(async (serviceSlug) => {
+				const service = await getDocument("services", serviceSlug)
+				return service && !service.noindex
+					? listedLink(service.title, `/service-offerings/${service.slug}`)
+					: ""
+			}),
 		)
+	)
+		.filter(Boolean)
 		.join("\n")
 	const body = `${term.shortDefinition}${aka}
 

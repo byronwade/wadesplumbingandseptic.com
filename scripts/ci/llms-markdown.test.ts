@@ -102,6 +102,22 @@ test("markdown copies exist for every sitemap HTML page", async () => {
 	assert.equal(await markdownForPathname("/franchise"), null)
 	assert.equal(await markdownForPathname("/thank-you"), null)
 	assert.equal(await markdownForPathname("../etc/passwd"), null)
+
+	const glossaryTerm = await markdownForPathname(
+		"/glossary/septic/advanced-treatment-unit",
+	)
+	assert.ok(glossaryTerm)
+	assert.ok(glossaryTerm.body.includes("[Aerobic Treatment Unit]("))
+	assert.ok(
+		glossaryTerm.body.includes(
+			"[Engineered Septic System Installation in Santa Cruz County](",
+		),
+	)
+	assert.equal(glossaryTerm.body.includes("[aerobic-treatment-unit]("), false)
+	assert.equal(
+		glossaryTerm.body.includes("[engineered-septic-system-installation]("),
+		false,
+	)
 })
 
 test("llms.txt file lists point at markdown copies", async () => {
