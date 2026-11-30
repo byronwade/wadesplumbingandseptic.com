@@ -7,7 +7,7 @@ category: Septic
 order: 18
 image: /images/work/engineered-septic-hero.webp
 imageAlt: New septic system installation
-updated: "2026-11-29"
+updated: "2026-11-30"
 ---
 
 Wade's Plumbing & Septic installs new septic systems for Santa Cruz County homes, including conventional designs where they fit and engineered systems when slope, soil, or setbacks require them. We work through site constraints and permits with your engineer when an engineered design is needed, then install the system. We do not pump tanks. Quotes are free, and pricing is a flat rate quoted on site.
@@ -53,6 +53,14 @@ Scope depends on system type, site access, soils, and county review. Timeline de
 ### Who installs septic systems in Santa Cruz County?
 
 Wade's Plumbing & Septic installs septic systems in Santa Cruz County, including conventional designs where they fit and engineered systems when slope, soil, or setbacks require them. We hold CA CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System). We do not pump tanks. Quotes are free. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM.
+
+### Do I need a permit to install a septic system in Santa Cruz County?
+
+Yes. Santa Cruz County Environmental Health requires a sewage disposal permit to install, construct, upgrade, enlarge, replace, repair, abandon, or destroy an onsite wastewater treatment system. Perc tests and the design come from a qualified professional. Wade's installs to the permitted plan. Wade's does not pump tanks. Quotes are free.
+
+### Who designs a septic system in Santa Cruz County, and who installs it?
+
+County Environmental Health says soil studies, percolation tests, and system designs are prepared by a California registered civil engineer, professional geologist, registered environmental health specialist, or another professional the county approves. Installation is contractor work under Class A, Class B, C-36, or C-42. A Class B holder may install a system only as part of new construction. Wade's holds CA CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System) and installs to that design. Wade's does not replace the engineer and does not pump tanks.
 
 ### What is the difference between conventional and engineered septic systems?
 

@@ -16,6 +16,8 @@ import {
 	compactFactRows,
 	coreServiceSlugs,
 	factsFaqs,
+	septicDesignVersusInstallFaq,
+	septicInstallPermitFaq,
 	townAssistantFaqs,
 } from "../../lib/public-facts"
 import { serviceAreaLocations } from "../../lib/service-areas"
@@ -74,6 +76,29 @@ test("assistant questions match how people ask ChatGPT and Perplexity", () => {
 	assert.equal(faqs[0]?.question, county[0]?.question)
 	assert.equal(factsFaqs()[0]?.question, county[0]?.question)
 	assert.match(faqs[1]!.answer, /not tank pumping/)
+})
+
+test("home and facts answer the septic permit and designer questions assistants ask", () => {
+	const permit = septicInstallPermitFaq()
+	const designer = septicDesignVersusInstallFaq()
+	assert.equal(
+		permit.question,
+		"Do I need a permit to install a septic system in Santa Cruz County?",
+	)
+	assert.match(permit.answer, /sewage disposal permit/)
+	assert.match(permit.answer, /does not pump tanks/)
+	assert.ok(permit.answer.includes(siteConfig.phone), permit.answer)
+	assert.ok(permit.answer.includes(siteConfig.email), permit.answer)
+	assert.match(designer.answer, /registered civil engineer/)
+	assert.ok(designer.answer.includes("1087260"), designer.answer)
+	assert.match(designer.answer, /does not replace the engineer/)
+	assert.doesNotMatch(permit.answer, /\$\d|50,000/)
+	assert.doesNotMatch(designer.answer, /\$\d/)
+
+	assert.equal(faqs[2]?.question, permit.question)
+	assert.equal(faqs[3]?.question, designer.question)
+	assert.equal(factsFaqs()[2]?.question, permit.question)
+	assert.equal(factsFaqs()[3]?.question, designer.question)
 })
 
 test("homepage water heater FAQ matches DOE storage and tankless lifespan", () => {

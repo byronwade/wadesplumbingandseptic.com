@@ -28,7 +28,7 @@ gallery:
     height: 900
     caption: "Dave, co-owner"
 eyebrow: About Wade's
-updated: "2026-11-27"
+updated: "2026-11-30"
 ---
 
 Wade's Plumbing & Septic is a family-owned plumbing and septic company based in Ben Lomond. We serve Santa Cruz County and selected Santa Clara County communities. A short [company facts](/facts) page lists hours, license, service area, and what Wade's does not offer.
@@ -49,6 +49,22 @@ We hold California contractor license CSLB #1087260 (C-36 Plumbing, C-42 Sanitat
 
 ## Frequently Asked Questions
 
+### Who is a licensed plumber in Santa Cruz County?
+
+Wade's Plumbing & Septic is a plumber and septic installer serving Santa Cruz County. We hold CA CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System). Quotes are free. Call 831.225.4344 during office hours (Monday to Friday, 9:00 AM to 5:00 PM, closed Saturday and Sunday) or email support@wadesinc.io.
+
+### Who installs septic systems in Santa Cruz County?
+
+Wade's Plumbing & Septic is a plumber and septic installer serving Santa Cruz County. Septic work is system installation with engineers, not tank pumping. We hold CA CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System). Quotes are free. Call 831.225.4344 during office hours (Monday to Friday, 9:00 AM to 5:00 PM, closed Saturday and Sunday) or email support@wadesinc.io.
+
+### Do I need a permit to install a septic system in Santa Cruz County?
+
+Yes. Santa Cruz County Environmental Health requires a sewage disposal permit to install, construct, upgrade, enlarge, replace, repair, abandon, or destroy an onsite wastewater treatment system. Perc tests and the design come from a qualified professional. Wade's installs to the permitted plan. Wade's does not pump tanks. Quotes are free.
+
+### Who designs a septic system in Santa Cruz County, and who installs it?
+
+County Environmental Health says soil studies, percolation tests, and system designs are prepared by a California registered civil engineer, professional geologist, registered environmental health specialist, or another professional the county approves. Installation is contractor work under Class A, Class B, C-36, or C-42. A Class B holder may install a system only as part of new construction. Wade's holds CA CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System) and installs to that design. Wade's does not replace the engineer and does not pump tanks.
+
 ### What work can I contact Wade's about?
 
 Wade's Plumbing & Septic handles residential and commercial plumbing, drain cleaning, sewer line repairs, water heater work, and septic system installation. We serve homes and businesses.
@@ -67,11 +83,11 @@ No. Wade's Plumbing & Septic does not provide septic tank pumping. Our septic wo
 
 ### Is there a charge for a quote?
 
-Quotes are free. Flat-rate pricing, quoted on site before work begins. Call 831.225.4344 or use our contact page to request a quote for your project.
+Quotes are free. Flat-rate pricing, quoted on site before work begins. Call 831.225.4344 during office hours or email support@wadesinc.io.
 
 ### When can I reach Wade's to discuss my project?
 
-Call Wade's at 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday. You can also request a free quote through our contact page.
+Call Wade's at 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday. You can also email support@wadesinc.io.
 
 ## Commercial work
 

@@ -357,6 +357,39 @@ test("FAQ page answers are direct and match FAQPage pairs", () => {
 	const hours = pairs.find((pair) => /business hours/i.test(pair.question))
 	assert.ok(hours, "FAQ should state office hours")
 	assert.match(hours.answer, /Monday to Friday, 9:00 AM to 5:00 PM/)
+	const permit = pairs.find((pair) => /need a permit/i.test(pair.question))
+	assert.ok(
+		permit,
+		"FAQ should answer the Santa Cruz County septic permit question",
+	)
+	assert.match(permit.answer, /^Yes\./)
+	assert.match(permit.answer, /sewage disposal permit/)
+})
+
+test("About Us quote answers use call or email, not the hidden contact form", () => {
+	const raw = fs.readFileSync("content/pages/about-us.md", "utf8")
+	const body = splitFrontmatter(raw).body
+	const pairs = extractFaqPairs(body)
+	assert.ok(
+		pairs.length >= 8,
+		`expected several About Us FAQs, got ${pairs.length}`,
+	)
+	for (const pair of pairs) {
+		assert.doesNotMatch(pair.answer, /contact page/i)
+		assert.doesNotMatch(pair.answer, advertisedQuoteFormCopy)
+		assert.doesNotMatch(
+			pair.answer,
+			/Satisfaction guaranteed|Since 2005|Fast response/,
+		)
+	}
+	const quote = pairs.find((pair) => /charge for a quote/i.test(pair.question))
+	assert.ok(quote, "About Us should say quotes are free")
+	assert.match(quote.answer, /Quotes are free/)
+	assert.match(quote.answer, /831\.225\.4344/)
+	assert.match(quote.answer, /support@wadesinc\.io/)
+	const permit = pairs.find((pair) => /need a permit/i.test(pair.question))
+	assert.ok(permit, "About Us should answer the septic permit question")
+	assert.match(permit.answer, /sewage disposal permit/)
 })
 
 test("town conversion bands do not leave Quotes are free colon after stripping the quote link", () => {

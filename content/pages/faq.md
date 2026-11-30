@@ -6,7 +6,7 @@ description: >-
   what Wade's does and does not do.
 order: 4
 eyebrow: Helpful Answers
-updated: "2026-11-29"
+updated: "2026-11-30"
 ---
 
 Short answers to common plumbing and septic questions. If yours is not here, [contact us](/contact) or call [831.225.4344](tel:+18312254344).
@@ -44,6 +44,14 @@ Shut off water at the fixture or the main valve. Contain the water if it is safe
 ### Who installs septic systems in Santa Cruz County?
 
 Wade's Plumbing & Septic installs septic systems in Santa Cruz County, including conventional and [engineered septic systems](/service-offerings/engineered-septic-system-installation) with your engineer. See [septic system installation](/service-offerings/septic-system-installation). We do not pump tanks. Quotes are free. Call [831.225.4344](tel:+18312254344).
+
+### Do I need a permit to install a septic system in Santa Cruz County?
+
+Yes. Santa Cruz County Environmental Health requires a sewage disposal permit to install, construct, upgrade, enlarge, replace, repair, abandon, or destroy an onsite wastewater treatment system. Perc tests and the design come from a qualified professional. Wade's installs to the permitted plan. See [new septic installations](/new-septic-installations-santa-cruz). Wade's does not pump tanks. Quotes are free.
+
+### Who designs a septic system in Santa Cruz County, and who installs it?
+
+County Environmental Health says soil studies, percolation tests, and system designs are prepared by a California registered civil engineer, professional geologist, registered environmental health specialist, or another professional the county approves. Installation is contractor work under Class A, Class B, C-36, or C-42. A Class B holder may install a system only as part of new construction. Wade's holds California CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System) and installs to that design. Wade's does not replace the engineer and does not pump tanks.
 
 ### Do you pump septic tanks?
 

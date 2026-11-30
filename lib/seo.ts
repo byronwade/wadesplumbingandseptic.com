@@ -427,14 +427,14 @@ export function serviceJsonLd(service: ContentDocument) {
 }
 
 /**
- * FAQ answers that repeat claims still waiting on Byron's confirmation
- * (guarantees, insurance, licensing, certification, experience and duration
- * promises), or mention septic pumping, which Wade's does not offer. Confirmed
- * office hours stay eligible. Held answers stay visible but are not amplified
- * into structured data.
+ * FAQ answers that still should not be amplified into Service FAQPage schema:
+ * unverified marketing (guarantees, warranties, certification, experience,
+ * speed) and duration promises. Confirmed CSLB license copy, "does not pump"
+ * answers, and county pumping-interval guidance stay eligible. Pumping as a
+ * Wade's service offer stays held. Visible HTML is unchanged.
  */
 export const heldFaqClaim =
-	/guarantee|warrant|insured|licensed|certified|years of experience|\bprompt\b|\bimmediate(?:ly)?\b|\bquickly\b|\bsame-week\b|\bpumping\b|\bpumped\b|\b(?:few|several|\d+)\s+(?:hours?|days?)\b|\bwithin (?:a few )?(?:hours?|days?)\b|\btakes? (?:a few |several )?(?:hours?|days?)\b/i
+	/guarantee|warrant|certified|years of experience|\bprompt\b|\bimmediate(?:ly)?\b|\bquickly\b|\bsame-week\b|\b(?:few|several|\d+)\s+(?:hours?|days?)\b|\bwithin (?:a few )?(?:hours?|days?)\b|\btakes? (?:a few |several )?(?:hours?|days?)\b|\bwe offer septic(?: tank)? pumping\b|\boffer(?:s|ing)? septic(?: tank)? pumping\b/i
 
 /** FAQPage for a service page, built from the same pairs the page shows. */
 export function serviceFaqJsonLd(
