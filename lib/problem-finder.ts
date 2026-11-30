@@ -10,6 +10,11 @@ export type FinderProblem = {
 	services: [FinderService, ...FinderService[]]
 }
 
+/** Canonical service page for a homepage symptom. */
+export function problemBestFitPath(problem: FinderProblem) {
+	return `/service-offerings/${problem.services[0].slug}`
+}
+
 const service = (slug: string, label: string): FinderService => ({
 	slug,
 	label,

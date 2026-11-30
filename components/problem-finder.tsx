@@ -6,7 +6,11 @@ import { useId, useState } from "react"
 
 import { ArrowRight } from "@/components/icons"
 import { LeadActions } from "@/components/lead-actions"
-import type { FinderProblem, FinderTown } from "@/lib/problem-finder"
+import {
+	problemBestFitPath,
+	type FinderProblem,
+	type FinderTown,
+} from "@/lib/problem-finder"
 import { cn } from "@/lib/utils"
 
 /**
@@ -60,8 +64,9 @@ export function ProblemFinder({
 							const selected = item.id === problemId
 							return (
 								<li key={item.id}>
-									<button
-										aria-pressed={selected}
+									<Link
+										prefetch={false}
+										aria-current={selected ? "true" : undefined}
 										className={cn(
 											"surface-panel flex min-h-12 w-full items-center px-4 py-3 text-left text-sm font-semibold [overflow-wrap:anywhere] transition-colors",
 											"focus-visible:ring-ring focus-visible:ring-2 focus-visible:outline-none",
@@ -69,11 +74,23 @@ export function ProblemFinder({
 												? "border-primary bg-accent text-accent-foreground"
 												: "hover:border-border-strong",
 										)}
-										onClick={() => setProblemId(item.id)}
-										type="button"
+										href={problemBestFitPath(item) as Route}
+										onClick={(event) => {
+											if (
+												event.metaKey ||
+												event.ctrlKey ||
+												event.shiftKey ||
+												event.altKey ||
+												event.button !== 0
+											) {
+												return
+											}
+											event.preventDefault()
+											setProblemId(item.id)
+										}}
 									>
 										{item.label}
-									</button>
+									</Link>
 								</li>
 							)
 						})}

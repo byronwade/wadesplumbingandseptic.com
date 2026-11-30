@@ -9,6 +9,7 @@ export const BROWSER_UA =
 
 /** Dead or blocked citation URLs found on the 2026-11-29 production crawl. */
 export const bannedCitationNeedles = [
+	"bsesc.energy.gov",
 	"ecode360.com",
 	"hgic.clemson.edu",
 	"phmsa.dot.gov",

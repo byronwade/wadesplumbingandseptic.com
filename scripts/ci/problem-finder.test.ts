@@ -2,21 +2,58 @@ import assert from "node:assert/strict"
 import { existsSync } from "node:fs"
 import test from "node:test"
 
+import { createElement } from "react"
+import { renderToStaticMarkup } from "react-dom/server"
+
+import { ProblemFinder } from "../../components/problem-finder"
 import { getCityServicePage } from "../../lib/city-service-pages"
 import {
 	finderProblems,
 	finderSpokes,
 	finderTowns,
+	problemBestFitPath,
 } from "../../lib/problem-finder"
 
 test("every problem points at real service pages", () => {
 	for (const problem of finderProblems) {
+		assert.equal(
+			problemBestFitPath(problem),
+			`/service-offerings/${problem.services[0].slug}`,
+		)
 		for (const service of problem.services) {
 			assert.ok(
 				existsSync(`content/services/${service.slug}.md`),
 				`${problem.id}: no service page for ${service.slug}`,
 			)
 		}
+	}
+	assert.equal(
+		problemBestFitPath(finderProblems[0]!),
+		"/service-offerings/drain-cleaning",
+	)
+})
+
+test("homepage symptom list is crawlable links to the best-fit service", () => {
+	const html = renderToStaticMarkup(
+		createElement(ProblemFinder, {
+			problems: finderProblems,
+			quoteEmailReady: false,
+			spokes: finderSpokes,
+			towns: finderTowns,
+		}),
+	)
+	assert.ok(html.includes("problem-finder-title"), html)
+	for (const problem of finderProblems) {
+		const href = problemBestFitPath(problem)
+		assert.ok(
+			html.includes(`href="${href}"`),
+			`${problem.id} missing href ${href}`,
+		)
+		const encodedLabel = problem.label.replaceAll("'", "&#x27;")
+		assert.ok(
+			html.includes(problem.label) || html.includes(encodedLabel),
+			problem.label,
+		)
 	}
 })
 

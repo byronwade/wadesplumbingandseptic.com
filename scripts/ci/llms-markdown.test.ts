@@ -69,6 +69,7 @@ test("in-page links become markdown URLs; images stay assets", async () => {
 
 test("markdown copies exist for every sitemap HTML page", async () => {
 	const { markdownForPathname } = await import("../../lib/markdown-page")
+	const { markdownPageUrl } = await import("../../lib/llms")
 	const { buildSitemapEntries } = await import("../../lib/sitemap")
 	const { siteConfig } = await import("../../lib/site")
 	const { factsPagePath } = await import("../../lib/public-facts")
@@ -93,6 +94,19 @@ test("markdown copies exist for every sitemap HTML page", async () => {
 	const home = await markdownForPathname("/")
 	assert.ok(home?.body.includes(siteConfig.phone))
 	assert.ok(home?.body.includes("1087260"))
+	assert.ok(home?.body.includes("Slow or clogged drain"))
+	assert.ok(
+		home?.body.includes(markdownPageUrl("/service-offerings/drain-cleaning")),
+		"home markdown must link the drain-cleaning copy",
+	)
+	assert.ok(home?.body.includes("Septic alarm is going off"))
+	assert.ok(
+		home?.body.includes(
+			markdownPageUrl(
+				"/service-offerings/septic-tank-troubleshooting-and-diagnostic-services",
+			),
+		),
+	)
 	const facts = await markdownForPathname(factsPagePath)
 	assert.ok(facts?.body.includes("Does Wade's pump septic tanks?"))
 	const septic = await markdownForPathname(
@@ -129,6 +143,8 @@ test("llms.txt file lists point at markdown copies", async () => {
 	assert.ok(body.includes(`Base URL: ${siteConfig.url}/`))
 	assert.ok(body.includes(markdownPageUrl("/service-offerings/drain-cleaning")))
 	assert.ok(body.includes(markdownPageUrl("/facts")))
+	assert.ok(body.includes(markdownPageUrl("/")))
+	assert.ok(body.includes("[Home]("))
 	assert.ok(body.includes(markdownPageUrl("/expert-tips")))
 	assert.equal(
 		body.includes(`${siteConfig.url}/service-offerings/drain-cleaning)`),

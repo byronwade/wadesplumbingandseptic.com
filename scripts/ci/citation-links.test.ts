@@ -54,6 +54,11 @@ test("known dead citation URLs stay banned", () => {
 	)
 	assert.ok(
 		bannedCitationUrlIssues(
+			"https://bsesc.energy.gov/energy-basics/water-heaters-heat-pumps",
+		).includes("banned citation URL bsesc.energy.gov"),
+	)
+	assert.ok(
+		bannedCitationUrlIssues(
 			"https://www.epa.gov/septic/how-your-septic-system-works",
 		).includes("banned citation URL how-your-septic-system-works"),
 	)

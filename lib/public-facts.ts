@@ -69,6 +69,7 @@ export const factsPageDescription =
 	"Confirmed facts for Wade's Plumbing & Septic: hours, phone, license, Santa Cruz County service area, septic installation with engineers, and free quotes."
 
 export const keyPages = [
+	{ href: "/", title: "Home" },
 	{ href: factsPagePath, title: "Company Facts" },
 	{ href: "/services", title: "All Services" },
 	{ href: "/service-areas", title: "Service Areas" },

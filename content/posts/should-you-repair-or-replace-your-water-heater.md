@@ -6,7 +6,7 @@ description: >-
   California earthquake strapping rule, and when a plumbing permit is required.
 category: Plumbing Tips
 date: "2025-06-17"
-updated: "2026-11-29"
+updated: "2026-11-30"
 tags:
   - santa cruz county
   - plumbing services
@@ -61,7 +61,7 @@ Age is a guide, not a deadline. The manufacture date is printed on the rating la
 
 ## If you replace it: efficient options
 
-**Heat pump water heaters.** The U.S. Department of Energy says these move heat from the surrounding air into the water and can be two to three times more efficient than conventional electric resistance water heaters. ENERGY STAR says certified models use less than half the energy of standard electric water heaters. They need space around the unit for air flow and because they pull heat from the air they can cool the room they are in, so a garage or utility area often works well.
+**Heat pump water heaters.** The U.S. Department of Energy's Building America research reports these move heat from the surrounding air into the water, with typical U.S. energy factors of about 2 to 2.5 versus about 0.95 for a standard electric resistance unit. ENERGY STAR says certified models use less than half the energy of standard electric water heaters. They need space around the unit for air flow and because they pull heat from the air they can cool the room they are in, so a garage or utility area often works well.
 
 **Tankless water heaters.** These heat water as it flows instead of keeping a tank hot, which avoids standby heat loss. Each unit has a flow limit, so it has to be sized for how many fixtures run at once. Gas units may need a larger gas line and new venting. See [tankless water heater installation](/service-offerings/tankless-water-heater-installation) and the homeowner guide to [tankless water heaters in Santa Cruz County](/tankless-water-heater-santa-cruz-homes).
 
@@ -94,7 +94,7 @@ Yes. A replacement install should include seismic strapping so the tank cannot f
 
 ### Is a heat pump water heater worth it?
 
-It can be. DOE says heat pump water heaters can be two to three times more efficient than standard electric models. They need enough space and air around them, so the location matters.
+It can be. DOE Building America research reports typical U.S. energy factors of about 2 to 2.5 for heat pump water heaters, versus about 0.95 for a standard electric resistance unit. They need enough space and air around them, so the location matters.
 
 ### Do I need a permit to replace a water heater?
 
@@ -106,7 +106,7 @@ Flat rate, quoted on site before work begins.
 
 ## Sources
 
-- U.S. Department of Energy, [Heat Pump Water Heaters](https://bsesc.energy.gov/energy-basics/water-heaters-heat-pumps)
+- U.S. Department of Energy, Building America, [Comparison of Advanced Residential Water Heating Technologies in the United States](https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/comparison_water_heating_tech.pdf) (PDF)
 - ENERGY STAR, [Electric Water Heaters Fact Sheet](https://www.energystar.gov/sites/default/files/tools/ES_Electric_WH_Factsheet_2020.pdf)
 - Santa Cruz County Building Permits, [When is a Plumbing Permit Required?](https://cdi.santacruzcountyca.gov/UPC/BuildingPermitsSafety/BuildingPermitsIndex/FrequentlyAskedQuestionsAboutBuildingPermits/WhenisaPlumbingPermitRequired.aspx)
 
