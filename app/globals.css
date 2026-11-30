@@ -276,8 +276,8 @@
 
 @media (width < 64rem) {
 	:root {
-		/* Button + hours line + padding, matching .mobile-call-bar. */
-		--call-bar-h: 6.5rem;
+		/* Two side-by-side buttons + hours line + padding, matching .mobile-call-bar. */
+		--call-bar-h: 7.5rem;
 	}
 }
 

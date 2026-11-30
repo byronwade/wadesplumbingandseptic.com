@@ -77,28 +77,25 @@ export function CompactBusinessFacts({
 							Call{" "}
 							<a className={tapLinkClass} href={siteConfig.phoneHref}>
 								{siteConfig.phone}
-							</a>
+							</a>{" "}
+							or{" "}
+							<Link
+								className={tapLinkClass}
+								href={freeQuoteHref as Route}
+								prefetch={false}
+							>
+								request a free quote
+							</Link>
 							{quoteEmailReady ? (
-								<>
-									{" "}
-									or{" "}
-									<Link
-										className={tapLinkClass}
-										href={freeQuoteHref as Route}
-										prefetch={false}
-									>
-										request a free quote
-									</Link>
-									.
-								</>
+								"."
 							) : (
 								<>
 									{" "}
 									or email{" "}
 									<a className={tapLinkClass} href={contactInfo.emailHref}>
 										{siteConfig.email}
-									</a>{" "}
-									for a free quote.
+									</a>
+									.
 								</>
 							)}
 						</dd>

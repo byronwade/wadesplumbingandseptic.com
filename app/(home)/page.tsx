@@ -110,11 +110,7 @@ export default function HomePage() {
 						</p>
 
 						<div className="flex min-w-0 flex-col flex-wrap items-stretch gap-3 sm:flex-row sm:items-center lg:shrink-0">
-							<LeadActions
-								quoteArrow
-								quoteEmailReady={quoteEmailReady}
-								size="lg"
-							/>
+							<LeadActions quoteArrow size="lg" />
 						</div>
 					</div>
 
@@ -224,7 +220,6 @@ export default function HomePage() {
 
 			<ProblemFinder
 				problems={finderProblems}
-				quoteEmailReady={quoteEmailReady}
 				spokes={finderSpokes}
 				towns={finderTowns}
 			/>

@@ -3,6 +3,7 @@ import Link from "next/link"
 
 import { BrandMark } from "@/components/brand-mark"
 import { CompanyLogo } from "@/components/company-logos"
+import { FreeQuoteButton } from "@/components/free-quote-button"
 import { GoogleReviewButton } from "@/components/google-reviews"
 import { serviceAreaLocations } from "@/lib/service-areas"
 import { companyNavigation, resourceNavigation, siteConfig } from "@/lib/site"
@@ -96,6 +97,7 @@ export function SiteFooter() {
 							{siteConfig.licenses}
 						</p>
 						<div className="mt-5 flex flex-col items-start gap-2">
+							<FreeQuoteButton size="lg" />
 							<GoogleReviewButton onDark />
 							<a
 								className="hover:text-on-dark inline-flex min-h-11 items-center rounded-sm text-sm underline decoration-white/30 underline-offset-4 outline-none focus-visible:ring-2 focus-visible:ring-white"

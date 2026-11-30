@@ -117,7 +117,7 @@ test("the visible answer-first block matches the plain sentence", () => {
 	assert.ok(html.includes(weekdayHoursPhrase()), html)
 })
 
-test("answer-first omits the quote form link when email cannot send", () => {
+test("answer-first keeps the quote link and names email when the form is hidden", () => {
 	const html = renderToStaticMarkup(
 		createElement(AnswerFirst, {
 			place: siteConfig.serviceArea,
@@ -125,8 +125,8 @@ test("answer-first omits the quote form link when email cannot send", () => {
 			work: "drain cleaning",
 		}),
 	)
-	assert.equal(html.includes(freeQuoteHref), false, html)
-	assert.equal(html.includes("request a free quote"), false, html)
+	assert.ok(html.includes(freeQuoteHref), html)
+	assert.ok(html.includes("request a free quote"), html)
 	assert.ok(html.includes("Quotes are free"), html)
 	assert.ok(html.includes(siteConfig.phoneHref), html)
 	assert.ok(html.includes(siteConfig.email), html)

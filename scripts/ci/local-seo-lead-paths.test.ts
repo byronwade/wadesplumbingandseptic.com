@@ -18,11 +18,7 @@ import {
 	extractContentConversion,
 	normalizeConversion,
 } from "../../lib/content-conversion"
-import {
-	callForFreeQuoteLabel,
-	freeQuoteCtaLabel,
-	freeQuoteHref,
-} from "../../lib/public-facts"
+import { freeQuoteCtaLabel, freeQuoteHref } from "../../lib/public-facts"
 import { extractFaqPairs } from "../../lib/seo"
 import { serviceAreaLocations } from "../../lib/service-areas"
 import { siteConfig } from "../../lib/site"
@@ -96,6 +92,10 @@ test("contact copy only names towns already on the service-area map", () => {
 	assert.match(contact, /Saratoga/)
 	assert.match(contact, /Leave us a Google review/)
 	assert.doesNotMatch(contact, advertisedQuoteFormCopy)
+	const faq = fs.readFileSync("content/pages/faq.md", "utf8")
+	assert.match(faq, /Leave us a Google review/)
+	assert.ok(faq.includes(siteConfig.googleReviewUrl), faq)
+	assert.ok(faq.includes("/review"), faq)
 	for (const pair of extractFaqPairs(contact)) {
 		assert.doesNotMatch(pair.question, advertisedQuoteFormCopy)
 		assert.doesNotMatch(pair.answer, advertisedQuoteFormCopy)
@@ -106,14 +106,14 @@ test("contact copy only names towns already on the service-area map", () => {
 	)
 })
 
-test("Google review CTA uses the confirmed listing URL and honest label", () => {
+test("Google review CTA uses /review and an honest label", () => {
 	const button = renderToStaticMarkup(createElement(GoogleReviewButton))
-	assert.ok(button.includes(`href="${siteConfig.googleReviewUrl}"`), button)
+	assert.ok(button.includes('href="/review"'), button)
 	assert.ok(button.includes("Leave us a Google review"), button)
 	assert.doesNotMatch(button, /★|star rating|AggregateRating|review count/i)
 
 	const invite = renderToStaticMarkup(createElement(GoogleReviewInvite))
-	assert.ok(invite.includes(`href="${siteConfig.googleReviewUrl}"`), invite)
+	assert.ok(invite.includes('href="/review"'), invite)
 	assert.ok(invite.includes("Leave us a Google review"), invite)
 	assert.ok(invite.includes(siteConfig.googleBusinessUrl), invite)
 })
@@ -132,7 +132,9 @@ test("homepage points past customers to Google instead of invented quotes", () =
 test("footer review button and featured towns stay inside the mapped catalog", () => {
 	const html = renderToStaticMarkup(createElement(SiteFooter))
 	assert.ok(html.includes("Leave us a Google review"), html)
-	assert.ok(html.includes(`href="${siteConfig.googleReviewUrl}"`), html)
+	assert.ok(html.includes('href="/review"'), html)
+	assert.ok(html.includes(freeQuoteCtaLabel), html)
+	assert.ok(html.includes(`href="${freeQuoteHref}"`), html)
 	for (const location of serviceAreaLocations.filter(
 		(item) => item.featured || item.slug === "ben-lomond",
 	)) {
@@ -174,24 +176,23 @@ test("catalog and company heroes lead with Get a Free Quote", () => {
 		"quote CTA should come before the call button",
 	)
 
-	const aboutCallFirst = renderToStaticMarkup(
+	const contactCallOnly = renderToStaticMarkup(
 		createElement(ContentHero, {
 			description: "Family-owned plumbing and septic in Santa Cruz County.",
-			quoteEmailReady: false,
-			title: "About Us",
+			pageCta: "call",
+			title: "Contact Us",
 			variant: "page",
 		}),
 	)
 	assert.equal(
-		aboutCallFirst.includes(`href="${freeQuoteHref}"`),
+		contactCallOnly.includes(`href="${freeQuoteHref}"`),
 		false,
-		aboutCallFirst,
+		contactCallOnly,
 	)
 	assert.ok(
-		aboutCallFirst.includes(`href="${siteConfig.phoneHref}"`),
-		aboutCallFirst,
+		contactCallOnly.includes(`href="${siteConfig.phoneHref}"`),
+		contactCallOnly,
 	)
-	assert.ok(aboutCallFirst.includes(callForFreeQuoteLabel), aboutCallFirst)
 })
 
 test("service and town heroes show Call and Free Quote without JavaScript", () => {

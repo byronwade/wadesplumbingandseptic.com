@@ -22,12 +22,12 @@ export function ProblemFinder({
 	problems,
 	towns,
 	spokes,
-	quoteEmailReady,
 }: {
 	problems: FinderProblem[]
 	towns: FinderTown[]
 	spokes: string[]
-	quoteEmailReady: boolean
+	/** @deprecated Ignored. Quote CTAs stay visible even when the form is hidden. */
+	quoteEmailReady?: boolean
 }) {
 	const [problemId, setProblemId] = useState<string | null>(null)
 	const [townSlug, setTownSlug] = useState("")
@@ -179,8 +179,6 @@ export function ProblemFinder({
 									<LeadActions
 										actionClassName="w-full sm:w-auto sm:grow"
 										callVariantWhenQuotePrimary="outline"
-										fallbackTextClassName="text-muted-foreground text-sm"
-										quoteEmailReady={quoteEmailReady}
 										size="lg"
 									/>
 								</div>

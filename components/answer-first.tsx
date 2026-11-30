@@ -43,21 +43,18 @@ export function AnswerFirst({
 					<a className={tapLinkClass} href={siteConfig.phoneHref}>
 						{siteConfig.phone}
 					</a>{" "}
-					{weekdayHoursPhrase()} (closed Saturday and Sunday)
-					{quoteEmailReady ? (
+					{weekdayHoursPhrase()} (closed Saturday and Sunday), or{" "}
+					<Link
+						className={tapLinkClass}
+						href={freeQuoteHref as Route}
+						prefetch={false}
+					>
+						request a free quote
+					</Link>
+					{quoteEmailReady ? null : (
 						<>
-							, or{" "}
-							<Link
-								className={tapLinkClass}
-								href={freeQuoteHref as Route}
-								prefetch={false}
-							>
-								request a free quote
-							</Link>
-						</>
-					) : (
-						<>
-							, or email{" "}
+							{" "}
+							or email{" "}
 							<a className={tapLinkClass} href={contactInfo.emailHref}>
 								{siteConfig.email}
 							</a>

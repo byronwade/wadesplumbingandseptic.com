@@ -85,9 +85,19 @@ export function QuoteForm({
 	const townId = `${formId}-town`
 	const messageId = `${formId}-message`
 	const honeyId = `${formId}-website`
+	const sending = status === "submitting"
 
 	function describedBy(id: string, field: QuoteField) {
 		return errors[field] ? `${id}-error` : undefined
+	}
+
+	function clearFieldError(field: QuoteField) {
+		setErrors((current) => {
+			if (!current[field]) return current
+			const next = { ...current }
+			delete next[field]
+			return next
+		})
 	}
 
 	useEffect(() => {
@@ -214,6 +224,7 @@ export function QuoteForm({
 	return (
 		<form
 			action="/api/quote"
+			aria-busy={sending}
 			className="border-border bg-card relative rounded-xl border p-5 shadow-[var(--shadow-panel)] sm:p-7"
 			method="post"
 			noValidate
@@ -262,9 +273,11 @@ export function QuoteForm({
 						aria-describedby={describedBy(nameId, "name")}
 						aria-invalid={errors.name ? true : undefined}
 						className={fieldClass}
+						disabled={sending}
 						id={nameId}
 						maxLength={80}
 						name="name"
+						onChange={() => clearFieldError("name")}
 						ref={nameRef}
 						required
 						type="text"
@@ -289,10 +302,12 @@ export function QuoteForm({
 							aria-describedby={describedBy(phoneId, "phone")}
 							aria-invalid={errors.phone ? true : undefined}
 							className={fieldClass}
+							disabled={sending}
 							id={phoneId}
 							inputMode="tel"
 							maxLength={32}
 							name="phone"
+							onChange={() => clearFieldError("phone")}
 							ref={phoneRef}
 							required
 							type="tel"
@@ -318,9 +333,11 @@ export function QuoteForm({
 							aria-describedby={describedBy(emailId, "email")}
 							aria-invalid={errors.email ? true : undefined}
 							className={fieldClass}
+							disabled={sending}
 							id={emailId}
 							maxLength={120}
 							name="email"
+							onChange={() => clearFieldError("email")}
 							ref={emailRef}
 							type="email"
 						/>
@@ -343,8 +360,10 @@ export function QuoteForm({
 						</span>
 					</label>
 					<select
+						autoComplete="address-level2"
 						className={fieldClass}
 						defaultValue=""
+						disabled={sending}
 						id={townId}
 						name="town"
 					>
@@ -367,9 +386,11 @@ export function QuoteForm({
 						}
 						aria-invalid={errors.message ? true : undefined}
 						className={cn(fieldClass, "min-h-32 py-3")}
+						disabled={sending}
 						id={messageId}
 						maxLength={1000}
 						name="message"
+						onChange={() => clearFieldError("message")}
 						ref={messageRef}
 						required
 						rows={5}
@@ -396,7 +417,7 @@ export function QuoteForm({
 			<div className="mt-6 flex min-w-0 flex-col gap-3 sm:flex-row sm:items-center">
 				<Button
 					className="w-full sm:w-auto"
-					disabled={status === "submitting"}
+					disabled={sending}
 					size="lg"
 					type="submit"
 					wrap

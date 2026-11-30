@@ -16,6 +16,7 @@ import {
 	ProtectedPhoneText,
 } from "../../components/protected-contact"
 import { canonicalTelHref, contactInfo } from "../../lib/contact"
+import { freeQuoteCtaLabel, freeQuoteHref } from "../../lib/public-facts"
 import { siteConfig } from "../../lib/site"
 
 const wrappableEmail = contactInfo.email.replace("@", "@<wbr/>")
@@ -181,12 +182,14 @@ test("the cinematic hero reserves space for the sticky mobile call bar", () => {
 	assert.doesNotMatch(home, /min-\[23rem\]:grid-cols-2/)
 })
 
-test("mobile call bar keeps the number and full hours in its HTML", () => {
+test("mobile call bar keeps Call, Get a Free Quote, and hours in its HTML", () => {
 	const html = renderToStaticMarkup(createElement(MobileCallBar))
 	assert.ok(html.includes(`href="${siteConfig.phoneHref}"`), html)
 	assert.ok(html.includes(`Call</span> ${wholeNumber}`), html)
 	assert.ok(iconIsInsideLabel(html), html)
-	assert.ok(visibleText(html).startsWith(`Call ${siteConfig.phone}`), html)
+	assert.ok(visibleText(html).includes(`Call ${siteConfig.phone}`), html)
+	assert.ok(html.includes(freeQuoteCtaLabel), html)
+	assert.ok(html.includes(`href="${freeQuoteHref}"`), html)
 	assert.ok(html.includes(siteConfig.hours), html)
 })
 

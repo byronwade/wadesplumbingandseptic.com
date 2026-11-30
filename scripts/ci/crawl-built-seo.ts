@@ -240,7 +240,9 @@ function isSkippablePath(pathname: string) {
 		pathname.startsWith("/_next/") ||
 		pathname.startsWith("/api/") ||
 		pathname === "/opengraph-image" ||
-		pathname === "/twitter-image"
+		pathname === "/twitter-image" ||
+		// Intentional 308 to the confirmed Google review URL (entity-facts covers it).
+		pathname === "/review"
 	)
 }
 

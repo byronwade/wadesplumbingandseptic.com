@@ -7,7 +7,6 @@ import { CallButton } from "@/components/call-button"
 import { LeadActions } from "@/components/lead-actions"
 import { LocalImage } from "@/components/local-image"
 import { contactInfo } from "@/lib/contact"
-import { quoteEmailConfigured } from "@/lib/quote-request"
 import { lcpPreloads } from "@/lib/responsive-image"
 import { siteConfig } from "@/lib/site"
 import { cn } from "@/lib/utils"
@@ -202,7 +201,6 @@ export function ContentHero({
 	meta,
 	showActions,
 	pageCta = "contact",
-	quoteEmailReady = quoteEmailConfigured(),
 }: {
 	title: string
 	description: string
@@ -223,8 +221,6 @@ export function ContentHero({
 	 * contact page itself so the button does not navigate nowhere.
 	 */
 	pageCta?: "contact" | "call"
-	/** Override for tests. Defaults to the build-time mailer check. */
-	quoteEmailReady?: boolean
 }) {
 	const kind = normalizeVariant(variant)
 	const trail = buildBreadcrumbs({ title, parent, breadcrumbs })
@@ -249,12 +245,7 @@ export function ContentHero({
 					</div>
 					{actions ? (
 						<div className="mt-8 flex min-w-0 flex-col flex-wrap items-stretch gap-3 sm:flex-row sm:items-center">
-							<LeadActions
-								callVariantWhenQuotePrimary="outline"
-								fallbackTextClassName="text-muted-foreground text-sm"
-								quoteEmailReady={quoteEmailReady}
-								size="lg"
-							/>
+							<LeadActions callVariantWhenQuotePrimary="outline" size="lg" />
 						</div>
 					) : null}
 					{meta ? (
@@ -297,7 +288,7 @@ export function ContentHero({
 						</div>
 						{actions ? (
 							<div className="mt-8 flex min-w-0 flex-col flex-wrap items-stretch gap-3 sm:flex-row sm:items-center">
-								<LeadActions quoteEmailReady={quoteEmailReady} />
+								<LeadActions />
 							</div>
 						) : null}
 						<ul className="text-on-dark-muted mt-7 flex flex-wrap gap-x-5 gap-y-2 text-[0.8125rem] font-semibold">
@@ -356,7 +347,7 @@ export function ContentHero({
 								</p>
 							</div>
 							<div className="mt-8 flex min-w-0 flex-col flex-wrap items-stretch gap-3 sm:flex-row sm:items-center">
-								<LeadActions quoteEmailReady={quoteEmailReady} size="lg" />
+								<LeadActions size="lg" />
 							</div>
 							{tip ? null : (
 								<p className="text-on-dark-muted mt-4 text-sm">
@@ -422,7 +413,7 @@ export function ContentHero({
 				</div>
 				{actions ? (
 					<div className="mt-8 flex min-w-0 flex-col flex-wrap items-stretch gap-3 sm:flex-row sm:items-center">
-						{pageCta === "call" && quoteEmailReady ? (
+						{pageCta === "call" ? (
 							<CallButton
 								className="w-full sm:w-auto"
 								desktopLabel={`Call ${contactInfo.phoneDisplay}`}
@@ -430,7 +421,7 @@ export function ContentHero({
 								size="lg"
 							/>
 						) : (
-							<LeadActions quoteEmailReady={quoteEmailReady} size="lg" />
+							<LeadActions size="lg" />
 						)}
 					</div>
 				) : null}

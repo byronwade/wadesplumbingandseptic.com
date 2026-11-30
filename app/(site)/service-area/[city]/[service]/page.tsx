@@ -7,10 +7,10 @@ import { Check } from "@/components/icons"
 import { AnswerFirst } from "@/components/answer-first"
 import { CallButton } from "@/components/call-button"
 import { ContactCta } from "@/components/contact-cta"
+import { FreeQuoteButton } from "@/components/free-quote-button"
 import { ContentHero } from "@/components/content-hero"
 import { GoogleReviewInvite } from "@/components/google-reviews"
 import { JsonLd } from "@/components/json-ld"
-import { buttonVariants } from "@/components/ui/button-variants"
 import { cityServiceFaqs, isSepticWork } from "@/lib/answer-first"
 import { contactInfo } from "@/lib/contact"
 import {
@@ -20,12 +20,7 @@ import {
 	getCityServiceStaticParams,
 	getNearbyCityLocations,
 } from "@/lib/city-service-pages"
-import {
-	callForFreeQuoteLabel,
-	freeQuoteCtaLabel,
-	freeQuoteHref,
-	weekdayHoursPhrase,
-} from "@/lib/public-facts"
+import { weekdayHoursPhrase } from "@/lib/public-facts"
 import { quoteEmailConfigured } from "@/lib/quote-request"
 import { getDocument } from "@/lib/content"
 import { getServiceImage } from "@/lib/service-images"
@@ -39,7 +34,6 @@ import {
 } from "@/lib/seo"
 import { coverageDependsOnAddress } from "@/lib/service-areas"
 import { siteConfig } from "@/lib/site"
-import { cn } from "@/lib/utils"
 
 const chipClass =
 	"surface-panel inline-flex max-w-full px-[min(1rem,16px)] py-[min(0.5rem,8px)] text-sm font-semibold [overflow-wrap:anywhere]"
@@ -171,26 +165,10 @@ export default async function CityServicePage({
 							desktopLabel={`Call ${contactInfo.phoneDisplay}`}
 							size="lg"
 						/>
-						{quoteEmailReady ? (
-							<Link
-								prefetch={false}
-								className={cn(
-									buttonVariants({
-										variant: "outline",
-										size: "lg",
-										wrap: true,
-									}),
-									"w-full justify-center sm:w-auto",
-								)}
-								href={freeQuoteHref as Route}
-							>
-								{freeQuoteCtaLabel}
-							</Link>
-						) : (
-							<p className="text-muted-foreground text-sm">
-								{callForFreeQuoteLabel}
-							</p>
-						)}
+						<FreeQuoteButton
+							className="w-full justify-center sm:w-auto"
+							variant="outline"
+						/>
 					</div>
 				</div>
 			</section>
