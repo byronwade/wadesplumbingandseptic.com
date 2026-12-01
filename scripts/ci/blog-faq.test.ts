@@ -33,6 +33,7 @@ const newPostSlugs = [
 	"new-year-plumbing-reset-santa-cruz-homes",
 	"saturated-drainfield-rainy-season-santa-cruz",
 	"winter-plumbing-checklist-santa-cruz-homes",
+	"water-pressure-problems-santa-cruz-homes",
 ]
 
 test("faqSectionBody reads FAQ and Frequently asked questions headings", () => {
