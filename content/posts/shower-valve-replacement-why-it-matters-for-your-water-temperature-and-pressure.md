@@ -5,7 +5,7 @@ description: >-
   types that keep temperature steady, and why scald protection matters.
 category: Plumbing Tips
 date: "2025-08-05"
-updated: "2026-11-29"
+updated: "2026-12-01"
 tags:
   - santa cruz county
   - plumbing services
@@ -34,6 +34,8 @@ The valve body sits in the wall behind the handle. Inside it, a cartridge (or ol
 - **The diverter will not switch** fully between tub and shower.
 - **Stains, soft drywall or mildew** on the other side of the shower wall, which can mean a leak at the valve.
 
+If every fixture in the house is weak, not just the shower, that is a whole-house pressure problem. See [water pressure problems in Santa Cruz County homes](/water-pressure-problems-santa-cruz-homes).
+
 ## Repair or replace?
 
 - **Replace the cartridge** when the valve body is sound and parts are available. This is often the simpler fix for drips and stiff handles.
@@ -61,7 +63,7 @@ Often, yes, if the valve body is in good shape and the cartridge is still made. 
 
 ### Does low shower pressure always mean a bad valve?
 
-No. A clogged showerhead from mineral buildup is a common cause. Our [hard water guide](/what-is-hard-water-why-does-it-matter-for-your-home) covers scale. If every fixture is weak, the problem is upstream of the shower.
+No. A clogged showerhead from mineral buildup is a common cause. Our [hard water guide](/what-is-hard-water-why-does-it-matter-for-your-home) covers scale. If every fixture is weak, the problem is upstream of the shower. Measure pressure at a hose bib and follow the [water pressure guide](/water-pressure-problems-santa-cruz-homes).
 
 ## Sources
 
