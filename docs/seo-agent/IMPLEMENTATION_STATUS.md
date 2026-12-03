@@ -1,5 +1,13 @@
 # Eve SEO Agent Implementation Status
 
+## 2026-12-03: Restore water heater foothill coverage limit
+
+- Scope: follow-up to PR 337 after Bugbot on the merged water heater page. Phone, address, hours, and license values were not changed. No prices, ratings, reviews, emergency or 24/7 wording, pumping-as-a-service, Satisfaction guaranteed, Since 2005, or Fast response. Did not edit Google Business Profile or contact anyone. No new HTML URL.
+- Found: the rewritten lead, installer FAQ, and closing said Wade's installs for Santa Cruz County towns "and the other towns on our service areas page." That list includes Los Gatos and Saratoga, which the site treats as selected addresses near the county line (generally west of Highway 101), not full-town coverage.
+- Fix: restore selected nearby foothill wording on `/service-offerings/water-heater-installation`. Name Los Gatos and Saratoga as address-specific. Keep Santa Cruz County towns named. `ci:service-schema` now fails if the lead or installer FAQ repeats the service-areas overclaim.
+- Left for Byron: same Resend Production key note as PR 337.
+- Verification on Node 22.23.5 in this VM (not GitHub Actions): `npm run lint` exit 0; `npm run typecheck` exit 0; `npm run format:check` exit 0; `npm run ci:service-schema` / `ci:dashes` / `ci:content` / `ci:answer-first` exit 0; `npm run seo:check` exit 0; `npm run build` exit 0 (544 static pages). Truth state: coverage language is a repository fact (`MOCK_VERIFIED`). Not a ranking claim. Next action: open one PR to main, merge on green local checks, then confirm the production deploy.
+
 ## 2026-12-03: Water heater installation page for local and AI queries
 
 - Scope: one public-site landing-page refresh for "water heater installation / replacement in Santa Cruz County." Improved the existing canonical service page, related FAQs, town and FAQ internal links, and the repair-or-replace guide. Phone, address, hours, and license values were not changed. No prices, ratings, reviews, emergency or 24/7 wording, pumping-as-a-service, Satisfaction guaranteed, Since 2005, or Fast response. Did not edit Google Business Profile or contact anyone. No new HTML URL and no new city-service doorway pages.

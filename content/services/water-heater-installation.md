@@ -11,7 +11,7 @@ imageAlt: Water heater installation on a residential job
 updated: "2026-12-03"
 ---
 
-Wade's Plumbing & Septic installs and replaces tank and tankless water heaters for Santa Cruz County homes, including [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services), [Capitola](/service-area/capitola-ca-plumbing-septic-services), [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services), [Watsonville](/service-area/watsonville-ca-plumbing-septic-services), [Aptos](/service-area/aptos-ca-plumbing-septic-services), and the other towns on our [service areas](/service-areas) page. We look at the unit you have, explain permit, venting, seismic strapping, and expansion tank needs, then install to current code. Quotes are free, and the price is a flat rate quoted on site.
+Wade's Plumbing & Septic installs and replaces tank and tankless water heaters for Santa Cruz County homes, including [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services), [Capitola](/service-area/capitola-ca-plumbing-septic-services), [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services), [Watsonville](/service-area/watsonville-ca-plumbing-septic-services), and [Aptos](/service-area/aptos-ca-plumbing-septic-services), plus selected nearby foothill addresses. Coverage in [Los Gatos](/service-area/los-gatos-ca-plumbing-septic-services) and [Saratoga](/service-area/saratoga-ca-plumbing-septic-services) is address-specific (generally west of Highway 101). Call with the street address to confirm. We look at the unit you have, explain permit, venting, seismic strapping, and expansion tank needs, then install to current code. Quotes are free, and the price is a flat rate quoted on site.
 
 ## About tank and tankless water heaters
 
@@ -78,7 +78,7 @@ Quotes are free. Flat-rate pricing, quoted on site before work begins. Scope dep
 
 ### Who installs water heaters in Santa Cruz County?
 
-Wade's Plumbing & Septic installs and replaces tank and tankless water heaters for Santa Cruz County homes, including Santa Cruz, Capitola, Scotts Valley, Watsonville, Aptos, and the other towns on our service areas page. We hold CA CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System). Quotes are free. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM.
+Wade's Plumbing & Septic installs and replaces tank and tankless water heaters for Santa Cruz County homes, including Santa Cruz, Capitola, Scotts Valley, Watsonville, and Aptos, plus selected nearby foothill addresses. Los Gatos and Saratoga coverage is address-specific. We hold CA CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System). Quotes are free. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM.
 
 ### Do I need a permit to replace a water heater in Santa Cruz County?
 
@@ -116,7 +116,7 @@ Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM (closed Saturday and Sund
 
 ## Serving Santa Cruz County, CA
 
-Wade's Plumbing & Septic installs tank and tankless water heaters across Santa Cruz County, including Santa Cruz, Capitola, Scotts Valley, Watsonville, Aptos, and the other towns on our [service areas](/service-areas) page. Local pages include [water heater installation in Santa Cruz](/service-area/santa-cruz/water-heater-installation), [Watsonville](/service-area/watsonville/water-heater-installation), [Scotts Valley](/service-area/scotts-valley/water-heater-installation), and [Aptos](/service-area/aptos/water-heater-installation). Other [plumbing services](/service-category/plumbing) are listed on the catalog.
+Wade's Plumbing & Septic installs tank and tankless water heaters across Santa Cruz County, including Santa Cruz, Capitola, Scotts Valley, Watsonville, and Aptos, plus selected nearby foothill addresses. Coverage in [Los Gatos](/service-area/los-gatos-ca-plumbing-septic-services) and [Saratoga](/service-area/saratoga-ca-plumbing-septic-services) is address-specific. Local pages include [water heater installation in Santa Cruz](/service-area/santa-cruz/water-heater-installation), [Watsonville](/service-area/watsonville/water-heater-installation), [Scotts Valley](/service-area/scotts-valley/water-heater-installation), and [Aptos](/service-area/aptos/water-heater-installation). Other [plumbing services](/service-category/plumbing) are listed on the catalog.
 
 California CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System). Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday. Quotes are free.
 
