@@ -43,7 +43,7 @@ Flat-rate pricing, quoted on site before work begins. Quotes are free.
 3. Compare ongoing maintenance (inspections, filters, service contracts), not a price comparison on this page.
 4. If you are buying, get a [septic inspection](/service-offerings/septic-tank-inspection-and-assessment) before you commit to a repair path.
 
-Wade's Plumbing & Septic installs and services both conventional and engineered systems. We explain options in plain language and help you avoid paying for a plan the site cannot support.
+Wade's Plumbing & Septic installs both conventional and engineered systems to the permitted plan. County Environmental Health, not a preference for one layout, decides what the parcel can support. See [septic system installation](/service-offerings/septic-system-installation) for the permit path, who designs versus who installs, and what to have ready for a free quote. We explain options in plain language and help you avoid paying for a plan the site cannot support.
 
 ## Related services
 

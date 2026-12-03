@@ -12,6 +12,7 @@ import {
 	serviceFaqJsonLd,
 	serviceJsonLd,
 } from "../../lib/seo"
+import { businessFactIssues } from "./business-facts"
 import { serviceAreaLocations } from "../../lib/service-areas"
 import {
 	extractServiceFaqs,
@@ -122,7 +123,7 @@ test("engineered septic FAQs include engineer coordination and confirmed quote f
 	)
 })
 
-test("septic installation FAQ schema includes permit and designer answers", () => {
+test("septic installation FAQ schema includes permit, designer, and coverage answers", () => {
 	const service = services.find(
 		(item) => item.slug === "septic-system-installation",
 	)
@@ -130,6 +131,24 @@ test("septic installation FAQ schema includes permit and designer answers", () =
 	const visible = faqSectionsFor(service.body).flatMap(
 		(section) => section.faqs,
 	)
+	const installer = visible.find((faq) =>
+		/who installs septic systems/i.test(faq.question),
+	)
+	assert.ok(installer, "septic installation should say who installs")
+	assert.match(installer.answer, /1087260/)
+	assert.match(installer.answer, /does not pump tanks/)
+	assert.match(installer.answer, /selected nearby foothill/)
+	assert.match(installer.answer, /address-specific/)
+	assert.doesNotMatch(
+		installer.answer,
+		/the other towns on our service areas page/,
+	)
+	const intro = service.body.split(/^## /m)[0] ?? ""
+	assert.match(intro, /selected nearby foothill/)
+	assert.match(intro, /Los Gatos/)
+	assert.match(intro, /Saratoga/)
+	assert.match(intro, /does not pump tanks/)
+	assert.doesNotMatch(intro, /the other towns on our/)
 	const permit = visible.find((faq) => /need a permit/i.test(faq.question))
 	assert.ok(permit, "septic installation should answer the permit question")
 	assert.match(permit.answer, /sewage disposal permit/)
@@ -143,11 +162,36 @@ test("septic installation FAQ schema includes permit and designer answers", () =
 	)
 	assert.match(designer.answer, /registered civil engineer/)
 	assert.match(designer.answer, /1087260/)
+	const enhanced = visible.find((faq) =>
+		/conventional and an enhanced/i.test(faq.question),
+	)
+	assert.ok(
+		enhanced,
+		"septic installation should explain conventional vs enhanced",
+	)
+	assert.match(enhanced.answer, /septic tank and leach field/)
+	assert.match(enhanced.answer, /enhanced treatment/i)
+	const pumping = visible.find((faq) =>
+		/does wade's pump septic tanks/i.test(faq.question),
+	)
+	assert.ok(pumping, "septic installation should say Wade's does not pump")
+	assert.match(pumping.answer, /^No\./)
+	assert.match(pumping.answer, /does not pump tanks/)
+	const quote = visible.find((faq) => /quote/i.test(faq.question))
+	assert.ok(quote)
+	assert.match(quote.answer, /Call 831\.225\.4344/)
+	assert.match(
+		quote.answer,
+		/Quotes are free\. Flat-rate pricing, quoted on site before work begins\./,
+	)
 	const schema = serviceFaqJsonLd(visible)
 	assert.ok(schema)
 	const names = schema.mainEntity.map((entry) => entry.name)
+	assert.ok(names.includes(installer.question), names.join(" | "))
 	assert.ok(names.includes(permit.question), names.join(" | "))
 	assert.ok(names.includes(designer.question), names.join(" | "))
+	assert.ok(names.includes(enhanced.question), names.join(" | "))
+	assert.ok(names.includes(pumping.question), names.join(" | "))
 	const designFaq = visible.find((faq) =>
 		/does wade's design/i.test(faq.question),
 	)
@@ -156,6 +200,27 @@ test("septic installation FAQ schema includes permit and designer answers", () =
 	assert.ok(
 		names.includes(designFaq.question),
 		"confirmed license language should stay in FAQ schema",
+	)
+	assert.ok(
+		visible.length >= 7,
+		`expected a full FAQ set, got ${visible.length}`,
+	)
+	assert.match(service.body, /OWTS New Development/)
+	assert.match(service.body, /Qualified Professionals/)
+	assert.match(service.body, /Local Agency Management Program/)
+	assert.match(service.body, /owts_policy\.html/)
+	assert.match(service.body, /Get a Free Quote/)
+	assert.doesNotMatch(
+		service.body,
+		/Satisfaction guaranteed|Since 2005|Fast response/,
+	)
+	assert.doesNotMatch(service.body, /24\s*\/\s*7|same-day|emergency/i)
+	assert.doesNotMatch(service.body, /\$\s*\d/)
+	assert.doesNotMatch(service.body, /\bwe offer septic(?: tank)? pumping\b/i)
+	assert.deepEqual(
+		businessFactIssues(service.body),
+		[],
+		"septic installation copy must pass business-fact guards",
 	)
 })
 
