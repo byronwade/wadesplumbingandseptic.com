@@ -19,6 +19,8 @@ import {
 	septicDesignVersusInstallFaq,
 	septicInstallPermitFaq,
 	townAssistantFaqs,
+	waterHeaterInstallFaq,
+	waterHeaterPermitFaq,
 } from "../../lib/public-facts"
 import { serviceAreaLocations } from "../../lib/service-areas"
 import { siteConfig } from "../../lib/site"
@@ -99,6 +101,27 @@ test("home and facts answer the septic permit and designer questions assistants 
 	assert.equal(faqs[3]?.question, designer.question)
 	assert.equal(factsFaqs()[2]?.question, permit.question)
 	assert.equal(factsFaqs()[3]?.question, designer.question)
+})
+
+test("home and facts answer who installs water heaters and whether a permit is required", () => {
+	const installer = waterHeaterInstallFaq()
+	const permit = waterHeaterPermitFaq()
+	assert.equal(
+		installer.question,
+		"Who installs water heaters in Santa Cruz County?",
+	)
+	assert.match(installer.answer, /tank and tankless/)
+	assert.ok(installer.answer.includes("1087260"), installer.answer)
+	assert.ok(installer.answer.includes(siteConfig.phone), installer.answer)
+	assert.match(
+		permit.answer,
+		/plumbing permit is required to replace a water heater/,
+	)
+	assert.doesNotMatch(permit.answer, /24\/7|same-day|Satisfaction guaranteed/)
+	assert.equal(faqs[4]?.question, installer.question)
+	assert.equal(faqs[5]?.question, permit.question)
+	assert.equal(factsFaqs()[4]?.question, installer.question)
+	assert.equal(factsFaqs()[5]?.question, permit.question)
 })
 
 test("homepage water heater FAQ matches DOE storage and tankless lifespan", () => {

@@ -18,7 +18,7 @@ A cold shower or a damp garage floor forces a fast decision: fix the water heate
 - The unit is relatively young and the failure is a part (thermostat, element, thermocouple, anode, valve)
 - There is no tank leak and the heater still holds pressure
 - Venting, gas, and electrical are already correct for the existing unit
-- You need hot water restored the same day while you plan a later upgrade
+- You need hot water restored while you plan a later upgrade
 
 ## Replacement is usually smarter when
 

@@ -159,6 +159,57 @@ test("septic installation FAQ schema includes permit and designer answers", () =
 	)
 })
 
+test("water heater installation FAQ schema covers tank, tankless, permit, and strapping", () => {
+	const service = services.find(
+		(item) => item.slug === "water-heater-installation",
+	)
+	assert.ok(service)
+	const visible = faqSectionsFor(service.body).flatMap(
+		(section) => section.faqs,
+	)
+	const installer = visible.find((faq) =>
+		/who installs water heaters/i.test(faq.question),
+	)
+	assert.ok(installer, "water heater page should say who installs")
+	assert.match(installer.answer, /tank and tankless/)
+	assert.match(installer.answer, /1087260/)
+	const permit = visible.find((faq) =>
+		/need a permit to replace a water heater/i.test(faq.question),
+	)
+	assert.ok(permit, "water heater page should answer the permit question")
+	assert.match(
+		permit.answer,
+		/plumbing permit is required to replace a water heater/,
+	)
+	const strap = visible.find((faq) => /seismic strapping/i.test(faq.question))
+	assert.ok(strap, "water heater page should answer the strapping question")
+	assert.match(strap.answer, /19211/)
+	const expansion = visible.find((faq) => /expansion tank/i.test(faq.question))
+	assert.ok(
+		expansion,
+		"water heater page should answer the expansion tank question",
+	)
+	assert.match(expansion.answer, /608\.3/)
+	const quote = visible.find((faq) => /quote/i.test(faq.question))
+	assert.ok(quote)
+	assert.match(quote.answer, /Call 831\.225\.4344/)
+	assert.match(
+		quote.answer,
+		/Quotes are free\. Flat-rate pricing, quoted on site before work begins\./,
+	)
+	const schema = serviceFaqJsonLd(visible)
+	assert.ok(schema)
+	const names = schema.mainEntity.map((entry) => entry.name)
+	assert.ok(names.includes(installer.question), names.join(" | "))
+	assert.ok(names.includes(permit.question), names.join(" | "))
+	assert.ok(names.includes(strap.question), names.join(" | "))
+	assert.ok(names.includes(expansion.question), names.join(" | "))
+	assert.ok(
+		visible.length >= 6,
+		`expected a full FAQ set, got ${visible.length}`,
+	)
+})
+
 test("FAQ answers are clean text without links, markup or closing call prompts", () => {
 	const problems: string[] = []
 	for (const service of services) {

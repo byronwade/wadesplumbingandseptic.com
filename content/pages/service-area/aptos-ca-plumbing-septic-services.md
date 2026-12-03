@@ -22,7 +22,7 @@ Work we handle regularly:
 
 - **Repairs and upgrades on aging supply systems** where corrosion shows up at hose bibs and under-sink connections first
 - **Sewer line clearing and video inspection** when oak and redwood roots find clay or Orangeburg pipe
-- **Water heater replacement** including tight utility closets and exterior-mounted tanks on hillside homes
+- **[Water heater replacement](/service-offerings/water-heater-installation)** including tight utility closets and exterior-mounted tanks on hillside homes
 - **Leak isolation** in homes with additions stitched together over decades
 - **Fixture installs** for kitchen and bath remodels common as owners modernize 1960s to 80s floor plans
 

@@ -19,7 +19,7 @@ Wade's Plumbing & Septic is family-owned and licensed (CSLB #1087260). We work a
 Watsonville plumbing issues often start with age. Cast iron and galvanized supply appear throughout central neighborhoods. Outskirts built in the 1970s to 90s may have polybutylene or early PVC that is now brittle. Common service calls include:
 
 - **Main line and branch drain cleaning** when roots or grease choke lines in older kitchens
-- **Water heater repair and replacement** for both tank units in utility rooms and exterior installations on slab homes
+- **[Water heater repair and replacement](/service-offerings/water-heater-installation)** for both tank units in utility rooms and exterior installations on slab homes
 - **Slab leak detection** in neighborhoods where copper was embedded directly under concrete
 - **Fixture and valve work** in bathrooms added during remodels without full repipes
 - **Backflow and supply repairs** for properties with irrigation tied into domestic lines, more common on larger lots

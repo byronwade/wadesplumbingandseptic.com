@@ -6,7 +6,7 @@ description: >-
   what Wade's does and does not do.
 order: 4
 eyebrow: Helpful Answers
-updated: "2026-11-30"
+updated: "2026-12-03"
 ---
 
 Short answers to common plumbing and septic questions. If yours is not here, [contact us](/contact) or call [831.225.4344](tel:+18312254344).
@@ -38,6 +38,14 @@ Insulate exposed pipes, keep cabinet doors open during cold snaps, let faucets d
 ### What should I do if I have a pipe leak?
 
 Shut off water at the fixture or the main valve. Contain the water if it is safe. Then call [831.225.4344](tel:+18312254344) during business hours. Do not do electrical work near standing water.
+
+### Who installs water heaters in Santa Cruz County?
+
+Wade's Plumbing & Septic installs and replaces tank and tankless water heaters for Santa Cruz County homes. See [water heater installation](/service-offerings/water-heater-installation). Quotes are free. Call [831.225.4344](tel:+18312254344) Monday to Friday, 9:00 AM to 5:00 PM.
+
+### Do I need a permit to replace a water heater in Santa Cruz County?
+
+In unincorporated Santa Cruz County, yes. County Building Permits says a plumbing permit is required to replace a water heater. Confirm the rule with your city if you live in Santa Cruz, Capitola, Scotts Valley, or Watsonville. Details are on the [water heater installation](/service-offerings/water-heater-installation) page.
 
 ## Septic questions
 

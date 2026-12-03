@@ -138,6 +138,19 @@ export const cityServicePages: CityServicePage[] = [
 			"Unexpected heater failures that leave a household without hot water",
 		],
 		nearbySlugs: ["live-oak", "capitola", "scotts-valley"],
+		faq: [
+			{
+				question: "Do I need a permit to replace a water heater in Santa Cruz?",
+				answer:
+					"Confirm the rule with the City of Santa Cruz building department. Unincorporated Santa Cruz County Building Permits says a plumbing permit is required to replace a water heater. Wade's pulls the permit for the work we do. Quotes are free. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM.",
+			},
+			{
+				question:
+					"Does a Santa Cruz water heater replacement include seismic strapping?",
+				answer:
+					"Yes, for tank units. California Health and Safety Code section 19211 and California Plumbing Code section 507.2 require residential tank water heaters to be braced, anchored, or strapped against earthquake motion. Details are on the water heater installation page. Quotes are free.",
+			},
+		],
 	},
 	{
 		citySlug: "watsonville",
@@ -233,7 +246,7 @@ export const cityServicePages: CityServicePage[] = [
 			"Failed tanks in crawlspace or garage installs",
 			"Undersized heaters after bathroom remodels",
 			"Tankless retrofits with marginal gas supply",
-			"Same-week replacements when a tank ruptures",
+			"Tank failures that leave the household without hot water",
 		],
 		nearbySlugs: ["capitola", "rio-del-mar", "watsonville"],
 	},

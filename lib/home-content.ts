@@ -2,6 +2,8 @@ import {
 	assistantIntentFaqs,
 	septicDesignVersusInstallFaq,
 	septicInstallPermitFaq,
+	waterHeaterInstallFaq,
+	waterHeaterPermitFaq,
 } from "@/lib/public-facts"
 import { siteConfig } from "@/lib/site"
 
@@ -14,6 +16,7 @@ export const serviceGroups = [
 		description: "Repairs and installs done cleanly, honestly, and to code.",
 		items: [
 			"Leak detection & repair",
+			"Water heater installation & replacement",
 			"Fixture installation & repair",
 			"Pipe replacement & repiping",
 			"Drain cleaning & unclogging",
@@ -177,6 +180,8 @@ export const faqs = [
 	...assistantIntentFaqs({ place: "Santa Cruz County" }),
 	septicInstallPermitFaq(),
 	septicDesignVersusInstallFaq(),
+	waterHeaterInstallFaq(),
+	waterHeaterPermitFaq(),
 	{
 		question: "What does Wade's Plumbing & Septic do?",
 		answer: `Wade's Plumbing & Septic is a family-owned plumbing and septic company in ${siteConfig.address.city}, California. We serve Santa Cruz County and selected Santa Clara County communities, licensed under ${siteConfig.licenses}. Work includes residential and commercial plumbing, drains, sewer and water heaters, plus new and engineered septic installation alongside engineers.`,

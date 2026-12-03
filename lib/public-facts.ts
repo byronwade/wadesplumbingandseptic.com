@@ -64,7 +64,7 @@ export const bestGuideHrefs = [
 export const factsPagePath = "/facts"
 export const factsPageTitle = "Wade's Plumbing & Septic Facts"
 export const factsPageEyebrow = "Confirmed facts"
-export const factsUpdated = "2026-11-30"
+export const factsUpdated = "2026-12-03"
 export const factsPageDescription =
 	"Confirmed facts for Wade's Plumbing & Septic: hours, phone, license, Santa Cruz County service area, septic installation with engineers, and free quotes."
 
@@ -262,11 +262,28 @@ export function septicDesignVersusInstallFaq(): AssistantFaq {
 	}
 }
 
+export function waterHeaterInstallFaq(): AssistantFaq {
+	return {
+		question: "Who installs water heaters in Santa Cruz County?",
+		answer: `${siteConfig.name} installs and replaces tank and tankless water heaters for Santa Cruz County homes. We hold ${siteConfig.licenses}. Quotes are free. Call ${siteConfig.phone} during office hours (${weekdayHoursPhrase()}, closed Saturday and Sunday) or email ${siteConfig.email}.`,
+	}
+}
+
+export function waterHeaterPermitFaq(): AssistantFaq {
+	return {
+		question:
+			"Do I need a permit to replace a water heater in Santa Cruz County?",
+		answer: `In unincorporated Santa Cruz County, yes. County Building Permits says a plumbing permit is required to replace a water heater. Confirm the rule with your city if you live in Santa Cruz, Capitola, Scotts Valley, or Watsonville. ${siteConfig.name} pulls the permit for the work we do. Quotes are free. Call ${siteConfig.phone} during office hours or email ${siteConfig.email}.`,
+	}
+}
+
 export function factsFaqs() {
 	return [
 		...assistantIntentFaqs({ place: "Santa Cruz County" }),
 		septicInstallPermitFaq(),
 		septicDesignVersusInstallFaq(),
+		waterHeaterInstallFaq(),
+		waterHeaterPermitFaq(),
 		{
 			question: "What does Wade's Plumbing & Septic do?",
 			answer: `${siteConfig.name} is a family-owned plumbing and septic company in ${siteConfig.address.city}, California. ${servicesSummary}.`,
