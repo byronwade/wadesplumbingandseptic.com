@@ -21,7 +21,7 @@ Watsonville plumbing issues often start with age. Cast iron and galvanized suppl
 - **[Main line and branch drain cleaning](/service-offerings/drain-cleaning)** when roots or grease choke lines in older kitchens
 - **[Water heater repair and replacement](/service-offerings/water-heater-installation)** for both tank units in utility rooms and exterior installations on slab homes
 - **[Slab leak detection](/service-offerings/leak-detection)** in neighborhoods where copper was embedded directly under concrete
-- **Fixture and valve work** in bathrooms added during remodels without full repipes
+- **Fixture and valve work** in bathrooms added during remodels without a full [repipe](/service-offerings/pipe-repair-and-replacement)
 - **Backflow and supply repairs** for properties with irrigation tied into domestic lines, more common on larger lots
 
 Hard water mineral buildup shows up on fixtures throughout the valley. We address symptoms at the fixture and flag when whole-house treatment or pipe scaling may be contributing.

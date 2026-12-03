@@ -23,7 +23,7 @@ Common jobs include:
 - **[Root-related drain cleaning](/service-offerings/drain-cleaning)** along streets where mature trees line Soquel Creek
 - **[Water heater replacement](/service-offerings/water-heater-installation)** for garage and interior units nearing end of life
 - **[Leak detection](/service-offerings/leak-detection)** under slabs and in crawlspaces where pinholes go unnoticed until the water bill spikes
-- **Kitchen and bath fixture work** during remodels that finally unify mismatched plumbing from multiple additions
+- **[Pipe repair and replacement](/service-offerings/pipe-repair-and-replacement)** during remodels that finally unify mismatched plumbing from multiple additions
 - **Sewer line video inspection** before buying a home with an unknown lateral history
 
 We explain findings in plain language, especially when a camera shows offset joints that may be monitor-now versus fix-soon.

@@ -63,6 +63,14 @@ Wade's Plumbing & Septic finds hidden plumbing leaks for Santa Cruz County homes
 
 Finding a leak is locating work, not a pipe replacement. Santa Cruz County Building Permits lists repairing leaks in pipes, valves, or fixtures as exempt when the repair does not replace or rearrange those parts. Replacing or rearranging piping needs a permit in the unincorporated county. Confirm the rule with your city if you live in Santa Cruz, Capitola, Scotts Valley, or Watsonville. Details are on the [leak detection](/service-offerings/leak-detection) page.
 
+### Who does pipe repair and replacement in Santa Cruz County?
+
+Wade's Plumbing & Septic repairs failed pipe sections and repipes Santa Cruz County homes. See [pipe repair and replacement](/service-offerings/pipe-repair-and-replacement). Quotes are free. Call [831.225.4344](tel:+18312254344) Monday to Friday, 9:00 AM to 5:00 PM.
+
+### Do I need a permit to repair or replace pipes in Santa Cruz County?
+
+Santa Cruz County Building Permits lists repairing leaks in pipes, valves, or fixtures as exempt when the repair does not replace or rearrange those parts. Replacing a run, rearranging piping, or a whole-house repipe needs a permit in the unincorporated county. Confirm the rule with your city if you live in Santa Cruz, Capitola, Scotts Valley, or Watsonville. Details are on the [pipe repair and replacement](/service-offerings/pipe-repair-and-replacement) page.
+
 ## Septic questions
 
 ### Who installs septic systems in Santa Cruz County?

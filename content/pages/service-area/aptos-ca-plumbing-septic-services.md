@@ -20,7 +20,7 @@ Aptos plumbing calls often trace back to age and terrain. Seascape and neighborh
 
 Work we handle regularly:
 
-- **Repairs and upgrades on aging supply systems** where corrosion shows up at hose bibs and under-sink connections first
+- **[Pipe repair and replacement](/service-offerings/pipe-repair-and-replacement) on aging supply systems** where corrosion shows up at hose bibs and under-sink connections first
 - **[Drain cleaning](/service-offerings/drain-cleaning) and video inspection** when oak and redwood roots find clay or Orangeburg pipe
 - **[Water heater replacement](/service-offerings/water-heater-installation)** including tight utility closets and exterior-mounted tanks on hillside homes
 - **[Leak detection](/service-offerings/leak-detection)** in homes with additions stitched together over decades

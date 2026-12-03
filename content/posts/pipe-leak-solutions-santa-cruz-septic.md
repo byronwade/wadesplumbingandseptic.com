@@ -5,7 +5,7 @@ description: >-
   Santa Cruz County homes, how to spot them and how they are found and fixed.
 category: Septic Issues in Santa Cruz County
 date: "2026-04-25"
-updated: "2026-10-24"
+updated: "2026-12-03"
 tags:
   - santa cruz
   - septic
@@ -74,7 +74,7 @@ A [main line cleanout](/service-offerings/main-line-cleanout-installation) near 
 The right repair depends on what the camera shows:
 
 - **Clearing roots** with cutting tools or [hydro jetting](/service-offerings/hydro-jetting), usually followed by sealing or replacing the damaged section so roots do not return.
-- **Section repair** for a single crack, separated joint or crushed spot. See [pipe repair and replacement](/service-offerings/pipe-repair-and-replacement).
+- **Section repair** for a single crack, separated joint or crushed spot. See [pipe repair and replacement](/service-offerings/pipe-repair-and-replacement). Towns, repair versus a larger replacement, permits, and what to have ready for a free quote are on that service page.
 - **Trenchless replacement** when the line is failing along much of its length and digging would disturb landscaping or hardscape. See [trenchless sewer line replacement](/service-offerings/trenchless-sewer-line-replacement).
 - **Full replacement** when the pipe has collapsed or is badly sagged.
 

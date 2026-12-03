@@ -27,7 +27,7 @@ Typical leak detection work includes:
 - A meter that moves, or a well pump that cycles, when nothing in the house is using water
 - A toilet, faucet, or water heater that has already been checked and is not the source
 
-If you already see a broken pipe, go to [pipe repair and replacement](/service-offerings/pipe-repair-and-replacement). Leaks between the meter or well and the house are [water line repair](/service-offerings/water-line-repair-and-installation). Running toilets are often [toilet repair](/service-offerings/toilet-repair). Homeowner checks are in [signs of a hidden water leak](/6-signs-you-have-a-hidden-water-leak). Warm or damp floors are in [signs of a slab leak](/slab-leak-signs-santa-cruz-homes). Tank and drainfield problems are [septic tank inspection](/service-offerings/septic-tank-inspection-and-assessment). Wade's does not pump tanks.
+If you already see a broken pipe, go to [pipe repair and replacement](/service-offerings/pipe-repair-and-replacement). That page covers Santa Cruz County towns, repair versus a larger repipe, permits, and what to have ready for a free quote. Leaks between the meter or well and the house are [water line repair](/service-offerings/water-line-repair-and-installation). Running toilets are often [toilet repair](/service-offerings/toilet-repair). Homeowner checks are in [signs of a hidden water leak](/6-signs-you-have-a-hidden-water-leak). Warm or damp floors are in [signs of a slab leak](/slab-leak-signs-santa-cruz-homes). Tank and drainfield problems are [septic tank inspection](/service-offerings/septic-tank-inspection-and-assessment). Wade's does not pump tanks.
 
 ## When a leak needs professional locating
 
