@@ -7,7 +7,7 @@ eyebrow: "Watsonville, CA"
 order: 50
 image: /images/locations/santa-cruz-plumber.webp
 imageAlt: Watsonville Pajaro Valley area homes served by Wade's Plumbing and Septic
-updated: "2026-11-29"
+updated: "2026-12-03"
 ---
 
 Watsonville sits at the broad end of the Pajaro Valley, where agriculture, established neighborhoods, and newer subdivisions share the same groundwater basin. Downtown Victorians near Main Street, post-war homes south of Lake Watsonville, and rural parcels toward Freedom and Corralitos each carry different pipe materials, foundation types, and wastewater rules.
@@ -18,7 +18,7 @@ Wade's Plumbing & Septic is family-owned and licensed (CSLB #1087260). We work a
 
 Watsonville plumbing issues often start with age. Cast iron and galvanized supply appear throughout central neighborhoods. Outskirts built in the 1970s to 90s may have polybutylene or early PVC that is now brittle. Common service calls include:
 
-- **Main line and branch drain cleaning** when roots or grease choke lines in older kitchens
+- **[Main line and branch drain cleaning](/service-offerings/drain-cleaning)** when roots or grease choke lines in older kitchens
 - **[Water heater repair and replacement](/service-offerings/water-heater-installation)** for both tank units in utility rooms and exterior installations on slab homes
 - **Slab leak detection** in neighborhoods where copper was embedded directly under concrete
 - **Fixture and valve work** in bathrooms added during remodels without full repipes

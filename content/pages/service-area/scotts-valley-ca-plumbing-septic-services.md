@@ -7,7 +7,7 @@ eyebrow: "Scotts Valley, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: Redwood hillside near Scotts Valley residential neighborhoods
-updated: "2026-11-29"
+updated: "2026-12-03"
 ---
 
 Scotts Valley reads suburban on a map but behaves like a mountain town once you leave the Highway 17 corridor. Granite Creek, Skypark, and the neighborhoods threading toward Mount Hermon and Felton mix 1970s tract homes, 1990s builds, and wooded lots where the sewer main ends and septic responsibility begins. Elevation and pine-redwood root systems shape plumbing problems as much as pipe age.
@@ -20,7 +20,7 @@ Scotts Valley homes often have better-documented plumbing than coastal cottages,
 
 - **Water pressure regulation** when municipal supply enters at high pressure and stresses fixtures uphill
 - **[Water heater replacement](/service-offerings/water-heater-installation)** for standard tanks, power-vent units in garages, and tight closet installations
-- **Sewer line cleaning and camera surveys** along streets lined with mature trees rooting into clay tile
+- **[Drain cleaning](/service-offerings/drain-cleaning) and camera surveys** along streets lined with mature trees rooting into clay tile
 - **Repipe sections** where copper pinholes or polybutylene failures appear during remodels
 - **Drain repairs** in bathrooms added when "builder standard" layouts no longer match household size
 

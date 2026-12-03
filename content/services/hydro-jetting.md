@@ -9,7 +9,7 @@ featured: true
 image: >-
   /images/wordpress/close-up-view-of-an-industrial-plumbing-system-featuring-a-pressure-gauge-and-steel-pipes-040c6c.webp
 imageAlt: Industrial plumbing with pressure gauge
-updated: "2026-11-28"
+updated: "2026-12-03"
 ---
 
 Hydro jetting for Santa Cruz County homes and businesses uses high-pressure water to clear grease, scale, and roots that keep coming back after snaking. Wade's Plumbing & Septic cameras the line when the pipe history is unknown, then quotes a flat rate before work begins. Quotes are free. This is drain and sewer cleaning, not septic tank pumping.
@@ -23,7 +23,7 @@ Snaking punches a hole through a clog. Hydro jetting washes the pipe wall. It fi
 - Odors that stay after a basic drain cleaning
 - Restaurant or commercial lines that load with grease
 
-Start with [drain cleaning](/service-offerings/drain-cleaning) when the clog is simple. For septic effluent lines (not the tank), see [high-pressure jetting for septic lines](/service-offerings/high-pressure-jetting-for-septic-lines). Wade's does not pump tanks.
+Start with [drain cleaning](/service-offerings/drain-cleaning) when the clog is simple. That page also covers towns, fixture versus main line, and what to have ready for a free quote. For septic effluent lines (not the tank), see [high-pressure jetting for septic lines](/service-offerings/high-pressure-jetting-for-septic-lines). Wade's does not pump tanks.
 
 ## How hydro jetting works
 

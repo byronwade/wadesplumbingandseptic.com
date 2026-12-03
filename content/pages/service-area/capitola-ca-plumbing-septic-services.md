@@ -7,7 +7,7 @@ eyebrow: "Capitola, CA"
 order: 50
 image: /images/locations/santa-cruz-plumber.webp
 imageAlt: Capitola coastal neighborhood served by Wade's Plumbing and Septic
-updated: "2026-11-29"
+updated: "2026-12-03"
 ---
 
 Capitola packs a lot of plumbing personality into a small footprint. The Village and Esplanade sit a few blocks from the wharf, where cottages and duplexes date to eras when pipes were smaller and bathrooms were added one at a time. Climb toward Upper Capitola and Capitola Road, and you find 1960s to 80s ranches on larger lots, some on city sewer, some still on septic as you approach the Soquel border.
@@ -20,7 +20,7 @@ They practically are. Proximity to Monterey Bay means exterior fixtures and expo
 
 - **Galvanized and mixed-material supply lines** in Village properties where pressure drops when a second shower runs
 - **Tub and shower valve replacements** in older units with non-standard rough-ins
-- **Kitchen drain blockages** from grease and food waste in tight galley layouts
+- **[Drain cleaning](/service-offerings/drain-cleaning)** for kitchen grease and food waste in tight galley layouts
 - **Toilet and sewer line issues** where cast iron meets clay tile on streets that have been repaved but not fully re-piped
 - **[Water heater failures](/service-offerings/water-heater-installation)** in stacked units and guest cottages that run tankless systems hard during summer weekends
 

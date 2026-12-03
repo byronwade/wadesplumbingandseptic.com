@@ -1,0 +1,88 @@
+{
+	"schema_version": "1.0",
+	"run_id": "manual-drain-cleaning-refresh-2026-12-03",
+	"collected_at": "2026-12-03T13:20:00+00:00",
+	"source": "scc-building-permits-sccsd-fog-epa-medline",
+	"source_url_or_tool": "https://cdi.santacruzcountyca.gov/UPC/BuildingPermitsSafety/BuildingPermitsIndex/FrequentlyAskedQuestionsAboutBuildingPermits/WhenisaPlumbingPermitRequired.aspx",
+	"scope": "Substantive refresh of existing drain cleaning service page, related FAQs, and internal links. No new HTML URL.",
+	"classification": "LIVE_VERIFIED",
+	"redaction": "NO_SECRETS_OR_PERSONAL_DATA",
+	"retention_class": "VERSIONED_MINIMAL_PUBLIC_SUMMARY",
+	"sha256": "pending-commit",
+	"payload": {
+		"canonical_url": "/service-offerings/drain-cleaning",
+		"source_path": "content/services/drain-cleaning.md",
+		"observations": [
+			{
+				"id": "scc-plumbing-permit",
+				"source_url": "https://cdi.santacruzcountyca.gov/UPC/BuildingPermitsSafety/BuildingPermitsIndex/FrequentlyAskedQuestionsAboutBuildingPermits/WhenisaPlumbingPermitRequired.aspx",
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "LIVE_VERIFIED",
+				"summary": "A plumbing permit is required when any plumbing, gas or drainage piping work or any fixture or water heating or treatment equipment is installed, altered, repaired, or replaced unless specifically exempted by the California Plumbing Code or by County Ordinance. Note: a plumbing permit is required to replace a water heater. Used only to distinguish clog clearing (not a pipe replacement) from piping work that may need a permit.",
+				"inference_limit": "Unincorporated Santa Cruz County Building Permits FAQ. Incorporated cities have their own building departments. Did not claim clog clearing is a listed exemption.",
+				"collected_at": "2026-12-03T13:05:00+00:00",
+				"scope": "Permit claim on drain cleaning service page"
+			},
+			{
+				"id": "sccsd-fog-pdf",
+				"source_url": "https://cdi.santacruzcountyca.gov/Portals/19/pdfs/Env-FOG-Fats-Oil-Grease.pdf",
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "LIVE_VERIFIED",
+				"summary": "Santa Cruz County Sanitation District residential FOG flyer: never pour fats, oils, or grease down sink drains or toilets; cool grease into a covered disposable container and throw it in the garbage; scrape plates; use sink strainers; do not push large amounts of food into a garbage disposal.",
+				"inference_limit": "Local residential FOG guidance. No restaurant interceptor size or fee claims used.",
+				"collected_at": "2026-12-03T13:05:00+00:00",
+				"scope": "Kitchen grease guidance"
+			},
+			{
+				"id": "sccsd-think-before-you-flush",
+				"source_url": "https://cdi.santacruzcountyca.gov/Portals/19/pdfs/Env-ThinkBeforeYouFlush.pdf",
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "LIVE_VERIFIED",
+				"summary": "Flushable wipes do not dissolve in the sewer system. They collect in pumps and valves, can clog pipes, and can lead to sewage spills. Put them in the trash even if the package says flushable.",
+				"inference_limit": "County sanitation flyer. No claim that Wade's responds to sewage spills.",
+				"collected_at": "2026-12-03T13:05:00+00:00",
+				"scope": "Wipe flushing guidance"
+			},
+			{
+				"id": "epa-septic-care",
+				"source_url": "https://www.epa.gov/septic/how-care-your-septic-system",
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "LIVE_VERIFIED",
+				"summary": "Avoid chemical drain openers for a clogged drain; use boiling water or a drain snake instead. Never pour cooking oil or grease down the drain. Do not flush anything besides human waste and toilet paper. Toxins poured down the drain can kill the organisms that treat waste in the tank. Limit garbage disposal use because it adds solids.",
+				"inference_limit": "National septic-care guidance applied as kitchen and chemical advice. Did not restate boiling-water-on-plastic as a Wade method. Did not use inspect-and-pump interval as a Wade pumping offer.",
+				"collected_at": "2026-12-03T13:05:00+00:00",
+				"scope": "Chemical openers, grease, and toilet-paper rule"
+			},
+			{
+				"id": "epa-sso-faq",
+				"source_url": "https://www.epa.gov/npdes/sanitary-sewer-overflow-sso-frequent-questions",
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "LIVE_VERIFIED",
+				"summary": "Problems that can cause sanitary sewer overflows include fats, oils and grease (FOG) and some household products marked flushable (baby wipes, facial wipes, sanitary pads, and tampons), plus tree roots entering through defects. Public education on FOG and those household products is listed as a way to reduce overflows.",
+				"inference_limit": "National SSO FAQ. No 47 percent blockage statistic used. No claim that Wade's handles public sewer mains.",
+				"collected_at": "2026-12-03T13:05:00+00:00",
+				"scope": "FOG and flushable-product blockage causes"
+			},
+			{
+				"id": "medlineplus-drain-opener",
+				"source_url": "https://medlineplus.gov/ency/article/002780.htm",
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "LIVE_VERIFIED",
+				"summary": "Drain opening agents are chemicals used to open clogged drains. Poisoning can occur if swallowed, splashed in the eyes, or if fumes from foaming openers are inhaled. Poisonous ingredients include hydrochloric acid and lye (sodium hydroxide or caustic soda).",
+				"inference_limit": "Medical encyclopedia. Did not publish 911 or poison-control as a Wade service path. Used only to explain why chemical openers are a poor first step.",
+				"collected_at": "2026-12-03T13:05:00+00:00",
+				"scope": "Chemical drain opener hazard"
+			},
+			{
+				"id": "city-santa-cruz-env-compliance-403",
+				"source_url": "https://www.santacruzca.gov/Services/Inspections/Environmental-Compliance",
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "FAILED",
+				"summary": "City of Santa Cruz Environmental Compliance page returned HTTP 403 to a direct fetch. Cited the county Think Before You Flush PDF instead.",
+				"inference_limit": "Do not cite the city HTML URL until it returns 200.",
+				"collected_at": "2026-12-03T13:05:00+00:00",
+				"scope": "Unused city wipes page"
+			}
+		]
+	}
+}

@@ -7,7 +7,7 @@ eyebrow: "Santa Cruz, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: Redwood-lined hillside near Santa Cruz with residential plumbing service area
-updated: "2026-11-29"
+updated: "2026-12-03"
 ---
 
 From the Westside flats along Mission Street to the redwood pockets above UC Santa Cruz, Santa Cruz homes sit in a tight band between ocean fog and canyon runoff. Wade's Plumbing & Septic works this mix of housing stock often enough to know that a Seabright bungalow from the 1920s and a Harvey West condo built in the 2000s rarely fail for the same reason, and that matters when a kitchen drain backs up or a hall floor is wet.
@@ -20,7 +20,7 @@ Santa Cruz plumbing runs the gamut: galvanized supply lines in pre-war Victorian
 
 - **Fixture and supply repairs** in older downtown and Seabright homes where shutoff valves are seized or missing
 - **[Water heater replacement](/service-offerings/water-heater-installation)** for tank and tankless units, important when a household doubles after a UCSC rental converts bedrooms
-- **Drain cleaning and camera inspection** for kitchen and main lines affected by grease, roots, or settling on sloped lots
+- **[Drain cleaning](/service-offerings/drain-cleaning) and camera inspection** for kitchen and main lines affected by grease, roots, or settling on sloped lots
 - **Leak detection** under slabs and in crawlspaces common on the Westside and near Neary Lagoon
 - **Repiping consultations** when corrosion or low pressure shows up building-wide in duplexes and small apartment buildings
 

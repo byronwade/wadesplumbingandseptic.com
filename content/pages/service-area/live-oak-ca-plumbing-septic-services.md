@@ -9,7 +9,7 @@ image: /images/locations/river-and-redwoods.webp
 imageAlt: >-
   Live Oak neighborhood between Santa Cruz and Capitola with mixed residential
   housing
-updated: "2026-11-29"
+updated: "2026-12-03"
 ---
 
 Live Oak is the unincorporated stretch most people drive through without naming, until they own a house here. Soquel Drive and Portola Drive carry steady traffic past 1950s ranch homes, newer infill, and pockets that still feel rural a few blocks off the main roads. You are close enough to Seabright and Capitola for a short bike ride, but far enough from city hall that sewer versus septic answers come from county records, not a quick online map.
@@ -20,7 +20,7 @@ Wade's Plumbing & Septic is family-owned (CSLB #1087260) and works Live Oak dail
 
 Live Oak housing is heterogeneous: slab ranches, raised foundations with crawlspaces, and the occasional hillside property climbing toward the freeway. That mix produces a wide call list:
 
-- **Drain cleaning** for kitchen and main lines when roots invade from street trees or backyard oaks
+- **[Drain cleaning](/service-offerings/drain-cleaning)** for kitchen and main lines when roots invade from street trees or backyard oaks
 - **[Water heater service](/service-offerings/water-heater-installation)** in garages and interior closets, some original units well past typical lifespan
 - **Galvanized and copper supply repairs** where corrosion shows up as discolored water or dropping pressure
 - **Fixture upgrades** for bathrooms never fully remodeled since original construction

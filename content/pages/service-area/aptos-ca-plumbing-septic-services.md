@@ -7,7 +7,7 @@ eyebrow: "Aptos, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp
 imageAlt: Redwood and creek landscape typical of Aptos hillside properties
-updated: "2026-11-29"
+updated: "2026-12-03"
 ---
 
 Aptos stretches from the Seascape bluffs and retail corridor along Aptos Creek Road up into redwood country toward the Forest of Nisene Marks and the hills above Valencia School. That range (flat coastal subdivisions, 1970s ranch neighborhoods, and wooded parcels on steep grades), means two houses on the same ZIP code can have completely different plumbing and wastewater setups.
@@ -21,7 +21,7 @@ Aptos plumbing calls often trace back to age and terrain. Seascape and neighborh
 Work we handle regularly:
 
 - **Repairs and upgrades on aging supply systems** where corrosion shows up at hose bibs and under-sink connections first
-- **Sewer line clearing and video inspection** when oak and redwood roots find clay or Orangeburg pipe
+- **[Drain cleaning](/service-offerings/drain-cleaning) and video inspection** when oak and redwood roots find clay or Orangeburg pipe
 - **[Water heater replacement](/service-offerings/water-heater-installation)** including tight utility closets and exterior-mounted tanks on hillside homes
 - **Leak isolation** in homes with additions stitched together over decades
 - **Fixture installs** for kitchen and bath remodels common as owners modernize 1960s to 80s floor plans

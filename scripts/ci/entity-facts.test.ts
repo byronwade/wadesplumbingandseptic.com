@@ -631,6 +631,14 @@ test("homepage FAQ answers what Wade's does with confirmed facts", () => {
 		answerTo(/^do i need a permit to replace a water heater/i),
 		/plumbing permit is required to replace a water heater/,
 	)
+	assert.match(
+		answerTo(/^who does drain cleaning in santa cruz county\?$/i),
+		/slow sinks, tubs, toilets, and main lines/,
+	)
+	assert.match(
+		answerTo(/^do i need a permit to clear a clogged drain/i),
+		/not a pipe replacement/,
+	)
 	assert.match(answerTo(/^what does wade's .* do\?$/i), /engineered septic/)
 	assert.match(
 		answerTo(/\bpump septic tanks\b/i),
