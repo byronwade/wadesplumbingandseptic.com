@@ -36,7 +36,7 @@ Wade's does not pump tanks. For emptying, book a pumping company. Filter work is
 1. **Inspect.** We look at the field, the tank outlet, and how wastewater is reaching the soil.
 2. **Clear what we can.** When laterals are blocked, [high-pressure jetting](/service-offerings/high-pressure-jetting-for-septic-lines) can restore flow in the pipe. Jetting does not fix soil that no longer percolates.
 3. **Repair or replace.** Targeted laterals or a distribution box when that is enough; a new field when it is not. Conventional, chamber, or engineered layouts depend on soil, slope, and county review.
-4. **Permits and the plan.** Perc tests and design come from your engineer or a licensed designer when the county requires a new layout. Wade's installs to that permitted plan. See [septic system compliance and permitting](/service-offerings/septic-tank-system-compliance-and-permitting).
+4. **Permits and the plan.** Perc tests and design come from your engineer or a licensed designer when the county requires a new layout. Wade's installs to that permitted plan. See [septic system installation](/service-offerings/septic-system-installation) when the field cannot be repaired in place, and [septic system compliance and permitting](/service-offerings/septic-tank-system-compliance-and-permitting).
 
 Related: [drainfield repair and replacement](/service-offerings/drainfield-repair-and-replacement).
 

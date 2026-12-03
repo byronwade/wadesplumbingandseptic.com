@@ -1,0 +1,98 @@
+{
+	"schema_version": "1.0",
+	"run_id": "manual-septic-system-installation-refresh-2026-12-03",
+	"collected_at": "2026-12-03T09:10:00+00:00",
+	"source": "scceh-owts-lamp-waterboards",
+	"source_url_or_tool": "https://scceh.com/NewHome/Programs/LandUse/OWTSNewDevelopment.aspx",
+	"scope": "Substantive refresh of existing septic system installation service page, related FAQs, and internal links. No new HTML URL.",
+	"classification": "LIVE_VERIFIED",
+	"redaction": "NO_SECRETS_OR_PERSONAL_DATA",
+	"retention_class": "VERSIONED_MINIMAL_PUBLIC_SUMMARY",
+	"sha256": "pending-commit",
+	"payload": {
+		"canonical_url": "/service-offerings/septic-system-installation",
+		"source_path": "content/services/septic-system-installation.md",
+		"observations": [
+			{
+				"id": "scceh-owts-new-development",
+				"source_url": "https://scceh.com/NewHome/Programs/LandUse/OWTSNewDevelopment.aspx",
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "LIVE_VERIFIED",
+				"summary": "A Sewage Disposal Permit is required for any person to install or construct an OWTS (or upgrade, enlarge, replace, modify, repair, abandon or destroy). Application accepted only when complete. First step is hiring a qualified professional for a Site Evaluation. Raw-land challenges listed: parcel size, steep slopes and cuts, soil type, high groundwater. Page also states enhanced systems 'cost at least $50,000'; that dollar figure was not used on the Wade page.",
+				"inference_limit": "County Environmental Health new-development guidance. No Wade price inferred from the county cost sentence.",
+				"collected_at": "2026-12-03T08:58:00+00:00",
+				"scope": "Permit claim and process on septic installation service page"
+			},
+			{
+				"id": "scceh-qualified-professionals",
+				"source_url": "https://www.scceh.com/NewHome/Programs/LandUse/QualifiedProfessionals.aspx",
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "LIVE_VERIFIED",
+				"summary": "Site evaluations, soil investigations, and percolation testing by Civil Engineer, Professional Geologist, Certified Engineering Geologist, REHS, or another professional approved by EH. Designs by California registered Civil Engineer, Professional Geologist, or REHS, or other as approved. Installers: Class A, Class B, C-36, C-42; Class B limited to new construction. Liquid waste haulers separate license. OSSPs maintain enhanced treatment or alternative dispersal systems.",
+				"inference_limit": "Does not place Wade's on any county contractor list. Does not claim Wade's is an OSSP.",
+				"collected_at": "2026-12-03T08:58:00+00:00",
+				"scope": "Designer versus installer split"
+			},
+			{
+				"id": "scceh-site-evaluation",
+				"source_url": "https://scceh.com/NewHome/Programs/LandUse/SiteEvaluation.aspx",
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "LIVE_VERIFIED",
+				"summary": "Site Evaluation is conducted by the Qualified Professional the owner hires along with EH staff. The professional files the application. Components can include parcel review, site visit, soil profile, percolation tests, and groundwater determinations, not all required if prior data is still relevant.",
+				"inference_limit": "Installer walkthrough is not the county Site Evaluation.",
+				"collected_at": "2026-12-03T09:05:00+00:00",
+				"scope": "Perc and site-evaluation ownership"
+			},
+			{
+				"id": "scceh-lamp",
+				"source_url": "https://www.scceh.com/NewHome/Programs/LandUse/LocalAgencyManagementProgram.aspx",
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "LIVE_VERIFIED",
+				"summary": "Central Coast Regional Water Quality Control Board approved the Santa Cruz County LAMP on October 14, 2021. Board of Supervisors adopted the LAMP on August 23, 2022 and amended County Code Chapter 7.38 on October 25, 2022 to conform with the State OWTS Policy.",
+				"inference_limit": "Dates and adoption facts only. No claim about every parcel being Tier 2.",
+				"collected_at": "2026-12-03T08:58:00+00:00",
+				"scope": "LAMP and State OWTS Policy relationship"
+			},
+			{
+				"id": "scceh-enhanced-treatment-pdf",
+				"source_url": "https://www.scceh.com/Portals/6/Env_Health/LAMP/AppDEnhancedTreatment.pdf",
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "LIVE_VERIFIED",
+				"summary": "Many sites cannot meet conventional OWTS criteria (setback, shallow groundwater, soil too rapid or too slow, limited space). County code prohibits conventional OWTS where those conditions occur. Sections 7.38.182 through 186 allow alternative technology and enhanced treatment. Categories: secondary treatment, nitrogen reduction (including sandy soils faster than 5 MPI), pathogen reduction, and alternative dispersal (mound, at-grade, pressure, drip).",
+				"inference_limit": "County technology categories. No claim that Wade's is a manufacturer-certified installer of named proprietary units.",
+				"collected_at": "2026-12-03T09:00:00+00:00",
+				"scope": "Conventional versus enhanced treatment"
+			},
+			{
+				"id": "waterboards-owts-policy",
+				"source_url": "https://waterboards.ca.gov/water_issues/programs/owts/owts_policy.html",
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "LIVE_VERIFIED",
+				"summary": "OWTS Policy is a statewide, risk-based, tiered approach for OWTS installations and replacements. Tier 2 is an approved Local Agency Management Program for new or replacement OWTS. Local agencies with an approved LAMP permit under that program rather than default Tier 1 standards.",
+				"inference_limit": "Statewide policy summary. County LAMP is the local implementation, cited separately.",
+				"collected_at": "2026-12-03T08:58:00+00:00",
+				"scope": "State OWTS Policy citation"
+			},
+			{
+				"id": "scceh-enhanced-html-error",
+				"source_url": "https://www.scceh.com/NewHome/Programs/LandUse/EnhancedTreatmentSystemRegulations.aspx",
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "FAILED",
+				"summary": "HTML regulations page returned an unhandled error. Cited the LAMP Appendix D PDF instead.",
+				"inference_limit": "Do not cite the HTML URL until it serves the document.",
+				"collected_at": "2026-12-03T08:59:00+00:00",
+				"scope": "Unused enhanced-treatment HTML URL"
+			},
+			{
+				"id": "scceh-owts-faqs-stale",
+				"source_url": "https://www.scceh.com/NewHome/Programs/LandUse/OWTSFAQs.aspx",
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "LIVE_VERIFIED",
+				"summary": "Page defines a Standard Septic System as a conventional tank and leach field meeting current standards, and a Non-Standard system as one using alternative technology or missing critical standard requirements. It also states there have been no significant changes in county septic standards since 1995 and publishes dollar fee tables. Those cost figures and the 1995 'no significant changes' sentence were not used, because they conflict with the later LAMP adoption record.",
+				"inference_limit": "Standard versus non-standard wording informed the conventional description only where it matches Appendix D. No fees or 1995 claim published.",
+				"collected_at": "2026-12-03T09:00:00+00:00",
+				"scope": "Unused stale FAQ claims"
+			}
+		]
+	}
+}
