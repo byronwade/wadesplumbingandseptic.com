@@ -6,7 +6,7 @@ description: >-
   get ready before work starts.
 category: Plumbing Tips
 date: "2026-11-24"
-updated: "2026-11-24"
+updated: "2026-12-03"
 tags:
   - santa cruz county
   - re-pipe
@@ -36,7 +36,7 @@ A re-pipe replaces the water supply lines inside the house, not one leaky fittin
 - Visible galvanized (gray, threaded) pipe in a crawl space, garage or utility room
 - A water meter that moves when every fixture is off, pointing to a hidden supply leak
 
-One dripping faucet is usually a washer or cartridge. Whole-house symptoms are a piping problem. Our [hidden leak guide](/6-signs-you-have-a-hidden-water-leak) covers the meter test. [Pipe repair and replacement](/service-offerings/pipe-repair-and-replacement) is the service page for both a single section and a re-pipe.
+One dripping faucet is usually a washer or cartridge. Whole-house symptoms are a piping problem. Our [hidden leak guide](/6-signs-you-have-a-hidden-water-leak) covers the meter test. [Pipe repair and replacement](/service-offerings/pipe-repair-and-replacement) is the service page for both a single section and a re-pipe. That page covers Santa Cruz County towns, the permit split, galvanized pipe, and what to have ready for a free quote.
 
 ## Galvanized pipe and lead, without guessing about your house
 

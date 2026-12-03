@@ -22,7 +22,7 @@ Santa Cruz plumbing runs the gamut: galvanized supply lines in pre-war Victorian
 - **[Water heater replacement](/service-offerings/water-heater-installation)** for tank and tankless units, important when a household doubles after a UCSC rental converts bedrooms
 - **[Drain cleaning](/service-offerings/drain-cleaning) and camera inspection** for kitchen and main lines affected by grease, roots, or settling on sloped lots
 - **[Leak detection](/service-offerings/leak-detection)** under slabs and in crawlspaces common on the Westside and near Neary Lagoon
-- **Repiping consultations** when corrosion or low pressure shows up building-wide in duplexes and small apartment buildings
+- **[Pipe repair and replacement](/service-offerings/pipe-repair-and-replacement)** when corrosion or low pressure shows up building-wide in duplexes and small apartment buildings
 
 We coordinate with local permitting when work requires it and schedule plumbing service during business hours at [831.225.4344](tel:+18312254344).
 

@@ -8,7 +8,7 @@ order: 27
 image: >-
   /images/wordpress/close-up-of-water-flowing-from-a-faucet-into-a-bathroom-sink-8aeca7.webp
 imageAlt: Water flowing from a bathroom faucet
-updated: "2026-11-29"
+updated: "2026-12-03"
 ---
 
 Fixture installation for Santa Cruz County homes covers new sinks, faucets, toilets, and related trim when you are remodeling or replacing a failed piece. Wade's Plumbing & Septic sets the fixture, makes the supply and drain connections, and tests for leaks before we leave. Quotes are free.
@@ -29,7 +29,7 @@ Showers with valve or pan work are on [shower installation and repair](/service-
 2. **Quote on site.** Flat-rate before the old fixture comes out.
 3. **Set, connect, and test.** We confirm shutoff, no leaks, and a solid mount.
 
-Older Santa Cruz County bathrooms often have galvanized or mixed supplies. We say so if the stop or the pipe behind it should be replaced with the fixture.
+Older Santa Cruz County bathrooms often have galvanized or mixed supplies. We say so if the stop or the pipe behind it should be replaced with the fixture. Larger supply work is [pipe repair and replacement](/service-offerings/pipe-repair-and-replacement).
 
 ## What affects your quote
 

@@ -5,7 +5,7 @@ description: >-
   Santa Cruz County, and when a house-side regulator is the owner's job.
 category: Plumbing Tips
 date: "2026-12-01"
-updated: "2026-12-01"
+updated: "2026-12-03"
 tags:
   - santa cruz county
   - water pressure
@@ -27,7 +27,7 @@ If every faucet, shower, and toilet fill is weak, or the whole house feels too s
 - **EPA WaterSense range:** 45 to 60 psi is the incoming pressure it recommends for fixtures. Much lower can point to a leak. Much higher is a reason to adjust or install a PRV.
 - **Most U.S. plumbing codes** require a PRV when supply pressure exceeds 80 psi, according to EPA WaterSense. California publishes the Plumbing Code as Title 24, Part 5.
 - **Who owns the valve:** those two districts treat piping, regulators, and pumps after the meter as the customer's. Confirm the same split with the name on your water bill.
-- Wade's looks at the house on site, explains repair versus replacement, and quotes a flat rate before work begins. See [pipe repair](/service-offerings/pipe-repair-and-replacement) and [leak detection](/service-offerings/leak-detection).
+- Wade's looks at the house on site, explains repair versus replacement, and quotes a flat rate before work begins. See [pipe repair](/service-offerings/pipe-repair-and-replacement) and [leak detection](/service-offerings/leak-detection). The pipe repair page covers Santa Cruz County towns, the permit split, and what to have ready for a free quote.
 
 ## One fixture versus the whole house
 

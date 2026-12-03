@@ -21,7 +21,7 @@ Water line repair and installation for Santa Cruz County homes and businesses co
 - The sound of water moving when every tap is off
 - A meter that turns with nothing running in the house
 
-Hidden indoor leaks are [leak detection](/service-offerings/leak-detection). That page also covers Santa Cruz County towns, the meter test, permit split, and what to have ready for a free quote. Inside the house, failed branches are [pipe repair and replacement](/service-offerings/pipe-repair-and-replacement).
+Hidden indoor leaks are [leak detection](/service-offerings/leak-detection). That page also covers Santa Cruz County towns, the meter test, permit split, and what to have ready for a free quote. Inside the house, failed branches and whole-house repipes are [pipe repair and replacement](/service-offerings/pipe-repair-and-replacement). That page covers repair versus replacement, permits, and what to have ready for a free quote.
 
 ## How water line repair works
 

@@ -462,6 +462,108 @@ test("leak detection FAQ schema covers towns, permit, meter test, and quote", ()
 	)
 })
 
+test("pipe repair FAQ schema covers towns, permit, repair vs repipe, and quote", () => {
+	const service = services.find(
+		(item) => item.slug === "pipe-repair-and-replacement",
+	)
+	assert.ok(service)
+	const visible = faqSectionsFor(service.body).flatMap(
+		(section) => section.faqs,
+	)
+	const repair = visible.find((faq) =>
+		/who does pipe repair and replacement/i.test(faq.question),
+	)
+	assert.ok(repair, "pipe repair page should say who does the work")
+	assert.match(repair.answer, /1087260/)
+	assert.match(repair.answer, /selected nearby foothill/)
+	assert.match(repair.answer, /address-specific/)
+	assert.doesNotMatch(
+		repair.answer,
+		/the other towns on our service areas page/,
+	)
+	const intro = service.body.split(/^## /m)[0] ?? ""
+	assert.match(intro, /selected nearby foothill/)
+	assert.match(intro, /Los Gatos/)
+	assert.match(intro, /Saratoga/)
+	assert.doesNotMatch(intro, /the other towns on our/)
+	const permit = visible.find((faq) =>
+		/need a permit to repair or replace pipes/i.test(faq.question),
+	)
+	assert.ok(permit, "pipe repair page should answer the permit question")
+	assert.match(permit.answer, /does not replace or rearrange/)
+	assert.match(permit.answer, /whole-house repipe needs a permit/)
+	const vs = visible.find((faq) =>
+		/repair one leak or repipe the house/i.test(faq.question),
+	)
+	assert.ok(vs, "pipe repair page should split section repair vs repipe")
+	assert.match(vs.answer, /single pinhole/i)
+	const waterLine = visible.find((faq) =>
+		/pipe repair and water line repair/i.test(faq.question),
+	)
+	assert.ok(
+		waterLine,
+		"pipe repair page should split house piping vs the buried water line",
+	)
+	assert.match(waterLine.answer, /meter or well/)
+	const galvanized = visible.find((faq) =>
+		/galvanized pipe need to be replaced/i.test(faq.question),
+	)
+	assert.ok(
+		galvanized,
+		"pipe repair page should answer the galvanized question",
+	)
+	assert.match(galvanized.answer, /source of lead/)
+	const sewer = visible.find((faq) =>
+		/re-pipe the same as replacing a sewer line/i.test(faq.question),
+	)
+	assert.ok(
+		sewer,
+		"pipe repair page should split a repipe from a sewer replacement",
+	)
+	assert.match(sewer.answer, /^No\./)
+	const pumping = visible.find((faq) =>
+		/septic tank pumping/i.test(faq.question),
+	)
+	assert.ok(pumping, "pipe repair page should say Wade's does not pump")
+	assert.match(pumping.answer, /^No\./)
+	assert.match(pumping.answer, /does not pump tanks/)
+	const quote = visible.find((faq) => /quote/i.test(faq.question))
+	assert.ok(quote)
+	assert.match(quote.answer, /Call 831\.225\.4344/)
+	assert.match(
+		quote.answer,
+		/Quotes are free\. Flat-rate pricing, quoted on site before work begins\./,
+	)
+	const schema = serviceFaqJsonLd(visible)
+	assert.ok(schema)
+	const names = schema.mainEntity.map((entry) => entry.name)
+	assert.ok(names.includes(repair.question), names.join(" | "))
+	assert.ok(names.includes(permit.question), names.join(" | "))
+	assert.ok(names.includes(vs.question), names.join(" | "))
+	assert.ok(names.includes(galvanized.question), names.join(" | "))
+	assert.ok(names.includes(pumping.question), names.join(" | "))
+	assert.ok(
+		visible.length >= 7,
+		`expected a full FAQ set, got ${visible.length}`,
+	)
+	assert.match(service.body, /When is a Plumbing Permit Required/)
+	assert.match(service.body, /sources-lead-drinking-water-text-only/)
+	assert.match(service.body, /protect-your-tap-quick-check-lead/)
+	assert.match(service.body, /Get a Free Quote/)
+	assert.doesNotMatch(
+		service.body,
+		/Satisfaction guaranteed|Since 2005|Fast response/,
+	)
+	assert.doesNotMatch(service.body, /24\s*\/\s*7|same-day|emergency/i)
+	assert.doesNotMatch(service.body, /\$\s*\d/)
+	assert.doesNotMatch(service.body, /\bwe offer septic(?: tank)? pumping\b/i)
+	assert.deepEqual(
+		businessFactIssues(service.body),
+		[],
+		"pipe repair copy must pass business-fact guards",
+	)
+})
+
 test("FAQ answers are clean text without links, markup or closing call prompts", () => {
 	const problems: string[] = []
 	for (const service of services) {
