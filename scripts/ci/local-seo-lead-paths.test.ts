@@ -364,13 +364,28 @@ test("FAQ page answers are direct and match FAQPage pairs", () => {
 	const hours = pairs.find((pair) => /business hours/i.test(pair.question))
 	assert.ok(hours, "FAQ should state office hours")
 	assert.match(hours.answer, /Monday to Friday, 9:00 AM to 5:00 PM/)
-	const permit = pairs.find((pair) => /need a permit/i.test(pair.question))
+	const permit = pairs.find((pair) =>
+		/need a permit to install a septic system/i.test(pair.question),
+	)
 	assert.ok(
 		permit,
 		"FAQ should answer the Santa Cruz County septic permit question",
 	)
 	assert.match(permit.answer, /^Yes\./)
 	assert.match(permit.answer, /sewage disposal permit/)
+	const heater = pairs.find((pair) =>
+		/who installs water heaters/i.test(pair.question),
+	)
+	assert.ok(heater, "FAQ should say who installs water heaters")
+	assert.match(heater.answer, /tank and tankless/)
+	const heaterPermit = pairs.find((pair) =>
+		/need a permit to replace a water heater/i.test(pair.question),
+	)
+	assert.ok(heaterPermit, "FAQ should answer the water heater permit question")
+	assert.match(
+		heaterPermit.answer,
+		/plumbing permit is required to replace a water heater/,
+	)
 })
 
 test("About Us quote answers use call or email, not the hidden contact form", () => {

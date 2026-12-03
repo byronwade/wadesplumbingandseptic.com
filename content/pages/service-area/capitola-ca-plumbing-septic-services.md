@@ -22,7 +22,7 @@ They practically are. Proximity to Monterey Bay means exterior fixtures and expo
 - **Tub and shower valve replacements** in older units with non-standard rough-ins
 - **Kitchen drain blockages** from grease and food waste in tight galley layouts
 - **Toilet and sewer line issues** where cast iron meets clay tile on streets that have been repaved but not fully re-piped
-- **Water heater failures** in stacked units and guest cottages that run tankless systems hard during summer weekends
+- **[Water heater failures](/service-offerings/water-heater-installation)** in stacked units and guest cottages that run tankless systems hard during summer weekends
 
 Capitola's compact lots also mean access matters. We plan for limited parking and tight crawlspaces so repairs do not turn into all-day demolition projects unless that is truly what the line requires.
 

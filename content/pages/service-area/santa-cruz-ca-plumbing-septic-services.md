@@ -19,7 +19,7 @@ We are a family-owned Santa Cruz County contractor (CSLB #1087260) serving owner
 Santa Cruz plumbing runs the gamut: galvanized supply lines in pre-war Victorians, polybutylene in some 1980s remodels, copper and PEX in newer infill, and cast-iron drains that have spent decades handling tree roots from street plane trees. Common calls in town include:
 
 - **Fixture and supply repairs** in older downtown and Seabright homes where shutoff valves are seized or missing
-- **Water heater replacement** for tank and tankless units, important when a household doubles after a UCSC rental converts bedrooms
+- **[Water heater replacement](/service-offerings/water-heater-installation)** for tank and tankless units, important when a household doubles after a UCSC rental converts bedrooms
 - **Drain cleaning and camera inspection** for kitchen and main lines affected by grease, roots, or settling on sloped lots
 - **Leak detection** under slabs and in crawlspaces common on the Westside and near Neary Lagoon
 - **Repiping consultations** when corrosion or low pressure shows up building-wide in duplexes and small apartment buildings

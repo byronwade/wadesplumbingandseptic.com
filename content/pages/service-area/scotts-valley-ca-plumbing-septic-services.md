@@ -19,7 +19,7 @@ Wade's Plumbing & Septic is family-owned, Santa Cruz County-based, and licensed 
 Scotts Valley homes often have better-documented plumbing than coastal cottages, but that does not mean trouble-free. We frequently work on:
 
 - **Water pressure regulation** when municipal supply enters at high pressure and stresses fixtures uphill
-- **Water heater replacement** for standard tanks, power-vent units in garages, and tight closet installations
+- **[Water heater replacement](/service-offerings/water-heater-installation)** for standard tanks, power-vent units in garages, and tight closet installations
 - **Sewer line cleaning and camera surveys** along streets lined with mature trees rooting into clay tile
 - **Repipe sections** where copper pinholes or polybutylene failures appear during remodels
 - **Drain repairs** in bathrooms added when "builder standard" layouts no longer match household size

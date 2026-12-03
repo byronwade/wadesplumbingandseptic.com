@@ -1,0 +1,98 @@
+{
+	"schema_version": "1.0",
+	"run_id": "manual-water-heater-installation-refresh-2026-12-03",
+	"collected_at": "2026-12-03T05:30:00+00:00",
+	"source": "scc-building-permits-hsc-19211-cpc-doe",
+	"source_url_or_tool": "https://cdi.santacruzcountyca.gov/UPC/BuildingPermitsSafety/BuildingPermitsIndex/FrequentlyAskedQuestionsAboutBuildingPermits/WhenisaPlumbingPermitRequired.aspx",
+	"scope": "Substantive refresh of existing water heater service page, related FAQs, and internal links. No new HTML URL.",
+	"classification": "LIVE_VERIFIED",
+	"redaction": "NO_SECRETS_OR_PERSONAL_DATA",
+	"retention_class": "VERSIONED_MINIMAL_PUBLIC_SUMMARY",
+	"sha256": "pending-commit",
+	"payload": {
+		"canonical_url": "/service-offerings/water-heater-installation",
+		"source_path": "content/services/water-heater-installation.md",
+		"observations": [
+			{
+				"id": "scc-plumbing-permit",
+				"source_url": "https://cdi.santacruzcountyca.gov/UPC/BuildingPermitsSafety/BuildingPermitsIndex/FrequentlyAskedQuestionsAboutBuildingPermits/WhenisaPlumbingPermitRequired.aspx",
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "LIVE_VERIFIED",
+				"summary": "A plumbing permit is required when plumbing, gas or drainage piping, a fixture, or water heating or treatment equipment is installed, altered, repaired, or replaced unless exempted. Note: a plumbing permit is required to replace a water heater.",
+				"inference_limit": "Unincorporated Santa Cruz County Building Permits FAQ. Incorporated cities have their own building departments.",
+				"collected_at": "2026-12-03T05:10:00+00:00",
+				"scope": "Permit claim on water heater service page"
+			},
+			{
+				"id": "hsc-19211-leginfo",
+				"source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=19211.",
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "LIVE_VERIFIED",
+				"summary": "All new and replacement water heaters, and all existing residential water heaters, shall be braced, anchored, or strapped to resist falling or horizontal displacement due to earthquake motion, and at a minimum secured in accordance with the California Plumbing Code. For this section, water heater means a standard water heater of not more than 120 gallons for which a preengineered strapping kit is readily available. Sellers must certify compliance in writing.",
+				"inference_limit": "Statute is about tank heaters with strapping kits. Not applied to tankless as an exemption claim.",
+				"collected_at": "2026-12-03T05:10:00+00:00",
+				"scope": "Seismic strapping claim"
+			},
+			{
+				"id": "cpc-507-2-seismic",
+				"source_url": "https://gocodebook.com/library/us/ca/ca-plumbing-code/chapter-5-water-heaters/507.2-seismic-provisions",
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "LIVE_VERIFIED",
+				"summary": "2025 California Plumbing Code section 507.2: water heaters shall be anchored or strapped to resist horizontal displacement due to earthquake motion. Strapping within the upper one-third and lower one-third of vertical dimensions; lower strap not less than four inches above the controls. Notes HSC 19211(a).",
+				"inference_limit": "2025 CPC Title 24 Part 5, effective January 1, 2026.",
+				"collected_at": "2026-12-03T05:15:00+00:00",
+				"scope": "Seismic strapping claim"
+			},
+			{
+				"id": "cpc-504-2-vent",
+				"source_url": "https://gocodebook.com/library/us/ca/ca-plumbing-code/chapter-5-water-heaters/504.2-vent",
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "LIVE_VERIFIED",
+				"summary": "2025 California Plumbing Code section 504.2: water heaters of other than the direct-vent type shall be located as close as practical to the chimney or gas vent.",
+				"inference_limit": "Location rule only. No DIY venting instructions.",
+				"collected_at": "2026-12-03T05:15:00+00:00",
+				"scope": "Venting claim"
+			},
+			{
+				"id": "cpc-608-3-expansion",
+				"source_url": "https://gocodebook.com/library/us/ca/ca-plumbing-code/chapter-6-water-supply-and-distribution/608.3-expansion-tanks-and-combination-temperature-and-pressure-relief-valves",
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "LIVE_VERIFIED",
+				"summary": "A water system with a check valve, backflow preventer, or other normally closed device that prevents dissipation of building pressure back into the water main, independent of heater type, shall have an approved, listed, adequately sized expansion tank or similar device. Storage water heating equipment needs a combination T and P relief valve. Exception: an expansion tank shall not be required for an instantaneous non-storage water heater.",
+				"inference_limit": "Closed-system rule. No claim that every Santa Cruz County house is a closed system.",
+				"collected_at": "2026-12-03T05:15:00+00:00",
+				"scope": "Expansion tank claim"
+			},
+			{
+				"id": "doe-tankless-guideline",
+				"source_url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/measure_guide_tanklesswh.pdf",
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "LIVE_VERIFIED",
+				"summary": "Building America measure guideline for transitioning to a tankless water heater. In most cases the in-house gas line serving the unit will need to be 3/4 inch. Already used on the tankless homeowner guide.",
+				"inference_limit": "National research guideline, not a local code.",
+				"collected_at": "2026-12-03T05:15:00+00:00",
+				"scope": "Gas supply note on tankless conversions"
+			},
+			{
+				"id": "energy-gov-energysaver-404",
+				"source_url": "https://www.energy.gov/energysaver/water-heating",
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "FAILED",
+				"summary": "DOE Energy Saver water-heating, storage-water-heaters, tankless, and estimating-costs pages returned HTTP 404 from this VM. Not cited. Lifespan wording already on the homepage was left unchanged.",
+				"inference_limit": "No new energy.gov Energy Saver URL added.",
+				"collected_at": "2026-12-03T05:10:00+00:00",
+				"scope": "Citation hygiene"
+			},
+			{
+				"id": "repo-facts",
+				"source_url": "lib/site.ts",
+				"source_tier": "REPOSITORY_FACT",
+				"classification": "MOCK_VERIFIED",
+				"summary": "Phone 831.225.4344, hours Monday to Friday 9:00 AM to 5:00 PM, license CSLB #1087260 C-36 and C-42, free quotes, flat-rate quoted on site. No prices, ratings, reviews, emergency, 24/7, same-day, pumping-as-a-service, Satisfaction guaranteed, Since 2005, or Fast response.",
+				"inference_limit": "Only confirmed business facts restated.",
+				"collected_at": "2026-12-03T05:20:00+00:00",
+				"scope": "Business facts on the refreshed pages"
+			}
+		]
+	}
+}

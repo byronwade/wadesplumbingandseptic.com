@@ -21,7 +21,7 @@ Soquel's housing stock rewards patience. Flat areas near the drive corridor may 
 Common jobs include:
 
 - **Root-related drain cleaning** along streets where mature trees line Soquel Creek
-- **Water heater replacement** for garage and interior units nearing end of life
+- **[Water heater replacement](/service-offerings/water-heater-installation)** for garage and interior units nearing end of life
 - **Leak detection** under slabs and in crawlspaces where pinholes go unnoticed until the water bill spikes
 - **Kitchen and bath fixture work** during remodels that finally unify mismatched plumbing from multiple additions
 - **Sewer line video inspection** before buying a home with an unknown lateral history

@@ -6,7 +6,7 @@ description: >-
   California earthquake strapping rule, and when a plumbing permit is required.
 category: Plumbing Tips
 date: "2025-06-17"
-updated: "2026-11-30"
+updated: "2026-12-03"
 tags:
   - santa cruz county
   - plumbing services
@@ -73,7 +73,9 @@ Rebates and incentives for efficient water heaters change often. Check with your
 
 A replacement water heater install should include bracing or strapping so the tank cannot fall, plus venting, gas or electrical connections, and the relief valve discharge line.
 
-Santa Cruz County Building Permits says a plumbing permit is required when plumbing, gas or drainage piping, a fixture, or water heating or treatment equipment is installed, altered, repaired, or replaced, unless the California Plumbing Code or County ordinance exempts the work. The same page notes that replacing a water heater requires a permit. Cities such as [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services), [Capitola](/service-area/capitola-ca-plumbing-septic-services), [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services) and [Watsonville](/service-area/watsonville-ca-plumbing-septic-services) have their own building departments, so confirm locally. See [water heater installation](/service-offerings/water-heater-installation).
+California Health and Safety Code section 19211 requires new, replacement, and existing residential water heaters to be braced, anchored, or strapped against earthquake motion, and at a minimum to be secured to the California Plumbing Code. The 2025 California Plumbing Code section 507.2 requires straps in the upper third and lower third of the tank, with the lower strap at least 4 inches above the controls. See [water heater installation](/service-offerings/water-heater-installation) for permits, expansion tanks, and venting.
+
+Santa Cruz County Building Permits says a plumbing permit is required when plumbing, gas or drainage piping, a fixture, or water heating or treatment equipment is installed, altered, repaired, or replaced, unless the California Plumbing Code or County ordinance exempts the work. The same page notes that replacing a water heater requires a permit. Cities such as [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services), [Capitola](/service-area/capitola-ca-plumbing-septic-services), [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services) and [Watsonville](/service-area/watsonville-ca-plumbing-septic-services) have their own building departments, so confirm locally.
 
 ## Keeping a water heater working
 
@@ -90,7 +92,7 @@ If the tank is not leaking and the problem is a part such as a thermostat, eleme
 
 ### Should a replacement water heater be strapped?
 
-Yes. A replacement install should include seismic strapping so the tank cannot fall. In unincorporated Santa Cruz County, replacing a water heater also requires a plumbing permit. Confirm the local rule if you live in an incorporated city.
+Yes. California Health and Safety Code section 19211 requires new, replacement, and existing residential water heaters to be braced, anchored, or strapped. In unincorporated Santa Cruz County, replacing a water heater also requires a plumbing permit. Confirm the local rule if you live in an incorporated city.
 
 ### Is a heat pump water heater worth it?
 
@@ -108,6 +110,8 @@ Flat rate, quoted on site before work begins.
 
 - U.S. Department of Energy, Building America, [Comparison of Advanced Residential Water Heating Technologies in the United States](https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/comparison_water_heating_tech.pdf) (PDF)
 - ENERGY STAR, [Electric Water Heaters Fact Sheet](https://www.energystar.gov/sites/default/files/tools/ES_Electric_WH_Factsheet_2020.pdf)
+- California Health and Safety Code, [section 19211](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=19211.)
+- 2025 California Plumbing Code (Title 24, Part 5), [section 507.2 Seismic Provisions](https://gocodebook.com/library/us/ca/ca-plumbing-code/chapter-5-water-heaters/507.2-seismic-provisions)
 - Santa Cruz County Building Permits, [When is a Plumbing Permit Required?](https://cdi.santacruzcountyca.gov/UPC/BuildingPermitsSafety/BuildingPermitsIndex/FrequentlyAskedQuestionsAboutBuildingPermits/WhenisaPlumbingPermitRequired.aspx)
 
 ## Request a free quote
