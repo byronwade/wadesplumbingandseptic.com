@@ -173,6 +173,17 @@ test("water heater installation FAQ schema covers tank, tankless, permit, and st
 	assert.ok(installer, "water heater page should say who installs")
 	assert.match(installer.answer, /tank and tankless/)
 	assert.match(installer.answer, /1087260/)
+	assert.match(installer.answer, /selected nearby foothill/)
+	assert.match(installer.answer, /address-specific/)
+	assert.doesNotMatch(
+		installer.answer,
+		/the other towns on our service areas page/,
+	)
+	const intro = service.body.split(/^## /m)[0] ?? ""
+	assert.match(intro, /selected nearby foothill/)
+	assert.match(intro, /Los Gatos/)
+	assert.match(intro, /Saratoga/)
+	assert.doesNotMatch(intro, /the other towns on our/)
 	const permit = visible.find((faq) =>
 		/need a permit to replace a water heater/i.test(faq.question),
 	)
