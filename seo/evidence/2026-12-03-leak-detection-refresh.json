@@ -1,0 +1,88 @@
+{
+	"schema_version": "1.0",
+	"run_id": "manual-leak-detection-refresh-2026-12-03",
+	"collected_at": "2026-12-03T17:20:00+00:00",
+	"source": "scc-building-permits-epa-watersense-mold-sqcwd-slvwd",
+	"source_url_or_tool": "https://cdi.santacruzcountyca.gov/UPC/BuildingPermitsSafety/BuildingPermitsIndex/FrequentlyAskedQuestionsAboutBuildingPermits/WhenisaPlumbingPermitRequired.aspx",
+	"scope": "Substantive refresh of existing leak detection service page, related FAQs, and internal links. No new HTML URL.",
+	"classification": "LIVE_VERIFIED",
+	"redaction": "NO_SECRETS_OR_PERSONAL_DATA",
+	"retention_class": "VERSIONED_MINIMAL_PUBLIC_SUMMARY",
+	"sha256": "pending-commit",
+	"payload": {
+		"canonical_url": "/service-offerings/leak-detection",
+		"source_path": "content/services/leak-detection.md",
+		"observations": [
+			{
+				"id": "scc-plumbing-permit-exemptions",
+				"source_url": "https://cdi.santacruzcountyca.gov/UPC/BuildingPermitsSafety/BuildingPermitsIndex/FrequentlyAskedQuestionsAboutBuildingPermits/WhenisaPlumbingPermitRequired.aspx",
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "LIVE_VERIFIED",
+				"summary": "A plumbing permit is required when any plumbing, gas or drainage piping work or any fixture or water heating or treatment equipment is installed, altered, repaired, or replaced unless specifically exempted by the California Plumbing Code or by County Ordinance. Exempt: stopping of leaks in drains, soil, waste or vent pipe; clearing of stoppages; repairing of leaks in pipes, valves, or fixtures when such repairs do not involve replacement or rearrangement of pipes, valves, or fixtures.",
+				"inference_limit": "Unincorporated Santa Cruz County Building Permits FAQ. Incorporated cities have their own building departments. Finding a leak is locating work, not claimed as a listed exemption. Replacement or rearrangement still needs a permit.",
+				"collected_at": "2026-12-03T17:05:00+00:00",
+				"scope": "Permit claim on leak detection service page"
+			},
+			{
+				"id": "epa-watersense-fix-a-leak-week",
+				"source_url": "https://www.epa.gov/watersense/fix-leak-week",
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "LIVE_VERIFIED",
+				"summary": "The average household's leaks can account for more than 9,300 gallons of water wasted every year and nine percent of homes have leaks that waste 50 gallons or more per day. Two-hour meter test: if the meter changes at all with no water use, you probably have a leak. A family of four exceeding 12,000 gallons in a colder month such as January or February could have serious leaks. Toilet dye test: food coloring in the tank, wait 10 minutes without flushing.",
+				"inference_limit": "National WaterSense guidance. Did not use nationwide trillion-gallon total, faucet drip calculators, or dollar bill-savings figures. Did not claim Fix a Leak Week as a Wade event.",
+				"collected_at": "2026-12-03T17:05:00+00:00",
+				"scope": "Meter test and household leak signs"
+			},
+			{
+				"id": "epa-mold-brief-guide",
+				"source_url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "LIVE_VERIFIED",
+				"summary": "The key to mold control is moisture control. It is important to dry water-damaged areas and items within 24 to 48 hours to prevent mold growth. If wet or damp materials are dried in that window, in most cases mold will not grow. If you clean up the mold but do not fix the water problem, the mold problem will most likely come back.",
+				"inference_limit": "National mold guidance. Did not copy EPA's 24-48 hyphen into page copy. Did not claim Wade's does mold remediation.",
+				"collected_at": "2026-12-03T17:05:00+00:00",
+				"scope": "Drying window after a leak"
+			},
+			{
+				"id": "sqcwd-rules-of-water-waste",
+				"source_url": "https://www.soquelcreekwater.org/187/Rules-of-Water-Waste",
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "LIVE_VERIFIED",
+				"summary": "Soquel Creek Water District water-waste restrictions include always repair irrigation system and plumbing leaks within 72 hours.",
+				"inference_limit": "District rule for Soquel Creek customers, not a county-wide ordinance and not a Wade response-time promise. Office hours remain Monday to Friday, 9:00 AM to 5:00 PM.",
+				"collected_at": "2026-12-03T17:05:00+00:00",
+				"scope": "Customer leak-repair window on Soquel Creek accounts"
+			},
+			{
+				"id": "slvwd-rules-pdf",
+				"source_url": "https://www.slvwd.com/DocumentCenter/View/1875/Rules-and-Regulations-PDF",
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "LIVE_VERIFIED",
+				"summary": "SLVWD rules keep facilities from the main to the meter outlet as district property and piping beyond the meter outlet as the customer's to maintain (section 3.09, as already used on the water-service-line guide).",
+				"inference_limit": "San Lorenzo Valley Water District accounts. Confirm the split with the name on the bill. Did not cite the Soquel Creek Ordinance 25-01 PDF because the archive URL timed out on this fetch.",
+				"collected_at": "2026-12-03T17:05:00+00:00",
+				"scope": "Owner-side piping beyond the meter"
+			},
+			{
+				"id": "dgs-bsc-title-24-part-5",
+				"source_url": "https://www.dgs.ca.gov/BSC/Codes",
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "LIVE_VERIFIED",
+				"summary": "California Building Standards Commission index for Title 24, including Part 5 California Plumbing Code. Used as the official code index for mentioning 2025 CPC section 609.3 (water piping in or under a concrete floor slab).",
+				"inference_limit": "Did not quote 609.3 wrapping details from a third-party codebook. gocodebook 609.3 URL returned HTTP 403. ICC hash URL returned 404 to WebFetch. Pointed readers to the existing slab-leak guide for under-slab repair choices.",
+				"collected_at": "2026-12-03T17:05:00+00:00",
+				"scope": "Under-slab piping code pointer"
+			},
+			{
+				"id": "city-santa-cruz-water-403",
+				"source_url": "https://www.cityofsantacruz.com/government/city-departments/water",
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "FAILED",
+				"summary": "City of Santa Cruz Water department HTML returned HTTP 403 after redirect to santacruzca.gov. ecode360 municipal-code URLs are banned citations. Did not cite a city 24-hour leak-repair window.",
+				"inference_limit": "Do not cite city water HTML or ecode360 until an official URL returns 200.",
+				"collected_at": "2026-12-03T17:05:00+00:00",
+				"scope": "Unused city leak-repair window"
+			}
+		]
+	}
+}

@@ -8,7 +8,7 @@ order: 48
 image: >-
   /images/wordpress/four-beige-tanks-in-an-outdoor-water-treatment-setup-with-blue-piping-195954.webp
 imageAlt: Outdoor water treatment tanks
-updated: "2026-11-29"
+updated: "2026-12-03"
 ---
 
 Water line repair and installation for Santa Cruz County homes and businesses covers leaks, breaks, and replacements from the meter or well to the house. Wade's Plumbing & Septic locates the problem, explains the options, and quotes a flat rate before digging. Quotes are free. For the utility versus owner split, see [who owns the water line](/water-service-line-repair-santa-cruz).
@@ -21,7 +21,7 @@ Water line repair and installation for Santa Cruz County homes and businesses co
 - The sound of water moving when every tap is off
 - A meter that turns with nothing running in the house
 
-Hidden indoor leaks are [leak detection](/service-offerings/leak-detection). Inside the house, failed branches are [pipe repair and replacement](/service-offerings/pipe-repair-and-replacement).
+Hidden indoor leaks are [leak detection](/service-offerings/leak-detection). That page also covers Santa Cruz County towns, the meter test, permit split, and what to have ready for a free quote. Inside the house, failed branches are [pipe repair and replacement](/service-offerings/pipe-repair-and-replacement).
 
 ## How water line repair works
 

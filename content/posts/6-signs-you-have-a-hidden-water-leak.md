@@ -5,7 +5,7 @@ description: >-
   face. Learn six warning signs your home may have a hidden water leak.
 category: Plumbing Tips
 date: "2025-05-27"
-updated: "2026-11-24"
+updated: "2026-12-03"
 tags:
   - santa cruz plumbing
   - water leak detection
@@ -21,7 +21,7 @@ imageAlt: Detect Hidden Water Leaks in Santa Cruz County Homes
 
 ## Quick answer
 
-The fastest way to confirm a hidden leak is the water meter test: turn off every fixture, note the meter, wait two hours without using water and check it again. EPA says that if the meter changes at all, you probably have a leak. The six signs below tell you when it is time to run that test or call for leak detection.
+The fastest way to confirm a hidden leak is the water meter test: turn off every fixture, note the meter, wait two hours without using water and check it again. EPA says that if the meter changes at all, you probably have a leak. The six signs below tell you when it is time to run that test or call for leak detection. Towns, the permit split, and what to have ready for a free quote are on the [leak detection](/service-offerings/leak-detection) service page.
 
 According to EPA WaterSense, the average household's leaks can waste more than 9,300 gallons of water a year, and about 9 percent of homes have leaks wasting 50 gallons or more per day. Many of those leaks are easy fixes, like a worn toilet flapper or a dripping faucet. The ones hidden in walls, ceilings and under floors are the ones that cause damage.
 

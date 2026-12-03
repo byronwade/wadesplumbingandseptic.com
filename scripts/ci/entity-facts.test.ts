@@ -639,6 +639,14 @@ test("homepage FAQ answers what Wade's does with confirmed facts", () => {
 		answerTo(/^do i need a permit to clear a clogged drain/i),
 		/not a pipe replacement/,
 	)
+	assert.match(
+		answerTo(/^who does leak detection in santa cruz county\?$/i),
+		/hidden plumbing leaks/,
+	)
+	assert.match(
+		answerTo(/^do i need a permit to find or fix a leak/i),
+		/locating work, not a pipe replacement/,
+	)
 	assert.match(answerTo(/^what does wade's .* do\?$/i), /engineered septic/)
 	assert.match(
 		answerTo(/\bpump septic tanks\b/i),

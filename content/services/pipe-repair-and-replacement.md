@@ -8,7 +8,7 @@ order: 31
 image: >-
   /images/wordpress/a-detailed-view-of-a-leaking-water-pipe-in-a-lush-green-garden-setting-b8ce2d.webp
 imageAlt: Leaking water pipe outdoors
-updated: "2026-11-29"
+updated: "2026-12-03"
 ---
 
 Pipe repair and replacement for Santa Cruz County homes covers a single failed section and larger repiping when corrosion or low pressure shows up throughout the house. Wade's Plumbing & Septic works with copper, PEX, PVC, and galvanized lines, looks at the problem on site, explains the options, and quotes a flat rate before work begins. Quotes are free.
@@ -30,7 +30,7 @@ A single pinhole can be a section repair. Several leaks, widespread corrosion, o
 3. **Quote a flat rate.** No work starts until you have that number.
 4. **Repair or replace.** We isolate the section, install the new pipe, restore fixtures, and test.
 
-Related work: [drain cleaning](/service-offerings/drain-cleaning) and [fixture installation](/service-offerings/fixture-installation). For winter shutoffs, hose bibs, and exposed pipes, see the [winter plumbing checklist](/winter-plumbing-checklist-santa-cruz-homes).
+Related work: [drain cleaning](/service-offerings/drain-cleaning) and [fixture installation](/service-offerings/fixture-installation). Towns, the meter test, permit split, and what to have ready for a free quote are on [leak detection](/service-offerings/leak-detection). For winter shutoffs, hose bibs, and exposed pipes, see the [winter plumbing checklist](/winter-plumbing-checklist-santa-cruz-homes).
 
 ## What affects your quote
 

@@ -396,6 +396,16 @@ test("FAQ page answers are direct and match FAQPage pairs", () => {
 	)
 	assert.ok(drainPermit, "FAQ should answer the drain-cleaning permit question")
 	assert.match(drainPermit.answer, /not a pipe replacement/)
+	const leak = pairs.find((pair) =>
+		/who does leak detection/i.test(pair.question),
+	)
+	assert.ok(leak, "FAQ should say who does leak detection")
+	assert.match(leak.answer, /hidden plumbing leaks/)
+	const leakPermit = pairs.find((pair) =>
+		/need a permit to find or fix a leak/i.test(pair.question),
+	)
+	assert.ok(leakPermit, "FAQ should answer the leak-detection permit question")
+	assert.match(leakPermit.answer, /locating work, not a pipe replacement/)
 })
 
 test("About Us quote answers use call or email, not the hidden contact form", () => {

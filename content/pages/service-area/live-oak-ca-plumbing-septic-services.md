@@ -24,7 +24,7 @@ Live Oak housing is heterogeneous: slab ranches, raised foundations with crawlsp
 - **[Water heater service](/service-offerings/water-heater-installation)** in garages and interior closets, some original units well past typical lifespan
 - **Galvanized and copper supply repairs** where corrosion shows up as discolored water or dropping pressure
 - **Fixture upgrades** for bathrooms never fully remodeled since original construction
-- **Leak detection** under slabs common on post-war streets between 17th and 41st avenues
+- **[Leak detection](/service-offerings/leak-detection)** under slabs common on post-war streets between 17th and 41st avenues
 
 Multi-family and ADU conversions are increasing. We evaluate whether existing laterals and venting can support added fixtures before concrete is poured.
 

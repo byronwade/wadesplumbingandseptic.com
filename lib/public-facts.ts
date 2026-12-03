@@ -292,6 +292,20 @@ export function drainCleaningPermitFaq(): AssistantFaq {
 	}
 }
 
+export function leakDetectionFaq(): AssistantFaq {
+	return {
+		question: "Who does leak detection in Santa Cruz County?",
+		answer: `${siteConfig.name} finds hidden plumbing leaks for Santa Cruz County homes. We hold ${siteConfig.licenses}. Quotes are free. Call ${siteConfig.phone} during office hours (${weekdayHoursPhrase()}, closed Saturday and Sunday) or email ${siteConfig.email}.`,
+	}
+}
+
+export function leakDetectionPermitFaq(): AssistantFaq {
+	return {
+		question: "Do I need a permit to find or fix a leak in Santa Cruz County?",
+		answer: `Finding a leak is locating work, not a pipe replacement. Santa Cruz County Building Permits lists repairing leaks in pipes, valves, or fixtures as exempt when the repair does not replace or rearrange those parts. Replacing a run, rerouting an under-slab line, or rearranging piping needs a permit in the unincorporated county. Confirm the rule with your city if you live in Santa Cruz, Capitola, Scotts Valley, or Watsonville. Quotes are free. Call ${siteConfig.phone} during office hours or email ${siteConfig.email}.`,
+	}
+}
+
 export function factsFaqs() {
 	return [
 		...assistantIntentFaqs({ place: "Santa Cruz County" }),
@@ -301,6 +315,8 @@ export function factsFaqs() {
 		waterHeaterPermitFaq(),
 		drainCleaningFaq(),
 		drainCleaningPermitFaq(),
+		leakDetectionFaq(),
+		leakDetectionPermitFaq(),
 		{
 			question: "What does Wade's Plumbing & Septic do?",
 			answer: `${siteConfig.name} is a family-owned plumbing and septic company in ${siteConfig.address.city}, California. ${servicesSummary}.`,
