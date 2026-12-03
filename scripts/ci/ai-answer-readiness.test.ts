@@ -17,6 +17,8 @@ import {
 	coreServiceSlugs,
 	drainCleaningFaq,
 	drainCleaningPermitFaq,
+	leakDetectionFaq,
+	leakDetectionPermitFaq,
 	factsFaqs,
 	septicDesignVersusInstallFaq,
 	septicInstallPermitFaq,
@@ -143,6 +145,25 @@ test("home and facts answer who does drain cleaning and whether a clog needs a p
 	assert.equal(faqs[7]?.question, permit.question)
 	assert.equal(factsFaqs()[6]?.question, cleaner.question)
 	assert.equal(factsFaqs()[7]?.question, permit.question)
+})
+
+test("home and facts answer who does leak detection and whether a leak needs a permit", () => {
+	const locator = leakDetectionFaq()
+	const permit = leakDetectionPermitFaq()
+	assert.equal(
+		locator.question,
+		"Who does leak detection in Santa Cruz County?",
+	)
+	assert.match(locator.answer, /hidden plumbing leaks/)
+	assert.ok(locator.answer.includes("1087260"), locator.answer)
+	assert.ok(locator.answer.includes(siteConfig.phone), locator.answer)
+	assert.match(permit.answer, /locating work, not a pipe replacement/)
+	assert.match(permit.answer, /does not replace or rearrange/)
+	assert.doesNotMatch(permit.answer, /24\/7|same-day|Satisfaction guaranteed/)
+	assert.equal(faqs[8]?.question, locator.question)
+	assert.equal(faqs[9]?.question, permit.question)
+	assert.equal(factsFaqs()[8]?.question, locator.question)
+	assert.equal(factsFaqs()[9]?.question, permit.question)
 })
 
 test("homepage water heater FAQ matches DOE storage and tankless lifespan", () => {

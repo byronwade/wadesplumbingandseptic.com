@@ -376,6 +376,92 @@ test("drain cleaning FAQ schema covers towns, permit, fixture vs main, and quote
 	)
 })
 
+test("leak detection FAQ schema covers towns, permit, meter test, and quote", () => {
+	const service = services.find((item) => item.slug === "leak-detection")
+	assert.ok(service)
+	const visible = faqSectionsFor(service.body).flatMap(
+		(section) => section.faqs,
+	)
+	const locator = visible.find((faq) =>
+		/who does leak detection/i.test(faq.question),
+	)
+	assert.ok(locator, "leak detection page should say who does the work")
+	assert.match(locator.answer, /1087260/)
+	assert.match(locator.answer, /selected nearby foothill/)
+	assert.match(locator.answer, /address-specific/)
+	assert.doesNotMatch(
+		locator.answer,
+		/the other towns on our service areas page/,
+	)
+	const intro = service.body.split(/^## /m)[0] ?? ""
+	assert.match(intro, /selected nearby foothill/)
+	assert.match(intro, /Los Gatos/)
+	assert.match(intro, /Saratoga/)
+	assert.doesNotMatch(intro, /the other towns on our/)
+	const permit = visible.find((faq) =>
+		/need a permit to find or fix a leak/i.test(faq.question),
+	)
+	assert.ok(permit, "leak detection page should answer the permit question")
+	assert.match(permit.answer, /locating work, not a pipe replacement/)
+	assert.match(permit.answer, /does not replace or rearrange/)
+	const meter = visible.find((faq) => /water meter test/i.test(faq.question))
+	assert.ok(meter, "leak detection page should explain the meter test")
+	assert.match(meter.answer, /two hours/)
+	const slab = visible.find((faq) =>
+		/fixture leak from a hidden leak/i.test(faq.question),
+	)
+	assert.ok(slab, "leak detection page should split fixture vs hidden vs slab")
+	assert.match(slab.answer, /slab/i)
+	const well = visible.find((faq) => /on a well/i.test(faq.question))
+	assert.ok(well, "leak detection page should answer the well-home question")
+	assert.match(well.answer, /no utility meter|no utility bill/i)
+	const mold = visible.find((faq) => /cause mold/i.test(faq.question))
+	assert.ok(mold, "leak detection page should answer the mold question")
+	assert.match(mold.answer, /moisture control/)
+	const pumping = visible.find((faq) =>
+		/septic leaks or tank pumping/i.test(faq.question),
+	)
+	assert.ok(pumping, "leak detection page should say Wade's does not pump")
+	assert.match(pumping.answer, /^No\./)
+	assert.match(pumping.answer, /does not pump tanks/)
+	const quote = visible.find((faq) => /quote/i.test(faq.question))
+	assert.ok(quote)
+	assert.match(quote.answer, /Call 831\.225\.4344/)
+	assert.match(
+		quote.answer,
+		/Quotes are free\. Flat-rate pricing, quoted on site before work begins\./,
+	)
+	const schema = serviceFaqJsonLd(visible)
+	assert.ok(schema)
+	const names = schema.mainEntity.map((entry) => entry.name)
+	assert.ok(names.includes(locator.question), names.join(" | "))
+	assert.ok(names.includes(permit.question), names.join(" | "))
+	assert.ok(names.includes(meter.question), names.join(" | "))
+	assert.ok(names.includes(mold.question), names.join(" | "))
+	assert.ok(names.includes(pumping.question), names.join(" | "))
+	assert.ok(
+		visible.length >= 7,
+		`expected a full FAQ set, got ${visible.length}`,
+	)
+	assert.match(service.body, /When is a Plumbing Permit Required/)
+	assert.match(service.body, /watersense\/fix-leak-week/)
+	assert.match(service.body, /brief-guide-mold-moisture-and-your-home/)
+	assert.match(service.body, /Rules-of-Water-Waste/)
+	assert.match(service.body, /Get a Free Quote/)
+	assert.doesNotMatch(
+		service.body,
+		/Satisfaction guaranteed|Since 2005|Fast response/,
+	)
+	assert.doesNotMatch(service.body, /24\s*\/\s*7|same-day|emergency/i)
+	assert.doesNotMatch(service.body, /\$\s*\d/)
+	assert.doesNotMatch(service.body, /\bwe offer septic(?: tank)? pumping\b/i)
+	assert.deepEqual(
+		businessFactIssues(service.body),
+		[],
+		"leak detection copy must pass business-fact guards",
+	)
+})
+
 test("FAQ answers are clean text without links, markup or closing call prompts", () => {
 	const problems: string[] = []
 	for (const service of services) {

@@ -5,7 +5,7 @@ description: >-
   wet floors, the water meter test, mold risk, and when a permit is required.
 category: Plumbing Tips
 date: "2026-11-25"
-updated: "2026-11-25"
+updated: "2026-12-03"
 tags:
   - santa cruz county
   - slab leak
@@ -16,7 +16,7 @@ image: /images/work/new-construction-rough-in.webp
 imageAlt: Water supply piping roughed in during a residential plumbing project
 ---
 
-A slab leak is a break in a water supply line that runs in or under the concrete floor. You usually cannot see the pipe. You see the effects: a warm or damp patch of floor, a water meter that moves when every fixture is off, or a bill that climbs with no change in how you use water. Finding it early matters because wet materials that stay wet grow mold. Wade's Plumbing & Septic provides [leak detection](/service-offerings/leak-detection) and [pipe repair](/service-offerings/pipe-repair-and-replacement). Quotes are free.
+A slab leak is a break in a water supply line that runs in or under the concrete floor. You usually cannot see the pipe. You see the effects: a warm or damp patch of floor, a water meter that moves when every fixture is off, or a bill that climbs with no change in how you use water. Finding it early matters because wet materials that stay wet grow mold. Wade's Plumbing & Septic provides [leak detection](/service-offerings/leak-detection) and [pipe repair](/service-offerings/pipe-repair-and-replacement). Quotes are free. The leak detection page covers Santa Cruz County towns, the meter test, permit split, and what to have ready for a free quote.
 
 ![Residential water supply piping during a plumbing project](/images/work/new-construction-rough-in.webp)
 

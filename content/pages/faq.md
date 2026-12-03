@@ -55,6 +55,14 @@ Wade's Plumbing & Septic clears slow sinks, tubs, toilets, and main lines for Sa
 
 Clearing a clog through an existing fixture or cleanout is not a pipe replacement. Santa Cruz County Building Permits requires a plumbing permit when drainage piping is installed, altered, repaired, or replaced, unless the California Plumbing Code or County ordinance exempts the work. Confirm the rule with your city if you live in Santa Cruz, Capitola, Scotts Valley, or Watsonville. Details are on the [drain cleaning](/service-offerings/drain-cleaning) page.
 
+### Who does leak detection in Santa Cruz County?
+
+Wade's Plumbing & Septic finds hidden plumbing leaks for Santa Cruz County homes. See [leak detection](/service-offerings/leak-detection). Quotes are free. Call [831.225.4344](tel:+18312254344) Monday to Friday, 9:00 AM to 5:00 PM.
+
+### Do I need a permit to find or fix a leak in Santa Cruz County?
+
+Finding a leak is locating work, not a pipe replacement. Santa Cruz County Building Permits lists repairing leaks in pipes, valves, or fixtures as exempt when the repair does not replace or rearrange those parts. Replacing or rearranging piping needs a permit in the unincorporated county. Confirm the rule with your city if you live in Santa Cruz, Capitola, Scotts Valley, or Watsonville. Details are on the [leak detection](/service-offerings/leak-detection) page.
+
 ## Septic questions
 
 ### Who installs septic systems in Santa Cruz County?

@@ -19,7 +19,7 @@ Felton plumbing is rarely one-size-fits-all. Victorian-era cottages near the vil
 
 We handle the work Felton homeowners actually call about:
 
-- **Well supply issues**, low pressure at the far end of the house, air in lines, sediment at taps
+- **Well supply issues and [leak detection](/service-offerings/leak-detection)**, low pressure at the far end of the house, air in lines, sediment at taps
 - **Freeze and burst risk**, canyon shade keeps pipes cold; hose bibs and crawlspaces need attention before winter storms. See the [winter plumbing checklist](/winter-plumbing-checklist-santa-cruz-homes)
 - **Root intrusion**, redwoods and Douglas fir find sewer laterals; we camera, locate, and repair without guessing
 - **Water heaters**, tank and tankless installs sized for well flow rates, not city pressure
