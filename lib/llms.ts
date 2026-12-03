@@ -100,6 +100,45 @@ export function llmsLinkLine(title: string, url: string, description?: string) {
 	return summary ? `- [${title}](${url}): ${summary}` : `- [${title}](${url})`
 }
 
+/** Markdown list href from an llms.txt file-list line. */
+export function llmsListingHref(line: string) {
+	const match = line.match(/^\s*-\s+\[[^\]]+\]\(([^)\s]+)\)/)
+	if (!match?.[1]) return null
+	return match[1].replace(/[#?].*$/, "")
+}
+
+/**
+ * Keep the first listing of each URL. Best/Recent sections call this first so
+ * a featured link is not repeated later in Guides or Important pages.
+ */
+export function rememberLlmsListings(lines: string[], listed: Set<string>) {
+	const kept: string[] = []
+	for (const line of lines) {
+		if (!line.trim()) continue
+		const href = llmsListingHref(line)
+		if (href) {
+			if (listed.has(href)) continue
+			listed.add(href)
+		}
+		kept.push(line)
+	}
+	return kept
+}
+
+/** Listing URLs that appear more than once in an llms.txt body. */
+export function duplicateLlmsListingHrefs(body: string) {
+	const counts = new Map<string, number>()
+	for (const line of body.split("\n")) {
+		const href = llmsListingHref(line)
+		if (!href) continue
+		counts.set(href, (counts.get(href) ?? 0) + 1)
+	}
+	return [...counts.entries()]
+		.filter(([, count]) => count > 1)
+		.map(([href]) => href)
+		.sort()
+}
+
 /** Site paths named in an llms file, including Source: lines and markdown links. */
 export function extractLlmsSitePaths(body: string, origin = siteConfig.url) {
 	const paths = new Set<string>()

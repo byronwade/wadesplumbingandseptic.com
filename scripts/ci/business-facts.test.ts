@@ -21,6 +21,13 @@ test("confirmed hours and flat-rate copy pass", () => {
 		[],
 	)
 	assert.deepEqual(businessFactIssues("Family owned in Santa Cruz County"), [])
+	assert.deepEqual(
+		businessFactIssues(
+			"Google Business Profile: https://www.google.com/maps?cid=7910009961732981689\nGoogle reviews: https://g.page/r/CblD5bImAMZtEAE/review",
+		),
+		[],
+	)
+	assert.deepEqual(businessFactIssues('className="lg:w-3/5 aspect-4/5"'), [])
 })
 
 for (const text of [
@@ -57,6 +64,11 @@ for (const text of [
 	"Fast response",
 	"Phone calls are prioritized for fastest response",
 	"quick response times",
+	"500 Google reviews",
+	"4.8/5 stars",
+	"rated 5 stars",
+	"24 hour plumber",
+	"24-hour service",
 	"Licensed in California & Georgia",
 	"Monday to Friday, 8 AM to 6 PM",
 	"Saturday, 9 AM to 3 PM",
@@ -99,6 +111,9 @@ for (const text of [
 	"image: /images/services/septic-pumping-illustration.webp",
 	"Not offered: septic tank pumping",
 	"- **Regular Pumping of the Tank:** sludge accumulates in every system.",
+	"We do not publish star ratings or review counts on this site.",
+	"Call them at least 24 hours before work starts.",
+	"look for a model rated 1.2 or lower",
 ]) {
 	test(`allows educational or equipment pump copy: ${text}`, () => {
 		assert.ok(!businessFactIssues(text).includes("septic pumping offer"))

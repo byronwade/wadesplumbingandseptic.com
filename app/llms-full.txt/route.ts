@@ -5,6 +5,7 @@ import {
 	llmsFullSection,
 	llmsLinkLine,
 	markdownPageUrl,
+	rememberLlmsListings,
 	selectIndexableGuides,
 	selectRecentGuides,
 } from "@/lib/llms"
@@ -31,36 +32,41 @@ export async function GET() {
 		),
 	)
 
-	const recentGuideLines = selectRecentGuides(posts)
-		.map((post) =>
+	const listed = new Set<string>()
+	const recentGuideLines = rememberLlmsListings(
+		selectRecentGuides(posts).map((post) =>
 			llmsLinkLine(
 				post.title,
 				markdownPageUrl(`/${post.slug}`),
 				post.description,
 			),
-		)
-		.join("\n")
+		),
+		listed,
+	).join("\n")
 
-	const allGuideLines = selectIndexableGuides(posts)
-		.map((post) =>
+	const allGuideLines = rememberLlmsListings(
+		selectIndexableGuides(posts).map((post) =>
 			llmsLinkLine(
 				post.title,
 				markdownPageUrl(`/${post.slug}`),
 				post.description,
 			),
-		)
-		.join("\n")
+		),
+		listed,
+	).join("\n")
 
-	const areaLines = pages
-		.filter((page) => page.slug.startsWith("service-area/"))
-		.map((page) =>
-			llmsLinkLine(
-				page.title,
-				markdownPageUrl(`/${page.slug}`),
-				page.description,
+	const areaLines = rememberLlmsListings(
+		pages
+			.filter((page) => page.slug.startsWith("service-area/"))
+			.map((page) =>
+				llmsLinkLine(
+					page.title,
+					markdownPageUrl(`/${page.slug}`),
+					page.description,
+				),
 			),
-		)
-		.join("\n")
+		listed,
+	).join("\n")
 
 	const body = `${llmsBusinessSummary()}
 Index: ${siteConfig.url}/llms.txt

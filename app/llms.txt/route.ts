@@ -9,6 +9,7 @@ import {
 	llmsBusinessSummary,
 	llmsLinkLine,
 	markdownPageUrl,
+	rememberLlmsListings,
 	selectIndexableGuides,
 	selectRecentGuides,
 } from "@/lib/llms"
@@ -32,60 +33,85 @@ export async function GET() {
 		.slice()
 		.sort((left, right) => left.title.localeCompare(right.title))
 
-	const serviceLines = [...coreServices, ...remainingServices]
-		.map((service) =>
+	// Best and Recent are featured. rememberLlmsListings keeps that first
+	// listing and drops the same URL from Guides and Important pages.
+	const listed = new Set<string>()
+
+	const serviceLines = rememberLlmsListings(
+		[...coreServices, ...remainingServices].map((service) =>
 			llmsLinkLine(
 				service.title,
 				markdownPageUrl(`/service-offerings/${service.slug}`),
 				service.description,
 			),
-		)
-		.join("\n")
+		),
+		listed,
+	).join("\n")
 
-	const guideLines = bestGuides()
-		.map((guide) => llmsLinkLine(guide.title, markdownPageUrl(guide.href)))
-		.join("\n")
+	const allServicesLine = rememberLlmsListings(
+		[llmsLinkLine("All Services", markdownPageUrl("/services"))],
+		listed,
+	).join("\n")
 
-	const recentGuideLines = selectRecentGuides(posts)
-		.map((post) =>
+	const guideLines = rememberLlmsListings(
+		bestGuides().map((guide) =>
+			llmsLinkLine(guide.title, markdownPageUrl(guide.href)),
+		),
+		listed,
+	).join("\n")
+
+	const expertTipsLine = rememberLlmsListings(
+		[llmsLinkLine("Expert Tips", markdownPageUrl("/expert-tips"))],
+		listed,
+	).join("\n")
+
+	const recentGuideLines = rememberLlmsListings(
+		selectRecentGuides(posts).map((post) =>
 			llmsLinkLine(
 				post.title,
 				markdownPageUrl(`/${post.slug}`),
 				post.description,
 			),
-		)
-		.join("\n")
+		),
+		listed,
+	).join("\n")
 
-	const allGuideLines = selectIndexableGuides(posts)
-		.map((post) =>
+	const allGuideLines = rememberLlmsListings(
+		selectIndexableGuides(posts).map((post) =>
 			llmsLinkLine(
 				post.title,
 				markdownPageUrl(`/${post.slug}`),
 				post.description,
 			),
-		)
-		.join("\n")
+		),
+		listed,
+	).join("\n")
 
-	const areaLines = serviceAreas
-		.map((page) =>
+	const areaLines = rememberLlmsListings(
+		serviceAreas.map((page) =>
 			llmsLinkLine(
 				page.title,
 				markdownPageUrl(`/${page.slug}`),
 				page.description,
 			),
-		)
-		.join("\n")
+		),
+		listed,
+	).join("\n")
 
-	const cityServiceLines = cityServicePages
-		.map((page) => {
+	const cityServiceLines = rememberLlmsListings(
+		cityServicePages.map((page) => {
 			const location = getCityLocation(page.citySlug)!
 			return `- [${page.serviceTitle} in ${location.name}, CA](${markdownPageUrl(cityServicePath(page.citySlug, page.serviceSlug))})`
-		})
-		.join("\n")
+		}),
+		listed,
+	).join("\n")
 
-	const keyPageLines = keyPages
-		.map((page) => llmsLinkLine(page.title, markdownPageUrl(page.href)))
-		.join("\n")
+	const keyPageLines = rememberLlmsListings(
+		keyPages.map((page) =>
+			llmsLinkLine(page.title, markdownPageUrl(page.href)),
+		),
+		listed,
+	).join("\n")
 
 	const body = `${llmsBusinessSummary()}
 Full text of every service and key pages: ${siteConfig.url}${LLMS_FULL_PATH}
@@ -94,13 +120,13 @@ Full text of every service and key pages: ${siteConfig.url}${LLMS_FULL_PATH}
 
 ${serviceLines}
 
-- [All Services](${markdownPageUrl("/services")})
+${allServicesLine}
 
 ## Best guides
 
 ${guideLines}
 
-- [Expert Tips](${markdownPageUrl("/expert-tips")})
+${expertTipsLine}
 
 ## Recent guides
 

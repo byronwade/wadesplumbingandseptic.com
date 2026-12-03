@@ -94,7 +94,7 @@ export function businessFactIssues(source: string): string[] {
 		issues.push("price range")
 	}
 	if (
-		/\bemergenc(?:y|ies)\b|24\s*\/\s*7|after[ -]hours|\burgent\b|\bsame[- ]day (?:service|dispatch|availability|emergency|repairs?)\b/i.test(
+		/\bemergenc(?:y|ies)\b|24\s*\/\s*7|after[ -]hours|\burgent\b|\bsame[- ]day (?:service|dispatch|availability|emergency|repairs?)\b|\b24[ -]?hours?\s+(?:service|plumber|plumbing|availability|dispatch)\b/i.test(
 			text,
 		)
 	) {
@@ -125,7 +125,12 @@ export function businessFactIssues(source: string): string[] {
 	if (/\b0\s*%\s*interest\b/i.test(text)) {
 		issues.push("unverified financing claim")
 	}
-	if (/\b4\.9\b|\b5[ -]star\b|★|California\s*(?:&|and)\s*Georgia/i.test(text)) {
+	if (
+		/\b4\.9\b|\b5[ -]star\b|★|California\s*(?:&|and)\s*Georgia/i.test(text) ||
+		/\b\d{1,6}(?:,\d{3})?\+?[ \t]+(?:google[ \t]+)?reviews\b|\bgoogle[ \t]+rating\b|\b\d\.\d[ \t]*\/[ \t]*5(?:[ \t]*stars?)?\b|\b\d[ \t]*\/[ \t]*5[ \t]*stars?\b|\brated[ \t]+\d(?:\.\d)?[ \t]+(?:stars?|out of 5)\b/i.test(
+			text,
+		)
+	) {
 		issues.push("unverified rating or trust claim")
 	}
 	if (
