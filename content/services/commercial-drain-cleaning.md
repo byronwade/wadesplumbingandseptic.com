@@ -8,10 +8,10 @@ category: Commercial
 order: 21
 image: /images/work/commercial-plumbing-installation.webp
 imageAlt: Commercial plumbing installation
-updated: "2026-11-29"
+updated: "2026-12-03"
 ---
 
-Commercial drain cleaning for Santa Cruz County restaurants, shops, and offices covers kitchen lines, restrooms, and floor drains that clog under daily use. Wade's Plumbing & Septic clears the blockage and, when the line history is unclear, cameras it before recommending the next step. See also [residential drain cleaning](/service-offerings/drain-cleaning). Quotes are free.
+Commercial drain cleaning for Santa Cruz County restaurants, shops, and offices covers kitchen lines, restrooms, and floor drains that clog under daily use. Wade's Plumbing & Septic clears the blockage and, when the line history is unclear, cameras it before recommending the next step. Towns, fixture versus main line, and what to have ready for a free quote are on [residential drain cleaning](/service-offerings/drain-cleaning). Quotes are free.
 
 ## Signs business drains need service
 

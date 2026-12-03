@@ -277,6 +277,21 @@ export function waterHeaterPermitFaq(): AssistantFaq {
 	}
 }
 
+export function drainCleaningFaq(): AssistantFaq {
+	return {
+		question: "Who does drain cleaning in Santa Cruz County?",
+		answer: `${siteConfig.name} clears slow sinks, tubs, toilets, and main lines for Santa Cruz County homes. We hold ${siteConfig.licenses}. Quotes are free. Call ${siteConfig.phone} during office hours (${weekdayHoursPhrase()}, closed Saturday and Sunday) or email ${siteConfig.email}.`,
+	}
+}
+
+export function drainCleaningPermitFaq(): AssistantFaq {
+	return {
+		question:
+			"Do I need a permit to clear a clogged drain in Santa Cruz County?",
+		answer: `Clearing a clog through an existing fixture or cleanout is not a pipe replacement. Santa Cruz County Building Permits requires a plumbing permit when drainage piping is installed, altered, repaired, or replaced, unless the California Plumbing Code or County ordinance exempts the work. Confirm the rule with your city if you live in Santa Cruz, Capitola, Scotts Valley, or Watsonville. Quotes are free. Call ${siteConfig.phone} during office hours or email ${siteConfig.email}.`,
+	}
+}
+
 export function factsFaqs() {
 	return [
 		...assistantIntentFaqs({ place: "Santa Cruz County" }),
@@ -284,6 +299,8 @@ export function factsFaqs() {
 		septicDesignVersusInstallFaq(),
 		waterHeaterInstallFaq(),
 		waterHeaterPermitFaq(),
+		drainCleaningFaq(),
+		drainCleaningPermitFaq(),
 		{
 			question: "What does Wade's Plumbing & Septic do?",
 			answer: `${siteConfig.name} is a family-owned plumbing and septic company in ${siteConfig.address.city}, California. ${servicesSummary}.`,

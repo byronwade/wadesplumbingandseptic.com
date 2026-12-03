@@ -386,6 +386,16 @@ test("FAQ page answers are direct and match FAQPage pairs", () => {
 		heaterPermit.answer,
 		/plumbing permit is required to replace a water heater/,
 	)
+	const drain = pairs.find((pair) =>
+		/who does drain cleaning/i.test(pair.question),
+	)
+	assert.ok(drain, "FAQ should say who does drain cleaning")
+	assert.match(drain.answer, /slow sinks, tubs, toilets, and main lines/)
+	const drainPermit = pairs.find((pair) =>
+		/need a permit to clear a clogged drain/i.test(pair.question),
+	)
+	assert.ok(drainPermit, "FAQ should answer the drain-cleaning permit question")
+	assert.match(drainPermit.answer, /not a pipe replacement/)
 })
 
 test("About Us quote answers use call or email, not the hidden contact form", () => {

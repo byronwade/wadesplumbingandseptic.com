@@ -47,6 +47,14 @@ Wade's Plumbing & Septic installs and replaces tank and tankless water heaters f
 
 In unincorporated Santa Cruz County, yes. County Building Permits says a plumbing permit is required to replace a water heater. Confirm the rule with your city if you live in Santa Cruz, Capitola, Scotts Valley, or Watsonville. Details are on the [water heater installation](/service-offerings/water-heater-installation) page.
 
+### Who does drain cleaning in Santa Cruz County?
+
+Wade's Plumbing & Septic clears slow sinks, tubs, toilets, and main lines for Santa Cruz County homes. See [drain cleaning](/service-offerings/drain-cleaning). Quotes are free. Call [831.225.4344](tel:+18312254344) Monday to Friday, 9:00 AM to 5:00 PM.
+
+### Do I need a permit to clear a clogged drain in Santa Cruz County?
+
+Clearing a clog through an existing fixture or cleanout is not a pipe replacement. Santa Cruz County Building Permits requires a plumbing permit when drainage piping is installed, altered, repaired, or replaced, unless the California Plumbing Code or County ordinance exempts the work. Confirm the rule with your city if you live in Santa Cruz, Capitola, Scotts Valley, or Watsonville. Details are on the [drain cleaning](/service-offerings/drain-cleaning) page.
+
 ## Septic questions
 
 ### Who installs septic systems in Santa Cruz County?

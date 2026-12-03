@@ -7,7 +7,7 @@ eyebrow: "Soquel, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp
 imageAlt: Soquel Creek and redwood setting near Soquel village homes
-updated: "2026-11-29"
+updated: "2026-12-03"
 ---
 
 Soquel is where the valley floor meets the Santa Cruz Mountains. The village along Soquel Drive still feels like a crossroads, coffee shops, older commercial buildings, and homes that have been expanded room by room since the 1940s. Follow Soquel Creek uphill and the character shifts: larger lots, denser tree canopy, and wastewater systems that often end at a septic tank instead of a city main.
@@ -20,7 +20,7 @@ Soquel's housing stock rewards patience. Flat areas near the drive corridor may 
 
 Common jobs include:
 
-- **Root-related drain cleaning** along streets where mature trees line Soquel Creek
+- **[Root-related drain cleaning](/service-offerings/drain-cleaning)** along streets where mature trees line Soquel Creek
 - **[Water heater replacement](/service-offerings/water-heater-installation)** for garage and interior units nearing end of life
 - **Leak detection** under slabs and in crawlspaces where pinholes go unnoticed until the water bill spikes
 - **Kitchen and bath fixture work** during remodels that finally unify mismatched plumbing from multiple additions
