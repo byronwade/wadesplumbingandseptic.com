@@ -35,6 +35,59 @@ const load = (
 	return load(request, parent, isMain)
 }
 
+test("llms listing helpers keep the first featured URL", async () => {
+	const { duplicateLlmsListingHrefs, llmsListingHref, rememberLlmsListings } =
+		await import("../../lib/llms")
+
+	assert.equal(
+		llmsListingHref(
+			"- [Facts](https://www.wadesplumbingandseptic.com/facts.md): Confirmed facts.",
+		),
+		"https://www.wadesplumbingandseptic.com/facts.md",
+	)
+	assert.equal(llmsListingHref("Website: https://example.com"), null)
+
+	const listed = new Set<string>()
+	assert.deepEqual(
+		rememberLlmsListings(
+			[
+				"- [Glossary](https://www.wadesplumbingandseptic.com/glossary.md)",
+				"- [Expert Tips](https://www.wadesplumbingandseptic.com/expert-tips.md)",
+			],
+			listed,
+		),
+		[
+			"- [Glossary](https://www.wadesplumbingandseptic.com/glossary.md)",
+			"- [Expert Tips](https://www.wadesplumbingandseptic.com/expert-tips.md)",
+		],
+	)
+	assert.deepEqual(
+		rememberLlmsListings(
+			[
+				"- [Glossary](https://www.wadesplumbingandseptic.com/glossary.md)",
+				"- [Contact](https://www.wadesplumbingandseptic.com/contact.md)",
+			],
+			listed,
+		),
+		["- [Contact](https://www.wadesplumbingandseptic.com/contact.md)"],
+	)
+	assert.deepEqual(
+		duplicateLlmsListingHrefs(`## Best guides
+- [Glossary](https://www.wadesplumbingandseptic.com/glossary.md)
+## Important pages
+- [Glossary](https://www.wadesplumbingandseptic.com/glossary.md)
+- [Contact](https://www.wadesplumbingandseptic.com/contact.md)
+`),
+		["https://www.wadesplumbingandseptic.com/glossary.md"],
+	)
+	assert.deepEqual(
+		duplicateLlmsListingHrefs(
+			"- [Contact](https://www.wadesplumbingandseptic.com/contact.md)\n",
+		),
+		[],
+	)
+})
+
 test("markdown path helpers map home, nested pages, and back again", async () => {
 	const { htmlPathnameFromMarkdown, markdownPageUrl, markdownPathname } =
 		await import("../../lib/llms")
