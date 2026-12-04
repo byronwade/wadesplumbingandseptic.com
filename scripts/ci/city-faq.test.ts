@@ -23,8 +23,8 @@ const coreServiceHrefs = [
 	"/service-offerings/septic-tank-repair-and-replacement",
 ] as const
 
-// Highest-value town hubs refreshed to the service-page local-SEO bar. Other
-// towns keep the lighter FAQ floor (3) from the earlier town pass.
+// Town hubs refreshed to the service-page local-SEO bar. Remaining hubs keep
+// the lighter FAQ floor (3) from the earlier town pass.
 const deepTowns = [
 	{
 		file: "santa-cruz-ca-plumbing-septic-services.md",
@@ -80,6 +80,84 @@ const deepTowns = [
 		unique:
 			"Creek-side and mountain-edge parcels, even when the village feels suburban",
 		sources: ["soquelcreekwater.org/242/Facts-Figures-Maps"],
+	},
+	{
+		file: "felton-ca-plumbing-septic-services.md",
+		unique: "Felton river-corridor and Graham Hill Road lots",
+		sources: [
+			"slvwd.com/169/About-Us",
+			"DocumentCenter/View/3180/CCR-2025",
+			"LocalAgencyManagementProgram",
+			"owts_policy.html",
+		],
+	},
+	{
+		file: "ben-lomond-ca-plumbing-septic-services.md",
+		unique: "Shaded canyon lots above Highway 9",
+		sources: [
+			"slvwd.com/169/About-Us",
+			"Quail Hollow",
+			"LocalAgencyManagementProgram",
+			"owts_policy.html",
+		],
+	},
+	{
+		file: "boulder-creek-ca-plumbing-septic-services.md",
+		unique: "Lots outside Bear Creek Estates still use",
+		sources: [
+			"slvwd.com/175/History",
+			"CSA 07",
+			"LocalAgencyManagementProgram",
+			"owts_policy.html",
+		],
+	},
+	{
+		file: "bonny-doon-ca-plumbing-septic-services.md",
+		unique: "Ridge parcels on Empire Grade and Pine Flat",
+		sources: [
+			"4.16_Utilities%20DEIR.pdf",
+			"LocalAgencyManagementProgram",
+			"owts_policy.html",
+		],
+	},
+	{
+		file: "brookdale-ca-plumbing-septic-services.md",
+		unique: "Tight Brookdale canyon lots still use",
+		sources: [
+			"slvwd.com/169/About-Us",
+			"LocalAgencyManagementProgram",
+			"owts_policy.html",
+		],
+	},
+	{
+		file: "zayante-ca-plumbing-septic-services.md",
+		unique: "Zayante canyon and Hihn Road parcels",
+		sources: [
+			"Olympia wellfield",
+			"DocumentCenter/View/3180/CCR-2025",
+			"LocalAgencyManagementProgram",
+			"owts_policy.html",
+		],
+	},
+	{
+		file: "lompico-ca-plumbing-septic-services.md",
+		unique: "Lompico canyon lots after the former county water district merger",
+		sources: [
+			"2025-UWMP---SLVWD",
+			"GP_AppL_%20PublicServiceProviders_FINAL.pdf",
+			"LocalAgencyManagementProgram",
+			"owts_policy.html",
+		],
+	},
+	{
+		file: "corralitos-ca-plumbing-septic-services.md",
+		unique: "including setbacks from wells and seasonal creeks",
+		sources: [
+			"4.16_Utilities%20DEIR.pdf",
+			"GP_AppL_%20PublicServiceProviders_FINAL.pdf",
+			"LocalAgencyManagementProgram",
+			"owts_policy.html",
+		],
 	},
 ] as const
 

@@ -1,75 +1,97 @@
 ---
 title: "Bonny Doon, CA Plumbing & Septic Services"
 description: >-
-  Ridge-top Bonny Doon plumbing and septic, remote access, vineyards, fire
-  rebuilds, wells, and engineered systems on steep lots. 831.225.4344.
+  Bonny Doon plumbing and septic for ridge lots, wells or city water, and
+  engineered systems. County permits. Wade's, CSLB #1087260. Call 831.225.4344.
 eyebrow: "Bonny Doon, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: >-
   Bonny Doon ridge roads, vineyards, and redwood forest in the Santa Cruz
   Mountains
-updated: "2026-11-29"
+updated: "2026-12-04"
 ---
 
-Bonny Doon is ridge country. Pine Flat Road, Bonny Doon Road, Empire Grade, names that mean switchbacks, ocean glimpses through fog, and properties where the driveway is longer than some people's commute. Wineries, homesteads, and post-fire rebuilds share one truth: you're on your own for water and waste, and the county permit folder is thick.
+Bonny Doon is ridge country. Pine Flat Road, Bonny Doon Road, and Empire Grade mean switchbacks, ocean glimpses through fog, and properties where the driveway is the first logistics problem. Housing mixes homesteads, vineyard and orchard parcels, and post-CZU rebuilds with new interior plumbing still tied to older site utilities. Flat leach fields are rare.
 
-Wade's Plumbing & Septic works Bonny Doon as mountain specialists, not coastal generalists. Family-owned in Santa Cruz County, we've serviced wells that feed entire estates, replaced septic systems where only an engineered design would pass, and cleared sewer lines choked by roots in soil that dries to concrete by September.
+Wade's Plumbing & Septic is a family-owned Santa Cruz County contractor (CSLB #1087260). We serve Bonny Doon homeowners who need a contractor that treats gate codes, long private lines, and engineered septic layouts as normal ridge work, not as a Felton village job. Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free. Wade's does not pump septic tanks.
 
-## Plumbing at the end of the road
+## Plumbing Wade's does in Bonny Doon
 
-Bonny Doo calls look different from Felton or Santa Cruz city jobs:
+Bonny Doon plumbing looks different from Highway 9 canyon work. Narrow roads, limited turnaround, and gates mean we confirm truck and equipment needs before a visit. A water heater swap is not hard; getting the old tank down the hill can be. Forested lots put sewer runs through root territory. Camera inspection is the starting point, not an extra.
 
-**Access and logistics.** Narrow roads, limited turnaround, and gates mean we confirm truck and equipment needs before dispatch. A water heater swap isn't hard; getting the old tank down the hill can be.
+- **[Pipe repair and replacement](/service-offerings/pipe-repair-and-replacement)** on long private supply lines and mixed-era rebuild plumbing
+- **[Drain cleaning](/service-offerings/drain-cleaning)**, **[hydro jetting](/service-offerings/hydro-jetting)**, and camera surveys when roots find laterals
+- **[Water heater installation](/service-offerings/water-heater-installation)** for hillside closets, garages, and exterior tanks
+- **[Leak detection](/service-offerings/leak-detection)** on long buried lines and hard-soil joints that shift after the first real rain
+- **Fixture installs** for kitchen and bath work in rebuilds and older homesteads
 
-**Wells and storage.** Many Bonny Doon homes depend on wells with storage tanks, booster pumps, and filtration for iron or sediment. Low pressure at the master bath might be a failing pump three hundred feet uphill.
+San Lorenzo Valley Water District's published town list (Boulder Creek, Brookdale, Ben Lomond, Lompico, Zayante, Scotts Valley, Manana Woods, and Felton) does not include Bonny Doon. County of Santa Cruz Sustainability Update Draft EIR Table 4.16-2 lists City of Santa Cruz Water for Bonny Doon (along with Live Oak and San Lorenzo Valley along Graham Hill Road). Unincorporated parcels that are not on that city system may use a private well or a small water system. We do not guess from the road name. Confirm the name on your bill.
 
-**Fire rebuild upgrades.** CZU losses brought new construction with modern plumbing codes, often tied to older site utilities. We reconcile what's new inside the house with what's still in the ground from the previous structure.
+## County permits, mixed water bills, septic on the ridge
 
-**Root intrusion and long laterals.** Forested lots mean sewer runs through root territory. Camera inspection is standard, not optional.
+Bonny Doon is unincorporated. Plumbing permits go through **Santa Cruz County Building Permits**, not a city building department. County Building Permits says a plumbing permit is required when plumbing, gas or drainage piping, a fixture, or water heating or treatment equipment is installed, altered, repaired, or replaced, unless an exemption applies. A plumbing permit is required to replace a water heater. We pull the permit for the work we do.
 
-**Seasonal dryness.** Hard soil shifts. Pipe joints stress. Leaks appear after the first real rain.
-
-We handle leak detection, repipes, drain cleaning, sewer repair, water heaters, and well supply troubleshooting sized for Bonny Doon reality.
+The Santa Cruz County Sanitation District collects sewer for Live Oak, Capitola, and portions of Aptos and Soquel. Bonny Doon is not on that list. Ridge parcels on Empire Grade and Pine Flat still use Santa Cruz County Environmental Health for septic permits. County Environmental Health requires a sewage disposal permit to install, construct, upgrade, enlarge, replace, repair, abandon, or destroy an onsite wastewater treatment system. Those local rules sit under the county Local Agency Management Program (LAMP) and the State Water Board OWTS Policy.
 
 ## Septic on slopes that reject easy answers
 
-Flat leach fields are rare on Bonny Doon ridges. Percolation varies within a single parcel. Vineyards and orchard land add setback questions. Many systems are decades old; some were never permitted to today's standards.
+Percolation can vary within a single parcel. Vineyards and orchard land add setback questions. Many systems are decades old; some were never permitted to today's standards.
 
-Wade's septic services:
+- Locating and documenting tanks when ownership changed and records did not
+- Inspections when buying property or adding a bedroom that increases design flow
+- Drainfield troubleshooting for surfacing, odors, or persistent backups
+- [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
+- [Septic system installation](/service-offerings/septic-system-installation) and [engineered septic installation](/service-offerings/engineered-septic-system-installation) when gravity layouts will not work
 
-- **Locating and documenting** tanks when ownership changed and records didn't
-- **Inspections and certifications** for a buyer pool that knows Bonny Doon complexity
-- **Risers, filters, alarms** to make future service possible without landscape archaeology
-- **Drainfield failure assessment**, surfacing, odors, persistent backups
-- **Repair and replacement**, heavily weighted toward [engineered septic systems in Santa Cruz County](/service-offerings/engineered-septic-system-installation) when gravity layouts won't work
+Perc tests and the design come from your engineer or another qualified professional. Wade's installs to that permitted plan. We work with your engineer. We do not pump tanks. Bedroom and ADU changes are in [adding an ADU on a Santa Cruz County septic](/adding-adu-bedroom-septic-santa-cruz).
 
-An undersized or failed system isn't a footnote on a rural property. It's a gate on resale and rebuilding. We tell you what the county will require before you hire a designer.
+## Access, fire rebuilds, and nearby towns
 
-## Between Davenport, Boulder Creek, and Felton
-
-Bonny Doon connects mentally to the coast and the valley. We serve [Davenport](/service-area/davenport-ca-plumbing-septic-services) to the west, [Boulder Creek](/service-area/boulder-creek-ca-plumbing-septic-services) via the San Lorenzo drainage, and [Felton](/service-area/felton-ca-plumbing-septic-services) for the Highway 9 link, same county, different access roads, same need for technicians who don't get lost or give up at a locked gate.
-
-Wade's septic work in Bonny Doon is system installation, including engineered systems done alongside your engineer. We do not pump tanks. Ridge rebuilds and shallow-soil lots are permitted through the Santa Cruz County Environmental Health septic program, not a city building counter.
+Narrow roads and locked gates are part of the visit, not a surprise. CZU rebuilds often pair new interior plumbing with older wells, tanks, or laterals still in the ground. We reconcile those two systems before drywall closes. Nearby hubs: [Davenport](/service-area/davenport-ca-plumbing-septic-services), [Boulder Creek](/service-area/boulder-creek-ca-plumbing-septic-services), and [Felton](/service-area/felton-ca-plumbing-septic-services).
 
 ## Frequently Asked Questions
 
 ### Does Wade's Plumbing & Septic serve Bonny Doon?
 
-Yes. Wade's Plumbing & Septic is family-owned in Santa Cruz County and works Bonny Doon as mountain specialists. Call 831.225.4344 and share your road name and gate notes so Wade's can plan the visit right the first time.
+Yes. Wade's Plumbing & Septic is a family-owned Santa Cruz County contractor (CSLB #1087260) serving Bonny Doon ridge lots, homesteads, and rebuilds. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
+
+### Are Bonny Doon homes on septic or sewer?
+
+Septic is the normal setup. The Santa Cruz County Sanitation District does not list Bonny Doon among its collection communities. Onsite wastewater is permitted through Santa Cruz County Environmental Health.
+
+### Who issues plumbing permits in Bonny Doon?
+
+Santa Cruz County Building Permits. Bonny Doon is unincorporated, so there is no city building department. County Building Permits says a plumbing permit is required to replace a water heater and when piping, fixtures, or water-heating equipment is installed, altered, repaired, or replaced, unless an exemption applies. We pull the permit for the work we do.
+
+### Who supplies drinking water in Bonny Doon?
+
+It depends on the parcel. County planning documents list City of Santa Cruz Water for Bonny Doon. San Lorenzo Valley Water District's published town list does not include Bonny Doon. Some parcels use a private well or a small water system. Confirm the name on your bill.
 
 ### Why do so many Bonny Doon properties need engineered septic systems?
 
-Flat leach fields are rare on Bonny Doon ridges, and percolation varies within a single parcel. Wade's septic repair and replacement work in Bonny Doon is heavily weighted toward engineered septic systems when gravity layouts won't work.
-
-### Why is water pressure low in my Bonny Doon home?
-
-Many Bonny Doon homes depend on wells with storage tanks, booster pumps, and filtration for iron or sediment. Low pressure at the master bath might be a failing pump three hundred feet uphill.
+Flat leach fields are rare on Bonny Doon ridges, and percolation varies within a single parcel. Slope, setbacks, and shallow soils are why some parcels need an engineered system instead of a conventional gravity field. The designer and Santa Cruz County Environmental Health decide which layout the parcel can support.
 
 ### What plumbing issues come with Bonny Doon fire rebuilds?
 
-CZU losses brought new construction to Bonny Doon with modern plumbing codes, often tied to older site utilities. Wade's reconciles what's new inside the house with what's still in the ground from the previous structure.
+CZU rebuilds often pair new interior plumbing with older wells, tanks, or laterals still in the ground. Wade's traces both systems before quoting work. A plumbing permit is still required when piping or a water heater is replaced, unless an exemption applies.
 
-## Ridge-top service, straight answers
+### Does Wade's pump septic tanks in Bonny Doon?
 
-Call Wade's at **[831.225.4344](tel:+18312254344)** for Bonny Doon plumbing or septic. Browse [service areas](/service-areas), [septic solutions](/septic-solutions), or [contact us](/contact) with your road name and gate notes. We'll plan the visit right the first time. Quotes are free: [Get a Free Quote](/contact#quote).
+No. Wade's does not pump tanks. For routine pumping, contact a septic pumping company. Wade's installs and repairs septic systems with your engineer under Santa Cruz County Environmental Health permits.
+
+## Sources
+
+- Santa Cruz County Building Permits, [When is a Plumbing Permit Required?](https://cdi.santacruzcountyca.gov/UPC/BuildingPermitsSafety/BuildingPermitsIndex/FrequentlyAskedQuestionsAboutBuildingPermits/WhenisaPlumbingPermitRequired.aspx)
+- County of Santa Cruz, [Sustainability Update Draft EIR, 4.16 Utilities and Service Systems](https://cdi.santacruzcountyca.gov/Portals/35/CDI/UnifiedPermitCenter/Get%20Involved/CEQA/Sustainability%20Update%20Draft%20EIR/4.16_Utilities%20DEIR.pdf) (PDF)
+- San Lorenzo Valley Water District, [About Us](https://www.slvwd.com/169/About-Us)
+- Santa Cruz County Sanitation District, [District overview](https://cdi.santacruzcountyca.gov/PublicWorks/SewerWater/SantaCruzCountySanitationDistrict.aspx)
+- Santa Cruz County Environmental Health, [OWTS New Development](https://scceh.com/NewHome/Programs/LandUse/OWTSNewDevelopment.aspx)
+- Santa Cruz County Environmental Health, [Local Agency Management Program](https://scceh.com/NewHome/Programs/LandUse/LocalAgencyManagementProgram.aspx)
+- California State Water Resources Control Board, [Onsite Wastewater Treatment Systems (OWTS) Policy](https://www.waterboards.ca.gov/water_issues/programs/owts/owts_policy.html)
+
+## Serving Bonny Doon
+
+Call 831.225.4344 for plumbing or septic help in Bonny Doon, including nearby [Davenport](/service-area/davenport-ca-plumbing-septic-services) and [Boulder Creek](/service-area/boulder-creek-ca-plumbing-septic-services). California CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System). Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday. Quotes are free.
+
+[Call 831.225.4344](tel:+18312254344) [Get a Free Quote](/contact#quote)

@@ -1,8 +1,8 @@
 ---
 title: "Ben Lomond, CA Plumbing & Septic Services"
 description: >-
-  Ben Lomond plumbing and septic for redwood canyon homes, wells, root-damaged
-  lines, and steep leach fields. Wade's: 831.225.4344.
+  Ben Lomond plumbing and septic for Highway 9 canyon homes, SLVWD water, and
+  hillside tanks. County permits. Wade's, CSLB #1087260. Call 831.225.4344.
 eyebrow: "Ben Lomond, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
@@ -10,68 +10,90 @@ imageAlt: "Redwood forest and mountain homes in Ben Lomond, California"
 updated: "2026-12-04"
 ---
 
-Ben Lomond doesn't announce itself. You drive past Felton on Highway 9, cross the river, and suddenly the road narrows, the canopy closes in, and every driveway points uphill at an angle that makes you rethink where you'd put a septic tank. That's the everyday reality for plumbing and septic work here, and it's why Wade's Plumbing & Septic has spent years in these canyons rather than treating Ben Lomond like a generic mountain town.
+Ben Lomond does not announce itself as a suburb. Past Felton on Highway 9 the road narrows, the canopy closes in, and driveways point uphill at angles that change where a tank and drainfield can sit. Housing mixes full-time canyon homes, older cabins, and lots climbing toward Alba Road and the ridges. Two neighboring parcels can perk completely differently.
 
-We're a family-owned Santa Cruz County company. When we say we know Ben Lomond, we mean we've pulled roots out of sewer laterals on Alba Road and traced well supply lines that run 200 feet from the house to the ridgeline.
+Wade's Plumbing & Septic is a family-owned Santa Cruz County contractor (CSLB #1087260). We serve Ben Lomond homeowners who need a contractor that treats steep access, well leftover plumbing, and onsite wastewater as normal canyon work, not as a coastal infill job. Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free. Wade's does not pump septic tanks.
 
-## When the house won't drain, and it's not just a clog
+## Plumbing Wade's does in Ben Lomond
 
-Ben Lomond homeowners often describe the same frustration: every drain in the house gurgles, but the problem isn't always inside the walls. On septic, a saturated drainfield on a shaded slope looks a lot like a main-line blockage until you inspect both. See [saturated drainfield care](/saturated-drainfield-rainy-season-santa-cruz) and the [winter plumbing checklist](/winter-plumbing-checklist-santa-cruz-homes).
+Ben Lomond plumbing calls often start as "every drain gurgles," which can be a clogged main, a saturated drainfield, or both. Older ABS, cast iron, and Orangeburg show up in mid-century mountain builds. Long private lines from the meter add low pressure at the far bathroom. We inspect both the house plumbing and the septic path before quoting a fix.
 
-Our plumbing team handles:
+- **[Pipe repair and replacement](/service-offerings/pipe-repair-and-replacement)** on aging supply and the owner-side run from the meter
+- **[Drain cleaning](/service-offerings/drain-cleaning)**, **[hydro jetting](/service-offerings/hydro-jetting)**, and camera surveys when redwood roots find clay or Orangeburg
+- **[Water heater installation](/service-offerings/water-heater-installation)** matched to actual flow, including garage and closet tanks
+- **[Leak detection](/service-offerings/leak-detection)** on long buried lines and mixed-era additions
+- **Fixture installs** for kitchen and bath remodels in canyon homes
 
-- **Sewer and drain repairs** on older ABS, cast iron, and Orangeburg pipe common in 1970s to 80s builds
-- **Camera inspections** to separate root breaks from collapsed lines before excavation
-- **Water pressure problems** on long well-fed runs, especially homes at the end of a shared drive
-- **Winterization and freeze damage** in unheated guest units and garage conversions
-- **Fixture and water heater work** matched to your actual flow rate, not a catalog spec
+San Lorenzo Valley Water District lists Ben Lomond in its published service area. SLVWD's 2025 Consumer Confidence Report places the Quail Hollow wellfield in the Ben Lomond area and describes those wells as producing water that is soft and similar in quality to the district's granite-formation surface sources. That is a district water-quality fact, not a treatment sales pitch. Confirm the name on your bill, including if you still have a private well or a shared supply alongside a district meter.
 
-Redwood roots don't respect property lines. In Ben Lomond, they're often the reason a "small leak" becomes a half-day dig. We locate the break, repair it, and talk honestly about whether root barriers or line reroutes make sense for your lot.
+## County permits, SLVWD water, septic as the default
 
-## Septic systems built into the hillside
+Ben Lomond is unincorporated. Plumbing permits go through **Santa Cruz County Building Permits**, not a city building department. County Building Permits says a plumbing permit is required when plumbing, gas or drainage piping, a fixture, or water heating or treatment equipment is installed, altered, repaired, or replaced, unless an exemption applies. A plumbing permit is required to replace a water heater. We pull the permit for the work we do.
 
-Nearly every Ben Lomond parcel relies on onsite wastewater treatment. Percolation rates change with elevation, even neighboring lots can behave differently. Systems installed decades ago may be undersized for today's household or an added ADU.
+Drinking water for published Ben Lomond addresses is **San Lorenzo Valley Water District**. SLVWD's About page names Ben Lomond with Boulder Creek, Brookdale, Lompico, Zayante, Scotts Valley, Manana Woods, and Felton. SLVWD says the meter is the end of district ownership: leaks between the meter and the house are the owner's to repair. District rules also say no customer shall knowingly permit leaks or waste of water. That clock belongs to the district, not to Wade's office hours.
 
-Wade's septic services include:
+The Santa Cruz County Sanitation District collects sewer for Live Oak, Capitola, and portions of Aptos and Soquel. Ben Lomond is not on that list. Shaded canyon lots above Highway 9 still use Santa Cruz County Environmental Health for septic permits. County Environmental Health requires a sewage disposal permit to install, construct, upgrade, enlarge, replace, repair, abandon, or destroy an onsite wastewater treatment system. Those local rules sit under the county Local Agency Management Program (LAMP) and the State Water Board OWTS Policy.
 
-- **County inspections and certifications** when you're buying, selling, or refinancing
-- **Filter service, risers, and alarm checks**, small upgrades that prevent expensive problems
-- **Leach field evaluation** when wet spots appear downhill from the tank or toilets back up during laundry
-- **[Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement)** when a baffle, lid, or the tank itself has failed
-- **System repair and [septic system installation](/service-offerings/septic-system-installation)**, including [engineered septic installation](/service-offerings/engineered-septic-system-installation) when Ben Lomond's slopes will not support a standard gravity layout. We work with your engineer on those installs. We do not pump tanks. Santa Cruz County Environmental Health reviews those hillside permits through its septic program.
+## Septic on hillside canyon lots
 
-If your property was affected by wildfire rebuild requirements, septic setbacks and water supply upgrades often go hand in hand. We coordinate both sides so you're not solving plumbing in a vacuum.
+Nearly every Ben Lomond parcel relies on onsite wastewater. Percolation changes with elevation. A standard gravity field that fits a lower lot may not fit a pad cut into the hill.
 
-## The Ben Lomond details that matter
+- Inspections when buying property or adding a bedroom that increases design flow
+- Drainfield troubleshooting when wet spots appear downhill from the tank or every fixture slows during laundry
+- [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
+- [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems
+- [Engineered septic installation](/service-offerings/engineered-septic-system-installation) when slope, setbacks, or poor percolation limit standard trenches
 
-**Access.** Fire roads, single-lane bridges, and tight turnarounds affect whether trucks and equipment can reach your tank on the first visit. We plan for that.
+Perc tests and the design come from your engineer or another qualified professional. Wade's installs to that permitted plan. We work with your engineer. We do not pump tanks. Bedroom and ADU changes are in [adding an ADU on a Santa Cruz County septic](/adding-adu-bedroom-septic-santa-cruz). Saturated winter fields are in [saturated drainfield care](/saturated-drainfield-rainy-season-santa-cruz).
 
-**Wells.** Many homes draw from private wells with iron, manganese, or fine sediment that clogs aerators and showerheads. Plumbing symptoms sometimes start at the source, not the fixture.
+## Access, freeze, and nearby towns
 
-**Occupancy.** Ben Lomond has a strong community of long-term residents mixed with weekend retreats. Septic loading and freeze risk differ between the two; we adjust maintenance advice accordingly.
-
-## Also serving neighbors along Highway 9
-
-From Ben Lomond we reach [Felton](/service-area/felton-ca-plumbing-septic-services), [Boulder Creek](/service-area/boulder-creek-ca-plumbing-septic-services), and [Brookdale](/service-area/brookdale-ca-plumbing-septic-services) daily. Same watershed, same technical challenges.
+Fire roads, single-lane bridges, and tight turnarounds affect whether equipment can reach the tank on the first visit. Inland canyons see colder overnight lows than the coast. The [winter plumbing checklist](/winter-plumbing-checklist-santa-cruz-homes) covers exposed hose bibs and poorly insulated crawlspace lines. Nearby hubs: [Felton](/service-area/felton-ca-plumbing-septic-services), [Boulder Creek](/service-area/boulder-creek-ca-plumbing-septic-services), and [Brookdale](/service-area/brookdale-ca-plumbing-septic-services).
 
 ## Frequently Asked Questions
 
 ### Does Wade's Plumbing & Septic serve Ben Lomond?
 
-Yes. Wade's Plumbing & Septic is a family-owned Santa Cruz County company that has spent years working in the Ben Lomond canyons. Call 831.225.4344 about a slow drain, a wet spot in the yard, or a well that can't keep up.
+Yes. Wade's Plumbing & Septic is a family-owned Santa Cruz County contractor (CSLB #1087260) serving Ben Lomond canyon homes, cabins, and hillside lots. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
-### Do Ben Lomond homes usually have septic systems?
+### Are Ben Lomond homes on septic or sewer?
 
-Yes. Nearly every Ben Lomond parcel relies on onsite wastewater treatment, and percolation rates change with elevation, so even neighboring lots can behave differently.
+Septic is the normal setup. The Santa Cruz County Sanitation District does not list Ben Lomond among its collection communities. Onsite wastewater is permitted through Santa Cruz County Environmental Health.
+
+### Who issues plumbing permits in Ben Lomond?
+
+Santa Cruz County Building Permits. Ben Lomond is unincorporated, so there is no city building department. County Building Permits says a plumbing permit is required to replace a water heater and when piping, fixtures, or water-heating equipment is installed, altered, repaired, or replaced, unless an exemption applies. We pull the permit for the work we do.
+
+### Who supplies drinking water in Ben Lomond?
+
+San Lorenzo Valley Water District for published Ben Lomond addresses. SLVWD's 2025 Consumer Confidence Report places the Quail Hollow wellfield in the Ben Lomond area and describes that water as soft. Confirm the name on your bill. Some parcels still use a private well or a shared supply.
 
 ### Why does every drain gurgle in my Ben Lomond house?
 
-In Ben Lomond the problem isn't always inside the walls. On septic, a saturated drainfield on a shaded slope looks a lot like a main-line blockage until both are inspected.
+The problem is not always inside the walls. On septic, a saturated drainfield on a shaded slope can look like a main-line blockage until both are inspected. Wade's cameras the line and checks the septic path before quoting a repair.
 
-### Why do aerators and showerheads clog in Ben Lomond homes?
+### Do Ben Lomond homes face freeze risk?
 
-Many Ben Lomond homes draw from private wells with iron, manganese, or fine sediment that clogs aerators and showerheads, so plumbing symptoms sometimes start at the source, not the fixture.
+Inland canyons see colder overnight lows than the coast, enough to threaten exposed hose bibs and poorly insulated crawlspace lines. That is a weather pattern, not a promise about response time. Office hours are Monday to Friday, 9:00 AM to 5:00 PM.
 
-## Call Wade's
+### Does Wade's pump septic tanks in Ben Lomond?
 
-Questions about a slow drain, a wet spot in the yard, or a well that can't keep up? Call **[831.225.4344](tel:+18312254344)**. See our full [service areas](/service-areas) map, read about [septic solutions](/septic-solutions), or [contact us](/contact) to describe your property before we roll a truck. Quotes are free: [Get a Free Quote](/contact#quote).
+No. Wade's does not pump tanks. For routine pumping, contact a septic pumping company. Wade's installs and repairs septic systems with your engineer under Santa Cruz County Environmental Health permits.
+
+## Sources
+
+- Santa Cruz County Building Permits, [When is a Plumbing Permit Required?](https://cdi.santacruzcountyca.gov/UPC/BuildingPermitsSafety/BuildingPermitsIndex/FrequentlyAskedQuestionsAboutBuildingPermits/WhenisaPlumbingPermitRequired.aspx)
+- San Lorenzo Valley Water District, [About Us](https://www.slvwd.com/169/About-Us)
+- San Lorenzo Valley Water District, [Consumer Confidence Report 2025](https://www.slvwd.com/DocumentCenter/View/3180/CCR-2025) (PDF)
+- San Lorenzo Valley Water District, [Meters and Service](https://www.slvwd.com/200/Meters-and-Service)
+- San Lorenzo Valley Water District, [Rules and Regulations](https://www.slvwd.com/DocumentCenter/View/1875/Rules-and-Regulations-PDF) (PDF)
+- Santa Cruz County Sanitation District, [District overview](https://cdi.santacruzcountyca.gov/PublicWorks/SewerWater/SantaCruzCountySanitationDistrict.aspx)
+- Santa Cruz County Environmental Health, [OWTS New Development](https://scceh.com/NewHome/Programs/LandUse/OWTSNewDevelopment.aspx)
+- Santa Cruz County Environmental Health, [Local Agency Management Program](https://scceh.com/NewHome/Programs/LandUse/LocalAgencyManagementProgram.aspx)
+- California State Water Resources Control Board, [Onsite Wastewater Treatment Systems (OWTS) Policy](https://www.waterboards.ca.gov/water_issues/programs/owts/owts_policy.html)
+
+## Serving Ben Lomond
+
+Call 831.225.4344 for plumbing or septic help in Ben Lomond, including nearby [Felton](/service-area/felton-ca-plumbing-septic-services) and [Boulder Creek](/service-area/boulder-creek-ca-plumbing-septic-services). California CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System). Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday. Quotes are free.
+
+[Call 831.225.4344](tel:+18312254344) [Get a Free Quote](/contact#quote)
