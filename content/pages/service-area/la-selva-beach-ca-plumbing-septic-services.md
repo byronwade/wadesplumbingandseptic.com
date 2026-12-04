@@ -1,8 +1,8 @@
 ---
 title: "La Selva Beach, CA Plumbing & Septic Services"
 description: >-
-  La Selva Beach plumbing & septic for quiet coastal homes, older septics &
-  Watsonville-area soils. Wade's 831.225.4344, CSLB #1087260.
+  La Selva Beach plumbing and septic for Soquel Creek water, coastal lots, and
+  remaining tanks. County permits. Wade's, CSLB #1087260. Call 831.225.4344.
 eyebrow: "La Selva Beach, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp
@@ -10,63 +10,93 @@ imageAlt: La Selva Beach coastal community with wooded residential lots
 updated: "2026-12-04"
 ---
 
-La Selva Beach trades boardwalk crowds for a quieter rhythm, surf in the morning, fog by afternoon, and neighborhoods where people know which streets flood first when January rains arrive. The community stretches from beach-adjacent homes near San Andreas Road to wooded lots blending toward Corralitos and Watsonville. Housing ranges from mid-century beach houses to larger parcels where the septic tank is as important as the water heater.
+La Selva Beach trades boardwalk crowds for a quieter stretch of coast: surf in the morning, fog by afternoon, and streets from beach-adjacent homes near San Andreas Road to wooded lots blending toward [Corralitos](/service-area/corralitos-ca-plumbing-septic-services) and [Watsonville](/service-area/watsonville-ca-plumbing-septic-services). Housing ranges from mid-century beach houses to larger parcels where the tank is as important as the water heater.
 
-Wade's Plumbing & Septic is family-owned, licensed (CSLB #1087260), and serves La Selva Beach homeowners who want a contractor familiar with rural-coastal overlap, not a Santa Clara Valley franchise reading from a script.
+Wade's Plumbing & Septic is a family-owned Santa Cruz County contractor (CSLB #1087260). We serve La Selva Beach homeowners who need a contractor familiar with rural-coastal overlap, Soquel Creek water, and remaining onsite systems. Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free. Wade's does not pump septic tanks.
 
-## Quiet Streets, Varied Foundations
+## Plumbing Wade's does in La Selva Beach
 
-La Selva Beach plumbing reflects its split personality: some homes on slabs near the ocean, others on raised foundations tucked under redwoods inland. Service calls often involve:
+La Selva Beach plumbing reflects a split: some homes on slabs near the ocean, others on raised foundations under trees inland. Salt, sand, and older pipe show up together.
 
-- **Septic-related drain issues** when tanks are overdue or drainfields are saturated
-- **Water heater replacement** for units in exterior sheds and small utility rooms
-- **Root intrusion clearing** on main lines where forest edge meets residential streets
-- **Fixture and supply repairs** in bathrooms and kitchens updated piecemeal over decades
-- **Outdoor shower and spigot work** where salt and sand accelerate wear on exposed fittings
+- **[Pipe repair and replacement](/service-offerings/pipe-repair-and-replacement)** on aging supply and mixed-era fittings
+- **[Drain cleaning](/service-offerings/drain-cleaning)**, **[hydro jetting](/service-offerings/hydro-jetting)**, and video inspection when roots or grit restrict lines
+- **[Water heater installation](/service-offerings/water-heater-installation)** for exterior sheds and small utility rooms
+- **[Leak detection](/service-offerings/leak-detection)** including [slab leaks](/slab-leak-signs-santa-cruz-homes) on flatter coastal streets
+- **Fixture and outdoor-shower work** where salt and sand accelerate wear on exposed fittings
 
-Response times account for rural road access and occasional gate codes on longer driveways.
+Soquel Creek Water District classifies its groundwater as hard to very hard. In the La Selva Beach band (about Mar Monte Avenue to Sand Dollar Drive) the district's published hardness range is about 100 to 200 ppm. Hard water scale shows up on heaters and aerators. That is a water-quality fact, not a treatment sales pitch.
 
-## Onsite Wastewater Is the Norm
+## County permits, Soquel Creek water, sewer pockets and septic
 
-Unlike central Santa Cruz, La Selva Beach relies heavily on septic systems. Sewer service is limited to certain corridors; most owners manage tanks, drainfields, and county inspection cycles themselves until something fails.
+La Selva Beach is unincorporated. Plumbing permits go through **Santa Cruz County Building Permits**, not a city building department. County Building Permits says a plumbing permit is required when plumbing, gas or drainage piping, a fixture, or water heating or treatment equipment is installed, altered, repaired, or replaced, unless an exemption applies. A plumbing permit is required to replace a water heater. We pull the permit for the work we do.
 
-We help with:
+Drinking water for published La Selva Beach addresses is **Soquel Creek Water District**. The district's Facts, Figures & Maps page lists Aptos, La Selva Beach, Opal Cliffs, Rio Del Mar, Seascape, Soquel, and portions of Capitola. Confirm the name on your bill. Soquel Creek tells its customers to repair irrigation and plumbing leaks within 72 hours. That is a district water-waste rule, not a promise about our office hours.
 
-- Inspections that note baffle condition, liquid levels, and signs of drainfield stress
-- Troubleshooting for backups, odors, and wet spots that appear days after heavy laundry use
+The **Santa Cruz County Sanitation District** collects sewer for Live Oak, Capitola, and portions of Aptos and Soquel. The County Sustainability Update Draft EIR says the district receives inquiries about sewer service in the La Selva Beach area because of septic problems there, and that the area lies outside the district's current sphere of influence. Named County Service Areas nearby operate package plants: **CSA 02 Place de Mer**, **CSA 05 Sand Dollar Beach and Canon del Sol**, and **CSA 20 Trestle Beach**. La Selva Beach lots outside Place de Mer and the named beach CSAs still use Santa Cruz County Environmental Health for septic permits. County Environmental Health requires a sewage disposal permit to install, construct, upgrade, enlarge, replace, repair, abandon, or destroy an onsite wastewater treatment system. Those local rules sit under the county Local Agency Management Program (LAMP) and the State Water Board OWTS Policy.
+
+## Septic is the common setup
+
+A beach address does not mean a sewer tap. If you are unsure what serves your lot, we can help clarify before you budget a remodel or ADU.
+
+- Inspections when buying property or adding a bedroom that increases design flow
+- Drainfield troubleshooting for surfacing effluent, slow drains throughout the house, or alarms on newer systems
 - [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
-- [Engineered septic systems](/service-offerings/engineered-septic-system-installation) for parcels with poor percolation or tight setbacks near creeks
+- [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems
+- [Engineered septic installation](/service-offerings/engineered-septic-system-installation) when groundwater, setbacks, or poor percolation limit standard trenches
 
-Agricultural land nearby means some properties share fence lines with fields and orchards. Dust, irrigation runoff, and occasional rodent activity near crawlspaces are real factors. We note environmental context when advising on line protection and venting.
+Perc tests and the design come from your engineer or another qualified professional. Wade's installs to that permitted plan. We work with your engineer. We do not pump tanks. Bedroom and ADU changes are in [adding an ADU on a Santa Cruz County septic](/adding-adu-bedroom-septic-santa-cruz).
 
-## Storms, Groundwater, and Second-Home Cycles
+## Winter groundwater, second homes, and nearby towns
 
-La Selva Beach sits low enough that winter storms raise local groundwater and test drainfields that performed fine in September. Owners who rent seasonally or visit monthly often discover problems on arrival, stagnant traps, dried seals, or a septic alarm that tripped while the house sat empty.
-
-Wooded inland lots face different stress: root growth, debris-filled gutters, and downspouts that discharge too close to tank lids or D-boxes. We recommend maintenance schedules tied to how the home is used, not an arbitrary calendar.
-
-La Selva Beach's proximity to Watsonville and Corralitos also means some owners commute south for work while maintaining a coastal lifestyle here. That split schedule can delay noticing slow leaks or septic alarms until a Friday arrival. Another reason we prioritize clear written summaries after each visit.
-
-Wade's septic work in La Selva Beach is system installation, including engineered systems done alongside your engineer. We do not pump tanks. Coastal groundwater and older onsite systems are reviewed by Santa Cruz County Environmental Health when a tank or field has to change.
+La Selva Beach sits low enough that winter storms raise local groundwater and test drainfields that performed in September. Owners who visit monthly may find stagnant traps or an alarm that tripped while the house sat empty. Wooded inland lots add root growth and downspouts that discharge too close to tank lids. Nearby hubs: [Aptos](/service-area/aptos-ca-plumbing-septic-services), [Rio Del Mar](/service-area/rio-del-mar-ca-plumbing-septic-services), and [Watsonville](/service-area/watsonville-ca-plumbing-septic-services).
 
 ## Frequently Asked Questions
 
 ### Does Wade's Plumbing & Septic serve La Selva Beach?
 
-Yes. Wade's Plumbing & Septic is family-owned, licensed (CSLB #1087260), and serves La Selva Beach homeowners.
+Yes. Wade's Plumbing & Septic is a family-owned Santa Cruz County contractor (CSLB #1087260) serving La Selva Beach homeowners. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
-### Are La Selva Beach homes on septic?
+### Are La Selva Beach homes on septic or sewer?
 
-La Selva Beach relies heavily on septic systems. Sewer service is limited to certain corridors, and most owners manage tanks, drainfields, and county inspection cycles themselves.
+Septic is the common setup. The Santa Cruz County Sanitation District does not list La Selva Beach among its collection communities, and county planning documents place the area outside that district's current sphere of influence. Named CSAs (Place de Mer, Sand Dollar Beach and Canon del Sol, Trestle Beach) operate package plants for connected homes. Confirm what serves the parcel.
 
-### What problems do La Selva Beach second-home owners find on arrival?
+### Who issues plumbing permits in La Selva Beach?
 
-Owners who rent seasonally or visit monthly often discover stagnant traps, dried seals, or a septic alarm that tripped while the La Selva Beach house sat empty.
+Santa Cruz County Building Permits. La Selva Beach is unincorporated, so there is no city building department. County Building Permits says a plumbing permit is required to replace a water heater and when piping, fixtures, or water-heating equipment is installed, altered, repaired, or replaced, unless an exemption applies. We pull the permit for the work we do.
+
+### Who supplies drinking water in La Selva Beach?
+
+Soquel Creek Water District for published La Selva Beach addresses. Confirm the name on your bill. Soquel Creek classifies its groundwater as hard to very hard, with a published La Selva Beach hardness range of about 100 to 200 ppm.
 
 ### How do winter storms affect La Selva Beach septic systems?
 
-La Selva Beach sits low enough that winter storms raise local groundwater and test drainfields that performed fine in September. Wade's recommends maintenance schedules tied to how the home is used, not an arbitrary calendar.
+La Selva Beach sits low enough that winter storms raise local groundwater and test drainfields that performed in September. Slow drains after rain are not always a clog.
 
-## La Selva Beach Contact
+### What problems do La Selva Beach second-home owners find on arrival?
 
-Call Wade's Plumbing & Septic at [831.225.4344](tel:+18312254344) for service in La Selva Beach. Quotes are free: [Get a Free Quote](/contact#quote).
+Owners who visit monthly often discover stagnant traps, dried seals, or a septic alarm that tripped while the house sat empty. Wade's inspects and repairs plumbing and septic systems. Wade's does not pump tanks.
+
+### Does Wade's pump septic tanks in La Selva Beach?
+
+No. Wade's does not pump tanks. For routine pumping, contact a septic pumping company. Wade's installs and repairs septic systems with your engineer under Santa Cruz County Environmental Health permits.
+
+## Sources
+
+- Santa Cruz County Building Permits, [When is a Plumbing Permit Required?](https://cdi.santacruzcountyca.gov/UPC/BuildingPermitsSafety/BuildingPermitsIndex/FrequentlyAskedQuestionsAboutBuildingPermits/WhenisaPlumbingPermitRequired.aspx)
+- Soquel Creek Water District, [Facts, Figures & Maps](https://www.soquelcreekwater.org/242/Facts-Figures-Maps)
+- Soquel Creek Water District, [Water Hardness](https://www.soquelcreekwater.org/238/Water-Hardness)
+- Soquel Creek Water District, [Rules of Water Waste](https://www.soquelcreekwater.org/187/Rules-of-Water-Waste)
+- County of Santa Cruz, [CSA 02 Place de Mer Sanitation](https://cdi.santacruzcountyca.gov/PublicWorks/SewerWater/CSA02-PlacedeMer.aspx)
+- County of Santa Cruz, [CSA 05 Sand Dollar and Canon del Sol Sanitation](https://cdi.santacruzcountyca.gov/PublicWorks/SewerWater/CSA05-SandDollar.aspx)
+- County of Santa Cruz, [CSA 20 Trestle Beach Sanitation](https://cdi.santacruzcountyca.gov/PublicWorks/SewerWater/CSA20-TrestleBeach.aspx)
+- County of Santa Cruz, [Sustainability Update Draft EIR, 4.16 Utilities and Service Systems](https://cdi.santacruzcountyca.gov/Portals/35/CDI/UnifiedPermitCenter/Get%20Involved/CEQA/Sustainability%20Update%20Draft%20EIR/4.16_Utilities%20DEIR.pdf) (PDF)
+- Santa Cruz County Sanitation District, [District overview](https://cdi.santacruzcountyca.gov/PublicWorks/SewerWater/SantaCruzCountySanitationDistrict.aspx)
+- Santa Cruz County Environmental Health, [OWTS New Development](https://scceh.com/NewHome/Programs/LandUse/OWTSNewDevelopment.aspx)
+- Santa Cruz County Environmental Health, [Local Agency Management Program](https://scceh.com/NewHome/Programs/LandUse/LocalAgencyManagementProgram.aspx)
+- California State Water Resources Control Board, [Onsite Wastewater Treatment Systems (OWTS) Policy](https://www.waterboards.ca.gov/water_issues/programs/owts/owts_policy.html)
+
+## Serving La Selva Beach
+
+Call 831.225.4344 for plumbing or septic help in La Selva Beach, including nearby [Aptos](/service-area/aptos-ca-plumbing-septic-services) and [Rio Del Mar](/service-area/rio-del-mar-ca-plumbing-septic-services). California CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System). Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday. Quotes are free.
+
+[Call 831.225.4344](tel:+18312254344) [Get a Free Quote](/contact#quote)
