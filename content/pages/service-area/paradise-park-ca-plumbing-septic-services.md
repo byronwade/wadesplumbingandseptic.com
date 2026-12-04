@@ -2,8 +2,7 @@
 title: "Paradise Park, CA Plumbing & Septic Services"
 description: >-
   San Lorenzo River cabin community plumbing and septic, seasonal homes,
-  flood-zone awareness, aging systems near Felton. Wade's Plumbing & Septic:
-  831.225.4344.
+  flood-zone awareness, aging systems near Felton. Wade's: 831.225.4344.
 eyebrow: "Paradise Park, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp

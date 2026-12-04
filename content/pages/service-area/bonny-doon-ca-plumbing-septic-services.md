@@ -2,8 +2,7 @@
 title: "Bonny Doon, CA Plumbing & Septic Services"
 description: >-
   Ridge-top Bonny Doon plumbing and septic, remote access, vineyards, fire
-  rebuilds, wells, and engineered systems on steep Santa Cruz Mountain lots.
-  831.225.4344.
+  rebuilds, wells, and engineered systems on steep lots. 831.225.4344.
 eyebrow: "Bonny Doon, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp

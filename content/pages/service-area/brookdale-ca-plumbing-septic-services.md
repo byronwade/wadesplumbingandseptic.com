@@ -2,8 +2,7 @@
 title: "Brookdale, CA Plumbing & Septic Services"
 description: >-
   Compact Brookdale canyon plumbing and septic, tight lots, old lodge-era
-  infrastructure, wells, and hillside drainfields. Wade's Santa Cruz County:
-  831.225.4344.
+  infrastructure, wells, and hillside drainfields. Wade's: 831.225.4344.
 eyebrow: "Brookdale, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp

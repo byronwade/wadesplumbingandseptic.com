@@ -1,9 +1,8 @@
 ---
 title: "Lompico, CA Plumbing & Septic Services"
 description: >-
-  Lompico's private-road community needs mountain plumbing and septic pros,
-  wells, remote tanks, steep leach fields, root-clogged lines. Wade's:
-  831.225.4344.
+  Lompico's private-road community needs mountain plumbing and septic, wells,
+  remote tanks, steep leach fields, root-clogged lines. Wade's: 831.225.4344.
 eyebrow: "Lompico, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp

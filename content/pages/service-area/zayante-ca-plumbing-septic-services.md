@@ -2,8 +2,7 @@
 title: "Zayante, CA Plumbing & Septic Services"
 description: >-
   Off-the-highway Zayante plumbing and septic, remote wells, narrow forest
-  roads, aging tanks, and redwood root damage. Wade's Santa Cruz County:
-  831.225.4344.
+  roads, aging tanks, and redwood root damage. Wade's: 831.225.4344.
 eyebrow: "Zayante, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp

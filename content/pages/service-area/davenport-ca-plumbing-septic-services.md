@@ -2,8 +2,7 @@
 title: "Davenport, CA Plumbing & Septic Services"
 description: >-
   North Coast Davenport plumbing and septic for fog-belt cottages, Highway 1
-  wind exposure, older pipe, and coastal hillside drainfields. Wade's:
-  831.225.4344.
+  wind, older pipe, and hillside drainfields. Wade's: 831.225.4344.
 eyebrow: "Davenport, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
