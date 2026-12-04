@@ -1,9 +1,8 @@
 ---
 title: "Live Oak, CA Plumbing & Septic Services"
 description: >-
-  Live Oak plumbing and septic for unincorporated mid-county lots. County
-  building, SCCSD sewer on many streets, remaining tanks. Wade's, CSLB
-  #1087260. Call 831.225.4344.
+  Live Oak plumbing and septic for unincorporated lots. County building, SCCSD
+  sewer, remaining tanks. Wade's, CSLB #1087260. Call 831.225.4344.
 eyebrow: "Live Oak, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp

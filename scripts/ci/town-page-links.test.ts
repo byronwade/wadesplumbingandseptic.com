@@ -16,6 +16,7 @@ import {
 	freeQuoteHref,
 } from "../../lib/public-facts"
 import { serviceAreaLocations } from "../../lib/service-areas"
+import { clampDescription, META_DESCRIPTION_MAX } from "../../lib/seo"
 import { siteConfig } from "../../lib/site"
 import {
 	featuredTownLinks,
@@ -45,6 +46,16 @@ test("every town hub has a unique title and meta description", () => {
 			location.slug,
 		)
 		assert.ok(description.includes("831.225.4344"), location.slug)
+		assert.ok(
+			description.length <= META_DESCRIPTION_MAX,
+			`${location.slug} meta description is ${description.length} (max ${META_DESCRIPTION_MAX})`,
+		)
+		assert.ok(
+			clampDescription(description, META_DESCRIPTION_MAX).includes(
+				"831.225.4344",
+			),
+			`${location.slug} clamped meta dropped the phone`,
+		)
 		assert.ok(
 			!titles.has(title),
 			`${location.slug} reuses title from ${titles.get(title)}`,

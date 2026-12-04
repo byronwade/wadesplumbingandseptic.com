@@ -1,9 +1,8 @@
 ---
 title: "Scotts Valley, CA Plumbing & Septic Services"
 description: >-
-  Scotts Valley plumbing and septic for Granite Creek, Skypark, and hillside
-  lots. City building, SVWD or SLVWD water. Wade's, CSLB #1087260. Call
-  831.225.4344.
+  Scotts Valley plumbing and septic for Granite Creek and hillside lots. City
+  building, SVWD or SLVWD water. Wade's, CSLB #1087260. Call 831.225.4344.
 eyebrow: "Scotts Valley, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp

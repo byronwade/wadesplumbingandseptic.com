@@ -2,8 +2,7 @@
 title: "Capitola, CA Plumbing & Septic Services"
 description: >-
   Capitola plumbing for village laterals, condos, and salt-air fixtures. City
-  building, Soquel Creek water, SCCSD sewer. Wade's, CSLB #1087260. Call
-  831.225.4344.
+  permits, Soquel Creek water. Wade's, CSLB #1087260. Call 831.225.4344.
 eyebrow: "Capitola, CA"
 order: 50
 image: /images/locations/santa-cruz-plumber.webp
