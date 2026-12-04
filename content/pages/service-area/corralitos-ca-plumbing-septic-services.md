@@ -64,7 +64,7 @@ Santa Cruz County Building Permits. Corralitos is unincorporated, so this is not
 
 ### Who supplies drinking water in Corralitos?
 
-It depends on the parcel. County General Plan Appendix L lists Central Water District for a portion of the Aptos area, not Corralitos by name. County planning documents describe City of Watsonville unincorporated service reaching from Corralitos northward in the Pajaro Valley grouping. Rural lots also use private wells. Confirm the name on your bill.
+It depends on the parcel. County General Plan Appendix L lists Central Water District for a portion of the Aptos area, not Corralitos by name. County planning documents describe City of Watsonville unincorporated service reaching from Corralitos on the north to Pajaro Dunes on the south. Rural lots also use private wells. Confirm the name on your bill.
 
 ### Can nearby orchard irrigation affect a Corralitos septic system?
 
