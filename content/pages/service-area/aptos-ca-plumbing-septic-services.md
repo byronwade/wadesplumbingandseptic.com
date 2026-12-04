@@ -36,7 +36,7 @@ We provide:
 
 - Inspections when buying property or adding a bedroom that increases design flow
 - Drainfield troubleshooting for surfacing effluent, slow drains throughout the house, or alarms on newer systems
-- Repair and replacement paths outlined on our [failed septic](/service-offerings/septic-tank-repair-and-replacement) page
+- [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
 - [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems
 - Coordination with [engineered septic installation](/service-offerings/engineered-septic-system-installation) when slope, setbacks, or poor percolation limit standard trenches. We work with your engineer. We do not pump tanks.
 

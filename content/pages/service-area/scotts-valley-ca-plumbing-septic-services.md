@@ -34,7 +34,7 @@ Our wastewater services include:
 
 - Lateral inspections before listing a home or after recurring backups
 - Drainfield assessments when lawns stay soggy long after rain stops
-- Guidance through [failed septic repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when systems age out
+- [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
 - [Septic system installation](/service-offerings/septic-system-installation) when a new or replacement system is the right path
 - [Engineered septic installation](/service-offerings/engineered-septic-system-installation) for steep or rocky sites common on hillside lots, when a conventional gravity field will not meet county standards
 

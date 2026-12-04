@@ -1,0 +1,108 @@
+{
+	"schema_version": "1.0",
+	"run_id": "manual-septic-tank-repair-refresh-2026-12-04",
+	"collected_at": "2026-12-04T05:15:00+00:00",
+	"source": "scceh-owts-lamp-waterboards",
+	"source_url_or_tool": "https://scceh.com/NewHome/Programs/LandUse/OWTSRepairUpgrades/OWTSRepair.aspx",
+	"scope": "Substantive refresh of existing septic tank repair and replacement service page, related FAQs, and internal links. No new HTML URL.",
+	"classification": "LIVE_VERIFIED",
+	"redaction": "NO_SECRETS_OR_PERSONAL_DATA",
+	"retention_class": "VERSIONED_MINIMAL_PUBLIC_SUMMARY",
+	"sha256": "pending-commit",
+	"payload": {
+		"canonical_url": "/service-offerings/septic-tank-repair-and-replacement",
+		"source_path": "content/services/septic-tank-repair-and-replacement.md",
+		"observations": [
+			{
+				"id": "scceh-owts-repair",
+				"source_url": "https://scceh.com/NewHome/Programs/LandUse/OWTSRepairUpgrades/OWTSRepair.aspx",
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "LIVE_VERIFIED",
+				"summary": "Applies to replacement of an old or malfunctioning permitted, correctly sized OWTS. Operational problems include surfacing effluent, graywater discharge, plumbing backing up into the house, or water-quality degradation. Minor maintenance such as replacement of sanitary tees, effluent filters, and lids does not require a permit. Minor repair (distribution device, diversion valve, re-pipe in an existing trench, greywater, or other repair work) needs a Minor Repair Permit. Major repairs start with a Site Evaluation. Septic tank destruction is a special type of repair with its own requirements. A repair permit is required for any person to repair an OWTS (or install, construct, enlarge, replace, modify, repair, abandon or destroy).",
+				"inference_limit": "County repair categories. Did not treat baffle or riser work as a listed no-permit item; only sanitary tees, effluent filters, and lids were named as minor maintenance. No Wade fee or timeline inferred.",
+				"collected_at": "2026-12-04T05:05:00+00:00",
+				"scope": "Permit split and repair versus replacement on the tank service page"
+			},
+			{
+				"id": "scceh-owts-repair-upgrades",
+				"source_url": "https://scceh.com/NewHome/Programs/LandUse/OWTSRepairUpgrades.aspx",
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "LIVE_VERIFIED",
+				"summary": "Repair is replacement of an old or malfunctioning permitted, correctly sized OWTS. Upgrade includes partial or total replacement, added dispersal or treatment, or an additional OWTS or tank for an ADU. Unpermitted systems must meet new-development standards. Repair standards apply if current structures do not exceed what the OWTS was permitted for. Upgrade standards apply if bedrooms, more than 500 additional square feet, or more structures exceed the permit. The 500 square-foot allowance was not published as a Wade rule on this page.",
+				"inference_limit": "County repair versus upgrade split. No square-footage allowance quoted as legal advice on the Wade page.",
+				"collected_at": "2026-12-04T05:05:00+00:00",
+				"scope": "Repair versus upgrade pointer"
+			},
+			{
+				"id": "scceh-owts-new-development",
+				"source_url": "https://scceh.com/NewHome/Programs/LandUse/OWTSNewDevelopment.aspx",
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "LIVE_VERIFIED",
+				"summary": "A Sewage Disposal Permit is required for any person to install or construct an OWTS (or upgrade, enlarge, replace, modify, repair, abandon or destroy). Application accepted only when complete. Page also states enhanced systems 'cost at least $50,000'; that dollar figure was not used. The 1-acre raw-land minimum was not used.",
+				"inference_limit": "Permit claim only. No Wade price inferred from the county cost sentence.",
+				"collected_at": "2026-12-04T05:05:00+00:00",
+				"scope": "Permit claim on tank repair service page"
+			},
+			{
+				"id": "scceh-qualified-professionals",
+				"source_url": "https://scceh.com/NewHome/Programs/LandUse/QualifiedProfessionals.aspx",
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "LIVE_VERIFIED",
+				"summary": "Site evaluations, soil investigations, and percolation testing by Civil Engineer, Professional Geologist, Certified Engineering Geologist, REHS, or another professional approved by EH. Designs by California registered Civil Engineer, Professional Geologist, or REHS, or other as approved. Installers: Class A, Class B, C-36, C-42; Class B limited to new construction. Liquid waste haulers separate license. OSSPs maintain enhanced treatment or alternative dispersal systems.",
+				"inference_limit": "Does not place Wade's on any county contractor list. Does not claim Wade's is an OSSP. Does not claim Wade's designs systems.",
+				"collected_at": "2026-12-04T05:05:00+00:00",
+				"scope": "Designer versus installer split"
+			},
+			{
+				"id": "scceh-site-evaluation",
+				"source_url": "https://scceh.com/NewHome/Programs/LandUse/SiteEvaluation.aspx",
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "LIVE_VERIFIED",
+				"summary": "Site Evaluation is conducted by the Qualified Professional the owner hires along with EH staff. The professional files the application. Components can include parcel review, site visit, soil profile, percolation tests, and groundwater determinations, not all required if prior data is still relevant.",
+				"inference_limit": "Installer walkthrough is not the county Site Evaluation.",
+				"collected_at": "2026-12-04T05:05:00+00:00",
+				"scope": "Perc and site-evaluation ownership"
+			},
+			{
+				"id": "scceh-lamp",
+				"source_url": "https://www.scceh.com/NewHome/Programs/LandUse/LocalAgencyManagementProgram.aspx",
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "LIVE_VERIFIED",
+				"summary": "Central Coast Regional Water Quality Control Board approved the Santa Cruz County LAMP on October 14, 2021. Board of Supervisors adopted the LAMP on August 23, 2022 and amended County Code Chapter 7.38 on October 25, 2022 to conform with the State OWTS Policy.",
+				"inference_limit": "Dates and adoption facts only. No claim about every parcel being Tier 2.",
+				"collected_at": "2026-12-04T05:05:00+00:00",
+				"scope": "LAMP and State OWTS Policy relationship"
+			},
+			{
+				"id": "scceh-septic-tank-destruction",
+				"source_url": "https://www.scceh.com/NewHome/Programs/LandUse/SepticTankDestruction.aspx",
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "LIVE_VERIFIED",
+				"summary": "A Septic Tank Destruction Permit is required whenever a septic tank is to be destroyed or will no longer be used. The only exception is if another septic system is being installed under a separate Repair or Upgrade Sewage Disposal Permit. Destruction is typically completed by a Qualified Professional who submits the application.",
+				"inference_limit": "No DIY destruction steps published. Separate destruction permit is not claimed as always required when a tank is replaced under a repair or upgrade permit.",
+				"collected_at": "2026-12-04T05:05:00+00:00",
+				"scope": "Tank destruction versus replacement under a repair permit"
+			},
+			{
+				"id": "scceh-maintenance-owts",
+				"source_url": "https://scceh.com/NewHome/Programs/LandUse/MaintenanceofanOWTS.aspx",
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "LIVE_VERIFIED",
+				"summary": "Septic tanks can only be pumped by a Registered Liquid Waste Hauler in good standing with the County. Recommended tank pumping frequency of 5 to 10 years was not used. Owners of enhanced treatment and alternative dispersal systems must contract with an OSSP.",
+				"inference_limit": "Pumping remains a separate licensed hauler service, not a Wade offering. County pumping interval not published on this page.",
+				"collected_at": "2026-12-04T05:05:00+00:00",
+				"scope": "Hauler pumping, not Wade pumping"
+			},
+			{
+				"id": "waterboards-owts-policy",
+				"source_url": "https://www.waterboards.ca.gov/water_issues/programs/owts/owts_policy.html",
+				"source_tier": "GOVERNMENT_OR_STANDARD",
+				"classification": "LIVE_VERIFIED",
+				"summary": "OWTS Policy is a statewide, risk-based, tiered approach for OWTS installations and replacements. Tier 2 is an approved Local Agency Management Program for new or replacement OWTS. Local agencies with an approved LAMP permit under that program rather than default Tier 1 standards.",
+				"inference_limit": "Statewide policy summary. County LAMP is the local implementation, cited separately.",
+				"collected_at": "2026-12-04T05:05:00+00:00",
+				"scope": "State OWTS Policy citation"
+			}
+		]
+	}
+}

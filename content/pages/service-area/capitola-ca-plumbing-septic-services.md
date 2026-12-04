@@ -35,6 +35,7 @@ Our wastewater work includes:
 - Sewer lateral camera runs when backups repeat after snaking
 - Drainfield wet-spot evaluation after heavy winter rains
 - Repairs and replacements aligned with Santa Cruz County environmental health requirements
+- [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
 - [Septic system installation](/service-offerings/septic-system-installation) when a parcel still needs a new or replacement system
 - [Engineered septic installation](/service-offerings/engineered-septic-system-installation) when setback or soil limits rule out a standard layout, installed with your engineer
 

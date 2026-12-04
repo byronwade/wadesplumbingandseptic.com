@@ -7,7 +7,7 @@ category: Septic
 order: 2
 image: /images/work/engineered-septic-hero.webp
 imageAlt: Engineered septic system work in Santa Cruz County
-updated: "2026-11-29"
+updated: "2026-12-04"
 ---
 
 Septic tank inspection and assessment for Santa Cruz County homes covers sales, maintenance questions, and early problem detection. Wade's Plumbing & Septic inspects the system and explains findings in plain language. We do not pump tanks. If the inspection points to a new or engineered system, we install it alongside your engineer. Quotes are free.
@@ -38,7 +38,7 @@ Wade's does not pump tanks. If levels say the tank is due, we say so and you boo
 
 1. **Locate lids and access.** Buried lids may need [risers](/service-offerings/septic-tank-riser-installation) before a thorough look is possible.
 2. **Open, measure, and photograph.** You get a written report, not a verbal shrug.
-3. **Explain options.** Maintenance, repair, or [septic system installation](/service-offerings/septic-system-installation) with your engineer when the existing system cannot stay.
+3. **Explain options.** Maintenance, [tank repair or replacement](/service-offerings/septic-tank-repair-and-replacement), or [septic system installation](/service-offerings/septic-system-installation) with your engineer when the existing system cannot stay.
 
 ## What affects your quote
 

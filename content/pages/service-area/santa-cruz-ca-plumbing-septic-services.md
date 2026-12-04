@@ -36,7 +36,7 @@ We help Santa Cruz homeowners with:
 - Drainfield assessments when wet spots appear uphill from the tank or odors persist after pumping
 - [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems, including work with your engineer
 - Guidance on [engineered septic installation](/service-offerings/engineered-septic-system-installation) when slope or setback limits mean a conventional gravity field will not meet county standards
-- [Failed septic repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when an aging system can no longer meet county requirements
+- [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
 
 We install, repair, and inspect septic systems. We do not pump tanks. Remaining septic parcels inside and around the city still use Santa Cruz County Environmental Health's septic program for tank and field permits.
 

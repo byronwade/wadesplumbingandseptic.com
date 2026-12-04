@@ -7,7 +7,7 @@ eyebrow: "Boulder Creek, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp
 imageAlt: Boulder Creek redwood canyon and San Lorenzo River upstream of Felton
-updated: "2026-11-29"
+updated: "2026-12-04"
 ---
 
 Highway 9 keeps climbing past Ben Lomond, the air cools, and Boulder Creek feels like the point where the San Lorenzo Valley turns genuinely rural. Mailboxes spaced farther apart. Driveways that switchback. Wells instead of water mains. Septic tanks you sometimes find on a pad you poured yourself because the original installer is three owners back in the chain of title.
@@ -40,7 +40,7 @@ If you're on city sewer in Boulder Creek, you're the exception. Most parcels dep
 
 **Failed or failing drainfields.** Boulder Creek's combination of clay, rock, and slope pushes effluent where it shouldn't go. Surfacing in the yard, odors after laundry, or backups when the dishwasher runs are warning signs, not quirks to live with. See [saturated drainfield care](/saturated-drainfield-rainy-season-santa-cruz).
 
-**Permits and engineered systems.** When a standard leach field won't fit or won't perk, Santa Cruz County Environmental Health often requires an engineered alternative through its septic (OWTS) program. We install [engineered septic systems](/service-offerings/engineered-septic-system-installation) to the plan, working with your engineer on mountain lots rather than copying a flat-farmland spec onto a hillside. We also handle [septic system installation](/service-offerings/septic-system-installation) where a conventional design still fits. We do not pump tanks.
+**Permits and engineered systems.** When a standard leach field will not fit or will not perk, Santa Cruz County Environmental Health often requires an engineered alternative through its septic (OWTS) program. We install [engineered septic systems](/service-offerings/engineered-septic-system-installation) to the plan, working with your engineer on mountain lots rather than copying a flat-farmland spec onto a hillside. We also handle [septic system installation](/service-offerings/septic-system-installation) where a conventional design still fits, and [septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed. We do not pump tanks.
 
 **Real estate and compliance.** Buying or selling? We provide inspections and certifications that reflect what inspectors actually look for in the SLV.
 

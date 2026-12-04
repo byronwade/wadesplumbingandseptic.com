@@ -97,6 +97,14 @@ Wade's Plumbing & Septic installs engineered (enhanced or alternative) septic sy
 
 When a conventional tank and gravity leach field cannot meet county standards for slope, soil, groundwater separation, setbacks, or usable space. Santa Cruz County Environmental Health allows enhanced treatment or alternative dispersal in those cases. Wade's installs to the permitted plan. Details are on the [engineered septic system installation](/service-offerings/engineered-septic-system-installation) page.
 
+### Who repairs and replaces septic tanks in Santa Cruz County?
+
+Wade's Plumbing & Septic repairs and replaces septic tanks in Santa Cruz County. A baffle, lid, or sanitary tee is often a repair. A cracked, leaking, or undersized tank is a replacement. See [septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement). We do not pump tanks. Quotes are free. Call [831.225.4344](tel:+18312254344).
+
+### Do I need a permit to repair or replace a septic tank in Santa Cruz County?
+
+Often yes for replacement, and sometimes for repair. Santa Cruz County Environmental Health requires a sewage disposal permit to install, construct, upgrade, enlarge, replace, repair, abandon, or destroy an onsite wastewater treatment system. Replacement of sanitary tees, effluent filters, and lids is listed as minor maintenance that does not require a permit. Details are on the [septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) page.
+
 ### Do you pump septic tanks?
 
 No. Wade's Plumbing & Septic does not pump septic tanks. We install and repair septic systems and work with your engineer on [engineered septic systems](/service-offerings/engineered-septic-system-installation). Hire a pumping company for routine pumping.
