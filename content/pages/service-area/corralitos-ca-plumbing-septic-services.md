@@ -5,7 +5,7 @@ eyebrow: Corralitos, CA
 order: 50
 image: /images/locations/santa-cruz-plumber.webp
 imageAlt: Corralitos orchard and hillside countryside in Santa Cruz County
-updated: "2026-11-29"
+updated: "2026-12-04"
 ---
 
 Corralitos is apple country, wine country, and quiet hillside living rolled into one, a rural corridor between Watsonville and Aptos where Corralitos Road winds past orchards, tasting rooms, horse properties, and homes on acreage tucked into oak and madrone woodland. Properties here are spread out, often on septic, frequently on wells, and built to take advantage of views that come with slopes, trees, and seasonal creeks.
@@ -19,7 +19,7 @@ Corralitos homes include historic farmhouses, custom builds on multi-acre parcel
 Typical Corralitos plumbing work:
 
 - Leak detection and repair on copper, PEX, and aging galvanized supply systems
-- Drain cleaning and hydro-jetting for kitchen, laundry, and main sewer lines
+- [Drain cleaning](/service-offerings/drain-cleaning) and [hydro jetting](/service-offerings/hydro-jetting) for kitchen, laundry, and main sewer lines
 - Water heater service, including units serving detached guest quarters
 - Well-related pressure problems affecting showers and appliances
 - Fixture installation during kitchen and bathroom remodels in older farmhouses

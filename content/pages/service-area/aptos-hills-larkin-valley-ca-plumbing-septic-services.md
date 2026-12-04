@@ -5,7 +5,7 @@ eyebrow: Aptos Hills-Larkin Valley, CA
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: Equestrian property and oak hills in Aptos Hills-Larkin Valley, California
-updated: "2026-11-29"
+updated: "2026-12-04"
 ---
 
 Aptos Hills-Larkin Valley is one of Santa Cruz County's most distinctive rural communities, expansive oak-studded hills, equestrian properties, and custom homes on multi-acre parcels along Larkin Valley Road and the connecting lanes above Aptos. This is not suburban Aptos; it is horse-country living where private wells, septic systems, and barn plumbing are central to how properties function day to day.
@@ -19,7 +19,7 @@ Properties here include ranch-style homes, architect-designed residences, barns 
 Common plumbing work in Aptos Hills-Larkin Valley:
 
 - Leak detection on supply lines, including underground runs to barns and guest units
-- Drain cleaning and hydro-jetting for main lines serving multiple structures
+- [Drain cleaning](/service-offerings/drain-cleaning) and [hydro jetting](/service-offerings/hydro-jetting) for main lines serving multiple structures
 - Water heater service for main residences and detached ADUs
 - Pressure tank, switch, and well-related troubleshooting when fixtures lose flow
 - Fixture installation during kitchen, bath, and barn remodels

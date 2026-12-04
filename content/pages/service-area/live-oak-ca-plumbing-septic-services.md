@@ -20,7 +20,7 @@ Wade's Plumbing & Septic is family-owned (CSLB #1087260) and works Live Oak dail
 
 Live Oak housing is heterogeneous: slab ranches, raised foundations with crawlspaces, and the occasional hillside property climbing toward the freeway. That mix produces a wide call list:
 
-- **[Drain cleaning](/service-offerings/drain-cleaning)** for kitchen and main lines when roots invade from street trees or backyard oaks
+- **[Drain cleaning](/service-offerings/drain-cleaning) and [hydro jetting](/service-offerings/hydro-jetting)** for kitchen and main lines when roots invade from street trees or backyard oaks
 - **[Water heater service](/service-offerings/water-heater-installation)** in garages and interior closets, some original units well past typical lifespan
 - **[Galvanized and copper supply repairs](/service-offerings/pipe-repair-and-replacement)** where corrosion shows up as discolored water or dropping pressure
 - **Fixture upgrades** for bathrooms never fully remodeled since original construction

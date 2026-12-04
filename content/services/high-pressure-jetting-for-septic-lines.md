@@ -8,7 +8,7 @@ order: 11
 image: >-
   /images/wordpress/close-up-view-of-an-industrial-plumbing-system-featuring-a-pressure-gauge-and-steel-pipes-040c6c.webp
 imageAlt: Industrial plumbing with pressure gauge
-updated: "2026-11-29"
+updated: "2026-12-04"
 ---
 
 High-pressure jetting of septic and effluent lines for Santa Cruz County homes clears roots, sludge, and buildup in the pipes, not the tank. Wade's Plumbing & Septic does not pump tanks. If the line problem points to a new or replacement system, we install it alongside your engineer. Quotes are free, and pricing is a flat rate quoted on site.
@@ -21,7 +21,7 @@ High-pressure jetting of septic and effluent lines for Santa Cruz County homes c
 - A camera that shows roots or sludge in the outlet or distribution lines
 - Recurring backups that snaking does not hold
 
-House drains on a sewer connection are [hydro jetting](/service-offerings/hydro-jetting). A failed field is [leach field repair](/service-offerings/septic-tank-leach-field-repair-and-replacement). Jetting a pipe does not repair soil that no longer percolates.
+House drains on a sewer connection, and the house-to-tank run on a septic property, are [hydro jetting](/service-offerings/hydro-jetting). That page covers when jetting is the right fix, when a broken pipe is not, and how to get a free quote. A failed field is [leach field repair](/service-offerings/septic-tank-leach-field-repair-and-replacement). Jetting a pipe does not repair soil that no longer percolates. Wade's does not pump tanks. A registered liquid waste hauler empties the tank.
 
 ## How septic-line jetting works
 

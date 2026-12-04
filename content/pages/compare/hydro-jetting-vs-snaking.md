@@ -8,7 +8,7 @@ eyebrow: Compare
 order: 41
 image: /images/work/drain-cleaning-equipment.webp
 imageAlt: Drain cleaning equipment used for line clearing
-updated: "2026-12-03"
+updated: "2026-12-04"
 ---
 
 Not every clog needs the same tool. Snaking (cable machines) and hydro jetting both clear drains, but they solve different problems. Choosing wrong usually means the clog comes back in weeks.
@@ -41,7 +41,7 @@ Jetting is not a cure for collapsed, bellied, or broken pipe. That is a repair o
 3. Camera when the story smells like a recurring or structural issue.
 4. Recommend jetting, targeted repair, or [trenchless replacement](/service-offerings/trenchless-sewer-line-replacement) based on evidence, not a package upsell.
 
-The [drain cleaning](/service-offerings/drain-cleaning) service page covers which Santa Cruz County towns we serve, when a clog is one fixture versus the main line, what to have ready for a free quote, and the permit, grease, and wipe rules from county and EPA sources.
+The [hydro jetting](/service-offerings/hydro-jetting) service page covers when jetting is the right fix (and when a broken pipe is not), the visit steps, which Santa Cruz County towns we serve, what to have ready for a free quote, and the permit, grease, and wipe rules from county and EPA sources. [Drain cleaning](/service-offerings/drain-cleaning) is the parent page for a first-time fixture clog.
 
 ## Related services
 

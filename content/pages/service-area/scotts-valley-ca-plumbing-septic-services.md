@@ -20,7 +20,7 @@ Scotts Valley homes often have better-documented plumbing than coastal cottages,
 
 - **Water pressure regulation** when municipal supply enters at high pressure and stresses fixtures uphill
 - **[Water heater replacement](/service-offerings/water-heater-installation)** for standard tanks, power-vent units in garages, and tight closet installations
-- **[Drain cleaning](/service-offerings/drain-cleaning) and camera surveys** along streets lined with mature trees rooting into clay tile
+- **[Drain cleaning](/service-offerings/drain-cleaning), [hydro jetting](/service-offerings/hydro-jetting), and camera surveys** along streets lined with mature trees rooting into clay tile
 - **[Leak detection](/service-offerings/leak-detection) and [pipe repair or replacement](/service-offerings/pipe-repair-and-replacement)** where copper pinholes or polybutylene failures appear during remodels
 - **Drain repairs** in bathrooms added when "builder standard" layouts no longer match household size
 

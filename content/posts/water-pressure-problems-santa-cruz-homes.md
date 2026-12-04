@@ -5,7 +5,7 @@ description: >-
   Santa Cruz County, and when a house-side regulator is the owner's job.
 category: Plumbing Tips
 date: "2026-12-01"
-updated: "2026-12-03"
+updated: "2026-12-04"
 tags:
   - santa cruz county
   - water pressure
@@ -62,7 +62,7 @@ Do not operate the utility's curb or meter valve to take this reading. Use a hou
 
 ## High pressure and the house-side regulator
 
-EPA's WaterSense homes technical sheet says supply mains can reach 100 psi or more. High pressure can damage piping, fixtures, and appliances, raise water use, wear equipment out sooner, and raise the risk of leaks. The Pacific Northwest National Laboratory's Building America guide makes the same point: keeping service pressure at or below 60 psi reduces leaking faucets and the chance of ruptured pipes or hoses.
+EPA's WaterSense homes technical sheet says supply mains can reach 100 psi or more. High pressure can damage piping, fixtures, and appliances, raise water use, wear equipment out sooner, and raise the risk of leaks.
 
 A PRV (also called a pressure regulator) is a spring-loaded valve on the house side of the meter. It holds downstream pressure at a set point even when street pressure moves. EPA describes the common direct-acting type: water is constricted through an inner chamber controlled by an adjustable spring-loaded diaphragm.
 
@@ -145,7 +145,6 @@ Flat rate, quoted on site before work begins. Quotes are free.
 
 - U.S. EPA WaterSense, [Home Maintenance](https://www.epa.gov/watersense/home-maintenance) (service pressure)
 - U.S. EPA WaterSense, [Service Water Pressure technical sheet](https://www.epa.gov/system/files/documents/2023-08/ws-homes-TRM-12-ServiceWaterPressureTechSheet.pdf) (PDF)
-- Pacific Northwest National Laboratory, Building America Solution Center, [Service Water Pressure](https://basc.pnnl.gov/resource-guides/service-water-pressure)
 - California Department of General Services, Building Standards Commission, [California Building Standards Code](https://www.dgs.ca.gov/BSC/Codes) (Title 24, Part 5, California Plumbing Code)
 - Soquel Creek Water District, [Ordinance 25-01, Rules and Regulations for Water Service](https://www.soquelcreekwater.org/Archive/ViewFile/Item/141) (PDF)
 - San Lorenzo Valley Water District, [Rules and Regulations](https://www.slvwd.com/DocumentCenter/View/1875/Rules-and-Regulations-PDF) (PDF), sections 3.08 and 3.09

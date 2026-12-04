@@ -8,7 +8,7 @@ order: 44
 image: >-
   /images/wordpress/close-up-of-a-storm-drain-covered-with-leaves-and-debris-during-rainfall-5ed9d8.webp
 imageAlt: Storm drain covered with debris
-updated: "2026-11-29"
+updated: "2026-12-04"
 ---
 
 A drain line inspection for Santa Cruz County homes is a camera look inside a kitchen, bath, or laundry line so you can see roots, breaks, bellies, or grease before anyone digs. Wade's Plumbing & Septic runs the camera, shows you the footage, and explains whether [drain cleaning](/service-offerings/drain-cleaning), repair, or replacement is the next step. Quotes are free.
@@ -19,7 +19,7 @@ A drain line inspection for Santa Cruz County homes is a camera look inside a ki
 - Gurgling in a nearby sink or tub
 - Odors from a drain that stay after you clean the stopper
 - A remodel that will bury the line under new flooring
-- A camera request after [hydro jetting](/service-offerings/hydro-jetting) so you can see whether the pipe itself is broken
+- A camera request before or after [hydro jetting](/service-offerings/hydro-jetting) so you can see whether the pipe can take jetting, or is broken
 
 The building sewer to the street or tank is a [sewer line inspection](/service-offerings/sewer-line-inspection). This page is the branch lines inside and just outside the house.
 

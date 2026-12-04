@@ -8,7 +8,7 @@ category: Commercial
 order: 21
 image: /images/work/commercial-plumbing-installation.webp
 imageAlt: Commercial plumbing installation
-updated: "2026-12-03"
+updated: "2026-12-04"
 ---
 
 Commercial drain cleaning for Santa Cruz County restaurants, shops, and offices covers kitchen lines, restrooms, and floor drains that clog under daily use. Wade's Plumbing & Septic clears the blockage and, when the line history is unclear, cameras it before recommending the next step. Towns, fixture versus main line, and what to have ready for a free quote are on [residential drain cleaning](/service-offerings/drain-cleaning). Quotes are free.
@@ -21,7 +21,7 @@ Commercial drain cleaning for Santa Cruz County restaurants, shops, and offices 
 - Odors from a grease line or a floor sink
 - A health inspector note about standing water or slow drains
 
-Grease interceptors are [grease trap cleaning](/service-offerings/grease-trap-cleaning). Recurring kitchen clogs after cleaning often need [hydro jetting](/service-offerings/hydro-jetting).
+Grease interceptors are [grease trap cleaning](/service-offerings/grease-trap-cleaning). Recurring kitchen clogs after cleaning often need [hydro jetting](/service-offerings/hydro-jetting), which covers when jetting is the right fix, camera-first checks, and a free quote.
 
 ## How a commercial drain visit works
 

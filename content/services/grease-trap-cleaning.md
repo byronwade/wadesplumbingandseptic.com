@@ -8,7 +8,7 @@ order: 22
 image: >-
   /images/wordpress/industrial-building-facade-with-large-machinery-components-and-pipes-visible-314393.webp
 imageAlt: Industrial building with machinery and pipes
-updated: "2026-11-29"
+updated: "2026-12-04"
 ---
 
 Grease trap cleaning for Santa Cruz County restaurants and commercial kitchens removes fats, oils, and grease so kitchen drains stay open and inspections stay straightforward. Wade's Plumbing & Septic services the interceptor, checks flow, and notes if the trap itself needs repair or replacement. Quotes are free.
@@ -21,7 +21,7 @@ Grease trap cleaning for Santa Cruz County restaurants and commercial kitchens r
 - Backups that start in the kitchen and spare the restrooms
 - A health inspector asking for proof the interceptor was serviced
 
-New interceptors are [grease trap installation](/service-offerings/grease-trap-installation). Kitchen lines beyond the trap are [commercial drain cleaning](/service-offerings/commercial-drain-cleaning).
+New interceptors are [grease trap installation](/service-offerings/grease-trap-installation). Kitchen lines beyond the trap are [commercial drain cleaning](/service-offerings/commercial-drain-cleaning). Recurring grease in those lines often needs [hydro jetting](/service-offerings/hydro-jetting).
 
 ## How a grease trap cleaning visit works
 

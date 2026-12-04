@@ -27,7 +27,7 @@ Davenport's housing stock includes early 1900s cottages, mid-century builds, and
 
 Many Davenport homes draw from wells or older supply configurations rather than Santa Cruz city water. Pressure and sediment issues show up differently than in town. We trace the source before swapping parts.
 
-We provide [leak detection](/service-offerings/leak-detection), [pipe repair](/service-offerings/pipe-repair-and-replacement), drain cleaning, hydro-jetting, camera inspection, fixture work, and water heater service tuned to coastal conditions.
+We provide [leak detection](/service-offerings/leak-detection), [pipe repair](/service-offerings/pipe-repair-and-replacement), [drain cleaning](/service-offerings/drain-cleaning), [hydro jetting](/service-offerings/hydro-jetting), camera inspection, fixture work, and water heater service tuned to coastal conditions.
 
 ## Septic on the North Coast
 

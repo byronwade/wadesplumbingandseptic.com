@@ -584,6 +584,99 @@ test("drain cleaning FAQ schema covers towns, permit, fixture vs main, and quote
 	)
 })
 
+test("hydro jetting FAQ schema covers towns, permit, when it is right, and quote", () => {
+	const service = services.find((item) => item.slug === "hydro-jetting")
+	assert.ok(service)
+	const visible = faqSectionsFor(service.body).flatMap(
+		(section) => section.faqs,
+	)
+	const jetter = visible.find((faq) =>
+		/who does hydro jetting/i.test(faq.question),
+	)
+	assert.ok(jetter, "hydro jetting page should say who does the work")
+	assert.match(jetter.answer, /1087260/)
+	assert.match(jetter.answer, /selected nearby foothill/)
+	assert.match(jetter.answer, /address-specific/)
+	assert.doesNotMatch(
+		jetter.answer,
+		/the other towns on our service areas page/,
+	)
+	const intro = service.body.split(/^## /m)[0] ?? ""
+	assert.match(intro, /selected nearby foothill/)
+	assert.match(intro, /Los Gatos/)
+	assert.match(intro, /Saratoga/)
+	assert.doesNotMatch(intro, /the other towns on our/)
+	const permit = visible.find((faq) =>
+		/need a permit to hydro jet a drain/i.test(faq.question),
+	)
+	assert.ok(permit, "hydro jetting page should answer the permit question")
+	assert.match(permit.answer, /not a pipe replacement/)
+	assert.match(permit.answer, /drainage piping is installed/)
+	const when = visible.find((faq) =>
+		/what is hydro jetting, and when is it the right fix/i.test(faq.question),
+	)
+	assert.ok(when, "hydro jetting page should say when jetting is the right fix")
+	assert.match(when.answer, /pipe is still intact/)
+	const snake = visible.find((faq) =>
+		/snaking and hydro jetting/i.test(faq.question),
+	)
+	assert.ok(snake, "hydro jetting page should explain snaking vs jetting")
+	assert.match(snake.answer, /localized clog/)
+	const broken = visible.find((faq) =>
+		/pipe is broken or collapsed/i.test(faq.question),
+	)
+	assert.ok(
+		broken,
+		"hydro jetting page should say jetting is not a pipe repair",
+	)
+	assert.match(broken.answer, /^No\./)
+	assert.match(broken.answer, /does not fix them/)
+	const pumping = visible.find((faq) =>
+		/septic tank pumping/i.test(faq.question),
+	)
+	assert.ok(pumping, "hydro jetting page should say Wade's does not pump")
+	assert.match(pumping.answer, /^No\./)
+	assert.match(pumping.answer, /does not pump tanks/)
+	assert.match(pumping.answer, /registered liquid waste hauler/)
+	const quote = visible.find((faq) => /quote/i.test(faq.question))
+	assert.ok(quote)
+	assert.match(quote.answer, /Call 831\.225\.4344/)
+	assert.match(
+		quote.answer,
+		/Quotes are free\. Flat-rate pricing, quoted on site before work begins\./,
+	)
+	const schema = serviceFaqJsonLd(visible)
+	assert.ok(schema)
+	const names = schema.mainEntity.map((entry) => entry.name)
+	assert.ok(names.includes(jetter.question), names.join(" | "))
+	assert.ok(names.includes(permit.question), names.join(" | "))
+	assert.ok(names.includes(when.question), names.join(" | "))
+	assert.ok(names.includes(broken.question), names.join(" | "))
+	assert.ok(names.includes(pumping.question), names.join(" | "))
+	assert.ok(
+		visible.length >= 7,
+		`expected a full FAQ set, got ${visible.length}`,
+	)
+	assert.match(service.body, /When is a Plumbing Permit Required/)
+	assert.match(service.body, /Env-FOG-Fats-Oil-Grease/)
+	assert.match(service.body, /Env-ThinkBeforeYouFlush/)
+	assert.match(service.body, /how-care-your-septic-system/)
+	assert.match(service.body, /PumperTruckCompanies/)
+	assert.match(service.body, /Get a Free Quote/)
+	assert.doesNotMatch(
+		service.body,
+		/Satisfaction guaranteed|Since 2005|Fast response/,
+	)
+	assert.doesNotMatch(service.body, /24\s*\/\s*7|same-day|emergency/i)
+	assert.doesNotMatch(service.body, /\$\s*\d/)
+	assert.doesNotMatch(service.body, /\bwe offer septic(?: tank)? pumping\b/i)
+	assert.deepEqual(
+		businessFactIssues(service.body),
+		[],
+		"hydro jetting copy must pass business-fact guards",
+	)
+})
+
 test("leak detection FAQ schema covers towns, permit, meter test, and quote", () => {
 	const service = services.find((item) => item.slug === "leak-detection")
 	assert.ok(service)

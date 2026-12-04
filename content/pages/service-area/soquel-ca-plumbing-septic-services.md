@@ -20,7 +20,7 @@ Soquel's housing stock rewards patience. Flat areas near the drive corridor may 
 
 Common jobs include:
 
-- **[Root-related drain cleaning](/service-offerings/drain-cleaning)** along streets where mature trees line Soquel Creek
+- **[Root-related drain cleaning](/service-offerings/drain-cleaning) and [hydro jetting](/service-offerings/hydro-jetting)** along streets where mature trees line Soquel Creek
 - **[Water heater replacement](/service-offerings/water-heater-installation)** for garage and interior units nearing end of life
 - **[Leak detection](/service-offerings/leak-detection)** under slabs and in crawlspaces where pinholes go unnoticed until the water bill spikes
 - **[Pipe repair and replacement](/service-offerings/pipe-repair-and-replacement)** during remodels that finally unify mismatched plumbing from multiple additions
