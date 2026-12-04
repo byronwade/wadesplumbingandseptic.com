@@ -1,72 +1,98 @@
 ---
 title: "Mount Hermon, CA Plumbing & Septic Services"
 description: >-
-  Mount Hermon plumbing and septic for conference-area homes, seasonal
-  occupancy, private wells, and forested lots near Scotts Valley. Wade's:
-  831.225.4344.
+  Mount Hermon plumbing and septic for conference homes, Association water, and
+  onsite systems. County permits. Wade's, CSLB #1087260. Call 831.225.4344.
 eyebrow: "Mount Hermon, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp
 imageAlt: Forested residential roads near Mount Hermon and Scotts Valley border
-updated: "2026-11-29"
+updated: "2026-12-04"
 ---
 
-Mount Hermon is its own pocket of the Santa Cruz Mountains, tucked off Graham Hill Road between Scotts Valley and the San Lorenzo Valley, shaded by second-growth redwoods, known to most outsiders for the conference grounds and to residents for quiet roads, dark nights, and infrastructure that doesn't behave like town.
+Mount Hermon is its own pocket of the Santa Cruz Mountains, tucked off Graham Hill Road between [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services) and the San Lorenzo Valley. Most outsiders know the conference grounds. Residents know quiet roads, dark nights, and infrastructure that does not behave like town. A system that works in July can struggle in a rainy February when the drainfield is saturated and the house has had guests for a week.
 
-Wade's Plumbing & Septic serves Mount Hermon homeowners who live here full-time and those who maintain a home that sits partially empty between seasons. Both situations stress plumbing and septic differently. A system that works fine in July can struggle in a rainy February when the drainfield is saturated and the house has had guests for a week straight.
+Wade's Plumbing & Septic is a family-owned Santa Cruz County contractor (CSLB #1087260). We serve Mount Hermon homeowners who live here full-time and those who maintain a home that sits partially empty between seasons. Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free. Wade's does not pump septic tanks.
 
-## Plumbing beyond the flatlands
+## Plumbing Wade's does in Mount Hermon
 
-Mount Hermon properties share challenges with Felton and Zayante, with a few local twists:
+Mount Hermon properties share challenges with [Felton](/service-area/felton-ca-plumbing-septic-services) and [Zayante](/service-area/zayante-ca-plumbing-septic-services), with a few local twists: seasonal occupancy near the conference area, tree canopy, and a water system that is not San Lorenzo Valley Water District.
 
-**Private wells and pressure systems.** Many homes rely on well pumps, pressure tanks, and filtration skids that coastal plumbers rarely touch. Short cycling, air locks, and sediment at fixtures often trace back to the well house, not the kitchen faucet.
+- **[Pipe repair and replacement](/service-offerings/pipe-repair-and-replacement)** on aging supply, including owner-side runs from the meter
+- **[Drain cleaning](/service-offerings/drain-cleaning)**, **[hydro jetting](/service-offerings/hydro-jetting)**, and video inspection when redwood roots find clay or Orangeburg pipe
+- **[Water heater installation](/service-offerings/water-heater-installation)** for garage, closet, and exterior tanks
+- **[Leak detection](/service-offerings/leak-detection)** in homes with additions stitched together over decades
+- **Fixture installs** for kitchen and bath remodels in older floor plans
 
-**Seasonal use.** Homes near the conference area may see bursts of occupancy. That spikes water use and septic loading in ways a year-round family of four doesn't. We help owners catch small leaks before they run up a pump bill on an empty house.
+The [winter plumbing checklist](/winter-plumbing-checklist-santa-cruz-homes) covers exposed hose bibs. Mount Hermon's microclimate is milder than Boulder Creek but still mountain country. Hose bibs on the north side of a house can freeze while the south side dries out.
 
-**Tree canopy and moisture.** Roots seek sewer laterals. Crawlspaces stay damp. Hose bibs on the north side of the house freeze while the south side dries out. Mount Hermon's microclimate is milder than Boulder Creek but still mountain country.
+## County permits, Mount Hermon Association water, septic as the default
 
-**Renovation and ADU pressure.** Adding a bathroom or guest unit without upgrading supply lines or septic capacity is a common pain point. We evaluate what's there before you break ground.
+Mount Hermon is unincorporated. Plumbing permits go through **Santa Cruz County Building Permits**, not City of Scotts Valley Building. County Building Permits says a plumbing permit is required when plumbing, gas or drainage piping, a fixture, or water heating or treatment equipment is installed, altered, repaired, or replaced, unless an exemption applies. A plumbing permit is required to replace a water heater. We pull the permit for the work we do.
 
-Services include leak detection, repipes where galvanized has failed, drain cleaning, sewer repair, water heater installation, and well supply troubleshooting.
+County planning documents name **Mount Hermon Association** as a water purveyor in this basin. The County Sustainability Update Draft EIR lists Mount Hermon Association among water agencies serving unincorporated Santa Cruz County. San Lorenzo Valley Water District's 2025 Urban Water Management Plan names Mount Hermon Association as one of the larger purveyors that rely on the Santa Margarita Groundwater Basin, alongside Scotts Valley Water District and SLVWD. SLVWD's About page lists Boulder Creek, Brookdale, Ben Lomond, Lompico, Zayante, Scotts Valley, Manana Woods, and Felton. It does not list Mount Hermon. Confirm the name on your bill. Nearby lots can be SLVWD, Scotts Valley Water District, or private wells.
+
+The Santa Cruz County Sanitation District collects sewer for Live Oak, Capitola, and portions of Aptos and Soquel. Mount Hermon is not on that list. Mount Hermon conference-ground and canyon lots still use Santa Cruz County Environmental Health for septic permits. County Environmental Health requires a sewage disposal permit to install, construct, upgrade, enlarge, replace, repair, abandon, or destroy an onsite wastewater treatment system. Those local rules sit under the county Local Agency Management Program (LAMP) and the State Water Board OWTS Policy.
 
 ## Septic among the trees
 
-Mount Hermon is overwhelmingly on septic, not sewer. Lots are wooded, slopes are moderate to steep, and original systems vary widely in age and design.
+A Graham Hill Road address does not mean a sewer tap. Onsite wastewater is the normal setup here.
 
-We provide:
+- Inspections when buying property or adding a bedroom that increases design flow
+- Drainfield troubleshooting for surfacing effluent, slow drains throughout the house, or alarms on newer systems
+- [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
+- [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems
+- [Engineered septic installation](/service-offerings/engineered-septic-system-installation) when slope, setbacks, or poor percolation limit standard trenches
 
-- **Inspections and certifications** for real estate transactions in a market where buyers ask hard septic questions
-- **Riser and access improvements** so future service doesn't require landscape demolition
-- **Effluent filter cleaning** and alarm checks on newer installs
-- **Drainfield troubleshooting** when surfacing, odors, or whole-house backups point to leach failure
-- **Repairs and replacements**, including paths toward [engineered septic systems](/service-offerings/engineered-septic-system-installation) when Mount Hermon setbacks or soil data limit conventional options
+Perc tests and the design come from your engineer or another qualified professional. Wade's installs to that permitted plan. We work with your engineer. We do not pump tanks. Bedroom and ADU changes are in [adding an ADU on a Santa Cruz County septic](/adding-adu-bedroom-septic-santa-cruz).
 
-Redwood root balls don't stop at the property pin on the map. We've replaced lateral sections where roots cracked pipe a foot from a healthy-looking tree you'd never suspect.
+## Seasonal use, roots, and nearby towns
 
-## Connected to Felton, Scotts Valley, and Zayante
-
-Mount Hermon draws mail from Scotts Valley but lives like the mountains. We routinely work in [Felton](/service-area/felton-ca-plumbing-septic-services), [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services), and [Zayante](/service-area/zayante-ca-plumbing-septic-services), neighbors who share wells, watershed, and septic realities.
-
-Wade's septic work in Mount Hermon is system installation, including engineered systems done alongside your engineer. We do not pump tanks. Conference-ground and hillside systems are still county septic work: Santa Cruz County Environmental Health reviews the permit, and Wade's installs to the plan.
+Homes near the conference area may see bursts of occupancy. That spikes water use and septic loading in ways a year-round household does not. Redwood roots seek laterals. Crawlspaces stay damp. Nearby hubs: [Felton](/service-area/felton-ca-plumbing-septic-services), [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services), and [Zayante](/service-area/zayante-ca-plumbing-septic-services).
 
 ## Frequently Asked Questions
 
 ### Does Wade's Plumbing & Septic serve Mount Hermon?
 
-Yes. Wade's Plumbing & Septic serves Mount Hermon homeowners who live there full-time and those whose homes sit partially empty between seasons.
+Yes. Wade's Plumbing & Septic is a family-owned Santa Cruz County contractor (CSLB #1087260) serving Mount Hermon homeowners who live there full-time and those whose homes sit partially empty between seasons. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
-### Is Mount Hermon on sewer or septic?
+### Are Mount Hermon homes on sewer or septic?
 
-Mount Hermon is overwhelmingly on septic, not sewer. Lots are wooded, slopes are moderate to steep, and original systems vary widely in age and design.
+Septic is the normal setup. The Santa Cruz County Sanitation District does not list Mount Hermon among its collection communities. Onsite wastewater is permitted through Santa Cruz County Environmental Health.
+
+### Who issues plumbing permits in Mount Hermon?
+
+Santa Cruz County Building Permits. Mount Hermon is unincorporated, so this is not a City of Scotts Valley Building job. County Building Permits says a plumbing permit is required to replace a water heater and when piping, fixtures, or water-heating equipment is installed, altered, repaired, or replaced, unless an exemption applies. We pull the permit for the work we do.
+
+### Who supplies drinking water in Mount Hermon?
+
+County planning documents and San Lorenzo Valley Water District's 2025 Urban Water Management Plan name Mount Hermon Association as a water purveyor in this basin. SLVWD's published town list does not include Mount Hermon. Nearby lots can be SLVWD, Scotts Valley Water District, or private wells. Confirm the name on your bill.
 
 ### How does seasonal use affect plumbing in Mount Hermon homes?
 
-Homes near the Mount Hermon conference area may see bursts of occupancy that spike water use and septic loading. Wade's helps owners catch small leaks before they run up a pump bill on an empty house.
+Homes near the conference area may see bursts of occupancy that spike water use and septic loading. Wade's helps owners find leaks and septic problems after a vacant stretch. Wade's does not pump tanks.
 
-### Why do Mount Hermon homes get air or sediment at the faucets?
+### Why do roots keep getting into Mount Hermon drain lines?
 
-In Mount Hermon homes on private wells, short cycling, air locks, and sediment at fixtures often trace back to the well house, not the kitchen faucet.
+Redwood roots find clay or Orangeburg pipe. Wooded lots see recurring root intrusion, especially where downspouts discharge near laterals. Wade's handles clearing, hydro jetting, and video inspection. Broken or collapsed pipe is a repair, not a jetting job.
 
-## Talk to a local team
+### Does Wade's pump septic tanks in Mount Hermon?
 
-Call Wade's Plumbing & Septic at **[831.225.4344](tel:+18312254344)** for Mount Hermon service. Browse [service areas](/service-areas), read about [septic solutions](/septic-solutions), or [contact us](/contact) to describe your home, year-round or seasonal, and we'll recommend a sensible first step. Quotes are free: [Get a Free Quote](/contact#quote).
+No. Wade's does not pump tanks. For routine pumping, contact a septic pumping company. Wade's installs and repairs septic systems with your engineer under Santa Cruz County Environmental Health permits.
+
+## Sources
+
+- Santa Cruz County Building Permits, [When is a Plumbing Permit Required?](https://cdi.santacruzcountyca.gov/UPC/BuildingPermitsSafety/BuildingPermitsIndex/FrequentlyAskedQuestionsAboutBuildingPermits/WhenisaPlumbingPermitRequired.aspx)
+- County of Santa Cruz, [Sustainability Update Draft EIR, 4.16 Utilities and Service Systems](https://cdi.santacruzcountyca.gov/Portals/35/CDI/UnifiedPermitCenter/Get%20Involved/CEQA/Sustainability%20Update%20Draft%20EIR/4.16_Utilities%20DEIR.pdf) (PDF)
+- San Lorenzo Valley Water District, [About Us](https://www.slvwd.com/169/About-Us)
+- San Lorenzo Valley Water District, [2025 Urban Water Management Plan](https://www.slvwd.com/DocumentCenter/View/3199/2025-UWMP---SLVWD) (PDF)
+- Santa Cruz County Sanitation District, [District overview](https://cdi.santacruzcountyca.gov/PublicWorks/SewerWater/SantaCruzCountySanitationDistrict.aspx)
+- Santa Cruz County Environmental Health, [OWTS New Development](https://scceh.com/NewHome/Programs/LandUse/OWTSNewDevelopment.aspx)
+- Santa Cruz County Environmental Health, [Local Agency Management Program](https://scceh.com/NewHome/Programs/LandUse/LocalAgencyManagementProgram.aspx)
+- California State Water Resources Control Board, [Onsite Wastewater Treatment Systems (OWTS) Policy](https://www.waterboards.ca.gov/water_issues/programs/owts/owts_policy.html)
+
+## Serving Mount Hermon
+
+Call 831.225.4344 for plumbing or septic help in Mount Hermon, including nearby [Felton](/service-area/felton-ca-plumbing-septic-services) and [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services). California CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System). Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday. Quotes are free.
+
+[Call 831.225.4344](tel:+18312254344) [Get a Free Quote](/contact#quote)

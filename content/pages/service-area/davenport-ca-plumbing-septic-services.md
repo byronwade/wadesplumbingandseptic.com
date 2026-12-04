@@ -1,8 +1,8 @@
 ---
 title: "Davenport, CA Plumbing & Septic Services"
 description: >-
-  North Coast Davenport plumbing and septic for fog-belt cottages, Highway 1
-  wind, older pipe, and hillside drainfields. Wade's: 831.225.4344.
+  Davenport plumbing and septic for Highway 1 cottages, county water and sewer
+  in town, hillside tanks. Wade's, CSLB #1087260. Call 831.225.4344.
 eyebrow: "Davenport, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
@@ -10,66 +10,91 @@ imageAlt: "Coastal North Coast landscape near Davenport, California along Highwa
 updated: "2026-12-04"
 ---
 
-Davenport sits where the Santa Cruz Mountains meet the Pacific, Highway 1, coastal fog, winter wind, and a scatter of homes that range from historic beach cottages to hillside ranches looking down on the ocean. It doesn't feel like the San Lorenzo Valley, and it shouldn't be serviced like Felton with a salt-air discount. Metal corrodes faster. Foundations shift in marine clay. Septic systems perch on slopes above the dairy flats and creek drainages, permitted under rules that account for coastal soils and seasonal groundwater.
+Davenport sits on Highway 1 where the Santa Cruz Mountains meet the Pacific: fog, winter wind, and a scatter of homes from village cottages to hillside ranches looking down on the ocean. The village is not Felton with a salt-air discount. Metal corrodes faster. Marine clay shifts. Some lots connect to a county sanitation district that also treats drinking water. Others still run a tank and drainfield on the bluff or the dairy flats.
 
-Wade's Plumbing & Septic is a family-owned Santa Cruz County company that works Davenport properties with that coastal-rural lens, not the inland redwood-canyon playbook alone.
+Wade's Plumbing & Septic is a family-owned Santa Cruz County contractor (CSLB #1087260). We serve Davenport homeowners who need a local team that treats coastal access, salt air, and mixed sewer-versus-septic layouts as normal North Coast work. Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free. Wade's does not pump septic tanks.
 
-## Coastal plumbing: fog, salt, and age
+## Plumbing Wade's does in Davenport
 
-Davenport's housing stock includes early 1900s cottages, mid-century builds, and newer homes toward the bluffs and Bonny Doon Road junction. Common calls:
+Davenport housing includes early cottages in the village, mid-century builds, and newer homes toward the bluffs and the Bonny Doon Road junction. Crawlspaces, exterior heaters, and mixed-era pipe are common. We start with what the house actually has.
 
-- **Corroded fixtures and failing shutoffs**, marine air accelerates wear on exposed plumbing
-- **Galvanized and mixed-era pipe** in older walls; reduced flow and pinhole leaks
-- **Water heaters** working harder in uninsulated utility closets against windy exterior walls
-- **Drain issues** in kitchens that haven't been opened up since the last century, grease, roots, and bellied lines
-- **Wind-driven rain intrusion** that masquerades as plumbing leaks around windows, vents, and crawlspace entries
+- **[Pipe repair and replacement](/service-offerings/pipe-repair-and-replacement)** on aging supply, including owner-side runs from a meter or well
+- **[Drain cleaning](/service-offerings/drain-cleaning)**, **[hydro jetting](/service-offerings/hydro-jetting)**, and video inspection when roots, grease, or bellied lines restrict flow
+- **[Water heater installation](/service-offerings/water-heater-installation)** for uninsulated closets and windy exterior walls
+- **[Leak detection](/service-offerings/leak-detection)** when salt air, wind-driven rain, or crawlspace moisture masquerades as a plumbing leak
+- **Fixture installs** for kitchens and baths that have been updated piecemeal over decades
 
-Many Davenport homes draw from wells or older supply configurations rather than Santa Cruz city water. Pressure and sediment issues show up differently than in town. We trace the source before swapping parts.
+County Public Works says Santa Cruz County provides treated drinking water and recycled water only in the Davenport area. If you live elsewhere, your water is not a County of Santa Cruz sanitation account.
 
-We provide [leak detection](/service-offerings/leak-detection), [pipe repair](/service-offerings/pipe-repair-and-replacement), [drain cleaning](/service-offerings/drain-cleaning), [hydro jetting](/service-offerings/hydro-jetting), camera inspection, fixture work, and water heater service tuned to coastal conditions.
+## County permits, DCSD water and sewer, septic outside the district
+
+Davenport is unincorporated. Plumbing permits go through **Santa Cruz County Building Permits**, not a city building department. County Building Permits says a plumbing permit is required when plumbing, gas or drainage piping, a fixture, or water heating or treatment equipment is installed, altered, repaired, or replaced, unless the California Plumbing Code or County ordinance exempts the work. A plumbing permit is required to replace a water heater. We pull the permit for the work we do.
+
+Inside the **Davenport County Sanitation District**, County Public Works provides treated drinking water and sewage collection, treatment, and disposal to the town of Davenport. The district page says it does not serve Santa Cruz, Watsonville, or Scotts Valley city limits, or unincorporated parcels outside its boundaries. Confirm the name on your bill. County Public Works also says drinking water and recycled water services are only provided for the Davenport area.
+
+The County Sustainability Update Draft EIR describes limited City of Santa Cruz Water connections along Highway 1 north of the city, from agreements with landowners along city pipelines. Rural lots also use private wells. We do not pick a winner for a parcel outside the sanitation district. Confirm the name on your bill.
+
+The Santa Cruz County Sanitation District collects sewer for Live Oak, Capitola, and portions of Aptos and Soquel. Davenport is not on that list. Bluff and dairy-flat lots outside the Davenport County Sanitation District still use Santa Cruz County Environmental Health for septic permits. County Environmental Health requires a sewage disposal permit to install, construct, upgrade, enlarge, replace, repair, abandon, or destroy an onsite wastewater treatment system. Those local rules sit under the county Local Agency Management Program (LAMP) and the State Water Board OWTS Policy.
 
 ## Septic on the North Coast
 
-There is no municipal sewer serving most of Davenport's residential spread. **Onsite septic is standard**, from compact systems near the village to larger tanks on agricultural parcels and bluff-top homes with engineered drainage.
+A Highway 1 address does not mean a sewer tap. If you are outside the Davenport County Sanitation District, onsite wastewater is the normal setup.
 
-Coastal septic has its own failure modes:
+- Inspections when buying property or adding a bedroom that increases design flow
+- Drainfield troubleshooting for surfacing effluent, slow drains throughout the house, or alarms on newer systems
+- [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
+- [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems
+- [Engineered septic installation](/service-offerings/engineered-septic-system-installation) when slope, setbacks, or coastal soils limit standard trenches
 
-**Seasonal saturation.** Wet winters raise the water table in creek bottoms and low flats. Drainfields that perk fine in August struggle in February. Whole-house backups during storms often trace to a saturated leach field, not a clogged toilet.
+Perc tests and the design come from your engineer or another qualified professional. Wade's installs to that permitted plan. We work with your engineer. We do not pump tanks. Bedroom and ADU changes are in [adding an ADU on a Santa Cruz County septic](/adding-adu-bedroom-septic-santa-cruz).
 
-**Older unpermitted or grandfathered systems.** Ownership changes often expose tanks with unknown service history. We locate, inspect, and document honestly for buyers and sellers.
+## Salt air, wet winters, and nearby towns
 
-**Slope and setback limits.** Bluff and hillside lots may require [engineered septic systems in Santa Cruz County](/service-offerings/engineered-septic-system-installation) for any major repair or replacement. We coordinate with designers who know coastal review, not inland templates.
-
-**Maintenance access.** Coastal brush grows fast; lids disappear. Risers and mapped access save money on every future tank service.
-
-Wade's septic services include inspections, certifications, filter and baffle service, alarm checks, drainfield evaluation, and [septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed.
-
-## Davenport vs. the mountains inland
-
-Wind exposure, salt air, and marine-layer humidity differentiate Davenport from [Bonny Doon](/service-area/bonny-doon-ca-plumbing-septic-services) ridge homes or [Boulder Creek](/service-area/boulder-creek-ca-plumbing-septic-services) canyons. Freeze risk is lower at the coast; corrosion and moisture intrusion are higher. Septic soils near creeks and the ocean plain behave differently from redwood upland percolation.
-
-We also serve neighbors in [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services) to the south and Bonny Doon to the east, linked by Highway 1 and shared county permitting, distinct in daily living.
-
-Wade's septic work in Davenport is system installation, including engineered systems done alongside your engineer. We do not pump tanks. North Coast parcels sit in unincorporated county, so tank and field permits go through Santa Cruz County Environmental Health's septic program, not a city sewer desk.
+Marine air accelerates wear on exposed fittings. Freeze risk is lower at the coast than in [Boulder Creek](/service-area/boulder-creek-ca-plumbing-septic-services). Wet winters raise the water table in creek bottoms and low flats, so a drainfield that perked in August can struggle in February. Nearby hubs: [Bonny Doon](/service-area/bonny-doon-ca-plumbing-septic-services) and [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services).
 
 ## Frequently Asked Questions
 
 ### Does Wade's Plumbing & Septic serve Davenport?
 
-Yes. Wade's Plumbing & Septic is a family-owned Santa Cruz County company that works Davenport properties with a coastal-rural lens. Call 831.225.4344 for Davenport plumbing or septic service.
+Yes. Wade's Plumbing & Septic is a family-owned Santa Cruz County contractor (CSLB #1087260) serving Davenport homeowners. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
-### Is there sewer service in Davenport?
+### Are Davenport homes on sewer or septic?
 
-There is no municipal sewer serving most of Davenport's residential spread, so onsite septic is standard, from compact systems near the village to larger tanks on agricultural parcels and bluff-top homes.
+Both. The Davenport County Sanitation District provides sewage collection, treatment, and disposal to the town of Davenport for connected customers. Unincorporated parcels outside those district boundaries stay on onsite wastewater through Santa Cruz County Environmental Health.
+
+### Who issues plumbing permits in Davenport?
+
+Santa Cruz County Building Permits. Davenport is unincorporated, so there is no city building department. County Building Permits says a plumbing permit is required to replace a water heater and when piping, fixtures, or water-heating equipment is installed, altered, repaired, or replaced, unless an exemption applies. We pull the permit for the work we do.
+
+### Who supplies drinking water in Davenport?
+
+Davenport County Sanitation District treated water for published town connections. County Public Works says the County provides drinking water and recycled water only in the Davenport area. Limited City of Santa Cruz Water connections exist along Highway 1 north of the city. Rural lots also use private wells. Confirm the name on your bill.
 
 ### Why do Davenport septic systems back up in winter?
 
-Wet winters raise the water table in Davenport's creek bottoms and low flats, so drainfields that perk fine in August can struggle in February. Whole-house backups during storms often trace to a saturated leach field, not a clogged toilet.
+Wet winters raise the water table in Davenport creek bottoms and low flats, so drainfields that perk in August can struggle in February. Whole-house backups during storms often trace to a saturated leach field, not a clogged toilet.
 
 ### How does the coast affect plumbing in Davenport homes?
 
-In Davenport, marine air accelerates wear on exposed plumbing, leading to corroded fixtures and failing shutoffs. Freeze risk is lower at the coast, but corrosion and moisture intrusion are higher.
+Marine air accelerates wear on exposed plumbing, leading to corroded fixtures and failing shutoffs. Freeze risk is lower at the coast than inland, but corrosion and moisture intrusion are higher.
 
-## North Coast service without the runaround
+### Does Wade's pump septic tanks in Davenport?
 
-For Davenport plumbing or septic, call Wade's at **[831.225.4344](tel:+18312254344)**. Explore all communities on [service areas](/service-areas), read [septic solutions](/septic-solutions), or [contact us](/contact) with your address and symptoms. We'll tell you whether it's plumbing, septic, or both before we head up Highway 1. Quotes are free: [Get a Free Quote](/contact#quote).
+No. Wade's does not pump tanks. For routine pumping, contact a septic pumping company. Wade's installs and repairs septic systems with your engineer under Santa Cruz County Environmental Health permits.
+
+## Sources
+
+- Santa Cruz County Building Permits, [When is a Plumbing Permit Required?](https://cdi.santacruzcountyca.gov/UPC/BuildingPermitsSafety/BuildingPermitsIndex/FrequentlyAskedQuestionsAboutBuildingPermits/WhenisaPlumbingPermitRequired.aspx)
+- Davenport County Sanitation District, [District overview](https://cdi.santacruzcountyca.gov/PublicWorks/SewerWater/DavenportCountySanitationDistrict.aspx)
+- County of Santa Cruz, [Sewer and Water](https://cdi.santacruzcountyca.gov/PublicWorks/SewerWater.aspx)
+- County of Santa Cruz, [Sustainability Update Draft EIR, 4.16 Utilities and Service Systems](https://cdi.santacruzcountyca.gov/Portals/35/CDI/UnifiedPermitCenter/Get%20Involved/CEQA/Sustainability%20Update%20Draft%20EIR/4.16_Utilities%20DEIR.pdf) (PDF)
+- Santa Cruz County Sanitation District, [District overview](https://cdi.santacruzcountyca.gov/PublicWorks/SewerWater/SantaCruzCountySanitationDistrict.aspx)
+- Santa Cruz County Environmental Health, [OWTS New Development](https://scceh.com/NewHome/Programs/LandUse/OWTSNewDevelopment.aspx)
+- Santa Cruz County Environmental Health, [Local Agency Management Program](https://scceh.com/NewHome/Programs/LandUse/LocalAgencyManagementProgram.aspx)
+- California State Water Resources Control Board, [Onsite Wastewater Treatment Systems (OWTS) Policy](https://www.waterboards.ca.gov/water_issues/programs/owts/owts_policy.html)
+
+## Serving Davenport
+
+Call 831.225.4344 for plumbing or septic help in Davenport, including nearby [Bonny Doon](/service-area/bonny-doon-ca-plumbing-septic-services). California CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System). Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday. Quotes are free.
+
+[Call 831.225.4344](tel:+18312254344) [Get a Free Quote](/contact#quote)

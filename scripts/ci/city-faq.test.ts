@@ -159,6 +159,91 @@ const deepTowns = [
 			"owts_policy.html",
 		],
 	},
+	{
+		file: "davenport-ca-plumbing-septic-services.md",
+		unique:
+			"Bluff and dairy-flat lots outside the Davenport County Sanitation District still use",
+		sources: [
+			"DavenportCountySanitationDistrict",
+			"LocalAgencyManagementProgram",
+			"owts_policy.html",
+		],
+	},
+	{
+		file: "la-selva-beach-ca-plumbing-septic-services.md",
+		unique:
+			"La Selva Beach lots outside Place de Mer and the named beach CSAs still use",
+		sources: [
+			"soquelcreekwater.org/242/Facts-Figures-Maps",
+			"CSA02-PlacedeMer",
+			"LocalAgencyManagementProgram",
+			"owts_policy.html",
+		],
+	},
+	{
+		file: "rio-del-mar-ca-plumbing-septic-services.md",
+		unique:
+			"Inland and bluff Rio Del Mar lots that missed the coastal sewer main still use",
+		sources: [
+			"soquelcreekwater.org/242/Facts-Figures-Maps",
+			"soquelcreekwater.org/238/Water-Hardness",
+			"LocalAgencyManagementProgram",
+			"owts_policy.html",
+		],
+	},
+	{
+		file: "freedom-ca-plumbing-septic-services.md",
+		unique:
+			"Freedom parcels outside the Freedom County Sanitation District still use",
+		sources: [
+			"FreedomCountySanitationDistrict",
+			"watsonville.gov/714/Water-Division",
+			"LocalAgencyManagementProgram",
+			"owts_policy.html",
+		],
+	},
+	{
+		file: "twin-lakes-ca-plumbing-septic-services.md",
+		unique:
+			"Bluff-top Twin Lakes parcels off the Live Oak collection grid still use",
+		sources: [
+			"SantaCruzCountySanitationDistrict",
+			"GP_AppL_%20PublicServiceProviders_FINAL.pdf",
+			"LocalAgencyManagementProgram",
+			"owts_policy.html",
+		],
+	},
+	{
+		file: "pasatiempo-ca-plumbing-septic-services.md",
+		unique:
+			"Pasatiempo hillside lots outside Rolling Woods and Woods Cove still use",
+		sources: [
+			"CSA10-RollingWoods",
+			"4.16_Utilities%20DEIR.pdf",
+			"LocalAgencyManagementProgram",
+			"owts_policy.html",
+		],
+	},
+	{
+		file: "mount-hermon-ca-plumbing-septic-services.md",
+		unique: "Mount Hermon conference-ground and canyon lots still use",
+		sources: [
+			"2025-UWMP---SLVWD",
+			"4.16_Utilities%20DEIR.pdf",
+			"LocalAgencyManagementProgram",
+			"owts_policy.html",
+		],
+	},
+	{
+		file: "aptos-hills-larkin-valley-ca-plumbing-septic-services.md",
+		unique: "Equestrian oak-hill lots above Larkin Valley Road still use",
+		sources: [
+			"4.16_Utilities%20DEIR.pdf",
+			"GP_AppL_%20PublicServiceProviders_FINAL.pdf",
+			"LocalAgencyManagementProgram",
+			"owts_policy.html",
+		],
+	},
 ] as const
 
 // City pages answer the questions people ask assistants about their town.

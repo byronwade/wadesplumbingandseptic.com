@@ -1,75 +1,97 @@
 ---
-title: Freedom, CA Plumbing & Septic Services
-description: "Plumbing and septic service in Freedom, CA: ag lands, rural lots, and Freedom Blvd corridor. Wade's serves south Santa Cruz County. Call 831.225.4344."
-eyebrow: Freedom, CA
+title: "Freedom, CA Plumbing & Septic Services"
+description: >-
+  Freedom plumbing and septic for Freedom Blvd lots, county sewer where
+  connected, remaining tanks. Wade's, CSLB #1087260. Call 831.225.4344.
+eyebrow: "Freedom, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp
 imageAlt: Rural south Santa Cruz County landscape near Freedom, California
 updated: "2026-12-04"
 ---
 
-Freedom sits in the heart of south Santa Cruz County farm country, flat Pajaro Valley bottomlands mixed with older residential pockets along Freedom Boulevard and scattered rural parcels west toward the foothills. Most properties here are not on municipal sewer. Wells, septic systems, and agricultural water lines are everyday infrastructure, and when something fails, you need a crew that understands how this corridor actually works.
+Freedom sits in south Santa Cruz County farm country: Pajaro Valley bottomlands mixed with older residential pockets along Freedom Boulevard and scattered rural parcels west toward the foothills. Some lots connect to a county sanitation district that sends flow to the City of Watsonville plant. Others still run wells, septic systems, and agricultural water lines as everyday infrastructure.
 
-Wade's Plumbing & Septic serves Freedom homeowners, renters, and small commercial properties throughout Santa Cruz County. We diagnose problems on-site, explain what we find in plain language, and complete repairs without upselling work you do not need.
+Wade's Plumbing & Septic is a family-owned Santa Cruz County contractor (CSLB #1087260). We serve Freedom homeowners, renters, and small commercial properties who need a crew that understands how this corridor actually works. Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free. Wade's does not pump septic tanks.
 
-## Plumbing services in Freedom
+## Plumbing Wade's does in Freedom
 
-Freedom homes range from mid-century ranch houses near the Watsonville border to farmworker housing, small shops, and larger acreage with outbuildings. That variety means plumbing problems show up in different forms, galvanized supply lines corroding in older walls, irrigation cross-connections affecting domestic water, or guest-unit plumbing added without proper venting.
+Freedom homes range from mid-century ranch houses near the Watsonville border to small shops and larger acreage with outbuildings. Galvanized supply, irrigation cross-connections, and guest-unit plumbing added without proper venting show up in different forms.
 
-We regularly help Freedom customers with:
+- **[Pipe repair and replacement](/service-offerings/pipe-repair-and-replacement)** on aging copper or galvanized pipe
+- **[Drain cleaning](/service-offerings/drain-cleaning)**, **[hydro jetting](/service-offerings/hydro-jetting)**, and video inspection for kitchen, bathroom, and floor drains
+- **[Water heater installation](/service-offerings/water-heater-installation)** when scale from local groundwater shortens tank life
+- **[Leak detection](/service-offerings/leak-detection)** on supply lines, including slab and crawlspace leaks
+- **Fixture, toilet, and hose-bib work** tied to yard irrigation or ag-adjacent plumbing
 
-- Leak detection and repair on supply lines, including slab and crawlspace leaks
-- [Drain cleaning](/service-offerings/drain-cleaning), snaking, and [hydro jetting](/service-offerings/hydro-jetting) for kitchen, bathroom, and floor drains
-- Water heater repair and replacement, including tankless units for remodeled homes
-- Fixture, toilet, and garbage disposal installation and repair
-- Re-piping sections of aging copper or galvanized pipe
-- Backflow and hose-bib issues tied to yard irrigation or ag-adjacent plumbing
+City of Watsonville Water Division says it serves Watsonville and parts of unincorporated Santa Cruz County. Confirm the name on your bill. Rural lots also use private wells. Pressure and sediment issues that look like a plumbing problem sometimes trace back to the well system.
 
-Because many Freedom properties rely on private wells, we pay attention to pressure fluctuations, sediment in lines, and how pump cycling affects fixtures, symptoms that look like a plumbing problem but sometimes trace back to the well system.
+## County permits, Watsonville-area water, sewer in the district only
 
-## Septic services in Freedom
+Freedom is unincorporated. Plumbing permits go through **Santa Cruz County Building Permits**, not City of Watsonville Building. County Building Permits says a plumbing permit is required when plumbing, gas or drainage piping, a fixture, or water heating or treatment equipment is installed, altered, repaired, or replaced, unless an exemption applies. A plumbing permit is required to replace a water heater. We pull the permit for the work we do.
 
-Septic is the norm in Freedom. Lots are often large enough for conventional leach fields, but Pajaro Valley clay and high groundwater in low areas can shorten field life or cause surfacing effluent after heavy winter rains. Older tanks may lack risers, effluent filters, or accurate as-built records.
+Drinking water for many Freedom addresses is **City of Watsonville Water**. The Water Division page says the city serves Watsonville and parts of unincorporated Santa Cruz County. The County Sustainability Update Draft EIR describes City of Watsonville unincorporated service in the Pajaro Valley grouping as reaching from Corralitos on the north to Pajaro Dunes on the south. Rural parcels also use private wells. We do not pick a winner for every lot. Confirm the name on your bill.
 
-Wade's provides full septic support for Freedom properties:
+The **Freedom County Sanitation District** provides sewage collection for connected customers in the Freedom area and sends that flow to the City of Watsonville wastewater treatment plant on Beach Street. The district page says it does not serve Santa Cruz, Watsonville, or Scotts Valley city limits, or unincorporated parcels outside its boundaries. Freedom parcels outside the Freedom County Sanitation District still use Santa Cruz County Environmental Health for septic permits. County Environmental Health requires a sewage disposal permit to install, construct, upgrade, enlarge, replace, repair, abandon, or destroy an onsite wastewater treatment system. Those local rules sit under the county Local Agency Management Program (LAMP) and the State Water Board OWTS Policy.
 
-- Inspections for real estate transactions, refinancing, and county compliance
-- Effluent filter cleaning, riser installation, and alarm troubleshooting
-- Leach field evaluation when drains slow or odors appear
-- Repairs and replacements for failing tanks, broken baffles, and saturated drainfields
+## Septic outside the collection zones
 
-If you are buying or selling along Freedom Boulevard or on surrounding ag-residential parcels, a septic inspection before closing can prevent costly surprises. We document what we find and walk you through realistic next steps.
+A Freedom Boulevard address does not mean a sewer tap. Confirm connection type before you budget a remodel.
 
-## Local conditions in Freedom
+- Inspections when buying property or adding a bedroom that increases design flow
+- Drainfield troubleshooting for surfacing effluent, slow drains throughout the house, or alarms on newer systems
+- [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
+- [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems
+- [Engineered septic installation](/service-offerings/engineered-septic-system-installation) when Pajaro Valley clay, groundwater, or setbacks limit standard trenches
 
-Freedom's mix of agricultural zoning and residential use creates specific challenges. Fertilizer and irrigation runoff can affect drainage patterns near fields. Older systems installed decades ago may not meet current Santa Cruz County setbacks. Seasonal groundwater rise in winter can stress marginal leach fields that performed fine in summer.
+Perc tests and the design come from your engineer or another qualified professional. Wade's installs to that permitted plan. We work with your engineer. We do not pump tanks. Bedroom and ADU changes are in [adding an ADU on a Santa Cruz County septic](/adding-adu-bedroom-septic-santa-cruz).
 
-Hard water from local wells is common, which accelerates scale buildup in water heaters and fixtures. Tree roots from windbreak plantings and orchard edges occasionally invade sewer laterals and septic lines on larger lots.
+## Clay, winter groundwater, and nearby towns
 
-We factor these conditions into every Freedom service call, not generic advice, but recommendations shaped by what we see in south county every week.
-
-Wade's septic work in Freedom is system installation, including engineered systems done alongside your engineer. We do not pump tanks. Pajaro Valley clay and groundwater make many replacements a Santa Cruz County Environmental Health septic-program review, not a like-for-like backyard swap.
-
-Freedom homes on well water often need [water heater installation](/service-offerings/water-heater-installation) for scale-related failures, [septic tank inspection](/service-offerings/septic-tank-inspection-and-assessment) before a sale, and [drain cleaning](/service-offerings/drain-cleaning) when kitchen lines load up during harvest season. If a field has to be replaced, see [septic system installation](/service-offerings/septic-system-installation).
+Pajaro Valley clay and high groundwater in low areas can shorten field life or cause surfacing effluent after heavy winter rains. Hard water from local wells accelerates scale in heaters and fixtures. Windbreak and orchard roots find laterals on larger lots. Nearby hubs: [Watsonville](/service-area/watsonville-ca-plumbing-septic-services), [Amesti](/service-area/amesti-ca-plumbing-septic-services), [Corralitos](/service-area/corralitos-ca-plumbing-septic-services), and [Interlaken](/service-area/interlaken-ca-plumbing-septic-services).
 
 ## Frequently Asked Questions
 
 ### Does Wade's Plumbing & Septic serve Freedom?
 
-Yes. Wade's Plumbing & Septic serves Freedom homeowners, renters, and small commercial properties as part of its work throughout Santa Cruz County.
+Yes. Wade's Plumbing & Septic is a family-owned Santa Cruz County contractor (CSLB #1087260) serving Freedom homeowners, renters, and small commercial properties. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 ### Are Freedom properties on sewer or septic?
 
-Septic is the norm in Freedom, and most properties there are not on municipal sewer. Wells, septic systems, and agricultural water lines are everyday infrastructure.
+Both. The Freedom County Sanitation District collects sewer for connected customers in the Freedom area and sends that flow to the City of Watsonville plant. Parcels outside those district boundaries stay on onsite wastewater through Santa Cruz County Environmental Health. Confirm what serves the parcel.
+
+### Who issues plumbing permits in Freedom?
+
+Santa Cruz County Building Permits. Freedom is unincorporated, so this is not a City of Watsonville Building job. County Building Permits says a plumbing permit is required to replace a water heater and when piping, fixtures, or water-heating equipment is installed, altered, repaired, or replaced, unless an exemption applies. We pull the permit for the work we do.
+
+### Who supplies drinking water in Freedom?
+
+City of Watsonville Water for many unincorporated Pajaro Valley addresses. The Water Division says it serves Watsonville and parts of unincorporated Santa Cruz County. Rural lots also use private wells. Confirm the name on your bill.
 
 ### Why do leach fields struggle after winter rains in Freedom?
 
-Pajaro Valley clay and high groundwater in low areas can shorten leach field life in Freedom or cause surfacing effluent after heavy winter rains. Seasonal groundwater rise can also stress marginal leach fields that performed fine in summer.
+Pajaro Valley clay and high groundwater in low areas can shorten leach field life or cause surfacing effluent after heavy winter rains. Seasonal groundwater rise can also stress marginal leach fields that performed in summer.
 
 ### Should I get a septic inspection when buying a home in Freedom?
 
-A septic inspection before closing can prevent costly surprises when buying or selling along Freedom Boulevard or on surrounding ag-residential parcels. Wade's documents what it finds and walks you through realistic next steps.
+A septic inspection before closing can prevent surprises when buying or selling along Freedom Boulevard or on surrounding ag-residential parcels. Wade's documents what it finds. Wade's does not pump tanks.
 
-## Schedule service in Freedom
+### Does Wade's pump septic tanks in Freedom?
 
-For plumbing or septic help in Freedom, call Wade's Plumbing & Septic at [831.225.4344](tel:+18312254344). We serve Santa Cruz County from our local base. Call Monday to Friday, 9:00 AM to 5:00 PM to get on the schedule. Quotes are free: [Get a Free Quote](/contact#quote).
+No. Wade's does not pump tanks. For routine pumping, contact a septic pumping company. Wade's installs and repairs septic systems with your engineer under Santa Cruz County Environmental Health permits.
+
+## Sources
+
+- Santa Cruz County Building Permits, [When is a Plumbing Permit Required?](https://cdi.santacruzcountyca.gov/UPC/BuildingPermitsSafety/BuildingPermitsIndex/FrequentlyAskedQuestionsAboutBuildingPermits/WhenisaPlumbingPermitRequired.aspx)
+- Freedom County Sanitation District, [District overview](https://cdi.santacruzcountyca.gov/PublicWorks/SewerWater/FreedomCountySanitationDistrict.aspx)
+- City of Watsonville, [Water Division](https://www.watsonville.gov/714/Water-Division)
+- County of Santa Cruz, [Sustainability Update Draft EIR, 4.16 Utilities and Service Systems](https://cdi.santacruzcountyca.gov/Portals/35/CDI/UnifiedPermitCenter/Get%20Involved/CEQA/Sustainability%20Update%20Draft%20EIR/4.16_Utilities%20DEIR.pdf) (PDF)
+- Santa Cruz County Environmental Health, [OWTS New Development](https://scceh.com/NewHome/Programs/LandUse/OWTSNewDevelopment.aspx)
+- Santa Cruz County Environmental Health, [Local Agency Management Program](https://scceh.com/NewHome/Programs/LandUse/LocalAgencyManagementProgram.aspx)
+- California State Water Resources Control Board, [Onsite Wastewater Treatment Systems (OWTS) Policy](https://www.waterboards.ca.gov/water_issues/programs/owts/owts_policy.html)
+
+## Serving Freedom
+
+Call 831.225.4344 for plumbing or septic help in Freedom, including nearby [Watsonville](/service-area/watsonville-ca-plumbing-septic-services) and [Amesti](/service-area/amesti-ca-plumbing-septic-services). California CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System). Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday. Quotes are free.
+
+[Call 831.225.4344](tel:+18312254344) [Get a Free Quote](/contact#quote)
