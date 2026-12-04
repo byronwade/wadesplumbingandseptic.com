@@ -6,10 +6,82 @@ import test from "node:test"
 import matter from "gray-matter"
 
 import { splitContentBands } from "../../lib/content-conversion"
-import { extractFaqPairs } from "../../lib/seo"
+import { extractFaqPairs, heldFaqClaim } from "../../lib/seo"
+import { businessFactIssues } from "./business-facts"
 
 const dir = path.join("content", "pages", "service-area")
 const files = fs.readdirSync(dir).filter((name) => name.endsWith(".md"))
+
+const coreServiceHrefs = [
+	"/service-offerings/drain-cleaning",
+	"/service-offerings/hydro-jetting",
+	"/service-offerings/leak-detection",
+	"/service-offerings/pipe-repair-and-replacement",
+	"/service-offerings/water-heater-installation",
+	"/service-offerings/septic-system-installation",
+	"/service-offerings/engineered-septic-system-installation",
+	"/service-offerings/septic-tank-repair-and-replacement",
+] as const
+
+// Highest-value town hubs refreshed to the service-page local-SEO bar. Other
+// towns keep the lighter FAQ floor (3) from the earlier town pass.
+const deepTowns = [
+	{
+		file: "santa-cruz-ca-plumbing-septic-services.md",
+		unique:
+			"Remaining septic parcels inside and around the city still use Santa Cruz County Environmental Health",
+		sources: [
+			"santacruzca.gov/Government/City-Departments/Community-Development/Building-Safety",
+			"santacruzca.gov/Government/City-Departments/Water-Department",
+			"City-Sanitary-Sewer-System",
+		],
+	},
+	{
+		file: "watsonville-ca-plumbing-septic-services.md",
+		unique:
+			"Rural and ag-adjacent parcels outside city sewer use the Santa Cruz County Environmental Health septic program",
+		sources: [
+			"watsonville.gov/150/Building-Division",
+			"watsonville.gov/714/Water-Division",
+			"watsonville.gov/816/Sewer",
+		],
+	},
+	{
+		file: "scotts-valley-ca-plumbing-septic-services.md",
+		unique:
+			"Hillside lots on the city edge that stay on septic are permitted through the Santa Cruz County Environmental Health septic program",
+		sources: ["scottsvalley.gov/208/Building-Department", "svwd.org/About"],
+	},
+	{
+		file: "aptos-ca-plumbing-septic-services.md",
+		unique: "including hillside and Larkin Valley parcels",
+		sources: [
+			"soquelcreekwater.org/242/Facts-Figures-Maps",
+			"soquelcreekwater.org/238/Water-Hardness",
+		],
+	},
+	{
+		file: "capitola-ca-plumbing-septic-services.md",
+		unique:
+			"A few remaining parcels on the city edge still use onsite wastewater",
+		sources: ["cityofcapitola.gov/355/Building-Permit-and-Applications"],
+	},
+	{
+		file: "live-oak-ca-plumbing-septic-services.md",
+		unique:
+			"Unincorporated Live Oak parcels that stayed on septic keep using onsite wastewater until the owner connects",
+		sources: [
+			"GP_AppL_%20PublicServiceProviders_FINAL.pdf",
+			"soquelcreekwater.org/242/Facts-Figures-Maps",
+		],
+	},
+	{
+		file: "soquel-ca-plumbing-septic-services.md",
+		unique:
+			"Creek-side and mountain-edge parcels, even when the village feels suburban",
+		sources: ["soquelcreekwater.org/242/Facts-Figures-Maps"],
+	},
+] as const
 
 // City pages answer the questions people ask assistants about their town.
 // The same section feeds the FAQPage markup in components/content-page.tsx.
@@ -35,3 +107,75 @@ for (const file of files) {
 		}
 	})
 }
+
+test("deep town hubs keep distinct local facts, six to eight FAQs, and sources", () => {
+	const bodies = new Map<string, string>()
+	for (const town of deepTowns) {
+		const raw = fs.readFileSync(path.join(dir, town.file), "utf8")
+		const { content } = matter(raw)
+		bodies.set(town.file, content)
+
+		assert.equal(
+			businessFactIssues(content).length,
+			0,
+			`${town.file}: ${businessFactIssues(content).join("; ")}`,
+		)
+		assert.match(content, /831\.225\.4344/, town.file)
+		assert.match(content, /Get a Free Quote/, town.file)
+		assert.match(content, /does not pump/, town.file)
+		assert.match(content, /^## Sources$/m, town.file)
+		assert.match(
+			content,
+			/scceh\.com\/NewHome\/Programs\/LandUse\/OWTSNewDevelopment/,
+			town.file,
+		)
+		assert.match(
+			content,
+			new RegExp(town.unique.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")),
+		)
+		for (const source of town.sources) {
+			assert.ok(content.includes(source), `${town.file} missing ${source}`)
+		}
+		for (const href of coreServiceHrefs) {
+			assert.ok(content.includes(href), `${town.file} missing ${href}`)
+		}
+
+		const { sections } = splitContentBands(content)
+		const faq = sections.find(
+			(section) => section.heading === "Frequently Asked Questions",
+		)
+		assert.ok(faq, `${town.file} missing FAQ heading`)
+		const pairs = extractFaqPairs(faq!.body)
+		assert.ok(
+			pairs.length >= 6 && pairs.length <= 8,
+			`${town.file}: expected 6 to 8 local FAQs, got ${pairs.length}`,
+		)
+		const pumping = pairs.find((pair) =>
+			/pump septic tanks/i.test(pair.question),
+		)
+		assert.ok(pumping, `${town.file} missing not-pumping FAQ`)
+		assert.match(pumping!.answer, /^No\./)
+		for (const pair of pairs) {
+			assert.doesNotMatch(
+				`${pair.question} ${pair.answer}`,
+				heldFaqClaim,
+				`${town.file}: ${pair.question}`,
+			)
+			assert.doesNotMatch(
+				`${pair.question} ${pair.answer}`,
+				/Satisfaction guaranteed|Since 2005|Fast response|24\s*\/\s*7|\bemergenc(?:y|ies)\b/i,
+			)
+		}
+	}
+
+	for (const town of deepTowns) {
+		const hits = [...bodies.entries()].filter(([, body]) =>
+			body.includes(town.unique),
+		)
+		assert.equal(
+			hits.length,
+			1,
+			`${town.unique} leaked into ${hits.map(([file]) => file).join(", ")}`,
+		)
+	}
+})

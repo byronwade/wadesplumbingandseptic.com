@@ -1,8 +1,9 @@
 ---
 title: "Scotts Valley, CA Plumbing & Septic Services"
 description: >-
-  Scotts Valley plumbing & septic, Granite Creek, Skypark, hillside septics &
-  suburban sewers. Wade's 831.225.4344, CSLB #1087260.
+  Scotts Valley plumbing and septic for Granite Creek, Skypark, and hillside
+  lots. City building, SVWD or SLVWD water. Wade's, CSLB #1087260. Call
+  831.225.4344.
 eyebrow: "Scotts Valley, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
@@ -10,64 +11,89 @@ imageAlt: Redwood hillside near Scotts Valley residential neighborhoods
 updated: "2026-12-04"
 ---
 
-Scotts Valley reads suburban on a map but behaves like a mountain town once you leave the Highway 17 corridor. Granite Creek, Skypark, and the neighborhoods threading toward Mount Hermon and Felton mix 1970s tract homes, 1990s builds, and wooded lots where the sewer main ends and septic responsibility begins. Elevation and pine-redwood root systems shape plumbing problems as much as pipe age.
+Scotts Valley reads suburban on a map but behaves like a mountain town once you leave the Highway 17 corridor. Granite Creek, Skypark, and the neighborhoods threading toward [Mount Hermon](/service-area/mount-hermon-ca-plumbing-septic-services) and [Felton](/service-area/felton-ca-plumbing-septic-services) mix 1970s tract homes, 1990s builds, and wooded lots where the sewer main ends and septic responsibility begins. Elevation and pine-redwood root systems shape plumbing problems as much as pipe age.
 
-Wade's Plumbing & Septic is family-owned, Santa Cruz County-based, and licensed (CSLB #1087260). We serve Scotts Valley homeowners who want clear explanations (not upsells), when a pressure issue might be a PRV, a partially closed valve, or a line compromised by roots.
+Wade's Plumbing & Septic is family-owned, Santa Cruz County-based, and licensed (CSLB #1087260). We serve Scotts Valley homeowners who want a clear explanation when a pressure issue might be a PRV, a partially closed valve, or a line compromised by roots. Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free. Wade's does not pump septic tanks.
 
-## Suburban Supply Lines and Hillside Access
+## Plumbing Wade's does in Scotts Valley
 
-Scotts Valley homes often have better-documented plumbing than coastal cottages, but that does not mean trouble-free. We frequently work on:
+Scotts Valley homes often have better-documented plumbing than coastal cottages, but that does not mean trouble-free. Municipal supply can enter at high pressure on uphill streets, which stresses fixtures if the pressure regulator has failed. Garage conversions and ADUs are common as families grow. We verify that existing lines and water heaters can handle added fixtures, or flag what needs upgrading before drywall closes.
 
-- **Water pressure regulation** when municipal supply enters at high pressure and stresses fixtures uphill
-- **[Water heater replacement](/service-offerings/water-heater-installation)** for standard tanks, power-vent units in garages, and tight closet installations
-- **[Drain cleaning](/service-offerings/drain-cleaning), [hydro jetting](/service-offerings/hydro-jetting), and camera surveys** along streets lined with mature trees rooting into clay tile
+- **Water pressure regulation** when supply enters too high and hammers fixtures uphill
+- **[Water heater installation](/service-offerings/water-heater-installation)** for standard tanks, power-vent units in garages, and tight closet installations
+- **[Drain cleaning](/service-offerings/drain-cleaning)**, **[hydro jetting](/service-offerings/hydro-jetting)**, and camera surveys along streets lined with mature trees rooting into clay tile
 - **[Leak detection](/service-offerings/leak-detection) and [pipe repair or replacement](/service-offerings/pipe-repair-and-replacement)** where copper pinholes or polybutylene failures appear during remodels
-- **Drain repairs** in bathrooms added when "builder standard" layouts no longer match household size
+- **Drain repairs** in bathrooms added when the original builder layout no longer matches household size
 
-Garage conversions and ADUs are common as families grow. We verify that existing lines and water heaters can handle added fixtures, or flag what needs upgrading before drywall closes.
+Inland Scotts Valley sees colder overnight lows than the coast, occasionally enough to threaten exposed hose bibs and poorly insulated lines in crawlspaces. The [winter plumbing checklist](/winter-plumbing-checklist-santa-cruz-homes) covers those exposed fittings.
 
-## Sewer in Town, Septic on the Edges
+## City building, two water districts, sewer and septic
 
-Much of Scotts Valley's core connects to city sewer, especially around the commercial corridor and established subdivisions. Parcels bordering open space toward Pasatiempo, the north end of town, or roads climbing toward Mount Hermon may still use septic tanks and drainfields.
+Inside city limits, plumbing permits are a **City of Scotts Valley Building Department** job. Applications go through the city's permit portal. The city is separate from the water district. We pull the permit for the work we do.
 
-Our wastewater services include:
+Most addresses are **Scotts Valley Water District** customers. SVWD says it serves about 10,700 people through 4,200 connections across about six square miles, including most of the city and a portion of unincorporated land north of town. It is managed separately from the city. Notable exceptions inside city limits, mainly south of Mount Hermon Road (Pasatiempo Pines, Manana Woods, Vista Del Lago, and Spring Lakes Mobile Home Parks), are **San Lorenzo Valley Water District** accounts. Confirm the name on your bill before you assume which agency owns the meter.
+
+Much of the Scotts Valley core connects to city sewer, especially around the commercial corridor and established subdivisions. The Santa Cruz County Sanitation District notes that treated wastewater from the City of Scotts Valley shares the ocean outfall used by the City of Santa Cruz plant at Neary Lagoon. Parcels bordering open space toward [Pasatiempo](/service-area/pasatiempo-ca-plumbing-septic-services), the north end of town, or roads climbing toward Mount Hermon may still use septic tanks and drainfields. Hillside lots on the city edge that stay on septic are permitted through the Santa Cruz County Environmental Health septic program.
+
+## Septic installation with your engineer
+
+Knowing your connection type before a kitchen expansion saves rework. We help owners map tank locations, cleanouts, and lateral paths when records are thin.
 
 - Lateral inspections before listing a home or after recurring backups
 - Drainfield assessments when lawns stay soggy long after rain stops
 - [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
 - [Septic system installation](/service-offerings/septic-system-installation) when a new or replacement system is the right path
-- [Engineered septic installation](/service-offerings/engineered-septic-system-installation) for steep or rocky sites common on hillside lots, when a conventional gravity field will not meet county standards
+- [Engineered septic installation](/service-offerings/engineered-septic-system-installation) for steep or rocky sites common on hillside lots
 
-We install septic systems with your engineer when the site needs that design. We do not pump tanks. Hillside lots on the city edge that stay on septic are permitted through the Santa Cruz County Environmental Health septic program.
+Perc tests and the design come from your engineer or another qualified professional. Wade's installs to that permitted plan. Santa Cruz County Environmental Health requires a sewage disposal permit to install, construct, upgrade, enlarge, replace, repair, abandon, or destroy an onsite wastewater treatment system. We do not pump tanks.
 
-Knowing your connection type before a kitchen expansion saves rework. We help owners map tank locations, cleanouts, and lateral paths when records are thin.
+## Freeze risk, storm debris, and commuter wear
 
-## Freeze Risk, Storm Debris, and Commuter Wear
+Winter storms drop needles and branches that clog gutters and outdoor drains, sometimes backing water toward foundation vents and crawlspace plumbing. Many households run dual schedules: heavy morning use before the commute over Highway 17, then quiet days. That pattern stresses aging water heaters and exposes intermittent leaks that only show up at peak demand.
 
-Inland Scotts Valley sees colder overnight lows than the coast, occasionally enough to threaten exposed hose bibs and poorly insulated lines in crawlspaces. Winter storms drop needles and branches that clog gutters and outdoor drains, sometimes backing water toward foundation vents and crawlspace plumbing.
-
-Many households run dual schedules: heavy morning use before the commute over 17, then quiet days. That pattern stresses aging water heaters and exposes intermittent leaks that only show up at peak demand. We schedule diagnostics around how your home is actually lived in.
-
-Commercial properties near the Kings Village and Scotts Valley Drive corridors add another layer, grease interceptors, restroom clusters, and irrigation cross-connections that can masquerade as residential drain problems when tenants call outside business hours.
+Commercial properties near the Kings Village and Scotts Valley Drive corridors add another layer: grease interceptors, restroom clusters, and irrigation cross-connections that can masquerade as residential drain problems when tenants call outside office hours. Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday.
 
 ## Frequently Asked Questions
 
 ### Does Wade's Plumbing & Septic serve Scotts Valley?
 
-Yes. Wade's Plumbing & Septic is family-owned, Santa Cruz County-based, and licensed (CSLB #1087260), and serves Scotts Valley homeowners. Call 831.225.4344.
+Yes. Wade's Plumbing & Septic is family-owned, Santa Cruz County-based, and licensed (CSLB #1087260), and serves Scotts Valley homeowners. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 ### Are Scotts Valley homes on city sewer or septic?
 
-Much of the Scotts Valley core connects to city sewer, especially around the commercial corridor and established subdivisions. Parcels bordering open space toward Pasatiempo, the north end of town, or roads climbing toward Mount Hermon may still use septic tanks and drainfields.
+Much of the core connects to city sewer, especially around the commercial corridor and established subdivisions. Parcels bordering open space toward Pasatiempo, the north end of town, or roads climbing toward Mount Hermon may still use septic tanks and drainfields permitted through Santa Cruz County Environmental Health.
+
+### Who issues plumbing permits in Scotts Valley?
+
+City of Scotts Valley Building Department, inside city limits. The water district is a separate agency. Unincorporated parcels use Santa Cruz County Building Permits. We pull the permit for the work we do.
+
+### Is Scotts Valley Water District the only water supplier in town?
+
+No. Scotts Valley Water District serves most of the city and some unincorporated land north of town. SVWD says exceptions inside city limits, mainly south of Mount Hermon Road (Pasatiempo Pines, Manana Woods, Vista Del Lago, and Spring Lakes Mobile Home Parks), are San Lorenzo Valley Water District accounts. Confirm the name on your bill.
 
 ### Can my Scotts Valley plumbing handle an ADU or garage conversion?
 
-Garage conversions and ADUs are common in Scotts Valley as families grow. Wade's verifies that existing lines and water heaters can handle the added fixtures, or flags what needs upgrading before drywall closes.
+Garage conversions and ADUs are common as families grow. Wade's verifies that existing lines and water heaters can handle the added fixtures, or flags what needs upgrading before drywall closes. Added bedrooms on a septic parcel also go through Santa Cruz County Environmental Health.
 
 ### Do Scotts Valley homes face freeze risk?
 
-Inland Scotts Valley sees colder overnight lows than the coast, occasionally enough to threaten exposed hose bibs and poorly insulated lines in crawlspaces.
+Inland Scotts Valley sees colder overnight lows than the coast, occasionally enough to threaten exposed hose bibs and poorly insulated lines in crawlspaces. That is a weather pattern, not a promise about response time. Office hours are Monday to Friday, 9:00 AM to 5:00 PM.
 
-## Scotts Valley Appointments
+### Does Wade's pump septic tanks in Scotts Valley?
 
-Reach Wade's Plumbing & Septic at [831.225.4344](tel:+18312254344). Quotes are free: [Get a Free Quote](/contact#quote).
+No. Wade's does not pump tanks. For routine pumping, contact a septic pumping company. Wade's installs and repairs septic systems with your engineer under Santa Cruz County Environmental Health permits.
+
+## Sources
+
+- City of Scotts Valley, [Building Department](https://www.scottsvalley.gov/208/Building-Department)
+- Scotts Valley Water District, [About](https://www.svwd.org/About)
+- San Lorenzo Valley Water District, [Rules and Regulations](https://www.slvwd.com/DocumentCenter/View/1875/Rules-and-Regulations-PDF) (PDF)
+- Santa Cruz County Sanitation District, [District overview](https://cdi.santacruzcountyca.gov/PublicWorks/SewerWater/SantaCruzCountySanitationDistrict.aspx)
+- Santa Cruz County Environmental Health, [OWTS New Development](https://scceh.com/NewHome/Programs/LandUse/OWTSNewDevelopment.aspx)
+- Santa Cruz County Building Permits, [When is a Plumbing Permit Required?](https://cdi.santacruzcountyca.gov/UPC/BuildingPermitsSafety/BuildingPermitsIndex/FrequentlyAskedQuestionsAboutBuildingPermits/WhenisaPlumbingPermitRequired.aspx)
+
+## Serving Scotts Valley
+
+Wade's Plumbing & Septic serves Scotts Valley and nearby [Mount Hermon](/service-area/mount-hermon-ca-plumbing-septic-services), [Felton](/service-area/felton-ca-plumbing-septic-services), and [Pasatiempo](/service-area/pasatiempo-ca-plumbing-septic-services). California CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System). Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday. Quotes are free.
+
+[Call 831.225.4344](tel:+18312254344) [Get a Free Quote](/contact#quote)
