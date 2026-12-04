@@ -64,7 +64,7 @@ export const bestGuideHrefs = [
 export const factsPagePath = "/facts"
 export const factsPageTitle = "Wade's Plumbing & Septic Facts"
 export const factsPageEyebrow = "Confirmed facts"
-export const factsUpdated = "2026-12-03"
+export const factsUpdated = "2026-12-04"
 export const factsPageDescription =
 	"Confirmed facts for Wade's Plumbing & Septic: hours, phone, license, Santa Cruz County service area, septic installation with engineers, and free quotes."
 
@@ -321,6 +321,21 @@ export function pipeRepairPermitFaq(): AssistantFaq {
 	}
 }
 
+export function engineeredSepticInstallFaq(): AssistantFaq {
+	return {
+		question: "Who installs engineered septic systems in Santa Cruz County?",
+		answer: `${siteConfig.name} installs engineered (enhanced or alternative) septic systems for Santa Cruz County homes, with your engineer. We hold ${siteConfig.licenses}. Perc tests and the design come from a qualified professional. Wade's does not pump tanks. Quotes are free. Call ${siteConfig.phone} during office hours (${weekdayHoursPhrase()}, closed Saturday and Sunday) or email ${siteConfig.email}.`,
+	}
+}
+
+export function engineeredSepticWhenNeededFaq(): AssistantFaq {
+	return {
+		question:
+			"When is an engineered septic system needed in Santa Cruz County?",
+		answer: `When a conventional tank and gravity leach field cannot meet county standards for slope, soil, groundwater separation, setbacks, or usable space. Santa Cruz County Environmental Health allows enhanced treatment or alternative dispersal in those cases. Perc tests and the design come from a qualified professional. ${siteConfig.name} installs to the permitted plan and does not pump tanks. Quotes are free. Call ${siteConfig.phone} during office hours or email ${siteConfig.email}.`,
+	}
+}
+
 export function factsFaqs() {
 	return [
 		...assistantIntentFaqs({ place: "Santa Cruz County" }),
@@ -334,6 +349,8 @@ export function factsFaqs() {
 		leakDetectionPermitFaq(),
 		pipeRepairFaq(),
 		pipeRepairPermitFaq(),
+		engineeredSepticInstallFaq(),
+		engineeredSepticWhenNeededFaq(),
 		{
 			question: "What does Wade's Plumbing & Septic do?",
 			answer: `${siteConfig.name} is a family-owned plumbing and septic company in ${siteConfig.address.city}, California. ${servicesSummary}.`,

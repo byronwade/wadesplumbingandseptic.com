@@ -8,7 +8,7 @@ eyebrow: Compare
 order: 40
 image: /images/work/engineered-septic-hero.webp
 imageAlt: Engineered septic installation on a Santa Cruz County hillside
-updated: "2026-11-27"
+updated: "2026-12-04"
 ---
 
 Santa Cruz County has both straightforward lots that support a conventional septic system and hillside or tight-soil parcels that need an engineered or advanced treatment design. The right choice is about what the site can percolate, what the county will approve, and what you can maintain for decades.
@@ -43,7 +43,7 @@ Flat-rate pricing, quoted on site before work begins. Quotes are free.
 3. Compare ongoing maintenance (inspections, filters, service contracts), not a price comparison on this page.
 4. If you are buying, get a [septic inspection](/service-offerings/septic-tank-inspection-and-assessment) before you commit to a repair path.
 
-Wade's Plumbing & Septic installs both conventional and engineered systems to the permitted plan. County Environmental Health, not a preference for one layout, decides what the parcel can support. See [septic system installation](/service-offerings/septic-system-installation) for the permit path, who designs versus who installs, and what to have ready for a free quote. We explain options in plain language and help you avoid paying for a plan the site cannot support.
+Wade's Plumbing & Septic installs both conventional and engineered systems to the permitted plan. County Environmental Health, not a preference for one layout, decides what the parcel can support. See [septic system installation](/service-offerings/septic-system-installation) for the overall permit path, who designs versus who installs, and what to have ready for a free quote. See [engineered septic system installation](/service-offerings/engineered-septic-system-installation) when a conventional gravity field will not meet county standards. Design coordination before construction is [septic tank design and engineering](/service-offerings/septic-tank-design-and-engineering). We explain options in plain language and help you avoid paying for a plan the site cannot support.
 
 ## Related services
 

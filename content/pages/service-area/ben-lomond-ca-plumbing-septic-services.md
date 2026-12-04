@@ -7,7 +7,7 @@ eyebrow: "Ben Lomond, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: "Redwood forest and mountain homes in Ben Lomond, California"
-updated: "2026-11-29"
+updated: "2026-12-04"
 ---
 
 Ben Lomond doesn't announce itself. You drive past Felton on Highway 9, cross the river, and suddenly the road narrows, the canopy closes in, and every driveway points uphill at an angle that makes you rethink where you'd put a septic tank. That's the everyday reality for plumbing and septic work here, and it's why Wade's Plumbing & Septic has spent years in these canyons rather than treating Ben Lomond like a generic mountain town.
@@ -37,7 +37,7 @@ Wade's septic services include:
 - **County inspections and certifications** when you're buying, selling, or refinancing
 - **Filter service, risers, and alarm checks**, small upgrades that prevent expensive problems
 - **Leach field evaluation** when wet spots appear downhill from the tank or toilets back up during laundry
-- **System repair and [septic system installation](/service-offerings/septic-system-installation)**, including [engineered septic designs](/service-offerings/engineered-septic-system-installation) when Ben Lomond's slopes won't support a standard gravity layout. We work with your engineer on those designs. We do not pump tanks. Santa Cruz County Environmental Health reviews those hillside permits through its septic program.
+- **System repair and [septic system installation](/service-offerings/septic-system-installation)**, including [engineered septic installation](/service-offerings/engineered-septic-system-installation) when Ben Lomond's slopes will not support a standard gravity layout. We work with your engineer on those installs. We do not pump tanks. Santa Cruz County Environmental Health reviews those hillside permits through its septic program.
 
 If your property was affected by wildfire rebuild requirements, septic setbacks and water supply upgrades often go hand in hand. We coordinate both sides so you're not solving plumbing in a vacuum.
 

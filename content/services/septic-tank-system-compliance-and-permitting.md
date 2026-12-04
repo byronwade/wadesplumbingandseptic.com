@@ -7,7 +7,7 @@ category: Septic
 order: 14
 image: /images/work/completed-multi-tank.webp
 imageAlt: Completed multi-tank septic system
-updated: "2026-11-29"
+updated: "2026-12-04"
 ---
 
 Septic compliance and permitting support for Santa Cruz County properties is help with county Environmental Health requirements when you are repairing, replacing, or installing a system. Wade's Plumbing & Septic installs to the permitted plan and works with your engineer when the site needs an engineered design. We do not pump tanks. Quotes are free.
@@ -20,7 +20,7 @@ Septic compliance and permitting support for Santa Cruz County properties is hel
 - A sale that turned up a system with no records
 - A connection to sewer that requires [system abandonment](/service-offerings/septic-system-abandonment)
 
-Santa Cruz County Environmental Health, not the installer, decides whether a conventional system is allowed. Site evaluation, perc tests, and the design come from a qualified professional. Wade's coordinates so the install matches what the county will accept. See [septic tank design and engineering](/service-offerings/septic-tank-design-and-engineering).
+Santa Cruz County Environmental Health, not the installer, decides whether a conventional system is allowed. Site evaluation, perc tests, and the design come from a qualified professional. Wade's coordinates so the install matches what the county will accept. See [septic tank design and engineering](/service-offerings/septic-tank-design-and-engineering). When a conventional gravity field will not meet county standards, the install is [engineered septic system installation](/service-offerings/engineered-septic-system-installation). The overall install path, including conventional systems, is [septic system installation](/service-offerings/septic-system-installation).
 
 ## How permitting support works
 

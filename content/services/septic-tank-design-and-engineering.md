@@ -7,10 +7,10 @@ category: Septic
 order: 8
 image: /images/work/engineered-retaining-wall.webp
 imageAlt: Engineered septic site work
-updated: "2026-11-28"
+updated: "2026-12-04"
 ---
 
-Septic design support for Santa Cruz County lots covers sites where soil, slope, or setbacks make a standard tank and leach field a poor fit. Wade's Plumbing & Septic works alongside your engineer on the plan, then installs the system. We do not pump tanks. Quotes are free, and pricing is a flat rate quoted on site.
+Septic design support for Santa Cruz County lots covers sites where soil, slope, or setbacks make a standard tank and leach field a poor fit. Wade's Plumbing & Septic works alongside your engineer on the plan, then installs the system. This page is that coordination before construction. Perc tests and stamped drawings still come from your engineer, not from Wade's. For the install of enhanced or alternative systems, see [engineered septic system installation](/service-offerings/engineered-septic-system-installation). For conventional installs and the overall permit path, see [septic system installation](/service-offerings/septic-system-installation). We do not pump tanks. Quotes are free, and pricing is a flat rate quoted on site.
 
 ## What this service is
 
@@ -23,7 +23,7 @@ Call this path when you see:
 - Wet spots or unusually green ground over the drainfield
 - An outdated or non-compliant system that cannot be replaced in kind
 
-Related work: [engineered septic system installation](/service-offerings/engineered-septic-system-installation) and [septic tank inspection](/service-offerings/septic-tank-inspection-and-assessment).
+Related work: [engineered septic system installation](/service-offerings/engineered-septic-system-installation), [septic system installation](/service-offerings/septic-system-installation), [septic system compliance and permitting](/service-offerings/septic-tank-system-compliance-and-permitting), and [septic tank inspection](/service-offerings/septic-tank-inspection-and-assessment).
 
 ## How design support and install proceed
 

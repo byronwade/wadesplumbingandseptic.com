@@ -7,7 +7,7 @@ eyebrow: "Soquel, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp
 imageAlt: Soquel Creek and redwood setting near Soquel village homes
-updated: "2026-12-03"
+updated: "2026-12-04"
 ---
 
 Soquel is where the valley floor meets the Santa Cruz Mountains. The village along Soquel Drive still feels like a crossroads, coffee shops, older commercial buildings, and homes that have been expanded room by room since the 1940s. Follow Soquel Creek uphill and the character shifts: larger lots, denser tree canopy, and wastewater systems that often end at a septic tank instead of a city main.
@@ -37,7 +37,7 @@ Services we provide:
 - Pre-purchase inspections that note tank condition, baffle integrity, and drainfield red flags
 - Troubleshooting for gurgling drains, surfacing effluent, and alarm systems on newer installs
 - [Failed septic repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when upgrades are required
-- [Engineered septic solutions](/service-offerings/engineered-septic-system-installation) for rocky or steep sites where standard trenches fail perc tests
+- [Engineered septic installation](/service-offerings/engineered-septic-system-installation) for rocky or steep sites where standard trenches fail perc tests
 
 Properties near Soquel Creek face additional scrutiny on drainage and setbacks. We factor that context into recommendations instead of treating every lot like a flat suburban parcel.
 

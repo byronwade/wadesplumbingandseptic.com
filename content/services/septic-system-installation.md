@@ -8,7 +8,7 @@ order: 18
 featured: true
 image: /images/work/engineered-septic-hero.webp
 imageAlt: New septic system installation
-updated: "2026-12-03"
+updated: "2026-12-04"
 ---
 
 Wade's Plumbing & Septic installs new and replacement septic systems for Santa Cruz County homes, including [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services), [Capitola](/service-area/capitola-ca-plumbing-septic-services), [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services), [Watsonville](/service-area/watsonville-ca-plumbing-septic-services), and [Aptos](/service-area/aptos-ca-plumbing-septic-services), plus selected nearby foothill addresses. Coverage in [Los Gatos](/service-area/los-gatos-ca-plumbing-septic-services) and [Saratoga](/service-area/saratoga-ca-plumbing-septic-services) is address-specific (generally west of Highway 101). Call with the street address to confirm. We install conventional systems where they fit and enhanced or engineered systems when slope, soil, or setbacks require them. Perc tests and the design come from your engineer or another qualified professional. Wade's installs to that permitted plan. Wade's does not pump tanks. Quotes are free, and the price is a flat rate quoted on site.
@@ -25,7 +25,7 @@ Typical installation work includes:
 - Connections from the house plumbing to the new system
 - Startup checks so the system is ready for county inspection
 
-Related work: [engineered septic system installation](/service-offerings/engineered-septic-system-installation) when a conventional gravity field will not meet county standards, [leach field repair and replacement](/service-offerings/septic-tank-leach-field-repair-and-replacement) when the field is the failing piece, and [septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when the tank can still be swapped without a full new system.
+Related work: [engineered septic system installation](/service-offerings/engineered-septic-system-installation) when a conventional gravity field will not meet county standards (that page is the enhanced and alternative install; this page is the overall path, including conventional systems), [septic tank design and engineering](/service-offerings/septic-tank-design-and-engineering) for working with your designer before construction, [leach field repair and replacement](/service-offerings/septic-tank-leach-field-repair-and-replacement) when the field is the failing piece, and [septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when the tank can still be swapped without a full new system.
 
 ## When a new or replacement septic system is needed
 

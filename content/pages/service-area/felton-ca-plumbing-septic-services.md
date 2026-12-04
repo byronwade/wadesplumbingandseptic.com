@@ -8,7 +8,7 @@ eyebrow: "Felton, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp
 imageAlt: "San Lorenzo River corridor and redwood canopy near Felton, California"
-updated: "2026-12-03"
+updated: "2026-12-04"
 ---
 
 Felton sits where Highway 9 bends into the redwoods, close enough to Scotts Valley for groceries, far enough up the San Lorenzo Valley that most properties still run on septic, wells, and long supply lines buried under roots. Wade's Plumbing & Septic is a family-owned Santa Cruz County shop that knows this corridor: the mix of full-time homes near downtown, older cabins off Graham Hill Road, and hillside lots where a "simple" leak turns into a trench through clay and redwood feeder roots.
@@ -36,7 +36,7 @@ Wade's septic work in Felton includes:
 - **Inspections and certifications** for real estate, refinancing, or county requirements
 - **Riser installs, alarms, and effluent filters** so you can maintain the system without digging up the yard each time
 - **Drainfield troubleshooting**, surfacing effluent, slow drains throughout the house, or odors near the leach area. See [saturated drainfield care](/saturated-drainfield-rainy-season-santa-cruz)
-- **Repairs, replacements, and [septic system installation](/service-offerings/septic-system-installation)**, including coordination with [engineered septic systems](/service-offerings/engineered-septic-system-installation) when Felton's slopes and setbacks demand an alternative design. We work with your engineer. We do not pump tanks. Those permits go through the Santa Cruz County Environmental Health septic program.
+- **Repairs, replacements, and [septic system installation](/service-offerings/septic-system-installation)**, including coordination with [engineered septic installation](/service-offerings/engineered-septic-system-installation) when Felton's slopes and setbacks demand an alternative system. We work with your engineer. We do not pump tanks. Those permits go through the Santa Cruz County Environmental Health septic program.
 
 Steep lots near the river corridor can limit conventional leach field placement. We explain what the county will approve and what your property can support, before you spend money on a plan that won't pass.
 
