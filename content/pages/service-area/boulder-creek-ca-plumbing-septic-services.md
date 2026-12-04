@@ -1,8 +1,8 @@
 ---
 title: "Boulder Creek, CA Plumbing & Septic Services"
 description: >-
-  Upstream San Lorenzo Valley plumbing and septic, fire rebuilds, remote wells,
-  failing drainfields on steep lots. Wade's Plumbing & Septic: 831.225.4344.
+  Boulder Creek plumbing and septic for upstream SLVWD lots, hillside tanks,
+  and canyon homes. County permits. Wade's, CSLB #1087260. Call 831.225.4344.
 eyebrow: "Boulder Creek, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp
@@ -10,68 +10,93 @@ imageAlt: Boulder Creek redwood canyon and San Lorenzo River upstream of Felton
 updated: "2026-12-04"
 ---
 
-Highway 9 keeps climbing past Ben Lomond, the air cools, and Boulder Creek feels like the point where the San Lorenzo Valley turns genuinely rural. Mailboxes spaced farther apart. Driveways that switchback. Wells instead of water mains. Septic tanks you sometimes find on a pad you poured yourself because the original installer is three owners back in the chain of title.
+Highway 9 keeps climbing past Ben Lomond, and Boulder Creek is where the San Lorenzo Valley turns genuinely rural. Mailboxes sit farther apart. Driveways switchback. Housing mixes village lots near the highway, canyon homes toward Brookdale, and ridge parcels that burned in the CZU Lightning Complex and came back under current plumbing and septic rules. Two acres on the same road can have completely different soils.
 
-Wade's Plumbing & Septic works Boulder Creek properties as they are, not as blueprints wish they were. Family-owned and rooted in Santa Cruz County, we've helped homeowners from downtown Boulder Creek out toward Brookdale, Bonny Doon Road, and the ridges that burned in the CZU Lightning Complex. Rebuilds brought new plumbing codes, new septic setbacks, and new questions about what the county will sign off on a steep lot.
+Wade's Plumbing & Septic is a family-owned Santa Cruz County contractor (CSLB #1087260). We serve Boulder Creek homeowners who need a contractor that treats remote access, district water, and onsite wastewater as normal upstream work. Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free. Wade's does not pump septic tanks.
 
-## Plumbing where the valley gets steeper
+## Plumbing Wade's does in Boulder Creek
 
-Boulder Creek plumbing calls tend to cluster around a few real problems:
+Boulder Creek plumbing often starts at a long buried supply run or a mixed-era lateral. Pre-1980s pipe, improvised repairs from prior owners, and redwood root masses are common. After a fire rebuild, new interior plumbing can still tie to an older exterior lateral. We trace the full path before quoting work.
 
-### Wells and long supply runs
+- **[Pipe repair and replacement](/service-offerings/pipe-repair-and-replacement)** on aging supply and the owner-side run from the meter
+- **[Drain cleaning](/service-offerings/drain-cleaning)**, **[hydro jetting](/service-offerings/hydro-jetting)**, and camera surveys when roots find clay or Orangeburg
+- **[Water heater installation](/service-offerings/water-heater-installation)** for garage, closet, and exterior tanks
+- **[Leak detection](/service-offerings/leak-detection)** on long private lines that can run for a long time before the mud shows
+- **Fixture installs** for kitchen and bath remodels and rebuilds
 
-Homes set back from the road often have hundreds of feet of buried supply line. A leak underground can run for weeks before the bill (or the mud), gives it away. We pressure-test, locate, and repair without tearing up more yard than necessary.
+San Lorenzo Valley Water District lists Boulder Creek in its published service area and keeps its office at 13060 Highway 9 in Boulder Creek. SLVWD's 2025 Consumer Confidence Report says the San Lorenzo Valley system (Boulder Creek, north of Boulder Creek, Brookdale, Ben Lomond, Quail Hollow, Glen Arbor, Zayante, Lompico, and named Scotts Valley neighborhoods) uses granite-formation surface water that the district describes as very soft, blended with groundwater in drier months. That is a district water-quality fact, not a treatment sales pitch.
 
-Sediment from wells clogs valves, ruins washers, and shortens water heater life. We install filtration where it helps and fix the symptoms when the source is manageable.
+## County permits, SLVWD water, septic with documented sewer exceptions
 
-### Roots, age, and fire-era infrastructure
+Boulder Creek is unincorporated. Plumbing permits go through **Santa Cruz County Building Permits**, not a city building department. County Building Permits says a plumbing permit is required when plumbing, gas or drainage piping, a fixture, or water heating or treatment equipment is installed, altered, repaired, or replaced, unless an exemption applies. A plumbing permit is required to replace a water heater. We pull the permit for the work we do.
 
-Pre-1980s pipe, improvised repairs from prior owners, and root masses in sewer laterals are common. Redwood and fir roots follow moisture, sewer lines are a map.
+Drinking water for published Boulder Creek addresses is **San Lorenzo Valley Water District**. Confirm the name on your bill. SLVWD says the meter is the end of district ownership: leaks between the meter and the house are the owner's to repair. SLVWD's Meters and Service page also notes that CZU rebuild properties keep a path to restore a prior meter. District rules say no customer shall knowingly permit leaks or waste of water.
 
-After fire rebuilds, many Boulder Creek homes have new interior plumbing tied to older exterior laterals or shared driveways. We trace the full path before quoting work.
+The Santa Cruz County Sanitation District collects sewer for Live Oak, Capitola, and portions of Aptos and Soquel. Boulder Creek is not on that list. Two documented exceptions exist. SLVWD's History page says the district owns a wastewater system in Boulder Creek's Bear Creek Estates that serves approximately 56 homes. County Public Works CSA 07 (Boulder Creek Sanitation) operates its own sewage treatment facility and collects sewage for a portion of the community in Boulder Creek; connected parcels pay an annual sewer charge on the county property tax bill. General Plan Appendix L still lists that CSA as a package sewer for Boulder Creek Golf and Country Club. A related CSA 07 zone serves the Fallen Leaf neighborhood and the Cal Fire station on Jamison Creek Road. Lots outside Bear Creek Estates still use Santa Cruz County Environmental Health for septic permits unless CSA 07 collects that parcel. County Environmental Health requires a sewage disposal permit to install, construct, upgrade, enlarge, replace, repair, abandon, or destroy an onsite wastewater treatment system. Those local rules sit under the county Local Agency Management Program (LAMP) and the State Water Board OWTS Policy.
 
-### Cold-weather reality
+## Septic on steep, rocky, and clay lots
 
-Upstream canyons freeze harder than Felton. Hose bibs, crawlspace pipes, and uninsulated guest units need attention. We repair burst lines and help homeowners prevent the next freeze. The [winter plumbing checklist](/winter-plumbing-checklist-santa-cruz-homes) covers those steps.
+If you are not in Bear Creek Estates or the CSA 07 collection area, you are on a tank and drainfield. Clay, rock, and slope can push effluent where it should not go.
 
-## Septic: the backbone of Boulder Creek living
+- Inspections when buying property or adding a bedroom that increases design flow
+- Drainfield troubleshooting for surfacing effluent, odors after laundry, or backups when the dishwasher runs
+- [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
+- [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems
+- [Engineered septic installation](/service-offerings/engineered-septic-system-installation) when slope, setbacks, or poor percolation limit standard trenches
 
-If you're on city sewer in Boulder Creek, you're the exception. Most parcels depend on a tank-and-leach-field system sized for soils that can change within a single acre.
+Perc tests and the design come from your engineer or another qualified professional. Wade's installs to that permitted plan. We work with your engineer. We do not pump tanks. Bedroom and ADU changes are in [adding an ADU on a Santa Cruz County septic](/adding-adu-bedroom-septic-santa-cruz).
 
-**Failed or failing drainfields.** Boulder Creek's combination of clay, rock, and slope pushes effluent where it shouldn't go. Surfacing in the yard, odors after laundry, or backups when the dishwasher runs are warning signs, not quirks to live with. See [saturated drainfield care](/saturated-drainfield-rainy-season-santa-cruz).
+## Freeze, access, and nearby towns
 
-**Permits and engineered systems.** When a standard leach field will not fit or will not perk, Santa Cruz County Environmental Health often requires an engineered alternative through its septic (OWTS) program. We install [engineered septic systems](/service-offerings/engineered-septic-system-installation) to the plan, working with your engineer on mountain lots rather than copying a flat-farmland spec onto a hillside. We also handle [septic system installation](/service-offerings/septic-system-installation) where a conventional design still fits, and [septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed. We do not pump tanks.
-
-**Real estate and compliance.** Buying or selling? We provide inspections and certifications that reflect what inspectors actually look for in the SLV.
-
-## Boulder Creek isn't Ben Lomond with a different zip code
-
-Farther from the bay means cooler nights, wetter winters in the canyons, and longer response distances for every trade. Properties near the Big Basin corridor (closed for recovery, but neighborhoods remain) and along Jamie Lane or Bear Creek Road have access constraints trucks and backhoes need to plan around.
-
-We also see more owner-maintained systems here, DIY riser installs, unpermitted repairs from decades ago, tanks nobody remembers pumping. No judgment; we start with an honest assessment of what's safe and what's not.
-
-## Nearby service
-
-We connect Boulder Creek with [Ben Lomond](/service-area/ben-lomond-ca-plumbing-septic-services), [Brookdale](/service-area/brookdale-ca-plumbing-septic-services), [Bonny Doon](/service-area/bonny-doon-ca-plumbing-septic-services), and [Felton](/service-area/felton-ca-plumbing-septic-services) on the same Highway 9 corridor.
+Upstream canyons freeze harder than Felton. Hose bibs, crawlspace pipes, and uninsulated guest units need attention. The [winter plumbing checklist](/winter-plumbing-checklist-santa-cruz-homes) covers those exposed fittings. Bear Creek Road and similar canyon access can limit truck and equipment staging. Nearby hubs: [Ben Lomond](/service-area/ben-lomond-ca-plumbing-septic-services), [Brookdale](/service-area/brookdale-ca-plumbing-septic-services), [Bonny Doon](/service-area/bonny-doon-ca-plumbing-septic-services), and [Felton](/service-area/felton-ca-plumbing-septic-services).
 
 ## Frequently Asked Questions
 
 ### Does Wade's Plumbing & Septic serve Boulder Creek?
 
-Yes. Wade's Plumbing & Septic is family-owned and rooted in Santa Cruz County, and has helped homeowners from downtown Boulder Creek out toward Brookdale and Bonny Doon Road. Call 831.225.4344 for plumbing or septic service in Boulder Creek.
+Yes. Wade's Plumbing & Septic is a family-owned Santa Cruz County contractor (CSLB #1087260) serving Boulder Creek village lots, canyon homes, and ridge parcels. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
-### Are most Boulder Creek homes on septic?
+### Are Boulder Creek homes on septic or sewer?
 
-Yes. If you're on city sewer in Boulder Creek, you're the exception. Most parcels depend on a tank-and-leach-field system sized for soils that can change within a single acre.
+Most parcels are on septic. The Santa Cruz County Sanitation District does not list Boulder Creek. SLVWD operates a wastewater system in Bear Creek Estates for approximately 56 homes. County Public Works CSA 07 collects sewage for a portion of the community in Boulder Creek at a county-maintained treatment plant. Confirm what serves your parcel.
 
-### What are the warning signs of a failing drainfield in Boulder Creek?
+### Who issues plumbing permits in Boulder Creek?
 
-In Boulder Creek, surfacing in the yard, odors after laundry, or backups when the dishwasher runs are warning signs of a failed or failing drainfield, not quirks to live with.
+Santa Cruz County Building Permits. Boulder Creek is unincorporated, so there is no city building department. County Building Permits says a plumbing permit is required to replace a water heater and when piping, fixtures, or water-heating equipment is installed, altered, repaired, or replaced, unless an exemption applies. We pull the permit for the work we do.
+
+### Who supplies drinking water in Boulder Creek?
+
+San Lorenzo Valley Water District. Confirm the name on your bill. SLVWD describes the San Lorenzo Valley system's granite-formation surface water as very soft, blended with groundwater in drier months.
 
 ### Do pipes freeze in Boulder Creek?
 
-Yes. Boulder Creek's upstream canyons freeze harder than Felton, so hose bibs, crawlspace pipes, and uninsulated guest units need attention. Wade's repairs burst lines and helps homeowners prevent the next freeze.
+Upstream canyons freeze harder than Felton. Exposed hose bibs, crawlspace pipes, and uninsulated guest units are the fittings at risk. That is a weather pattern, not a promise about response time. Office hours are Monday to Friday, 9:00 AM to 5:00 PM.
 
-## Get help upstream
+### What are warning signs of a failing drainfield in Boulder Creek?
 
-Call Wade's at **[831.225.4344](tel:+18312254344)** for plumbing or septic service in Boulder Creek. Explore [service areas](/service-areas), [septic solutions](/septic-solutions), or [contact us](/contact) to talk through your lot before we schedule a visit. Quotes are free: [Get a Free Quote](/contact#quote).
+Surfacing in the yard, odors after laundry, or backups when the dishwasher runs are warning signs of a failed or failing drainfield, not quirks to live with. A failed field is a design and repair question with your engineer and Santa Cruz County Environmental Health, not a pumping job.
+
+### Does Wade's pump septic tanks in Boulder Creek?
+
+No. Wade's does not pump tanks. For routine pumping, contact a septic pumping company. Wade's installs and repairs septic systems with your engineer under Santa Cruz County Environmental Health permits.
+
+## Sources
+
+- Santa Cruz County Building Permits, [When is a Plumbing Permit Required?](https://cdi.santacruzcountyca.gov/UPC/BuildingPermitsSafety/BuildingPermitsIndex/FrequentlyAskedQuestionsAboutBuildingPermits/WhenisaPlumbingPermitRequired.aspx)
+- San Lorenzo Valley Water District, [About Us](https://www.slvwd.com/169/About-Us)
+- San Lorenzo Valley Water District, [History](https://www.slvwd.com/175/History)
+- San Lorenzo Valley Water District, [Consumer Confidence Report 2025](https://www.slvwd.com/DocumentCenter/View/3180/CCR-2025) (PDF)
+- San Lorenzo Valley Water District, [Meters and Service](https://www.slvwd.com/200/Meters-and-Service)
+- County of Santa Cruz Public Works, [CSA 07 Boulder Creek Sanitation](https://cdi.santacruzcountyca.gov/PublicWorks/SewerWater/CSA07-BoulderCreekSanitation.aspx)
+- County of Santa Cruz Public Works, [CSA 7, Zone 2 Fallen Leaf Neighborhood Sanitation](https://cdi.santacruzcountyca.gov/PublicWorks/SewerWater/CSA7,Zone2FallenLeafNeighborhoodSanitation.aspx)
+- County of Santa Cruz, [General Plan Appendix L, Public Service Providers](https://www.cdi.santacruzcountyca.gov/Portals/35/CDI/Planning/Policy/GeneralPlanTownPlans/General%20Plan%20Appendices/GP_AppL_%20PublicServiceProviders_FINAL.pdf) (PDF)
+- Santa Cruz County Sanitation District, [District overview](https://cdi.santacruzcountyca.gov/PublicWorks/SewerWater/SantaCruzCountySanitationDistrict.aspx)
+- Santa Cruz County Environmental Health, [OWTS New Development](https://scceh.com/NewHome/Programs/LandUse/OWTSNewDevelopment.aspx)
+- Santa Cruz County Environmental Health, [Local Agency Management Program](https://scceh.com/NewHome/Programs/LandUse/LocalAgencyManagementProgram.aspx)
+- California State Water Resources Control Board, [Onsite Wastewater Treatment Systems (OWTS) Policy](https://www.waterboards.ca.gov/water_issues/programs/owts/owts_policy.html)
+
+## Serving Boulder Creek
+
+Call 831.225.4344 for plumbing or septic help in Boulder Creek, including nearby [Ben Lomond](/service-area/ben-lomond-ca-plumbing-septic-services) and [Brookdale](/service-area/brookdale-ca-plumbing-septic-services). California CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System). Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday. Quotes are free.
+
+[Call 831.225.4344](tel:+18312254344) [Get a Free Quote](/contact#quote)
