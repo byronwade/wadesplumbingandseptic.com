@@ -20,7 +20,7 @@ They practically are. Proximity to Monterey Bay means exterior fixtures and expo
 
 - **[Leak detection](/service-offerings/leak-detection) and [pipe repair](/service-offerings/pipe-repair-and-replacement) on galvanized and mixed-material supply lines** in Village properties where pressure drops when a second shower runs
 - **Tub and shower valve replacements** in older units with non-standard rough-ins
-- **[Drain cleaning](/service-offerings/drain-cleaning)** for kitchen grease and food waste in tight galley layouts
+- **[Drain cleaning](/service-offerings/drain-cleaning) and [hydro jetting](/service-offerings/hydro-jetting)** for kitchen grease and food waste in tight galley layouts
 - **Toilet and sewer line issues** where cast iron meets clay tile on streets that have been repaved but not fully re-piped
 - **[Water heater failures](/service-offerings/water-heater-installation)** in stacked units and guest cottages that run tankless systems hard during summer weekends
 

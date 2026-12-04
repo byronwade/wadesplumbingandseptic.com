@@ -5,7 +5,7 @@ eyebrow: Freedom, CA
 order: 50
 image: /images/locations/river-and-redwoods.webp
 imageAlt: Rural south Santa Cruz County landscape near Freedom, California
-updated: "2026-11-29"
+updated: "2026-12-04"
 ---
 
 Freedom sits in the heart of south Santa Cruz County farm country, flat Pajaro Valley bottomlands mixed with older residential pockets along Freedom Boulevard and scattered rural parcels west toward the foothills. Most properties here are not on municipal sewer. Wells, septic systems, and agricultural water lines are everyday infrastructure, and when something fails, you need a crew that understands how this corridor actually works.
@@ -19,7 +19,7 @@ Freedom homes range from mid-century ranch houses near the Watsonville border to
 We regularly help Freedom customers with:
 
 - Leak detection and repair on supply lines, including slab and crawlspace leaks
-- Drain cleaning, snaking, and hydro-jetting for kitchen, bathroom, and floor drains
+- [Drain cleaning](/service-offerings/drain-cleaning), snaking, and [hydro jetting](/service-offerings/hydro-jetting) for kitchen, bathroom, and floor drains
 - Water heater repair and replacement, including tankless units for remodeled homes
 - Fixture, toilet, and garbage disposal installation and repair
 - Re-piping sections of aging copper or galvanized pipe

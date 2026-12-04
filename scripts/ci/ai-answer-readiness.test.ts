@@ -17,6 +17,8 @@ import {
 	coreServiceSlugs,
 	drainCleaningFaq,
 	drainCleaningPermitFaq,
+	hydroJettingFaq,
+	hydroJettingPermitFaq,
 	engineeredSepticInstallFaq,
 	engineeredSepticWhenNeededFaq,
 	leakDetectionFaq,
@@ -153,6 +155,22 @@ test("home and facts answer who does drain cleaning and whether a clog needs a p
 	assert.equal(factsFaqs()[7]?.question, permit.question)
 })
 
+test("home and facts answer who does hydro jetting and whether jetting needs a permit", () => {
+	const jetter = hydroJettingFaq()
+	const permit = hydroJettingPermitFaq()
+	assert.equal(jetter.question, "Who does hydro jetting in Santa Cruz County?")
+	assert.match(jetter.answer, /hydro jets drain and sewer lines/)
+	assert.ok(jetter.answer.includes("1087260"), jetter.answer)
+	assert.ok(jetter.answer.includes(siteConfig.phone), jetter.answer)
+	assert.match(permit.answer, /not a pipe replacement/)
+	assert.match(permit.answer, /drainage piping is installed/)
+	assert.doesNotMatch(permit.answer, /24\/7|same-day|Satisfaction guaranteed/)
+	assert.equal(faqs[8]?.question, jetter.question)
+	assert.equal(faqs[9]?.question, permit.question)
+	assert.equal(factsFaqs()[8]?.question, jetter.question)
+	assert.equal(factsFaqs()[9]?.question, permit.question)
+})
+
 test("home and facts answer who does leak detection and whether a leak needs a permit", () => {
 	const locator = leakDetectionFaq()
 	const permit = leakDetectionPermitFaq()
@@ -166,10 +184,10 @@ test("home and facts answer who does leak detection and whether a leak needs a p
 	assert.match(permit.answer, /locating work, not a pipe replacement/)
 	assert.match(permit.answer, /does not replace or rearrange/)
 	assert.doesNotMatch(permit.answer, /24\/7|same-day|Satisfaction guaranteed/)
-	assert.equal(faqs[8]?.question, locator.question)
-	assert.equal(faqs[9]?.question, permit.question)
-	assert.equal(factsFaqs()[8]?.question, locator.question)
-	assert.equal(factsFaqs()[9]?.question, permit.question)
+	assert.equal(faqs[10]?.question, locator.question)
+	assert.equal(faqs[11]?.question, permit.question)
+	assert.equal(factsFaqs()[10]?.question, locator.question)
+	assert.equal(factsFaqs()[11]?.question, permit.question)
 })
 
 test("home and facts answer who does pipe repair and whether a replacement needs a permit", () => {
@@ -185,10 +203,10 @@ test("home and facts answer who does pipe repair and whether a replacement needs
 	assert.match(permit.answer, /does not replace or rearrange/)
 	assert.match(permit.answer, /whole-house repipe needs a permit/)
 	assert.doesNotMatch(permit.answer, /24\/7|same-day|Satisfaction guaranteed/)
-	assert.equal(faqs[10]?.question, repair.question)
-	assert.equal(faqs[11]?.question, permit.question)
-	assert.equal(factsFaqs()[10]?.question, repair.question)
-	assert.equal(factsFaqs()[11]?.question, permit.question)
+	assert.equal(faqs[12]?.question, repair.question)
+	assert.equal(faqs[13]?.question, permit.question)
+	assert.equal(factsFaqs()[12]?.question, repair.question)
+	assert.equal(factsFaqs()[13]?.question, permit.question)
 })
 
 test("home and facts answer who installs engineered septic and when it is needed", () => {
@@ -209,10 +227,10 @@ test("home and facts answer who installs engineered septic and when it is needed
 		whenNeeded.answer,
 		/24\/7|same-day|Satisfaction guaranteed/,
 	)
-	assert.equal(faqs[12]?.question, installer.question)
-	assert.equal(faqs[13]?.question, whenNeeded.question)
-	assert.equal(factsFaqs()[12]?.question, installer.question)
-	assert.equal(factsFaqs()[13]?.question, whenNeeded.question)
+	assert.equal(faqs[14]?.question, installer.question)
+	assert.equal(faqs[15]?.question, whenNeeded.question)
+	assert.equal(factsFaqs()[14]?.question, installer.question)
+	assert.equal(factsFaqs()[15]?.question, whenNeeded.question)
 })
 
 test("home and facts answer who repairs septic tanks and whether a permit is required", () => {
@@ -229,10 +247,10 @@ test("home and facts answer who repairs septic tanks and whether a permit is req
 	assert.match(permit.answer, /sewage disposal permit/)
 	assert.match(permit.answer, /minor maintenance/)
 	assert.doesNotMatch(permit.answer, /24\/7|same-day|Satisfaction guaranteed/)
-	assert.equal(faqs[14]?.question, repair.question)
-	assert.equal(faqs[15]?.question, permit.question)
-	assert.equal(factsFaqs()[14]?.question, repair.question)
-	assert.equal(factsFaqs()[15]?.question, permit.question)
+	assert.equal(faqs[16]?.question, repair.question)
+	assert.equal(faqs[17]?.question, permit.question)
+	assert.equal(factsFaqs()[16]?.question, repair.question)
+	assert.equal(factsFaqs()[17]?.question, permit.question)
 })
 
 test("homepage water heater FAQ matches DOE storage and tankless lifespan", () => {

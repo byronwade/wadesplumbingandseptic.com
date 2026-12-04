@@ -292,6 +292,20 @@ export function drainCleaningPermitFaq(): AssistantFaq {
 	}
 }
 
+export function hydroJettingFaq(): AssistantFaq {
+	return {
+		question: "Who does hydro jetting in Santa Cruz County?",
+		answer: `${siteConfig.name} hydro jets drain and sewer lines for Santa Cruz County homes. We hold ${siteConfig.licenses}. Quotes are free. Call ${siteConfig.phone} during office hours (${weekdayHoursPhrase()}, closed Saturday and Sunday) or email ${siteConfig.email}.`,
+	}
+}
+
+export function hydroJettingPermitFaq(): AssistantFaq {
+	return {
+		question: "Do I need a permit to hydro jet a drain in Santa Cruz County?",
+		answer: `Jetting through an existing fixture or cleanout is not a pipe replacement. Santa Cruz County Building Permits requires a plumbing permit when drainage piping is installed, altered, repaired, or replaced, unless the California Plumbing Code or County ordinance exempts the work. Confirm the rule with your city if you live in Santa Cruz, Capitola, Scotts Valley, or Watsonville. Quotes are free. Call ${siteConfig.phone} during office hours or email ${siteConfig.email}.`,
+	}
+}
+
 export function leakDetectionFaq(): AssistantFaq {
 	return {
 		question: "Who does leak detection in Santa Cruz County?",
@@ -360,6 +374,8 @@ export function factsFaqs() {
 		waterHeaterPermitFaq(),
 		drainCleaningFaq(),
 		drainCleaningPermitFaq(),
+		hydroJettingFaq(),
+		hydroJettingPermitFaq(),
 		leakDetectionFaq(),
 		leakDetectionPermitFaq(),
 		pipeRepairFaq(),

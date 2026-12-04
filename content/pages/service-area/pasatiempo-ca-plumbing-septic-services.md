@@ -5,7 +5,7 @@ eyebrow: Pasatiempo, CA
 order: 50
 image: /images/locations/santa-cruz-plumber.webp
 imageAlt: Pasatiempo hillside homes overlooking the golf course in Santa Cruz County
-updated: "2026-11-29"
+updated: "2026-12-04"
 ---
 
 Pasatiempo is a hillside community built around one of California's classic golf courses, winding roads, custom homes with canyon and fairway views, and a character distinct from both Santa Cruz below and Scotts Valley above. Developed in the 1920s and refined over decades, Pasatiempo attracts homeowners who care about their properties and expect plumbing work that respects older architecture, tight setbacks, and the quirks of homes that have been remodeled more than once.
@@ -19,7 +19,7 @@ Pasatiempo homes span Tudor revivals, mid-century modern builds, and contemporar
 We help Pasatiempo homeowners with:
 
 - Leak detection and repair on supply lines, including under-slab and crawlspace leaks in older foundations
-- Drain cleaning, snaking, and hydro-jetting for kitchen, bath, and main sewer laterals
+- [Drain cleaning](/service-offerings/drain-cleaning), snaking, and [hydro jetting](/service-offerings/hydro-jetting) for kitchen, bath, and main sewer laterals
 - Water heater repair and replacement, including tankless units for renovated homes
 - Fixture, toilet, shower valve, and garbage disposal service
 - Re-piping sections where corrosion or pinhole leaks make patching impractical

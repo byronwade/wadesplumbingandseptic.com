@@ -23,7 +23,7 @@ We handle the work Felton homeowners actually call about:
 - **Freeze and burst risk**, canyon shade keeps pipes cold; hose bibs and crawlspaces need attention before winter storms. See the [winter plumbing checklist](/winter-plumbing-checklist-santa-cruz-homes)
 - **Root intrusion**, redwoods and Douglas fir find sewer laterals; we camera, locate, and repair without guessing
 - **Water heaters**, tank and tankless installs sized for well flow rates, not city pressure
-- **[Drain cleaning](/service-offerings/drain-cleaning) and hydro-jetting**, kitchen and main lines on properties that have seen decades of use
+- **[Drain cleaning](/service-offerings/drain-cleaning) and [hydro jetting](/service-offerings/hydro-jetting)**, kitchen and main lines on properties that have seen decades of use
 
 If water is backing up, we diagnose whether the problem is plumbing or septic before recommending a fix. That distinction matters on every Felton call.
 
