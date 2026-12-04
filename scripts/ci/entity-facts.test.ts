@@ -591,6 +591,14 @@ test("facts page FAQs match confirmed hours, license, and septic installation", 
 		answerTo(/who designs a septic system/i),
 		/registered civil engineer/,
 	)
+	assert.match(
+		answerTo(/^who installs engineered septic systems/i),
+		/enhanced or alternative/,
+	)
+	assert.match(
+		answerTo(/^when is an engineered septic system needed/i),
+		/cannot meet county standards/,
+	)
 })
 
 test("homepage FAQ answers what Wade's does with confirmed facts", () => {
@@ -654,6 +662,18 @@ test("homepage FAQ answers what Wade's does with confirmed facts", () => {
 	assert.match(
 		answerTo(/^do i need a permit to repair or replace pipes/i),
 		/whole-house repipe needs a permit/,
+	)
+	assert.match(
+		answerTo(
+			/^who installs engineered septic systems in santa cruz county\?$/i,
+		),
+		/enhanced or alternative/,
+	)
+	assert.match(
+		answerTo(
+			/^when is an engineered septic system needed in santa cruz county\?$/i,
+		),
+		/cannot meet county standards/,
 	)
 	assert.match(answerTo(/^what does wade's .* do\?$/i), /engineered septic/)
 	assert.match(

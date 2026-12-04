@@ -416,6 +416,19 @@ test("FAQ page answers are direct and match FAQPage pairs", () => {
 	)
 	assert.ok(pipePermit, "FAQ should answer the pipe-repair permit question")
 	assert.match(pipePermit.answer, /whole-house repipe needs a permit/)
+	const engineered = pairs.find((pair) =>
+		/who installs engineered septic systems/i.test(pair.question),
+	)
+	assert.ok(engineered, "FAQ should say who installs engineered septic systems")
+	assert.match(engineered.answer, /enhanced or alternative/)
+	const engineeredWhen = pairs.find((pair) =>
+		/when is an engineered septic system needed/i.test(pair.question),
+	)
+	assert.ok(
+		engineeredWhen,
+		"FAQ should answer when an engineered septic system is needed",
+	)
+	assert.match(engineeredWhen.answer, /cannot meet county standards/)
 })
 
 test("About Us quote answers use call or email, not the hidden contact form", () => {

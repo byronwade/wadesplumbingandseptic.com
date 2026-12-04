@@ -7,7 +7,7 @@ eyebrow: "Santa Cruz, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: Redwood-lined hillside near Santa Cruz with residential plumbing service area
-updated: "2026-12-03"
+updated: "2026-12-04"
 ---
 
 From the Westside flats along Mission Street to the redwood pockets above UC Santa Cruz, Santa Cruz homes sit in a tight band between ocean fog and canyon runoff. Wade's Plumbing & Septic works this mix of housing stock often enough to know that a Seabright bungalow from the 1920s and a Harvey West condo built in the 2000s rarely fail for the same reason, and that matters when a kitchen drain backs up or a hall floor is wet.
@@ -35,7 +35,7 @@ We help Santa Cruz homeowners with:
 - Sewer lateral troubleshooting when backups affect one fixture versus the whole house
 - Drainfield assessments when wet spots appear uphill from the tank or odors persist after pumping
 - [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems, including work with your engineer
-- Guidance on [engineered septic systems](/service-offerings/engineered-septic-system-installation) when slope or setback limits standard designs
+- Guidance on [engineered septic installation](/service-offerings/engineered-septic-system-installation) when slope or setback limits mean a conventional gravity field will not meet county standards
 - [Failed septic repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when an aging system can no longer meet county requirements
 
 We install, repair, and inspect septic systems. We do not pump tanks. Remaining septic parcels inside and around the city still use Santa Cruz County Environmental Health's septic program for tank and field permits.

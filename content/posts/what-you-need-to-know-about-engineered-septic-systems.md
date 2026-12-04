@@ -6,7 +6,7 @@ description: >-
   free installation quote.
 category: Septic Maintenance
 date: "2025-05-11"
-updated: "2026-11-27"
+updated: "2026-12-04"
 tags:
   - local septic services
   - santa cruz county septic
@@ -20,7 +20,7 @@ image: /images/work/engineered-retaining-wall.webp
 imageAlt: Engineered septic retaining wall and control panel
 ---
 
-An engineered septic system is the path Santa Cruz County uses when a conventional tank and gravity leach field cannot meet soil, slope, groundwater, or setback rules. A qualified professional designs it. County Environmental Health permits it. Wade's Plumbing & Septic installs it alongside that engineer. Wade's does not pump tanks. Quotes are free.
+An engineered septic system is the path Santa Cruz County uses when a conventional tank and gravity leach field cannot meet soil, slope, groundwater, or setback rules. A qualified professional designs it. County Environmental Health permits it. Wade's Plumbing & Septic installs it alongside that engineer. Wade's does not pump tanks. Quotes are free. Towns, quote-prep, and crawlable FAQs are on the [engineered septic system installation](/service-offerings/engineered-septic-system-installation) service page.
 
 The planning checklist below covers parcel records, site evaluation, design, permits, and maintenance. For the perc test itself, see [perc tests and site evaluation](/perc-test-site-evaluation-santa-cruz-septic). After an enhanced system is in, the [operating permit and OSSP contract](/enhanced-septic-operating-permit-santa-cruz) keep it legal. For county-approved treatment units such as MicroSepTec and Orenco AdvanTex, see the [Santa Cruz County guide to new septic systems](/a-homeowners-guide-to-new-septic-systems-in-santa-cruz-county).
 

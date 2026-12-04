@@ -6,7 +6,7 @@ description: >-
   what Wade's does and does not do.
 order: 4
 eyebrow: Helpful Answers
-updated: "2026-12-03"
+updated: "2026-12-04"
 ---
 
 Short answers to common plumbing and septic questions. If yours is not here, [contact us](/contact) or call [831.225.4344](tel:+18312254344).
@@ -87,7 +87,15 @@ County Environmental Health says soil studies, percolation tests, and system des
 
 ### What is the difference between a conventional and an enhanced septic system?
 
-A conventional system is a septic tank and leach field that meet county standards for size, setbacks, and groundwater separation. Enhanced treatment or alternative dispersal is used when those standards cannot be met because of slope, soil, setbacks, or limited space. Wade's installs to the permitted plan. Details are on the [septic system installation](/service-offerings/septic-system-installation) page.
+A conventional system is a septic tank and leach field that meet county standards for size, setbacks, and groundwater separation. Enhanced treatment or alternative dispersal is used when those standards cannot be met because of slope, soil, setbacks, or limited space. Wade's installs to the permitted plan. Details are on the [septic system installation](/service-offerings/septic-system-installation) page. The install of those enhanced systems is on [engineered septic system installation](/service-offerings/engineered-septic-system-installation).
+
+### Who installs engineered septic systems in Santa Cruz County?
+
+Wade's Plumbing & Septic installs engineered (enhanced or alternative) septic systems in Santa Cruz County with your engineer. Perc tests and the design come from a qualified professional. See [engineered septic system installation](/service-offerings/engineered-septic-system-installation). We do not pump tanks. Quotes are free. Call [831.225.4344](tel:+18312254344).
+
+### When is an engineered septic system needed in Santa Cruz County?
+
+When a conventional tank and gravity leach field cannot meet county standards for slope, soil, groundwater separation, setbacks, or usable space. Santa Cruz County Environmental Health allows enhanced treatment or alternative dispersal in those cases. Wade's installs to the permitted plan. Details are on the [engineered septic system installation](/service-offerings/engineered-septic-system-installation) page.
 
 ### Do you pump septic tanks?
 
