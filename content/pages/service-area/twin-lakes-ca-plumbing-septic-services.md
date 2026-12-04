@@ -7,7 +7,7 @@ eyebrow: "Twin Lakes, CA"
 order: 50
 image: /images/locations/santa-cruz-plumber.webp
 imageAlt: Twin Lakes coastal community between Santa Cruz and Capitola
-updated: "2026-11-29"
+updated: "2026-12-04"
 ---
 
 Twin Lakes is easy to miss on a commute, until a winter storm pushes surf close to the beach flats or a summer rental week ends with a plumbing surprise. Sandwiched between Santa Cruz and Capitola, this small beach neighborhood mixes narrow ocean-side lots, modest single-story homes, and a few properties climbing the bluff where wastewater setups change with elevation.
@@ -34,7 +34,7 @@ We provide:
 
 - Sewer lateral camera inspection when backups repeat after snaking
 - Drainfield evaluation when odors or wet patches show above the tank
-- Paths to [failed septic repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when county review requires upgrades
+- [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
 - [Engineered septic guidance](/service-offerings/engineered-septic-system-installation) for steep or limited replacement areas on hillside lots
 
 Mixing up sewer and septic symptoms costs time. We verify connection type on site before quoting major excavation.

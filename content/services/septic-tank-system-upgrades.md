@@ -7,7 +7,7 @@ category: Septic
 order: 19
 image: /images/work/multi-tank-excavation.webp
 imageAlt: Multi-tank septic excavation
-updated: "2026-11-29"
+updated: "2026-12-04"
 ---
 
 Septic system upgrades for Santa Cruz County homes cover added treatment, better access, or a new layout when the existing tank and field no longer match how the house is used. Wade's Plumbing & Septic installs the upgrade to the plan and works with your engineer when the county requires an engineered design. We do not pump tanks. Quotes are free.
@@ -20,7 +20,7 @@ Septic system upgrades for Santa Cruz County homes cover added treatment, better
 - A conventional layout that Santa Cruz County Environmental Health will not accept for the site
 - Missing risers, filters, or alarms on a system that now needs them
 
-Fire rebuild and slope constraints are covered in [septic system challenges after the Santa Cruz Mountains fire](/septic-system-challenges-santa-cruz-fire). Engineered options are [engineered septic system installation](/service-offerings/engineered-septic-system-installation).
+Fire rebuild and slope constraints are covered in [septic system challenges after the Santa Cruz Mountains fire](/septic-system-challenges-santa-cruz-fire). Engineered options are [engineered septic system installation](/service-offerings/engineered-septic-system-installation). Tank-only work (baffles, lids, a failed tank that can still be swapped) is [septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement).
 
 ## How an upgrade proceeds
 

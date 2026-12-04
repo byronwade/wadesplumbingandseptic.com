@@ -36,7 +36,7 @@ Services we provide:
 
 - Pre-purchase inspections that note tank condition, baffle integrity, and drainfield red flags
 - Troubleshooting for gurgling drains, surfacing effluent, and alarm systems on newer installs
-- [Failed septic repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when upgrades are required
+- [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
 - [Engineered septic installation](/service-offerings/engineered-septic-system-installation) for rocky or steep sites where standard trenches fail perc tests
 
 Properties near Soquel Creek face additional scrutiny on drainage and setbacks. We factor that context into recommendations instead of treating every lot like a flat suburban parcel.

@@ -34,7 +34,7 @@ We help with:
 
 - Sewer lateral diagnosis when multiple fixtures back up at once
 - Drainfield failure signs, persistent odors, wet strips in the yard, gurgling after laundry
-- [Failed septic repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when county standards require an upgrade
+- [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
 - [Engineered septic installation](/service-offerings/engineered-septic-system-installation) for challenging soils or tight setbacks on agricultural parcels
 
 If your property supports a shop, guest house, or converted garage, flow calculations matter. We align recommendations with how the system is actually used, not just how it was permitted decades ago.

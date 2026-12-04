@@ -8,7 +8,7 @@ eyebrow: "Davenport, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: "Coastal North Coast landscape near Davenport, California along Highway 1"
-updated: "2026-12-03"
+updated: "2026-12-04"
 ---
 
 Davenport sits where the Santa Cruz Mountains meet the Pacific, Highway 1, coastal fog, winter wind, and a scatter of homes that range from historic beach cottages to hillside ranches looking down on the ocean. It doesn't feel like the San Lorenzo Valley, and it shouldn't be serviced like Felton with a salt-air discount. Metal corrodes faster. Foundations shift in marine clay. Septic systems perch on slopes above the dairy flats and creek drainages, permitted under rules that account for coastal soils and seasonal groundwater.
@@ -43,7 +43,7 @@ Coastal septic has its own failure modes:
 
 **Maintenance access.** Coastal brush grows fast; lids disappear. Risers and mapped access save money on every future tank service.
 
-Wade's septic services include inspections, certifications, filter and baffle service, alarm checks, drainfield evaluation, and repair or replacement planning.
+Wade's septic services include inspections, certifications, filter and baffle service, alarm checks, drainfield evaluation, and [septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed.
 
 ## Davenport vs. the mountains inland
 

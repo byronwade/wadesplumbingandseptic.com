@@ -7,7 +7,7 @@ eyebrow: "Rio Del Mar, CA"
 order: 50
 image: /images/locations/santa-cruz-plumber.webp
 imageAlt: Rio Del Mar beach neighborhood near Aptos with coastal residential homes
-updated: "2026-11-29"
+updated: "2026-12-04"
 ---
 
 Rio Del Mar is a beach town in practice if not on every map label. The flat grid near Rio Del Mar Beach and the Esplanade area holds 1960s to 80s homes, weekend retreats, and full-time families who chose the flat walk to sand over hillside views. Climb toward the bluff or inland toward Aptos and lots widen, septic tanks replace sewer mains, and plumbing access gets more interesting.
@@ -34,7 +34,7 @@ Our wastewater work includes:
 
 - Sewer lateral inspection when backups affect multiple fixtures
 - Drainfield assessment for soggy lawns, slow drains, or odors after pumping
-- [Failed septic repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when systems no longer meet county standards
+- [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
 - [Engineered septic options](/service-offerings/engineered-septic-system-installation) for bluff-adjacent parcels with tight replacement areas
 
 Buying here? Confirm wastewater type early. A kitchen remodel budget changes sharply if drainfield replacement is on the horizon.

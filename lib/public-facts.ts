@@ -336,6 +336,21 @@ export function engineeredSepticWhenNeededFaq(): AssistantFaq {
 	}
 }
 
+export function septicTankRepairFaq(): AssistantFaq {
+	return {
+		question: "Who repairs and replaces septic tanks in Santa Cruz County?",
+		answer: `${siteConfig.name} repairs and replaces septic tanks for Santa Cruz County homes. We hold ${siteConfig.licenses}. Perc tests and a new design come from a qualified professional when the county requires them. Wade's does not pump tanks. Quotes are free. Call ${siteConfig.phone} during office hours (${weekdayHoursPhrase()}, closed Saturday and Sunday) or email ${siteConfig.email}.`,
+	}
+}
+
+export function septicTankRepairPermitFaq(): AssistantFaq {
+	return {
+		question:
+			"Do I need a permit to repair or replace a septic tank in Santa Cruz County?",
+		answer: `Often yes for replacement, and sometimes for repair. Santa Cruz County Environmental Health requires a sewage disposal permit to install, construct, upgrade, enlarge, replace, repair, abandon, or destroy an onsite wastewater treatment system. Replacement of sanitary tees, effluent filters, and lids is listed as minor maintenance that does not require a permit. ${siteConfig.name} installs to the permitted plan and does not pump tanks. Quotes are free. Call ${siteConfig.phone} during office hours or email ${siteConfig.email}.`,
+	}
+}
+
 export function factsFaqs() {
 	return [
 		...assistantIntentFaqs({ place: "Santa Cruz County" }),
@@ -351,6 +366,8 @@ export function factsFaqs() {
 		pipeRepairPermitFaq(),
 		engineeredSepticInstallFaq(),
 		engineeredSepticWhenNeededFaq(),
+		septicTankRepairFaq(),
+		septicTankRepairPermitFaq(),
 		{
 			question: "What does Wade's Plumbing & Septic do?",
 			answer: `${siteConfig.name} is a family-owned plumbing and septic company in ${siteConfig.address.city}, California. ${servicesSummary}.`,

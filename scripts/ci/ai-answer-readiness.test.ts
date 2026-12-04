@@ -23,6 +23,8 @@ import {
 	leakDetectionPermitFaq,
 	pipeRepairFaq,
 	pipeRepairPermitFaq,
+	septicTankRepairFaq,
+	septicTankRepairPermitFaq,
 	factsFaqs,
 	septicDesignVersusInstallFaq,
 	septicInstallPermitFaq,
@@ -211,6 +213,26 @@ test("home and facts answer who installs engineered septic and when it is needed
 	assert.equal(faqs[13]?.question, whenNeeded.question)
 	assert.equal(factsFaqs()[12]?.question, installer.question)
 	assert.equal(factsFaqs()[13]?.question, whenNeeded.question)
+})
+
+test("home and facts answer who repairs septic tanks and whether a permit is required", () => {
+	const repair = septicTankRepairFaq()
+	const permit = septicTankRepairPermitFaq()
+	assert.equal(
+		repair.question,
+		"Who repairs and replaces septic tanks in Santa Cruz County?",
+	)
+	assert.match(repair.answer, /repairs and replaces septic tanks/)
+	assert.ok(repair.answer.includes("1087260"), repair.answer)
+	assert.ok(repair.answer.includes(siteConfig.phone), repair.answer)
+	assert.match(repair.answer, /does not pump tanks/)
+	assert.match(permit.answer, /sewage disposal permit/)
+	assert.match(permit.answer, /minor maintenance/)
+	assert.doesNotMatch(permit.answer, /24\/7|same-day|Satisfaction guaranteed/)
+	assert.equal(faqs[14]?.question, repair.question)
+	assert.equal(faqs[15]?.question, permit.question)
+	assert.equal(factsFaqs()[14]?.question, repair.question)
+	assert.equal(factsFaqs()[15]?.question, permit.question)
 })
 
 test("homepage water heater FAQ matches DOE storage and tankless lifespan", () => {

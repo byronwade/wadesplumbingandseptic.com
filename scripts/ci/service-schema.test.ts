@@ -317,6 +317,121 @@ test("septic installation FAQ schema includes permit, designer, and coverage ans
 	)
 })
 
+test("septic tank repair FAQ schema covers towns, repair vs replace, permit, and quote", () => {
+	const service = services.find(
+		(item) => item.slug === "septic-tank-repair-and-replacement",
+	)
+	assert.ok(service)
+	const visible = faqSectionsFor(service.body).flatMap(
+		(section) => section.faqs,
+	)
+	const installer = visible.find((faq) =>
+		/who repairs and replaces septic tanks/i.test(faq.question),
+	)
+	assert.ok(installer, "tank repair should say who does the work")
+	assert.match(installer.answer, /1087260/)
+	assert.match(installer.answer, /does not pump tanks/)
+	assert.match(installer.answer, /selected nearby foothill/)
+	assert.match(installer.answer, /address-specific/)
+	assert.doesNotMatch(
+		installer.answer,
+		/the other towns on our service areas page/,
+	)
+	const intro = service.body.split(/^## /m)[0] ?? ""
+	assert.match(intro, /selected nearby foothill/)
+	assert.match(intro, /Los Gatos/)
+	assert.match(intro, /Saratoga/)
+	assert.match(intro, /does not pump tanks/)
+	assert.match(intro, /baffles, lids, risers/)
+	assert.doesNotMatch(intro, /the other towns on our/)
+	const vs = visible.find((faq) =>
+		/tank needs repair versus replacement/i.test(faq.question),
+	)
+	assert.ok(vs, "tank repair should split repair versus replacement")
+	assert.match(vs.answer, /structurally sound/)
+	assert.match(vs.answer, /cracked, collapsed, leaking/)
+	const permit = visible.find((faq) =>
+		/need a permit to repair or replace a septic tank/i.test(faq.question),
+	)
+	assert.ok(permit, "tank repair should answer the permit question")
+	assert.match(permit.answer, /sewage disposal permit/)
+	assert.match(permit.answer, /minor maintenance/)
+	assert.match(permit.answer, /does not pump tanks/)
+	const designFaq = visible.find((faq) =>
+		/does wade's design the replacement tank/i.test(faq.question),
+	)
+	assert.ok(designFaq, "tank repair should say Wade's does not design")
+	assert.match(designFaq.answer, /^No\./)
+	assert.match(designFaq.answer, /licensed designer/)
+	const sibling = visible.find((faq) =>
+		/different from septic system installation or leach field repair/i.test(
+			faq.question,
+		),
+	)
+	assert.ok(sibling, "tank repair should split the sibling service pages")
+	assert.match(sibling.answer, /new or replacement system/)
+	assert.match(sibling.answer, /drainfield/)
+	const emptying = visible.find((faq) =>
+		/empty the tank before a replacement/i.test(faq.question),
+	)
+	assert.ok(emptying, "tank repair should say Wade's does not empty tanks")
+	assert.match(emptying.answer, /^No\./)
+	assert.match(emptying.answer, /does not pump tanks/)
+	const pumping = visible.find((faq) =>
+		/does wade's pump septic tanks/i.test(faq.question),
+	)
+	assert.ok(pumping, "tank repair should say Wade's does not pump")
+	assert.match(pumping.answer, /^No\./)
+	assert.match(pumping.answer, /does not pump tanks/)
+	const quote = visible.find((faq) => /quote/i.test(faq.question))
+	assert.ok(quote)
+	assert.match(quote.answer, /Call 831\.225\.4344/)
+	assert.match(
+		quote.answer,
+		/Quotes are free\. Flat-rate pricing, quoted on site before work begins\./,
+	)
+	const schema = serviceFaqJsonLd(visible)
+	assert.ok(schema)
+	const names = schema.mainEntity.map((entry) => entry.name)
+	assert.ok(names.includes(installer.question), names.join(" | "))
+	assert.ok(names.includes(vs.question), names.join(" | "))
+	assert.ok(names.includes(permit.question), names.join(" | "))
+	assert.ok(names.includes(designFaq.question), names.join(" | "))
+	assert.ok(names.includes(sibling.question), names.join(" | "))
+	assert.ok(names.includes(emptying.question), names.join(" | "))
+	assert.ok(names.includes(pumping.question), names.join(" | "))
+	assert.ok(names.includes(quote.question), names.join(" | "))
+	assert.ok(
+		visible.length >= 7,
+		`expected a full FAQ set, got ${visible.length}`,
+	)
+	assert.match(service.body, /OWTS Repair and Upgrades/)
+	assert.match(service.body, /OWTSRepair\.aspx/)
+	assert.match(service.body, /Qualified Professionals/)
+	assert.match(service.body, /Local Agency Management Program/)
+	assert.match(service.body, /SepticTankDestruction/)
+	assert.match(service.body, /owts_policy\.html/)
+	assert.match(service.body, /Get a Free Quote/)
+	assert.match(service.body, /service-offerings\/septic-system-installation/)
+	assert.match(
+		service.body,
+		/service-offerings\/septic-tank-leach-field-repair-and-replacement/,
+	)
+	assert.doesNotMatch(
+		service.body,
+		/Satisfaction guaranteed|Since 2005|Fast response/,
+	)
+	assert.doesNotMatch(service.body, /24\s*\/\s*7|same-day|emergency/i)
+	assert.doesNotMatch(service.body, /\$\s*\d/)
+	assert.doesNotMatch(service.body, /\bwe offer septic(?: tank)? pumping\b/i)
+	assert.doesNotMatch(service.body, /\bwe design\b/i)
+	assert.deepEqual(
+		businessFactIssues(service.body),
+		[],
+		"tank repair copy must pass business-fact guards",
+	)
+})
+
 test("water heater installation FAQ schema covers tank, tankless, permit, and strapping", () => {
 	const service = services.find(
 		(item) => item.slug === "water-heater-installation",

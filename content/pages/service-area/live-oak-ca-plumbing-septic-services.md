@@ -36,7 +36,7 @@ We assist with:
 
 - Sewer lateral backups when the problem is between the house and the main
 - Drainfield troubleshooting when wet areas persist in side yards after laundry days
-- [Failed septic repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when county requirements trigger an upgrade
+- [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
 - [Septic system installation](/service-offerings/septic-system-installation) when a conventional system still fits, and [engineered septic installation](/service-offerings/engineered-septic-system-installation) where standard trenches will not fit or perc poorly
 
 If you are unsure what serves your address, we help trace cleanouts and tank locations before you plan an addition.
