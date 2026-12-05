@@ -10,7 +10,7 @@ imageAlt: Santa Cruz Mountains foothills near Los Gatos, California
 updated: "2026-12-05"
 ---
 
-Los Gatos is a Santa Clara County town on the west side of the Santa Cruz Mountains. Wade's Plumbing & Septic lists selected Los Gatos addresses because they sit near the Santa Cruz County line, not because this site claims townwide or countywide Santa Clara County coverage. Confirm the address before we schedule. Downtown Los Gatos, east-of-101 addresses, and jobs outside the selected foothill area are outside this listing.
+Los Gatos is a Santa Clara County town on the east slope of the Santa Cruz Mountains, at the west edge of the Santa Clara Valley. Wade's Plumbing & Septic lists selected Los Gatos addresses because they sit near the Santa Cruz County line, not because this site claims townwide or countywide Santa Clara County coverage. Confirm the address before we schedule. Downtown Los Gatos, east-of-101 addresses, and jobs outside the selected foothill area are outside this listing.
 
 Wade's is a family-owned Santa Cruz County contractor (CSLB #1087260). When a selected Los Gatos address is in range, we handle plumbing and septic work under Town of Los Gatos building permits and, where the lot is still onsite, Santa Clara County Environmental Health. Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free. Wade's does not pump septic tanks.
 
