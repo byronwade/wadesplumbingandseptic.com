@@ -1,76 +1,99 @@
 ---
-title: Las Lomas, CA Plumbing & Septic Services
-description: "Plumbing and septic for Las Lomas, CA: rural south Santa Cruz County near Watsonville and the Pajaro Valley. Wade's Plumbing & Septic. 831.225.4344."
-eyebrow: Las Lomas, CA
+title: "Las Lomas, CA Plumbing & Septic Services"
+description: >-
+  Las Lomas plumbing and septic near the Santa Cruz County line. Monterey County
+  permits. Wade's, CSLB #1087260. Call 831.225.4344.
+eyebrow: "Las Lomas, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
-imageAlt: Rural south county landscape near Las Lomas, California
-updated: "2026-11-29"
+imageAlt: Pajaro Valley residential streets near Las Lomas, California
+updated: "2026-12-05"
 ---
 
-Las Lomas is a small census-designated place in the far south of Santa Cruz County, residential pockets and rural parcels near the Watsonville city limits and the agricultural lands of the Pajaro Valley. It is not a place with a downtown or a shopping center; it is a collection of streets and lanes where families, farmworkers, and long-term residents live on septic, draw from wells, and depend on local contractors who actually show up.
+Las Lomas is a Monterey County census-designated place just south of the Santa Cruz County line, across the Pajaro River from [Watsonville](/service-area/watsonville-ca-plumbing-septic-services). The hub is listed because the community sits next to Wade's Santa Cruz County service area, not because this site claims countywide Monterey County coverage. Confirm the address before we schedule. Some streets connect to a Monterey County sanitation district that sends flow to the City of Watsonville plant. Others still use onsite wastewater.
 
-Wade's Plumbing & Septic serves Las Lomas as part of our south county coverage. We know the area's housing stock, soil conditions, and the plumbing problems that repeat on flat valley lots and slightly elevated parcels alike.
+Wade's Plumbing & Septic is a family-owned Santa Cruz County contractor (CSLB #1087260). We serve selected Las Lomas homeowners, renters, and small commercial properties when the job is in range. Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free. Wade's does not pump septic tanks.
 
-## Plumbing services in Las Lomas
+## Plumbing Wade's does in Las Lomas
 
-Las Lomas housing includes older single-family homes, multi-generational households, and modest newer construction on subdivided lots. Plumbing systems reflect that range, some homes still have original galvanized supply pipe, while renovated kitchens and baths may have modern PEX runs tied into older drain lines.
+Housing here is ranch houses, infill, and ag-adjacent lots. Supply piping is often copper, galvanized, or mixed from partial remodels. Kitchen lines, hose bibs, and guest-unit plumbing added without proper venting show up in different forms.
 
-We handle Las Lomas plumbing calls such as:
+- **[Pipe repair and replacement](/service-offerings/pipe-repair-and-replacement)** on aging copper or galvanized pipe
+- **[Drain cleaning](/service-offerings/drain-cleaning)**, **[hydro jetting](/service-offerings/hydro-jetting)**, and video inspection for kitchen, bathroom, and floor drains
+- **[Water heater installation](/service-offerings/water-heater-installation)** when local groundwater scale shortens tank life
+- **[Leak detection](/service-offerings/leak-detection)** on supply lines, including slab and crawlspace leaks
+- **Fixture, toilet, and hose-bib work** tied to yard irrigation or ag-adjacent plumbing
 
-- Clogged drains in kitchens, bathrooms, and laundry rooms
-- Leak repair on supply lines, angle stops, and under-slab connections
-- Water heater replacement when sediment and hard water have shortened tank life
-- Toilet repair and replacement, including low-flow upgrades
-- Garbage disposal installation and jammed-unit service
-- Main line snaking and camera inspection when backups affect multiple fixtures
+California Water Service publishes a Consumer Confidence Report for the Las Lomas System. Confirm the name on your bill. Rural lots also use private wells.
 
-Low water pressure is a frequent complaint. On well-served properties, we check pressure tanks, switches, and clogged fixtures before recommending pipe replacement. On properties with shared or older supply infrastructure, we trace the restriction to its source.
+## Monterey County permits, Cal Water, Pajaro sewer
 
-## Septic services in Las Lomas
+Las Lomas is in unincorporated Monterey County. Plumbing permits go through **Monterey County Housing and Community Development**, not Santa Cruz County Building Permits and not City of Watsonville Building. Monterey County's permit-types page lists a plumbing permit among the county's permit types. The county's online permit information page lists water-heater permits as a permit type. We pull the permit for the work we do.
 
-Private septic systems serve virtually every Las Lomas residence. Tank size and drainfield layout depend on bedroom count and when the home was built. Drainfields on valley clay can work for years until groundwater, compaction, or root intrusion shortens their useful life.
+Drinking water for published Las Lomas addresses is **California Water Service, Las Lomas System**. The 2024 Consumer Confidence Report is titled for that system. We do not pick a winner for every lot. Confirm the name on your bill.
 
-Our Las Lomas septic work includes:
+The **Pajaro County Sanitation District** is a Monterey County Public Works special district. The district page says it provides sanitary sewer collection for the unincorporated communities of Pajaro and Las Lomas, and that collected wastewater is treated at the City of Watsonville plant. Lots outside that district stay on septic.
 
-- Inspections for property transfers and rental property compliance
-- Effluent filter cleaning and riser retrofits for safer, easier access
-- Diagnosis of odors, wet spots, and slow-draining fixtures throughout the house
-- Leach field evaluation when effluent surfaces or the system alarms
-- Repair and replacement guidance aligned with Santa Cruz County requirements
+Las Lomas lots outside the Pajaro County Sanitation District still use Monterey County Environmental Health for septic permits. Monterey County Environmental Health Review oversees onsite wastewater treatment systems and publishes the Monterey County Local Agency Management Program (LAMP). Those local rules sit under the State Water Board OWTS Policy.
 
-Las Lomas sits low in the watershed. Winter groundwater rise is real, and a drainfield that passed inspection in August may struggle in February. We help you tell the difference between seasonal saturation and a system that needs structural attention.
+## Septic outside the sanitation district
 
-## Local conditions in Las Lomas
+A Las Lomas address does not mean a sewer tap. Confirm connection type before you budget a remodel.
 
-Las Lomas borders active agricultural land. Dust, seasonal field work, and irrigation on adjacent parcels are part of the environment. Drainage on your lot may change over time as neighboring land use shifts or as road grading redirects runoff.
+- Inspections when buying property or adding a bedroom that increases design flow
+- Drainfield troubleshooting for surfacing effluent, slow drains throughout the house, or alarms on newer systems
+- [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
+- [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems
+- [Engineered septic installation](/service-offerings/engineered-septic-system-installation) when clay, perched groundwater, or setbacks limit standard trenches
 
-Many homes here support extended families, higher daily water use and more load on septic systems than original designs anticipated. If you have added bedrooms, an ADU, or regular guests, tank capacity and the emptying interval (done by a hauler; Wade's does not pump tanks) deserve a second look. Santa Cruz County Environmental Health reviews those capacity changes when an ADU or bedroom is added.
+Perc tests and the design come from your engineer or another qualified professional. Wade's installs to that permitted plan. We work with your engineer. We do not pump tanks. Monterey County Environmental Health, not Santa Cruz County Environmental Health, is the OWTS authority here.
 
-Hard well water accelerates scale in water heaters and leaves stains on fixtures. Plumbing maintenance in Las Lomas works best when water quality is part of the conversation, not an afterthought.
+## Clay, winter rains, and nearby towns
 
-Wade's septic work in Las Lomas is system installation, including engineered systems done alongside your engineer. We do not pump tanks.
-
-Las Lomas calls often include [water heater installation](/service-offerings/water-heater-installation) on hard well water, [septic tank inspection](/service-offerings/septic-tank-inspection-and-assessment) after a bedroom or ADU addition, and [leak detection](/service-offerings/leak-detection) on longer rural supply lines. Capacity changes from extra bedrooms can lead to [septic system installation](/service-offerings/septic-system-installation).
+Pajaro Valley clay and winter rains can shorten field life or cause surfacing effluent on remaining onsite lots. Hard water from local wells accelerates scale in heaters and fixtures. Nearby hubs: [Watsonville](/service-area/watsonville-ca-plumbing-septic-services), [Freedom](/service-area/freedom-ca-plumbing-septic-services), [Amesti](/service-area/amesti-ca-plumbing-septic-services), and [Interlaken](/service-area/interlaken-ca-plumbing-septic-services).
 
 ## Frequently Asked Questions
 
 ### Does Wade's Plumbing & Septic serve Las Lomas?
 
-Yes. Wade's Plumbing & Septic serves Las Lomas as part of its south county coverage in Santa Cruz County.
+Selected coverage. Las Lomas is a Monterey County community next to the Santa Cruz County line. Wade's Plumbing & Septic (CSLB #1087260) serves selected Las Lomas addresses when the job is in range. This page does not claim countywide Monterey County coverage. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM to confirm the address. Quotes are free.
 
-### How big are septic tanks in Las Lomas homes?
+### Are Las Lomas properties on sewer or septic?
 
-Private septic systems serve virtually every Las Lomas residence, and tank size depends on bedroom count and when the home was built.
+Both. Pajaro County Sanitation District collects sewer for Pajaro and Las Lomas and sends that flow to the City of Watsonville plant. Lots outside the district stay on septic through Monterey County Environmental Health. Confirm what serves the parcel.
 
-### Should I rethink tank capacity after adding an ADU in Las Lomas?
+### Who issues plumbing permits in Las Lomas?
 
-Yes. Extra guests raise daily water use, so tank capacity and the emptying interval (done by a hauler) deserve a second look. Santa Cruz County Environmental Health reviews the system when an ADU or bedroom is added, not because guests stay over. Wade's does not pump tanks.
+Monterey County Housing and Community Development. Las Lomas is unincorporated Monterey County, so this is not a Santa Cruz County Building job. Monterey County lists plumbing permits and water-heater permits among its permit types. We pull the permit for the work we do.
 
-### Why do Las Lomas water heaters wear out early?
+### Who supplies drinking water in Las Lomas?
 
-Hard well water in Las Lomas accelerates scale in water heaters and leaves stains on fixtures. Wade's replaces water heaters when sediment and hard water have shortened tank life.
+California Water Service publishes a Consumer Confidence Report for the Las Lomas System. Rural lots also use private wells. Confirm the name on your bill.
 
-## Schedule service in Las Lomas
+### Why do remaining Las Lomas leach fields struggle after winter rains?
 
-Reach Wade's Plumbing & Septic at [831.225.4344](tel:+18312254344) for plumbing or septic service in Las Lomas. We cover Santa Cruz County and can usually schedule service within a reasonable window, tell us if you are facing an active backup or leak. Quotes are free: [Get a Free Quote](/contact#quote).
+Clay soils and winter rains in the Pajaro Valley can shorten leach field life or cause surfacing effluent after heavy storms. Seasonal groundwater rise can also stress remaining onsite systems that performed in summer.
+
+### Should I get a septic inspection when buying a home in Las Lomas?
+
+A septic inspection before closing can prevent surprises when buying or selling in Las Lomas. Wade's documents what it finds. Wade's does not pump tanks. Monterey County Environmental Health is the OWTS authority.
+
+### Does Wade's pump septic tanks in Las Lomas?
+
+No. Wade's does not pump tanks. For routine pumping, contact a septic pumping company. Wade's installs and repairs septic systems with your engineer under Monterey County Environmental Health permits.
+
+## Sources
+
+- Monterey County Housing and Community Development, [Permits, Fees, and Types](https://www.countyofmonterey.gov/government/departments-a-h/housing-community-development/permit-center/permits-fees-types)
+- Monterey County Housing and Community Development, [Online Permit Information](https://www.countyofmonterey.gov/government/departments-a-h/housing-community-development/permit-center/online-permit-information)
+- California Water Service, [Las Lomas System 2024 Consumer Confidence Report](https://www.calwater.com/ccrs/sln-ll-2024/)
+- Monterey County Public Works, [Pajaro County Sanitation District](https://www.countyofmonterey.gov/government/departments-i-z/public-works-facilities-parks/special-districts/sewer-systems/pajaro-county-sanitation-district)
+- Monterey County Environmental Health Review, [Onsite Wastewater Treatment Systems](https://www.countyofmonterey.gov/government/departments-a-h/health/environmental-health/environmental-health-review/onsite-wastewater-treatment-systems)
+- Monterey County Environmental Health Review, [Monterey County Local Agency Management Program](https://www.countyofmonterey.gov/government/departments-a-h/health/environmental-health/environmental-health-review/monterey-county-local-agency-management-program-lamp)
+- California State Water Resources Control Board, [Onsite Wastewater Treatment Systems (OWTS) Policy](https://www.waterboards.ca.gov/water_issues/programs/owts/owts_policy.html)
+
+## Serving Las Lomas
+
+Call 831.225.4344 for plumbing or septic help in Las Lomas, including nearby [Watsonville](/service-area/watsonville-ca-plumbing-septic-services) and [Amesti](/service-area/amesti-ca-plumbing-septic-services). Confirm the address. California CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System). Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday. Quotes are free.
+
+[Call 831.225.4344](tel:+18312254344) [Get a Free Quote](/contact#quote)

@@ -1,67 +1,95 @@
 ---
 title: "Paradise Park, CA Plumbing & Septic Services"
 description: >-
-  San Lorenzo River cabin community plumbing and septic, seasonal homes,
-  flood-zone awareness, aging systems near Felton. Wade's: 831.225.4344.
+  Paradise Park plumbing and septic for San Lorenzo River cabins and onsite
+  systems. County permits. Wade's. Call 831.225.4344.
 eyebrow: "Paradise Park, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp
-imageAlt: "San Lorenzo River and redwood cabin community near Paradise Park, California"
-updated: "2026-11-29"
+imageAlt: San Lorenzo River corridor cabins near Paradise Park, Santa Cruz County
+updated: "2026-12-05"
 ---
 
-Paradise Park follows the San Lorenzo River, a narrow ribbon of homes and cabins between Felton and the forest, where the road shares space with redwoods and the sound of water is never far away. Some places are year-round residences; many are weekend retreats that wake up in summer and go quiet in winter. That pattern shapes every plumbing and septic decision Wade's Plumbing & Septic makes here.
+Paradise Park is a private river-corridor community off Highway 9, just north of [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services) and south of [Felton](/service-area/felton-ca-plumbing-septic-services). Cabins sit close together among redwoods along the San Lorenzo River. Access is through a private entrance. Plumbing and septic work has to account for tight lots, older cabin piping, and onsite wastewater.
 
-We're a family-owned Santa Cruz County company. Paradise Park isn't a volume market for us. It's a community of cabins and year-round homes where a backed-up toilet can ruin a holiday, and a drainfield that cannot take more water in the rainy season can turn a river-adjacent lot into a problem nobody wants. Wade's installs and inspects septic systems with your engineer. We do not pump tanks. River-adjacent replacements still go through the Santa Cruz County Environmental Health septic program.
+Wade's Plumbing & Septic is a family-owned Santa Cruz County contractor (CSLB #1087260). We serve Paradise Park homeowners and cabin owners when access and permits allow. Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free. Wade's does not pump septic tanks.
 
-## River-corridor plumbing
+## Plumbing Wade's does in Paradise Park
 
-Paradise Park homes skew older and smaller. Plumbing reflects decades of mountain use:
+Cabins here often mix original supply pipe with later additions. Tight spacing, crawlspaces, and river-corridor soils change how leaks and drain backups show up.
 
-- **Galvanized supply pipe** still hiding in walls, restricting flow and failing at threads
-- **Small water heaters** undersized after a kitchen remodel or an added shower
-- **Drain lines** clogged with decades of use, or roots from riparian trees that love sewer moisture
-- **Hose bibs and exterior fixtures** exposed to humidity and occasional hard freezes in the canyon
-- **Power outages** during winter storms, well pumps stop if you rely on a private supply upslope
+- **[Pipe repair and replacement](/service-offerings/pipe-repair-and-replacement)** on aging copper, galvanized, or mixed cabin piping
+- **[Drain cleaning](/service-offerings/drain-cleaning)** and **[hydro jetting](/service-offerings/hydro-jetting)** for kitchen, bath, and floor drains
+- **[Water heater installation](/service-offerings/water-heater-installation)** in cabins and small residences
+- **[Leak detection](/service-offerings/leak-detection)** on supply lines in crawlspaces and under older floors
+- **Camera inspection** of laterals compromised by roots or soil movement
 
-We repair leaks, clear drains, replace heaters, and camera sewer lines before recommending excavation. In a tight community where driveways are short and yards are precious, that matters.
+The County Sustainability Update Draft EIR describes City of Santa Cruz Water unincorporated service along Graham Hill Road. San Lorenzo Valley Water District's About page lists Boulder Creek, Brookdale, Ben Lomond, Quail Hollow, Glen Arbor, Zayante, Lompico, and Felton. It does not list Paradise Park. Confirm the name on your bill. Some cabins also use private wells.
 
-## Septic beside the San Lorenzo
+## County permits, billed water, septic as the default
 
-Paradise Park is entirely on **onsite septic**. Proximity to the river corridor means setbacks, soil conditions, and seasonal groundwater deserve respect, not alarm, but honest assessment.
+Paradise Park is unincorporated. Plumbing permits go through **Santa Cruz County Building Permits**, not City of Santa Cruz Building. County Building Permits says a plumbing permit is required when plumbing, gas or drainage piping, a fixture, or water heating or treatment equipment is installed, altered, repaired, or replaced, unless an exemption applies. A plumbing permit is required to replace a water heater. We pull the permit for the work we do.
 
-**Seasonal occupancy.** A cabin used only on weekends still needs periodic pumping; biological activity does not pause because the house is empty. Over-pumping a lightly used tank wastes money. Intervals should be based on how the home is actually used. Wade's does not pump tanks.
+The Santa Cruz County Sanitation District collects sewer for Live Oak, Capitola, and portions of Aptos and Soquel. Paradise Park is not on that list. Paradise Park river-corridor cabin lots still use Santa Cruz County Environmental Health for septic permits. County Environmental Health requires a sewage disposal permit to install, construct, upgrade, enlarge, replace, repair, abandon, or destroy an onsite wastewater treatment system. Those local rules sit under the county Local Agency Management Program (LAMP) and the State Water Board OWTS Policy.
 
-**Aging infrastructure.** Older tanks and leach fields are still in the ground on some lots. Baffles corrode. Concrete spalls. Risers were never installed. We document condition so owners know whether they are maintaining or budgeting for replacement.
+## Septic on river-corridor cabin lots
 
-**Wet winters.** Saturated soils reduce drainfield capacity. Slow drains in February aren't always a clog. They can be a full leach line. We distinguish septic failure from plumbing blockage.
+Septic is the default here. Tight lots, redwood roots, and river setbacks can limit a replacement field. Engineered designs show up when a standard gravity field will not fit.
 
-**Permits and upgrades.** When replacement is unavoidable, Santa Cruz County reviews designs carefully near sensitive drainage. We work with [engineered septic system](/service-offerings/engineered-septic-system-installation) options when standard layouts won't clear.
+- Inspections when buying a cabin or adding a bedroom that increases design flow
+- Drainfield troubleshooting for surfacing effluent, slow drains throughout the house, or alarms on newer systems
+- [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
+- [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems
+- [Engineered septic installation](/service-offerings/engineered-septic-system-installation) when lot size, roots, or setbacks limit standard trenches
 
-Services include inspections, certifications, filter service, riser installs, drainfield evaluation, and system repair or replacement.
+Perc tests and the design come from your engineer or another qualified professional. Wade's installs to that permitted plan. We work with your engineer. We do not pump tanks. Bedroom and ADU changes are in [adding an ADU on a Santa Cruz County septic](/adding-adu-bedroom-septic-santa-cruz). The county split between conventional, engineered, and tank-only work is on [septic solutions](/septic-solutions).
 
-## Felton is the hub; Santa Cruz is downstream
+## Access, roots, and nearby towns
 
-Paradise Park residents rely on [Felton](/service-area/felton-ca-plumbing-septic-services) for mail, supplies, and the first mile of every service call. We also serve [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services) and the wider San Lorenzo Valley from the same crew.
+Paradise Park is a private community. Mention gate access and parking when you call so the visit can be planned. Redwood roots find laterals and septic distribution lines. Nearby hubs: [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services), [Felton](/service-area/felton-ca-plumbing-septic-services), [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services), and [Ben Lomond](/service-area/ben-lomond-ca-plumbing-septic-services).
 
 ## Frequently Asked Questions
 
 ### Does Wade's Plumbing & Septic serve Paradise Park?
 
-Yes. Wade's Plumbing & Septic, a family-owned Santa Cruz County company, serves Paradise Park for plumbing and septic, along with Felton, Santa Cruz, and the wider San Lorenzo Valley. Call 831.225.4344.
+Yes. Wade's Plumbing & Septic is a family-owned Santa Cruz County contractor (CSLB #1087260) serving Paradise Park cabin owners and homeowners. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free. Mention gate access when you call.
 
-### Are Paradise Park homes on septic or sewer?
+### Do Paradise Park properties have septic systems?
 
-Paradise Park is entirely on onsite septic. Because homes sit along the San Lorenzo River corridor, setbacks, soil conditions, and seasonal groundwater deserve an honest assessment.
+Yes. Septic is the default. The Santa Cruz County Sanitation District does not list Paradise Park among its collection communities. Onsite wastewater is permitted through Santa Cruz County Environmental Health.
 
-### How often should a seasonal Paradise Park cabin have its septic tank pumped?
+### Who issues plumbing permits in Paradise Park?
 
-A Paradise Park cabin used only on weekends still needs periodic pumping, but over-pumping a lightly used tank wastes money. Intervals should be based on how the home is actually used. Wade's does not pump tanks, so book tank pumping with a pumping company.
+Santa Cruz County Building Permits. Paradise Park is unincorporated, so this is not a City of Santa Cruz Building job. County Building Permits says a plumbing permit is required to replace a water heater and when piping, fixtures, or water-heating equipment is installed, altered, repaired, or replaced, unless an exemption applies. We pull the permit for the work we do.
 
-### Why do Paradise Park drains run slow in winter?
+### Who supplies drinking water in Paradise Park?
 
-In wet Paradise Park winters, saturated soils reduce drainfield capacity, so slow drains in February are not always a clog and can be a full leach line. Wade's distinguishes septic failure from plumbing blockage.
+Confirm the name on your bill. The County Sustainability Update Draft EIR describes City of Santa Cruz Water unincorporated service along Graham Hill Road. San Lorenzo Valley Water District's About page does not list Paradise Park. Some cabins also use private wells.
 
-## Before the weekend goes wrong
+### How do redwood roots affect plumbing in Paradise Park?
 
-Call Wade's at **[831.225.4344](tel:+18312254344)** for Paradise Park plumbing or septic. See [service areas](/service-areas), learn more at [septic solutions](/septic-solutions), or [contact us](/contact), especially before peak season if the tank hasn't been touched in years. Quotes are free: [Get a Free Quote](/contact#quote).
+Redwood roots find laterals and septic distribution lines on river-corridor cabin lots. Camera inspection can show whether a backup is a root intrusion, a collapsed line, or a tank and field problem.
+
+### What should Paradise Park homeowners mention when they call?
+
+Paradise Park is a private community. Mention gate access, parking, and cabin location when you call Wade's so the visit can be planned accordingly.
+
+### Does Wade's pump septic tanks in Paradise Park?
+
+No. Wade's does not pump tanks. For routine pumping, contact a septic pumping company. Wade's installs and repairs septic systems with your engineer under Santa Cruz County Environmental Health permits.
+
+## Sources
+
+- Santa Cruz County Building Permits, [When is a Plumbing Permit Required?](https://cdi.santacruzcountyca.gov/UPC/BuildingPermitsSafety/BuildingPermitsIndex/FrequentlyAskedQuestionsAboutBuildingPermits/WhenisaPlumbingPermitRequired.aspx)
+- Santa Cruz County Sanitation District, [District overview](https://cdi.santacruzcountyca.gov/PublicWorks/SewerWater/SantaCruzCountySanitationDistrict.aspx)
+- County of Santa Cruz, [Sustainability Update Draft EIR, 4.16 Utilities and Service Systems](https://cdi.santacruzcountyca.gov/Portals/35/CDI/UnifiedPermitCenter/Get%20Involved/CEQA/Sustainability%20Update%20Draft%20EIR/4.16_Utilities%20DEIR.pdf) (PDF)
+- San Lorenzo Valley Water District, [About Us](https://www.slvwd.com/169/About-Us)
+- Santa Cruz County Environmental Health, [OWTS New Development](https://scceh.com/NewHome/Programs/LandUse/OWTSNewDevelopment.aspx)
+- Santa Cruz County Environmental Health, [Local Agency Management Program](https://scceh.com/NewHome/Programs/LandUse/LocalAgencyManagementProgram.aspx)
+- California State Water Resources Control Board, [Onsite Wastewater Treatment Systems (OWTS) Policy](https://www.waterboards.ca.gov/water_issues/programs/owts/owts_policy.html)
+
+## Serving Paradise Park
+
+Call 831.225.4344 for plumbing or septic help in Paradise Park, including nearby [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services) and [Felton](/service-area/felton-ca-plumbing-septic-services). California CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System). Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday. Quotes are free.
+
+[Call 831.225.4344](tel:+18312254344) [Get a Free Quote](/contact#quote)
