@@ -89,8 +89,7 @@ function serviceBoostKeywords(title: string, category?: string) {
 
 	if (haystack.includes("drain"))
 		extras.push("clog", "clogged", "backup", "slow")
-	if (haystack.includes("septic"))
-		extras.push("tank", "pumping", "leach", "odor")
+	if (haystack.includes("septic")) extras.push("tank", "leach", "odor")
 	if (haystack.includes("heater"))
 		extras.push("hot water", "tankless", "no hot water")
 	if (haystack.includes("leak")) extras.push("drip", "burst", "slab")

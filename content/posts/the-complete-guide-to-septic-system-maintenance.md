@@ -1,12 +1,12 @@
 ---
-title: Septic System Maintenance Made Easy in Santa Cruz County
+title: Septic Care Guide for Santa Cruz County Homes
 description: >-
-  How to maintain a septic system in Santa Cruz County: EPA inspection and
-  pumping intervals, water use, what never goes down the drain, drainfield care,
-  the county rule on water softeners and the warning signs to watch for.
+  Homeowner septic care in Santa Cruz County: EPA inspection intervals, water
+  use, and drainfield habits. Wade's does not pump tanks; we inspect, install
+  and repair.
 category: Septic Maintenance
 date: "2025-05-11"
-updated: "2026-11-24"
+updated: "2026-12-05"
 tags:
   - santa cruz plumbing
   - septic system maintenance
@@ -32,7 +32,7 @@ Most residential systems have two main parts. The **septic tank** is a buried, w
 
 Knowing where your tank, lids and drainfield are makes every other step easier. Keep a simple sketch and your service records with your house papers.
 
-## Inspection and pumping
+## Inspection and emptying intervals
 
 EPA's intervals are the baseline:
 

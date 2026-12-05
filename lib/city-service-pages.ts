@@ -25,7 +25,7 @@ const serviceTitles: Record<string, string> = {
 	"water-heater-installation": "Water Heater Installation",
 	"tankless-water-heater-installation": "Tankless Water Heater Installation",
 	"leak-detection": "Leak Detection",
-	"septic-tank-maintenance-and-care": "Septic Tank Maintenance",
+	"septic-tank-maintenance-and-care": "Septic Inspection and Filter Care",
 	"trenchless-sewer-line-replacement": "Trenchless Sewer Line Replacement",
 }
 

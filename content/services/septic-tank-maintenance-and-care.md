@@ -1,18 +1,18 @@
 ---
-title: Septic Tank Maintenance in Santa Cruz County
+title: Septic Inspection and Filter Care in Santa Cruz County
 description: >-
-  Ongoing septic tank maintenance plans for Santa Cruz County homeowners.
-  Inspections, filters, and practical care advice. Call 831.225.4344. Quotes are free.
+  We inspect tanks and service filters in Santa Cruz County. We do not pump
+  tanks; we install and repair. Call 831.225.4344. Quotes are free.
 category: Septic
 order: 16
 image: /images/work/new-construction-rough-in.webp
 imageAlt: New construction plumbing rough-in
-updated: "2026-11-29"
+updated: "2026-12-05"
 ---
 
-Septic system care for Santa Cruz County homes includes inspections, filter service, troubleshooting, and repairs that protect the tank and drainfield. Wade's Plumbing & Septic does not pump septic tanks; for emptying you will need a pumping company. If you need an inspection, a repair, or help planning a replacement, including engineered installation with your engineer, call 831.225.4344 during office hours. Quotes are free.
+Septic inspection and filter care for Santa Cruz County homes covers tank checks, effluent filters, troubleshooting, and repairs that protect the tank and drainfield. Wade's Plumbing & Septic does not pump tanks; we install and repair. For emptying, book a licensed liquid waste hauler. If you need an inspection, a repair, or help planning a replacement, including engineered installation with your engineer, call 831.225.4344 during office hours. Quotes are free.
 
-## What septic maintenance involves
+## What inspection and filter care covers
 
 - Tank and baffle inspection
 - [Effluent filter cleaning or replacement](/service-offerings/septic-filter-cleaning-and-replacement)
@@ -24,7 +24,7 @@ EPA's homeowner guidance is a typical emptying interval of three to five years, 
 
 For a longer homeowner guide, see [how to maintain your septic tank](/how-to-maintain-your-septic-tank-for-long-term-performance).
 
-## Signs the system needs a maintenance visit
+## Signs the system needs a visit
 
 - Slow drains in more than one fixture
 - Odors at the tank or field
@@ -32,7 +32,7 @@ For a longer homeowner guide, see [how to maintain your septic tank](/how-to-mai
 - No record of the last inspection or filter service
 - A sale or ADU that will put more load on the tank
 
-## How a maintenance visit works
+## How a visit works
 
 1. **Open what we can reach.** Risers make this faster; buried lids may need [riser installation](/service-offerings/septic-tank-riser-installation).
 2. **Service the filter and record levels.** We tell you if a hauler should empty the tank. We do not do that pumping.
@@ -44,7 +44,11 @@ Quotes are free. Flat-rate pricing, quoted on site before work begins. Access, e
 
 ## Frequently Asked Questions
 
-### How often should I schedule septic maintenance?
+### Does Wade's pump septic tanks?
+
+No. Wade's does not pump tanks. We inspect, repair, and install septic systems with your engineer. For emptying, contact a septic pumping company.
+
+### How often should I schedule septic inspection and filter care?
 
 Inspections and filter service belong on a real calendar. Emptying is a separate hauler visit, often every three to five years. Wade's does not pump tanks.
 
