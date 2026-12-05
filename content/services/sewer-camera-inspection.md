@@ -20,9 +20,9 @@ A sewer camera inspection for Santa Cruz County homes is a video look through th
 - Gurgling in more than one fixture
 - Odors at a floor drain or in the yard along the sewer path
 - Wet spots or unusually green patches over the buried line
-- A sale, remodel, or landscaping job that needs the line documented first
+- A sale, remodel, or landscaping job that needs the line documented first. City of Santa Cruz time-of-sale lateral rules and county sanitation video-at-sale rules are on [sewer line inspection](/service-offerings/sewer-line-inspection).
 
-A camera is the tool. The broader condition check is on [sewer line inspection](/service-offerings/sewer-line-inspection). Interior drains only are on [drain line inspection](/service-offerings/drain-line-inspection).
+A camera is the tool. The broader condition check is on [sewer line inspection](/service-offerings/sewer-line-inspection). Interior drains only are on [drain line inspection](/service-offerings/drain-line-inspection). Remaining tanks at sale are on [septic inspection at sale](/santa-cruz-septic-inspection-at-sale).
 
 ## How a sewer camera inspection works
 

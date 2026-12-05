@@ -28,7 +28,7 @@ Wade's does not pump tanks. If levels say the tank is due, we say so and you boo
 
 ## Signs you need an inspection
 
-- A sale, refinance, or ADU question
+- A sale, refinance, or ADU question. County point-of-sale rules for remaining tanks are in [septic inspection at sale](/santa-cruz-septic-inspection-at-sale).
 - Slow drains in more than one fixture
 - Odors at the tank or field
 - An alarm on a pumped or engineered system

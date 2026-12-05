@@ -14,6 +14,7 @@ import {
 	extractFaqPairs,
 	faqPageJsonLd,
 	serviceAreaJsonLd,
+	serviceJsonLd,
 	webPageJsonLd,
 } from "@/lib/seo"
 import {
@@ -123,6 +124,14 @@ export function ContentPage({
 				: webPageJsonLd(document),
 		breadcrumbJsonLd(breadcrumbs),
 		...(faqPairs.length ? [faqPageJsonLd(faqPairs)] : []),
+		...(document.slug === "santa-cruz-septic-inspection-at-sale"
+			? [
+					serviceJsonLd(document, {
+						pathname: `/${document.slug}`,
+						serviceType: "Septic inspection",
+					}),
+				]
+			: []),
 	]
 
 	const showAnswerFirst =

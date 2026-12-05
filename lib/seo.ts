@@ -436,8 +436,13 @@ export function faqPageJsonLd(
  * Service page node: what the service is, where it is offered and how to book
  * it, all from siteConfig. No offers or prices (flat rate, quoted on site).
  */
-export function serviceJsonLd(service: ContentDocument) {
-	const url = absoluteUrl(`/service-offerings/${service.slug}`)
+export function serviceJsonLd(
+	service: ContentDocument,
+	options?: { pathname?: string; serviceType?: string },
+) {
+	const url = absoluteUrl(
+		options?.pathname ?? `/service-offerings/${service.slug}`,
+	)
 	const hours = openingHoursJsonLd()
 	return {
 		"@context": "https://schema.org",
@@ -446,7 +451,7 @@ export function serviceJsonLd(service: ContentDocument) {
 		name: service.title,
 		description: service.description,
 		url,
-		serviceType: service.category ?? "Service",
+		serviceType: options?.serviceType ?? service.category ?? "Service",
 		category: service.category,
 		// Same coverage as LocalBusiness: Santa Cruz County plus every town
 		// page already on the site, including the two Santa Clara communities.

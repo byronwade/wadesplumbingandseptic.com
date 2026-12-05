@@ -35,7 +35,7 @@ Inside Watsonville city limits, plumbing permits are a **City of Watsonville Bui
 
 Drinking water is the **City of Watsonville Water Division**. The city says it serves Watsonville and parts of unincorporated Santa Cruz County through a regional system of 190 miles of pipelines, 14 wells, 8 reservoirs, and the Corralitos Filtration Plant. Confirm the name on your bill if you live outside city limits toward [Amesti](/service-area/amesti-ca-plumbing-septic-services) or Corralitos.
 
-Central Watsonville and many in-town subdivisions connect to **city sewer**. The Wastewater Division treats flows for the City of Watsonville and neighboring sanitation districts (Pajaro, Freedom, and Salsipuedes) at the city plant. The city's sewer page asks residents to call city customer service for a blockage in a city-maintained main. Owner laterals are a plumbing job. We diagnose whether the backup is in the house line or the public main before anyone opens a street.
+Central Watsonville and many in-town subdivisions connect to **city sewer**. The Wastewater Division treats flows for the City of Watsonville and neighboring sanitation districts (Pajaro, Freedom, and Salsipuedes) at the city plant. The city's sewer page asks residents to call city customer service for a blockage in a city-maintained main. Owner laterals are a plumbing job. See [sewer line inspection](/service-offerings/sewer-line-inspection) for a camera of the house line. Confirm time-of-sale lateral rules with the city that bills the sewer. We diagnose whether the backup is in the house line or the public main before anyone opens a street.
 
 Cross into orchard country toward Amesti, [Interlaken](/service-area/interlaken-ca-plumbing-septic-services), or the hills above Corralitos, and onsite wastewater dominates. Rural and ag-adjacent parcels outside city sewer use the Santa Cruz County Environmental Health septic program for tank and field permits.
 
@@ -47,7 +47,7 @@ Some older valley homes sit on systems undersized for modern household use. If t
 - [Septic system installation](/service-offerings/septic-system-installation) when a conventional system still fits
 - [Engineered septic installation](/service-offerings/engineered-septic-system-installation) for challenging soils or tight setbacks on agricultural parcels
 
-Perc tests and the design come from your engineer or another qualified professional. Wade's installs to that permitted plan. Santa Cruz County Environmental Health requires a sewage disposal permit to install, construct, upgrade, enlarge, replace, repair, abandon, or destroy an onsite wastewater treatment system. We do not pump tanks.
+Perc tests and the design come from your engineer or another qualified professional. Wade's installs to that permitted plan. Santa Cruz County Environmental Health requires a sewage disposal permit to install, construct, upgrade, enlarge, replace, repair, abandon, or destroy an onsite wastewater treatment system. We do not pump tanks. If you are selling a remaining tank, see [septic inspection at sale](/santa-cruz-septic-inspection-at-sale).
 
 ## Flooding, clay soils, and seasonal strain
 
