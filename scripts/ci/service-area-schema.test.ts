@@ -5,6 +5,7 @@ import test from "node:test"
 
 import type { ContentDocument } from "../../lib/content"
 import { normalizeConversion } from "../../lib/content-conversion"
+import { serviceAreasGeoJSON } from "../../lib/service-areas-geojson"
 import {
 	coverageDependsOnAddress,
 	serviceAreaCountyOrder,
@@ -98,6 +99,46 @@ test("Los Gatos and Saratoga are in the recorded Santa Clara county", () => {
 			"Santa Clara County, California",
 		)
 	}
+})
+
+function pointInRing(point: [number, number], ring: number[][]) {
+	const [x, y] = point
+	let inside = false
+	for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+		const xi = ring[i]![0]!
+		const yi = ring[i]![1]!
+		const xj = ring[j]![0]!
+		const yj = ring[j]![1]!
+		const intersect =
+			yi > y !== yj > y && x < ((xj - xi) * (y - yi)) / (yj - yi) + xi
+		if (intersect) inside = !inside
+	}
+	return inside
+}
+
+test("coverage polygon includes every mapped town and names selected Las Lomas", () => {
+	const feature = serviceAreasGeoJSON.features[0]
+	assert.ok(feature)
+	assert.equal(feature.geometry.type, "Polygon")
+	const ring = feature.geometry.coordinates[0]
+	assert.ok(ring)
+	assert.match(feature.properties.description, /Las Lomas/)
+	assert.match(feature.properties.description, /Los Gatos/)
+	assert.match(feature.properties.description, /Saratoga/)
+	assert.doesNotMatch(feature.properties.description, /all of Monterey/i)
+	assert.doesNotMatch(feature.properties.description, /countywide Santa Clara/i)
+	for (const location of serviceAreaLocations) {
+		assert.equal(
+			pointInRing(location.coordinates, ring),
+			true,
+			`${location.name} ${location.coordinates.join(",")} is outside the coverage polygon`,
+		)
+	}
+	const mapSource = fs.readFileSync("components/service-areas-map.tsx", "utf8")
+	assert.match(mapSource, /selected Las Lomas/)
+	const home = fs.readFileSync("app/(home)/page.tsx", "utf8")
+	assert.match(home, /orderedListedServices\(\)/)
+	assert.equal(home.includes("getCollection"), false)
 })
 
 test("Las Lomas is selected Monterey County coverage, not Santa Cruz County", () => {

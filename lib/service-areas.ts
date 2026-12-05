@@ -247,7 +247,8 @@ export const serviceAreaMapZoom = 9.2
 
 /**
  * Southwest → northeast bounds for continuous coverage:
- * Santa Cruz County + foothills through Los Gatos / Saratoga, west of Hwy 101.
+ * Santa Cruz County, selected Los Gatos and Saratoga foothills west of
+ * Hwy 101, and selected Las Lomas addresses next to the county line.
  */
 export const serviceAreaMapBounds: [[number, number], [number, number]] = [
 	[-122.36, 36.84],

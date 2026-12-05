@@ -19,7 +19,7 @@ export const serviceAreasGeoJSON = {
 				name: "Wade's Service Coverage",
 				tier: "primary",
 				description:
-					"Primary service coverage across Santa Cruz County and the mountain foothills into Los Gatos and Saratoga, generally west of the Highway 101 corridor. Call with the property address to confirm.",
+					"Primary coverage across Santa Cruz County, plus selected Los Gatos and Saratoga foothill addresses and selected Las Lomas addresses. Los Gatos and Saratoga are generally west of Highway 101. Call with the property address to confirm.",
 			},
 			geometry: {
 				type: "Polygon",
@@ -32,7 +32,9 @@ export const serviceAreasGeoJSON = {
 						[-121.987, 36.96],
 						[-121.907, 36.969],
 						[-121.8, 36.859],
-						[-121.777, 36.883],
+						[-121.77, 36.85],
+						[-121.735, 36.85],
+						[-121.72, 36.875],
 						[-121.737, 36.908],
 						[-121.67, 36.909],
 						[-121.643, 36.895],

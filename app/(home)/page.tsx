@@ -19,7 +19,6 @@ import { HomeBelowFold } from "@/components/home-below-fold"
 import { HomeHeroMedia } from "@/components/home-hero-media"
 import { JsonLd } from "@/components/json-ld"
 import { LeadActions } from "@/components/lead-actions"
-import { getCollection } from "@/lib/content"
 import {
 	faqs,
 	heroQuickLinks,
@@ -70,16 +69,7 @@ const proofIcons: Record<(typeof proofPoints)[number]["icon"], IconComponent> =
 
 export default async function HomePage() {
 	const quoteEmailReady = quoteEmailConfigured()
-	const catalog = await getCollection("services")
-	const listedServices = orderedListedServices(
-		catalog
-			.filter((service) => !service.noindex)
-			.map((service) => ({
-				slug: service.slug,
-				title: service.title,
-				description: service.description,
-			})),
-	)
+	const listedServices = orderedListedServices()
 
 	return (
 		<main id="main-content">
