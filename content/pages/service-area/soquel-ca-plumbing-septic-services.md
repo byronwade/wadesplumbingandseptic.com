@@ -21,11 +21,11 @@ Wade's Plumbing & Septic is family-owned, Santa Cruz County-based, and licensed 
 
 Village cottages often still have galvanized remnants and undersized drains. Creek-adjacent homes add groundwater and tree roots around laterals. Higher lots see long private lines, low pressure at the far fixture, and water heaters in garages that were never designed as mechanical rooms. We start with what the house actually has, not what a village address implies.
 
-- **[Pipe repair and replacement](/service-offerings/pipe-repair-and-replacement)** on aging supply, including long private lines on mountain-edge parcels
-- **[Drain cleaning](/service-offerings/drain-cleaning)**, **[hydro jetting](/service-offerings/hydro-jetting)**, and camera surveys when creek-side roots find clay or Orangeburg
+- **[Pipe repair and replacement](/service-offerings/pipe-repair-and-replacement)** and **[water line repair](/service-offerings/water-line-repair-and-installation)** on aging supply, including long private lines on mountain-edge parcels
+- **[Drain cleaning](/service-offerings/drain-cleaning)**, **[hydro jetting](/service-offerings/hydro-jetting)**, **[sewer camera inspection](/service-offerings/sewer-camera-inspection)**, and **[trenchless sewer line replacement](/service-offerings/trenchless-sewer-line-replacement)** when creek-side roots find clay or Orangeburg
 - **[Water heater installation](/service-offerings/water-heater-installation)** for garage, closet, and exterior tanks
 - **[Leak detection](/service-offerings/leak-detection)** in homes with additions stitched on over decades
-- **Fixture installs** for kitchen and bath remodels in 1920s to 1970s floor plans
+- **Fixture and [toilet repair](/service-offerings/toilet-repair)** for kitchen and bath remodels in 1920s to 1970s floor plans
 
 Soquel Creek Water District is named for this community and lists Soquel in its published service area. On the district's hardness map, the Soquel and Aptos band from Park Avenue to State Park Drive is listed at about 140 to 300 ppm. Hard water scale shows up on heaters and aerators. That is a district water-quality fact, not a treatment sales pitch.
 

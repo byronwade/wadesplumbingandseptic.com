@@ -21,11 +21,11 @@ Wade's Plumbing & Septic is family-owned and licensed (CSLB #1087260). We work a
 
 Watsonville plumbing issues often start with age. Cast iron and galvanized supply appear throughout central neighborhoods. Outskirts built in the 1970s to 1990s may have polybutylene or early PVC that is now brittle. Many slab homes hide copper under concrete, which is why a warm floor or an unexplained spike in water use is worth a look before the slab is opened.
 
-- **[Drain cleaning](/service-offerings/drain-cleaning) and [hydro jetting](/service-offerings/hydro-jetting)** when roots or grease choke kitchen and main lines
+- **[Drain cleaning](/service-offerings/drain-cleaning)**, **[hydro jetting](/service-offerings/hydro-jetting)**, and **[sewer camera inspection](/service-offerings/sewer-camera-inspection)** when roots or grease choke kitchen and main lines
 - **[Water heater installation](/service-offerings/water-heater-installation)** for tank units in utility rooms and exterior installations on slab homes
 - **[Leak detection](/service-offerings/leak-detection)**, including [slab leaks](/slab-leak-signs-santa-cruz-homes) in neighborhoods where copper was embedded under concrete
-- **Fixture and valve work** in bathrooms added during remodels without a full [repipe](/service-offerings/pipe-repair-and-replacement)
-- **Supply repairs** for properties with irrigation tied into domestic lines, more common on larger lots
+- **Fixture and [toilet repair](/service-offerings/toilet-repair)** in bathrooms added during remodels without a full [repipe](/service-offerings/pipe-repair-and-replacement)
+- **[Water line repair](/service-offerings/water-line-repair-and-installation)** and **[trenchless sewer line replacement](/service-offerings/trenchless-sewer-line-replacement)** when the buried supply or the owner lateral has failed
 
 The city's own sewer page tells residents that kitchen grease is a leading cause of blockages in residential sewer lines, that wipes and "flushable" products do not belong in the toilet, and that tree roots in laterals are a reason to schedule professional cleaning. That matches the kitchen and main-line calls we see in town.
 

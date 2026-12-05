@@ -865,6 +865,318 @@ test("pipe repair FAQ schema covers towns, permit, repair vs repipe, and quote",
 	)
 })
 
+function assertRefreshedServiceGuards(
+	service: { slug: string; body: string },
+	sourceNeedles: string[],
+) {
+	const intro = service.body.split(/^## /m)[0] ?? ""
+	assert.match(intro, /selected nearby foothill/)
+	assert.match(intro, /Los Gatos/)
+	assert.match(intro, /Saratoga/)
+	assert.doesNotMatch(intro, /the other towns on our/)
+	assert.match(service.body, /Get a Free Quote/)
+	assert.doesNotMatch(
+		service.body,
+		/Satisfaction guaranteed|Since 2005|Fast response/,
+	)
+	assert.doesNotMatch(service.body, /24\s*\/\s*7|same-day|emergency/i)
+	assert.doesNotMatch(service.body, /\$\s*\d/)
+	assert.doesNotMatch(service.body, /\bwe offer septic(?: tank)? pumping\b/i)
+	for (const needle of sourceNeedles) {
+		assert.match(service.body, new RegExp(needle), `${service.slug}: ${needle}`)
+	}
+	assert.deepEqual(
+		businessFactIssues(service.body),
+		[],
+		`${service.slug} copy must pass business-fact guards`,
+	)
+}
+
+function visibleFaqsFor(slug: string) {
+	const service = services.find((item) => item.slug === slug)
+	assert.ok(service, slug)
+	const visible = faqSectionsFor(service.body).flatMap(
+		(section) => section.faqs,
+	)
+	const schema = serviceFaqJsonLd(visible)
+	assert.ok(schema, `${slug}: expected FAQPage schema`)
+	return { service, visible, schema }
+}
+
+test("trenchless sewer FAQ schema covers towns, permit, when it is right, and quote", () => {
+	const { service, visible, schema } = visibleFaqsFor(
+		"trenchless-sewer-line-replacement",
+	)
+	const who = visible.find((faq) =>
+		/who does trenchless sewer line replacement/i.test(faq.question),
+	)
+	assert.ok(who, "trenchless page should say who does the work")
+	assert.match(who.answer, /1087260/)
+	assert.match(who.answer, /selected nearby foothill/)
+	assert.match(who.answer, /address-specific/)
+	const permit = visible.find((faq) =>
+		/need a permit to replace a sewer line/i.test(faq.question),
+	)
+	assert.ok(permit, "trenchless page should answer the permit question")
+	assert.match(permit.answer, /drainage piping is installed/)
+	const every = visible.find((faq) =>
+		/can every sewer be replaced trenchless/i.test(faq.question),
+	)
+	assert.ok(every, "trenchless page should say not every pipe qualifies")
+	assert.match(every.answer, /^No\./)
+	const pumping = visible.find((faq) =>
+		/septic tank pumping/i.test(faq.question),
+	)
+	assert.ok(pumping, "trenchless page should say Wade's does not pump")
+	assert.match(pumping.answer, /^No\./)
+	assert.match(pumping.answer, /does not pump tanks/)
+	const quote = visible.find((faq) => /quote/i.test(faq.question))
+	assert.ok(quote)
+	assert.match(
+		quote.answer,
+		/Quotes are free\. Flat-rate pricing, quoted on site before work begins\./,
+	)
+	const names = schema.mainEntity.map((entry) => entry.name)
+	assert.ok(names.includes(who.question), names.join(" | "))
+	assert.ok(names.includes(permit.question), names.join(" | "))
+	assert.ok(names.includes(pumping.question), names.join(" | "))
+	assert.ok(
+		visible.length >= 7,
+		`expected a full FAQ set, got ${visible.length}`,
+	)
+	assertRefreshedServiceGuards(service, [
+		"When is a Plumbing Permit Required",
+		"City-Sanitary-Sewer-System",
+		"Sewer-Lateral-Ordinance",
+		"SewerLateralResources",
+		"usanorth811",
+		"PumperTruckCompanies",
+	])
+})
+
+test("water line FAQ schema covers towns, permit, owner split, and quote", () => {
+	const { service, visible, schema } = visibleFaqsFor(
+		"water-line-repair-and-installation",
+	)
+	const who = visible.find((faq) =>
+		/who does water line repair/i.test(faq.question),
+	)
+	assert.ok(who, "water line page should say who does the work")
+	assert.match(who.answer, /1087260/)
+	assert.match(who.answer, /selected nearby foothill/)
+	const permit = visible.find((faq) =>
+		/need a permit to replace a water line/i.test(faq.question),
+	)
+	assert.ok(permit, "water line page should answer the permit question")
+	assert.match(permit.answer, /Replacing the service line needs a permit/)
+	const split = visible.find((faq) =>
+		/who pays for the line from the street/i.test(faq.question),
+	)
+	assert.ok(
+		split,
+		"water line page should explain the owner versus utility split",
+	)
+	assert.match(split.answer, /after the meter/)
+	const pumping = visible.find((faq) =>
+		/septic tank pumping/i.test(faq.question),
+	)
+	assert.ok(pumping)
+	assert.match(pumping.answer, /^No\./)
+	const quote = visible.find((faq) => /quote/i.test(faq.question))
+	assert.ok(quote)
+	assert.match(quote.answer, /Quotes are free\. Flat-rate pricing/)
+	const names = schema.mainEntity.map((entry) => entry.name)
+	assert.ok(names.includes(who.question), names.join(" | "))
+	assert.ok(names.includes(permit.question), names.join(" | "))
+	assert.ok(
+		visible.length >= 7,
+		`expected a full FAQ set, got ${visible.length}`,
+	)
+	assertRefreshedServiceGuards(service, [
+		"When is a Plumbing Permit Required",
+		"Rules-of-Water-Waste",
+		"Meters-and-Service",
+		"usanorth811",
+	])
+})
+
+test("toilet repair FAQ schema covers towns, permit, running toilet, and quote", () => {
+	const { service, visible, schema } = visibleFaqsFor("toilet-repair")
+	const who = visible.find((faq) =>
+		/who does toilet repair/i.test(faq.question),
+	)
+	assert.ok(who, "toilet page should say who does the work")
+	assert.match(who.answer, /1087260/)
+	assert.match(who.answer, /selected nearby foothill/)
+	const permit = visible.find((faq) =>
+		/need a permit to repair or replace a toilet/i.test(faq.question),
+	)
+	assert.ok(permit, "toilet page should answer the permit question")
+	assert.match(permit.answer, /fixture replacement/)
+	const water = visible.find((faq) =>
+		/running toilet waste much water/i.test(faq.question),
+	)
+	assert.ok(water, "toilet page should cite WaterSense leak volume")
+	assert.match(water.answer, /200 gallons a day/)
+	const pumping = visible.find((faq) =>
+		/septic tank pumping/i.test(faq.question),
+	)
+	assert.ok(pumping)
+	assert.match(pumping.answer, /^No\./)
+	const quote = visible.find((faq) => /quote/i.test(faq.question))
+	assert.ok(quote)
+	assert.match(quote.answer, /Quotes are free\. Flat-rate pricing/)
+	const names = schema.mainEntity.map((entry) => entry.name)
+	assert.ok(names.includes(who.question), names.join(" | "))
+	assert.ok(names.includes(permit.question), names.join(" | "))
+	assert.ok(
+		visible.length >= 7,
+		`expected a full FAQ set, got ${visible.length}`,
+	)
+	assertRefreshedServiceGuards(service, [
+		"When is a Plumbing Permit Required",
+		"fix-leak-week",
+		"Env-ThinkBeforeYouFlush",
+		"how-care-your-septic-system",
+	])
+})
+
+test("gas line FAQ schema covers towns, permit, odor steps, and quote", () => {
+	const { service, visible, schema } = visibleFaqsFor("gas-line-repair")
+	const who = visible.find((faq) =>
+		/who does gas line repair/i.test(faq.question),
+	)
+	assert.ok(who, "gas line page should say who does the work")
+	assert.match(who.answer, /1087260/)
+	assert.match(who.answer, /selected nearby foothill/)
+	assert.match(who.answer, /call 911/)
+	const permit = visible.find((faq) =>
+		/need a permit to repair a gas line/i.test(faq.question),
+	)
+	assert.ok(permit, "gas line page should answer the permit question")
+	assert.match(permit.answer, /gas piping is installed/)
+	const odor = visible.find((faq) => /smell gas/i.test(faq.question))
+	assert.ok(odor, "gas line page should say what to do if you smell gas")
+	assert.match(odor.answer, /Leave the building on foot/)
+	assert.match(odor.answer, /1-800-743-5000/)
+	assert.doesNotMatch(odor.answer, /emergenc/i)
+	const pumping = visible.find((faq) =>
+		/septic tank pumping/i.test(faq.question),
+	)
+	assert.ok(pumping)
+	assert.match(pumping.answer, /^No\./)
+	const quote = visible.find((faq) => /quote/i.test(faq.question))
+	assert.ok(quote)
+	assert.match(quote.answer, /Quotes are free\. Flat-rate pricing/)
+	const names = schema.mainEntity.map((entry) => entry.name)
+	assert.ok(names.includes(who.question), names.join(" | "))
+	assert.ok(names.includes(permit.question), names.join(" | "))
+	assert.ok(
+		visible.length >= 7,
+		`expected a full FAQ set, got ${visible.length}`,
+	)
+	assertRefreshedServiceGuards(service, [
+		"When is a Plumbing Permit Required",
+		"gas-safety",
+		"usanorth811",
+	])
+})
+
+test("septic inspection FAQ schema covers towns, sale report split, and quote", () => {
+	const { service, visible, schema } = visibleFaqsFor(
+		"septic-tank-inspection-and-assessment",
+	)
+	const intro = service.body.split(/^## /m)[0] ?? ""
+	assert.match(intro, /engineer/)
+	assert.match(intro, /does not pump tanks/)
+	const who = visible.find((faq) =>
+		/who inspects septic tanks/i.test(faq.question),
+	)
+	assert.ok(who, "inspection page should say who does the work")
+	assert.match(who.answer, /1087260/)
+	assert.match(who.answer, /with your engineer/)
+	assert.match(who.answer, /does not pump tanks/)
+	const sale = visible.find((faq) =>
+		/same as the county sale pumping report/i.test(faq.question),
+	)
+	assert.ok(sale, "inspection page should split Wade's from the hauler report")
+	assert.match(sale.answer, /^No\./)
+	assert.match(sale.answer, /registered liquid waste hauler/)
+	assert.match(sale.answer, /does not empty tanks/)
+	const pumping = visible.find((faq) => /include pumping/i.test(faq.question))
+	assert.ok(pumping)
+	assert.match(pumping.answer, /^No\./)
+	assert.match(pumping.answer, /does not pump tanks/)
+	const design = visible.find((faq) =>
+		/replace the engineer/i.test(faq.question),
+	)
+	assert.ok(design)
+	assert.match(design.answer, /^No\./)
+	const quote = visible.find((faq) => /quote/i.test(faq.question))
+	assert.ok(quote)
+	assert.match(quote.answer, /Quotes are free\. Flat-rate pricing/)
+	const names = schema.mainEntity.map((entry) => entry.name)
+	assert.ok(names.includes(who.question), names.join(" | "))
+	assert.ok(names.includes(sale.question), names.join(" | "))
+	assert.ok(
+		visible.length >= 7,
+		`expected a full FAQ set, got ${visible.length}`,
+	)
+	assertRefreshedServiceGuards(service, [
+		"RuralRealEstateSales",
+		"OWTSNewDevelopment",
+		"PumperTruckCompanies",
+		"how-care-your-septic-system",
+		"felton/septic-tank-inspection-and-assessment",
+	])
+})
+
+test("sewer camera FAQ schema covers towns, tool vs report, permit, and quote", () => {
+	const { service, visible, schema } = visibleFaqsFor("sewer-camera-inspection")
+	const who = visible.find((faq) =>
+		/who does sewer camera inspection/i.test(faq.question),
+	)
+	assert.ok(who, "camera page should say who does the work")
+	assert.match(who.answer, /1087260/)
+	assert.match(who.answer, /selected nearby foothill/)
+	const same = visible.find((faq) =>
+		/same as a sewer line inspection/i.test(faq.question),
+	)
+	assert.ok(same, "camera page should distinguish the tool from the report")
+	assert.match(same.answer, /how we see the pipe/)
+	const permit = visible.find((faq) =>
+		/need a permit to camera a sewer line/i.test(faq.question),
+	)
+	assert.ok(permit)
+	assert.match(permit.answer, /not a pipe replacement/)
+	const lists = visible.find((faq) =>
+		/city or district inspector lists/i.test(faq.question),
+	)
+	assert.ok(lists)
+	assert.match(lists.answer, /^No\./)
+	const pumping = visible.find((faq) =>
+		/septic tank pumping/i.test(faq.question),
+	)
+	assert.ok(pumping)
+	assert.match(pumping.answer, /^No\./)
+	const quote = visible.find((faq) => /quote/i.test(faq.question))
+	assert.ok(quote)
+	assert.match(quote.answer, /Quotes are free\. Flat-rate pricing/)
+	const names = schema.mainEntity.map((entry) => entry.name)
+	assert.ok(names.includes(who.question), names.join(" | "))
+	assert.ok(names.includes(same.question), names.join(" | "))
+	assert.ok(
+		visible.length >= 7,
+		`expected a full FAQ set, got ${visible.length}`,
+	)
+	assertRefreshedServiceGuards(service, [
+		"When is a Plumbing Permit Required",
+		"City-Sanitary-Sewer-System",
+		"Sewer-Lateral-Ordinance",
+		"SewerLateralResources",
+	])
+})
+
 test("FAQ answers are clean text without links, markup or closing call prompts", () => {
 	const problems: string[] = []
 	for (const service of services) {
