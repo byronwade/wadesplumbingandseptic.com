@@ -23,7 +23,8 @@ Village work is often about access and salt air, not just pipe age. Exterior hos
 
 - **[Drain cleaning](/service-offerings/drain-cleaning)**, **[hydro jetting](/service-offerings/hydro-jetting)**, and **[sewer camera inspection](/service-offerings/sewer-camera-inspection)** for kitchen and main-line backups in mixed-use Village buildings
 - **[Leak detection](/service-offerings/leak-detection)** in condos and stacked units where a leak can affect the unit below
-- **[Pipe repair and replacement](/service-offerings/pipe-repair-and-replacement)** and **[trenchless sewer line replacement](/service-offerings/trenchless-sewer-line-replacement)** on aging galvanized, copper, and laterals under short Village lots
+- **[Pipe repair and replacement](/service-offerings/pipe-repair-and-replacement)** on aging galvanized and copper supply
+- **[Trenchless sewer line replacement](/service-offerings/trenchless-sewer-line-replacement)** when a camera shows the owner lateral under a short Village lot has failed
 - **[Water heater installation](/service-offerings/water-heater-installation)** in tight closets, garages, and exterior-mounted tanks exposed to salt air
 - **Fixture, [toilet repair](/service-offerings/toilet-repair), and outdoor-shower repairs** where marine air has seized valves or corroded connections
 - **[Water line repair](/service-offerings/water-line-repair-and-installation)** from the meter to the house on compact Village lots

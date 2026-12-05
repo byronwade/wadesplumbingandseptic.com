@@ -997,6 +997,8 @@ test("water line FAQ schema covers towns, permit, owner split, and quote", () =>
 		"Rules-of-Water-Waste",
 		"Meters-and-Service",
 		"usanorth811",
+		"Facts-Figures-Maps",
+		"GP_AppL_",
 	])
 })
 

@@ -21,7 +21,8 @@ Wade's Plumbing & Septic is a family-owned Santa Cruz County contractor (CSLB #1
 
 Felton plumbing often traces back to age, roots, and a long private line from the meter. Village cottages may still have galvanized remnants. Hillside homes add crawlspaces, low pressure at the far fixture, and water heaters in garages that were never designed as mechanical rooms. We start with what the house actually has.
 
-- **[Pipe repair and replacement](/service-offerings/pipe-repair-and-replacement)** and **[water line repair](/service-offerings/water-line-repair-and-installation)** on aging supply, including the owner-side run from the meter to the house
+- **[Pipe repair and replacement](/service-offerings/pipe-repair-and-replacement)** on aging indoor supply
+- **[Water line repair](/service-offerings/water-line-repair-and-installation)** on the owner-side run from the meter to the house
 - **[Drain cleaning](/service-offerings/drain-cleaning)**, **[hydro jetting](/service-offerings/hydro-jetting)**, **[sewer camera inspection](/service-offerings/sewer-camera-inspection)**, and **[trenchless sewer line replacement](/service-offerings/trenchless-sewer-line-replacement)** when redwood roots find clay or Orangeburg pipe
 - **[Water heater installation](/service-offerings/water-heater-installation)** for garage, closet, and exterior tanks
 - **[Leak detection](/service-offerings/leak-detection)** in homes with additions stitched together over decades

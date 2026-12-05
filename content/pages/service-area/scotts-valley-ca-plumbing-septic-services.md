@@ -24,7 +24,8 @@ Scotts Valley homes often have better-documented plumbing than coastal cottages,
 - **Water pressure regulation** when supply enters too high and hammers fixtures uphill
 - **[Water heater installation](/service-offerings/water-heater-installation)** for standard tanks, power-vent units in garages, and tight closet installations
 - **[Drain cleaning](/service-offerings/drain-cleaning)**, **[hydro jetting](/service-offerings/hydro-jetting)**, **[sewer camera inspection](/service-offerings/sewer-camera-inspection)**, and **[trenchless sewer line replacement](/service-offerings/trenchless-sewer-line-replacement)** along streets lined with mature trees rooting into clay tile
-- **[Leak detection](/service-offerings/leak-detection)**, **[pipe repair or replacement](/service-offerings/pipe-repair-and-replacement)**, and **[water line repair](/service-offerings/water-line-repair-and-installation)** where copper pinholes, polybutylene, or a buried service leak appears during remodels
+- **[Leak detection](/service-offerings/leak-detection) and [pipe repair or replacement](/service-offerings/pipe-repair-and-replacement)** where copper pinholes or polybutylene failures appear during remodels
+- **[Water line repair](/service-offerings/water-line-repair-and-installation)** when the leak is the buried run from the meter to the house
 - **[Toilet repair](/service-offerings/toilet-repair)** in bathrooms added when the original builder layout no longer matches household size
 
 Inland Scotts Valley sees colder overnight lows than the coast, occasionally enough to threaten exposed hose bibs and poorly insulated lines in crawlspaces. The [winter plumbing checklist](/winter-plumbing-checklist-santa-cruz-homes) covers those exposed fittings.

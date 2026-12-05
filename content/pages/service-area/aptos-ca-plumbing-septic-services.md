@@ -21,7 +21,8 @@ Wade's Plumbing & Septic is a family-owned Santa Cruz County contractor (CSLB #1
 
 Aptos plumbing calls often trace back to age and terrain. Seascape and neighborhoods near Cabrillo College tend toward slab foundations and copper or PEX supply. Higher up, crawlspaces under older ranch homes hide galvanized pipe, intermittent low pressure, and drains that sag toward a distant cleanout. Steep driveways and narrow turnarounds are normal. We arrive expecting that some jobs require portable equipment staged downhill from the house.
 
-- **[Pipe repair and replacement](/service-offerings/pipe-repair-and-replacement)** and **[water line repair](/service-offerings/water-line-repair-and-installation)** on aging supply, where corrosion shows up at hose bibs, under-sink connections, or the buried run from the meter
+- **[Pipe repair and replacement](/service-offerings/pipe-repair-and-replacement)** on aging indoor supply, where corrosion shows up at hose bibs and under-sink connections first
+- **[Water line repair](/service-offerings/water-line-repair-and-installation)** on the buried run from the meter to the house
 - **[Drain cleaning](/service-offerings/drain-cleaning)**, **[hydro jetting](/service-offerings/hydro-jetting)**, **[sewer camera inspection](/service-offerings/sewer-camera-inspection)**, and **[trenchless sewer line replacement](/service-offerings/trenchless-sewer-line-replacement)** when oak and redwood roots find clay or Orangeburg pipe
 - **[Water heater installation](/service-offerings/water-heater-installation)** including tight utility closets and exterior-mounted tanks on hillside homes
 - **[Leak detection](/service-offerings/leak-detection)** in homes with additions stitched together over decades, including [slab leaks](/slab-leak-signs-santa-cruz-homes) on the flatter coastal streets
