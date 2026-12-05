@@ -1,12 +1,12 @@
 ---
-title: Top Sewer Line Repair for Santa Cruz County Homes
+title: "Sewer Line Repair for Santa Cruz County Homes"
 description: >-
   Who owns the sewer line from your house to the street in Santa Cruz County,
   when a video inspection is required, the warning signs of trouble, and how
   sewer line repairs are done.
 category: Septic Issues in Santa Cruz County
 date: "2026-04-25"
-updated: "2026-11-24"
+updated: "2026-12-05"
 tags:
   - santa cruz
   - septic
@@ -24,6 +24,8 @@ imageAlt: Stacked concrete pipes ready for installation
 ## Quick answer
 
 The pipe that carries wastewater from your house to the public sewer main is called the sewer lateral, and in Santa Cruz County the property owner owns it and is responsible for keeping it working, including the part under the street. Common problems are roots, cracked or separated pipe, sags and older pipe materials that break down. A camera inspection shows what is wrong and where, and the repair can be one section, a full replacement or a trenchless method.
+
+Owner-side laterals in [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services) and [Live Oak](/service-area/live-oak-ca-plumbing-septic-services) follow city or sanitation-district rules. Start with a [sewer camera inspection](/service-offerings/sewer-camera-inspection) or [sewer line inspection](/service-offerings/sewer-line-inspection) before anyone opens the street.
 
 - You own your lateral, usually all the way to the connection at the public main.
 - In the Santa Cruz County Sanitation District, a video inspection is required at sale, for many remodels and additions, and after repeated overflows.
@@ -130,4 +132,4 @@ No. It depends on the pipe's condition, layout and access. A camera inspection s
 
 ## Request a free quote
 
-Wade's Plumbing & Septic inspects and repairs sewer lines across [Santa Cruz County and nearby Santa Clara County communities](/service-areas). Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.
+Wade's Plumbing & Septic inspects and repairs sewer lines across [Santa Cruz County](/service-areas), plus selected Los Gatos, Saratoga, and Las Lomas addresses. Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.

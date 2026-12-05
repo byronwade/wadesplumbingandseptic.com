@@ -6,7 +6,7 @@ description: >-
   and drainfield, with sources from EPA, USGS and the California Plumbing Code.
 category: Plumbing Tips
 date: "2025-06-24"
-updated: "2026-10-30"
+updated: "2026-12-05"
 tags:
   - santa cruz plumbing
   - plumbing terms
@@ -17,6 +17,8 @@ imageAlt: Radiant floor heating tubing laid in grooved floor panels in a room wi
 ---
 
 Knowing a few plumbing words makes it easier to describe a problem on the phone, follow what a plumber recommends, and compare written bids. These are the terms homeowners hear most, grouped by the part of the house they belong to. For a longer A to Z reference, see the [plumbing glossary](/glossary/plumbing) and [septic glossary](/glossary/septic).
+
+These words come up on bids in [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services) and [Aptos](/service-area/aptos-ca-plumbing-septic-services). For the work behind them, see [drain cleaning](/service-offerings/drain-cleaning) and [septic installation](/service-offerings/septic-system-installation).
 
 ## Water supply terms
 
@@ -145,4 +147,4 @@ Flat rate pricing, quoted on site before work begins.
 
 ## Request a free quote
 
-Wade's Plumbing & Septic handles plumbing repairs, [drain cleaning](/service-offerings/drain-cleaning) and [septic inspections](/service-offerings/septic-tank-inspection-and-assessment) across [Santa Cruz County and nearby Santa Clara County communities](/service-areas). Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.
+Wade's Plumbing & Septic handles plumbing repairs, [drain cleaning](/service-offerings/drain-cleaning) and [septic inspections](/service-offerings/septic-tank-inspection-and-assessment) across [Santa Cruz County](/service-areas), plus selected Los Gatos, Saratoga, and Las Lomas addresses. Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.

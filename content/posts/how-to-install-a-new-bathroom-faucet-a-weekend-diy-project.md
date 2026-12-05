@@ -5,7 +5,7 @@ description: >-
   check flow rate and lead free labels, fix common leaks, and know when to call.
 category: DIY Projects
 date: "2025-05-11"
-updated: "2026-11-29"
+updated: "2026-12-05"
 tags:
   - Santa Cruz County plumbing
   - bathroom faucet installation
@@ -19,6 +19,8 @@ imageAlt: "Chrome bathroom faucet"
 ---
 
 Replacing a bathroom faucet is one of the more approachable plumbing projects in a home. Most of the work happens under the sink, and the parts you need usually come in the box. The steps below cover choosing a faucet that fits, removing the old one, installing the new one and checking for leaks. Always read the instructions that came with your faucet, because mounting hardware varies by brand and model.
+
+A faucet swap is a common weekend job in [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services) and [Aptos](/service-area/aptos-ca-plumbing-septic-services). Call for [fixture installation](/service-offerings/fixture-installation) when the shutoffs will not close or the supply lines are corroded.
 
 ![Water flowing from a bathroom faucet](/images/wordpress/close-up-of-water-flowing-from-a-faucet-into-a-bathroom-sink-8aeca7.webp)
 
@@ -107,4 +109,4 @@ Flat rate pricing, quoted on site before work begins.
 
 ## Request a free quote
 
-Wade's Plumbing & Septic handles [faucet and fixture installation](/service-offerings/fixture-installation) across [Santa Cruz County and nearby Santa Clara County communities](/service-areas). Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.
+Wade's Plumbing & Septic handles [faucet and fixture installation](/service-offerings/fixture-installation) across [Santa Cruz County](/service-areas), plus selected Los Gatos, Saratoga, and Las Lomas addresses. Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.

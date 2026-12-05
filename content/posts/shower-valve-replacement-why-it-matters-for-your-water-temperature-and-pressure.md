@@ -5,7 +5,7 @@ description: >-
   types that keep temperature steady, and why scald protection matters.
 category: Plumbing Tips
 date: "2025-08-05"
-updated: "2026-12-01"
+updated: "2026-12-05"
 tags:
   - santa cruz county
   - plumbing services
@@ -19,6 +19,8 @@ imageAlt: Exploded diagram of a shower valve showing the cartridge, valve body, 
 ---
 
 **Quick answer:** A shower valve, hidden behind the handle, mixes hot and cold water. When it wears out, you get sudden hot or cold bursts when someone flushes, a handle that barely changes the temperature, or drips from the showerhead. Often a new cartridge fixes it; an old valve without scald protection is usually worth replacing. The U.S. Consumer Product Safety Commission urges households to set water heaters to 120°F because hotter tap water can scald quickly.
+
+Shower valve work is a frequent remodel item in [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services) and [Capitola](/service-area/capitola-ca-plumbing-septic-services). See [shower installation and repair](/service-offerings/shower-installation-and-repair) and [fixture installation](/service-offerings/fixture-installation).
 
 ![Chrome shower faucet](/images/wordpress/a-detailed-view-of-a-sleek-chrome-shower-faucet-in-a-clean-bathroom-setting-7921d7.webp)
 
@@ -71,4 +73,4 @@ No. A clogged showerhead from mineral buildup is a common cause. Our [hard water
 
 ## Request a free quote
 
-Wade's Plumbing & Septic provides [shower installation and repair](/service-offerings/shower-installation-and-repair) across [Santa Cruz County and nearby Santa Clara County communities](/service-areas). Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.
+Wade's Plumbing & Septic provides [shower installation and repair](/service-offerings/shower-installation-and-repair) across [Santa Cruz County](/service-areas), plus selected Los Gatos, Saratoga, and Las Lomas addresses. Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.

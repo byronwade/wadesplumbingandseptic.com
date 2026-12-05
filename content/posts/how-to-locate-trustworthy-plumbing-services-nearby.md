@@ -6,7 +6,7 @@ description: >-
   payments in step with the work.
 category: Plumbing Tips
 date: "2025-05-11"
-updated: "2026-10-26"
+updated: "2026-12-05"
 tags:
   - santa cruz county
   - plumbing services
@@ -19,6 +19,8 @@ imageAlt: Storm drain covered with debris
 ---
 
 Choosing a plumber is easier when you know what to check. In California, the Contractors State License Board (CSLB) publishes a short list of steps for hiring any contractor, and nearly all of them apply to plumbing. This checklist puts those steps in order, with notes on what they mean for plumbing and septic work in Santa Cruz County.
+
+Use the CSLB lookup before you hire anyone in [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services) or [Watsonville](/service-area/watsonville-ca-plumbing-septic-services). Wade's holds CSLB #1087260 (C-36 Plumbing and C-42 Sanitation System) and does [drain cleaning](/service-offerings/drain-cleaning) and [septic installation](/service-offerings/septic-system-installation).
 
 ## 1. Check the license, not just the number
 
@@ -98,4 +100,4 @@ Quotes are free and pricing is flat rate, quoted on site before work begins.
 
 ## Request a free quote
 
-Wade's Plumbing & Septic handles [drain cleaning](/service-offerings/drain-cleaning), [leak detection](/service-offerings/leak-detection), [water heaters](/service-offerings/water-heater-installation) and septic work across [Santa Cruz County and nearby Santa Clara County communities](/service-areas). Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.
+Wade's Plumbing & Septic handles [drain cleaning](/service-offerings/drain-cleaning), [leak detection](/service-offerings/leak-detection), [water heaters](/service-offerings/water-heater-installation) and septic work across [Santa Cruz County](/service-areas), plus selected Los Gatos, Saratoga, and Las Lomas addresses. Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.

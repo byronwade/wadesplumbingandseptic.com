@@ -6,7 +6,7 @@ description: >-
   cleaning up once floodwater recedes.
 category: Septic Issues in Santa Cruz County
 date: "2026-04-25"
-updated: "2026-10-30"
+updated: "2026-12-05"
 tags:
   - santa cruz county
   - septic safety
@@ -17,6 +17,8 @@ imageAlt: Three green septic tank lids at grade on a backfilled hillside lot bel
 ---
 
 When floodwater or a high water table saturates the soil, a septic drainfield cannot take water and treat it. Wastewater that goes down the drain then has nowhere to go, and sewage can back up into the house. The U.S. EPA's guidance for flooded septic systems comes down to three points: use the system as little as possible while the ground is saturated, do not open or pump the tank until the soil drains, and have the system checked once the water is gone. For getting ready before the storms, see our [rainy season septic and drain prep guide](/rainy-season-septic-and-drain-prep-santa-cruz).
+
+Creek and canyon homes in [Felton](/service-area/felton-ca-plumbing-septic-services) and [Boulder Creek](/service-area/boulder-creek-ca-plumbing-septic-services) see this after winter storms. Wade's [inspects](/service-offerings/septic-tank-inspection-and-assessment) and [repairs or replaces](/service-offerings/septic-tank-repair-and-replacement) systems with your engineer. Wade's does not pump tanks.
 
 ## While the ground is flooded
 
@@ -69,4 +71,4 @@ Flat rate pricing, quoted on site before work begins.
 
 ## Request a free quote
 
-Wade's Plumbing & Septic provides [septic troubleshooting](/service-offerings/septic-tank-troubleshooting-and-diagnostic-services), [septic inspections](/service-offerings/septic-tank-inspection-and-assessment) and [septic alarm installation](/service-offerings/septic-tank-alarm-installation) across [Santa Cruz County and nearby Santa Clara County communities](/service-areas). Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.
+Wade's Plumbing & Septic provides [septic troubleshooting](/service-offerings/septic-tank-troubleshooting-and-diagnostic-services), [septic inspections](/service-offerings/septic-tank-inspection-and-assessment) and [septic alarm installation](/service-offerings/septic-tank-alarm-installation) across [Santa Cruz County](/service-areas), plus selected Los Gatos, Saratoga, and Las Lomas addresses. Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.

@@ -5,7 +5,7 @@ description: >-
   causes it, what to do right away, and who is responsible for the sewer line.
 category: Plumbing Tips
 date: "2025-06-03"
-updated: "2026-10-26"
+updated: "2026-12-05"
 tags:
   - santa cruz county
   - plumbing issues
@@ -21,6 +21,8 @@ imageAlt: Tree roots pulled from an exposed sewer line next to a drain cleaning 
 ---
 
 **Quick answer:** When dirty water comes up through the shower or tub drain, especially when a toilet flushes or the washer drains, the blockage is almost always in the main line that carries everything out of the house. The shower is usually the lowest drain, so wastewater backs up there first. Stop using water, keep away from the dirty water, and call a plumber. Santa Cruz County Public Works names kitchen grease, flushed solids and tree roots as the common causes, and the property owner is responsible for the sewer lateral all the way to the public main.
+
+A shower that fills with dirty water when a toilet flushes is a main-line or vent problem in [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services) and [Capitola](/service-area/capitola-ca-plumbing-septic-services) homes. See [drain cleaning](/service-offerings/drain-cleaning) and [sewer camera inspection](/service-offerings/sewer-camera-inspection).
 
 ![Chrome bathroom faucet](/images/wordpress/a-detailed-view-of-a-sleek-chrome-shower-faucet-in-a-clean-bathroom-setting-7921d7.webp)
 
@@ -81,4 +83,4 @@ Santa Cruz County Public Works recommends mechanical clearing by a plumber at le
 
 ## Request a free quote
 
-Wade's Plumbing & Septic provides [drain cleaning](/service-offerings/drain-cleaning), [sewer camera inspection](/service-offerings/sewer-camera-inspection) and [septic inspections](/service-offerings/septic-tank-inspection-and-assessment) across [Santa Cruz County and nearby Santa Clara County communities](/service-areas). Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.
+Wade's Plumbing & Septic provides [drain cleaning](/service-offerings/drain-cleaning), [sewer camera inspection](/service-offerings/sewer-camera-inspection) and [septic inspections](/service-offerings/septic-tank-inspection-and-assessment) across [Santa Cruz County](/service-areas), plus selected Los Gatos, Saratoga, and Las Lomas addresses. Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.

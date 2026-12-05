@@ -10,6 +10,8 @@ const required = ["title", "description"]
 const errors = []
 const warnings = []
 let count = 0
+const postTitleFiles = new Map()
+const postDescriptionFiles = new Map()
 
 function walk(dir) {
 	if (!fs.existsSync(dir)) return []
@@ -119,6 +121,15 @@ for (const collection of COLLECTIONS) {
 		) {
 			errors.push(
 				`${file}: spammy/AI-ish title pattern; lead with the service noun and geo (e.g. "Drain Cleaning in Santa Cruz County")`,
+			)
+		}
+		if (
+			collection === "posts" &&
+			(/^(?:Best|Top|Efficient|Reliable)\b/i.test(title) ||
+				/\bUpgrade Your\b/i.test(title))
+		) {
+			errors.push(
+				`${file}: marketing title ("${title}"); lead with the topic and Santa Cruz County, not Best/Top/Efficient/Reliable/Upgrade Your`,
 			)
 		}
 
@@ -284,6 +295,65 @@ for (const collection of COLLECTIONS) {
 			errors.push(
 				`${file}: "Act Now" heading; use non-emergency wording such as "Ready for a Free Quote?"`,
 			)
+		}
+		if (/nearby Santa Clara County communities/i.test(source)) {
+			errors.push(
+				`${file}: stale coverage phrase "nearby Santa Clara County communities"; use Santa Cruz County plus selected Los Gatos, Saratoga, and Las Lomas addresses`,
+			)
+		}
+		if (/\bDid you know\?/i.test(source)) {
+			errors.push(
+				`${file}: "Did you know?" filler; state the cited fact directly`,
+			)
+		}
+
+		if (collection === "posts") {
+			const slug = path.basename(file, ".md")
+			const septicNamed =
+				/septic|drainfield|drain-field|leach-field|leach field|perc-test|owts/i.test(
+					`${slug} ${title}`,
+				)
+			if (
+				septicNamed &&
+				!/does not pump|do not pump|does not empty tanks|does not empty the tank|does not offer septic tank pumping/i.test(
+					source,
+				)
+			) {
+				errors.push(
+					`${file}: septic-named post must say Wade's does not pump tanks (or does not empty tanks)`,
+				)
+			}
+
+			const titleKey = title
+				.replaceAll("&", "and")
+				.replace(/\s+/g, " ")
+				.trim()
+				.toLowerCase()
+			if (titleKey) {
+				const previousTitle = postTitleFiles.get(titleKey)
+				if (previousTitle) {
+					errors.push(
+						`${file}: duplicate post title "${title}" also in ${previousTitle}`,
+					)
+				} else {
+					postTitleFiles.set(titleKey, file)
+				}
+			}
+
+			const descriptionKey = String(data.description ?? "")
+				.replace(/\s+/g, " ")
+				.trim()
+				.toLowerCase()
+			if (descriptionKey) {
+				const previousDescription = postDescriptionFiles.get(descriptionKey)
+				if (previousDescription) {
+					errors.push(
+						`${file}: duplicate post description also in ${previousDescription}`,
+					)
+				} else {
+					postDescriptionFiles.set(descriptionKey, file)
+				}
+			}
 		}
 
 		if (

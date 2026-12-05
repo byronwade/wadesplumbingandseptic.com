@@ -5,7 +5,7 @@ description: >-
   drain field trouble, and how to protect it, with EPA guidance.
 category: Septic Maintenance
 date: "2025-07-08"
-updated: "2026-11-29"
+updated: "2026-12-05"
 tags:
   - plumbing services
   - santa cruz plumbing
@@ -20,6 +20,8 @@ imageAlt: Open trench dug along a wooded hillside yard
 ---
 
 **Quick answer:** A drain field (also called a leach field) is the part of a septic system that releases treated liquid from the tank into the soil. The common signs of trouble are soggy ground or sewage on the surface over the field, an unusually green strip of grass, sewage odors in the yard, and slow drains or backups inside the house. EPA says an overloaded drain field can flood, sending sewage to the ground surface or back into toilets and sinks. If you see these signs, cut back on water use and have the system inspected.
+
+Drainfield trouble is common on [Felton](/service-area/felton-ca-plumbing-septic-services) and [Ben Lomond](/service-area/ben-lomond-ca-plumbing-septic-services) lots after a wet winter. Wade's [repairs or replaces drainfields](/service-offerings/drainfield-repair-and-replacement) and [inspects the system](/service-offerings/septic-tank-inspection-and-assessment) with your engineer. Wade's does not pump tanks.
 
 ![Drain clearing service](/images/services/drain-clearing.webp)
 
@@ -90,4 +92,4 @@ It depends on what an inspection finds. Wade's pricing is flat rate, quoted on s
 
 ## Request a free quote
 
-Wade's Plumbing & Septic provides [drain field repair and replacement](/service-offerings/drainfield-repair-and-replacement) and [septic inspections](/service-offerings/septic-tank-inspection-and-assessment) across [Santa Cruz County and nearby Santa Clara County communities](/service-areas). Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.
+Wade's Plumbing & Septic provides [drain field repair and replacement](/service-offerings/drainfield-repair-and-replacement) and [septic inspections](/service-offerings/septic-tank-inspection-and-assessment) across [Santa Cruz County](/service-areas), plus selected Los Gatos, Saratoga, and Las Lomas addresses. Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.

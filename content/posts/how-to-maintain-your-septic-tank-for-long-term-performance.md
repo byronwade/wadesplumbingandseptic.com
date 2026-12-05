@@ -6,7 +6,7 @@ description: >-
   softener discharge that help a system last.
 category: Plumbing Tips
 date: "2025-08-12"
-updated: "2026-10-30"
+updated: "2026-12-05"
 tags:
   - santa cruz county
   - septic tank maintenance
@@ -17,6 +17,8 @@ imageAlt: Green fiberglass treatment tank being lowered into an excavation on a 
 ---
 
 A septic tank lasts longest when solids stay in the tank, liquid reaches the drainfield at a steady rate, and the parts that wear out get checked before they fail. For the full routine maintenance schedule, see our [septic system maintenance guide](/the-complete-guide-to-septic-system-maintenance). This post focuses on what shortens a tank's life and what helps it last.
+
+Risers, filters, and baffles fail first on older [Felton](/service-area/felton-ca-plumbing-septic-services) and [Ben Lomond](/service-area/ben-lomond-ca-plumbing-septic-services) tanks. Wade's [inspects](/service-offerings/septic-tank-inspection-and-assessment) and [services filters](/service-offerings/septic-filter-cleaning-and-replacement). Wade's does not pump tanks.
 
 ## What wears out first
 
@@ -74,4 +76,4 @@ Flat rate, quoted on site before work begins.
 
 ## Request a free quote
 
-Wade's Plumbing & Septic provides [septic inspections](/service-offerings/septic-tank-inspection-and-assessment), [filter service](/service-offerings/septic-filter-cleaning-and-replacement) and [tank repair](/service-offerings/septic-tank-repair-and-replacement) across [Santa Cruz County and nearby Santa Clara County communities](/service-areas). Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.
+Wade's Plumbing & Septic provides [septic inspections](/service-offerings/septic-tank-inspection-and-assessment), [filter service](/service-offerings/septic-filter-cleaning-and-replacement) and [tank repair](/service-offerings/septic-tank-repair-and-replacement) across [Santa Cruz County](/service-areas), plus selected Los Gatos, Saratoga, and Las Lomas addresses. Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.

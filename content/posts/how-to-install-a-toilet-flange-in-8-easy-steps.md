@@ -5,7 +5,7 @@ description: >-
   step by step installation with manufacturer specs, and when to call a plumber.
 category: Plumbing Tips
 date: "2025-05-11"
-updated: "2026-10-26"
+updated: "2026-12-05"
 tags:
   - santa cruz plumbing
   - toilet flange installation
@@ -21,6 +21,8 @@ imageAlt: "Bathroom with toilet and sink"
 ---
 
 **Quick answer:** The toilet flange is the fitting on the floor that the toilet bolts to and seals against. A rocking toilet, water around the base or a sewer smell are the usual signs it is broken or loose. If only the ring is damaged, a repair ring or extension kit can fix it without cutting the pipe. When replacing it, Oatey's installation guide says the flange should sit on top of the finished floor, be screwed through the flooring into the subfloor with corrosion resistant screws, have its bolt slots at the 3 and 9 o'clock positions, and get a new wax ring every time.
+
+A rocking toilet in [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services) or [Capitola](/service-area/capitola-ca-plumbing-septic-services) is often the flange, not the wax ring alone. See [toilet repair](/service-offerings/toilet-repair) when the pipe or subfloor is damaged.
 
 ![Modern dual-flush toilet](/images/wordpress/close-up-of-a-modern-dual-flush-toilet-with-a-chrome-button-highlighting-clean-and-contemporary-design-1847bb.webp)
 
@@ -81,4 +83,4 @@ Often, yes. A repair ring or extension kit can fix a cracked or low flange witho
 
 ## Request a free quote
 
-Wade's Plumbing & Septic handles [toilet repair](/service-offerings/toilet-repair) and [toilet installation](/service-offerings/fixture-installation) across [Santa Cruz County and nearby Santa Clara County communities](/service-areas). Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.
+Wade's Plumbing & Septic handles [toilet repair](/service-offerings/toilet-repair) and [toilet installation](/service-offerings/fixture-installation) across [Santa Cruz County](/service-areas), plus selected Los Gatos, Saratoga, and Las Lomas addresses. Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.

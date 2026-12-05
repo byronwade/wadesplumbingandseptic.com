@@ -5,7 +5,7 @@ description: >-
   on EPA maintenance guidance and county rainy season rules for septic work.
 category: Plumbing Tips
 date: "2026-04-11"
-updated: "2026-11-29"
+updated: "2026-12-05"
 tags:
   - santa cruz county
   - septic maintenance
@@ -17,6 +17,8 @@ imageAlt: Outdoor pipe fittings and a valve in a concrete pit surrounded by fall
 ---
 
 Septic care does not need to happen every season, but timing matters in Santa Cruz County. The county treats October 15 through April 15 as the rainy season for septic installation work. Saturated soil makes a drainfield work harder, and wet ground is the wrong time to dig or pump. Planning inspections, repairs and upgrades around the weather avoids trouble. For the full maintenance routine, see our [septic system maintenance guide](/the-complete-guide-to-septic-system-maintenance).
+
+Seasonal checks matter on [Felton](/service-area/felton-ca-plumbing-septic-services) and [Ben Lomond](/service-area/ben-lomond-ca-plumbing-septic-services) hillside systems. Wade's provides [septic inspections](/service-offerings/septic-tank-inspection-and-assessment) and [filter service](/service-offerings/septic-filter-cleaning-and-replacement). Wade's does not pump tanks.
 
 ## The baseline: what EPA recommends year round
 
@@ -82,4 +84,4 @@ Flat rate pricing, quoted on site before work begins.
 
 ## Request a free quote
 
-Wade's Plumbing & Septic provides [septic inspections](/service-offerings/septic-tank-inspection-and-assessment), [filter service](/service-offerings/septic-filter-cleaning-and-replacement) and [septic troubleshooting](/service-offerings/septic-tank-troubleshooting-and-diagnostic-services) across [Santa Cruz County and nearby Santa Clara County communities](/service-areas). Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.
+Wade's Plumbing & Septic provides [septic inspections](/service-offerings/septic-tank-inspection-and-assessment), [filter service](/service-offerings/septic-filter-cleaning-and-replacement) and [septic troubleshooting](/service-offerings/septic-tank-troubleshooting-and-diagnostic-services) across [Santa Cruz County](/service-areas), plus selected Los Gatos, Saratoga, and Las Lomas addresses. Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.

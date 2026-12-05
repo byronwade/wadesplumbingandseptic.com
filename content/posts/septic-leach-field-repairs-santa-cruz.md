@@ -1,11 +1,11 @@
 ---
-title: Efficient Septic Leach Repairs in Santa Cruz County
+title: "Septic Leach Field Repairs in Santa Cruz County"
 description: >-
   How a leach field works, the warning signs of trouble, common causes and fixes,
   and how Santa Cruz County repair and upgrade rules affect a leach field repair.
 category: Septic Issues in Santa Cruz County
 date: "2026-04-25"
-updated: "2026-11-29"
+updated: "2026-12-05"
 tags:
   - santa cruz
   - septic
@@ -22,6 +22,8 @@ imageAlt: Warning sign on a wooden post
 ## Quick answer
 
 The leach field (also called the drainfield) is where your septic system finishes treating wastewater, by letting it soak slowly into the soil. When it is overloaded, clogged or damaged, wastewater has nowhere to go: drains slow down, sewage can back up into the house, and soggy ground or odors show up over the field. Not every leach field problem means replacement. A clogged filter, a broken pipe, a failed distribution box or too much water going into the system can all look like a failing field. A proper diagnosis comes first.
+
+Hillside lots in [Felton](/service-area/felton-ca-plumbing-septic-services) and [Ben Lomond](/service-area/ben-lomond-ca-plumbing-septic-services) often need this diagnosis before anyone replaces a field. Wade's [repairs or replaces leach fields](/service-offerings/septic-tank-leach-field-repair-and-replacement) to the engineer's plan. Wade's does not pump tanks.
 
 - Warning signs: slow drains throughout the house, gurgling, sewage odors, soggy ground or bright green grass over the field, and backups.
 - Common causes: too much water, solids carried out of the tank, roots, crushed pipes and compacted soil.
@@ -73,7 +75,7 @@ In Santa Cruz County, onsite wastewater treatment systems (OWTS) are permitted t
 - **No permitted system** on record means the parcel has to meet current standards for new development.
 - **Steep ground:** a technical report is required when a system or future expansion area is proposed on slopes over 30 percent.
 
-You can look up your parcel's septic permit history through Environmental Health's online records. If the existing field cannot be repaired in place, the replacement may need an [engineered septic system](/service-offerings/engineered-septic-system-installation). Our [compliance and permitting](/service-offerings/septic-tank-system-compliance-and-permitting) service and [guide to how county geography affects septic systems](/how-santa-cruz-countys-unique-geography-affects-septic-systems) cover more of the local picture.
+You can look up your parcel's septic permit history through Environmental Health's online records. If the existing field cannot be repaired in place, the replacement may need an [engineered septic system](/service-offerings/engineered-septic-system-installation). [Replacing a failed septic system with an engineered design](/failed-septic-engineered-replacement-santa-cruz) covers that permit path. Our [compliance and permitting](/service-offerings/septic-tank-system-compliance-and-permitting) service and [guide to how county geography affects septic systems](/how-santa-cruz-countys-unique-geography-affects-septic-systems) cover more of the local picture.
 
 ## Protect the field you have
 
@@ -115,4 +117,4 @@ Long periods of rain can saturate the soil so it accepts less water, which slows
 
 ## Request a free quote
 
-Wade's Plumbing & Septic repairs and replaces leach fields across [Santa Cruz County and nearby Santa Clara County communities](/service-areas). Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.
+Wade's Plumbing & Septic repairs and replaces leach fields across [Santa Cruz County](/service-areas), plus selected Los Gatos, Saratoga, and Las Lomas addresses. Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.

@@ -7,7 +7,7 @@ description: >-
   toilets.
 category: Plumbing Tips
 date: "2025-07-15"
-updated: "2026-10-30"
+updated: "2026-12-05"
 tags:
   - santa cruz plumbing
   - toilet selection
@@ -18,6 +18,8 @@ imageAlt: One-piece toilet with a top-mounted push-button flush beside a freesta
 ---
 
 Every new toilet sold in California has to meet the same water limit, so the real choices are how it flushes, how it fits the room and who will use it. This guide covers five common types, the rules that apply in California, and what to measure before you buy.
+
+California's 1.28 gallon limit applies in [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services) and [Watsonville](/service-area/watsonville-ca-plumbing-septic-services) the same as the rest of the state. Wade's [repairs toilets](/service-offerings/toilet-repair) and [installs fixtures](/service-offerings/fixture-installation).
 
 ## First, the water limit in California
 
@@ -85,4 +87,4 @@ Flat rate pricing, quoted on site before work begins.
 
 ## Request a free quote
 
-Wade's Plumbing & Septic handles [toilet and fixture installation](/service-offerings/fixture-installation) and [toilet repair](/service-offerings/toilet-repair) across [Santa Cruz County and nearby Santa Clara County communities](/service-areas). Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.
+Wade's Plumbing & Septic handles [toilet and fixture installation](/service-offerings/fixture-installation) and [toilet repair](/service-offerings/toilet-repair) across [Santa Cruz County](/service-areas), plus selected Los Gatos, Saratoga, and Las Lomas addresses. Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.

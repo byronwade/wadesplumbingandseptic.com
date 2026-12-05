@@ -5,7 +5,7 @@ description: >-
   Santa Cruz County homes on septic before and during the rainy season.
 category: Septic Issues in Santa Cruz County
 date: "2026-10-24"
-updated: "2026-11-29"
+updated: "2026-12-05"
 tags:
   - santa cruz
   - rainy season
@@ -57,7 +57,7 @@ Everything that goes down a drain ends up in the septic system, so water use ind
 
 Pumping removes sludge and scum that build up in the tank over time, so it belongs on a regular schedule set by your septic professional. EPA says household tanks are typically pumped every three to five years. Pumping does not dry out a wet drainfield, though.
 
-Timing matters. EPA specifically warns against pumping a tank while the drainfield is flooded or saturated: at best it is a temporary fix, and at worst the empty tank can try to float out of the ground and damage the inlet and outlet pipes. If your tank is due, schedule it while the ground is dry. Wade's does not offer septic tank pumping, but we can inspect the system and help you understand its condition. See our [septic tank maintenance and care](/service-offerings/septic-tank-maintenance-and-care) page for what that involves.
+Timing matters. EPA specifically warns against pumping a tank while the drainfield is flooded or saturated: at best it is a temporary fix, and at worst the empty tank can try to float out of the ground and damage the inlet and outlet pipes. If your tank is due, schedule it while the ground is dry. Wade's does not pump tanks. We inspect the system and help you understand its condition. See our [septic tank maintenance and care](/service-offerings/septic-tank-maintenance-and-care) page for what that involves.
 
 ## Warning signs that need a professional look
 
@@ -113,4 +113,4 @@ Sewage backing up into the house, a septic alarm that will not stop, or wastewat
 
 ## Request a free quote
 
-Wade's Plumbing & Septic serves homes across [Santa Cruz County and nearby Santa Clara County communities](/service-areas). Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.
+Wade's Plumbing & Septic serves homes across [Santa Cruz County](/service-areas), plus selected Los Gatos, Saratoga, and Las Lomas addresses. Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.

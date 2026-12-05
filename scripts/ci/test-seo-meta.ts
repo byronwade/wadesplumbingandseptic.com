@@ -124,6 +124,16 @@ for (const file of readdirSync("content/posts")) {
 	postTitles.set(key, `content/posts/${file}`)
 }
 
+const posts = collectFrontmatter("content/posts")
+assertUnique(
+	posts.map((item) => ({ file: item.file, value: item.title })),
+	"post title",
+)
+assertUnique(
+	posts.map((item) => ({ file: item.file, value: item.description })),
+	"post description",
+)
+
 function collectFrontmatter(dir: string) {
 	return readdirSync(dir)
 		.filter((file) => file.endsWith(".md"))

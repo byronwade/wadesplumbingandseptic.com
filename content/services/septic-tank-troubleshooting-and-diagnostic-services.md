@@ -7,7 +7,7 @@ category: Septic
 order: 9
 image: /images/work/engineered-septic-hero.webp
 imageAlt: Engineered septic system installation
-updated: "2026-11-27"
+updated: "2026-12-05"
 ---
 
 Septic troubleshooting for Santa Cruz County homes is a diagnostic visit for odors, backups, alarms, and wet spots. Wade's Plumbing & Septic inspects the tank, filter, and drainfield, explains what we find, and quotes repair or replacement before work begins. We install systems with your engineer when that is the path; we do not pump tanks.
@@ -60,4 +60,4 @@ Flat-rate pricing, quoted on site before work begins. Quotes are free.
 
 ## Ready for a free quote?
 
-Wade's Plumbing & Septic provides septic troubleshooting, [inspection and assessment](/service-offerings/septic-tank-inspection-and-assessment), and [repair or replacement](/service-offerings/septic-tank-repair-and-replacement) across [Santa Cruz County and nearby Santa Clara County communities](/service-areas). [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.
+Wade's Plumbing & Septic provides septic troubleshooting, [inspection and assessment](/service-offerings/septic-tank-inspection-and-assessment), and [repair or replacement](/service-offerings/septic-tank-repair-and-replacement) across [Santa Cruz County](/service-areas), plus selected Los Gatos, Saratoga, and Las Lomas addresses. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.

@@ -1,12 +1,12 @@
 ---
-title: Choose the Best Water Softener for Your Santa Cruz Home
+title: "Water Softeners vs Salt-Free Conditioners in Santa Cruz"
 description: >-
   Salt-based softeners and salt-free conditioners work differently. How each one
   works, what it needs, and why homes on septic in Santa Cruz County face extra
   rules on softener discharge.
 category: Plumbing Tips
 date: "2025-05-11"
-updated: "2026-10-24"
+updated: "2026-12-05"
 tags:
   - santa cruz county
   - santa cruz plumbing
@@ -27,6 +27,8 @@ imageAlt: Water treatment tank system
 ## Quick answer
 
 A **salt-based softener** removes the calcium and magnesium that make water hard by trading them for sodium, then flushes them out with salt brine. A **salt-free conditioner** does not remove those minerals; it is designed to reduce how much scale they leave behind, and it produces no brine. Which one fits depends on how hard your water is, what problem you want to solve, and whether your home is on a septic system.
+
+Hardness is a frequent question in [Soquel](/service-area/soquel-ca-plumbing-septic-services) and [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services) homes. Wade's handles [water softener maintenance](/service-offerings/water-softener-maintenance) and [water filtration installation](/service-offerings/water-filtration-system-installation). County rules bar softener brine from going to a septic tank.
 
 - Test or look up your water hardness before buying anything.
 - Salt-based softeners give truly soft water but need salt and send brine down the drain when they regenerate.
@@ -129,4 +131,4 @@ Flat rate, quoted on site before work begins.
 
 ![New construction plumbing rough-in](/images/work/new-construction-rough-in.webp)
 
-Wade's Plumbing & Septic installs and services water softeners and filtration systems across [Santa Cruz County and nearby Santa Clara County communities](/service-areas), and handles [water softener maintenance](/service-offerings/water-softener-maintenance) and [water filtration system installation](/service-offerings/water-filtration-system-installation). Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.
+Wade's Plumbing & Septic installs and services water softeners and filtration systems across [Santa Cruz County](/service-areas), plus selected Los Gatos, Saratoga, and Las Lomas addresses, and handles [water softener maintenance](/service-offerings/water-softener-maintenance) and [water filtration system installation](/service-offerings/water-filtration-system-installation). Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.

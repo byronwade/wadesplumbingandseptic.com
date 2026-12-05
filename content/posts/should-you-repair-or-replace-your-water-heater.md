@@ -6,11 +6,10 @@ description: >-
   California earthquake strapping rule, and when a plumbing permit is required.
 category: Plumbing Tips
 date: "2025-06-17"
-updated: "2026-12-03"
+updated: "2026-12-05"
 tags:
   - santa cruz county
   - plumbing services
-  - local plumbing experts
   - water heater repair
   - water heater replacement
   - home plumbing solutions
@@ -116,4 +115,4 @@ Flat rate, quoted on site before work begins.
 
 ## Request a free quote
 
-Wade's Plumbing & Septic repairs and replaces water heaters for homes in [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services), [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services) and the rest of [Santa Cruz County and nearby Santa Clara County communities](/service-areas). Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.
+Wade's Plumbing & Septic repairs and replaces water heaters for homes in [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services), [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services) and the rest of [Santa Cruz County](/service-areas), plus selected Los Gatos, Saratoga, and Las Lomas addresses. Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.
