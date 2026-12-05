@@ -208,7 +208,7 @@ export const faqs = [
 	septicTankRepairPermitFaq(),
 	{
 		question: "What does Wade's Plumbing & Septic do?",
-		answer: `Wade's Plumbing & Septic is a family-owned plumbing and septic company in ${siteConfig.address.city}, California. We serve Santa Cruz County and selected Santa Clara County communities, licensed under ${siteConfig.licenses}. Work includes residential and commercial plumbing, drains, sewer and water heaters, plus new and engineered septic installation alongside engineers.`,
+		answer: `Wade's Plumbing & Septic is a family-owned plumbing and septic company in ${siteConfig.address.city}, California. We serve ${siteConfig.serviceArea}, licensed under ${siteConfig.licenses}. Work includes residential and commercial plumbing, drains, sewer and water heaters, plus new and engineered septic installation alongside engineers.`,
 	},
 	{
 		question: "Does Wade's pump septic tanks?",
@@ -235,7 +235,6 @@ export const faqs = [
 	},
 	{
 		question: "What areas do you serve?",
-		answer:
-			"We serve Santa Cruz County and selected Santa Clara County communities in California, including Los Gatos and Saratoga (generally west of Highway 101). Call with the street address if you are unsure.",
+		answer: `We serve ${siteConfig.serviceArea}. Los Gatos and Saratoga are selected foothill addresses, generally west of Highway 101. Las Lomas is selected addresses next to the Santa Cruz County line. Call with the street address if you are unsure.`,
 	},
 ]

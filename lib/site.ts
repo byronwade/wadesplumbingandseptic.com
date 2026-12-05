@@ -9,7 +9,7 @@ export const siteConfig = {
 	name: "Wade's Plumbing & Septic",
 	shortName: "Wade's",
 	description:
-		"Family-owned plumbing and septic specialists serving Santa Cruz County and nearby Santa Clara foothill communities.",
+		"Family-owned plumbing and septic specialists serving Santa Cruz County, selected Santa Clara foothill addresses, and selected Las Lomas addresses.",
 	/** Preferred host matches production redirects (apex → www). */
 	url: "https://www.wadesplumbingandseptic.com",
 	phone: "831.225.4344",
@@ -46,7 +46,7 @@ export const siteConfig = {
 	googleBusinessUrl: "https://www.google.com/maps?cid=7910009961732981689",
 	googleReviewUrl: "https://g.page/r/CblD5bImAMZtEAE/review",
 	serviceArea:
-		"Santa Cruz County and selected Santa Clara County communities (Los Gatos and Saratoga), CA",
+		"Santa Cruz County, selected Los Gatos and Saratoga foothill addresses, and selected Las Lomas addresses, CA",
 	social: {
 		facebook: "https://www.facebook.com/wadesplumbingandseptic/",
 		instagram: "https://www.instagram.com/wadesplumbing/",

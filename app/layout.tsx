@@ -86,8 +86,9 @@ export default function RootLayout({
 				{/*
 				  NAP JSON-LD stays in the static HTML shell so AI crawlers that
 				  do not wait on streamed Suspense still see one LocalBusiness.
-				  Service pages keep their own Service nodes; this node does not
-				  repeat the 48-item offer catalog on every URL.
+				  hasOfferCatalog is the live service-page list (no #service ids),
+				  so it cannot drift from content/services. Service pages keep
+				  their own bookable Service nodes.
 				*/}
 				<JsonLd data={[websiteJsonLd(), localBusinessJsonLd()]} />
 				<OfficeHoursScript />

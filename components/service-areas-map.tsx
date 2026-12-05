@@ -256,11 +256,12 @@ export function ServiceAreasMap() {
 						className={cn("size-3.5 shrink-0 rounded-sm")}
 						style={{ backgroundColor: BRAND.primary }}
 					/>
-					Service coverage: Santa Cruz County &amp; west foothills
+					Service coverage: Santa Cruz County and selected nearby addresses
 				</li>
 				<li className="max-w-xl text-sm leading-relaxed font-normal">
-					Approximate area including Los Gatos &amp; Saratoga; generally west of
-					Highway 101. Call to confirm your address.
+					Approximate area including Los Gatos, Saratoga, and selected Las Lomas
+					addresses. Los Gatos and Saratoga are generally west of Highway 101.
+					Call to confirm your address.
 				</li>
 			</ul>
 		</div>

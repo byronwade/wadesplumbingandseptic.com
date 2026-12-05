@@ -95,7 +95,7 @@ A clogged filter leads to backups, odors, and solids in the drainfield. Field da
 
 ### Do you serve my area in Santa Cruz County?
 
-Yes. Wade's Plumbing & Septic serves Santa Cruz County and selected Santa Clara County communities. Call 831.225.4344 with your address if you want coverage confirmed before booking.
+Yes. Wade's Plumbing & Septic serves Santa Cruz County, selected Los Gatos and Saratoga foothill addresses, and selected Las Lomas addresses. Call 831.225.4344 with your address if you want coverage confirmed before booking.
 
 Call [831.225.4344](tel:+18312254344) Monday to Friday, 9:00 AM to 5:00 PM, or [Get a Free Quote](/contact#quote).
 

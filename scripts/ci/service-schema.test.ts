@@ -1083,5 +1083,13 @@ test("Service schema names Santa Cruz County and every mapped town page", () => 
 		!areas.some((area) => area.name === "Santa Clara County, California"),
 		"Santa Clara is never named countywide",
 	)
+	assert.ok(
+		!areas.some((area) => area.name === "Monterey County, California"),
+		"Monterey is never named countywide",
+	)
+	assert.ok(
+		areas.some((area) => area.name === "Las Lomas"),
+		"Las Lomas stays listed as a selected Monterey town",
+	)
 	assert.deepEqual(schema.areaServed, localBusinessJsonLd().areaServed)
 })

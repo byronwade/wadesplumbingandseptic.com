@@ -1,6 +1,8 @@
 ---
 title: Plumbing & Septic Service Areas
-description: Wade's serves Santa Cruz County and selected Santa Clara County communities in California.
+description: >-
+  Wade's serves Santa Cruz County, selected Los Gatos and Saratoga foothill
+  addresses, and selected Las Lomas addresses.
 eyebrow: Local Coverage
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: Coastal redwoods in the Santa Cruz County service area
@@ -21,7 +23,7 @@ gallery:
     width: 1280
     height: 720
     caption: Local plumbing and septic service
-updated: "2026-11-29"
+updated: "2026-12-05"
 ---
 
 ## Local knowledge matters
@@ -47,7 +49,6 @@ We provide residential plumbing, commercial plumbing, septic diagnostics, conven
 - [Freedom](/service-area/freedom-ca-plumbing-septic-services)
 - [Interlaken](/service-area/interlaken-ca-plumbing-septic-services)
 - [La Selva Beach](/service-area/la-selva-beach-ca-plumbing-septic-services)
-- [Las Lomas](/service-area/las-lomas-ca-plumbing-septic-services)
 - [Live Oak](/service-area/live-oak-ca-plumbing-septic-services)
 - [Lompico](/service-area/lompico-ca-plumbing-septic-services)
 - [Mount Hermon](/service-area/mount-hermon-ca-plumbing-septic-services)
@@ -69,7 +70,16 @@ Selected plumbing and project work may be available in:
 
 - [Los Gatos](/service-area/los-gatos-ca-plumbing-septic-services)
 - [Saratoga](/service-area/saratoga-ca-plumbing-septic-services)
-  Availability depends on project type and scheduling. Call with the property address so the team can confirm coverage. Los Gatos and Saratoga are selected addresses, not whole-town coverage.
+
+Availability depends on project type and scheduling. Call with the property address so the team can confirm coverage. Los Gatos and Saratoga are selected addresses, not whole-town or countywide Santa Clara County coverage.
+
+## Monterey County, California
+
+Selected plumbing and project work may be available in:
+
+- [Las Lomas](/service-area/las-lomas-ca-plumbing-septic-services)
+
+Las Lomas is a Monterey County community next to the Santa Cruz County line. Coverage is selected addresses only, not countywide Monterey County coverage. Call with the property address to confirm.
 
 ## How service works in your area
 

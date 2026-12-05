@@ -168,6 +168,7 @@ test("markdown copies exist for every sitemap HTML page", async () => {
 	assert.ok(septic?.body.includes("Source:"))
 	assert.equal(await markdownForPathname("/franchise"), null)
 	assert.equal(await markdownForPathname("/thank-you"), null)
+	assert.equal(await markdownForPathname("/review"), null)
 	assert.equal(await markdownForPathname("../etc/passwd"), null)
 
 	const felton = await markdownForPathname(

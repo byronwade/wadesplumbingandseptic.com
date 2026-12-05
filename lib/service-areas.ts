@@ -1,4 +1,12 @@
-export type ServiceAreaCounty = "Santa Cruz County" | "Santa Clara County"
+export type ServiceAreaCounty =
+	"Santa Cruz County" | "Santa Clara County" | "Monterey County"
+
+/** Display order for maps, town lists, and markdown twins. */
+export const serviceAreaCountyOrder = [
+	"Santa Cruz County",
+	"Santa Clara County",
+	"Monterey County",
+] as const satisfies readonly ServiceAreaCounty[]
 
 export type ServiceAreaLocation = {
 	name: string
@@ -185,7 +193,7 @@ export const serviceAreaLocations: ServiceAreaLocation[] = [
 		name: "Las Lomas",
 		slug: "las-lomas",
 		href: "/service-area/las-lomas-ca-plumbing-septic-services",
-		county: "Santa Cruz County",
+		county: "Monterey County",
 		coordinates: [-121.7352, 36.8652],
 	},
 	{
@@ -239,7 +247,8 @@ export const serviceAreaMapZoom = 9.2
 
 /**
  * Southwest → northeast bounds for continuous coverage:
- * Santa Cruz County + foothills through Los Gatos / Saratoga, west of Hwy 101.
+ * Santa Cruz County, selected Los Gatos and Saratoga foothills west of
+ * Hwy 101, and selected Las Lomas addresses next to the county line.
  */
 export const serviceAreaMapBounds: [[number, number], [number, number]] = [
 	[-122.36, 36.84],
@@ -250,12 +259,38 @@ export function locationsByCounty(county: ServiceAreaCounty) {
 	return serviceAreaLocations.filter((location) => location.county === county)
 }
 
+/** Santa Cruz County is the only countywide AdministrativeArea in JSON-LD. */
+export function isCountywideCoverage(county: ServiceAreaCounty) {
+	return county === "Santa Cruz County"
+}
+
 /**
  * Santa Cruz County is served countywide. Santa Clara foothill towns
- * (Los Gatos, Saratoga) are selected addresses only: confirm the property.
+ * (Los Gatos, Saratoga) and Las Lomas (Monterey County) are selected
+ * addresses only: confirm the property. Never treat those counties as
+ * countywide coverage.
  */
 export function coverageDependsOnAddress(
 	location: Pick<ServiceAreaLocation, "county">,
 ) {
-	return location.county === "Santa Clara County"
+	return !isCountywideCoverage(location.county)
+}
+
+export function countywideAreaName(county: ServiceAreaCounty) {
+	return `${county}, California`
+}
+
+export function countyCoverageSummary(county: ServiceAreaCounty) {
+	switch (county) {
+		case "Santa Cruz County":
+			return "Residential plumbing, commercial plumbing, septic diagnostics, conventional septic work, and engineered septic services throughout the county."
+		case "Santa Clara County":
+			return "Foothill communities near the Santa Cruz County line (including Los Gatos and Saratoga) may be covered depending on the address. Call with the property address to confirm. These are selected addresses, not whole-town or countywide coverage."
+		case "Monterey County":
+			return "Selected Las Lomas addresses next to the Santa Cruz County line, not countywide Monterey County coverage. Call with the property address to confirm."
+		default: {
+			const _exhaustive: never = county
+			return _exhaustive
+		}
+	}
 }

@@ -32,7 +32,7 @@ import {
 	trustedBrands,
 	workGallery,
 } from "@/lib/home-content"
-import { locationsByCounty } from "@/lib/service-areas"
+import { locationsByCounty, serviceAreaCountyOrder } from "@/lib/service-areas"
 import { siteConfig } from "@/lib/site"
 import { cn } from "@/lib/utils"
 
@@ -295,8 +295,9 @@ export function HomeBelowFold() {
 						<p className="spec-label">Service area</p>
 						<h2 className="type-title">Local to Santa Cruz County.</h2>
 						<p className="type-lead">
-							Our crew works across Santa Cruz County and selected Santa Clara
-							County communities. Not sure about your address? Call and ask.
+							Our crew works across Santa Cruz County, selected Los Gatos and
+							Saratoga foothill addresses, and selected Las Lomas addresses. Not
+							sure about your address? Call and ask.
 						</p>
 						<Link
 							prefetch={false}
@@ -311,32 +312,30 @@ export function HomeBelowFold() {
 						</Link>
 					</div>
 					<div className="grid gap-8">
-						{(["Santa Cruz County", "Santa Clara County"] as const).map(
-							(county) => (
-								<div key={county}>
-									<h3 className="text-muted-foreground text-xs font-medium">
-										{county}
-									</h3>
-									<ul className="town-grid mt-4">
-										{locationsByCounty(county).map((town) => (
-											<li key={town.slug}>
-												<Link
-													prefetch={false}
-													className="town-link"
-													href={town.href as Route}
-												>
-													<MapPin
-														aria-hidden="true"
-														className="text-primary size-4 shrink-0"
-													/>
-													<span className="min-w-0">{town.name}</span>
-												</Link>
-											</li>
-										))}
-									</ul>
-								</div>
-							),
-						)}
+						{serviceAreaCountyOrder.map((county) => (
+							<div key={county}>
+								<h3 className="text-muted-foreground text-xs font-medium">
+									{county}
+								</h3>
+								<ul className="town-grid mt-4">
+									{locationsByCounty(county).map((town) => (
+										<li key={town.slug}>
+											<Link
+												prefetch={false}
+												className="town-link"
+												href={town.href as Route}
+											>
+												<MapPin
+													aria-hidden="true"
+													className="text-primary size-4 shrink-0"
+												/>
+												<span className="min-w-0">{town.name}</span>
+											</Link>
+										</li>
+									))}
+								</ul>
+							</div>
+						))}
 					</div>
 				</div>
 			</section>

@@ -1,8 +1,8 @@
 ---
 title: About Us
 description: >-
-  Wade's Plumbing & Septic is a family-owned plumbing and septic company serving
-  Santa Cruz County and selected Santa Clara County communities.
+  Family-owned plumbing and septic company serving Santa Cruz County plus
+  selected Los Gatos, Saratoga, and Las Lomas addresses.
 order: 1
 image: /images/team/byron-working.webp
 imageAlt: Byron Wade working on a plumbing rough-in
@@ -28,10 +28,10 @@ gallery:
     height: 900
     caption: "Dave, co-owner"
 eyebrow: About Wade's
-updated: "2026-11-30"
+updated: "2026-12-05"
 ---
 
-Wade's Plumbing & Septic is a family-owned plumbing and septic company based in Ben Lomond. We serve Santa Cruz County and selected Santa Clara County communities. A short [company facts](/facts) page lists hours, license, service area, and what Wade's does not offer.
+Wade's Plumbing & Septic is a family-owned plumbing and septic company based in Ben Lomond. We serve Santa Cruz County, selected Los Gatos and Saratoga foothill addresses, and selected Las Lomas addresses. A short [company facts](/facts) page lists hours, license, service area, and what Wade's does not offer.
 
 ## What we do
 
@@ -71,7 +71,7 @@ Wade's Plumbing & Septic handles residential and commercial plumbing, drain clea
 
 ### Where does Wade's provide plumbing and septic services?
 
-Wade's serves Santa Cruz County and selected Santa Clara County communities in California. Check our service-area guide or call 831.225.4344 to ask about your property's location.
+Wade's serves Santa Cruz County, selected Los Gatos and Saratoga foothill addresses, and selected Las Lomas addresses. Check our service-area guide or call 831.225.4344 to ask about your property's location.
 
 ### Does Wade's install engineered septic systems?
 

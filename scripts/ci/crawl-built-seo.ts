@@ -12,7 +12,13 @@ import {
 } from "../../lib/llms"
 import { weekdayHoursPhrase } from "../../lib/public-facts"
 import { quoteEmailConfigured } from "../../lib/quote-request"
-import { META_DESCRIPTION_MAX, TITLE_MAX } from "../../lib/seo"
+import {
+	META_DESCRIPTION_MAX,
+	TITLE_MAX,
+	areaServedDriftIssues,
+	offerCatalogDriftIssues,
+} from "../../lib/seo"
+import { listedServicePages } from "../../lib/service-listings"
 import { serviceAreaLocations } from "../../lib/service-areas"
 import { jsonLdBusinessFactIssues } from "./business-facts"
 import {
@@ -682,6 +688,15 @@ async function main() {
 				issues.push(
 					`${pathname}: LocalBusiness street ${String(address?.streetAddress)}`,
 				)
+			for (const issue of areaServedDriftIssues(business.areaServed))
+				issues.push(`${pathname}: ${issue}`)
+			if (pathname === "/") {
+				for (const issue of offerCatalogDriftIssues(
+					business.hasOfferCatalog,
+					listedServicePages(),
+				))
+					issues.push(`${pathname}: ${issue}`)
+			}
 		}
 		if (
 			pathname === "/" ||
