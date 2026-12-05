@@ -58,7 +58,7 @@ How the county sorts a job:
 
 1. **Does the parcel have a permitted OWTS?** If not, it has to meet current standards for new development.
 2. **What size structure was the system permitted for?** The most recent permit lists structures, bedrooms, and square footage. A legal ADU has two permits to consider.
-3. **Does the current house exceed that permit?** Repair standards apply if it does not. The county allows a one-time addition of less than 500 square feet of habitable space if no bedrooms are added. Upgrade standards apply if the house now has more bedrooms, more than 500 additional square feet, or more structures than the permit allowed. The county counts any room other than a kitchen, bathroom, and one living space as a bedroom.
+3. **Does the current house exceed that permit?** Repair standards apply if it does not. The county allows a one-time addition of up to 500 square feet of habitable space if no bedrooms are added. Upgrade standards apply if the house now has more bedrooms, more than 500 additional square feet, or more structures than the permit allowed. The county counts any room other than a kitchen, bathroom, and one living space as a bedroom.
 4. **Is the dispersal area on slopes over 30 percent?** A technical report is required.
 
 A failed field under a house that still matches its permit can still need enhanced treatment. Repair versus upgrade is about occupancy and records. Conventional versus engineered is about soil, slope, groundwater, and setbacks. Both questions get answered during site evaluation.

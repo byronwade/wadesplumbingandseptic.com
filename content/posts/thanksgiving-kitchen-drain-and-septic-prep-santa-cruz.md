@@ -20,7 +20,7 @@ imageAlt: Kitchen sink drain ready for holiday cooking
 
 Thanksgiving puts three loads on your plumbing at once: grease and food scraps from cooking, a disposal that runs far more than usual, and extra showers, toilets and laundry from overnight guests. The fixes are mostly habits. Keep grease out of the drain, send scraps to the trash instead of the disposal, and spread water use across the long weekend. On septic, those same habits protect the tank and drainfield.
 
-Holiday kitchen loads hit [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services) and [Capitola](/service-area/capitola-ca-plumbing-septic-services) drains the same way they hit a septic tank. Wade's [cleans drains](/service-offerings/drain-cleaning) and [inspects septic systems](/service-offerings/septic-tank-maintenance-and-care). Wade's does not pump tanks.
+Holiday kitchen loads hit [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services) and [Capitola](/service-area/capitola-ca-plumbing-septic-services) drains the same way they hit a septic tank. Wade's [cleans drains](/service-offerings/drain-cleaning) and [inspects septic systems](/service-offerings/septic-tank-inspection-and-assessment). Wade's does not pump tanks.
 
 - Pour cooled grease and oil into a covered container and put it in the trash.
 - Scrape plates into the trash and use a sink strainer; go easy on the disposal.

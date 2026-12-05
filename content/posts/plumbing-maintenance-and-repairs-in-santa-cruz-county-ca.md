@@ -17,7 +17,7 @@ tags:
 
 Most plumbing repairs start as small problems that were easy to miss: a valve nobody could find, a toilet that ran quietly for months, or a drain that was slow for a year before it backed up. A short routine a few times a year catches most of them early.
 
-Use this as the map for [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services) and [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services) homes. Each topic below links a longer guide and the matching [service page](/service-offerings/leak-detection).
+Use this as the map for [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services) and [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services) homes. Each topic below links a longer guide and the service that fits that job, such as [leak detection](/service-offerings/leak-detection) for hidden water waste.
 
 - Find and test your main shutoff before you need it.
 - Check for hidden leaks with your water meter and a toilet dye test.
