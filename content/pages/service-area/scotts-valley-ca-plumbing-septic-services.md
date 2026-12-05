@@ -35,13 +35,14 @@ Inside city limits, plumbing permits are a **City of Scotts Valley Building Depa
 
 Most addresses are **Scotts Valley Water District** customers. SVWD says it serves about 10,700 people through 4,200 connections across about six square miles, including most of the city and a portion of unincorporated land north of town. It is managed separately from the city. Notable exceptions inside city limits, mainly south of Mount Hermon Road (Pasatiempo Pines, Manana Woods, Vista Del Lago, and Spring Lakes Mobile Home Parks), are **San Lorenzo Valley Water District** accounts. Confirm the name on your bill before you assume which agency owns the meter.
 
-Much of the Scotts Valley core connects to city sewer, especially around the commercial corridor and established subdivisions. The Santa Cruz County Sanitation District notes that treated wastewater from the City of Scotts Valley shares the ocean outfall used by the City of Santa Cruz plant at Neary Lagoon. See [sewer line inspection](/service-offerings/sewer-line-inspection) for a camera of the owner lateral. Confirm time-of-sale lateral rules with the city that bills the sewer. Parcels bordering open space toward [Pasatiempo](/service-area/pasatiempo-ca-plumbing-septic-services), the north end of town, or roads climbing toward Mount Hermon may still use septic tanks and drainfields. Hillside lots on the city edge that stay on septic are permitted through the Santa Cruz County Environmental Health septic program.
+Much of the Scotts Valley core connects to city sewer, especially around the commercial corridor and established subdivisions. The Santa Cruz County Sanitation District notes that treated wastewater from the City of Scotts Valley shares the ocean outfall used by the City of Santa Cruz plant at Neary Lagoon. See [sewer line inspection](/service-offerings/sewer-line-inspection) for a camera of the owner lateral. Confirm time-of-sale lateral rules with the city that bills the sewer. Remaining tanks at sale are in [septic inspection at sale](/santa-cruz-septic-inspection-at-sale). Parcels bordering open space toward [Pasatiempo](/service-area/pasatiempo-ca-plumbing-septic-services), the north end of town, or roads climbing toward Mount Hermon may still use septic tanks and drainfields. Hillside lots on the city edge that stay on septic are permitted through the Santa Cruz County Environmental Health septic program.
 
 ## Septic installation with your engineer
 
 Knowing your connection type before a kitchen expansion saves rework. We help owners map tank locations, cleanouts, and lateral paths when records are thin.
 
 - Lateral inspections before listing a home or after recurring backups
+- [Septic inspection at sale](/santa-cruz-septic-inspection-at-sale) when you are selling a remaining tank
 - Drainfield assessments when lawns stay soggy long after rain stops
 - [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
 - [Septic system installation](/service-offerings/septic-system-installation) when a new or replacement system is the right path
