@@ -23,7 +23,9 @@ Live Oak plumbing is mid-century coastal: galvanized remnants, copper with pinho
 
 - **[Pipe repair and replacement](/service-offerings/pipe-repair-and-replacement)** on aging indoor supply
 - **[Water line repair](/service-offerings/water-line-repair-and-installation)** from the meter to the house, including work under driveways on small lots
-- **[Drain cleaning](/service-offerings/drain-cleaning)**, **[hydro jetting](/service-offerings/hydro-jetting)**, **[sewer camera inspection](/service-offerings/sewer-camera-inspection)**, and **[trenchless sewer line replacement](/service-offerings/trenchless-sewer-line-replacement)** when roots find clay tile
+- **[Drain cleaning](/service-offerings/drain-cleaning)**, **[hydro jetting](/service-offerings/hydro-jetting)**, **[drain line inspection](/service-offerings/drain-line-inspection)**, **[sewer camera inspection](/service-offerings/sewer-camera-inspection)**, and **[trenchless sewer line replacement](/service-offerings/trenchless-sewer-line-replacement)** when roots find clay tile
+- **[Septic system upgrades](/service-offerings/septic-tank-system-upgrades)** when an ADU or extra bedrooms change the permitted use on a remaining tank-and-field lot; Wade's installs with your engineer and does not pump tanks
+- **[Water filtration](/service-offerings/water-filtration-system-installation)** when the house needs a filter on the supply it already has
 - **[Water heater installation](/service-offerings/water-heater-installation)** and **[tankless installation](/service-offerings/tankless-water-heater-installation)** for garage, closet, and exterior tanks on compact lots
 - **[Leak detection](/service-offerings/leak-detection)** including [slab leaks](/slab-leak-signs-santa-cruz-homes) on flatter streets toward the coast
 - **[Fixture installation](/service-offerings/fixture-installation)**, **[shower repair](/service-offerings/shower-installation-and-repair)**, **[toilet repair](/service-offerings/toilet-repair)**, **[garbage disposal installation](/service-offerings/garbage-disposal-installation)**, and ADU plumbing when a second kitchen or bath is added to a small lot

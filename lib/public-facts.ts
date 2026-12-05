@@ -543,6 +543,94 @@ export function garbageDisposalPermitFaq(): AssistantFaq {
 	}
 }
 
+export function commercialDrainCleaningFaq(): AssistantFaq {
+	return {
+		question: "Who does commercial drain cleaning in Santa Cruz County?",
+		answer: `${siteConfig.name} cleans commercial drains for Santa Cruz County restaurants, shops, and offices. We hold ${siteConfig.licenses}. Quotes are free. Call ${siteConfig.phone} during office hours (${weekdayHoursPhrase()}, closed Saturday and Sunday) or email ${siteConfig.email}.`,
+	}
+}
+
+export function commercialDrainCleaningPermitFaq(): AssistantFaq {
+	return {
+		question:
+			"Do I need a permit to clear a commercial drain in Santa Cruz County?",
+		answer: `Clearing a clog through an existing fixture or cleanout is not a pipe replacement. Santa Cruz County Building Permits requires a plumbing permit when drainage piping is installed, altered, repaired, or replaced, unless the California Plumbing Code or County ordinance exempts the work. Confirm the rule with your city if you live in Santa Cruz, Capitola, Scotts Valley, or Watsonville. Quotes are free. Call ${siteConfig.phone} during office hours or email ${siteConfig.email}.`,
+	}
+}
+
+export function greaseTrapCleaningFaq(): AssistantFaq {
+	return {
+		question: "Who cleans grease traps in Santa Cruz County?",
+		answer: `${siteConfig.name} cleans grease traps and FOG interceptors for Santa Cruz County restaurants and commercial kitchens. We hold ${siteConfig.licenses}. Quotes are free. Call ${siteConfig.phone} during office hours (${weekdayHoursPhrase()}, closed Saturday and Sunday) or email ${siteConfig.email}.`,
+	}
+}
+
+export function greaseTrapCleaningPermitFaq(): AssistantFaq {
+	return {
+		question: "Do I need a permit to clean a grease trap in Santa Cruz County?",
+		answer: `Cleaning an existing interceptor is not a pipe replacement. Santa Cruz County Building Permits requires a plumbing permit when drainage piping or a fixture is installed, altered, repaired, or replaced, unless the California Plumbing Code or County ordinance exempts the work. Confirm the rule with your city if you live in Santa Cruz, Capitola, Scotts Valley, or Watsonville. Quotes are free. Call ${siteConfig.phone} during office hours or email ${siteConfig.email}.`,
+	}
+}
+
+export function waterFiltrationFaq(): AssistantFaq {
+	return {
+		question: "Who installs water filtration systems in Santa Cruz County?",
+		answer: `${siteConfig.name} installs whole-house and point-of-use water filters for Santa Cruz County homes. We hold ${siteConfig.licenses}. Quotes are free. Call ${siteConfig.phone} during office hours (${weekdayHoursPhrase()}, closed Saturday and Sunday) or email ${siteConfig.email}.`,
+	}
+}
+
+export function waterFiltrationPermitFaq(): AssistantFaq {
+	return {
+		question:
+			"Do I need a permit to install a water filter in Santa Cruz County?",
+		answer: `In unincorporated Santa Cruz County, yes, when treating equipment is installed. Santa Cruz County Building Permits requires a plumbing permit when water heating or treating equipment is installed, altered, repaired, or replaced, unless the California Plumbing Code or County ordinance exempts the work. Confirm the rule with your city if you live in Santa Cruz, Capitola, Scotts Valley, or Watsonville. Quotes are free. Call ${siteConfig.phone} during office hours or email ${siteConfig.email}.`,
+	}
+}
+
+export function backflowTestingFaq(): AssistantFaq {
+	return {
+		question: "Who tests backflow prevention assemblies in Santa Cruz County?",
+		answer: `${siteConfig.name} tests backflow prevention assemblies for Santa Cruz County properties. We hold ${siteConfig.licenses}. Quotes are free. Call ${siteConfig.phone} during office hours (${weekdayHoursPhrase()}, closed Saturday and Sunday) or email ${siteConfig.email}.`,
+	}
+}
+
+export function backflowTestingPermitFaq(): AssistantFaq {
+	return {
+		question:
+			"Do I need a permit to test a backflow assembly in Santa Cruz County?",
+		answer: `Testing an existing assembly is not a pipe replacement. Santa Cruz County Building Permits requires a plumbing permit when plumbing is installed, altered, repaired, or replaced, unless the California Plumbing Code or County ordinance exempts the work. Confirm the rule with your city if you live in Santa Cruz, Capitola, Scotts Valley, or Watsonville. Quotes are free. Call ${siteConfig.phone} during office hours or email ${siteConfig.email}.`,
+	}
+}
+
+export function septicUpgradeFaq(): AssistantFaq {
+	return {
+		question: "Who installs septic system upgrades in Santa Cruz County?",
+		answer: `${siteConfig.name} installs septic system upgrades for Santa Cruz County homes with your engineer. We hold ${siteConfig.licenses}. Wade's does not pump tanks. Quotes are free. Call ${siteConfig.phone} during office hours (${weekdayHoursPhrase()}, closed Saturday and Sunday) or email ${siteConfig.email}.`,
+	}
+}
+
+export function septicUpgradePermitFaq(): AssistantFaq {
+	return {
+		question:
+			"Do I need a permit to upgrade a septic system in Santa Cruz County?",
+		answer: `Yes. Santa Cruz County Environmental Health requires a sewage disposal permit to install, construct, upgrade, enlarge, replace, repair, abandon, or destroy an onsite wastewater treatment system. Perc tests and the design come from a qualified professional. Wade's installs to the permitted plan. Wade's does not pump tanks. Quotes are free. Call ${siteConfig.phone} during office hours or email ${siteConfig.email}.`,
+	}
+}
+
+export function drainLineInspectionFaq(): AssistantFaq {
+	return {
+		question: "Who does drain line inspections in Santa Cruz County?",
+		answer: `${siteConfig.name} cameras interior drain lines for Santa Cruz County homes. We hold ${siteConfig.licenses}. Quotes are free. Call ${siteConfig.phone} during office hours (${weekdayHoursPhrase()}, closed Saturday and Sunday) or email ${siteConfig.email}.`,
+	}
+}
+
+export function drainLineInspectionPermitFaq(): AssistantFaq {
+	return {
+		question: "Do I need a permit to camera a drain line in Santa Cruz County?",
+		answer: `Running a camera through an existing cleanout is not a pipe replacement. Santa Cruz County Building Permits requires a plumbing permit when drainage piping is installed, altered, repaired, or replaced, unless the California Plumbing Code or County ordinance exempts the work. Confirm the rule with your city if you live in Santa Cruz, Capitola, Scotts Valley, or Watsonville. Quotes are free. Call ${siteConfig.phone} during office hours or email ${siteConfig.email}.`,
+	}
+}
+
 export function factsFaqs() {
 	return [
 		...assistantIntentFaqs({ place: "Santa Cruz County" }),
@@ -586,6 +674,18 @@ export function factsFaqs() {
 		sumpPumpPermitFaq(),
 		garbageDisposalFaq(),
 		garbageDisposalPermitFaq(),
+		commercialDrainCleaningFaq(),
+		commercialDrainCleaningPermitFaq(),
+		greaseTrapCleaningFaq(),
+		greaseTrapCleaningPermitFaq(),
+		waterFiltrationFaq(),
+		waterFiltrationPermitFaq(),
+		backflowTestingFaq(),
+		backflowTestingPermitFaq(),
+		septicUpgradeFaq(),
+		septicUpgradePermitFaq(),
+		drainLineInspectionFaq(),
+		drainLineInspectionPermitFaq(),
 		{
 			question: "What does Wade's Plumbing & Septic do?",
 			answer: `${siteConfig.name} is a family-owned plumbing and septic company in ${siteConfig.address.city}, California. ${servicesSummary}.`,

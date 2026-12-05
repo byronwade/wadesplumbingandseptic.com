@@ -24,6 +24,7 @@ import { jsonLdBusinessFactIssues } from "./business-facts"
 import {
 	INTER_FONT_PATH,
 	blockingScriptSrcs,
+	scriptSrcs,
 	canonicalHref,
 	classifyHref,
 	decodeFragment,
@@ -70,6 +71,21 @@ const expectedTel = `tel:${expectedPhone}`
 const expectedUrl = "https://www.wadesplumbingandseptic.com"
 const expectedStreet = "7737 Highway 9"
 const expectedHours = "Mo-Fr 09:00-17:00"
+
+/** Lead routes measured at 97 to 100 mobile Lighthouse. Keep maplibre off first load. */
+const LEAD_JS_BUDGET_PATHS = new Set([
+	"/",
+	"/contact",
+	"/faq",
+	"/facts",
+	"/service-offerings/drain-cleaning",
+	"/service-offerings/water-heater-installation",
+	"/service-offerings/septic-system-installation",
+	"/service-area/santa-cruz-ca-plumbing-septic-services",
+])
+/** Uncompressed first-load JS. Measured home was about 586KB; maplibre alone is 926KB. */
+const FIRST_LOAD_JS_BUDGET_BYTES = 700_000
+const BANNED_FIRST_LOAD_SCRIPT = /maplibre/i
 
 type PageRecord = {
 	pathname: string
@@ -538,6 +554,8 @@ async function main() {
 	const pending = new Set<string>()
 	const assets = new Set<string>()
 	const blockingScripts = new Set<string>()
+	const leadScripts = new Map<string, Set<string>>()
+	const assetSizes = new Map<string, number>()
 	const fragments = new Map<string, Set<string>>()
 	const outbound = new Map<string, Set<string>>()
 	let plumberNodes = 0
@@ -586,6 +604,20 @@ async function main() {
 			const assetPath = src.split("?")[0] ?? src
 			assets.add(assetPath)
 			blockingScripts.add(assetPath)
+		}
+		for (const src of scriptSrcs(body)) {
+			if (
+				LEAD_JS_BUDGET_PATHS.has(pathname) &&
+				BANNED_FIRST_LOAD_SCRIPT.test(src)
+			)
+				issues.push(`${pathname}: first-load script includes maplibre (${src})`)
+			if (!src.startsWith("/_next/static/")) continue
+			const assetPath = src.split("?")[0] ?? src
+			assets.add(assetPath)
+			if (!LEAD_JS_BUDGET_PATHS.has(pathname)) continue
+			const set = leadScripts.get(pathname) ?? new Set<string>()
+			set.add(assetPath)
+			leadScripts.set(pathname, set)
 		}
 
 		const blocks = parseJsonLdScripts(body)
@@ -964,7 +996,18 @@ async function main() {
 				`${pathname}: render-blocking script is ${body.length} bytes (budget 20KB). Modern browsers should not download polyfill-nomodule.`,
 			)
 		}
+		assetSizes.set(pathname, body.length)
 	})
+
+	for (const [pathname, srcs] of leadScripts) {
+		let total = 0
+		for (const src of srcs) total += assetSizes.get(src) ?? 0
+		if (total > FIRST_LOAD_JS_BUDGET_BYTES) {
+			issues.push(
+				`${pathname}: first-load JS is ${total} bytes (budget ${FIRST_LOAD_JS_BUDGET_BYTES}). Keep maplibre and other route-only chunks off these lead pages.`,
+			)
+		}
+	}
 
 	for (const [pathname, page] of pages) {
 		if (!page.isHtml || page.status !== 200 || page.noindex) continue
