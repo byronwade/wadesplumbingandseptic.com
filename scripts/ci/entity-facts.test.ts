@@ -30,6 +30,7 @@ import {
 } from "../../lib/public-facts"
 import { crawlerDisallow, welcomedCrawlers } from "../../lib/robots"
 import {
+	absoluteUrl,
 	articleJsonLd,
 	businessId,
 	collectionPageJsonLd,
@@ -706,17 +707,23 @@ test("homepage FAQ answers what Wade's does with confirmed facts", () => {
 	assert.doesNotMatch(hours, /quote form|use the form|quote online/i)
 })
 
+function isLegacyHostRedirect(rule: { has?: Array<{ type?: string }> }) {
+	return Boolean(rule.has?.some((condition) => condition.type === "host"))
+}
+
 /** Configured redirects plus Next's automatic trailing-slash normalization. */
 async function redirectSources() {
 	const { default: nextConfig } = await import("../../next.config")
 	const rules = (await nextConfig.redirects?.()) ?? []
-	const sources = rules.map((rule) => {
-		const match = getPathMatch(rule.source)
-		return {
-			source: rule.source,
-			matches: (pathname: string) => Boolean(match(pathname)),
-		}
-	})
+	const sources = rules
+		.filter((rule) => !isLegacyHostRedirect(rule))
+		.map((rule) => {
+			const match = getPathMatch(rule.source)
+			return {
+				source: rule.source,
+				matches: (pathname: string) => Boolean(match(pathname)),
+			}
+		})
 	if (!nextConfig.trailingSlash && !nextConfig.skipTrailingSlashRedirect) {
 		sources.push({
 			source: "Next.js trailing-slash normalization",
@@ -762,6 +769,57 @@ for (const archive of ["popular", "trending"]) {
 		}
 	})
 }
+
+test("canonical origin is the www plumbing domain, never wadesinc.io", () => {
+	assert.equal(siteConfig.url, "https://www.wadesplumbingandseptic.com")
+	assert.equal(
+		new URL(siteConfig.url).hostname,
+		"www.wadesplumbingandseptic.com",
+	)
+	assert.equal(siteConfig.email, "support@wadesinc.io")
+	assert.ok(!siteConfig.url.includes("wadesinc.io"))
+	assert.ok(!absoluteUrl("/contact").includes("://wadesinc.io"))
+	assert.ok(!absoluteUrl("/contact").includes("://www.wadesinc.io"))
+	assert.equal(localBusinessJsonLd().url, siteConfig.url)
+	assert.equal(websiteJsonLd().url, siteConfig.url)
+	assert.equal(businessId.startsWith(`${siteConfig.url}/`), true)
+})
+
+test("wadesinc.io hosts 301 to the www origin with path and query", async () => {
+	const { default: nextConfig } = await import("../../next.config")
+	const { LEGACY_SITE_HOSTS } = await import("../../config/redirects")
+	assert.deepEqual([...LEGACY_SITE_HOSTS], ["wadesinc.io", "www.wadesinc.io"])
+
+	for (const host of LEGACY_SITE_HOSTS) {
+		for (const [pathname, expectedPath] of [
+			["/", "/"],
+			["/contact?ref=nav", "/contact?ref=nav"],
+			[
+				"/service-area/santa-cruz-ca-plumbing-septic-services",
+				"/service-area/santa-cruz-ca-plumbing-septic-services",
+			],
+			["/index.md", "/index.md"],
+		] as const) {
+			const response = await unstable_getResponseFromNextConfig({
+				url: `https://${host}${pathname}`,
+				nextConfig,
+			})
+			assert.equal(response.status, 301, `${host}${pathname}`)
+			assert.equal(
+				response.headers.get("location"),
+				`${siteConfig.url}${expectedPath}`,
+				`${host}${pathname}`,
+			)
+		}
+	}
+
+	const canonical = await unstable_getResponseFromNextConfig({
+		url: `${siteConfig.url}/contact?ref=nav`,
+		nextConfig,
+	})
+	assert.equal(canonical.status, 200)
+	assert.equal(canonical.headers.get("location"), null)
+})
 
 test("/review redirects to the confirmed Google review URL", async () => {
 	const { default: nextConfig } = await import("../../next.config")
