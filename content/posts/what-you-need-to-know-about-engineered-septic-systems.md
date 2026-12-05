@@ -6,7 +6,7 @@ description: >-
   free installation quote.
 category: Septic Maintenance
 date: "2025-05-11"
-updated: "2026-12-04"
+updated: "2026-12-05"
 tags:
   - local septic services
   - santa cruz county septic
@@ -21,6 +21,8 @@ imageAlt: Engineered septic retaining wall and control panel
 ---
 
 An engineered septic system is the path Santa Cruz County uses when a conventional tank and gravity leach field cannot meet soil, slope, groundwater, or setback rules. A qualified professional designs it. County Environmental Health permits it. Wade's Plumbing & Septic installs it alongside that engineer. Wade's does not pump tanks. Quotes are free. Towns, quote-prep, and crawlable FAQs are on the [engineered septic system installation](/service-offerings/engineered-septic-system-installation) service page.
+
+Constrained lots in [Felton](/service-area/felton-ca-plumbing-septic-services) and [Ben Lomond](/service-area/ben-lomond-ca-plumbing-septic-services) are a common reason the county requires enhanced treatment. Wade's [installs engineered systems](/service-offerings/engineered-septic-system-installation) alongside the project's engineer. Wade's does not pump tanks.
 
 The planning checklist below covers parcel records, site evaluation, design, permits, and maintenance. For the perc test itself, see [perc tests and site evaluation](/perc-test-site-evaluation-santa-cruz-septic). After an enhanced system is in, the [operating permit and OSSP contract](/enhanced-septic-operating-permit-santa-cruz) keep it legal. For county-approved treatment units such as MicroSepTec and Orenco AdvanTex, see the [Santa Cruz County guide to new septic systems](/a-homeowners-guide-to-new-septic-systems-in-santa-cruz-county).
 
@@ -86,7 +88,7 @@ Use this checklist with a designer and installer. County planning sources checke
 4. **Confirm who does each part.** The county's [qualified-professional requirements](https://scceh.com/NewHome/Programs/LandUse/QualifiedProfessionals.aspx) split site evaluation and design, installation, and ongoing service. Wade's works alongside engineers for [engineered septic installation](/service-offerings/engineered-septic-system-installation).
 5. **Plan for ongoing maintenance.** The county's [maintenance guidance](https://scceh.com/NewHome/Programs/LandUse/MaintenanceofanOWTS.aspx) says owners of enhanced systems must contract with an onsite system service provider.
 
-Bring your property address, any soil report or county letter you already have, and whether the project is a failed system, new build, or planned addition. Quotes are free. Flat-rate pricing, quoted on site before work begins. [Request an installation quote](/contact) or call [831.225.4344](tel:+18312254344). Hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday.
+Bring your property address, any soil report or county letter you already have, and whether the project is a failed system, new build, or planned addition. Quotes are free. Flat-rate pricing, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344). Hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday.
 
 ## Septic care after installation
 
@@ -128,4 +130,4 @@ A qualified professional evaluates the site and prepares the design. County Envi
 
 ## Ready for a free quote?
 
-Wade's Plumbing & Septic provides [engineered septic system installation](/service-offerings/engineered-septic-system-installation) and [septic design and engineering](/service-offerings/septic-tank-design-and-engineering) across [Santa Cruz County and nearby Santa Clara County communities](/service-areas). Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.
+Wade's Plumbing & Septic provides [engineered septic system installation](/service-offerings/engineered-septic-system-installation) and [septic design and engineering](/service-offerings/septic-tank-design-and-engineering) across [Santa Cruz County](/service-areas), plus selected Los Gatos, Saratoga, and Las Lomas addresses. Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.

@@ -6,7 +6,7 @@ description: >-
   the sewage disposal permit and county inspections.
 category: Septic Issues in Santa Cruz County
 date: "2026-04-13"
-updated: "2026-11-29"
+updated: "2026-12-05"
 tags:
   - santa cruz county
   - new septic installations
@@ -17,6 +17,8 @@ imageAlt: Illustration of hands drafting a system layout on paper plans at a des
 ---
 
 A new septic system in Santa Cruz County follows a set path: a qualified professional evaluates the site, a design is drawn to county standards, Environmental Health issues a sewage disposal permit, a licensed contractor installs the system, and the county inspects the work. Which rules apply depends on whether the parcel is raw land, has a permitted system that is being replaced, or is adding space or a unit. This post walks through each step. For the installer page, quotes, and conventional versus enhanced systems, see [septic system installation](/service-offerings/septic-system-installation).
+
+Raw land and replacement jobs in [Felton](/service-area/felton-ca-plumbing-septic-services) and [Ben Lomond](/service-area/ben-lomond-ca-plumbing-septic-services) follow the same county path: site evaluation, design, sewage disposal permit, then a licensed installer. Wade's [installs conventional systems](/service-offerings/septic-system-installation) and [engineered systems](/service-offerings/engineered-septic-system-installation) to that plan. Wade's does not pump tanks.
 
 ## Raw land: check the septic first
 
@@ -61,7 +63,7 @@ A sewage disposal permit for a structure stays valid as long as the building per
 
 ## After installation
 
-A new system needs regular checks from the start. Systems with enhanced treatment come with ongoing obligations such as a maintenance contract and periodic inspections, described in our guide to [septic system types](/septic-system-types-santa-cruz). For conventional systems, our [septic system maintenance guide](/the-complete-guide-to-septic-system-maintenance) covers inspection and emptying intervals. When a site needs an engineered design, our [engineered septic system guide](/what-you-need-to-know-about-engineered-septic-systems) covers planning steps.
+A new system needs regular checks from the start. Systems with enhanced treatment come with ongoing obligations such as a maintenance contract and periodic inspections, described in our guide to [septic system types](/septic-system-types-santa-cruz). For conventional systems, our [septic system maintenance guide](/the-complete-guide-to-septic-system-maintenance) covers inspection and emptying intervals. When a site needs an engineered design, our [engineered septic system guide](/what-you-need-to-know-about-engineered-septic-systems) covers planning steps. When the existing system has already failed, [replacing a failed septic system with an engineered design](/failed-septic-engineered-replacement-santa-cruz) walks through repair versus upgrade, the sewage disposal permit, and who installs.
 
 ## Frequently asked questions
 
@@ -90,4 +92,4 @@ Flat rate pricing, quoted on site before work begins.
 
 ## Planning a new septic system?
 
-Wade's Plumbing & Septic provides [septic system installation](/service-offerings/septic-system-installation), [engineered septic installation](/service-offerings/engineered-septic-system-installation), [septic compliance and permitting help](/service-offerings/septic-tank-system-compliance-and-permitting) and [septic replacement](/septic-replacement-santa-cruz) across [Santa Cruz County and nearby Santa Clara County communities](/service-areas). Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.
+Wade's Plumbing & Septic provides [septic system installation](/service-offerings/septic-system-installation), [engineered septic installation](/service-offerings/engineered-septic-system-installation), [septic compliance and permitting help](/service-offerings/septic-tank-system-compliance-and-permitting) and [septic replacement](/septic-replacement-santa-cruz) across [Santa Cruz County](/service-areas), plus selected Los Gatos, Saratoga, and Las Lomas addresses. Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.

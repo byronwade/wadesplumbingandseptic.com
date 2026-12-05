@@ -3,7 +3,7 @@ title: Home Plumbing Maintenance Plan for Santa Cruz County
 description: A practical home plumbing maintenance plan for shutoffs, leaks, water pressure, water heaters, drains, visible piping and sewer or septic lines.
 category: Plumbing Tips
 date: 2025-05-11
-updated: "2026-11-29"
+updated: "2026-12-05"
 image: /images/services/water-heater-service.webp
 imageAlt: "Water heater service"
 tags:
@@ -16,6 +16,8 @@ tags:
 ## Quick answer
 
 Most plumbing repairs start as small problems that were easy to miss: a valve nobody could find, a toilet that ran quietly for months, or a drain that was slow for a year before it backed up. A short routine a few times a year catches most of them early.
+
+Use this as the map for [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services) and [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services) homes. Each topic below links a longer guide and the matching [service page](/service-offerings/leak-detection).
 
 - Find and test your main shutoff before you need it.
 - Check for hidden leaks with your water meter and a toilet dye test.
@@ -124,4 +126,4 @@ Flat rate, quoted on site before work begins.
 
 ## Request a free quote
 
-Wade's Plumbing & Septic serves homes across [Santa Cruz County and nearby Santa Clara County communities](/service-areas). Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.
+Wade's Plumbing & Septic serves homes across [Santa Cruz County](/service-areas), plus selected Los Gatos, Saratoga, and Las Lomas addresses. Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.

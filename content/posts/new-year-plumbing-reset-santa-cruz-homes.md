@@ -6,7 +6,7 @@ description: >-
   homes, based on EPA and Department of Energy guidance.
 category: Plumbing Tips
 date: "2026-11-27"
-updated: "2026-11-29"
+updated: "2026-12-05"
 tags:
   - santa cruz
   - new year
@@ -16,7 +16,7 @@ image: /images/services/water-heater-service.webp
 imageAlt: Technician turning a service valve on the pipes below a wall mounted tankless water heater
 ---
 
-Wade's Plumbing & Septic serves Santa Cruz County and nearby Santa Clara County communities with plumbing, water heater, leak, and septic installation work (with engineers). Wade's does not pump tanks. A New Year plumbing reset is a weekend checklist homeowners can finish themselves: shutoffs, washer hoses, water heater checks, a leak test, and a septic inspection plan. Quotes are free.
+Wade's Plumbing & Septic serves Santa Cruz County, plus selected Los Gatos, Saratoga, and Las Lomas addresses with plumbing, water heater, leak, and septic installation work (with engineers). Wade's does not pump tanks. A New Year plumbing reset is a weekend checklist homeowners can finish themselves: shutoffs, washer hoses, water heater checks, a leak test, and a septic inspection plan. Quotes are free.
 
 ## Quick answer
 
@@ -140,4 +140,4 @@ Flat rate pricing, quoted on site before work begins.
 
 ## Start the year with a plumbing check
 
-Wade's Plumbing & Septic provides [water heater installation](/service-offerings/water-heater-installation), [leak detection](/service-offerings/leak-detection) and [septic maintenance and care](/service-offerings/septic-tank-maintenance-and-care) across [Santa Cruz County and nearby Santa Clara County communities](/service-areas). Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.
+Wade's Plumbing & Septic provides [water heater installation](/service-offerings/water-heater-installation), [leak detection](/service-offerings/leak-detection) and [septic maintenance and care](/service-offerings/septic-tank-maintenance-and-care) across [Santa Cruz County](/service-areas), plus selected Los Gatos, Saratoga, and Las Lomas addresses. Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.

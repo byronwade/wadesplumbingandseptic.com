@@ -6,7 +6,7 @@ description: >-
   inspections, based on EPA, Energy Department and county guidance.
 category: Plumbing Tips
 date: "2025-05-13"
-updated: "2026-11-29"
+updated: "2026-12-05"
 tags:
   - santa cruz plumbing
   - plumbing maintenance
@@ -19,6 +19,8 @@ imageAlt: New pressure regulator and shutoff valve on a copper water line outsid
 ---
 
 Most plumbing failures give some warning first: a meter that creeps when nothing is running, a drain that slows a little more each month, sediment rumbling in a water heater. A short maintenance routine catches those signs early, while the fix is still small. This checklist groups the tasks by how often to do them, and notes which ones a homeowner can handle and which are better left to a plumber. A shorter [plumbing and septic maintenance schedule](/maintenance-guide) lists the same cadence on one page. For the current season, see the [winter plumbing checklist](/winter-plumbing-checklist-santa-cruz-homes). For a January weekend version, see the [New Year plumbing reset](/new-year-plumbing-reset-santa-cruz-homes).
+
+A short monthly check catches leaks in [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services) and [Aptos](/service-area/aptos-ca-plumbing-septic-services) before they soak a floor. Pair it with [leak detection](/service-offerings/leak-detection) when the meter still moves.
 
 ## Every month
 
@@ -78,4 +80,4 @@ Flat rate pricing, quoted on site before work begins.
 
 ## Request a free quote
 
-Wade's Plumbing & Septic provides [drain cleaning](/service-offerings/drain-cleaning), [leak detection](/service-offerings/leak-detection), [water heater service](/service-offerings/water-heater-installation) and [septic inspections](/service-offerings/septic-tank-inspection-and-assessment) across [Santa Cruz County and nearby Santa Clara County communities](/service-areas). Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.
+Wade's Plumbing & Septic provides [drain cleaning](/service-offerings/drain-cleaning), [leak detection](/service-offerings/leak-detection), [water heater service](/service-offerings/water-heater-installation) and [septic inspections](/service-offerings/septic-tank-inspection-and-assessment) across [Santa Cruz County](/service-areas), plus selected Los Gatos, Saratoga, and Las Lomas addresses. Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.

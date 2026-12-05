@@ -6,7 +6,7 @@ description: >-
   installs the work.
 category: Septic Issues in Santa Cruz County
 date: "2026-11-25"
-updated: "2026-11-26"
+updated: "2026-12-05"
 tags:
   - santa cruz county
   - accessory dwelling unit
@@ -118,4 +118,4 @@ Flat rate, quoted on site before work begins. Quotes are free.
 
 ## Request a free quote
 
-Wade's Plumbing & Septic provides [engineered septic installation](/service-offerings/engineered-septic-system-installation) and [septic system upgrades](/service-offerings/septic-tank-system-upgrades) for homes in [Felton](/service-area/felton-ca-plumbing-septic-services), [Ben Lomond](/service-area/ben-lomond-ca-plumbing-septic-services), [Aptos](/service-area/aptos-ca-plumbing-septic-services), and the rest of [Santa Cruz County and nearby Santa Clara County communities](/service-areas). Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.
+Wade's Plumbing & Septic provides [engineered septic installation](/service-offerings/engineered-septic-system-installation) and [septic system upgrades](/service-offerings/septic-tank-system-upgrades) for homes in [Felton](/service-area/felton-ca-plumbing-septic-services), [Ben Lomond](/service-area/ben-lomond-ca-plumbing-septic-services), [Aptos](/service-area/aptos-ca-plumbing-septic-services), and the rest of [Santa Cruz County](/service-areas), plus selected Los Gatos, Saratoga, and Las Lomas addresses. Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.

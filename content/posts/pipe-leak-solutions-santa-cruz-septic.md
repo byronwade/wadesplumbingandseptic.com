@@ -1,11 +1,11 @@
 ---
-title: Reliable Pipe Leak Repairs for Santa Cruz County Homes
+title: "Pipe Leak Repairs for Santa Cruz County Homes"
 description: >-
   How leaks in supply lines and in the pipes to and from a septic tank affect
   Santa Cruz County homes, how to spot them and how they are found and fixed.
 category: Septic Issues in Santa Cruz County
 date: "2026-04-25"
-updated: "2026-12-03"
+updated: "2026-12-05"
 tags:
   - santa cruz
   - septic
@@ -21,6 +21,8 @@ imageAlt: "Outdoor plumbing pipes with gauges"
 ## Quick answer
 
 On a septic property, two kinds of pipe leaks matter. **Supply side leaks**, such as a running toilet, a dripping fixture or a leaking water line, waste water and send extra flow into the septic system. **Drain side leaks** in the sewer pipe from the house to the tank, or in the lines between the tank and the leach field, can let roots and groundwater in, let wastewater out and cause slow drains or wet spots. Both are usually easy to check for, and both are best fixed early.
+
+Supply leaks waste water into the tank. Drain-side leaks wet the yard. Both show up on [Felton](/service-area/felton-ca-plumbing-septic-services) and [Aptos](/service-area/aptos-ca-plumbing-septic-services) septic properties. See [leak detection](/service-offerings/leak-detection) and [pipe repair](/service-offerings/pipe-repair-and-replacement). Wade's does not pump tanks. Extra water from a leak is a load problem; emptying the tank is a registered hauler's job.
 
 - Use your water meter and a toilet dye test to check for supply side leaks.
 - Wet spots, odors or lush grass along the sewer line or near the tank can point to a drain side leak.
@@ -114,4 +116,4 @@ No. Many problems are found with a camera and fixed at one spot. When the line n
 
 ## Request a free quote
 
-Wade's Plumbing & Septic serves homes across [Santa Cruz County and nearby Santa Clara County communities](/service-areas). Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.
+Wade's Plumbing & Septic serves homes across [Santa Cruz County](/service-areas), plus selected Los Gatos, Saratoga, and Las Lomas addresses. Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.

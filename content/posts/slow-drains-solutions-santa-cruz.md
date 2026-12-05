@@ -5,7 +5,7 @@ description: >-
   causes, simple fixes to try first, and how to keep drains flowing.
 category: Septic Issues in Santa Cruz County
 date: "2026-04-25"
-updated: "2026-10-26"
+updated: "2026-12-05"
 tags:
   - santa cruz
   - septic
@@ -19,6 +19,8 @@ imageAlt: Drain clearing service
 ![Metal drainpipe](/images/wordpress/a-metal-drainpipe-set-against-a-red-and-beige-striped-textured-wall-352284.webp)
 
 **Quick answer:** If one sink, tub or shower drains slowly, the blockage is usually close to that fixture: hair, soap scum, grease or a dirty stopper. Clean the stopper, then try a plunger or a hand snake. If several drains are slow at once, the toilet gurgles when a sink drains, or water backs up into the lowest fixture, the problem is further down, in the main line or the septic system, and needs a plumber. Skip chemical drain openers; EPA advises homes on septic to avoid them.
+
+A single slow sink is usually near the fixture. Several slow drains in [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services) or [Watsonville](/service-area/watsonville-ca-plumbing-septic-services) often mean the main line. See [drain cleaning](/service-offerings/drain-cleaning) and [hydro jetting](/service-offerings/hydro-jetting).
 
 ## One slow drain or many?
 
@@ -87,4 +89,4 @@ They can cause serious burns, and EPA advises homes on septic to avoid them. A p
 
 ## Request a free quote
 
-Wade's Plumbing & Septic provides [drain cleaning](/service-offerings/drain-cleaning), [hydro jetting](/service-offerings/hydro-jetting) and [sewer camera inspections](/service-offerings/sewer-camera-inspection) across [Santa Cruz County and nearby Santa Clara County communities](/service-areas). Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.
+Wade's Plumbing & Septic provides [drain cleaning](/service-offerings/drain-cleaning), [hydro jetting](/service-offerings/hydro-jetting) and [sewer camera inspections](/service-offerings/sewer-camera-inspection) across [Santa Cruz County](/service-areas), plus selected Los Gatos, Saratoga, and Las Lomas addresses. Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.

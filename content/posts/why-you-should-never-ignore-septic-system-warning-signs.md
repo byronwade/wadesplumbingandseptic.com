@@ -1,12 +1,12 @@
 ---
-title: Prevent Costly Septic Issues in Santa Cruz County Homes
+title: "Septic Warning Signs and Sale Rules in Santa Cruz County"
 description: >-
   What happens when septic warning signs are ignored: EPA on health, water and
   property value risks, and the Santa Cruz County rule that sellers must have
   septic systems pumped and inspected before a sale.
 category: Septic Maintenance
 date: "2025-05-11"
-updated: "2026-10-25"
+updated: "2026-12-05"
 tags:
   - local septic services
   - septic system maintenance
@@ -23,6 +23,8 @@ imageAlt: Advanced septic system controls and access
 ## Quick answer
 
 Septic warning signs rarely fix themselves. Slow drains, gurgling, sewage odors and soggy ground over the drainfield usually mean the tank, pipes or drainfield are not handling wastewater the way they should, and the problem tends to grow. EPA warns that a malfunctioning system can contaminate groundwater and local waterways, and that a system in disrepair lowers property value. In Santa Cruz County, problems also surface at sale time: since July 1, 2023, sellers of homes with septic systems must have them professionally pumped and inspected, and needed repairs are the seller's responsibility unless the buyer and seller agree otherwise.
+
+Sale-time pumping rules hit [Felton](/service-area/felton-ca-plumbing-septic-services) and [Ben Lomond](/service-area/ben-lomond-ca-plumbing-septic-services) sellers the same as the rest of the county. The emptying and the 250 gallon flow test come from a registered hauler. Wade's [inspects](/service-offerings/septic-tank-inspection-and-assessment) and [quotes repair or replacement](/service-offerings/septic-tank-repair-and-replacement). Wade's does not pump tanks.
 
 ![Weathered drain cover](/images/wordpress/close-up-photo-of-a-weathered-drain-cover-embossed-with-san-francisco-showcasing-urban-texture-and-detail-725488.webp)
 
@@ -102,4 +104,4 @@ Flat rate, quoted on site before work begins.
 
 ## Request a free quote
 
-Wade's Plumbing & Septic provides [septic troubleshooting](/service-offerings/septic-tank-troubleshooting-and-diagnostic-services), [inspections](/service-offerings/septic-tank-inspection-and-assessment) and [repair](/service-offerings/septic-tank-repair-and-replacement) across [Santa Cruz County and nearby Santa Clara County communities](/service-areas). Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.
+Wade's Plumbing & Septic provides [septic troubleshooting](/service-offerings/septic-tank-troubleshooting-and-diagnostic-services), [inspections](/service-offerings/septic-tank-inspection-and-assessment) and [repair](/service-offerings/septic-tank-repair-and-replacement) across [Santa Cruz County](/service-areas), plus selected Los Gatos, Saratoga, and Las Lomas addresses. Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.

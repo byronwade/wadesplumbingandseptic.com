@@ -39,6 +39,7 @@ const newPostSlugs = [
 	"saturated-drainfield-rainy-season-santa-cruz",
 	"winter-plumbing-checklist-santa-cruz-homes",
 	"water-pressure-problems-santa-cruz-homes",
+	"failed-septic-engineered-replacement-santa-cruz",
 ]
 
 test("faqSectionBody reads FAQ and Frequently asked questions headings", () => {

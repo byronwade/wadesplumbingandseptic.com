@@ -6,7 +6,7 @@ description: >-
   County requires enhanced treatment for new or repaired systems.
 category: Plumbing Tips
 date: "2026-04-09"
-updated: "2026-10-30"
+updated: "2026-12-05"
 tags:
   - santa cruz
   - septic
@@ -18,6 +18,8 @@ imageAlt: Pressure gauge reading psi and kPa on a red pipe
 ---
 
 Every septic system has the same job: hold solids in a tank and return treated water to the soil. What changes from one type to another is how much treatment happens before the water reaches the soil and how it is spread out. In Santa Cruz County, the site's soil, groundwater depth and distance from streams decide which types are allowed.
+
+Steep or wet lots in [Felton](/service-area/felton-ca-plumbing-septic-services) and [Boulder Creek](/service-area/boulder-creek-ca-plumbing-septic-services) often cannot use a conventional gravity field. Wade's [installs engineered systems](/service-offerings/engineered-septic-system-installation) to the design your engineer prepares. Wade's does not pump tanks.
 
 ## The main septic system types
 
@@ -82,4 +84,4 @@ Flat rate, quoted on site before work begins.
 
 ## Request a free quote
 
-Wade's Plumbing & Septic provides [septic inspections](/service-offerings/septic-tank-inspection-and-assessment), [filter service](/service-offerings/septic-filter-cleaning-and-replacement) and [engineered septic system installation](/service-offerings/engineered-septic-system-installation) across [Santa Cruz County and nearby Santa Clara County communities](/service-areas). Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.
+Wade's Plumbing & Septic provides [septic inspections](/service-offerings/septic-tank-inspection-and-assessment), [filter service](/service-offerings/septic-filter-cleaning-and-replacement) and [engineered septic system installation](/service-offerings/engineered-septic-system-installation) across [Santa Cruz County](/service-areas), plus selected Los Gatos, Saratoga, and Las Lomas addresses. Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.

@@ -6,7 +6,7 @@ description: >-
   each part does and the signs it needs attention.
 category: Septic Issues in Santa Cruz County
 date: "2026-04-25"
-updated: "2026-11-27"
+updated: "2026-12-05"
 tags:
   - santa cruz
   - septic
@@ -23,6 +23,8 @@ imageAlt: Pipes and greenery outdoors
 ## Quick answer
 
 A septic system has two main jobs: hold wastewater long enough for solids to separate, then let the liquid soak into the soil, which finishes the treatment. In a typical system that means a building sewer pipe, a septic tank, often an effluent filter, a distribution box and a leach field. Many Santa Cruz County properties also have a pump chamber, an alarm or a supplemental treatment unit, because of slopes, shallow soil or high groundwater.
+
+Many [Felton](/service-area/felton-ca-plumbing-septic-services) and [Ben Lomond](/service-area/ben-lomond-ca-plumbing-septic-services) systems add a pump chamber or treatment unit because of slope or shallow soil. Wade's [inspects tanks](/service-offerings/septic-tank-inspection-and-assessment) and [repairs or replaces them](/service-offerings/septic-tank-repair-and-replacement) with your engineer. Wade's does not pump tanks.
 
 - **Building sewer:** carries all the wastewater from the house to the tank.
 - **Septic tank:** separates solids (sludge) and grease (scum) from the liquid.
@@ -114,4 +116,4 @@ Check the septic permit records for your parcel through County Environmental Hea
 
 ## Request a free quote
 
-Wade's Plumbing & Septic inspects and repairs septic systems across [Santa Cruz County and nearby Santa Clara County communities](/service-areas). Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.
+Wade's Plumbing & Septic inspects and repairs septic systems across [Santa Cruz County](/service-areas), plus selected Los Gatos, Saratoga, and Las Lomas addresses. Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.

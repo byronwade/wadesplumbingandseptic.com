@@ -5,7 +5,7 @@ description: >-
   fixes for the flapper, chain and fill valve, and why it matters on septic.
 category: Septic Issues in Santa Cruz County
 date: "2026-04-25"
-updated: "2026-10-25"
+updated: "2026-12-05"
 tags:
   - santa cruz
   - septic
@@ -19,6 +19,8 @@ imageAlt: "Bathroom with toilet and sink"
 ![Modern dual-flush toilet](/images/wordpress/close-up-of-a-modern-dual-flush-toilet-with-a-chrome-button-highlighting-clean-and-contemporary-design-1847bb.webp)
 
 **Quick answer:** A toilet that keeps running is almost always leaking water from the tank into the bowl through a worn flapper, or overfilling into the overflow tube because the fill valve or float is set too high. EPA says a running toilet can waste up to 200 gallons of water a day. Find out which it is with EPA's food coloring test, then replace the flapper, adjust the chain or float, or replace the fill valve. On a septic system, fix it quickly, because that extra water goes straight to your drain field.
+
+A running toilet is a common call in [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services) and [Capitola](/service-area/capitola-ca-plumbing-septic-services). See [toilet repair](/service-offerings/toilet-repair) when the flapper, fill valve, or flush valve will not seal.
 
 ## How a toilet tank works
 
@@ -72,4 +74,4 @@ EPA recommends at least every five years, or sooner if the dye test shows a leak
 
 ## Request a free quote
 
-Wade's Plumbing & Septic provides [toilet repair](/service-offerings/toilet-repair) across [Santa Cruz County and nearby Santa Clara County communities](/service-areas). Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.
+Wade's Plumbing & Septic provides [toilet repair](/service-offerings/toilet-repair) across [Santa Cruz County](/service-areas), plus selected Los Gatos, Saratoga, and Las Lomas addresses. Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.

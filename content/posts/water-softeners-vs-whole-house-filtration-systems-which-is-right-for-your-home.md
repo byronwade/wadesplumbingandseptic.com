@@ -6,7 +6,7 @@ description: >-
   County rule on softener brine and septic systems.
 category: Plumbing Tips
 date: "2025-07-01"
-updated: "2026-10-30"
+updated: "2026-12-05"
 tags:
   - santa cruz plumbing
   - whole-house filtration
@@ -17,6 +17,8 @@ imageAlt: Whole house water treatment system with a blue sediment prefilter and 
 ---
 
 A water softener and a whole house filter solve different problems. A softener deals with hardness minerals that leave scale. A filter removes particles, chlorine taste and odor, or specific contaminants, depending on how it is built. Picking the right one starts with knowing what is actually in your water.
+
+Soquel Creek customers in [Soquel](/service-area/soquel-ca-plumbing-septic-services) and nearby [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services) often ask this after reading a hardness report. Wade's [installs filtration](/service-offerings/water-filtration-system-installation) and [services softeners](/service-offerings/water-softener-maintenance). Wade's does not test water.
 
 ## Start with what is in your water
 
@@ -95,4 +97,4 @@ Flat rate pricing, quoted on site before work begins.
 
 ## Request a free quote
 
-Wade's Plumbing & Septic handles [water filtration installation](/service-offerings/water-filtration-system-installation) and [water softener maintenance](/service-offerings/water-softener-maintenance) across [Santa Cruz County and nearby Santa Clara County communities](/service-areas). Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.
+Wade's Plumbing & Septic handles [water filtration installation](/service-offerings/water-filtration-system-installation) and [water softener maintenance](/service-offerings/water-softener-maintenance) across [Santa Cruz County](/service-areas), plus selected Los Gatos, Saratoga, and Las Lomas addresses. Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.

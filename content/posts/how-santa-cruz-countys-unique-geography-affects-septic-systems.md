@@ -6,7 +6,7 @@ description: >-
   sewage disposal ordinance and site evaluation rules.
 category: Plumbing Tips
 date: "2026-04-11"
-updated: "2026-11-29"
+updated: "2026-12-05"
 tags:
   - santa cruz county
   - santa cruz septic
@@ -18,6 +18,8 @@ imageAlt: Corrugated drainage pipe in front of a yellow excavator boom with fall
 ---
 
 Santa Cruz County packs steep hillsides, creeks, sandy soils, clay soils and a wet winter into a small area. Each of those affects where a septic system can go and what kind of system it needs. The county's sewage disposal ordinance (Chapter 7.38 of the County Code) turns those site conditions into specific rules. This post walks through the ones homeowners run into most.
+
+Slope, groundwater, and soil rules show up first on [Felton](/service-area/felton-ca-plumbing-septic-services), [Ben Lomond](/service-area/ben-lomond-ca-plumbing-septic-services), and [Boulder Creek](/service-area/boulder-creek-ca-plumbing-septic-services) lots. A qualified professional designs the system. Wade's [installs](/service-offerings/engineered-septic-system-installation) to that permitted plan. Wade's does not pump tanks.
 
 ## How the county checks a site
 
@@ -90,4 +92,4 @@ Flat rate pricing, quoted on site before work begins.
 
 ## Request a free quote
 
-Wade's Plumbing & Septic provides [septic troubleshooting](/service-offerings/septic-tank-troubleshooting-and-diagnostic-services), [leach field repair](/service-offerings/septic-tank-leach-field-repair-and-replacement) and [engineered septic installation](/service-offerings/engineered-septic-system-installation) with project engineers across [Santa Cruz County and nearby Santa Clara County communities](/service-areas). Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.
+Wade's Plumbing & Septic provides [septic troubleshooting](/service-offerings/septic-tank-troubleshooting-and-diagnostic-services), [leach field repair](/service-offerings/septic-tank-leach-field-repair-and-replacement) and [engineered septic installation](/service-offerings/engineered-septic-system-installation) with project engineers across [Santa Cruz County](/service-areas), plus selected Los Gatos, Saratoga, and Las Lomas addresses. Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.

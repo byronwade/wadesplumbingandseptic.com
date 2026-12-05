@@ -6,7 +6,7 @@ description: >-
   homes can prep before Thanksgiving.
 category: Septic Issues in Santa Cruz County
 date: "2026-10-25"
-updated: "2026-11-29"
+updated: "2026-12-05"
 tags:
   - santa cruz
   - thanksgiving
@@ -19,6 +19,8 @@ imageAlt: Kitchen sink drain ready for holiday cooking
 ## Quick answer
 
 Thanksgiving puts three loads on your plumbing at once: grease and food scraps from cooking, a disposal that runs far more than usual, and extra showers, toilets and laundry from overnight guests. The fixes are mostly habits. Keep grease out of the drain, send scraps to the trash instead of the disposal, and spread water use across the long weekend. On septic, those same habits protect the tank and drainfield.
+
+Holiday kitchen loads hit [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services) and [Capitola](/service-area/capitola-ca-plumbing-septic-services) drains the same way they hit a septic tank. Wade's [cleans drains](/service-offerings/drain-cleaning) and [inspects septic systems](/service-offerings/septic-tank-maintenance-and-care). Wade's does not pump tanks.
 
 - Pour cooled grease and oil into a covered container and put it in the trash.
 - Scrape plates into the trash and use a sink strainer; go easy on the disposal.
@@ -106,4 +108,4 @@ If a drain has been slow for weeks, a toilet runs, or your septic system has sho
 
 ## Request a free quote
 
-Wade's Plumbing & Septic provides [drain cleaning](/service-offerings/drain-cleaning), [septic maintenance and care](/service-offerings/septic-tank-maintenance-and-care) and [septic inspections](/service-offerings/septic-tank-inspection-and-assessment) across [Santa Cruz County and nearby Santa Clara County communities](/service-areas). Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.
+Wade's Plumbing & Septic provides [drain cleaning](/service-offerings/drain-cleaning), [septic maintenance and care](/service-offerings/septic-tank-maintenance-and-care) and [septic inspections](/service-offerings/septic-tank-inspection-and-assessment) across [Santa Cruz County](/service-areas), plus selected Los Gatos, Saratoga, and Las Lomas addresses. Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.

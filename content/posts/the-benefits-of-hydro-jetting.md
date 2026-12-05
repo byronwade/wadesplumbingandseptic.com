@@ -6,7 +6,7 @@ description: >-
   coming back in Santa Cruz County homes.
 category: Plumbing Tips
 date: "2025-05-11"
-updated: "2026-12-04"
+updated: "2026-12-05"
 tags:
   - santa cruz county
   - plumbing services
@@ -24,6 +24,8 @@ imageAlt: "Industrial plumbing with pressure gauge"
 ## Quick answer
 
 Hydro jetting cleans a drain or sewer line with a high pressure stream of water from a special nozzle. A drain snake punches a hole through a clog; a jetter scours the pipe wall, washing away the grease, scale, sludge and fine roots that cause clogs to come back. It works best on lines that are sound but dirty. It is the wrong tool for a pipe that is broken, collapsed or badly separated, which is why a camera inspection usually comes first.
+
+Hydro jetting is the tool for grease and sludge in [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services) and [Capitola](/service-area/capitola-ca-plumbing-septic-services) lines when the pipe itself is sound. Compare it with [drain cleaning](/service-offerings/drain-cleaning) on the [hydro jetting](/service-offerings/hydro-jetting) service page.
 
 - Good fit: recurring clogs, grease buildup, scale, sludge and root hair in a pipe that is otherwise intact.
 - Poor fit: a cracked, crushed or collapsed pipe, which needs repair instead.
@@ -112,4 +114,4 @@ Flat rate, quoted on site before work begins.
 
 ## Request a free quote
 
-Wade's Plumbing & Septic provides [hydro jetting](/service-offerings/hydro-jetting) and [drain cleaning](/service-offerings/drain-cleaning) across [Santa Cruz County and nearby Santa Clara County communities](/service-areas). The hydro jetting service page covers the visit, named towns, when jetting is the wrong tool, and what to have ready for a free quote. Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.
+Wade's Plumbing & Septic provides [hydro jetting](/service-offerings/hydro-jetting) and [drain cleaning](/service-offerings/drain-cleaning) across [Santa Cruz County](/service-areas), plus selected Los Gatos, Saratoga, and Las Lomas addresses. The hydro jetting service page covers the visit, named towns, when jetting is the wrong tool, and what to have ready for a free quote. Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.

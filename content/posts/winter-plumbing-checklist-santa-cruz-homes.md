@@ -6,7 +6,7 @@ description: >-
   exposed pipes.
 category: Plumbing Tips
 date: "2026-11-29"
-updated: "2026-11-29"
+updated: "2026-12-05"
 tags:
   - santa cruz county
   - winter plumbing
@@ -18,7 +18,7 @@ image: /images/work/water-heater-installation.webp
 imageAlt: Water heater installation on a residential job
 ---
 
-Wade's Plumbing & Septic serves Santa Cruz County and nearby Santa Clara County communities with plumbing, water heater, leak, and septic installation work (with engineers). Wade's does not pump tanks. Winter here is a rainy season on the coast and a mix of rain plus occasional cold nights in the mountains. This checklist covers both. Quotes are free.
+Wade's Plumbing & Septic serves Santa Cruz County, plus selected Los Gatos, Saratoga, and Las Lomas addresses with plumbing, water heater, leak, and septic installation work (with engineers). Wade's does not pump tanks. Winter here is a rainy season on the coast and a mix of rain plus occasional cold nights in the mountains. This checklist covers both. Quotes are free.
 
 ## Quick answer
 
@@ -129,4 +129,4 @@ Flat rate pricing, quoted on site before work begins. Quotes are free.
 
 ## Request a free quote
 
-Wade's Plumbing & Septic provides [pipe repair](/service-offerings/pipe-repair-and-replacement), [water heater installation](/service-offerings/water-heater-installation), and [sump pump installation](/service-offerings/sump-pump-installation) across [Santa Cruz County and nearby Santa Clara County communities](/service-areas). Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.
+Wade's Plumbing & Septic provides [pipe repair](/service-offerings/pipe-repair-and-replacement), [water heater installation](/service-offerings/water-heater-installation), and [sump pump installation](/service-offerings/sump-pump-installation) across [Santa Cruz County](/service-areas), plus selected Los Gatos, Saratoga, and Las Lomas addresses. Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.

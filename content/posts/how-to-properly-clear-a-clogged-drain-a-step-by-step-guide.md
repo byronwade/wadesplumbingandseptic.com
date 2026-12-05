@@ -6,7 +6,7 @@ description: >-
   signs that point to a main line or septic problem instead.
 category: DIY Projects
 date: "2025-05-11"
-updated: "2026-11-24"
+updated: "2026-12-05"
 tags:
   - santa cruz plumbing
   - plumbing tips
@@ -23,6 +23,8 @@ imageAlt: Professional drain-clearing machine
 ## Quick answer
 
 Most single-drain clogs clear with a plunger, a hand snake or hot water, in that order. Skip chemical drain openers: they contain strong acids or lye that can burn skin and eyes, and EPA advises homes on septic to avoid them and use a drain snake or hot water instead. If several drains are slow at once, or the toilet gurgles when the sink drains, the clog is likely in the main line or septic system and DIY methods will not reach it.
+
+Start with a plunger on one fixture. Recurring clogs in [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services) or [Watsonville](/service-area/watsonville-ca-plumbing-septic-services) often need [drain cleaning](/service-offerings/drain-cleaning) or [hydro jetting](/service-offerings/hydro-jetting).
 
 ![Metal drainpipe](/images/wordpress/a-metal-drainpipe-set-against-a-red-and-beige-striped-textured-wall-352284.webp)
 
@@ -115,4 +117,4 @@ Flat rate, quoted on site before work begins.
 
 ## Request a free quote
 
-Wade's Plumbing & Septic provides [drain cleaning](/service-offerings/drain-cleaning) and [hydro jetting](/service-offerings/hydro-jetting) across [Santa Cruz County and nearby Santa Clara County communities](/service-areas). Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.
+Wade's Plumbing & Septic provides [drain cleaning](/service-offerings/drain-cleaning) and [hydro jetting](/service-offerings/hydro-jetting) across [Santa Cruz County](/service-areas), plus selected Los Gatos, Saratoga, and Las Lomas addresses. Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.
