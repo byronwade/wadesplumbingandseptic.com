@@ -2,8 +2,9 @@
 title: "Plumber in Los Gatos (selected addresses)"
 heroTitle: "Plumber in Los Gatos for selected foothill addresses"
 description: >-
-  Selected Los Gatos foothill addresses only. Plumber, septic inspection,
-  and engineered septic systems. Confirm the address. Call 831.225.4344.
+  Selected Los Gatos foothill addresses only. Plumbing and septic
+  inspection, plus engineered systems. Confirm the address. Call
+  831.225.4344.
 eyebrow: "Los Gatos, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp

@@ -2,7 +2,7 @@
 title: "Plumber in Santa Cruz: septic inspection"
 heroTitle: "Plumber in Santa Cruz for septic inspection and engineered systems"
 description: >-
-  Plumber in Santa Cruz for septic inspection and engineered septic
+  Plumbing and septic inspection in Santa Cruz, plus engineered septic
   systems. Call 831.225.4344. Quotes are free.
 eyebrow: "Santa Cruz, CA"
 order: 50

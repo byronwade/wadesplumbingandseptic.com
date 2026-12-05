@@ -2,7 +2,7 @@
 title: "Plumber in Scotts Valley: septic inspection"
 heroTitle: "Plumber in Scotts Valley for septic inspection and engineered systems"
 description: >-
-  Plumber in Scotts Valley for septic inspection and engineered septic
+  Plumbing and septic inspection in Scotts Valley, plus engineered septic
   systems. Call 831.225.4344. Quotes are free.
 eyebrow: "Scotts Valley, CA"
 order: 50

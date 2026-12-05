@@ -2,7 +2,7 @@
 title: "Plumber in Corralitos: septic inspection"
 heroTitle: "Plumber in Corralitos for septic inspection and engineered systems"
 description: >-
-  Plumber in Corralitos for septic inspection and engineered septic
+  Plumbing and septic inspection in Corralitos, plus engineered septic
   systems. Call 831.225.4344. Quotes are free.
 eyebrow: "Corralitos, CA"
 order: 50

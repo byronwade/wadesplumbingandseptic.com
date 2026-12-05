@@ -2,7 +2,7 @@
 title: "Plumber in Rio Del Mar: septic inspection"
 heroTitle: "Plumber in Rio Del Mar for septic inspection and engineered systems"
 description: >-
-  Plumber in Rio Del Mar for septic inspection and engineered septic
+  Plumbing and septic inspection in Rio Del Mar, plus engineered septic
   systems. Call 831.225.4344. Quotes are free.
 eyebrow: "Rio Del Mar, CA"
 order: 50

@@ -2,7 +2,7 @@
 title: "Plumber in Mount Hermon: septic inspection"
 heroTitle: "Plumber in Mount Hermon for septic inspection and engineered systems"
 description: >-
-  Plumber in Mount Hermon for septic inspection and engineered septic
+  Plumbing and septic inspection in Mount Hermon, plus engineered septic
   systems. Call 831.225.4344. Quotes are free.
 eyebrow: "Mount Hermon, CA"
 order: 50

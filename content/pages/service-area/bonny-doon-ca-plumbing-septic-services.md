@@ -2,7 +2,7 @@
 title: "Plumber in Bonny Doon: septic inspection"
 heroTitle: "Plumber in Bonny Doon for septic inspection and engineered systems"
 description: >-
-  Plumber in Bonny Doon for septic inspection and engineered septic
+  Plumbing and septic inspection in Bonny Doon, plus engineered septic
   systems. Call 831.225.4344. Quotes are free.
 eyebrow: "Bonny Doon, CA"
 order: 50

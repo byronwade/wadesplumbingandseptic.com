@@ -2,7 +2,7 @@
 title: "Plumber in Las Lomas: septic inspection"
 heroTitle: "Plumber in Las Lomas for septic inspection and engineered systems"
 description: >-
-  Plumber in Las Lomas for septic inspection and engineered septic
+  Plumbing and septic inspection in Las Lomas, plus engineered septic
   systems. Call 831.225.4344. Quotes are free.
 eyebrow: "Las Lomas, CA"
 order: 50

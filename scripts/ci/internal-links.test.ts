@@ -425,3 +425,36 @@ test("mixed plumbing and septic hubs keep both heater and septic guides", () => 
 		"maintenance guide dropped a septic post",
 	)
 })
+
+test("live town hub titles stay mixed plumbing and septic for related rails", () => {
+	const posts = fs
+		.readdirSync(postsDir)
+		.filter((name) => name.endsWith(".md"))
+		.map((name) => parseSeed(path.join(postsDir, name)))
+	const heaterPost = posts.find(
+		(post) =>
+			post.slug.includes("water-heater") || post.slug.includes("tankless"),
+	)
+	assert.ok(heaterPost, "expected a water heater post")
+
+	const townDir = path.join("content", "pages", "service-area")
+	for (const location of serviceAreaLocations) {
+		const file = path.join(
+			townDir,
+			`${location.slug}-ca-plumbing-septic-services.md`,
+		)
+		const { data } = matter(fs.readFileSync(file, "utf8"))
+		const title = String(data.title ?? "")
+		const description = String(data.description ?? "")
+		const seed = seedFromDocument({
+			slug: `__topic__${title}`,
+			title,
+			description,
+			content: title,
+		})
+		assert.ok(
+			scoreCandidate(seed, heaterPost, "post") > 0,
+			`${location.slug} related rail dropped water heater guides`,
+		)
+	}
+})

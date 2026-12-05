@@ -2,8 +2,8 @@
 title: "Plumber in Live Oak: septic inspection"
 heroTitle: "Plumber in Live Oak for septic inspection and engineered systems"
 description: >-
-  Plumber in Live Oak for septic inspection and engineered septic systems.
-  Call 831.225.4344. Quotes are free.
+  Plumbing and septic inspection in Live Oak, plus engineered septic
+  systems. Call 831.225.4344. Quotes are free.
 eyebrow: "Live Oak, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp

@@ -2,7 +2,7 @@
 title: "Plumber in Boulder Creek: septic inspection"
 heroTitle: "Plumber in Boulder Creek for septic inspection and engineered systems"
 description: >-
-  Plumber in Boulder Creek for septic inspection and engineered septic
+  Plumbing and septic inspection in Boulder Creek, plus engineered septic
   systems. Call 831.225.4344. Quotes are free.
 eyebrow: "Boulder Creek, CA"
 order: 50

@@ -2,8 +2,8 @@
 title: "Plumber in Lompico: septic inspection"
 heroTitle: "Plumber in Lompico for septic inspection and engineered systems"
 description: >-
-  Plumber in Lompico for septic inspection and engineered septic systems.
-  Call 831.225.4344. Quotes are free.
+  Plumbing and septic inspection in Lompico, plus engineered septic
+  systems. Call 831.225.4344. Quotes are free.
 eyebrow: "Lompico, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp

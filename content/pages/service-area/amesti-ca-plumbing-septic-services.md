@@ -2,8 +2,8 @@
 title: "Plumber in Amesti: septic inspection"
 heroTitle: "Plumber in Amesti for septic inspection and engineered systems"
 description: >-
-  Plumber in Amesti for septic inspection and engineered septic systems.
-  Call 831.225.4344. Quotes are free.
+  Plumbing and septic inspection in Amesti, plus engineered septic
+  systems. Call 831.225.4344. Quotes are free.
 eyebrow: "Amesti, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp

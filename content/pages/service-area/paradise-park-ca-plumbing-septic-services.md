@@ -2,7 +2,7 @@
 title: "Plumber in Paradise Park: septic inspection"
 heroTitle: "Plumber in Paradise Park for septic inspection and engineered systems"
 description: >-
-  Plumber in Paradise Park for septic inspection and engineered septic
+  Plumbing and septic inspection in Paradise Park, plus engineered septic
   systems. Call 831.225.4344. Quotes are free.
 eyebrow: "Paradise Park, CA"
 order: 50

@@ -2,7 +2,7 @@
 title: "Plumber in Aptos Hills-Larkin Valley: septic inspection"
 heroTitle: "Plumber in Aptos Hills-Larkin Valley for septic inspection and engineered systems"
 description: >-
-  Plumber in Aptos Hills-Larkin Valley for septic inspection and
+  Plumbing and septic inspection in Aptos Hills-Larkin Valley, plus
   engineered septic systems. Call 831.225.4344. Quotes are free.
 eyebrow: "Aptos Hills-Larkin Valley, CA"
 order: 50

@@ -2,8 +2,8 @@
 title: "Plumber in Felton: septic inspection"
 heroTitle: "Plumber in Felton for septic inspection and engineered systems"
 description: >-
-  Plumber in Felton for septic inspection and engineered septic systems.
-  Call 831.225.4344. Quotes are free.
+  Plumbing and septic inspection in Felton, plus engineered septic
+  systems. Call 831.225.4344. Quotes are free.
 eyebrow: "Felton, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp

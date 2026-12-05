@@ -2,7 +2,7 @@
 title: "Plumber in Aptos: septic inspection"
 heroTitle: "Plumber in Aptos for septic inspection and engineered systems"
 description: >-
-  Plumber in Aptos for septic inspection and engineered septic systems.
+  Plumbing and septic inspection in Aptos, plus engineered septic systems.
   Call 831.225.4344. Quotes are free.
 eyebrow: "Aptos, CA"
 order: 50

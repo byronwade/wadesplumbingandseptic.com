@@ -2,7 +2,7 @@
 title: "Plumber in Davenport: septic inspection"
 heroTitle: "Plumber in Davenport for septic inspection and engineered systems"
 description: >-
-  Plumber in Davenport for septic inspection and engineered septic
+  Plumbing and septic inspection in Davenport, plus engineered septic
   systems. Call 831.225.4344. Quotes are free.
 eyebrow: "Davenport, CA"
 order: 50

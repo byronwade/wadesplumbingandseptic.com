@@ -2,7 +2,7 @@
 title: "Plumber in La Selva Beach: septic inspection"
 heroTitle: "Plumber in La Selva Beach for septic inspection and engineered systems"
 description: >-
-  Plumber in La Selva Beach for septic inspection and engineered septic
+  Plumbing and septic inspection in La Selva Beach, plus engineered septic
   systems. Call 831.225.4344. Quotes are free.
 eyebrow: "La Selva Beach, CA"
 order: 50

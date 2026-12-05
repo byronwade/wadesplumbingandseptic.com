@@ -2,7 +2,7 @@
 title: "Plumber in Twin Lakes: septic inspection"
 heroTitle: "Plumber in Twin Lakes for septic inspection and engineered systems"
 description: >-
-  Plumber in Twin Lakes for septic inspection and engineered septic
+  Plumbing and septic inspection in Twin Lakes, plus engineered septic
   systems. Call 831.225.4344. Quotes are free.
 eyebrow: "Twin Lakes, CA"
 order: 50

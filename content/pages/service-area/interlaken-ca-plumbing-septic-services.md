@@ -2,7 +2,7 @@
 title: "Plumber in Interlaken: septic inspection"
 heroTitle: "Plumber in Interlaken for septic inspection and engineered systems"
 description: >-
-  Plumber in Interlaken for septic inspection and engineered septic
+  Plumbing and septic inspection in Interlaken, plus engineered septic
   systems. Call 831.225.4344. Quotes are free.
 eyebrow: "Interlaken, CA"
 order: 50

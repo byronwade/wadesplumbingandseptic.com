@@ -2,8 +2,8 @@
 title: "Plumber in Capitola: septic inspection"
 heroTitle: "Plumber in Capitola for septic inspection and engineered systems"
 description: >-
-  Plumber in Capitola for septic inspection and engineered septic systems.
-  Call 831.225.4344. Quotes are free.
+  Plumbing and septic inspection in Capitola, plus engineered septic
+  systems. Call 831.225.4344. Quotes are free.
 eyebrow: "Capitola, CA"
 order: 50
 image: /images/locations/santa-cruz-plumber.webp

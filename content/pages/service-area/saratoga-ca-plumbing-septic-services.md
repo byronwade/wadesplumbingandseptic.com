@@ -2,8 +2,9 @@
 title: "Plumber in Saratoga (selected addresses)"
 heroTitle: "Plumber in Saratoga for selected foothill addresses"
 description: >-
-  Selected Saratoga foothill addresses only. Plumber, septic inspection,
-  and engineered septic systems. Confirm the address. Call 831.225.4344.
+  Selected Saratoga foothill addresses only. Plumbing and septic
+  inspection, plus engineered systems. Confirm the address. Call
+  831.225.4344.
 eyebrow: "Saratoga, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp

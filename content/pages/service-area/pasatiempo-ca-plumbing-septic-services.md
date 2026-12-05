@@ -2,7 +2,7 @@
 title: "Plumber in Pasatiempo: septic inspection"
 heroTitle: "Plumber in Pasatiempo for septic inspection and engineered systems"
 description: >-
-  Plumber in Pasatiempo for septic inspection and engineered septic
+  Plumbing and septic inspection in Pasatiempo, plus engineered septic
   systems. Call 831.225.4344. Quotes are free.
 eyebrow: "Pasatiempo, CA"
 order: 50

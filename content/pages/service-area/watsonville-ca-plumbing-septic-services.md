@@ -2,7 +2,7 @@
 title: "Plumber in Watsonville: septic inspection"
 heroTitle: "Plumber in Watsonville for septic inspection and engineered systems"
 description: >-
-  Plumber in Watsonville for septic inspection and engineered septic
+  Plumbing and septic inspection in Watsonville, plus engineered septic
   systems. Call 831.225.4344. Quotes are free.
 eyebrow: "Watsonville, CA"
 order: 50

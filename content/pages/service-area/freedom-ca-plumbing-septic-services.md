@@ -2,8 +2,8 @@
 title: "Plumber in Freedom: septic inspection"
 heroTitle: "Plumber in Freedom for septic inspection and engineered systems"
 description: >-
-  Plumber in Freedom for septic inspection and engineered septic systems.
-  Call 831.225.4344. Quotes are free.
+  Plumbing and septic inspection in Freedom, plus engineered septic
+  systems. Call 831.225.4344. Quotes are free.
 eyebrow: "Freedom, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp

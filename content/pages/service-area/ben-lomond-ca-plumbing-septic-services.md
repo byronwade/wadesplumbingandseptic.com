@@ -2,7 +2,7 @@
 title: "Plumber in Ben Lomond: septic inspection"
 heroTitle: "Plumber in Ben Lomond for septic inspection and engineered systems"
 description: >-
-  Plumber in Ben Lomond for septic inspection and engineered septic
+  Plumbing and septic inspection in Ben Lomond, plus engineered septic
   systems. Call 831.225.4344. Quotes are free.
 eyebrow: "Ben Lomond, CA"
 order: 50
