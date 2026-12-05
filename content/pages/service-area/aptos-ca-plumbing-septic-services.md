@@ -24,9 +24,9 @@ Aptos plumbing calls often trace back to age and terrain. Seascape and neighborh
 - **[Pipe repair and replacement](/service-offerings/pipe-repair-and-replacement)** on aging indoor supply, where corrosion shows up at hose bibs and under-sink connections first
 - **[Water line repair](/service-offerings/water-line-repair-and-installation)** on the buried run from the meter to the house
 - **[Drain cleaning](/service-offerings/drain-cleaning)**, **[hydro jetting](/service-offerings/hydro-jetting)**, **[sewer camera inspection](/service-offerings/sewer-camera-inspection)**, and **[trenchless sewer line replacement](/service-offerings/trenchless-sewer-line-replacement)** when oak and redwood roots find clay or Orangeburg pipe
-- **[Water heater installation](/service-offerings/water-heater-installation)** including tight utility closets and exterior-mounted tanks on hillside homes
+- **[Water heater installation](/service-offerings/water-heater-installation)** and **[tankless installation](/service-offerings/tankless-water-heater-installation)** including tight utility closets and exterior-mounted tanks on hillside homes
 - **[Leak detection](/service-offerings/leak-detection)** in homes with additions stitched together over decades, including [slab leaks](/slab-leak-signs-santa-cruz-homes) on the flatter coastal streets
-- **Fixture and [toilet repair](/service-offerings/toilet-repair)** for kitchen and bath remodels common as owners modernize 1960s to 1980s floor plans
+- **[Fixture installation](/service-offerings/fixture-installation)**, **[shower repair](/service-offerings/shower-installation-and-repair)**, **[toilet repair](/service-offerings/toilet-repair)**, and **[garbage disposal installation](/service-offerings/garbage-disposal-installation)** for kitchen and bath remodels common as owners modernize 1960s to 1980s floor plans
 
 Soquel Creek Water District classifies its groundwater as hard to very hard. In the Aptos and Rio Del Mar band (about State Park Drive to Mar Monte Avenue) the district's published hardness range is about 150 to 200 ppm. Hard water scale shows up on heaters, aerators, and tankless heat exchangers. That is a water-quality fact, not a treatment sales pitch.
 
@@ -44,7 +44,7 @@ Unlike Santa Cruz's urban core, many Aptos parcels will never connect to a main.
 
 - Inspections when buying property or adding a bedroom that increases design flow
 - [Septic inspection at sale](/santa-cruz-septic-inspection-at-sale) when you are selling a remaining tank
-- Drainfield troubleshooting for surfacing effluent, slow drains throughout the house, or alarms on newer systems
+- [Leach field repair](/service-offerings/septic-tank-leach-field-repair-and-replacement) for surfacing effluent, slow drains throughout the house, or alarms on newer systems
 - [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
 - [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems
 - [Engineered septic installation](/service-offerings/engineered-septic-system-installation) when slope, setbacks, or poor percolation limit standard trenches

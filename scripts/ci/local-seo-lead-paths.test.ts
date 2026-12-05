@@ -521,6 +521,69 @@ test("FAQ page answers are direct and match FAQPage pairs", () => {
 	)
 	assert.ok(cameraPermit, "FAQ should answer the camera permit question")
 	assert.match(cameraPermit.answer, /not a pipe replacement/)
+	const tankless = pairs.find((pair) =>
+		/who installs tankless water heaters/i.test(pair.question),
+	)
+	assert.ok(tankless, "FAQ should say who installs tankless water heaters")
+	assert.match(tankless.answer, /tankless water heater installation/)
+	const tanklessPermit = pairs.find((pair) =>
+		/need a permit to install a tankless water heater/i.test(pair.question),
+	)
+	assert.ok(tanklessPermit, "FAQ should answer the tankless permit question")
+	assert.match(
+		tanklessPermit.answer,
+		/plumbing permit is required to replace a water heater/,
+	)
+	const shower = pairs.find((pair) =>
+		/who does shower repair/i.test(pair.question),
+	)
+	assert.ok(shower, "FAQ should say who does shower repair")
+	assert.match(shower.answer, /shower installation and repair/)
+	const showerPermit = pairs.find((pair) =>
+		/need a permit to repair or replace a shower/i.test(pair.question),
+	)
+	assert.ok(showerPermit, "FAQ should answer the shower permit question")
+	assert.match(showerPermit.answer, /fixture leak repair/)
+	const fixture = pairs.find((pair) =>
+		/who installs plumbing fixtures/i.test(pair.question),
+	)
+	assert.ok(fixture, "FAQ should say who installs plumbing fixtures")
+	assert.match(fixture.answer, /fixture installation/)
+	const fixturePermit = pairs.find((pair) =>
+		/need a permit to install a plumbing fixture/i.test(pair.question),
+	)
+	assert.ok(fixturePermit, "FAQ should answer the fixture permit question")
+	assert.match(fixturePermit.answer, /when a fixture is installed/)
+	const sump = pairs.find((pair) =>
+		/who installs sump pumps/i.test(pair.question),
+	)
+	assert.ok(sump, "FAQ should say who installs sump pumps")
+	assert.match(sump.answer, /sump pump installation/)
+	const sumpPermit = pairs.find((pair) =>
+		/need a permit to install a sump pump/i.test(pair.question),
+	)
+	assert.ok(sumpPermit, "FAQ should answer the sump permit question")
+	assert.match(sumpPermit.answer, /drainage piping is installed/)
+	const disposal = pairs.find((pair) =>
+		/who installs garbage disposals/i.test(pair.question),
+	)
+	assert.ok(disposal, "FAQ should say who installs garbage disposals")
+	assert.match(disposal.answer, /garbage disposal installation/)
+	const disposalPermit = pairs.find((pair) =>
+		/need a permit to install a garbage disposal/i.test(pair.question),
+	)
+	assert.ok(disposalPermit, "FAQ should answer the disposal permit question")
+	assert.match(disposalPermit.answer, /fixture work/)
+	const leach = pairs.find((pair) =>
+		/who repairs leach fields/i.test(pair.question),
+	)
+	assert.ok(leach, "FAQ should say who repairs leach fields")
+	assert.match(leach.answer, /septic leach field repair/)
+	const leachPermit = pairs.find((pair) =>
+		/need a permit to repair or replace a leach field/i.test(pair.question),
+	)
+	assert.ok(leachPermit, "FAQ should answer the leach field permit question")
+	assert.match(leachPermit.answer, /sewage disposal permit/)
 })
 
 test("About Us quote answers use call or email, not the hidden contact form", () => {

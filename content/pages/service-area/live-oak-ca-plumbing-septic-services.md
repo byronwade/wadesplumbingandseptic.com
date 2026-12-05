@@ -24,9 +24,9 @@ Live Oak plumbing is mid-century coastal: galvanized remnants, copper with pinho
 - **[Pipe repair and replacement](/service-offerings/pipe-repair-and-replacement)** on aging indoor supply
 - **[Water line repair](/service-offerings/water-line-repair-and-installation)** from the meter to the house, including work under driveways on small lots
 - **[Drain cleaning](/service-offerings/drain-cleaning)**, **[hydro jetting](/service-offerings/hydro-jetting)**, **[sewer camera inspection](/service-offerings/sewer-camera-inspection)**, and **[trenchless sewer line replacement](/service-offerings/trenchless-sewer-line-replacement)** when roots find clay tile
-- **[Water heater installation](/service-offerings/water-heater-installation)** for garage, closet, and exterior tanks on compact lots
+- **[Water heater installation](/service-offerings/water-heater-installation)** and **[tankless installation](/service-offerings/tankless-water-heater-installation)** for garage, closet, and exterior tanks on compact lots
 - **[Leak detection](/service-offerings/leak-detection)** including [slab leaks](/slab-leak-signs-santa-cruz-homes) on flatter streets toward the coast
-- **Fixture, [toilet repair](/service-offerings/toilet-repair), and ADU plumbing** when a second kitchen or bath is added to a small lot
+- **[Fixture installation](/service-offerings/fixture-installation)**, **[shower repair](/service-offerings/shower-installation-and-repair)**, **[toilet repair](/service-offerings/toilet-repair)**, **[garbage disposal installation](/service-offerings/garbage-disposal-installation)**, and ADU plumbing when a second kitchen or bath is added to a small lot
 
 Live Oak is not a mountain freeze town, but salt air still reaches exterior fittings on streets closer to the bay. Combined with hard groundwater on some mid-county accounts, scale and corrosion show up together on older heaters.
 
@@ -44,6 +44,7 @@ A sewered neighbor does not mean your lot is sewered. Live Oak still has tanks o
 
 - Lateral inspections before listing a home or after recurring backups
 - [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a remaining tank's baffle, lid, or structure has failed
+- [Leach field repair](/service-offerings/septic-tank-leach-field-repair-and-replacement) when a remaining field is wet or odorous after the yard dries
 - [Septic system installation](/service-offerings/septic-system-installation) and [engineered septic installation](/service-offerings/engineered-septic-system-installation) when a remaining parcel needs a new or replacement system
 - Coordination with your engineer and Santa Cruz County Environmental Health for the sewage disposal permit
 

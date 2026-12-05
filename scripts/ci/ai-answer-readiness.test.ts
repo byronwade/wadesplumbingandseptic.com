@@ -39,6 +39,18 @@ import {
 	septicInspectionSaleFaq,
 	sewerCameraFaq,
 	sewerCameraPermitFaq,
+	tanklessWaterHeaterFaq,
+	tanklessWaterHeaterPermitFaq,
+	leachFieldFaq,
+	leachFieldPermitFaq,
+	showerRepairFaq,
+	showerRepairPermitFaq,
+	fixtureInstallFaq,
+	fixtureInstallPermitFaq,
+	sumpPumpFaq,
+	sumpPumpPermitFaq,
+	garbageDisposalFaq,
+	garbageDisposalPermitFaq,
 	factsFaqs,
 	septicDesignVersusInstallFaq,
 	septicInstallPermitFaq,
@@ -316,6 +328,51 @@ test("home and facts answer who does trenchless, water line, toilet, gas, septic
 	)
 	assert.match(sewerCameraFaq().answer, /cameras building sewers/)
 	assert.match(sewerCameraPermitFaq().answer, /not a pipe replacement/)
+})
+
+test("home and facts answer tankless, leach field, shower, fixture, sump, and disposal questions", () => {
+	const pairs: Array<[ReturnType<typeof tanklessWaterHeaterFaq>, number]> = [
+		[tanklessWaterHeaterFaq(), 30],
+		[tanklessWaterHeaterPermitFaq(), 31],
+		[leachFieldFaq(), 32],
+		[leachFieldPermitFaq(), 33],
+		[showerRepairFaq(), 34],
+		[showerRepairPermitFaq(), 35],
+		[fixtureInstallFaq(), 36],
+		[fixtureInstallPermitFaq(), 37],
+		[sumpPumpFaq(), 38],
+		[sumpPumpPermitFaq(), 39],
+		[garbageDisposalFaq(), 40],
+		[garbageDisposalPermitFaq(), 41],
+	]
+	for (const [faq, index] of pairs) {
+		assert.ok(
+			faq.answer.includes("1087260") || /permit/i.test(faq.question),
+			faq.question,
+		)
+		assert.ok(faq.answer.includes(siteConfig.phone), faq.answer)
+		assert.doesNotMatch(faq.answer, /24\/7|same-day|Satisfaction guaranteed/)
+		assert.equal(faqs[index]?.question, faq.question, faq.question)
+		assert.equal(factsFaqs()[index]?.question, faq.question, faq.question)
+	}
+	assert.match(
+		tanklessWaterHeaterFaq().answer,
+		/installs tankless water heaters/,
+	)
+	assert.match(
+		tanklessWaterHeaterPermitFaq().answer,
+		/plumbing permit is required to replace a water heater/,
+	)
+	assert.match(leachFieldFaq().answer, /does not pump tanks/)
+	assert.match(leachFieldPermitFaq().answer, /sewage disposal permit/)
+	assert.match(showerRepairFaq().answer, /repairs and installs showers/)
+	assert.match(showerRepairPermitFaq().answer, /fixture leak repair/)
+	assert.match(fixtureInstallFaq().answer, /sinks, faucets, toilets/)
+	assert.match(fixtureInstallPermitFaq().answer, /when a fixture is installed/)
+	assert.match(sumpPumpFaq().answer, /groundwater sump pumps/)
+	assert.match(sumpPumpPermitFaq().answer, /drainage piping is installed/)
+	assert.match(garbageDisposalFaq().answer, /garbage disposals/)
+	assert.match(garbageDisposalPermitFaq().answer, /fixture work/)
 })
 
 test("homepage water heater FAQ matches DOE storage and tankless lifespan", () => {

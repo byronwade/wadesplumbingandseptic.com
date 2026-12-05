@@ -22,11 +22,11 @@ Wade's Plumbing & Septic is family-owned, Santa Cruz County-based, and licensed 
 Scotts Valley homes often have better-documented plumbing than coastal cottages, but that does not mean trouble-free. Municipal supply can enter at high pressure on uphill streets, which stresses fixtures if the pressure regulator has failed. Garage conversions and ADUs are common as families grow. We verify that existing lines and water heaters can handle added fixtures, or flag what needs upgrading before drywall closes.
 
 - **Water pressure regulation** when supply enters too high and hammers fixtures uphill
-- **[Water heater installation](/service-offerings/water-heater-installation)** for standard tanks, power-vent units in garages, and tight closet installations
+- **[Water heater installation](/service-offerings/water-heater-installation)** and **[tankless installation](/service-offerings/tankless-water-heater-installation)** for standard tanks, power-vent units in garages, and tight closet installations
 - **[Drain cleaning](/service-offerings/drain-cleaning)**, **[hydro jetting](/service-offerings/hydro-jetting)**, **[sewer camera inspection](/service-offerings/sewer-camera-inspection)**, and **[trenchless sewer line replacement](/service-offerings/trenchless-sewer-line-replacement)** along streets lined with mature trees rooting into clay tile
 - **[Leak detection](/service-offerings/leak-detection) and [pipe repair or replacement](/service-offerings/pipe-repair-and-replacement)** where copper pinholes or polybutylene failures appear during remodels
 - **[Water line repair](/service-offerings/water-line-repair-and-installation)** when the leak is the buried run from the meter to the house
-- **[Toilet repair](/service-offerings/toilet-repair)** in bathrooms added when the original builder layout no longer matches household size
+- **[Fixture installation](/service-offerings/fixture-installation)**, **[shower repair](/service-offerings/shower-installation-and-repair)**, **[toilet repair](/service-offerings/toilet-repair)**, and **[garbage disposal installation](/service-offerings/garbage-disposal-installation)** in bathrooms added when the original builder layout no longer matches household size
 
 Inland Scotts Valley sees colder overnight lows than the coast, occasionally enough to threaten exposed hose bibs and poorly insulated lines in crawlspaces. The [winter plumbing checklist](/winter-plumbing-checklist-santa-cruz-homes) covers those exposed fittings.
 
@@ -44,7 +44,7 @@ Knowing your connection type before a kitchen expansion saves rework. We help ow
 
 - Lateral inspections before listing a home or after recurring backups
 - [Septic inspection at sale](/santa-cruz-septic-inspection-at-sale) when you are selling a remaining tank
-- Drainfield assessments when lawns stay soggy long after rain stops
+- [Leach field repair](/service-offerings/septic-tank-leach-field-repair-and-replacement) when lawns stay soggy long after rain stops
 - [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
 - [Septic system installation](/service-offerings/septic-system-installation) when a new or replacement system is the right path
 - [Engineered septic installation](/service-offerings/engineered-septic-system-installation) for steep or rocky sites common on hillside lots
