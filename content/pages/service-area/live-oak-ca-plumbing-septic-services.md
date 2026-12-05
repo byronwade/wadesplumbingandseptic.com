@@ -21,11 +21,12 @@ Wade's Plumbing & Septic is family-owned, Santa Cruz County-based, and licensed 
 
 Live Oak plumbing is mid-century coastal: galvanized remnants, copper with pinholes, and laterals under streets that also carry mature trees. Many homes added bathrooms without upsizing the original drain. ADU and junior-ADU projects are common. We check whether the existing water heater, supply, and (on septic parcels) design flow can take the extra fixtures before the permit drawing assumes they can.
 
-- **[Pipe repair and replacement](/service-offerings/pipe-repair-and-replacement)** on aging supply and laterals, including work under driveways on small lots
-- **[Drain cleaning](/service-offerings/drain-cleaning)**, **[hydro jetting](/service-offerings/hydro-jetting)**, and camera surveys when roots find clay tile
+- **[Pipe repair and replacement](/service-offerings/pipe-repair-and-replacement)** on aging indoor supply
+- **[Water line repair](/service-offerings/water-line-repair-and-installation)** from the meter to the house, including work under driveways on small lots
+- **[Drain cleaning](/service-offerings/drain-cleaning)**, **[hydro jetting](/service-offerings/hydro-jetting)**, **[sewer camera inspection](/service-offerings/sewer-camera-inspection)**, and **[trenchless sewer line replacement](/service-offerings/trenchless-sewer-line-replacement)** when roots find clay tile
 - **[Water heater installation](/service-offerings/water-heater-installation)** for garage, closet, and exterior tanks on compact lots
 - **[Leak detection](/service-offerings/leak-detection)** including [slab leaks](/slab-leak-signs-santa-cruz-homes) on flatter streets toward the coast
-- **Fixture and ADU plumbing** when a second kitchen or bath is added to a small lot
+- **Fixture, [toilet repair](/service-offerings/toilet-repair), and ADU plumbing** when a second kitchen or bath is added to a small lot
 
 Live Oak is not a mountain freeze town, but salt air still reaches exterior fittings on streets closer to the bay. Combined with hard groundwater on some mid-county accounts, scale and corrosion show up together on older heaters.
 

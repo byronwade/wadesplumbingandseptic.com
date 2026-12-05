@@ -21,11 +21,14 @@ We are a family-owned Santa Cruz County contractor (CSLB #1087260) serving owner
 
 Santa Cruz plumbing runs the gamut: galvanized supply in pre-war Victorians, polybutylene in some 1980s remodels, copper and PEX in newer infill, and cast-iron drains that have spent decades handling tree roots from street plane trees.
 
-- **Fixture and supply repairs** in older downtown and Seabright homes where shutoff valves are seized or missing
+- **Fixture and supply repairs**, including **[toilet repair](/service-offerings/toilet-repair)**, in older downtown and Seabright homes where shutoff valves are seized or missing
 - **[Water heater installation](/service-offerings/water-heater-installation)** for tank and tankless units, including seismic strapping and expansion tanks when the house needs them
-- **[Drain cleaning](/service-offerings/drain-cleaning)**, **[hydro jetting](/service-offerings/hydro-jetting)**, and camera inspection for kitchen and main lines affected by grease, roots, or settling on sloped lots
+- **[Drain cleaning](/service-offerings/drain-cleaning)**, **[hydro jetting](/service-offerings/hydro-jetting)**, and **[sewer camera inspection](/service-offerings/sewer-camera-inspection)** for kitchen and main lines affected by grease, roots, or settling on sloped lots
 - **[Leak detection](/service-offerings/leak-detection)** under slabs and in crawlspaces common on the Westside and near Neary Lagoon
-- **[Pipe repair and replacement](/service-offerings/pipe-repair-and-replacement)** when corrosion or low pressure shows up building-wide in duplexes and small apartment buildings
+- **[Pipe repair and replacement](/service-offerings/pipe-repair-and-replacement)** when indoor corrosion or low pressure shows up building-wide
+- **[Water line repair](/service-offerings/water-line-repair-and-installation)** when the leak is the buried run from the meter
+- **[Trenchless sewer line replacement](/service-offerings/trenchless-sewer-line-replacement)** when a camera shows the owner lateral has failed
+- **[Gas line repair](/service-offerings/gas-line-repair)** for house-side piping after the utility has cleared the area
 
 If you are choosing between snaking and jetting, start with [hydro jetting versus snaking](/compare/hydro-jetting-vs-snaking). For an aging tank, see [repair versus replace a water heater](/compare/repair-vs-replace-water-heater).
 
@@ -46,6 +49,7 @@ Where a Santa Cruz parcel is still on a tank and drainfield, Wade's installs and
 - [Septic system installation](/service-offerings/septic-system-installation) for a new or replacement system
 - [Engineered septic installation](/service-offerings/engineered-septic-system-installation) when slope or setbacks mean a conventional gravity field will not meet county standards
 - [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
+- [Septic tank inspection](/service-offerings/septic-tank-inspection-and-assessment) when backups, odors, or a sale question point at the tank and field
 - [Septic inspection at sale](/santa-cruz-septic-inspection-at-sale) when you are selling a remaining tank
 
 Santa Cruz County Environmental Health requires a sewage disposal permit to install, construct, upgrade, enlarge, replace, repair, abandon, or destroy an onsite wastewater treatment system. We do not replace the engineer, and we do not pump tanks. If you are selling a remaining septic parcel, see [septic inspection at sale](/santa-cruz-septic-inspection-at-sale). If you are buying or remodeling, knowing whether you are on sewer or septic changes budget and timeline. We can help clarify what is on your parcel before you commit to a major project. Side-by-side context is in [conventional versus engineered septic](/compare/conventional-vs-engineered-septic).
