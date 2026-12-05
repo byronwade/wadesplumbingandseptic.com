@@ -53,18 +53,18 @@ The county also recommends a deeper, optional Point of Sale OWTS Evaluation Repo
 
 ## What the inspection covers
 
-The Rural Real Estate Sales page and County Code section 7.38.216 describe a point-of-sale inspection that identifies defects and describes the system. In practice that means:
+The Rural Real Estate Sales page and County Code section 7.38.216 describe a point-of-sale inspection that identifies defects and describes the system. The county's required packet includes:
 
-- Accessing the tank so it can be fully inspected, emptied by a registered hauler, and flow tested
-- A pumping report from the 12 months before close, with a leach field flow test of at least 250 gallons measured with a flow meter
+- Access so the tank can be fully inspected, emptied by a registered hauler, and flow tested
+- A pumping report from the 12 months before close, with a leach field flow test of at least 250 gallons measured with a flow meter. That report comes from the registered hauler, not from Wade's
 - Notes on permits, service agreements, performance history, and whether the system was installed under an approved permit
 - A seller and buyer disclosure that describes possible OWTS concerns, submitted to Environmental Health
 
-Wade's inspects the tank, lines, pump, and drainfield signs we can reach, then writes the findings. A registered liquid waste hauler has to empty the tank first. Wade's does not empty tanks.
+Wade's inspects the tank, lines, pump, and drainfield signs we can reach after the tank is emptied, then writes those findings. Wade's does not empty tanks and does not produce the hauler's pumping report or the 250 gallon flow test.
 
 ## What the homeowner gets
 
-You leave with a written record of the inspection and the 250 gallon flow test findings, ready to give to the buyer, the agent, and Environmental Health. If repairs are needed, Wade's can quote repair or replacement installed to the engineer's design. Quotes are free. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM, or [Get a Free Quote](/contact#quote).
+You leave with a written record of what Wade's found on the tank, lines, pump, and drainfield. The pumping report and 250 gallon flow test come from the registered hauler. Those are the documents Environmental Health's sale page asks for. If repairs are needed, Wade's can quote repair or replacement installed to the engineer's design. Quotes are free. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM, or [Get a Free Quote](/contact#quote).
 
 If the house is inside the City of Santa Cruz on public sewer instead of a tank, this county septic rule does not apply. The city has its own time-of-sale sewer lateral inspection, described on the city's [Sewer Lateral Ordinance](https://www.santacruzca.gov/Government/City-Departments/Public-Works/Wastewater/Sewer-Lateral-Ordinance) page. See [sewer line inspection](/service-offerings/sewer-line-inspection) for camera work on owner laterals.
 
@@ -150,7 +150,7 @@ No. We do not claim a place on any county approved-provider list. The optional P
 
 ### What does the homeowner get after the inspection?
 
-A written record of the tank inspection and the 250 gallon leach-field flow test, ready to give to the buyer, the agent, and Environmental Health. Quotes for any repair work are free. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM.
+A written record of what Wade's found on the tank, lines, pump, and drainfield. The 250 gallon leach-field flow test belongs on the hauler's pumping report. Quotes for any repair work are free. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM.
 
 ## Sources
 
