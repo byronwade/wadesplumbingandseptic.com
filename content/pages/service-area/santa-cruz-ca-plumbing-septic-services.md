@@ -1,14 +1,17 @@
 ---
-title: "Santa Cruz, CA Plumbing & Septic Services"
+title: "Plumber in Santa Cruz: septic inspection"
+heroTitle: "Plumber in Santa Cruz for septic inspection and engineered systems"
 description: >-
-  Santa Cruz plumbing and septic for Westside, Seabright, downtown, and hillside
-  homes. City permits and water. Wade's, CSLB #1087260. Call 831.225.4344.
+  Plumber in Santa Cruz for septic inspection and engineered septic
+  systems. Call 831.225.4344. Quotes are free.
 eyebrow: "Santa Cruz, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: Redwood-lined hillside near Santa Cruz with residential plumbing service area
-updated: "2026-12-04"
+updated: "2026-12-05"
 ---
+
+Need a plumber in Santa Cruz, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 From the Westside flats along Mission Street to the redwood pockets above UC Santa Cruz, city homes sit in a tight band between ocean fog and canyon runoff. Wade's Plumbing & Septic works this mix of housing stock: a Seabright bungalow from the 1920s and a Harvey West condo built in the 2000s rarely fail for the same reason, and that matters when a kitchen drain backs up or a hall floor is wet.
 

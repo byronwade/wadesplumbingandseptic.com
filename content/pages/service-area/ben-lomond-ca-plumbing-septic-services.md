@@ -1,14 +1,17 @@
 ---
-title: "Ben Lomond, CA Plumbing & Septic Services"
+title: "Plumber in Ben Lomond: septic inspection"
+heroTitle: "Plumber in Ben Lomond for septic inspection and engineered systems"
 description: >-
-  Ben Lomond plumbing and septic for Highway 9 canyon homes, SLVWD water, and
-  hillside tanks. County permits. Wade's, CSLB #1087260. Call 831.225.4344.
+  Plumber in Ben Lomond for septic inspection and engineered septic
+  systems. Call 831.225.4344. Quotes are free.
 eyebrow: "Ben Lomond, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
-imageAlt: "Redwood forest and mountain homes in Ben Lomond, California"
-updated: "2026-12-04"
+imageAlt: Redwood forest and mountain homes in Ben Lomond, California
+updated: "2026-12-05"
 ---
+
+Need a plumber in Ben Lomond, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Ben Lomond does not announce itself as a suburb. Past Felton on Highway 9 the road narrows, the canopy closes in, and driveways point uphill at angles that change where a tank and drainfield can sit. Housing mixes full-time canyon homes, older cabins, and lots climbing toward Alba Road and the ridges. Two neighboring parcels can perk completely differently.
 

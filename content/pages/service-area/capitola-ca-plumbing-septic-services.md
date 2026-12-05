@@ -1,14 +1,17 @@
 ---
-title: "Capitola, CA Plumbing & Septic Services"
+title: "Plumber in Capitola: septic inspection"
+heroTitle: "Plumber in Capitola for septic inspection and engineered systems"
 description: >-
-  Capitola plumbing for village laterals, condos, and salt-air fixtures. City
-  permits, Soquel Creek water. Wade's, CSLB #1087260. Call 831.225.4344.
+  Plumber in Capitola for septic inspection and engineered septic systems.
+  Call 831.225.4344. Quotes are free.
 eyebrow: "Capitola, CA"
 order: 50
 image: /images/locations/santa-cruz-plumber.webp
 imageAlt: Capitola coastal neighborhood served by Wade's Plumbing and Septic
-updated: "2026-12-04"
+updated: "2026-12-05"
 ---
+
+Need a plumber in Capitola, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Capitola Village is dense, walkable, and older than most of the county's postwar subdivisions. Short lots, shared walls, and buildings stacked toward the lagoon and Esplanade make plumbing access a different problem than a hillside ranch in Aptos. Condos and small apartments above shops add HOA rules, shared laterals, and tight mechanical closets. A few remaining parcels on the city edge still use septic.
 

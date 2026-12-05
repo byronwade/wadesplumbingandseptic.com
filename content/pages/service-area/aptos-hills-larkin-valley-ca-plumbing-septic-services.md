@@ -1,14 +1,17 @@
 ---
-title: "Aptos Hills-Larkin Valley, CA Plumbing & Septic Services"
+title: "Plumber in Aptos Hills-Larkin Valley: septic inspection"
+heroTitle: "Plumber in Aptos Hills-Larkin Valley for septic inspection and engineered systems"
 description: >-
-  Aptos Hills-Larkin Valley plumbing and septic for oak hills, equestrian lots,
-  and onsite systems. County permits. Wade's, CSLB #1087260. Call 831.225.4344.
+  Plumber in Aptos Hills-Larkin Valley for septic inspection and
+  engineered septic systems. Call 831.225.4344. Quotes are free.
 eyebrow: "Aptos Hills-Larkin Valley, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: Equestrian property and oak hills in Aptos Hills-Larkin Valley, California
-updated: "2026-12-04"
+updated: "2026-12-05"
 ---
+
+Need a plumber in Aptos Hills-Larkin Valley, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Aptos Hills-Larkin Valley is oak-studded hill country above [Aptos](/service-area/aptos-ca-plumbing-septic-services): equestrian properties, custom homes on multi-acre parcels, and lanes off Larkin Valley Road. This is not suburban Aptos. Private wells, septic systems, and barn plumbing are central to how properties function day to day.
 

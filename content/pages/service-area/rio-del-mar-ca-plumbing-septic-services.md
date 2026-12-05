@@ -1,14 +1,17 @@
 ---
-title: "Rio Del Mar, CA Plumbing & Septic Services"
+title: "Plumber in Rio Del Mar: septic inspection"
+heroTitle: "Plumber in Rio Del Mar for septic inspection and engineered systems"
 description: >-
-  Rio Del Mar plumbing and septic for beach flats, bluff homes, and Aptos-area
-  sewer or tanks. County permits. Wade's, CSLB #1087260. Call 831.225.4344.
+  Plumber in Rio Del Mar for septic inspection and engineered septic
+  systems. Call 831.225.4344. Quotes are free.
 eyebrow: "Rio Del Mar, CA"
 order: 50
 image: /images/locations/santa-cruz-plumber.webp
 imageAlt: Rio Del Mar beach neighborhood near Aptos with coastal residential homes
-updated: "2026-12-04"
+updated: "2026-12-05"
 ---
+
+Need a plumber in Rio Del Mar, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Rio Del Mar is a beach town in practice if not on every map label. The flat grid near Rio Del Mar Beach and the Esplanade holds mid-century homes, weekend retreats, and full-time families who chose the walk to sand over hillside views. Climb toward the bluff or inland toward [Aptos](/service-area/aptos-ca-plumbing-septic-services) and lots widen, septic tanks replace sewer mains, and plumbing access gets more interesting.
 

@@ -1,14 +1,17 @@
 ---
-title: "Las Lomas, CA Plumbing & Septic Services"
+title: "Plumber in Las Lomas: septic inspection"
+heroTitle: "Plumber in Las Lomas for septic inspection and engineered systems"
 description: >-
-  Las Lomas plumbing and septic near the Santa Cruz County line. Monterey County
-  permits. Wade's, CSLB #1087260. Call 831.225.4344.
+  Plumber in Las Lomas for septic inspection and engineered septic
+  systems. Call 831.225.4344. Quotes are free.
 eyebrow: "Las Lomas, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: Pajaro Valley residential streets near Las Lomas, California
 updated: "2026-12-05"
 ---
+
+Need a plumber in Las Lomas, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Las Lomas is a Monterey County census-designated place just south of the Santa Cruz County line, across the Pajaro River from [Watsonville](/service-area/watsonville-ca-plumbing-septic-services). The hub is listed because the community sits next to Wade's Santa Cruz County service area, not because this site claims countywide Monterey County coverage. Confirm the address before we schedule. Some streets connect to a Monterey County sanitation district that sends flow to the City of Watsonville plant. Others still use onsite wastewater.
 

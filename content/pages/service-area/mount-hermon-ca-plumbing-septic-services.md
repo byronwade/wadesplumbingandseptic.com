@@ -1,14 +1,17 @@
 ---
-title: "Mount Hermon, CA Plumbing & Septic Services"
+title: "Plumber in Mount Hermon: septic inspection"
+heroTitle: "Plumber in Mount Hermon for septic inspection and engineered systems"
 description: >-
-  Mount Hermon plumbing and septic for conference homes, Association water, and
-  onsite systems. County permits. Wade's, CSLB #1087260. Call 831.225.4344.
+  Plumber in Mount Hermon for septic inspection and engineered septic
+  systems. Call 831.225.4344. Quotes are free.
 eyebrow: "Mount Hermon, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp
 imageAlt: Forested residential roads near Mount Hermon and Scotts Valley border
-updated: "2026-12-04"
+updated: "2026-12-05"
 ---
+
+Need a plumber in Mount Hermon, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Mount Hermon is its own pocket of the Santa Cruz Mountains, tucked off Graham Hill Road between [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services) and the San Lorenzo Valley. Most outsiders know the conference grounds. Residents know quiet roads, dark nights, and infrastructure that does not behave like town. A system that works in July can struggle in a rainy February when the drainfield is saturated and the house has had guests for a week.
 

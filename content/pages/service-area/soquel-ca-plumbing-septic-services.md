@@ -1,15 +1,17 @@
 ---
-title: "Soquel, CA Plumbing & Septic Services"
+title: "Plumber in Soquel: septic inspection"
+heroTitle: "Plumber in Soquel for septic inspection and engineered systems"
 description: >-
-  Soquel plumbing and septic for village, creek-side, and mountain-edge lots.
-  County permits, Soquel Creek water. Wade's, CSLB #1087260. Call
-  831.225.4344.
+  Plumber in Soquel for septic inspection and engineered septic systems.
+  Call 831.225.4344. Quotes are free.
 eyebrow: "Soquel, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp
 imageAlt: Creek and redwood landscape typical of Soquel village and hillside lots
-updated: "2026-12-04"
+updated: "2026-12-05"
 ---
+
+Need a plumber in Soquel, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Soquel Village can feel suburban from Soquel Drive, then turn into creek-side and mountain-edge lots within a few blocks. Porter Street and the old commercial strip sit close to Soquel Creek. Streets climbing toward [Day Valley](/service-area/day-valley-ca-plumbing-septic-services) and the redwoods mix 1920s cottages, mid-century ranches, and larger parcels that never connected to a sewer main. The village feel does not mean city jurisdiction.
 

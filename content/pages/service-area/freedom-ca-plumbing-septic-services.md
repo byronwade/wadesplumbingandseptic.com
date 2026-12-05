@@ -1,14 +1,17 @@
 ---
-title: "Freedom, CA Plumbing & Septic Services"
+title: "Plumber in Freedom: septic inspection"
+heroTitle: "Plumber in Freedom for septic inspection and engineered systems"
 description: >-
-  Freedom plumbing and septic for Freedom Blvd lots, county sewer where
-  connected, remaining tanks. Wade's, CSLB #1087260. Call 831.225.4344.
+  Plumber in Freedom for septic inspection and engineered septic systems.
+  Call 831.225.4344. Quotes are free.
 eyebrow: "Freedom, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp
 imageAlt: Rural south Santa Cruz County landscape near Freedom, California
-updated: "2026-12-04"
+updated: "2026-12-05"
 ---
+
+Need a plumber in Freedom, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Freedom sits in south Santa Cruz County farm country: Pajaro Valley bottomlands mixed with older residential pockets along Freedom Boulevard and scattered rural parcels west toward the foothills. Some lots connect to a county sanitation district that sends flow to the City of Watsonville plant. Others still run wells, septic systems, and agricultural water lines as everyday infrastructure.
 

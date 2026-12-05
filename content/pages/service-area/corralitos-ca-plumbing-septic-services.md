@@ -1,14 +1,17 @@
 ---
-title: "Corralitos, CA Plumbing & Septic Services"
+title: "Plumber in Corralitos: septic inspection"
+heroTitle: "Plumber in Corralitos for septic inspection and engineered systems"
 description: >-
-  Corralitos plumbing and septic for orchard roads, hillside rural lots, and
-  onsite systems. County permits. Wade's, CSLB #1087260. Call 831.225.4344.
+  Plumber in Corralitos for septic inspection and engineered septic
+  systems. Call 831.225.4344. Quotes are free.
 eyebrow: "Corralitos, CA"
 order: 50
 image: /images/locations/santa-cruz-plumber.webp
 imageAlt: Corralitos orchard and hillside countryside in Santa Cruz County
-updated: "2026-12-04"
+updated: "2026-12-05"
 ---
+
+Need a plumber in Corralitos, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Corralitos is apple country, wine country, and quiet hillside living on one corridor. Corralitos Road winds past orchards, tasting rooms, horse properties, and homes on acreage tucked into oak and madrone woodland. Properties here are spread out, often on septic, frequently on wells, and built on slopes where seasonal creeks and setbacks shape what a replacement system can look like.
 

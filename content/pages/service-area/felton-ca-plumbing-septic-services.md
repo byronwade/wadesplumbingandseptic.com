@@ -1,14 +1,17 @@
 ---
-title: "Felton, CA Plumbing & Septic Services"
+title: "Plumber in Felton: septic inspection"
+heroTitle: "Plumber in Felton for septic inspection and engineered systems"
 description: >-
-  Felton plumbing and septic for SLVWD-Felton water, Highway 9 homes, and
-  onsite systems. County permits. Wade's, CSLB #1087260. Call 831.225.4344.
+  Plumber in Felton for septic inspection and engineered septic systems.
+  Call 831.225.4344. Quotes are free.
 eyebrow: "Felton, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp
-imageAlt: "San Lorenzo River corridor and redwood canopy near Felton, California"
-updated: "2026-12-04"
+imageAlt: San Lorenzo River corridor and redwood canopy near Felton, California
+updated: "2026-12-05"
 ---
+
+Need a plumber in Felton, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Felton sits where Highway 9 meets the San Lorenzo River, close enough to Scotts Valley for a grocery run and far enough into the redwoods that most lots still treat their own wastewater. Housing runs from village cottages near Roaring Camp and Henry Cowell to hillside places off Graham Hill Road, Felton Empire Grade, Felton Grove, and El Solyo Heights. Two houses in the same ZIP can have completely different supply and septic layouts.
 

@@ -1,14 +1,17 @@
 ---
-title: "Brookdale, CA Plumbing & Septic Services"
+title: "Plumber in Brookdale: septic inspection"
+heroTitle: "Plumber in Brookdale for septic inspection and engineered systems"
 description: >-
-  Brookdale plumbing and septic for compact Highway 9 canyon lots, SLVWD
-  water, and hillside tanks. Wade's, CSLB #1087260. Call 831.225.4344.
+  Plumber in Brookdale for septic inspection and engineered septic
+  systems. Call 831.225.4344. Quotes are free.
 eyebrow: "Brookdale, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: Brookdale canyon community along Highway 9 in the Santa Cruz Mountains
-updated: "2026-12-04"
+updated: "2026-12-05"
 ---
+
+Need a plumber in Brookdale, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Brookdale is easy to miss if you are not looking: a tight bend in Highway 9 between Boulder Creek and Ben Lomond, redwoods pressing close to the road, and lots that were never laid out for a municipal sewer grid. Housing mixes lodge-era cottages, mid-century mountain homes, and newer rebuilds with modern interior plumbing still draining to a hillside tank. Shared driveways and easements are common.
 

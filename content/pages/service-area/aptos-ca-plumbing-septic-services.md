@@ -1,14 +1,17 @@
 ---
-title: "Aptos, CA Plumbing & Septic Services"
+title: "Plumber in Aptos: septic inspection"
+heroTitle: "Plumber in Aptos for septic inspection and engineered systems"
 description: >-
-  Aptos and Seascape plumbing and septic for hillside septics, forested lots,
-  and coastal homes. County permits. Wade's, CSLB #1087260. Call 831.225.4344.
+  Plumber in Aptos for septic inspection and engineered septic systems.
+  Call 831.225.4344. Quotes are free.
 eyebrow: "Aptos, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp
 imageAlt: Redwood and creek landscape typical of Aptos hillside properties
-updated: "2026-12-04"
+updated: "2026-12-05"
 ---
+
+Need a plumber in Aptos, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Aptos stretches from the Seascape bluffs and retail corridor along Aptos Creek Road up into redwood country toward the Forest of Nisene Marks and the hills above Valencia School. That range (flat coastal subdivisions, 1970s ranch neighborhoods, and wooded parcels on steep grades) means two houses on the same ZIP code can have completely different plumbing and wastewater setups.
 

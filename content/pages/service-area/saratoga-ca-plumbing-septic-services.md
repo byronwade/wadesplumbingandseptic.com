@@ -1,14 +1,17 @@
 ---
-title: "Saratoga, CA Plumbing & Septic Services"
+title: "Plumber in Saratoga (selected addresses)"
+heroTitle: "Plumber in Saratoga for selected foothill addresses"
 description: >-
-  Selected Saratoga foothill plumbing and septic near the Santa Cruz County
-  line. Confirm address. Wade's. Call 831.225.4344.
+  Selected Saratoga foothill addresses only. Plumber, septic inspection,
+  and engineered septic systems. Confirm the address. Call 831.225.4344.
 eyebrow: "Saratoga, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: Santa Cruz Mountains foothills near Saratoga, California
 updated: "2026-12-05"
 ---
+
+Need a plumber on a selected Saratoga foothill address, a septic inspection, or an engineered septic system? Confirm the address first, then call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Saratoga is a Santa Clara County city on the east slope of the Santa Cruz Mountains, at the west edge of the Santa Clara Valley. Wade's Plumbing & Septic lists selected Saratoga addresses because they sit near the Santa Cruz County line, not because this site claims citywide or countywide Santa Clara County coverage. Confirm the address before we schedule. Downtown Saratoga, east-of-101 addresses, and jobs outside the selected foothill area are outside this listing.
 
