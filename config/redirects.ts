@@ -72,8 +72,30 @@ const RETIRED_SERVICE_SLUGS = [
 	],
 ] as const
 
+/**
+ * Former brand domain attached to this Vercel project. Requests must 301 to
+ * the www origin with the same path (query is forwarded by Next).
+ */
+export const LEGACY_SITE_HOSTS = ["wadesinc.io", "www.wadesinc.io"] as const
+
+function legacyHostRedirects(): SiteRedirect[] {
+	return LEGACY_SITE_HOSTS.flatMap((host) =>
+		(
+			[
+				{ source: "/", destination: `${siteConfig.url}/` },
+				{ source: "/:path*", destination: `${siteConfig.url}/:path*` },
+			] as const
+		).map((route) => ({
+			...route,
+			has: [{ type: "host" as const, value: host }],
+			statusCode: 301 as const,
+		})),
+	)
+}
+
 /** Routing configuration shared by Next and the server-side search inventory. */
 export const siteRedirects: SiteRedirect[] = [
+	...legacyHostRedirects(),
 	// Retired availability pages resolve directly to a schedulable service.
 	{
 		source: "/emergency-plumber-santa-cruz-county",
