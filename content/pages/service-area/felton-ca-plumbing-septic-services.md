@@ -24,9 +24,9 @@ Felton plumbing often traces back to age, roots, and a long private line from th
 - **[Pipe repair and replacement](/service-offerings/pipe-repair-and-replacement)** on aging indoor supply
 - **[Water line repair](/service-offerings/water-line-repair-and-installation)** on the owner-side run from the meter to the house
 - **[Drain cleaning](/service-offerings/drain-cleaning)**, **[hydro jetting](/service-offerings/hydro-jetting)**, **[sewer camera inspection](/service-offerings/sewer-camera-inspection)**, and **[trenchless sewer line replacement](/service-offerings/trenchless-sewer-line-replacement)** when redwood roots find clay or Orangeburg pipe
-- **[Water heater installation](/service-offerings/water-heater-installation)** for garage, closet, and exterior tanks
+- **[Water heater installation](/service-offerings/water-heater-installation)** and **[tankless installation](/service-offerings/tankless-water-heater-installation)** for garage, closet, and exterior tanks
 - **[Leak detection](/service-offerings/leak-detection)** in homes with additions stitched together over decades
-- **Fixture and [toilet repair](/service-offerings/toilet-repair)** for kitchen and bath remodels in older floor plans
+- **[Fixture installation](/service-offerings/fixture-installation)**, **[shower repair](/service-offerings/shower-installation-and-repair)**, **[toilet repair](/service-offerings/toilet-repair)**, and **[garbage disposal installation](/service-offerings/garbage-disposal-installation)** for kitchen and bath remodels in older floor plans
 
 San Lorenzo Valley Water District's Felton system (the former Cal-Am Felton area) supplies the town of Felton, Highway 9 south to Big Trees, San Lorenzo Avenue, Felton Empire Grade, Felton Grove, and El Solyo Heights. SLVWD's 2025 Consumer Confidence Report says those Felton sources (Bennett Springs, Bull Springs, and Fall Creek) have a moderate amount of dissolved minerals, primarily carbonate hardness. Customers off Felton Empire Road, Featherston Way, and Jenny Way receive chlorinated water direct from Bennett Springs. Hardness is a water-quality fact, not a treatment sales pitch.
 
@@ -43,7 +43,7 @@ The Santa Cruz County Sanitation District collects sewer for Live Oak, Capitola,
 A Highway 9 address does not mean a sewer tap. Most Felton parcels will stay on a tank and drainfield.
 
 - [Septic tank inspection](/service-offerings/septic-tank-inspection-and-assessment) when buying property or adding a bedroom that increases design flow
-- Drainfield troubleshooting for surfacing effluent, slow drains throughout the house, or alarms on newer systems
+- [Leach field repair](/service-offerings/septic-tank-leach-field-repair-and-replacement) for surfacing effluent, slow drains throughout the house, or alarms on newer systems
 - [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
 - [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems
 - [Engineered septic installation](/service-offerings/engineered-septic-system-installation) when slope, setbacks, or poor percolation limit standard trenches
@@ -52,7 +52,7 @@ Perc tests and the design come from your engineer or another qualified professio
 
 ## Roots, canyon shade, and nearby towns
 
-Redwood roots do not respect pipe joints. Felton lots see recurring root intrusion in drain lines, especially where downspouts have historically discharged near laterals. Canyon shade keeps crawlspace pipes colder than coastal streets. The [winter plumbing checklist](/winter-plumbing-checklist-santa-cruz-homes) covers exposed hose bibs. Nearby hubs: [Ben Lomond](/service-area/ben-lomond-ca-plumbing-septic-services), [Mount Hermon](/service-area/mount-hermon-ca-plumbing-septic-services), [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services), and [Paradise Park](/service-area/paradise-park-ca-plumbing-septic-services).
+Redwood roots do not respect pipe joints. Felton lots see recurring root intrusion in drain lines, especially where downspouts have historically discharged near laterals. Canyon shade keeps crawlspace pipes colder than coastal streets. River-flat crawl spaces that stay wet after storms are a [sump pump](/service-offerings/sump-pump-installation) look. Sump discharge belongs off the leach field. The [winter plumbing checklist](/winter-plumbing-checklist-santa-cruz-homes) covers exposed hose bibs. Nearby hubs: [Ben Lomond](/service-area/ben-lomond-ca-plumbing-septic-services), [Mount Hermon](/service-area/mount-hermon-ca-plumbing-septic-services), [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services), and [Paradise Park](/service-area/paradise-park-ca-plumbing-septic-services).
 
 ## Frequently Asked Questions
 

@@ -25,8 +25,8 @@ Village work is often about access and salt air, not just pipe age. Exterior hos
 - **[Leak detection](/service-offerings/leak-detection)** in condos and stacked units where a leak can affect the unit below
 - **[Pipe repair and replacement](/service-offerings/pipe-repair-and-replacement)** on aging galvanized and copper supply
 - **[Trenchless sewer line replacement](/service-offerings/trenchless-sewer-line-replacement)** when a camera shows the owner lateral under a short Village lot has failed
-- **[Water heater installation](/service-offerings/water-heater-installation)** in tight closets, garages, and exterior-mounted tanks exposed to salt air
-- **Fixture, [toilet repair](/service-offerings/toilet-repair), and outdoor-shower repairs** where marine air has seized valves or corroded connections
+- **[Water heater installation](/service-offerings/water-heater-installation)** and **[tankless installation](/service-offerings/tankless-water-heater-installation)** in tight closets, garages, and exterior-mounted tanks exposed to salt air
+- **[Fixture installation](/service-offerings/fixture-installation)**, **[toilet repair](/service-offerings/toilet-repair)**, **[shower repair](/service-offerings/shower-installation-and-repair)**, and **[garbage disposal installation](/service-offerings/garbage-disposal-installation)** where marine air has seized valves or corroded connections
 - **[Water line repair](/service-offerings/water-line-repair-and-installation)** from the meter to the house on compact Village lots
 
 Soquel Creek Water District lists portions of Capitola in its published service area. On the district's hardness map, the Capitola and Soquel band from 41st Avenue to Park Avenue is listed at about 150 to 370 ppm. Hard water scale shows up on heaters and aerators. That is a district water-quality fact, not a treatment sales pitch.
@@ -46,6 +46,7 @@ Capitola is not a septic-first town the way Aptos Hills is. Remaining tanks show
 - Inspections when a remaining tank is discovered during a sale or remodel
 - [Septic inspection at sale](/santa-cruz-septic-inspection-at-sale) for remaining tanks at transfer
 - [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
+- [Leach field repair](/service-offerings/septic-tank-leach-field-repair-and-replacement) when a remaining field is wet or odorous after the yard dries
 - [Septic system installation](/service-offerings/septic-system-installation) and [engineered septic installation](/service-offerings/engineered-septic-system-installation) when a remaining parcel needs a new or replacement system
 - Coordination with your engineer and Santa Cruz County Environmental Health for the sewage disposal permit
 

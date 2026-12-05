@@ -24,9 +24,9 @@ Village cottages often still have galvanized remnants and undersized drains. Cre
 - **[Pipe repair and replacement](/service-offerings/pipe-repair-and-replacement)** on aging indoor supply
 - **[Water line repair](/service-offerings/water-line-repair-and-installation)** on long private lines from the meter on mountain-edge parcels
 - **[Drain cleaning](/service-offerings/drain-cleaning)**, **[hydro jetting](/service-offerings/hydro-jetting)**, **[sewer camera inspection](/service-offerings/sewer-camera-inspection)**, and **[trenchless sewer line replacement](/service-offerings/trenchless-sewer-line-replacement)** when creek-side roots find clay or Orangeburg
-- **[Water heater installation](/service-offerings/water-heater-installation)** for garage, closet, and exterior tanks
+- **[Water heater installation](/service-offerings/water-heater-installation)** and **[tankless installation](/service-offerings/tankless-water-heater-installation)** for garage, closet, and exterior tanks
 - **[Leak detection](/service-offerings/leak-detection)** in homes with additions stitched on over decades
-- **Fixture and [toilet repair](/service-offerings/toilet-repair)** for kitchen and bath remodels in 1920s to 1970s floor plans
+- **[Fixture installation](/service-offerings/fixture-installation)**, **[shower repair](/service-offerings/shower-installation-and-repair)**, **[toilet repair](/service-offerings/toilet-repair)**, and **[garbage disposal installation](/service-offerings/garbage-disposal-installation)** for kitchen and bath remodels in 1920s to 1970s floor plans
 
 Soquel Creek Water District is named for this community and lists Soquel in its published service area. On the district's hardness map, the Soquel and Aptos band from Park Avenue to State Park Drive is listed at about 140 to 300 ppm. Hard water scale shows up on heaters and aerators. That is a district water-quality fact, not a treatment sales pitch.
 
@@ -43,7 +43,7 @@ Sewer exists on portions of Soquel. The **Santa Cruz County Sanitation District*
 A Soquel Drive address does not guarantee a sewer tap. Many parcels along the creek and up the draws stay on onsite wastewater because a main was never extended, or because slope and setbacks make a connection impractical.
 
 - Inspections when buying property or adding a bedroom that increases design flow
-- Drainfield troubleshooting for surfacing effluent after winter saturation near the creek
+- [Leach field repair](/service-offerings/septic-tank-leach-field-repair-and-replacement) for surfacing effluent after winter saturation near the creek
 - [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
 - [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems
 - [Engineered septic installation](/service-offerings/engineered-septic-system-installation) when slope, setbacks, or poor percolation limit standard trenches
@@ -52,7 +52,7 @@ Perc tests and the design come from your engineer or another qualified professio
 
 ## Creek saturation, village cottages, and nearby towns
 
-Winter storms raise groundwater along Soquel Creek. Drainfields and older laterals that "work" in September can surface or back up after a wet January. That is a seasonal soil and collection pattern. Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday.
+Winter storms raise groundwater along Soquel Creek. Drainfields and older laterals that "work" in September can surface or back up after a wet January. That is a seasonal soil and collection pattern. A wet crawl space is a [sump pump](/service-offerings/sump-pump-installation) look. Sump discharge belongs off the leach field. Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday.
 
 Nearby hubs: [Capitola](/service-area/capitola-ca-plumbing-septic-services), [Aptos](/service-area/aptos-ca-plumbing-septic-services), [Live Oak](/service-area/live-oak-ca-plumbing-septic-services), and [Day Valley](/service-area/day-valley-ca-plumbing-septic-services).
 

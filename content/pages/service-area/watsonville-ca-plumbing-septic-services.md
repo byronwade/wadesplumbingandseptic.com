@@ -22,9 +22,9 @@ Wade's Plumbing & Septic is family-owned and licensed (CSLB #1087260). We work a
 Watsonville plumbing issues often start with age. Cast iron and galvanized supply appear throughout central neighborhoods. Outskirts built in the 1970s to 1990s may have polybutylene or early PVC that is now brittle. Many slab homes hide copper under concrete, which is why a warm floor or an unexplained spike in water use is worth a look before the slab is opened.
 
 - **[Drain cleaning](/service-offerings/drain-cleaning)**, **[hydro jetting](/service-offerings/hydro-jetting)**, and **[sewer camera inspection](/service-offerings/sewer-camera-inspection)** when roots or grease choke kitchen and main lines
-- **[Water heater installation](/service-offerings/water-heater-installation)** for tank units in utility rooms and exterior installations on slab homes
+- **[Water heater installation](/service-offerings/water-heater-installation)** and **[tankless installation](/service-offerings/tankless-water-heater-installation)** for tank units in utility rooms and exterior installations on slab homes
 - **[Leak detection](/service-offerings/leak-detection)**, including [slab leaks](/slab-leak-signs-santa-cruz-homes) in neighborhoods where copper was embedded under concrete
-- **Fixture and [toilet repair](/service-offerings/toilet-repair)** in bathrooms added during remodels without a full [repipe](/service-offerings/pipe-repair-and-replacement)
+- **[Fixture installation](/service-offerings/fixture-installation)**, **[shower repair](/service-offerings/shower-installation-and-repair)**, **[toilet repair](/service-offerings/toilet-repair)**, and **[garbage disposal installation](/service-offerings/garbage-disposal-installation)** in bathrooms added during remodels without a full [repipe](/service-offerings/pipe-repair-and-replacement)
 - **[Water line repair](/service-offerings/water-line-repair-and-installation)** when the buried supply from the meter has failed
 - **[Trenchless sewer line replacement](/service-offerings/trenchless-sewer-line-replacement)** when a camera shows the owner lateral has failed
 
@@ -45,6 +45,7 @@ Cross into orchard country toward Amesti, [Interlaken](/service-area/interlaken-
 Some older valley homes sit on systems undersized for modern household use. If the property supports a shop, guest house, or converted garage, flow calculations matter. We align recommendations with how the system is actually used, not only how it was permitted decades ago.
 
 - [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
+- [Leach field repair](/service-offerings/septic-tank-leach-field-repair-and-replacement) when wet ground or odors sit over the drainfield
 - [Septic system installation](/service-offerings/septic-system-installation) when a conventional system still fits
 - [Engineered septic installation](/service-offerings/engineered-septic-system-installation) for challenging soils or tight setbacks on agricultural parcels
 - [Septic inspection at sale](/santa-cruz-septic-inspection-at-sale) when you are selling a remaining tank
@@ -53,7 +54,7 @@ Perc tests and the design come from your engineer or another qualified professio
 
 ## Flooding, clay soils, and seasonal strain
 
-The Pajaro River basin and local aquifer mean high groundwater in wet winters. Yards that drain poorly stress septic drainfields and can push hydrostatic pressure against slab plumbing. Summer irrigation season flips the stress: heavy outdoor use exposes weak hose bibs and aging sprinkler tie-ins. Agricultural dust and debris find their way into outdoor cleanouts on properties bordering fields.
+The Pajaro River basin and local aquifer mean high groundwater in wet winters. Yards that drain poorly stress septic drainfields and can push hydrostatic pressure against slab plumbing. A wet basement or crawl space is a [sump pump](/service-offerings/sump-pump-installation) look. Sump discharge belongs off the leach field. Summer irrigation season flips the stress: heavy outdoor use exposes weak hose bibs and aging sprinkler tie-ins. Agricultural dust and debris find their way into outdoor cleanouts on properties bordering fields.
 
 For rental and multi-family housing near downtown, high tenant turnover accelerates wear on water heaters and kitchen drains. We prioritize durable repairs where it makes sense. Rainy-season field care is in [saturated drainfield care](/saturated-drainfield-rainy-season-santa-cruz).
 

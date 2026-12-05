@@ -21,8 +21,8 @@ We are a family-owned Santa Cruz County contractor (CSLB #1087260) serving owner
 
 Santa Cruz plumbing runs the gamut: galvanized supply in pre-war Victorians, polybutylene in some 1980s remodels, copper and PEX in newer infill, and cast-iron drains that have spent decades handling tree roots from street plane trees.
 
-- **Fixture and supply repairs**, including **[toilet repair](/service-offerings/toilet-repair)**, in older downtown and Seabright homes where shutoff valves are seized or missing
-- **[Water heater installation](/service-offerings/water-heater-installation)** for tank and tankless units, including seismic strapping and expansion tanks when the house needs them
+- **[Fixture installation](/service-offerings/fixture-installation)** and **[toilet repair](/service-offerings/toilet-repair)** in older downtown and Seabright homes where shutoff valves are seized or missing, plus **[shower repair](/service-offerings/shower-installation-and-repair)** and **[garbage disposal installation](/service-offerings/garbage-disposal-installation)**
+- **[Water heater installation](/service-offerings/water-heater-installation)** for tank and **[tankless](/service-offerings/tankless-water-heater-installation)** units, including seismic strapping and expansion tanks when the house needs them
 - **[Drain cleaning](/service-offerings/drain-cleaning)**, **[hydro jetting](/service-offerings/hydro-jetting)**, and **[sewer camera inspection](/service-offerings/sewer-camera-inspection)** for kitchen and main lines affected by grease, roots, or settling on sloped lots
 - **[Leak detection](/service-offerings/leak-detection)** under slabs and in crawlspaces common on the Westside and near Neary Lagoon
 - **[Pipe repair and replacement](/service-offerings/pipe-repair-and-replacement)** when indoor corrosion or low pressure shows up building-wide
@@ -50,6 +50,7 @@ Where a Santa Cruz parcel is still on a tank and drainfield, Wade's installs and
 - [Engineered septic installation](/service-offerings/engineered-septic-system-installation) when slope or setbacks mean a conventional gravity field will not meet county standards
 - [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
 - [Septic tank inspection](/service-offerings/septic-tank-inspection-and-assessment) when backups, odors, or a sale question point at the tank and field
+- [Leach field repair](/service-offerings/septic-tank-leach-field-repair-and-replacement) when wet ground or odors sit over the drainfield
 - [Septic inspection at sale](/santa-cruz-septic-inspection-at-sale) when you are selling a remaining tank
 
 Santa Cruz County Environmental Health requires a sewage disposal permit to install, construct, upgrade, enlarge, replace, repair, abandon, or destroy an onsite wastewater treatment system. We do not replace the engineer, and we do not pump tanks. If you are selling a remaining septic parcel, see [septic inspection at sale](/santa-cruz-septic-inspection-at-sale). If you are buying or remodeling, knowing whether you are on sewer or septic changes budget and timeline. We can help clarify what is on your parcel before you commit to a major project. Side-by-side context is in [conventional versus engineered septic](/compare/conventional-vs-engineered-septic).
@@ -58,7 +59,7 @@ Santa Cruz County Environmental Health requires a sewage disposal permit to inst
 
 Santa Cruz's marine layer keeps soils damp much of the year. That moisture feeds root growth toward sewer and septic lines, especially on wooded streets between the San Lorenzo River and the freeway. Winter storms push debris into outdoor cleanouts and can expose undersized drainage where downspouts tie into older yard systems. The [winter plumbing checklist](/winter-plumbing-checklist-santa-cruz-homes) covers shutoffs, hose bibs, and drainage for coastal homes.
 
-Salt air accelerates corrosion on exterior hose bibs and some tank hardware near the coast. High-turnover rentals (common near the beach and campus) often see garbage disposals pushed past their limits and water heaters die early from heavy use. We document what we see so property managers and owners can plan maintenance instead of repeating the same repair.
+Salt air accelerates corrosion on exterior hose bibs and some tank hardware near the coast. High-turnover rentals (common near the beach and campus) often see [garbage disposals](/service-offerings/garbage-disposal-installation) pushed past their limits and water heaters die early from heavy use. Creek-side and low Westside crawl spaces that stay wet after storms are a [sump pump](/service-offerings/sump-pump-installation) look, not a septic pump-out. We document what we see so property managers and owners can plan maintenance instead of repeating the same repair.
 
 Nearby hubs: [Live Oak](/service-area/live-oak-ca-plumbing-septic-services), [Twin Lakes](/service-area/twin-lakes-ca-plumbing-septic-services), [Pasatiempo](/service-area/pasatiempo-ca-plumbing-septic-services), and [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services).
 
