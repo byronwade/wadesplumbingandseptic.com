@@ -23,7 +23,9 @@ Felton plumbing often traces back to age, roots, and a long private line from th
 
 - **[Pipe repair and replacement](/service-offerings/pipe-repair-and-replacement)** on aging indoor supply
 - **[Water line repair](/service-offerings/water-line-repair-and-installation)** on the owner-side run from the meter to the house
-- **[Drain cleaning](/service-offerings/drain-cleaning)**, **[hydro jetting](/service-offerings/hydro-jetting)**, **[sewer camera inspection](/service-offerings/sewer-camera-inspection)**, and **[trenchless sewer line replacement](/service-offerings/trenchless-sewer-line-replacement)** when redwood roots find clay or Orangeburg pipe
+- **[Drain cleaning](/service-offerings/drain-cleaning)**, **[hydro jetting](/service-offerings/hydro-jetting)**, **[drain line inspection](/service-offerings/drain-line-inspection)**, **[sewer camera inspection](/service-offerings/sewer-camera-inspection)**, and **[trenchless sewer line replacement](/service-offerings/trenchless-sewer-line-replacement)** when redwood roots find clay or Orangeburg pipe
+- **[Septic system upgrades](/service-offerings/septic-tank-system-upgrades)** when occupancy or an ADU changes the permitted tank-and-field layout; Wade's installs with your engineer and does not pump tanks
+- **[Water filtration](/service-offerings/water-filtration-system-installation)** when a well or SLVWD-Felton supply needs a filter on the line you already have
 - **[Water heater installation](/service-offerings/water-heater-installation)** and **[tankless installation](/service-offerings/tankless-water-heater-installation)** for garage, closet, and exterior tanks
 - **[Leak detection](/service-offerings/leak-detection)** in homes with additions stitched together over decades
 - **[Fixture installation](/service-offerings/fixture-installation)**, **[shower repair](/service-offerings/shower-installation-and-repair)**, **[toilet repair](/service-offerings/toilet-repair)**, and **[garbage disposal installation](/service-offerings/garbage-disposal-installation)** for kitchen and bath remodels in older floor plans

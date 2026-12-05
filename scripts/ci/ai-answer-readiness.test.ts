@@ -51,6 +51,18 @@ import {
 	sumpPumpPermitFaq,
 	garbageDisposalFaq,
 	garbageDisposalPermitFaq,
+	commercialDrainCleaningFaq,
+	commercialDrainCleaningPermitFaq,
+	greaseTrapCleaningFaq,
+	greaseTrapCleaningPermitFaq,
+	waterFiltrationFaq,
+	waterFiltrationPermitFaq,
+	backflowTestingFaq,
+	backflowTestingPermitFaq,
+	septicUpgradeFaq,
+	septicUpgradePermitFaq,
+	drainLineInspectionFaq,
+	drainLineInspectionPermitFaq,
 	factsFaqs,
 	septicDesignVersusInstallFaq,
 	septicInstallPermitFaq,
@@ -373,6 +385,55 @@ test("home and facts answer tankless, leach field, shower, fixture, sump, and di
 	assert.match(sumpPumpPermitFaq().answer, /drainage piping is installed/)
 	assert.match(garbageDisposalFaq().answer, /garbage disposals/)
 	assert.match(garbageDisposalPermitFaq().answer, /fixture work/)
+})
+
+test("home and facts answer commercial drain, grease trap, filtration, backflow, upgrade, and drain camera questions", () => {
+	const pairs: Array<[ReturnType<typeof commercialDrainCleaningFaq>, number]> =
+		[
+			[commercialDrainCleaningFaq(), 42],
+			[commercialDrainCleaningPermitFaq(), 43],
+			[greaseTrapCleaningFaq(), 44],
+			[greaseTrapCleaningPermitFaq(), 45],
+			[waterFiltrationFaq(), 46],
+			[waterFiltrationPermitFaq(), 47],
+			[backflowTestingFaq(), 48],
+			[backflowTestingPermitFaq(), 49],
+			[septicUpgradeFaq(), 50],
+			[septicUpgradePermitFaq(), 51],
+			[drainLineInspectionFaq(), 52],
+			[drainLineInspectionPermitFaq(), 53],
+		]
+	for (const [faq, index] of pairs) {
+		assert.ok(
+			faq.answer.includes("1087260") || /permit/i.test(faq.question),
+			faq.question,
+		)
+		assert.ok(faq.answer.includes(siteConfig.phone), faq.answer)
+		assert.doesNotMatch(faq.answer, /24\/7|same-day|Satisfaction guaranteed/)
+		assert.equal(faqs[index]?.question, faq.question, faq.question)
+		assert.equal(factsFaqs()[index]?.question, faq.question, faq.question)
+	}
+	assert.match(commercialDrainCleaningFaq().answer, /cleans commercial drains/)
+	assert.match(
+		commercialDrainCleaningPermitFaq().answer,
+		/not a pipe replacement/,
+	)
+	assert.match(greaseTrapCleaningFaq().answer, /FOG interceptors/)
+	assert.match(greaseTrapCleaningPermitFaq().answer, /not a pipe replacement/)
+	assert.match(waterFiltrationFaq().answer, /water filters/)
+	assert.match(
+		waterFiltrationPermitFaq().answer,
+		/treating equipment is installed/,
+	)
+	assert.match(
+		backflowTestingFaq().answer,
+		/tests backflow prevention assemblies/,
+	)
+	assert.match(backflowTestingPermitFaq().answer, /not a pipe replacement/)
+	assert.match(septicUpgradeFaq().answer, /does not pump tanks/)
+	assert.match(septicUpgradePermitFaq().answer, /sewage disposal permit/)
+	assert.match(drainLineInspectionFaq().answer, /interior drain lines/)
+	assert.match(drainLineInspectionPermitFaq().answer, /not a pipe replacement/)
 })
 
 test("homepage water heater FAQ matches DOE storage and tankless lifespan", () => {

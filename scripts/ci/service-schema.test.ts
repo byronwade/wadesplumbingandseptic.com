@@ -80,10 +80,8 @@ test("service FAQs use section headings that the page and schema can discover", 
 	assert.deepEqual(nested, [], "FAQ sections must use H2 headings")
 
 	const expected = new Map([
-		["commercial-drain-cleaning", 3],
 		["septic-system-abandonment", 3],
 		["septic-system-certification", 3],
-		["septic-tank-system-upgrades", 3],
 	])
 	for (const [slug, count] of expected) {
 		const service = services.find((item) => item.slug === slug)
@@ -1440,6 +1438,255 @@ test("garbage disposal FAQ schema covers towns, permit, septic, and quote", () =
 		"Env-ThinkBeforeYouFlush",
 		"Env-FOG-Fats-Oil-Grease",
 		"how-care-your-septic-system",
+	])
+})
+
+test("commercial drain FAQ schema covers towns, permit, FOG, and quote", () => {
+	const { service, visible, schema } = visibleFaqsFor(
+		"commercial-drain-cleaning",
+	)
+	const who = visible.find((faq) =>
+		/who does commercial drain cleaning/i.test(faq.question),
+	)
+	assert.ok(who, "commercial drain page should say who does the work")
+	assert.match(who.answer, /1087260/)
+	assert.match(who.answer, /selected nearby foothill/)
+	const permit = visible.find((faq) =>
+		/need a permit to clear a commercial drain/i.test(faq.question),
+	)
+	assert.ok(permit, "commercial drain page should answer the permit question")
+	assert.match(permit.answer, /not a pipe replacement/)
+	const pumping = visible.find((faq) =>
+		/septic tank pumping/i.test(faq.question),
+	)
+	assert.ok(pumping)
+	assert.match(pumping.answer, /^No\./)
+	const quote = visible.find((faq) => /quote/i.test(faq.question))
+	assert.ok(quote)
+	assert.match(quote.answer, /Quotes are free\. Flat-rate pricing/)
+	const names = schema.mainEntity.map((entry) => entry.name)
+	assert.ok(names.includes(who.question), names.join(" | "))
+	assert.ok(names.includes(permit.question), names.join(" | "))
+	assert.ok(
+		visible.length >= 7,
+		`expected a full FAQ set, got ${visible.length}`,
+	)
+	assertRefreshedServiceGuards(service, [
+		"When is a Plumbing Permit Required",
+		"Env-FOG-Fats-Oil-Grease",
+		"Env-ThinkBeforeYouFlush",
+		"sanitary-sewer-overflow",
+	])
+})
+
+test("grease trap FAQ schema covers towns, permit, not-pumping, and quote", () => {
+	const { service, visible, schema } = visibleFaqsFor("grease-trap-cleaning")
+	const who = visible.find((faq) =>
+		/who cleans grease traps/i.test(faq.question),
+	)
+	assert.ok(who, "grease trap page should say who does the work")
+	assert.match(who.answer, /1087260/)
+	assert.match(who.answer, /selected nearby foothill/)
+	const permit = visible.find((faq) =>
+		/need a permit to clean a grease trap/i.test(faq.question),
+	)
+	assert.ok(permit, "grease trap page should answer the permit question")
+	assert.match(permit.answer, /not a pipe replacement/)
+	const pumping = visible.find((faq) =>
+		/septic tank pumping/i.test(faq.question),
+	)
+	assert.ok(pumping)
+	assert.match(pumping.answer, /^No\./)
+	assert.match(pumping.answer, /does not pump tanks/)
+	const quote = visible.find((faq) => /quote/i.test(faq.question))
+	assert.ok(quote)
+	assert.match(quote.answer, /Quotes are free\. Flat-rate pricing/)
+	const names = schema.mainEntity.map((entry) => entry.name)
+	assert.ok(names.includes(who.question), names.join(" | "))
+	assert.ok(names.includes(permit.question), names.join(" | "))
+	assert.ok(
+		visible.length >= 7,
+		`expected a full FAQ set, got ${visible.length}`,
+	)
+	assertRefreshedServiceGuards(service, [
+		"When is a Plumbing Permit Required",
+		"Env-FOG-Fats-Oil-Grease",
+		"how-care-your-septic-system",
+	])
+})
+
+test("water filtration FAQ schema covers towns, permit, no water test, and quote", () => {
+	const { service, visible, schema } = visibleFaqsFor(
+		"water-filtration-system-installation",
+	)
+	const who = visible.find((faq) =>
+		/who installs water filtration systems/i.test(faq.question),
+	)
+	assert.ok(who, "filtration page should say who does the work")
+	assert.match(who.answer, /1087260/)
+	assert.match(who.answer, /selected nearby foothill/)
+	const permit = visible.find((faq) =>
+		/need a permit to install a water filter/i.test(faq.question),
+	)
+	assert.ok(permit, "filtration page should answer the permit question")
+	assert.match(permit.answer, /treating equipment is installed/)
+	const testWater = visible.find((faq) =>
+		/test my water before installing a filter/i.test(faq.question),
+	)
+	assert.ok(testWater)
+	assert.match(testWater.answer, /^No\./)
+	assert.match(testWater.answer, /does not test water/)
+	const discharge = visible.find((faq) =>
+		/filter discharge go to my septic system/i.test(faq.question),
+	)
+	assert.ok(discharge)
+	assert.match(discharge.answer, /^No\./)
+	const quote = visible.find((faq) => /quote/i.test(faq.question))
+	assert.ok(quote)
+	assert.match(quote.answer, /Quotes are free\. Flat-rate pricing/)
+	const names = schema.mainEntity.map((entry) => entry.name)
+	assert.ok(names.includes(who.question), names.join(" | "))
+	assert.ok(names.includes(permit.question), names.join(" | "))
+	assert.ok(
+		visible.length >= 7,
+		`expected a full FAQ set, got ${visible.length}`,
+	)
+	assertRefreshedServiceGuards(service, [
+		"When is a Plumbing Permit Required",
+		"epa.gov/ccr",
+		"Water-Hardness",
+		"OWTSRepairUpgrades",
+	])
+})
+
+test("backflow testing FAQ schema covers towns, permit, water system, and quote", () => {
+	const { service, visible, schema } = visibleFaqsFor(
+		"backflow-prevention-testing",
+	)
+	const who = visible.find((faq) =>
+		/who tests backflow prevention assemblies/i.test(faq.question),
+	)
+	assert.ok(who, "backflow page should say who does the work")
+	assert.match(who.answer, /1087260/)
+	assert.match(who.answer, /selected nearby foothill/)
+	assert.doesNotMatch(who.answer, /certified/i)
+	const permit = visible.find((faq) =>
+		/need a permit to test a backflow assembly/i.test(faq.question),
+	)
+	assert.ok(permit, "backflow page should answer the permit question")
+	assert.match(permit.answer, /not a pipe replacement/)
+	const whose = visible.find((faq) =>
+		/who decides if my test results count/i.test(faq.question),
+	)
+	assert.ok(whose)
+	assert.match(whose.answer, /water system/)
+	const pumping = visible.find((faq) =>
+		/septic tank pumping/i.test(faq.question),
+	)
+	assert.ok(pumping)
+	assert.match(pumping.answer, /^No\./)
+	const quote = visible.find((faq) => /quote/i.test(faq.question))
+	assert.ok(quote)
+	assert.match(quote.answer, /Quotes are free\. Flat-rate pricing/)
+	const names = schema.mainEntity.map((entry) => entry.name)
+	assert.ok(names.includes(who.question), names.join(" | "))
+	assert.ok(names.includes(permit.question), names.join(" | "))
+	assert.ok(
+		visible.length >= 7,
+		`expected a full FAQ set, got ${visible.length}`,
+	)
+	assertRefreshedServiceGuards(service, [
+		"When is a Plumbing Permit Required",
+		"cross-connection-control-policy-handbook",
+		"Backflow%20Prevention%20Device%20Testers",
+		"Archive/ViewFile/Item/141",
+	])
+})
+
+test("septic upgrade FAQ schema covers towns, permit, engineer, and quote", () => {
+	const { service, visible, schema } = visibleFaqsFor(
+		"septic-tank-system-upgrades",
+	)
+	const intro = service.body.split(/^## /m)[0] ?? ""
+	assert.match(intro, /does not pump tanks/)
+	assert.match(intro, /engineer/)
+	const who = visible.find((faq) =>
+		/who installs septic system upgrades/i.test(faq.question),
+	)
+	assert.ok(who, "upgrade page should say who does the work")
+	assert.match(who.answer, /1087260/)
+	assert.match(who.answer, /selected nearby foothill/)
+	assert.match(who.answer, /does not pump tanks/)
+	const permit = visible.find((faq) =>
+		/need a permit to upgrade a septic system/i.test(faq.question),
+	)
+	assert.ok(permit, "upgrade page should answer the permit question")
+	assert.match(permit.answer, /sewage disposal permit/)
+	const design = visible.find((faq) =>
+		/who designs the upgrade/i.test(faq.question),
+	)
+	assert.ok(design)
+	assert.match(design.answer, /does not replace the engineer/)
+	const pumping = visible.find((faq) =>
+		/include tank pumping/i.test(faq.question),
+	)
+	assert.ok(pumping)
+	assert.match(pumping.answer, /^No\./)
+	const quote = visible.find((faq) => /quote/i.test(faq.question))
+	assert.ok(quote)
+	assert.match(quote.answer, /Quotes are free\. Flat-rate pricing/)
+	const names = schema.mainEntity.map((entry) => entry.name)
+	assert.ok(names.includes(who.question), names.join(" | "))
+	assert.ok(names.includes(permit.question), names.join(" | "))
+	assert.ok(
+		visible.length >= 7,
+		`expected a full FAQ set, got ${visible.length}`,
+	)
+	assertRefreshedServiceGuards(service, [
+		"OWTSRepairUpgrades",
+		"QualifiedProfessionals",
+		"MaintenanceofanOWTS",
+	])
+})
+
+test("drain line inspection FAQ schema covers towns, permit, page split, and quote", () => {
+	const { service, visible, schema } = visibleFaqsFor("drain-line-inspection")
+	const who = visible.find((faq) =>
+		/who does drain line inspections/i.test(faq.question),
+	)
+	assert.ok(who, "drain line page should say who does the work")
+	assert.match(who.answer, /1087260/)
+	assert.match(who.answer, /selected nearby foothill/)
+	const permit = visible.find((faq) =>
+		/need a permit to camera a drain line/i.test(faq.question),
+	)
+	assert.ok(permit, "drain line page should answer the permit question")
+	assert.match(permit.answer, /not a pipe replacement/)
+	const split = visible.find((faq) =>
+		/same as a sewer camera inspection/i.test(faq.question),
+	)
+	assert.ok(split)
+	assert.match(split.answer, /^No\./)
+	assert.match(split.answer, /building sewer/)
+	const pumping = visible.find((faq) =>
+		/septic tank pumping/i.test(faq.question),
+	)
+	assert.ok(pumping)
+	assert.match(pumping.answer, /^No\./)
+	const quote = visible.find((faq) => /quote/i.test(faq.question))
+	assert.ok(quote)
+	assert.match(quote.answer, /Quotes are free\. Flat-rate pricing/)
+	const names = schema.mainEntity.map((entry) => entry.name)
+	assert.ok(names.includes(who.question), names.join(" | "))
+	assert.ok(names.includes(permit.question), names.join(" | "))
+	assert.ok(
+		visible.length >= 7,
+		`expected a full FAQ set, got ${visible.length}`,
+	)
+	assertRefreshedServiceGuards(service, [
+		"When is a Plumbing Permit Required",
+		"Env-ThinkBeforeYouFlush",
+		"sanitary-sewer-overflow",
 	])
 })
 

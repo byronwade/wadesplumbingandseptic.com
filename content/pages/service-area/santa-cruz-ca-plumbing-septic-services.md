@@ -23,7 +23,9 @@ Santa Cruz plumbing runs the gamut: galvanized supply in pre-war Victorians, pol
 
 - **[Fixture installation](/service-offerings/fixture-installation)** and **[toilet repair](/service-offerings/toilet-repair)** in older downtown and Seabright homes where shutoff valves are seized or missing, plus **[shower repair](/service-offerings/shower-installation-and-repair)** and **[garbage disposal installation](/service-offerings/garbage-disposal-installation)**
 - **[Water heater installation](/service-offerings/water-heater-installation)** for tank and **[tankless](/service-offerings/tankless-water-heater-installation)** units, including seismic strapping and expansion tanks when the house needs them
-- **[Drain cleaning](/service-offerings/drain-cleaning)**, **[hydro jetting](/service-offerings/hydro-jetting)**, and **[sewer camera inspection](/service-offerings/sewer-camera-inspection)** for kitchen and main lines affected by grease, roots, or settling on sloped lots
+- **[Drain cleaning](/service-offerings/drain-cleaning)**, **[hydro jetting](/service-offerings/hydro-jetting)**, **[drain line inspection](/service-offerings/drain-line-inspection)**, and **[sewer camera inspection](/service-offerings/sewer-camera-inspection)** for kitchen and main lines affected by grease, roots, or settling on sloped lots
+- **[Commercial drain cleaning](/service-offerings/commercial-drain-cleaning)** and **[grease trap cleaning](/service-offerings/grease-trap-cleaning)** for restaurant and mixed-use kitchens
+- **[Water filtration](/service-offerings/water-filtration-system-installation)** and **[backflow prevention testing](/service-offerings/backflow-prevention-testing)** when the water system or the house supply calls for it
 - **[Leak detection](/service-offerings/leak-detection)** under slabs and in crawlspaces common on the Westside and near Neary Lagoon
 - **[Pipe repair and replacement](/service-offerings/pipe-repair-and-replacement)** when indoor corrosion or low pressure shows up building-wide
 - **[Water line repair](/service-offerings/water-line-repair-and-installation)** when the leak is the buried run from the meter

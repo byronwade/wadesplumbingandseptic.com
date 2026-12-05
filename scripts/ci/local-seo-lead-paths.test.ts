@@ -574,6 +574,75 @@ test("FAQ page answers are direct and match FAQPage pairs", () => {
 	)
 	assert.ok(disposalPermit, "FAQ should answer the disposal permit question")
 	assert.match(disposalPermit.answer, /fixture work/)
+	const commercial = pairs.find((pair) =>
+		/who does commercial drain cleaning/i.test(pair.question),
+	)
+	assert.ok(commercial, "FAQ should say who does commercial drain cleaning")
+	assert.match(commercial.answer, /commercial drain cleaning/)
+	const commercialPermit = pairs.find((pair) =>
+		/need a permit to clear a commercial drain/i.test(pair.question),
+	)
+	assert.ok(
+		commercialPermit,
+		"FAQ should answer the commercial drain permit question",
+	)
+	assert.match(commercialPermit.answer, /not a pipe replacement/)
+	const grease = pairs.find((pair) =>
+		/who cleans grease traps/i.test(pair.question),
+	)
+	assert.ok(grease, "FAQ should say who cleans grease traps")
+	assert.match(grease.answer, /grease trap cleaning/)
+	const greasePermit = pairs.find((pair) =>
+		/need a permit to clean a grease trap/i.test(pair.question),
+	)
+	assert.ok(greasePermit, "FAQ should answer the grease trap permit question")
+	assert.match(greasePermit.answer, /not a pipe replacement/)
+	const filtration = pairs.find((pair) =>
+		/who installs water filtration systems/i.test(pair.question),
+	)
+	assert.ok(filtration, "FAQ should say who installs water filtration")
+	assert.match(filtration.answer, /water filtration system installation/)
+	const filtrationPermit = pairs.find((pair) =>
+		/need a permit to install a water filter/i.test(pair.question),
+	)
+	assert.ok(
+		filtrationPermit,
+		"FAQ should answer the water filter permit question",
+	)
+	assert.match(filtrationPermit.answer, /treating equipment is installed/)
+	const backflow = pairs.find((pair) =>
+		/who tests backflow prevention assemblies/i.test(pair.question),
+	)
+	assert.ok(backflow, "FAQ should say who tests backflow assemblies")
+	assert.match(backflow.answer, /backflow prevention testing/)
+	const backflowPermit = pairs.find((pair) =>
+		/need a permit to test a backflow assembly/i.test(pair.question),
+	)
+	assert.ok(backflowPermit, "FAQ should answer the backflow permit question")
+	assert.match(backflowPermit.answer, /not a pipe replacement/)
+	const drainLine = pairs.find((pair) =>
+		/who does drain line inspections/i.test(pair.question),
+	)
+	assert.ok(drainLine, "FAQ should say who does drain line inspections")
+	assert.match(drainLine.answer, /drain line inspection/)
+	const drainLinePermit = pairs.find((pair) =>
+		/need a permit to camera a drain line/i.test(pair.question),
+	)
+	assert.ok(drainLinePermit, "FAQ should answer the drain line permit question")
+	assert.match(drainLinePermit.answer, /not a pipe replacement/)
+	const upgrade = pairs.find((pair) =>
+		/who installs septic system upgrades/i.test(pair.question),
+	)
+	assert.ok(upgrade, "FAQ should say who installs septic upgrades")
+	assert.match(upgrade.answer, /septic system upgrades/)
+	const upgradePermit = pairs.find((pair) =>
+		/need a permit to upgrade a septic system/i.test(pair.question),
+	)
+	assert.ok(
+		upgradePermit,
+		"FAQ should answer the septic upgrade permit question",
+	)
+	assert.match(upgradePermit.answer, /sewage disposal permit/)
 	const leach = pairs.find((pair) =>
 		/who repairs leach fields/i.test(pair.question),
 	)

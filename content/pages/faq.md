@@ -159,6 +159,46 @@ Wade's Plumbing & Septic installs and replaces garbage disposals for Santa Cruz 
 
 In unincorporated Santa Cruz County, installing or replacing a disposal is fixture work. Santa Cruz County Building Permits requires a plumbing permit when a fixture is installed, altered, repaired, or replaced, unless the California Plumbing Code or County ordinance exempts the work. Confirm the rule with your city if you live in Santa Cruz, Capitola, Scotts Valley, or Watsonville. Details are on the [garbage disposal installation](/service-offerings/garbage-disposal-installation) page.
 
+### Who does commercial drain cleaning in Santa Cruz County?
+
+Wade's Plumbing & Septic cleans commercial drains for Santa Cruz County restaurants, shops, and offices. See [commercial drain cleaning](/service-offerings/commercial-drain-cleaning). Quotes are free. Call [831.225.4344](tel:+18312254344) Monday to Friday, 9:00 AM to 5:00 PM.
+
+### Do I need a permit to clear a commercial drain in Santa Cruz County?
+
+Clearing a clog through an existing fixture or cleanout is not a pipe replacement. Santa Cruz County Building Permits requires a plumbing permit when drainage piping is installed, altered, repaired, or replaced, unless the California Plumbing Code or County ordinance exempts the work. Confirm the rule with your city if you live in Santa Cruz, Capitola, Scotts Valley, or Watsonville. Details are on the [commercial drain cleaning](/service-offerings/commercial-drain-cleaning) page.
+
+### Who cleans grease traps in Santa Cruz County?
+
+Wade's Plumbing & Septic cleans grease traps and FOG interceptors for Santa Cruz County restaurants and commercial kitchens. See [grease trap cleaning](/service-offerings/grease-trap-cleaning). Quotes are free. Call [831.225.4344](tel:+18312254344) Monday to Friday, 9:00 AM to 5:00 PM.
+
+### Do I need a permit to clean a grease trap in Santa Cruz County?
+
+Cleaning an existing interceptor is not a pipe replacement. Santa Cruz County Building Permits requires a plumbing permit when drainage piping or a fixture is installed, altered, repaired, or replaced, unless the California Plumbing Code or County ordinance exempts the work. Confirm the rule with your city if you live in Santa Cruz, Capitola, Scotts Valley, or Watsonville. Details are on the [grease trap cleaning](/service-offerings/grease-trap-cleaning) page.
+
+### Who installs water filtration systems in Santa Cruz County?
+
+Wade's Plumbing & Septic installs whole-house and point-of-use water filters for Santa Cruz County homes. See [water filtration system installation](/service-offerings/water-filtration-system-installation). Quotes are free. Call [831.225.4344](tel:+18312254344) Monday to Friday, 9:00 AM to 5:00 PM.
+
+### Do I need a permit to install a water filter in Santa Cruz County?
+
+In unincorporated Santa Cruz County, yes, when treating equipment is installed. Santa Cruz County Building Permits requires a plumbing permit when water heating or treating equipment is installed, altered, repaired, or replaced, unless the California Plumbing Code or County ordinance exempts the work. Confirm the rule with your city if you live in Santa Cruz, Capitola, Scotts Valley, or Watsonville. Details are on the [water filtration system installation](/service-offerings/water-filtration-system-installation) page.
+
+### Who tests backflow prevention assemblies in Santa Cruz County?
+
+Wade's Plumbing & Septic tests backflow prevention assemblies for Santa Cruz County properties. See [backflow prevention testing](/service-offerings/backflow-prevention-testing). Quotes are free. Call [831.225.4344](tel:+18312254344) Monday to Friday, 9:00 AM to 5:00 PM.
+
+### Do I need a permit to test a backflow assembly in Santa Cruz County?
+
+Testing an existing assembly is not a pipe replacement. Santa Cruz County Building Permits requires a plumbing permit when plumbing is installed, altered, repaired, or replaced, unless the California Plumbing Code or County ordinance exempts the work. Confirm the rule with your city if you live in Santa Cruz, Capitola, Scotts Valley, or Watsonville. Details are on the [backflow prevention testing](/service-offerings/backflow-prevention-testing) page.
+
+### Who does drain line inspections in Santa Cruz County?
+
+Wade's Plumbing & Septic cameras interior drain lines for Santa Cruz County homes. See [drain line inspection](/service-offerings/drain-line-inspection). Quotes are free. Call [831.225.4344](tel:+18312254344) Monday to Friday, 9:00 AM to 5:00 PM.
+
+### Do I need a permit to camera a drain line in Santa Cruz County?
+
+Running a camera through an existing cleanout is not a pipe replacement. Santa Cruz County Building Permits requires a plumbing permit when drainage piping is installed, altered, repaired, or replaced, unless the California Plumbing Code or County ordinance exempts the work. Confirm the rule with your city if you live in Santa Cruz, Capitola, Scotts Valley, or Watsonville. Details are on the [drain line inspection](/service-offerings/drain-line-inspection) page.
+
 ## Septic questions
 
 ### Who installs septic systems in Santa Cruz County?
@@ -200,6 +240,14 @@ Wade's Plumbing & Septic repairs and replaces leach fields in Santa Cruz County 
 ### Do I need a permit to repair or replace a leach field in Santa Cruz County?
 
 Yes, for replacement, and often for repair. Santa Cruz County Environmental Health requires a sewage disposal permit to install, construct, upgrade, enlarge, replace, repair, abandon, or destroy an onsite wastewater treatment system. Perc tests and the design come from a qualified professional. Wade's installs to the permitted plan. Details are on the [septic leach field repair](/service-offerings/septic-tank-leach-field-repair-and-replacement) page. Wade's does not pump tanks.
+
+### Who installs septic system upgrades in Santa Cruz County?
+
+Wade's Plumbing & Septic installs septic system upgrades for Santa Cruz County homes with your engineer. See [septic system upgrades](/service-offerings/septic-tank-system-upgrades). We do not pump tanks. Quotes are free. Call [831.225.4344](tel:+18312254344).
+
+### Do I need a permit to upgrade a septic system in Santa Cruz County?
+
+Yes. Santa Cruz County Environmental Health requires a sewage disposal permit to install, construct, upgrade, enlarge, replace, repair, abandon, or destroy an onsite wastewater treatment system. Perc tests and the design come from a qualified professional. Wade's installs to the permitted plan. Details are on the [septic system upgrades](/service-offerings/septic-tank-system-upgrades) page. Wade's does not pump tanks.
 
 ### Who inspects septic tanks in Santa Cruz County?
 

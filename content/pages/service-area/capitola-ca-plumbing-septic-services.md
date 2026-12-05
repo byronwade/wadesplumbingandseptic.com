@@ -21,7 +21,10 @@ Wade's Plumbing & Septic is family-owned, Santa Cruz County-based, and licensed 
 
 Village work is often about access and salt air, not just pipe age. Exterior hose bibs, tankless venting, and outdoor showers take a beating from marine air. Older laterals under narrow streets can back up when roots or grease from mixed-use buildings reach the public sewer. We document what we find so owners and HOA boards can decide whether a jetting job is enough or the line needs replacement.
 
-- **[Drain cleaning](/service-offerings/drain-cleaning)**, **[hydro jetting](/service-offerings/hydro-jetting)**, and **[sewer camera inspection](/service-offerings/sewer-camera-inspection)** for kitchen and main-line backups in mixed-use Village buildings
+- **[Drain cleaning](/service-offerings/drain-cleaning)**, **[hydro jetting](/service-offerings/hydro-jetting)**, **[drain line inspection](/service-offerings/drain-line-inspection)**, and **[sewer camera inspection](/service-offerings/sewer-camera-inspection)** for kitchen and main-line backups in mixed-use Village buildings
+- **[Commercial drain cleaning](/service-offerings/commercial-drain-cleaning)** and **[grease trap cleaning](/service-offerings/grease-trap-cleaning)** for Village restaurants
+- **[Backflow prevention testing](/service-offerings/backflow-prevention-testing)** when Soquel Creek or another billed water system asks for an assembly test
+- **[Water filtration](/service-offerings/water-filtration-system-installation)** when the house needs a filter on the supply it already has, not a softener sales pitch
 - **[Leak detection](/service-offerings/leak-detection)** in condos and stacked units where a leak can affect the unit below
 - **[Pipe repair and replacement](/service-offerings/pipe-repair-and-replacement)** on aging galvanized and copper supply
 - **[Trenchless sewer line replacement](/service-offerings/trenchless-sewer-line-replacement)** when a camera shows the owner lateral under a short Village lot has failed

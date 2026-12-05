@@ -3,6 +3,7 @@ import test from "node:test"
 
 import {
 	blockingScriptSrcs,
+	scriptSrcs,
 	canonicalHref,
 	classifyHref,
 	extractIds,
@@ -106,6 +107,13 @@ test("blocking script helper ignores async, defer, module, and nomodule", () => 
 		<script src="/e.js"></script>
 	`
 	assert.deepEqual(blockingScriptSrcs(html), ["/e.js"])
+	assert.deepEqual(scriptSrcs(html), [
+		"/a.js",
+		"/b.js",
+		"/c.js",
+		"/d.js",
+		"/e.js",
+	])
 })
 
 test("visible page text ignores JSON-LD and decodes quotes in FAQ copy", () => {

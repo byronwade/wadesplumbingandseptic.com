@@ -221,6 +221,17 @@ export function hasInterFontPreload(html: string) {
 	return false
 }
 
+/** Every external script src on the document, including module and async. */
+export function scriptSrcs(html: string) {
+	const srcs: string[] = []
+	for (const match of html.matchAll(/<script\b([^>]*)>/gi)) {
+		const open = match[1] ?? ""
+		const src = attr(open, "src")
+		if (src) srcs.push(src)
+	}
+	return srcs
+}
+
 /** Script src values that can delay first paint (no async, defer, module, or nomodule). */
 export function blockingScriptSrcs(html: string) {
 	const srcs: string[] = []
