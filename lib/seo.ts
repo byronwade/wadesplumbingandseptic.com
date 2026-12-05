@@ -272,6 +272,7 @@ export function localBusinessJsonLd(
 		knowsAbout: [
 			"Plumbing repair",
 			"Septic systems",
+			"Septic inspection",
 			"Drain cleaning",
 			"Water heaters",
 			"Septic system installation",

@@ -424,15 +424,15 @@ async function main() {
 		retiredAlias.response.status !== 301
 	) {
 		issues.push(
-			`/services/septic-pumping: expected redirect to /service-offerings/septic-tank-maintenance-and-care, got ${retiredAlias.response.status}`,
+			`/services/septic-pumping: expected redirect to /service-offerings/septic-tank-inspection-and-assessment, got ${retiredAlias.response.status}`,
 		)
 	} else if (
 		!(retiredAlias.location ?? "").includes(
-			"/service-offerings/septic-tank-maintenance-and-care",
+			"/service-offerings/septic-tank-inspection-and-assessment",
 		)
 	) {
 		issues.push(
-			`/services/septic-pumping: redirected to ${retiredAlias.location} instead of /service-offerings/septic-tank-maintenance-and-care`,
+			`/services/septic-pumping: redirected to ${retiredAlias.location} instead of /service-offerings/septic-tank-inspection-and-assessment`,
 		)
 	}
 

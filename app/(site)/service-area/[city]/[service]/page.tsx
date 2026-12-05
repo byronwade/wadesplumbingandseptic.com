@@ -53,9 +53,13 @@ export async function generateMetadata({
 
 	if (!page || !location) return {}
 
+	const issue = page.commonIssues[0]!.replace(/\.$/, "")
+	const septicNote = isSepticWork(page.serviceTitle)
+		? " We do not pump tanks."
+		: ""
 	return buildPageMetadata({
 		title: `${page.serviceTitle} in ${location.name}, CA`,
-		description: `${page.serviceTitle} for ${location.name} homes: ${page.commonIssues[0]!.replace(/\.$/, "")}. Quotes are free. Call 831.225.4344 ${weekdayHoursPhrase()}.`,
+		description: `${page.serviceTitle} for ${location.name} homes.${septicNote} ${issue}. Quotes are free. Call 831.225.4344 ${weekdayHoursPhrase()}.`,
 		pathname: cityServicePath(city, service),
 		image: "/images/locations/santa-cruz-plumber.webp",
 	})

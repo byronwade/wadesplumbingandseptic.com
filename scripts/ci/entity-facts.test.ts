@@ -785,6 +785,19 @@ test("canonical origin is the www plumbing domain, never wadesinc.io", () => {
 	assert.equal(businessId.startsWith(`${siteConfig.url}/`), true)
 })
 
+test("schema and maintenance copy do not advertise tank pumping", () => {
+	const about = localBusinessJsonLd().knowsAbout
+	assert.ok(about.includes("Septic inspection"))
+	assert.ok(!about.some((item: string) => /pumping/i.test(item)))
+	const source = fs.readFileSync(
+		"content/services/septic-tank-maintenance-and-care.md",
+		"utf8",
+	)
+	assert.match(source, /title: Septic Inspection and Filter Care/)
+	assert.match(source, /We do not pump[\s\n]+tanks/)
+	assert.doesNotMatch(source, /title:.*[Pp]umping/)
+})
+
 test("wadesinc.io hosts 301 to the www origin with path and query", async () => {
 	const { default: nextConfig } = await import("../../next.config")
 	const { LEGACY_SITE_HOSTS } = await import("../../config/redirects")
@@ -850,10 +863,33 @@ test("legacy /services/{slug} aliases redirect to /service-offerings/{slug}", as
 	}
 })
 
+test("pumping aliases 308 to inspection, not a pumping service page", async () => {
+	const { default: nextConfig } = await import("../../next.config")
+	for (const source of [
+		"/santa-cruz/septic-pumping",
+		"/service-offerings/septic-tank-cleaning-and-pumping",
+		"/services/septic-tank-cleaning-and-pumping",
+	]) {
+		const response = await unstable_getResponseFromNextConfig({
+			url: `https://example.com${source}`,
+			nextConfig,
+		})
+		assert.equal(response.status, 308, source)
+		assert.equal(
+			response.headers.get("location"),
+			"https://example.com/service-offerings/septic-tank-inspection-and-assessment",
+			source,
+		)
+	}
+})
+
 test("retired /services/{slug} aliases skip the extra hop", async () => {
 	const { default: nextConfig } = await import("../../next.config")
 	for (const [slug, destination] of [
-		["septic-pumping", "/service-offerings/septic-tank-maintenance-and-care"],
+		[
+			"septic-pumping",
+			"/service-offerings/septic-tank-inspection-and-assessment",
+		],
 		["hydro-jetting-for-drain-clearing", "/service-offerings/hydro-jetting"],
 		["septic-installation", "/service-offerings/septic-system-installation"],
 	]) {
@@ -901,6 +937,14 @@ test("legacy expert-tip article redirects preserve destinations and query string
 		[
 			"emergency-septic-solutions-santa-cruz",
 			"/service-offerings/septic-tank-repair-and-replacement",
+		],
+		[
+			"septic-pumping-essentials-santa-cruz",
+			"/service-offerings/septic-tank-inspection-and-assessment",
+		],
+		[
+			"understanding-the-cost-of-septic-pumping-in-santa-cruz-county",
+			"/service-offerings/septic-tank-inspection-and-assessment",
 		],
 	]) {
 		const response = await unstable_getResponseFromNextConfig({

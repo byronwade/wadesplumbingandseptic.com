@@ -59,10 +59,13 @@ const RETIRED_SERVICE_SLUGS = [
 		"shower-head-replacement",
 		"/service-offerings/shower-installation-and-repair",
 	],
-	["septic-pumping", "/service-offerings/septic-tank-maintenance-and-care"],
+	[
+		"septic-pumping",
+		"/service-offerings/septic-tank-inspection-and-assessment",
+	],
 	[
 		"septic-tank-cleaning-and-pumping",
-		"/service-offerings/septic-tank-maintenance-and-care",
+		"/service-offerings/septic-tank-inspection-and-assessment",
 	],
 	["septic-installation", "/service-offerings/septic-system-installation"],
 	["commercial-repairs", "/service-offerings/commercial-plumbing-maintenance"],
@@ -123,11 +126,11 @@ export const siteRedirects: SiteRedirect[] = [
 		// Wade's installs septic systems and does not offer tank pumping.
 		[
 			"septic-pumping-essentials-santa-cruz",
-			"/the-complete-guide-to-septic-system-maintenance",
+			"/service-offerings/septic-tank-inspection-and-assessment",
 		],
 		[
 			"understanding-the-cost-of-septic-pumping-in-santa-cruz-county",
-			"/the-complete-guide-to-septic-system-maintenance",
+			"/service-offerings/septic-tank-inspection-and-assessment",
 		],
 	].flatMap(([slug, destination]) => [
 		{ source: `/${slug}`, destination, permanent: true },
@@ -325,7 +328,7 @@ export const siteRedirects: SiteRedirect[] = [
 	},
 	{
 		source: "/santa-cruz/septic-pumping",
-		destination: "/service-offerings/septic-tank-maintenance-and-care",
+		destination: "/service-offerings/septic-tank-inspection-and-assessment",
 		permanent: true,
 	},
 	...["felton", "boulder-creek", "mount-hermon", "la-selva-beach"].map(
