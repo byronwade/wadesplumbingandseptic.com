@@ -1,14 +1,17 @@
 ---
-title: "Zayante, CA Plumbing & Septic Services"
+title: "Plumber in Zayante: septic inspection"
+heroTitle: "Plumber in Zayante for septic inspection and engineered systems"
 description: >-
-  Zayante plumbing and septic for forest roads, SLVWD Olympia-well water, and
-  canyon tanks. County permits. Wade's, CSLB #1087260. Call 831.225.4344.
+  Plumbing and septic inspection in Zayante, plus engineered septic
+  systems. Call 831.225.4344. Quotes are free.
 eyebrow: "Zayante, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: Remote redwood roads and rural homes in the Zayante area of Santa Cruz County
-updated: "2026-12-04"
+updated: "2026-12-05"
 ---
+
+Need a plumber in Zayante, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Zayante does not show up the same way on every map. The name covers homes off East Zayante Road, Old Felton Road, and side lanes that branch into forest, places where GPS confidence drops and the tank lid sits under duff and fir needles. Housing mixes full-time canyon homes, guest cabins, and workshops added over time to systems that were never designed for extra fixtures.
 

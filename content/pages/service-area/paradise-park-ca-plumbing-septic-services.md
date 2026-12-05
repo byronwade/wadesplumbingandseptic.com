@@ -1,14 +1,17 @@
 ---
-title: "Paradise Park, CA Plumbing & Septic Services"
+title: "Plumber in Paradise Park: septic inspection"
+heroTitle: "Plumber in Paradise Park for septic inspection and engineered systems"
 description: >-
-  Paradise Park plumbing and septic for San Lorenzo River cabins and onsite
-  systems. County permits. Wade's. Call 831.225.4344.
+  Plumbing and septic inspection in Paradise Park, plus engineered septic
+  systems. Call 831.225.4344. Quotes are free.
 eyebrow: "Paradise Park, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp
 imageAlt: San Lorenzo River corridor cabins near Paradise Park, Santa Cruz County
 updated: "2026-12-05"
 ---
+
+Need a plumber in Paradise Park, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Paradise Park is a private river-corridor community off Highway 9, just north of [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services) and south of [Felton](/service-area/felton-ca-plumbing-septic-services). Cabins sit close together among redwoods along the San Lorenzo River. Access is through a private entrance. Plumbing and septic work has to account for tight lots, older cabin piping, and onsite wastewater.
 

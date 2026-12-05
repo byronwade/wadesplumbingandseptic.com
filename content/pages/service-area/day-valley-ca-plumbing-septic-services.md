@@ -1,14 +1,17 @@
 ---
-title: "Day Valley, CA Plumbing & Septic Services"
+title: "Plumber in Day Valley: septic inspection"
+heroTitle: "Plumber in Day Valley for septic inspection and engineered systems"
 description: >-
-  Day Valley plumbing and septic for oak-hill lots, Central Water District, and
-  onsite systems. Wade's, CSLB #1087260. Call 831.225.4344.
+  Plumbing and septic inspection in Day Valley, plus engineered septic
+  systems. Call 831.225.4344. Quotes are free.
 eyebrow: "Day Valley, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp
 imageAlt: Oak-studded hills and equestrian properties in Day Valley, Santa Cruz County
 updated: "2026-12-05"
 ---
+
+Need a plumber in Day Valley, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Day Valley is oak-covered hill country between [Aptos](/service-area/aptos-ca-plumbing-septic-services) and the Santa Cruz Mountains: winding lanes, horse properties, and homes set back from Day Valley Road, Cox Road, and Pleasant Valley Road. This is not suburban Aptos. Private septic systems, long supply runs, and barn plumbing are central to how parcels function.
 

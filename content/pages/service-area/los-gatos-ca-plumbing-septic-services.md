@@ -1,14 +1,18 @@
 ---
-title: "Los Gatos, CA Plumbing & Septic Services"
+title: "Plumber in Los Gatos (selected addresses)"
+heroTitle: "Plumber in Los Gatos for selected foothill addresses"
 description: >-
-  Selected Los Gatos foothill plumbing and septic near the Santa Cruz County
-  line. Confirm address. Wade's. Call 831.225.4344.
+  Selected Los Gatos foothill addresses only. Plumbing and septic
+  inspection, plus engineered systems. Confirm the address. Call
+  831.225.4344.
 eyebrow: "Los Gatos, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: Santa Cruz Mountains foothills near Los Gatos, California
 updated: "2026-12-05"
 ---
+
+Need a plumber on a selected Los Gatos foothill address, a septic inspection, or an engineered septic system? Confirm the address first, then call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Los Gatos is a Santa Clara County town on the east slope of the Santa Cruz Mountains, at the west edge of the Santa Clara Valley. Wade's Plumbing & Septic lists selected Los Gatos addresses because they sit near the Santa Cruz County line, not because this site claims townwide or countywide Santa Clara County coverage. Confirm the address before we schedule. Downtown Los Gatos, east-of-101 addresses, and jobs outside the selected foothill area are outside this listing.
 

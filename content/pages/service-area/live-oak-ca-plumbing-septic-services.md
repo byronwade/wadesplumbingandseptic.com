@@ -1,14 +1,17 @@
 ---
-title: "Live Oak, CA Plumbing & Septic Services"
+title: "Plumber in Live Oak: septic inspection"
+heroTitle: "Plumber in Live Oak for septic inspection and engineered systems"
 description: >-
-  Live Oak plumbing and septic for unincorporated lots. County building, SCCSD
-  sewer, remaining tanks. Wade's, CSLB #1087260. Call 831.225.4344.
+  Plumbing and septic inspection in Live Oak, plus engineered septic
+  systems. Call 831.225.4344. Quotes are free.
 eyebrow: "Live Oak, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: Mid-county residential streets typical of Live Oak neighborhoods
-updated: "2026-12-04"
+updated: "2026-12-05"
 ---
+
+Need a plumber in Live Oak, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Live Oak sits between Santa Cruz and Capitola without being either city. It is unincorporated Santa Cruz County: county building permits, county sanitation on many streets, and remaining septic parcels that never connected when the sewer main went in a block over. 17th Avenue, Portola, and the grid toward [Twin Lakes](/service-area/twin-lakes-ca-plumbing-septic-services) mix postwar cottages, 1970s infill, and ADUs squeezed onto lots that were never designed for a second kitchen.
 

@@ -1,14 +1,17 @@
 ---
-title: "Scotts Valley, CA Plumbing & Septic Services"
+title: "Plumber in Scotts Valley: septic inspection"
+heroTitle: "Plumber in Scotts Valley for septic inspection and engineered systems"
 description: >-
-  Scotts Valley plumbing and septic for Granite Creek and hillside lots. City
-  building, SVWD or SLVWD water. Wade's, CSLB #1087260. Call 831.225.4344.
+  Plumbing and septic inspection in Scotts Valley, plus engineered septic
+  systems. Call 831.225.4344. Quotes are free.
 eyebrow: "Scotts Valley, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: Redwood hillside near Scotts Valley residential neighborhoods
-updated: "2026-12-04"
+updated: "2026-12-05"
 ---
+
+Need a plumber in Scotts Valley, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Scotts Valley reads suburban on a map but behaves like a mountain town once you leave the Highway 17 corridor. Granite Creek, Skypark, and the neighborhoods threading toward [Mount Hermon](/service-area/mount-hermon-ca-plumbing-septic-services) and [Felton](/service-area/felton-ca-plumbing-septic-services) mix 1970s tract homes, 1990s builds, and wooded lots where the sewer main ends and septic responsibility begins. Elevation and pine-redwood root systems shape plumbing problems as much as pipe age.
 

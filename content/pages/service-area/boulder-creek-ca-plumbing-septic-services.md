@@ -1,14 +1,17 @@
 ---
-title: "Boulder Creek, CA Plumbing & Septic Services"
+title: "Plumber in Boulder Creek: septic inspection"
+heroTitle: "Plumber in Boulder Creek for septic inspection and engineered systems"
 description: >-
-  Boulder Creek plumbing and septic for upstream SLVWD lots, hillside tanks,
-  and canyon homes. County permits. Wade's, CSLB #1087260. Call 831.225.4344.
+  Plumbing and septic inspection in Boulder Creek, plus engineered septic
+  systems. Call 831.225.4344. Quotes are free.
 eyebrow: "Boulder Creek, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp
 imageAlt: Boulder Creek redwood canyon and San Lorenzo River upstream of Felton
-updated: "2026-12-04"
+updated: "2026-12-05"
 ---
+
+Need a plumber in Boulder Creek, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Highway 9 keeps climbing past Ben Lomond, and Boulder Creek is where the San Lorenzo Valley turns genuinely rural. Mailboxes sit farther apart. Driveways switchback. Housing mixes village lots near the highway, canyon homes toward Brookdale, and ridge parcels that burned in the CZU Lightning Complex and came back under current plumbing and septic rules. Two acres on the same road can have completely different soils.
 

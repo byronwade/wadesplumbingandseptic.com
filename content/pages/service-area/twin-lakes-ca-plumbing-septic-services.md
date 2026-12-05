@@ -1,14 +1,17 @@
 ---
-title: "Twin Lakes, CA Plumbing & Septic Services"
+title: "Plumber in Twin Lakes: septic inspection"
+heroTitle: "Plumber in Twin Lakes for septic inspection and engineered systems"
 description: >-
-  Twin Lakes plumbing and septic for East Cliff beach lots, salt air, sewer grid
-  and remaining tanks. Wade's, CSLB #1087260. Call 831.225.4344.
+  Plumbing and septic inspection in Twin Lakes, plus engineered septic
+  systems. Call 831.225.4344. Quotes are free.
 eyebrow: "Twin Lakes, CA"
 order: 50
 image: /images/locations/santa-cruz-plumber.webp
 imageAlt: Twin Lakes coastal community between Santa Cruz and Capitola
-updated: "2026-12-04"
+updated: "2026-12-05"
 ---
+
+Need a plumber in Twin Lakes, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Twin Lakes is easy to miss on a commute, until a winter storm pushes surf close to the beach flats or a summer rental week ends with a plumbing surprise. Sandwiched between [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services) and [Capitola](/service-area/capitola-ca-plumbing-septic-services), this small beach neighborhood mixes narrow ocean-side lots, modest single-story homes, and a few properties climbing the bluff where wastewater setups change with elevation.
 

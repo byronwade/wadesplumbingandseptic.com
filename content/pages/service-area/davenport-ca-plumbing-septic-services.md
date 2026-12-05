@@ -1,14 +1,17 @@
 ---
-title: "Davenport, CA Plumbing & Septic Services"
+title: "Plumber in Davenport: septic inspection"
+heroTitle: "Plumber in Davenport for septic inspection and engineered systems"
 description: >-
-  Davenport plumbing and septic for Highway 1 cottages, county water and sewer
-  in town, hillside tanks. Wade's, CSLB #1087260. Call 831.225.4344.
+  Plumbing and septic inspection in Davenport, plus engineered septic
+  systems. Call 831.225.4344. Quotes are free.
 eyebrow: "Davenport, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
-imageAlt: "Coastal North Coast landscape near Davenport, California along Highway 1"
-updated: "2026-12-04"
+imageAlt: Coastal North Coast landscape near Davenport, California along Highway 1
+updated: "2026-12-05"
 ---
+
+Need a plumber in Davenport, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Davenport sits on Highway 1 where the Santa Cruz Mountains meet the Pacific: fog, winter wind, and a scatter of homes from village cottages to hillside ranches looking down on the ocean. The village is not Felton with a salt-air discount. Metal corrodes faster. Marine clay shifts. Some lots connect to a county sanitation district that also treats drinking water. Others still run a tank and drainfield on the bluff or the dairy flats.
 

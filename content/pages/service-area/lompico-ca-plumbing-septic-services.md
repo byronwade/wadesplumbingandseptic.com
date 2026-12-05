@@ -1,14 +1,17 @@
 ---
-title: "Lompico, CA Plumbing & Septic Services"
+title: "Plumber in Lompico: septic inspection"
+heroTitle: "Plumber in Lompico for septic inspection and engineered systems"
 description: >-
-  Lompico plumbing and septic for private-road canyon homes, SLVWD water, and
-  onsite systems. County permits. Wade's, CSLB #1087260. Call 831.225.4344.
+  Plumbing and septic inspection in Lompico, plus engineered septic
+  systems. Call 831.225.4344. Quotes are free.
 eyebrow: "Lompico, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp
 imageAlt: Rural forest roads and mountain homes in the Lompico community near Zayante
-updated: "2026-12-04"
+updated: "2026-12-05"
 ---
+
+Need a plumber in Lompico, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Lompico is a Santa Cruz County place you commit to. The road in, homes set back among madrone and redwood, and parcels that were never meant for tract-housing infrastructure. There is no city sewer main at the corner. Your tank and drainfield are the wastewater utility. When they fail, you are not calling a municipal crew.
 

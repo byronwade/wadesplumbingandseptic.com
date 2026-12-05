@@ -1,14 +1,17 @@
 ---
-title: "Pasatiempo, CA Plumbing & Septic Services"
+title: "Plumber in Pasatiempo: septic inspection"
+heroTitle: "Plumber in Pasatiempo for septic inspection and engineered systems"
 description: >-
-  Pasatiempo plumbing and septic for hillside golf-course lots, CSA 10 sewer
-  pockets, remaining tanks. Wade's, CSLB #1087260. Call 831.225.4344.
+  Plumbing and septic inspection in Pasatiempo, plus engineered septic
+  systems. Call 831.225.4344. Quotes are free.
 eyebrow: "Pasatiempo, CA"
 order: 50
 image: /images/locations/santa-cruz-plumber.webp
 imageAlt: Pasatiempo hillside homes overlooking the golf course in Santa Cruz County
-updated: "2026-12-04"
+updated: "2026-12-05"
 ---
+
+Need a plumber in Pasatiempo, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Pasatiempo is a hillside community built around Pasatiempo Golf Club: winding roads, custom homes with canyon and fairway views, and a character distinct from both [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services) below and [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services) above. Two houses on the same hillside can have completely different wastewater setups. A named County Service Area collects sewer for Rolling Woods and Woods Cove. Many other lots still treat their own wastewater.
 

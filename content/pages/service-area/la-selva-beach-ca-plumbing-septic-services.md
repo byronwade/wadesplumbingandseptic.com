@@ -1,14 +1,17 @@
 ---
-title: "La Selva Beach, CA Plumbing & Septic Services"
+title: "Plumber in La Selva Beach: septic inspection"
+heroTitle: "Plumber in La Selva Beach for septic inspection and engineered systems"
 description: >-
-  La Selva Beach plumbing and septic for Soquel Creek water, coastal lots, and
-  remaining tanks. County permits. Wade's, CSLB #1087260. Call 831.225.4344.
+  Plumbing and septic inspection in La Selva Beach, plus engineered septic
+  systems. Call 831.225.4344. Quotes are free.
 eyebrow: "La Selva Beach, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp
 imageAlt: La Selva Beach coastal community with wooded residential lots
-updated: "2026-12-04"
+updated: "2026-12-05"
 ---
+
+Need a plumber in La Selva Beach, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 La Selva Beach trades boardwalk crowds for a quieter stretch of coast: surf in the morning, fog by afternoon, and streets from beach-adjacent homes near San Andreas Road to wooded lots blending toward [Corralitos](/service-area/corralitos-ca-plumbing-septic-services) and [Watsonville](/service-area/watsonville-ca-plumbing-septic-services). Housing ranges from mid-century beach houses to larger parcels where the tank is as important as the water heater.
 

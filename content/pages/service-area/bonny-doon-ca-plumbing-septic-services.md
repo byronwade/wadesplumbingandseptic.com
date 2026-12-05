@@ -1,16 +1,17 @@
 ---
-title: "Bonny Doon, CA Plumbing & Septic Services"
+title: "Plumber in Bonny Doon: septic inspection"
+heroTitle: "Plumber in Bonny Doon for septic inspection and engineered systems"
 description: >-
-  Bonny Doon plumbing and septic for ridge lots, wells or city water, and
-  engineered systems. County permits. Wade's, CSLB #1087260. Call 831.225.4344.
+  Plumbing and septic inspection in Bonny Doon, plus engineered septic
+  systems. Call 831.225.4344. Quotes are free.
 eyebrow: "Bonny Doon, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
-imageAlt: >-
-  Bonny Doon ridge roads, vineyards, and redwood forest in the Santa Cruz
-  Mountains
-updated: "2026-12-04"
+imageAlt: Bonny Doon ridge roads, vineyards, and redwood forest in the Santa Cruz Mountains
+updated: "2026-12-05"
 ---
+
+Need a plumber in Bonny Doon, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Bonny Doon is ridge country. Pine Flat Road, Bonny Doon Road, and Empire Grade mean switchbacks, ocean glimpses through fog, and properties where the driveway is the first logistics problem. Housing mixes homesteads, vineyard and orchard parcels, and post-CZU rebuilds with new interior plumbing still tied to older site utilities. Flat leach fields are rare.
 
