@@ -244,6 +244,85 @@ const deepTowns = [
 			"owts_policy.html",
 		],
 	},
+	{
+		file: "amesti-ca-plumbing-septic-services.md",
+		unique: "Pinto Lake Amesti Road remaining septic lots still use",
+		sources: [
+			"FreedomCountySanitationDistrict",
+			"CSA-12-MSR-Adopted-Version.pdf",
+			"LocalAgencyManagementProgram",
+			"owts_policy.html",
+		],
+	},
+	{
+		file: "day-valley-ca-plumbing-septic-services.md",
+		unique: "Day Valley Road equestrian lots still use",
+		sources: [
+			"centralwaterdistrict.us.com",
+			"Day Valley Road",
+			"LocalAgencyManagementProgram",
+			"owts_policy.html",
+		],
+	},
+	{
+		file: "interlaken-ca-plumbing-septic-services.md",
+		unique:
+			"Interlaken lots outside the Salsipuedes Sanitary District still use",
+		sources: [
+			"salsipuedessanitary.specialdistrict.org",
+			"LocalAgencyManagementProgram",
+			"owts_policy.html",
+		],
+	},
+	{
+		file: "las-lomas-ca-plumbing-septic-services.md",
+		unique:
+			"Las Lomas lots outside the Pajaro County Sanitation District still use",
+		sources: [
+			"calwater.com/ccrs/sln-ll-2024",
+			"pajaro-county-sanitation-district",
+			"monterey-county-local-agency-management-program-lamp",
+			"owts_policy.html",
+		],
+		owtsNeedle:
+			"countyofmonterey.gov/government/departments-a-h/health/environmental-health/environmental-health-review/onsite-wastewater-treatment-systems",
+	},
+	{
+		file: "paradise-park-ca-plumbing-septic-services.md",
+		unique: "Paradise Park river-corridor cabin lots still use",
+		sources: [
+			"4.16_Utilities%20DEIR.pdf",
+			"slvwd.com/169/About-Us",
+			"LocalAgencyManagementProgram",
+			"owts_policy.html",
+		],
+	},
+	{
+		file: "los-gatos-ca-plumbing-septic-services.md",
+		unique:
+			"Los Gatos hillside lots still on septic use Santa Clara County Environmental Health",
+		sources: [
+			"losgatosca.gov/209/Permit-Applications",
+			"sjwater.com/media",
+			"SCC_OWTS_D_LAMP_8-29-2014.pdf",
+			"owts_policy.html",
+		],
+		owtsNeedle:
+			"deh.santaclaracounty.gov/land-use/apply-onsite-wastewater-treatment-system-owts",
+	},
+	{
+		file: "saratoga-ca-plumbing-septic-services.md",
+		unique:
+			"Saratoga western hillside lots still on septic use Santa Clara County Environmental Health",
+		sources: [
+			"saratoga.ca.us/698/Frequently-Asked-Questions",
+			"Saratoga-Outside-Agency-List",
+			"SCC_OWTS_D_LAMP_8-29-2014.pdf",
+			"owts_policy.html",
+		],
+		owtsNeedle:
+			"deh.santaclaracounty.gov/land-use/apply-onsite-wastewater-treatment-system-owts",
+	},
 ] as const
 
 // City pages answer the questions people ask assistants about their town.
@@ -287,10 +366,13 @@ test("deep town hubs keep distinct local facts, six to eight FAQs, and sources",
 		assert.match(content, /Get a Free Quote/, town.file)
 		assert.match(content, /does not pump/, town.file)
 		assert.match(content, /^## Sources$/m, town.file)
-		assert.match(
-			content,
-			/scceh\.com\/NewHome\/Programs\/LandUse\/OWTSNewDevelopment/,
-			town.file,
+		const owtsNeedle =
+			"owtsNeedle" in town
+				? town.owtsNeedle
+				: "scceh.com/NewHome/Programs/LandUse/OWTSNewDevelopment"
+		assert.ok(
+			content.includes(owtsNeedle),
+			`${town.file} missing ${owtsNeedle}`,
 		)
 		assert.match(
 			content,

@@ -1,78 +1,98 @@
 ---
-title: Day Valley, CA Plumbing & Septic Services
-description: "Plumbing and septic for Day Valley, CA: equestrian lots and oak hills between Aptos and the Santa Cruz Mountains. Wade's. 831.225.4344."
-eyebrow: Day Valley, CA
+title: "Day Valley, CA Plumbing & Septic Services"
+description: >-
+  Day Valley plumbing and septic for oak-hill lots, Central Water District, and
+  onsite systems. Wade's, CSLB #1087260. Call 831.225.4344.
+eyebrow: "Day Valley, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp
 imageAlt: Oak-studded hills and equestrian properties in Day Valley, Santa Cruz County
-updated: "2026-12-04"
+updated: "2026-12-05"
 ---
 
-Day Valley occupies the oak-covered hills between Aptos and the Santa Cruz Mountains, a landscape of winding roads, horse properties, larger residential lots, and homes built to blend into the woodland rather than dominate it. Day Valley Road and connecting lanes serve a community where septic systems, private wells, and barn plumbing are as common as suburban sewer lines are elsewhere.
+Day Valley is oak-covered hill country between [Aptos](/service-area/aptos-ca-plumbing-septic-services) and the Santa Cruz Mountains: winding lanes, horse properties, and homes set back from Day Valley Road, Cox Road, and Pleasant Valley Road. This is not suburban Aptos. Private septic systems, long supply runs, and barn plumbing are central to how parcels function.
 
-Wade's Plumbing & Septic serves Day Valley homeowners who need a contractor comfortable on steep driveways, long lateral runs, and septic layouts designed for multi-acre parcels. We work throughout Santa Cruz County and understand the hill-country conditions that shape plumbing and septic work here.
+Wade's Plumbing & Septic is a family-owned Santa Cruz County contractor (CSLB #1087260). We serve Day Valley homeowners who need a team comfortable with steep driveways, long laterals, and septic layouts sized for larger households and accessory structures. Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free. Wade's does not pump septic tanks.
 
-## Plumbing services in Day Valley
+## Plumbing Wade's does in Day Valley
 
-Day Valley homes range from modest ranch houses on wooded lots to custom estates with guest houses, barns, and irrigated pastures. Water may travel significant distance from a well house or storage tank to the main residence. Drain lines on hillside lots depend on proper slope and venting, problems that show up as gurgling fixtures or slow drains when those fundamentals are compromised.
+Homes here range from modest ranch houses on wooded lots to custom places with guest houses, barns, and irrigated pasture. Water may travel a long distance from a well house or district meter to the main residence. Drain lines on hillside lots depend on slope and venting.
 
-We regularly assist Day Valley residents with:
+- **[Pipe repair and replacement](/service-offerings/pipe-repair-and-replacement)** on long supply runs to barns and guest units
+- **[Drain cleaning](/service-offerings/drain-cleaning)** and **[hydro jetting](/service-offerings/hydro-jetting)** for kitchen, bath, and floor drains
+- **[Water heater installation](/service-offerings/water-heater-installation)** for main residences and detached structures
+- **[Leak detection](/service-offerings/leak-detection)** on underground runs through crawlspaces and open land
+- **Camera inspection** of laterals compromised by oak roots or soil movement
 
-- Leak detection and repair on supply lines running through crawlspaces and slabs
-- [Drain cleaning](/service-offerings/drain-cleaning), snaking, and [hydro jetting](/service-offerings/hydro-jetting) for kitchen, bath, and floor drains
-- Water heater repair and replacement, including units serving detached structures
-- Well pressure issues affecting fixture performance throughout the home
-- Fixture and appliance hookups during remodels and barn conversions
-- Camera inspection of sewer laterals affected by oak root intrusion or soil movement
+Horse properties add wash racks, automatic waterers, and tack-room plumbing on lines separate from the house. We identify which system is failing before opening walls or digging in the wrong place.
 
-Equestrian properties add complexity, wash racks, tack room sinks, and automatic waterers on separate lines from the house. We trace which system serves which building so repairs target the right pipe.
+## County permits, Central Water District, septic as the default
 
-## Septic services in Day Valley
+Day Valley is unincorporated. Plumbing permits go through **Santa Cruz County Building Permits**, not a city building department. County Building Permits says a plumbing permit is required when plumbing, gas or drainage piping, a fixture, or water heating or treatment equipment is installed, altered, repaired, or replaced, unless an exemption applies. A plumbing permit is required to replace a water heater. We pull the permit for the work we do.
 
-Septic is the standard in Day Valley. Lot sizes often allow conventional gravity systems, but slopes, rock outcrops, and setback requirements from wells and creeks can push designs toward engineered solutions. Older systems may predate current county standards and lack risers, effluent filters, or accurate as-built drawings.
+Drinking water for published Day Valley Road addresses is **Central Water District**. Santa Cruz LAFCO's Central Water District service review lists the main roads in the district as Freedom Boulevard, Day Valley Road, Cox Road, Pleasant Valley Road, Hames Road, and Valencia Road. The district's capital-improvement list includes Day Valley Road water-main replacement. The district's fiscal year 2025 annual report describes a five-square-mile service area in the foothills east of Aptos and says the district is almost entirely dependent upon septic systems. Rural lots also use private wells. Confirm the name on your bill.
 
-Our Day Valley septic services include:
+The Santa Cruz County Sanitation District collects sewer for Live Oak, Capitola, and portions of Aptos and Soquel. Day Valley is not on that list. Day Valley Road equestrian lots still use Santa Cruz County Environmental Health for septic permits. County Environmental Health requires a sewage disposal permit to install, construct, upgrade, enlarge, replace, repair, abandon, or destroy an onsite wastewater treatment system. Those local rules sit under the county Local Agency Management Program (LAMP) and the State Water Board OWTS Policy.
 
-- Pre-sale inspections with clear documentation for buyers navigating rural parcels
-- Effluent filter service, riser installation, and alarm troubleshooting
-- Evaluation of slow drains, surfacing effluent, and persistent odors
-- Leach field assessment on sloped, wooded lots where percolation varies across the parcel
-- Repair and replacement planning with Santa Cruz County permitting in mind
+## Septic on oak hills and horse properties
 
-Horses and livestock do not connect to your septic system, but heavy hoof traffic and pasture irrigation can compact soil near drainfields and alter surface drainage. We note site conditions that may affect system performance when we visit.
+Septic is the standard here. Lot size can allow a conventional gravity field on a flatter pad. Slope, rock, well setbacks, and creek setbacks can push a replacement toward an engineered design.
 
-## Local conditions in Day Valley
+- Inspections when buying rural acreage or adding a bedroom that increases design flow
+- Drainfield troubleshooting for surfacing effluent, slow drains throughout the house, or alarms on newer systems
+- [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
+- [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems
+- [Engineered septic installation](/service-offerings/engineered-septic-system-installation) when slope, rock, or setbacks limit standard trenches
 
-Day Valley's oak woodland and seasonal creeks create a beautiful setting and real infrastructure challenges. Tree roots seek moisture in sewer laterals and septic lines. Winter storms saturate soils on north-facing slopes and can temporarily overwhelm marginal drainfields.
+Perc tests and the design come from your engineer or another qualified professional. Wade's installs to that permitted plan. We work with your engineer. We do not pump tanks. Bedroom and ADU changes are in [adding an ADU on a Santa Cruz County septic](/adding-adu-bedroom-septic-santa-cruz).
 
-Fire safety is a community priority. Exterior hose bibs, backup water supplies, and defensible-space plumbing should be tested before fire season, not assumed to work because they did last year.
+## Oak roots, pasture runoff, and nearby towns
 
-Access matters. Some Day Valley driveways are long, narrow, and steep. Service trucks and equipment need room to maneuver. Tell us about access constraints when you schedule so we arrive with the right equipment and time allowance.
-
-The area sits between Aptos flatlands and mountain communities like Corralitos and the San Lorenzo Valley. Soil and elevation change quickly; what works on a valley lot may not apply on your hillside parcel.
-
-Wade's septic work in Day Valley is system installation, including engineered systems done alongside your engineer. We do not pump tanks. Horse-property setbacks from wells and creeks are reviewed by Santa Cruz County Environmental Health's septic program before a field can be replaced.
-
-Day Valley visits commonly cover [leak detection](/service-offerings/leak-detection) on long laterals, [drain cleaning](/service-offerings/drain-cleaning) on hillside drain lines, and [engineered septic installation](/service-offerings/engineered-septic-system-installation) when rock or slope rules out a standard field.
+Oak roots find laterals and septic distribution lines on wooded lots. A drainfield in a low spot that collects runoff from uphill paddocks will struggle regardless of tank maintenance. Driveways can be long and steep. Mention access details when you call. Nearby hubs: [Aptos](/service-area/aptos-ca-plumbing-septic-services), [Aptos Hills-Larkin Valley](/service-area/aptos-hills-larkin-valley-ca-plumbing-septic-services), [Corralitos](/service-area/corralitos-ca-plumbing-septic-services), and [Soquel](/service-area/soquel-ca-plumbing-septic-services).
 
 ## Frequently Asked Questions
 
 ### Does Wade's Plumbing & Septic serve Day Valley?
 
-Yes. Wade's Plumbing & Septic serves Day Valley homeowners and works throughout Santa Cruz County, including the hill-country conditions that shape plumbing and septic work in Day Valley.
+Yes. Wade's Plumbing & Septic is a family-owned Santa Cruz County contractor (CSLB #1087260) serving Day Valley homeowners, including equestrian properties on Day Valley Road and Pleasant Valley. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
-### Do Day Valley homes usually have septic systems?
+### Do Day Valley properties have septic systems?
 
-Yes, septic is the standard in Day Valley. Septic systems, private wells, and barn plumbing are as common there as suburban sewer lines are elsewhere.
+Yes. Septic is the standard. Central Water District's annual report describes its foothill service area as almost entirely dependent upon septic systems. The Santa Cruz County Sanitation District does not list Day Valley among its collection communities. Onsite wastewater is permitted through Santa Cruz County Environmental Health.
 
-### What plumbing problems are common in Day Valley homes?
+### Who issues plumbing permits in Day Valley?
 
-Drain lines on Day Valley hillside lots depend on proper slope and venting, and problems show up as gurgling fixtures or slow drains when those fundamentals are compromised. Tree roots from the oak woodland also seek moisture in sewer laterals and septic lines.
+Santa Cruz County Building Permits. Day Valley is unincorporated, so there is no city building department. County Building Permits says a plumbing permit is required to replace a water heater and when piping, fixtures, or water-heating equipment is installed, altered, repaired, or replaced, unless an exemption applies. We pull the permit for the work we do.
 
-### What should Day Valley homeowners mention when scheduling service?
+### Who supplies drinking water in Day Valley?
 
-Some Day Valley driveways are long, narrow, and steep, so tell Wade's about access constraints when you schedule. That way the crew arrives with the right equipment and time allowance.
+Central Water District for published Day Valley Road, Cox Road, and Pleasant Valley Road addresses. Santa Cruz LAFCO lists those roads in the district. Rural lots also use private wells. Confirm the name on your bill.
 
-## Schedule service in Day Valley
+### How do horse properties affect septic drainfields in Day Valley?
 
-Call Wade's Plumbing & Septic at [831.225.4344](tel:+18312254344) for plumbing or septic service in Day Valley. We serve all of Santa Cruz County and are familiar with the Aptos hills and surrounding oak country. Quotes are free: [Get a Free Quote](/contact#quote).
+Wash-water, manure management areas, and pasture irrigation all affect how water moves across a parcel. A drainfield in a low spot that collects runoff from uphill paddocks will struggle regardless of tank maintenance.
+
+### What should Day Valley homeowners mention when they call?
+
+Driveways can be long and steep, and service trucks need adequate turnaround space. Mention access details when you call Wade's so the visit can be planned accordingly.
+
+### Does Wade's pump septic tanks in Day Valley?
+
+No. Wade's does not pump tanks. For routine pumping, contact a septic pumping company. Wade's installs and repairs septic systems with your engineer under Santa Cruz County Environmental Health permits.
+
+## Sources
+
+- Santa Cruz County Building Permits, [When is a Plumbing Permit Required?](https://cdi.santacruzcountyca.gov/UPC/BuildingPermitsSafety/BuildingPermitsIndex/FrequentlyAskedQuestionsAboutBuildingPermits/WhenisaPlumbingPermitRequired.aspx)
+- Central Water District, [Capital Improvement Projects](https://www.centralwaterdistrict.us.com/capital-improvement-projects)
+- Santa Cruz LAFCO, [Central Water District Service and Sphere of Influence Review](https://www.santacruzlafco.org/wp-content/uploads/2019/08/Central-Water-District-Review.pdf) (PDF)
+- Central Water District, [Annual Report, fiscal year ending 2025](https://www.centralwaterdistrict.us.com/files/9985738a7/Annual+Report+FYE+2025+Final++2_26-TO+PRINT+FINAL.pdf) (PDF)
+- Santa Cruz County Sanitation District, [District overview](https://cdi.santacruzcountyca.gov/PublicWorks/SewerWater/SantaCruzCountySanitationDistrict.aspx)
+- Santa Cruz County Environmental Health, [OWTS New Development](https://scceh.com/NewHome/Programs/LandUse/OWTSNewDevelopment.aspx)
+- Santa Cruz County Environmental Health, [Local Agency Management Program](https://scceh.com/NewHome/Programs/LandUse/LocalAgencyManagementProgram.aspx)
+- California State Water Resources Control Board, [Onsite Wastewater Treatment Systems (OWTS) Policy](https://www.waterboards.ca.gov/water_issues/programs/owts/owts_policy.html)
+
+## Serving Day Valley
+
+Call 831.225.4344 for plumbing or septic help in Day Valley, including nearby [Aptos](/service-area/aptos-ca-plumbing-septic-services) and [Aptos Hills-Larkin Valley](/service-area/aptos-hills-larkin-valley-ca-plumbing-septic-services). California CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System). Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday. Quotes are free.
+
+[Call 831.225.4344](tel:+18312254344) [Get a Free Quote](/contact#quote)
