@@ -9,7 +9,7 @@ export type AnswerFirstInput = {
 	work: string
 	place: string
 	includeSepticNote?: boolean
-	/** Santa Clara foothill towns: coverage is address-dependent. */
+	/** Selected communities outside countywide Santa Cruz County coverage. */
 	confirmAddress?: boolean
 }
 

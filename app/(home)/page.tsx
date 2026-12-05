@@ -27,8 +27,8 @@ import {
 	proofPoints,
 } from "@/lib/home-content"
 import { finderProblems, finderSpokes, finderTowns } from "@/lib/problem-finder"
-import { coreServiceSlugs } from "@/lib/public-facts"
 import { quoteEmailConfigured } from "@/lib/quote-request"
+import { orderedListedServices } from "@/lib/service-listings"
 import {
 	breadcrumbJsonLd,
 	buildPageMetadata,
@@ -71,20 +71,15 @@ const proofIcons: Record<(typeof proofPoints)[number]["icon"], IconComponent> =
 export default async function HomePage() {
 	const quoteEmailReady = quoteEmailConfigured()
 	const catalog = await getCollection("services")
-	const listedServices = coreServiceSlugs.flatMap((slug) => {
-		const service = catalog.find(
-			(entry) => entry.slug === slug && !entry.noindex,
-		)
-		return service
-			? [
-					{
-						slug: service.slug,
-						title: service.title,
-						description: service.description,
-					},
-				]
-			: []
-	})
+	const listedServices = orderedListedServices(
+		catalog
+			.filter((service) => !service.noindex)
+			.map((service) => ({
+				slug: service.slug,
+				title: service.title,
+				description: service.description,
+			})),
+	)
 
 	return (
 		<main id="main-content">

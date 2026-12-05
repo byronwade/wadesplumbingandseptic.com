@@ -6,10 +6,10 @@ description: >-
   & Septic.
 eyebrow: Legal
 order: 12
-updated: "2026-07-30"
+updated: "2026-12-05"
 ---
 
-Last updated: July 30, 2026
+Last updated: December 5, 2026
 
 These Terms of Service ("Terms") govern your use of
 [wadesplumbingandseptic.com](https://www.wadesplumbingandseptic.com) (the "Site"),
@@ -21,7 +21,8 @@ For how we handle personal information, see our [Privacy Policy](/privacy-policy
 ## Who we are
 
 Wade's Plumbing & Septic is a family-owned plumbing and septic contractor serving
-Santa Cruz County and selected Santa Clara County communities in California.
+Santa Cruz County, selected Los Gatos and Saratoga foothill addresses, and
+selected Las Lomas addresses in California.
 Licensed: CA CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System). Office:
 7737 Highway 9, Ben Lomond, CA 95005. Phone: [831.225.4344](tel:+18312254344).
 Email: [support@wadesinc.io](mailto:support@wadesinc.io).

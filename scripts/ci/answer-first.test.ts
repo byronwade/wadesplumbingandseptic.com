@@ -50,7 +50,7 @@ test("answer-first copy names the business, area, free quote and hours", () => {
 })
 
 test("foothill town answers require an address, not a blanket yes", () => {
-	for (const city of ["los-gatos", "saratoga"]) {
+	for (const city of ["los-gatos", "saratoga", "las-lomas"]) {
 		const location = serviceAreaLocations.find((item) => item.slug === city)
 		assert.ok(location, city)
 		assert.equal(coverageDependsOnAddress(location!), true)

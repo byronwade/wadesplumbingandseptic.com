@@ -344,7 +344,7 @@ function kindCta(kind: PageKind, fallback: ConversionFallback): KindCta {
 				title: "Ready to talk with Wade's?",
 				description:
 					pageDescription ||
-					"Call 831.225.4344 for plumbing and septic help across Santa Cruz County and selected Santa Clara County communities.",
+					"Call 831.225.4344 for plumbing and septic help across Santa Cruz County, selected Los Gatos and Saratoga foothill addresses, and selected Las Lomas addresses.",
 			}
 	}
 }

@@ -21,7 +21,7 @@ import {
 import { siteConfig } from "@/lib/site"
 
 const description =
-	"Residential plumbing, commercial plumbing, and septic installation across Santa Cruz County and selected Santa Clara County communities. Quotes are free."
+	"Plumbing, drain, and septic installation in Santa Cruz County plus selected Los Gatos, Saratoga, and Las Lomas addresses. Quotes are free."
 
 export const metadata: Metadata = buildPageMetadata({
 	title: "Plumbing & Septic Services",

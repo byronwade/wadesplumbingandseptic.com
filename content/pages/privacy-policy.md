@@ -6,10 +6,10 @@ description: >-
   in Santa Cruz County, California.
 eyebrow: Legal
 order: 11
-updated: "2026-07-30"
+updated: "2026-12-05"
 ---
 
-Last updated: July 30, 2026
+Last updated: December 5, 2026
 
 Wade's Plumbing & Septic ("Wade's," "we," "us," or "our") respects your privacy.
 This Privacy Policy explains what information we collect when you use
@@ -19,7 +19,8 @@ you have.
 
 This policy applies to our website, related online forms, phone and email
 inquiries, and job-related communications for properties we serve in Santa Cruz
-County and selected Santa Clara County communities in California. It does not
+County, selected Los Gatos and Saratoga foothill addresses, and selected Las
+Lomas addresses in California. It does not
 cover third-party websites we link to.
 
 ## Who we are

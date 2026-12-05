@@ -5,7 +5,7 @@
 	"product": {
 		"name": "Wade's Plumbing & Septic",
 		"short_name": "Wade's",
-		"one_liner": "Family-owned plumbing and septic specialists serving Santa Cruz County and nearby Santa Clara foothill communities.",
+		"one_liner": "Family-owned plumbing and septic specialists serving Santa Cruz County, selected Santa Clara foothill addresses, and selected Las Lomas addresses.",
 		"audience": "Santa Cruz County homeowners who need honest plumbing or septic guidance and a clear next step to call a qualified local crew.",
 		"category": "Residential plumbing and septic services"
 	},
@@ -70,7 +70,10 @@
 	},
 	"geo": {
 		"primary_market": "Santa Cruz County, CA",
-		"nearby": ["selected Santa Clara County foothill communities"],
+		"nearby": [
+			"selected Santa Clara County foothill addresses (Los Gatos and Saratoga)",
+			"selected Las Lomas addresses"
+		],
 		"required_local_hooks": ["Santa Cruz"]
 	},
 	"pending_review": []

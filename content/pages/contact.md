@@ -7,7 +7,7 @@ order: 7
 image: /images/team/wades-team.webp
 imageAlt: Wade's Plumbing & Septic team ready for service calls
 eyebrow: Call or Text 831.225.4344
-updated: "2026-11-29"
+updated: "2026-12-05"
 ---
 
 Call or text 831.225.4344, or email support@wadesinc.io. Quotes are free. Flat-rate pricing, quoted on site before work begins.
@@ -35,7 +35,7 @@ Best for photos, permit questions, and follow-up. Include the property address a
 Ben Lomond, CA 95005  
 Phone: [831.225.4344](tel:+18312254344)
 
-We dispatch across Santa Cruz County and selected Santa Clara County foothill communities (including Los Gatos and Saratoga, generally west of Highway 101). Confirm coverage when you call. Browse the [service areas](/service-areas) map for the full town list, or [find us on Google Maps](https://www.google.com/maps?cid=7910009961732981689).
+We dispatch across Santa Cruz County, selected Los Gatos and Saratoga foothill addresses (generally west of Highway 101), and selected Las Lomas addresses. Confirm coverage when you call. Browse the [service areas](/service-areas) map for the full town list, or [find us on Google Maps](https://www.google.com/maps?cid=7910009961732981689).
 
 ## Hours
 

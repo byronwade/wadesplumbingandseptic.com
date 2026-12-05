@@ -1,12 +1,12 @@
 ---
 title: FAQ
 description: >-
-  Direct answers to plumbing and septic questions for Santa Cruz County and
-  selected Santa Clara County homeowners, including service area, hours, and
-  what Wade's does and does not do.
+  Plumbing and septic answers for Santa Cruz County and selected Los Gatos,
+  Saratoga, and Las Lomas addresses, including hours and what Wade's does not
+  do.
 order: 4
 eyebrow: Helpful Answers
-updated: "2026-12-04"
+updated: "2026-12-05"
 ---
 
 Short answers to common plumbing and septic questions. If yours is not here, [contact us](/contact) or call [831.225.4344](tel:+18312254344).
@@ -19,7 +19,7 @@ Wade's Plumbing & Septic is a plumber and septic installer serving Santa Cruz Co
 
 ### What areas do you service?
 
-Santa Cruz County, including [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services), [Watsonville](/service-area/watsonville-ca-plumbing-septic-services), [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services), [Capitola](/service-area/capitola-ca-plumbing-septic-services), [Aptos](/service-area/aptos-ca-plumbing-septic-services), [Felton](/service-area/felton-ca-plumbing-septic-services), [Ben Lomond](/service-area/ben-lomond-ca-plumbing-septic-services), and [Boulder Creek](/service-area/boulder-creek-ca-plumbing-septic-services), plus selected [Los Gatos](/service-area/los-gatos-ca-plumbing-septic-services) and [Saratoga](/service-area/saratoga-ca-plumbing-septic-services) addresses generally west of Highway 101. See the full [service areas](/service-areas) list, or call 831.225.4344 with the street address. The [company facts](/facts) page lists hours, license, and what Wade's does not offer.
+Santa Cruz County, including [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services), [Watsonville](/service-area/watsonville-ca-plumbing-septic-services), [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services), [Capitola](/service-area/capitola-ca-plumbing-septic-services), [Aptos](/service-area/aptos-ca-plumbing-septic-services), [Felton](/service-area/felton-ca-plumbing-septic-services), [Ben Lomond](/service-area/ben-lomond-ca-plumbing-septic-services), and [Boulder Creek](/service-area/boulder-creek-ca-plumbing-septic-services), plus selected [Los Gatos](/service-area/los-gatos-ca-plumbing-septic-services) and [Saratoga](/service-area/saratoga-ca-plumbing-septic-services) foothill addresses generally west of Highway 101, and selected [Las Lomas](/service-area/las-lomas-ca-plumbing-septic-services) addresses. See the full [service areas](/service-areas) list, or call 831.225.4344 with the street address. The [company facts](/facts) page lists hours, license, and what Wade's does not offer.
 
 ### What are your business hours?
 
@@ -145,4 +145,4 @@ We are a family-owned local company that does both plumbing and septic installat
 
 ## Serving Santa Cruz County, CA
 
-Wade's Plumbing & Septic is based in Ben Lomond and works across Santa Cruz County and selected Santa Clara County communities. Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday. Call [831.225.4344](tel:+18312254344) or [Get a Free Quote](/contact#quote). If we recently finished work at your home, [Leave us a Google review](https://g.page/r/CblD5bImAMZtEAE/review). The short site address `/review` goes to the same form.
+Wade's Plumbing & Septic is based in Ben Lomond and works across Santa Cruz County, selected Los Gatos and Saratoga foothill addresses, and selected Las Lomas addresses. Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday. Call [831.225.4344](tel:+18312254344) or [Get a Free Quote](/contact#quote). If we recently finished work at your home, [Leave us a Google review](https://g.page/r/CblD5bImAMZtEAE/review). The short site address `/review` goes to the same form.

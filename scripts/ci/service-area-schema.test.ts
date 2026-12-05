@@ -5,9 +5,15 @@ import test from "node:test"
 
 import type { ContentDocument } from "../../lib/content"
 import { normalizeConversion } from "../../lib/content-conversion"
-import { serviceAreaLocations } from "../../lib/service-areas"
 import {
+	coverageDependsOnAddress,
+	serviceAreaCountyOrder,
+	serviceAreaLocations,
+} from "../../lib/service-areas"
+import {
+	areaServedDriftIssues,
 	cityNameFromServiceArea,
+	forbiddenCountywideAreaNames,
 	localBusinessJsonLd,
 	openingHoursJsonLd,
 	serviceAreaJsonLd,
@@ -47,13 +53,13 @@ test("business schema links every existing mapped community exactly once", () =>
 	}
 	// One countywide entry (Santa Cruz) plus every mapped community.
 	assert.equal(areas.length, serviceAreaLocations.length + 1)
-	assert.ok(
-		!areas.some(
-			(area) =>
-				(area as { name?: string }).name === "Santa Clara County, California",
-		),
-		"Santa Clara is covered by selected communities, never countywide",
-	)
+	assert.deepEqual(areaServedDriftIssues(areas), [])
+	for (const forbidden of forbiddenCountywideAreaNames) {
+		assert.ok(
+			!areas.some((area) => (area as { name?: string }).name === forbidden),
+			`${forbidden} is selected communities only, never countywide`,
+		)
+	}
 })
 
 test("community schema reuses its existing URL, name and county", () => {
@@ -92,6 +98,26 @@ test("Los Gatos and Saratoga are in the recorded Santa Clara county", () => {
 			"Santa Clara County, California",
 		)
 	}
+})
+
+test("Las Lomas is selected Monterey County coverage, not Santa Cruz County", () => {
+	const location = serviceAreaLocations.find(
+		(item) => item.slug === "las-lomas",
+	)
+	assert.ok(location)
+	assert.equal(location.county, "Monterey County")
+	assert.equal(coverageDependsOnAddress(location), true)
+	const document = documentFor(location.href)
+	const schema = serviceAreaJsonLd(document, cityNameFromServiceArea(document))
+	assert.equal(
+		(schema.areaServed as { containedInPlace: { name: string } })
+			.containedInPlace.name,
+		"Monterey County, California",
+	)
+	assert.equal(
+		[...new Set(serviceAreaLocations.map((item) => item.county))].sort().join(),
+		[...serviceAreaCountyOrder].slice().sort().join(),
+	)
 })
 
 test("unmapped pages never acquire an assumed county or registry entity", () => {

@@ -80,16 +80,22 @@ test("service-area markdown lists every mapped town and no extras", () => {
 
 test("contact copy only names towns already on the service-area map", () => {
 	const contact = fs.readFileSync("content/pages/contact.md", "utf8")
-	for (const outsider of ["Monterey", "Salinas", "San Jose", "Carmel"]) {
+	for (const outsider of ["Salinas", "San Jose", "Carmel"]) {
 		assert.equal(
 			contact.includes(outsider),
 			false,
 			`contact.md should not name ${outsider} as a served town`,
 		)
 	}
+	assert.equal(
+		contact.includes("Monterey County"),
+		false,
+		"contact.md must not claim countywide Monterey County coverage",
+	)
 	assert.match(contact, /service areas/)
 	assert.match(contact, /Los Gatos/)
 	assert.match(contact, /Saratoga/)
+	assert.match(contact, /Las Lomas/)
 	assert.match(contact, /Leave us a Google review/)
 	assert.doesNotMatch(contact, advertisedQuoteFormCopy)
 	const faq = fs.readFileSync("content/pages/faq.md", "utf8")

@@ -62,6 +62,7 @@ Source: ${siteConfig.url}/service-offerings/drain-cleaning`,
 		await import("../../lib/city-service-pages")
 	const { GET: llmsGet } = await import("../../app/llms.txt/route")
 	const { GET: llmsFullGet } = await import("../../app/llms-full.txt/route")
+	const { siteRedirects } = await import("../../config/redirects")
 
 	const { services, posts } = await getAllRoutes()
 	const sitemapPaths = new Set(
@@ -125,6 +126,34 @@ Source: ${siteConfig.url}/service-offerings/drain-cleaning`,
 			llmsFullHtmlPaths,
 		),
 	]
+
+	const pumpingPaths = [
+		"/service-offerings/septic-pumping",
+		"/service-offerings/septic-tank-cleaning-and-pumping",
+		"/services/septic-pumping",
+		"/septic-pumping-essentials-santa-cruz",
+	]
+	for (const path of pumpingPaths) {
+		if (sitemapPaths.has(path))
+			problems.push(`sitemap includes retired pumping URL ${path}`)
+		if (llmsHtmlPaths.has(path) || llmsPaths.has(path))
+			problems.push(`llms.txt names retired pumping URL ${path}`)
+		if (llmsFullHtmlPaths.has(path) || llmsFullPaths.has(path))
+			problems.push(`llms-full.txt names retired pumping URL ${path}`)
+	}
+
+	const staticRedirectSources = siteRedirects.flatMap((rule) => {
+		if ("has" in rule && rule.has) return []
+		const source = rule.source
+		if (source.includes(":") || source.includes("*")) return []
+		return [source]
+	})
+	for (const source of staticRedirectSources) {
+		if (sitemapPaths.has(source))
+			problems.push(`sitemap includes redirected URL ${source}`)
+		if (llmsHtmlPaths.has(source))
+			problems.push(`llms.txt names redirected URL ${source}`)
+	}
 
 	const allowedLlmsOnly = new Set(["/llms.txt", "/llms-full.txt"])
 	for (const path of llmsPaths) {

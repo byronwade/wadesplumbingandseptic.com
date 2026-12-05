@@ -10,9 +10,14 @@ import {
 	publicFactRows,
 } from "@/lib/public-facts"
 import {
+	countywideAreaName,
 	serviceAreaLocations,
 	type ServiceAreaLocation,
 } from "@/lib/service-areas"
+import {
+	orderedListedServices,
+	type ListedService,
+} from "@/lib/service-listings"
 import { siteConfig } from "@/lib/site"
 
 /** Google often truncates meta descriptions near this length. */
@@ -41,13 +46,20 @@ export const businessId = `${siteConfig.url}/#business`
 export const websiteId = `${siteConfig.url}/#website`
 
 /**
- * Santa Cruz County is served countywide. Santa Clara County coverage is
- * selected communities only, so it is never named as a whole served area.
+ * Santa Cruz County is served countywide. Santa Clara and Monterey coverage
+ * is selected communities only, so those counties are never named as a
+ * whole served AdministrativeArea.
  */
 const santaCruzCountyJsonLd = {
 	"@type": "AdministrativeArea",
-	name: "Santa Cruz County, California",
+	name: countywideAreaName("Santa Cruz County"),
 } as const
+
+/** Countywide AdministrativeArea names that must never appear in areaServed. */
+export const forbiddenCountywideAreaNames = [
+	countywideAreaName("Santa Clara County"),
+	countywideAreaName("Monterey County"),
+] as const
 
 export function absoluteUrl(pathname: string) {
 	if (pathname.startsWith("http")) return pathname
@@ -158,11 +170,7 @@ export function openingHoursJsonLd() {
 	}
 }
 
-export function listedServiceEntry(service: {
-	slug: string
-	title: string
-	description: string
-}) {
+export function listedServiceEntry(service: ListedService) {
 	return {
 		"@type": "Service",
 		name: service.title,
@@ -173,14 +181,18 @@ export function listedServiceEntry(service: {
 }
 
 /**
- * Homepage catalog of the services already named in public facts. Nested
- * Service nodes stay listings (no #service @id) so they do not duplicate the
- * bookable Service page graph or repeat the full areaServed list.
+ * Homepage catalog of live service pages. Nested Service nodes stay listings
+ * (no #service @id) so they do not duplicate the bookable Service page graph
+ * or repeat the full areaServed list. Cap is Google-practical, not a catalog
+ * of only the eight core slugs.
  */
-export function listedServicesJsonLd(
-	services: Array<{ slug: string; title: string; description: string }>,
-) {
-	const items = services.slice(0, 48)
+export const LISTED_SERVICE_CATALOG_LIMIT = 48
+
+export function listedServicesJsonLd(services: ListedService[]) {
+	const items = orderedListedServices(services).slice(
+		0,
+		LISTED_SERVICE_CATALOG_LIMIT,
+	)
 	return {
 		"@context": "https://schema.org",
 		"@type": "ItemList",
@@ -199,14 +211,18 @@ export function listedServicesJsonLd(
 }
 
 export function localBusinessJsonLd(
-	services: Array<{ slug: string; title: string; description: string }> = [],
+	services: ListedService[] = orderedListedServices(),
 ) {
+	const catalogItems = orderedListedServices(services).slice(
+		0,
+		LISTED_SERVICE_CATALOG_LIMIT,
+	)
 	const offerCatalog =
-		services.length > 0
+		catalogItems.length > 0
 			? {
 					"@type": "OfferCatalog",
 					name: "Plumbing and septic services",
-					itemListElement: services.slice(0, 48).map((service) => ({
+					itemListElement: catalogItems.map((service) => ({
 						"@type": "Offer",
 						itemOffered: listedServiceEntry(service),
 					})),
@@ -255,8 +271,9 @@ export function localBusinessJsonLd(
 			},
 		})),
 		// Every community is a full Place on this node. Santa Cruz County is
-		// also named countywide; Santa Clara County is not, because coverage
-		// there is only the listed towns.
+		// also named countywide. Santa Clara and Monterey are not, because
+		// coverage there is only the listed towns (Los Gatos, Saratoga, Las
+		// Lomas).
 		areaServed: [
 			santaCruzCountyJsonLd,
 			...serviceAreaLocations.map(serviceAreaPlaceJsonLd),
@@ -454,7 +471,8 @@ export function serviceJsonLd(
 		serviceType: options?.serviceType ?? service.category ?? "Service",
 		category: service.category,
 		// Same coverage as LocalBusiness: Santa Cruz County plus every town
-		// page already on the site, including the two Santa Clara communities.
+		// page already on the site, including selected Santa Clara foothill
+		// towns and selected Las Lomas.
 		areaServed: serviceAreasJsonLd(),
 		provider: { "@id": businessId },
 		brand: { "@type": "Brand", name: siteConfig.name },
@@ -527,7 +545,7 @@ export function serviceAreaPlaceJsonLd(location: ServiceAreaLocation) {
 		url: absoluteUrl(location.href),
 		containedInPlace: {
 			"@type": "AdministrativeArea",
-			name: `${location.county}, California`,
+			name: countywideAreaName(location.county),
 		},
 	}
 }
@@ -537,6 +555,72 @@ export function serviceAreasJsonLd() {
 		santaCruzCountyJsonLd,
 		...serviceAreaLocations.map(serviceAreaPlaceJsonLd),
 	]
+}
+
+/**
+ * areaServed must be Santa Cruz County plus every town hub, and must never
+ * name Santa Clara County or Monterey County as countywide coverage.
+ */
+export function areaServedDriftIssues(areas: unknown): string[] {
+	const issues: string[] = []
+	if (!Array.isArray(areas)) return ["areaServed is not a list"]
+
+	const names = areas.flatMap((area) => {
+		if (!area || typeof area !== "object" || !("name" in area)) return []
+		const name = (area as { name?: unknown }).name
+		return typeof name === "string" ? [name] : []
+	})
+	const expectedCounty = countywideAreaName("Santa Cruz County")
+	if (!names.includes(expectedCounty))
+		issues.push(`areaServed missing ${expectedCounty}`)
+	for (const forbidden of forbiddenCountywideAreaNames) {
+		if (names.includes(forbidden))
+			issues.push(`areaServed names ${forbidden} countywide`)
+	}
+	for (const location of serviceAreaLocations) {
+		if (!names.includes(location.name))
+			issues.push(`areaServed missing ${location.name}`)
+	}
+	const allowed = new Set([
+		expectedCounty,
+		...serviceAreaLocations.map((location) => location.name),
+	])
+	for (const name of names) {
+		if (!allowed.has(name)) issues.push(`areaServed extra ${name}`)
+	}
+	return issues
+}
+
+export function offerCatalogDriftIssues(
+	catalog: unknown,
+	services: ListedService[],
+): string[] {
+	const issues: string[] = []
+	if (!catalog || typeof catalog !== "object") {
+		return ["hasOfferCatalog missing"]
+	}
+	const items = (catalog as { itemListElement?: unknown }).itemListElement
+	if (!Array.isArray(items)) return ["hasOfferCatalog has no offers"]
+	const urls = items.flatMap((item) => {
+		if (!item || typeof item !== "object") return []
+		const offered = (item as { itemOffered?: { url?: unknown } }).itemOffered
+		const url = offered?.url
+		return typeof url === "string" ? [url] : []
+	})
+	const expected = new Set(
+		orderedListedServices(services)
+			.slice(0, LISTED_SERVICE_CATALOG_LIMIT)
+			.map((service) => `${siteConfig.url}/service-offerings/${service.slug}`),
+	)
+	for (const url of expected) {
+		if (!urls.includes(url)) issues.push(`hasOfferCatalog missing ${url}`)
+	}
+	for (const url of urls) {
+		if (!expected.has(url)) issues.push(`hasOfferCatalog extra ${url}`)
+		if (/septic-pumping|septic-tank-cleaning-and-pumping/i.test(url))
+			issues.push(`hasOfferCatalog includes retired pumping URL ${url}`)
+	}
+	return issues
 }
 
 export function serviceAreaJsonLd(document: ContentDocument, cityName: string) {

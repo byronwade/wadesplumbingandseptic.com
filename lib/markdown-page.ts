@@ -44,7 +44,9 @@ import { quoteEmailConfigured } from "@/lib/quote-request"
 import { crawlerDisallow } from "@/lib/robots"
 import {
 	coverageDependsOnAddress,
+	countyCoverageSummary,
 	locationsByCounty,
+	serviceAreaCountyOrder,
 	serviceAreaLocations,
 } from "@/lib/service-areas"
 import {
@@ -315,7 +317,7 @@ async function markdownForServicesIndex(): Promise<MarkdownPage> {
 			),
 		)
 		.join("\n")
-	const body = `Residential plumbing, commercial plumbing, and septic installation across Santa Cruz County and selected Santa Clara County communities. Quotes are free. Wade's does not pump septic tanks.
+	const body = `Residential plumbing, commercial plumbing, and septic installation across ${siteConfig.serviceArea}. Quotes are free. Wade's does not pump septic tanks.
 
 ## Categories
 
@@ -343,12 +345,18 @@ function rankedIndexMarkdown(
 }
 
 async function markdownForServiceAreas(): Promise<MarkdownPage> {
-	const santaCruz = locationsByCounty("Santa Cruz County")
-		.map((location) => listedLink(location.name, location.href))
-		.join("\n")
-	const santaClara = locationsByCounty("Santa Clara County")
-		.map((location) => listedLink(location.name, location.href))
-		.join("\n")
+	const countySections = serviceAreaCountyOrder
+		.map((county) => {
+			const towns = locationsByCounty(county)
+				.map((location) => listedLink(location.name, location.href))
+				.join("\n")
+			return `## ${county}, California
+
+${countyCoverageSummary(county)}
+
+${towns}`
+		})
+		.join("\n\n")
 	const cityServices = cityServicePages
 		.map((page) => {
 			const location = getCityLocation(page.citySlug)
@@ -360,19 +368,9 @@ async function markdownForServiceAreas(): Promise<MarkdownPage> {
 		})
 		.filter(Boolean)
 		.join("\n")
-	const body = `Wade's Plumbing & Septic covers Santa Cruz County and selected Santa Clara County foothill addresses, generally west of Highway 101. Call ${siteConfig.phone} with the street address if you are unsure.
+	const body = `Wade's Plumbing & Septic covers ${siteConfig.serviceArea}. Call ${siteConfig.phone} with the street address if you are unsure.
 
-## Santa Cruz County, California
-
-Residential plumbing, commercial plumbing, septic diagnostics, conventional septic work, and engineered septic services throughout the county.
-
-${santaCruz}
-
-## Santa Clara County, California
-
-Foothill communities near the Santa Cruz County line (including Los Gatos and Saratoga) may be covered depending on the address. Call with the property address to confirm.
-
-${santaClara}
+${countySections}
 
 ## Local service guides
 

@@ -11,7 +11,15 @@ import { ServiceAreasMapLazy } from "@/components/service-areas-map-lazy"
 import { TownLookup } from "@/components/town-lookup"
 import type { ContentDocument } from "@/lib/content"
 import { normalizeConversion } from "@/lib/content-conversion"
-import { locationsByCounty, serviceAreaLocations } from "@/lib/service-areas"
+import {
+	countyCoverageSummary,
+	coverageDependsOnAddress,
+	isCountywideCoverage,
+	locationsByCounty,
+	serviceAreaCountyOrder,
+	serviceAreaLocations,
+	type ServiceAreaCounty,
+} from "@/lib/service-areas"
 import {
 	breadcrumbJsonLd,
 	buildPageMetadata,
@@ -22,7 +30,7 @@ import {
 import { siteConfig } from "@/lib/site"
 
 const description =
-	"Interactive map of Wade's Plumbing & Septic coverage across Santa Cruz County and the mountain foothills into Los Gatos and Saratoga, generally west of Highway 101."
+	"Map of Wade's coverage across Santa Cruz County, selected Los Gatos and Saratoga foothill addresses, and selected Las Lomas addresses."
 
 export const metadata: Metadata = buildPageMetadata({
 	title: "Plumbing & Septic Service Areas",
@@ -31,19 +39,19 @@ export const metadata: Metadata = buildPageMetadata({
 	image: "/images/locations/santa-cruz-redwoods.webp",
 })
 
-const santaCruz = {
-	title: "Santa Cruz County, California",
-	summary:
-		"Residential plumbing, commercial plumbing, septic diagnostics, conventional septic work, and engineered septic services throughout the county.",
-	locations: locationsByCounty("Santa Cruz County"),
+function countySection(county: ServiceAreaCounty) {
+	return {
+		county,
+		title: `${county}, California`,
+		summary: countyCoverageSummary(county),
+		locations: locationsByCounty(county),
+	}
 }
 
-const santaClara = {
-	title: "Santa Clara County, California",
-	summary:
-		"Foothill communities near the Santa Cruz County line (including Los Gatos and Saratoga) may be covered depending on the address. Call with the property address to confirm.",
-	locations: locationsByCounty("Santa Clara County"),
-}
+const santaCruz = countySection("Santa Cruz County")
+const selectedCounties = serviceAreaCountyOrder
+	.filter((county) => !isCountywideCoverage(county))
+	.map(countySection)
 
 function TownList({
 	locations,
@@ -145,21 +153,25 @@ export default function ServiceAreasPage() {
 									name,
 									href,
 									county,
-									// The foothill summary: coverage there depends on the address.
-									byAddress: county === "Santa Clara County",
+									byAddress: coverageDependsOnAddress({ county }),
 								}),
 							)}
 						/>
-						<div className="surface-panel panel-inset rounded-lg">
-							<p className="spec-label">Foothill coverage</p>
-							<h2 className="type-title mt-3 text-[length:var(--type-card)] sm:text-2xl">
-								{santaClara.title}
-							</h2>
-							<p className="text-muted-foreground mt-3 text-sm leading-relaxed">
-								{santaClara.summary}
-							</p>
-							<TownList locations={santaClara.locations} />
-						</div>
+						{selectedCounties.map((section) => (
+							<div
+								className="surface-panel panel-inset rounded-lg"
+								key={section.county}
+							>
+								<p className="spec-label">Selected coverage</p>
+								<h2 className="type-title mt-3 text-[length:var(--type-card)] sm:text-2xl">
+									{section.title}
+								</h2>
+								<p className="text-muted-foreground mt-3 text-sm leading-relaxed">
+									{section.summary}
+								</p>
+								<TownList locations={section.locations} />
+							</div>
+						))}
 					</aside>
 				</div>
 			</section>

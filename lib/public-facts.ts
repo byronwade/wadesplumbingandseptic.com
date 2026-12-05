@@ -64,9 +64,9 @@ export const bestGuideHrefs = [
 export const factsPagePath = "/facts"
 export const factsPageTitle = "Wade's Plumbing & Septic Facts"
 export const factsPageEyebrow = "Confirmed facts"
-export const factsUpdated = "2026-12-04"
+export const factsUpdated = "2026-12-05"
 export const factsPageDescription =
-	"Confirmed facts for Wade's Plumbing & Septic: hours, phone, license, Santa Cruz County service area, septic installation with engineers, and free quotes."
+	"Confirmed facts for Wade's Plumbing & Septic: hours, phone, license, service area, septic installation with engineers, and free quotes."
 
 export const keyPages = [
 	{ href: "/", title: "Home" },

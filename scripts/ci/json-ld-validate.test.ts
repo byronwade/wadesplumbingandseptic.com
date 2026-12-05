@@ -2,14 +2,17 @@ import assert from "node:assert/strict"
 import test from "node:test"
 
 import {
+	areaServedDriftIssues,
 	articleJsonLd,
 	breadcrumbJsonLd,
 	companyFactsJsonLd,
 	faqPageJsonLd,
 	listedServicesJsonLd,
 	localBusinessJsonLd,
+	offerCatalogDriftIssues,
 	serviceJsonLd,
 } from "../../lib/seo"
+import { listedServicePages } from "../../lib/service-listings"
 import type { ContentDocument } from "../../lib/content"
 import { normalizeConversion } from "../../lib/content-conversion"
 import {
@@ -32,6 +35,20 @@ const document: ContentDocument = {
 		description: "Drain cleaning in Santa Cruz County.",
 	}),
 }
+
+test("LocalBusiness areaServed and hasOfferCatalog match the live hub and service lists", () => {
+	const business = localBusinessJsonLd()
+	assert.deepEqual(areaServedDriftIssues(business.areaServed), [])
+	assert.deepEqual(
+		offerCatalogDriftIssues(business.hasOfferCatalog, listedServicePages()),
+		[],
+	)
+	assert.ok(
+		offerCatalogDriftIssues(undefined, listedServicePages()).includes(
+			"hasOfferCatalog missing",
+		),
+	)
+})
 
 test("site JSON-LD generators include the required fields", () => {
 	const nodes = [
