@@ -1,11 +1,11 @@
 ---
 title: Santa Cruz County Septic Inspection at Sale
 description: >-
-  Santa Cruz County's point-of-sale septic inspection: who empties the tank,
-  the 250 gallon flow test, exemptions, and how repairs transfer at sale.
+  Santa Cruz County POS septic inspection: 250 gallon flow test, exemptions,
+  and what the seller gets. Call 831.225.4344.
 category: Septic Issues in Santa Cruz County
 date: "2026-11-25"
-updated: "2026-11-25"
+updated: "2026-12-05"
 tags:
   - santa cruz county
   - septic inspection
@@ -16,7 +16,7 @@ image: /images/work/completed-multi-tank.webp
 imageAlt: Septic tank lids at grade on a Santa Cruz County hillside lot
 ---
 
-If you are selling a Santa Cruz County home on a septic system, County Environmental Health requires a point-of-sale inspection before the transfer. The seller has the system inspected, has the tank emptied by a registered liquid waste hauler, and gives the buyer a standard disclosure. Failures have to be repaired, or the buyer can take that responsibility in writing. Wade's Plumbing & Septic inspects systems, helps with permits, and installs repairs or replacements alongside the project's engineer. Wade's does not empty tanks.
+If you are selling a Santa Cruz County home on a septic system, County Environmental Health requires a point-of-sale inspection before the transfer. The seller has the system inspected, has the tank emptied by a registered liquid waste hauler, and gives the buyer a standard disclosure. Failures have to be repaired, or the buyer can take that responsibility in writing. Wade's Plumbing & Septic inspects systems, helps with permits, and installs repairs or replacements alongside the project's engineer. Wade's does not empty tanks. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 ![Completed septic installation with tank lids at grade](/images/work/completed-multi-tank.webp)
 
@@ -49,7 +49,24 @@ County maintenance rules say a septic tank may be emptied only by a registered l
 
 Hire the hauler for the emptying and the pumping inspection report. If that report shows a failure, a structural defect, or questions you want answered before you list the house, a plumber or septic installer can inspect the tank, lines, pump, and drainfield, then quote repair or replacement. Wade's provides [septic inspection and assessment](/service-offerings/septic-tank-inspection-and-assessment), [certification support](/service-offerings/septic-system-certification), [compliance and permitting help](/service-offerings/septic-tank-system-compliance-and-permitting), and [repair or replacement](/service-offerings/septic-tank-repair-and-replacement) installed to the engineer's design. Quotes are free. Wade's does not empty tanks.
 
-The county also recommends a deeper, optional Point of Sale OWTS Evaluation Report from an approved provider. That report is meant to look beyond the day of the pumping: site constraints, whether a future remodel would trigger an upgrade, and how the system compares with current standards. The pumping report, the county says, only describes conditions at the time of the emptying. It does not prove past wet-season performance or future capacity.
+The county also recommends a deeper, optional Point of Sale OWTS Evaluation Report from an approved provider. That report is meant to look beyond the day of the pumping: site constraints, whether a future remodel would trigger an upgrade, and how the system compares with current standards. The pumping report, the county says, only describes conditions at the time of the emptying. It does not prove past wet-season performance or future capacity. Wade's does not claim a place on the county approved-provider list. That optional evaluation is a separate county program.
+
+## What the inspection covers
+
+The Rural Real Estate Sales page and County Code section 7.38.216 describe a point-of-sale inspection that identifies defects and describes the system. In practice that means:
+
+- Accessing the tank so it can be fully inspected, emptied by a registered hauler, and flow tested
+- A pumping report from the 12 months before close, with a leach field flow test of at least 250 gallons measured with a flow meter
+- Notes on permits, service agreements, performance history, and whether the system was installed under an approved permit
+- A seller and buyer disclosure that describes possible OWTS concerns, submitted to Environmental Health
+
+Wade's inspects the tank, lines, pump, and drainfield signs we can reach, then writes the findings. A registered liquid waste hauler has to empty the tank first. Wade's does not empty tanks.
+
+## What the homeowner gets
+
+You leave with a written record of the inspection and the 250 gallon flow test findings, ready to give to the buyer, the agent, and Environmental Health. If repairs are needed, Wade's can quote repair or replacement installed to the engineer's design. Quotes are free. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM, or [Get a Free Quote](/contact#quote).
+
+If the house is inside the City of Santa Cruz on public sewer instead of a tank, this county septic rule does not apply. The city has its own time-of-sale sewer lateral inspection, described on the city's [Sewer Lateral Ordinance](https://www.santacruzca.gov/Government/City-Departments/Public-Works/Wastewater/Sewer-Lateral-Ordinance) page. See [sewer line inspection](/service-offerings/sewer-line-inspection) for camera work on owner laterals.
 
 ## The 250 gallon flow test and what a "problem" looks like
 
@@ -123,9 +140,22 @@ The seller repairs it under an Environmental Health permit before sale, or buyer
 
 Flat rate, quoted on site before work begins. Quotes are free.
 
+### Who needs a Santa Cruz County septic inspection at sale?
+
+Sellers of remaining onsite wastewater treatment systems in the county, unless an exemption on the Rural Real Estate Sales page applies. Parcels already on public sewer are outside this septic rule. Confirm exemptions with Environmental Health.
+
+### Is Wade's on the county approved-provider list?
+
+No. We do not claim a place on any county approved-provider list. The optional Point of Sale Evaluation is a separate county program. Wade's inspects, repairs, and installs systems with your engineer. We do not empty tanks.
+
+### What does the homeowner get after the inspection?
+
+A written record of the tank inspection and the 250 gallon leach-field flow test, ready to give to the buyer, the agent, and Environmental Health. Quotes for any repair work are free. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM.
+
 ## Sources
 
 - Santa Cruz County Environmental Health, [Rural Real Estate Sales](https://scceh.com/NewHome/Programs/LandUse/RuralRealEstateSales.aspx)
+- City of Santa Cruz, [Sewer Lateral Ordinance](https://www.santacruzca.gov/Government/City-Departments/Public-Works/Wastewater/Sewer-Lateral-Ordinance) (city public-sewer time-of-sale inspection, not the county septic rule)
 - Santa Cruz County Code, [Chapter 7.38 Sewage Disposal Ordinance, section 7.38.216](https://www.scceh.org/Portals/6/Env_Health/LAMP/FinalDocuments/AppASewageOrdinance%2010-25-22.pdf) (LAMP Appendix A, adopted October 25, 2022)
 - County of Santa Cruz, [Board Approves Septic Ordinance Changes](https://www.santacruzcountyca.gov/Portals/0/County/CAO/press%20releases/2022/SepticOrdinance.10262022.pdf) (press release, October 26, 2022)
 - Santa Cruz County Environmental Health, [Seller Transfer of Responsibility to Buyer for Septic Repair](https://www.scceh.org/Portals/6/Env_Health/Land%20Use/Land%20Use%20Documents/Seller%20Transfer%20of%20Responsibility.pdf)

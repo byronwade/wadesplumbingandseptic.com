@@ -9,7 +9,12 @@ import {
 	faqSectionBody,
 	normalizeConversion,
 } from "../../lib/content-conversion"
-import { articleJsonLd, extractFaqPairs, faqPageJsonLd } from "../../lib/seo"
+import {
+	articleJsonLd,
+	extractFaqPairs,
+	faqPageJsonLd,
+	serviceJsonLd,
+} from "../../lib/seo"
 import { siteConfig } from "../../lib/site"
 import { jsonLdBusinessFactIssues } from "./business-facts"
 
@@ -108,4 +113,37 @@ test("new homeowner guides have FAQPage-ready questions and article dates", () =
 			`${slug} FAQ JSON-LD`,
 		)
 	}
+})
+
+test("sale inspection post keeps FAQPage pairs and Service schema on the post URL", () => {
+	const slug = "santa-cruz-septic-inspection-at-sale"
+	const { data, content } = matter(
+		fs.readFileSync(path.join(postsDir, `${slug}.md`), "utf8"),
+	)
+	const body = faqSectionBody(content)
+	const pairs = extractFaqPairs(body!)
+	assert.ok(
+		pairs.length >= 6,
+		`expected at least 6 FAQ pairs, got ${pairs.length}`,
+	)
+	const document = {
+		slug,
+		title: String(data.title),
+		description: String(data.description),
+		content,
+		conversion: normalizeConversion(null, {
+			slug,
+			title: String(data.title),
+			description: String(data.description),
+		}),
+	}
+	const service = serviceJsonLd(document, {
+		pathname: `/${slug}`,
+		serviceType: "Septic inspection",
+	})
+	assert.equal(service.url, `${siteConfig.url}/${slug}`)
+	assert.equal(service["@id"], `${siteConfig.url}/${slug}#service`)
+	assert.equal(service.serviceType, "Septic inspection")
+	assert.deepEqual(jsonLdBusinessFactIssues(service), [])
+	assert.deepEqual(jsonLdBusinessFactIssues(faqPageJsonLd(pairs)), [])
 })

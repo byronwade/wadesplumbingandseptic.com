@@ -19,7 +19,7 @@ Trenchless sewer line replacement for Santa Cruz County properties replaces a fa
 - A camera that shows collapsed clay, offset joints, or a belly that holds water
 - Sewage odors or wet ground along the buried run
 - A line under a driveway, patio, or mature landscaping where open trench would do more harm than the pipe work
-- A sale that turned up a sewer that will not pass a buyer inspection
+- A sale that turned up a sewer that will not pass a buyer inspection. Start with [sewer line inspection](/service-offerings/sewer-line-inspection) so the camera, not a guess, sets the repair.
 
 Not every pipe is a trenchless candidate. A [sewer camera inspection](/service-offerings/sewer-camera-inspection) is how we decide. Open [pipe repair](/service-offerings/pipe-repair-and-replacement) is still the fit when the pipe is too far gone or access pits cannot be placed.
 

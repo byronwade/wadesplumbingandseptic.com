@@ -35,7 +35,7 @@ Aptos is unincorporated. Plumbing permits go through **Santa Cruz County Buildin
 
 Most Aptos addresses are **Soquel Creek Water District** customers. The district's published service area includes Aptos, La Selva Beach, Opal Cliffs, Rio Del Mar, Seascape, Soquel, and portions of Capitola. County planning documents also list **Central Water District** for a portion of the Aptos area. Confirm the name on your bill. Soquel Creek tells its customers to repair irrigation and plumbing leaks within 72 hours. That is a district water-waste rule, not a promise about our office hours.
 
-Sewer exists along parts of the main corridors. The **Santa Cruz County Sanitation District** provides collection for portions of Aptos (and for Live Oak, Capitola, and portions of Soquel) and sends that flow to the City of Santa Cruz plant at Neary Lagoon. A large share of Aptos, especially toward [Aptos Hills and Larkin Valley](/service-area/aptos-hills-larkin-valley-ca-plumbing-septic-services), [Day Valley](/service-area/day-valley-ca-plumbing-septic-services), and larger lots east of Highway 1, still relies on onsite wastewater. Even some flatter neighborhoods near the village have legacy septic systems predating sewer extensions. Septic permits and major repairs in Aptos go through the Santa Cruz County Environmental Health septic program, including hillside and Larkin Valley parcels.
+Sewer exists along parts of the main corridors. The **Santa Cruz County Sanitation District** provides collection for portions of Aptos (and for Live Oak, Capitola, and portions of Soquel) and sends that flow to the City of Santa Cruz plant at Neary Lagoon. County Public Works [Sewer Lateral Resources](https://cdi.santacruzcountyca.gov/PublicWorks/SewerWater/SewerLateralResources.aspx) says owners in county sanitation service areas are responsible for the lateral from the building to the public main, and that a video inspection is required at escrow or sale. See [sewer line inspection](/service-offerings/sewer-line-inspection). A large share of Aptos, especially toward [Aptos Hills and Larkin Valley](/service-area/aptos-hills-larkin-valley-ca-plumbing-septic-services), [Day Valley](/service-area/day-valley-ca-plumbing-septic-services), and larger lots east of Highway 1, still relies on onsite wastewater. Even some flatter neighborhoods near the village have legacy septic systems predating sewer extensions. Septic permits and major repairs in Aptos go through the Santa Cruz County Environmental Health septic program, including hillside and Larkin Valley parcels.
 
 ## Septic is part of Aptos life
 
@@ -47,7 +47,7 @@ Unlike Santa Cruz's urban core, many Aptos parcels will never connect to a main.
 - [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems
 - [Engineered septic installation](/service-offerings/engineered-septic-system-installation) when slope, setbacks, or poor percolation limit standard trenches
 
-Perc tests and the design come from your engineer or another qualified professional. Wade's installs to that permitted plan. We work with your engineer. We do not pump tanks. Bedroom and ADU changes are in [adding an ADU on a Santa Cruz County septic](/adding-adu-bedroom-septic-santa-cruz).
+Perc tests and the design come from your engineer or another qualified professional. Wade's installs to that permitted plan. We work with your engineer. We do not pump tanks. If you are selling a remaining tank, see [septic inspection at sale](/santa-cruz-septic-inspection-at-sale). Bedroom and ADU changes are in [adding an ADU on a Santa Cruz County septic](/adding-adu-bedroom-septic-santa-cruz).
 
 ## Roots, slopes, and winter runoff
 
@@ -92,6 +92,7 @@ No. Wade's does not pump tanks. For routine pumping, contact a septic pumping co
 - Soquel Creek Water District, [Water Hardness](https://www.soquelcreekwater.org/238/Water-Hardness)
 - Soquel Creek Water District, [Rules of Water Waste](https://www.soquelcreekwater.org/187/Rules-of-Water-Waste)
 - Santa Cruz County Sanitation District, [District overview](https://cdi.santacruzcountyca.gov/PublicWorks/SewerWater/SantaCruzCountySanitationDistrict.aspx)
+- Santa Cruz County Public Works, [Sewer Lateral Resources](https://cdi.santacruzcountyca.gov/PublicWorks/SewerWater/SewerLateralResources.aspx)
 - County of Santa Cruz, [General Plan Appendix L, Public Service Providers](https://www.cdi.santacruzcountyca.gov/Portals/35/CDI/Planning/Policy/GeneralPlanTownPlans/General%20Plan%20Appendices/GP_AppL_%20PublicServiceProviders_FINAL.pdf) (PDF)
 - Santa Cruz County Environmental Health, [OWTS New Development](https://scceh.com/NewHome/Programs/LandUse/OWTSNewDevelopment.aspx)
 

@@ -35,7 +35,7 @@ Inside city limits, plumbing work is a **City of Capitola** building permit. The
 
 Drinking water for much of Capitola is **Soquel Creek Water District**. The district's published list includes portions of Capitola along with Aptos, La Selva Beach, Opal Cliffs, Rio Del Mar, Seascape, and Soquel. Confirm the name on your bill. The district's Rules of Water Waste ask customers to repair irrigation and plumbing leaks within 72 hours. That clock is the district's conservation rule, not a Wade's arrival window.
 
-Most of Capitola is on public sewer. The **Santa Cruz County Sanitation District** provides collection for the City of Capitola (and for Live Oak and portions of Aptos and Soquel) and sends that flow to the City of Santa Cruz plant at Neary Lagoon. A few remaining parcels on the city edge still use onsite wastewater. Those septic permits go through Santa Cruz County Environmental Health, not City of Capitola Building.
+Most of Capitola is on public sewer. The **Santa Cruz County Sanitation District** provides collection for the City of Capitola (and for Live Oak and portions of Aptos and Soquel) and sends that flow to the City of Santa Cruz plant at Neary Lagoon. County Public Works [Sewer Lateral Resources](https://cdi.santacruzcountyca.gov/PublicWorks/SewerWater/SewerLateralResources.aspx) says owners in county sanitation service areas are responsible for the lateral from the building to the public main, and that a video inspection is required at escrow or sale. See [sewer line inspection](/service-offerings/sewer-line-inspection). A few remaining parcels on the city edge still use onsite wastewater. Those septic permits go through Santa Cruz County Environmental Health, not City of Capitola Building.
 
 ## Septic on remaining Capitola parcels
 
@@ -46,7 +46,7 @@ Capitola is not a septic-first town the way Aptos Hills is. Remaining tanks show
 - [Septic system installation](/service-offerings/septic-system-installation) and [engineered septic installation](/service-offerings/engineered-septic-system-installation) when a remaining parcel needs a new or replacement system
 - Coordination with your engineer and Santa Cruz County Environmental Health for the sewage disposal permit
 
-Perc tests and the design come from your engineer or another qualified professional. Wade's installs to that permitted plan. We do not pump tanks.
+Perc tests and the design come from your engineer or another qualified professional. Wade's installs to that permitted plan. We do not pump tanks. If you are selling a remaining tank, see [septic inspection at sale](/santa-cruz-septic-inspection-at-sale).
 
 ## Village density, HOAs, and salt air
 
@@ -91,6 +91,7 @@ No. Wade's does not pump tanks. Remaining Capitola septic parcels are few. For r
 - Soquel Creek Water District, [Water Hardness](https://www.soquelcreekwater.org/238/Water-Hardness)
 - Soquel Creek Water District, [Rules of Water Waste](https://www.soquelcreekwater.org/187/Rules-of-Water-Waste)
 - Santa Cruz County Sanitation District, [District overview](https://cdi.santacruzcountyca.gov/PublicWorks/SewerWater/SantaCruzCountySanitationDistrict.aspx)
+- Santa Cruz County Public Works, [Sewer Lateral Resources](https://cdi.santacruzcountyca.gov/PublicWorks/SewerWater/SewerLateralResources.aspx)
 - Santa Cruz County Environmental Health, [OWTS New Development](https://scceh.com/NewHome/Programs/LandUse/OWTSNewDevelopment.aspx)
 - Santa Cruz County Building Permits, [When is a Plumbing Permit Required?](https://cdi.santacruzcountyca.gov/UPC/BuildingPermitsSafety/BuildingPermitsIndex/FrequentlyAskedQuestionsAboutBuildingPermits/WhenisaPlumbingPermitRequired.aspx)
 

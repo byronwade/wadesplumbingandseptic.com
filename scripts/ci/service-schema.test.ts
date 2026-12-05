@@ -1024,6 +1024,25 @@ test("FAQ schema keeps confirmed license copy and not-pumping answers", () => {
 	assert.equal(schema?.mainEntity[1]?.name, notPumping.question)
 })
 
+test("Service schema can sit on a post URL instead of /service-offerings", () => {
+	const schema = serviceJsonLd(
+		documentFor("santa-cruz-septic-inspection-at-sale"),
+		{
+			pathname: "/santa-cruz-septic-inspection-at-sale",
+			serviceType: "Septic inspection",
+		},
+	)
+	assert.equal(
+		schema.url,
+		`${siteConfig.url}/santa-cruz-septic-inspection-at-sale`,
+	)
+	assert.equal(schema.serviceType, "Septic inspection")
+	assert.equal(
+		schema["@id"],
+		`${siteConfig.url}/santa-cruz-septic-inspection-at-sale#service`,
+	)
+})
+
 test("Service schema books through the business phone, hours and contact page", () => {
 	const schema = serviceJsonLd(documentFor("drain-cleaning"))
 	const url = `${siteConfig.url}/service-offerings/drain-cleaning`
