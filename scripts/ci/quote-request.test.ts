@@ -2,7 +2,14 @@ import assert from "node:assert/strict"
 import test from "node:test"
 
 import { contactInfo } from "../../lib/contact"
-import { handleQuoteCtaClick, isModifiedClick } from "../../lib/quote-nav"
+import { freeQuoteHref } from "../../lib/public-facts"
+import {
+	beginQuoteOverlayNav,
+	completeQuoteOverlayNav,
+	followQuoteHref,
+	handleQuoteCtaClick,
+	isModifiedClick,
+} from "../../lib/quote-nav"
 import {
 	formatQuoteEmail,
 	canAcceptWithoutMailer,
@@ -166,4 +173,29 @@ test("quote CTA clicks ignore modified and non-primary buttons", () => {
 		},
 	})
 	assert.equal(prevented, false)
+})
+
+test("followQuoteHref pushes the quote hash when the form is not on this page", () => {
+	const pushed: string[] = []
+	followQuoteHref(freeQuoteHref, (href) => {
+		pushed.push(href)
+	})
+	assert.deepEqual(pushed, [freeQuoteHref])
+	pushed.length = 0
+	followQuoteHref("/services", (href) => {
+		pushed.push(href)
+	})
+	assert.deepEqual(pushed, ["/services"])
+})
+
+test("quote overlay nav waits for the contact page window", () => {
+	assert.equal(beginQuoteOverlayNav(freeQuoteHref), false)
+	assert.equal(beginQuoteOverlayNav("/services"), false)
+	let prevented = false
+	completeQuoteOverlayNav({
+		preventDefault() {
+			prevented = true
+		},
+	})
+	assert.equal(prevented, true)
 })

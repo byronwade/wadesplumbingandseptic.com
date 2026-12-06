@@ -48,3 +48,30 @@ export function handleQuoteCtaClick(event: {
 	if (isModifiedClick(event)) return
 	if (scrollToQuoteForm()) event.preventDefault()
 }
+
+/**
+ * Search and command-menu navigation. Next client routing often treats
+ * /contact#quote as the current page when the visitor is already on
+ * /contact, so scroll first and only push when that is not possible.
+ */
+export function followQuoteHref(href: string, push: (href: string) => void) {
+	if (href === freeQuoteHref && scrollToQuoteForm()) return
+	push(href)
+}
+
+/**
+ * Closing a Radix dialog restores the old scroll position and focus.
+ * When search is already on /contact, wait for that close, then scroll.
+ */
+export function beginQuoteOverlayNav(href: string) {
+	return (
+		href === freeQuoteHref &&
+		typeof window !== "undefined" &&
+		window.location.pathname === freeQuotePath
+	)
+}
+
+export function completeQuoteOverlayNav(event: { preventDefault: () => void }) {
+	event.preventDefault()
+	scrollToQuoteForm()
+}

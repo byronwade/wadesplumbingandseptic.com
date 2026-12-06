@@ -11,6 +11,11 @@ import {
 	CommandItem,
 	CommandList,
 } from "@/components/ui/command"
+import {
+	beginQuoteOverlayNav,
+	completeQuoteOverlayNav,
+	followQuoteHref,
+} from "@/lib/quote-nav"
 import { getCachedSearchIndex, loadSearchIndex } from "@/lib/search-client"
 import {
 	groupSearchHits,
@@ -44,6 +49,7 @@ export function CommandMenuDialog({
 	onCloseAutoFocus,
 }: CommandMenuDialogProps) {
 	const router = useRouter()
+	const pendingQuote = React.useRef(false)
 	const [query, setQuery] = React.useState("")
 	const [index, setIndex] = React.useState(() => getCachedSearchIndex())
 
@@ -80,16 +86,32 @@ export function CommandMenuDialog({
 				window.location.href = href
 				return
 			}
-			router.push(href as never)
+			if (beginQuoteOverlayNav(href)) {
+				pendingQuote.current = true
+				return
+			}
+			followQuoteHref(href, (next) => router.push(next as never))
 		},
 		[handleOpenChange, router],
+	)
+
+	const handleCloseAutoFocus = React.useCallback(
+		(event: Event) => {
+			if (pendingQuote.current) {
+				pendingQuote.current = false
+				completeQuoteOverlayNav(event)
+				return
+			}
+			onCloseAutoFocus?.(event)
+		},
+		[onCloseAutoFocus],
 	)
 
 	return (
 		<CommandDialog
 			open={open}
 			onOpenChange={handleOpenChange}
-			onCloseAutoFocus={onCloseAutoFocus}
+			onCloseAutoFocus={handleCloseAutoFocus}
 		>
 			<CommandInput
 				placeholder="Search services, tips, cities…"

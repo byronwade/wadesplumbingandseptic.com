@@ -12,8 +12,10 @@ import { LeadActions } from "../../components/lead-actions"
 import { QuoteCallEmail } from "../../components/quote-call-email"
 import { normalizeConversion } from "../../lib/content-conversion"
 import { contactInfo } from "../../lib/contact"
+import { serviceGroups } from "../../lib/home-content"
 import {
 	callForFreeQuoteLabel,
+	factLinks,
 	freeQuoteCtaLabel,
 	freeQuoteHref,
 	weekdayHoursPhrase,
@@ -23,6 +25,18 @@ import { siteConfig } from "../../lib/site"
 function renderLead() {
 	return renderToStaticMarkup(createElement(LeadActions, { quoteArrow: true }))
 }
+
+test("facts and homepage construction CTAs deep-link to the quote form", () => {
+	assert.equal(
+		factLinks.find((item) => item.title === "Request a free quote")?.href,
+		freeQuoteHref,
+	)
+	assert.equal(
+		serviceGroups.find((group) => group.linkLabel === "Discuss your build")
+			?.href,
+		freeQuoteHref,
+	)
+})
 
 test("lead actions keep Get a Free Quote as the primary button", () => {
 	const html = renderLead()

@@ -74,7 +74,7 @@ const docs: SearchDocument[] = [
 		type: "action",
 		title: "Get a Free Quote",
 		description: "Request an estimate.",
-		href: "/contact",
+		href: "/contact#quote",
 		category: "Action",
 		keywords: ["quote", "estimate", "cost", "price"],
 		popularity: 50,

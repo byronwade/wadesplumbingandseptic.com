@@ -34,6 +34,7 @@ test("the quote form is usable in server HTML before JavaScript", () => {
 	assert.ok(html.includes(siteConfig.pricing.split(",")[0]!), html)
 	assert.ok(html.includes("aria-busy"), html)
 	assert.ok(html.includes('aria-label="Free quote request"'), html)
+	assert.ok(html.includes('aria-live="polite"'), html)
 })
 
 test("quote form copy does not invent prices, hours claims, or pumping", () => {

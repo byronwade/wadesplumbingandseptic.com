@@ -92,7 +92,7 @@ export const factLinks = [
 		title: "Engineered septic installation",
 	},
 	{ href: "/service-areas", title: "Service area towns" },
-	{ href: "/contact", title: "Request a free quote" },
+	{ href: freeQuoteHref, title: "Request a free quote" },
 ] as const
 
 export function servedTowns() {
