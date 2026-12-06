@@ -135,8 +135,10 @@ export function followedCitationIssues(
 			return []
 		case "redirect":
 			return [`${original.href}: redirect chain to ${followedUrl}`]
-		case "missing":
 		case "server":
+			// Upstream 5xx (USGS 504, CivicPlus outages) is runner flake.
+			return []
+		case "missing":
 		case "other":
 			return [`${original.href}: HTTP ${status}`]
 		default: {
@@ -209,7 +211,8 @@ export async function liveCitationIssues(url: string): Promise<string[]> {
 		case "missing":
 			return [`${url}: HTTP ${first.status}`]
 		case "server":
-			return [`${url}: HTTP ${first.status}`]
+			// Same as a timeout: the source host failed, the URL is not gone.
+			return []
 		case "other":
 			return [`${url}: HTTP ${first.status}`]
 		case "redirect": {

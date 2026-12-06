@@ -93,6 +93,10 @@ test("contact lead swaps the form for call-or-email when quote email is down", (
 		createElement(ContactLead, { quoteEmailReady: true }),
 	)
 	assert.ok(ready.includes('id="quote"'), ready)
+	assert.ok(
+		ready.indexOf('id="quote"') < ready.indexOf("Tell us what you need"),
+		"quote hash must include the heading so /contact#quote is not clipped by the header",
+	)
 	assert.ok(ready.includes("Tell us what you need"), ready)
 	/*
 	  QuoteForm loads through import() so this static render does not inline
@@ -103,6 +107,10 @@ test("contact lead swaps the form for call-or-email when quote email is down", (
 		createElement(ContactLead, { quoteEmailReady: false }),
 	)
 	assert.ok(paused.includes('id="quote"'), paused)
+	assert.ok(
+		paused.indexOf('id="quote"') < paused.indexOf(callForFreeQuoteLabel),
+		"paused quote hash must include Call for a free quote",
+	)
 	assert.equal(paused.includes('action="/api/quote"'), false, paused)
 	assert.ok(paused.includes(callForFreeQuoteLabel), paused)
 	assert.ok(paused.includes(`href="${contactInfo.phoneHref}"`), paused)
