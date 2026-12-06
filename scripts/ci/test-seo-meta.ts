@@ -216,6 +216,10 @@ for (const town of towns) {
 		town.title.includes(location!.name),
 		`${town.file} title "${town.title}" should name ${location!.name}`,
 	)
+	assert.ok(
+		town.title.length <= TITLE_MAX,
+		`${town.file}: title is ${town.title.length} characters, over ${TITLE_MAX}: ${town.title}`,
+	)
 }
 
 for (const page of cityServicePages) {

@@ -16,7 +16,11 @@ import {
 	freeQuoteHref,
 } from "../../lib/public-facts"
 import { serviceAreaLocations } from "../../lib/service-areas"
-import { clampDescription, META_DESCRIPTION_MAX } from "../../lib/seo"
+import {
+	clampDescription,
+	META_DESCRIPTION_MAX,
+	TITLE_MAX,
+} from "../../lib/seo"
 import { siteConfig } from "../../lib/site"
 import {
 	featuredTownLinks,
@@ -42,6 +46,10 @@ test("every town hub has a unique title and meta description", () => {
 			.trim()
 		assert.ok(title, location.slug)
 		assert.ok(description, location.slug)
+		assert.ok(
+			title.length <= TITLE_MAX,
+			`${location.slug} title is ${title.length} characters (max ${TITLE_MAX}): ${title}`,
+		)
 		assert.ok(
 			title.toLowerCase().includes(location.name.toLowerCase()),
 			location.slug,

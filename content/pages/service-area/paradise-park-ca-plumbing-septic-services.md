@@ -1,5 +1,5 @@
 ---
-title: "Plumber in Paradise Park: septic inspection and plumbing repair"
+title: "Plumber in Paradise Park: septic inspection and plumbing"
 heroTitle: "Plumber in Paradise Park for septic inspection, installation, and plumbing repair"
 description: >-
   Septic inspection, installation with engineers, and plumbing repair in

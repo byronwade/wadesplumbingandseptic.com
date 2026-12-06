@@ -1,5 +1,5 @@
 ---
-title: "Plumber in Aptos Hills-Larkin Valley: septic inspection and plumbing repair"
+title: "Plumber in Aptos Hills-Larkin Valley: septic and plumbing"
 heroTitle: "Plumber in Aptos Hills-Larkin Valley for septic inspection and installation"
 description: >-
   Septic inspection, installation with engineers, and plumbing repair in
