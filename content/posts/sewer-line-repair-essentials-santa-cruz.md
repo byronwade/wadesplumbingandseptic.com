@@ -57,7 +57,7 @@ The county's lateral program FAQ adds some details for sales:
 - Buyer and seller can instead use the county's transfer of responsibility form. With county approval, the buyer takes on the required repairs and devices, such as the cleanout, and must finish them within 90 calendar days of approval. The seller still provides the inspection video and the county reviewed inspection form.
 - A lateral less than 20 years old that was inspected and approved when installed may be exempt, if the county accepts the proof.
 
-The City of Santa Cruz has its own sewer lateral ordinance with time of sale requirements. Confirm current rules with your provider before listing a home.
+The City of Santa Cruz has its own sewer lateral ordinance with time of sale requirements. See [Santa Cruz sewer lateral inspection at sale](/santa-cruz-sewer-lateral-inspection-at-sale). Confirm current rules with your provider before listing a home.
 
 ## What fails, and what the county looks for
 
@@ -113,7 +113,7 @@ In the Santa Cruz County Sanitation District and the City of Santa Cruz, the pro
 
 ### Do I need a sewer lateral inspection to sell my house?
 
-In the Santa Cruz County Sanitation District, yes. A licensed plumber records a video inspection, and any required repairs must be done before escrow closes unless the county approves a transfer of responsibility, which gives the buyer 90 days after approval to complete them. The City of Santa Cruz has its own time of sale ordinance.
+In the Santa Cruz County Sanitation District, yes. A licensed plumber records a video inspection, and any required repairs must be done before escrow closes unless the county approves a transfer of responsibility, which gives the buyer 90 days after approval to complete them. The City of Santa Cruz has its own time of sale ordinance; see [Santa Cruz sewer lateral inspection at sale](/santa-cruz-sewer-lateral-inspection-at-sale).
 
 ### Does a sewer line repair need a permit?
 
