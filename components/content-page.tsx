@@ -181,7 +181,6 @@ export function ContentPage({
 				image={document.image}
 				imageAlt={document.imageAlt}
 				meta={articleMeta}
-				pageCta={document.slug === "contact" ? "call" : "contact"}
 				title={document.heroTitle ?? document.title}
 				variant={isPost ? "article" : "page"}
 			/>

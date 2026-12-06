@@ -10,9 +10,8 @@ import { contactInfo } from "@/lib/contact"
  * heroes subtract that token so tiles, photos, and form fields sit above this
  * bar instead of under it.
  *
- * The `@max-[20rem]` rules only apply when the bar is narrow for its text size
- * (enlarged text on a phone). Hours then stay readable to screen readers here
- * and visible in the footer.
+ * Below 360px the buttons stack so 831.225.4344 stays on one line, and hours
+ * stay readable to screen readers here (visible in the footer).
  */
 export function MobileCallBar() {
 	return (
@@ -21,19 +20,19 @@ export function MobileCallBar() {
 			className="mobile-call-bar bg-card border-border @container sticky bottom-0 z-40 border-t pt-2 pb-[calc(0.5rem+env(safe-area-inset-bottom))] lg:hidden print:hidden"
 		>
 			<div className="container-shell flex flex-col gap-1.5">
-				<div className="grid grid-cols-2 gap-2">
+				<div className="grid grid-cols-1 gap-2 min-[22.5rem]:grid-cols-2">
 					<CallButton
-						className="w-full @max-[20rem]:px-2"
+						className="w-full max-[22.5rem]:px-3"
 						desktopLabel={`Call ${contactInfo.phoneDisplay}`}
 						size="lg"
 					/>
 					<FreeQuoteButton
-						className="w-full @max-[20rem]:px-2"
+						className="w-full max-[22.5rem]:px-3"
 						size="lg"
 						variant="outline"
 					/>
 				</div>
-				<p className="text-muted-foreground text-center text-xs leading-4 @max-[20rem]:sr-only">
+				<p className="text-muted-foreground min-h-[2lh] text-center text-xs leading-4 max-[22.5rem]:sr-only max-[22.5rem]:min-h-0">
 					<OfficeHoursStatus className="justify-center" />
 				</p>
 			</div>

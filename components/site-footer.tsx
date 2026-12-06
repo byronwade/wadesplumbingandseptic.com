@@ -84,7 +84,7 @@ export function SiteFooter() {
 						</p>
 						<p className="text-on-dark-muted mt-2 max-w-xs text-sm leading-relaxed">
 							<a
-								className="hover:text-on-dark underline decoration-white/30 underline-offset-4 outline-none focus-visible:ring-2 focus-visible:ring-white"
+								className="hover:text-on-dark inline-flex min-h-11 items-center whitespace-nowrap underline decoration-white/30 underline-offset-4 outline-none focus-visible:ring-2 focus-visible:ring-white"
 								href={siteConfig.phoneHref}
 							>
 								{siteConfig.phone}

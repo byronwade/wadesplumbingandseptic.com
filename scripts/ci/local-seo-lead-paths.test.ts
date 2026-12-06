@@ -182,22 +182,23 @@ test("catalog and company heroes lead with Get a Free Quote", () => {
 		"quote CTA should come before the call button",
 	)
 
-	const contactCallOnly = renderToStaticMarkup(
+	const contactHero = renderToStaticMarkup(
 		createElement(ContentHero, {
 			description: "Family-owned plumbing and septic in Santa Cruz County.",
-			pageCta: "call",
 			title: "Contact Us",
 			variant: "page",
 		}),
 	)
-	assert.equal(
-		contactCallOnly.includes(`href="${freeQuoteHref}"`),
-		false,
-		contactCallOnly,
+	assert.ok(contactHero.includes(freeQuoteCtaLabel), contactHero)
+	assert.ok(contactHero.includes(`href="${freeQuoteHref}"`), contactHero)
+	assert.ok(
+		contactHero.includes(`href="${siteConfig.phoneHref}"`),
+		contactHero,
 	)
 	assert.ok(
-		contactCallOnly.includes(`href="${siteConfig.phoneHref}"`),
-		contactCallOnly,
+		contactHero.indexOf(freeQuoteCtaLabel) <
+			contactHero.indexOf(`href="${siteConfig.phoneHref}"`),
+		contactHero,
 	)
 })
 

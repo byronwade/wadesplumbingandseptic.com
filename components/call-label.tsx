@@ -7,8 +7,8 @@ import { cn } from "@/lib/utils"
  * Call-button label that wraps before the phone number instead of inside it.
  * The icon rides inline with the first word rather than as a flex sibling, so
  * the number gets the button's full width: with enlarged text on a phone the
- * label reads "Call" above "831.225.4344". The number is not `nowrap`; in a
- * box narrower than the number itself it still wraps rather than being cut off.
+ * label reads "Call" above "831.225.4344". The number stays on one line so it
+ * cannot split as "831.225.43 / 44".
  */
 export function CallLabel({
 	label = `Call ${contactInfo.phoneDisplay}`,
@@ -48,7 +48,7 @@ export function CallLabel({
 				</span>
 			) : null}
 			{before ? " " : <wbr />}
-			<span>{phone}</span>
+			<span className="whitespace-nowrap">{phone}</span>
 			{after}
 		</span>
 	)

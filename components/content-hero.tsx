@@ -3,10 +3,8 @@ import Link from "next/link"
 import type { ReactNode } from "react"
 import { BadgeCheck, ChevronRight } from "@/components/icons"
 
-import { CallButton } from "@/components/call-button"
 import { LeadActions } from "@/components/lead-actions"
 import { LocalImage } from "@/components/local-image"
-import { contactInfo } from "@/lib/contact"
 import { lcpPreloads } from "@/lib/responsive-image"
 import { siteConfig } from "@/lib/site"
 import { cn } from "@/lib/utils"
@@ -210,7 +208,6 @@ export function ContentHero({
 	indexKind,
 	meta,
 	showActions,
-	pageCta = "contact",
 }: {
 	title: string
 	description: string
@@ -226,11 +223,6 @@ export function ContentHero({
 	meta?: ReactNode
 	/** Override default CTA visibility for the variant. */
 	showActions?: boolean
-	/**
-	 * Page-hero primary CTA. Defaults to a Contact link. Use "call" on the
-	 * contact page itself so the button does not navigate nowhere.
-	 */
-	pageCta?: "contact" | "call"
 }) {
 	const kind = normalizeVariant(variant)
 	const trail = buildBreadcrumbs({ title, parent, breadcrumbs })
@@ -265,11 +257,11 @@ export function ContentHero({
 					{image ? (
 						<figure className="hero-article-media mt-8 sm:mt-10">
 							<div className="relative aspect-[16/10] overflow-hidden rounded-lg sm:aspect-[2/1] lg:aspect-[12/5]">
-								<ContentHeroImage
-									alt={imageAlt?.trim() || title}
-									priority
-									src={image}
-								/>
+								{/*
+								  Title and CTAs are the first-screen LCP on guides. Eager
+								  photo download raced that type on phones.
+								*/}
+								<ContentHeroImage alt={imageAlt?.trim() || title} src={image} />
 							</div>
 						</figure>
 					) : null}
@@ -423,16 +415,7 @@ export function ContentHero({
 				</div>
 				{actions ? (
 					<div className="mt-8 flex min-w-0 flex-col flex-wrap items-stretch gap-3 sm:flex-row sm:items-center">
-						{pageCta === "call" ? (
-							<CallButton
-								className="w-full sm:w-auto"
-								desktopLabel={`Call ${contactInfo.phoneDisplay}`}
-								prefer="dial"
-								size="lg"
-							/>
-						) : (
-							<LeadActions size="lg" />
-						)}
+						<LeadActions size="lg" />
 					</div>
 				) : null}
 				{actions ? (

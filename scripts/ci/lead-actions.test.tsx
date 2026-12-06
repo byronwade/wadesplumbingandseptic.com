@@ -108,6 +108,8 @@ test("contact lead swaps the form for call-or-email when quote email is down", (
 	assert.ok(paused.includes(`href="${contactInfo.phoneHref}"`), paused)
 	assert.ok(paused.includes(`href="${contactInfo.emailHref}"`), paused)
 	assert.ok(paused.includes(contactInfo.hours), paused)
+	assert.ok(paused.includes(weekdayHoursPhrase()), paused)
+	assert.doesNotMatch(paused, /Tell us what you need/)
 })
 
 test("compact facts keep Call, Free Quote, and email when the form is hidden", () => {
@@ -139,6 +141,7 @@ test("article heroes put Call and Free Quote above the fold on guides", () => {
 	const html = renderToStaticMarkup(
 		createElement(ContentHero, {
 			description: "How to maintain a septic system in Santa Cruz County.",
+			image: "/images/work/engineered-septic-hero.webp",
 			title: "Septic System Maintenance in Santa Cruz County",
 			variant: "article",
 		}),
@@ -151,6 +154,8 @@ test("article heroes put Call and Free Quote above the fold on guides", () => {
 			html.indexOf(`href="${siteConfig.phoneHref}"`),
 		html,
 	)
+	assert.doesNotMatch(html, /fetchPriority="high"/i)
+	assert.doesNotMatch(html, /rel="preload"/)
 })
 
 test("page-hero photo wash is hidden on phones so it cannot be the LCP", () => {

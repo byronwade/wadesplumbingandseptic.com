@@ -12,6 +12,7 @@ type QuoteButtonVariant = "default" | "outline" | "inverse"
 /**
  * Visible Get a Free Quote control. Always deep-links to /contact#quote.
  * Production may show call-or-email there when quote email cannot send.
+ * Same-page hash scrolling is handled on /contact by QuoteHashFocus.
  */
 export function FreeQuoteButton({
 	arrow = false,

@@ -281,6 +281,13 @@
 	}
 }
 
+@media (width < 22.5rem) {
+	:root {
+		/* Stacked Call + Quote buttons, hours are screen-reader only. */
+		--call-bar-h: 8.25rem;
+	}
+}
+
 @media print {
 	:root {
 		--call-bar-h: 0px;
@@ -367,6 +374,7 @@
 
 	html {
 		scroll-behavior: smooth;
+		scroll-padding-top: calc(var(--header-h) + 0.75rem);
 		text-rendering: optimizeLegibility;
 		-webkit-text-size-adjust: 100%;
 	}
@@ -443,11 +451,11 @@
 	}
 
 	.prose h2[id] {
-		scroll-margin-top: calc(var(--header-h) + 1.5rem);
+		scroll-margin-top: 0.75rem;
 	}
 
 	#quote {
-		scroll-margin-top: calc(var(--header-h) + 1.25rem);
+		scroll-margin-top: 0.5rem;
 		scroll-margin-bottom: calc(var(--call-bar-h) + 1.25rem);
 	}
 
