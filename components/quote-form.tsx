@@ -225,6 +225,7 @@ export function QuoteForm({
 		<form
 			action="/api/quote"
 			aria-busy={sending}
+			aria-label="Free quote request"
 			className="border-border bg-card relative rounded-xl border p-5 shadow-[var(--shadow-panel)] sm:p-7"
 			method="post"
 			noValidate

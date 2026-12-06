@@ -89,7 +89,7 @@ function classOf(html: string) {
 	return html.match(/class="([^"]*)"/)?.[1].split(" ") ?? []
 }
 
-const wholeNumber = `<span>${contactInfo.phoneDisplay}</span>`
+const wholeNumber = `<span class="whitespace-nowrap">${contactInfo.phoneDisplay}</span>`
 
 function visibleText(html: string) {
 	return html
@@ -174,8 +174,33 @@ test("the cinematic hero reserves space for the sticky mobile call bar", () => {
 	assert.match(css, /--call-bar-h/)
 	assert.match(
 		css,
+		/scroll-padding-top:\s*calc\(var\(--header-h\) \+ 0\.75rem\)/,
+		"hash links must clear the sticky header",
+	)
+	assert.doesNotMatch(
+		css,
+		/:target\s*\{[^}]*--header-offset/,
+		"html scroll-padding already clears the header; :target must not add another header height",
+	)
+	assert.doesNotMatch(
+		css,
+		/\.prose h3,[\s\S]*scroll-margin-top:\s*var\(--header-offset\)/,
+		"prose headings must not stack a second header offset on top of scroll-padding",
+	)
+	assert.doesNotMatch(
+		fs.readFileSync("components/quote-hash-focus.tsx", "utf8"),
+		/stopImmediatePropagation/,
+		"same-page quote clicks must not block the mobile menu from closing",
+	)
+	assert.match(
+		css,
 		/100svh - var\(--header-h\) - var\(--call-bar-h\)/,
 		"home hero min-height must clear the call bar",
+	)
+	assert.match(
+		css,
+		/@media \(width < 22\.5rem\) \{[\s\S]*--call-bar-h: 8\.25rem;/,
+		"stacked 320px call bar needs a taller reserved height",
 	)
 	const home = fs.readFileSync("app/(home)/page.tsx", "utf8")
 	assert.match(home, /min-\[22\.5rem\]:grid-cols-2/)
@@ -191,6 +216,10 @@ test("mobile call bar keeps Call, Get a Free Quote, and hours in its HTML", () =
 	assert.ok(html.includes(freeQuoteCtaLabel), html)
 	assert.ok(html.includes(`href="${freeQuoteHref}"`), html)
 	assert.ok(html.includes(siteConfig.hours), html)
+	assert.ok(html.includes("min-h-[2lh]"), html)
+	assert.ok(html.includes("grid-cols-1"), html)
+	assert.ok(html.includes("min-[22.5rem]:grid-cols-2"), html)
+	assert.ok(html.includes("max-[22.5rem]:sr-only"), html)
 })
 
 test("wrapping call buttons shed side padding only for enlarged text", () => {

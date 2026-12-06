@@ -22,7 +22,7 @@ export function QuoteCallEmail() {
 					<dt className="text-sm font-semibold">Phone</dt>
 					<dd className="mt-2">
 						<ProtectedContactLink
-							className="text-foreground text-[0.9375rem] font-semibold"
+							className="text-foreground text-[0.9375rem] font-semibold whitespace-nowrap"
 							kind="phone"
 						>
 							{contactInfo.phoneDisplay}

@@ -281,6 +281,13 @@
 	}
 }
 
+@media (width < 22.5rem) {
+	:root {
+		/* Stacked Call + Quote buttons, hours are screen-reader only. */
+		--call-bar-h: 8.25rem;
+	}
+}
+
 @media print {
 	:root {
 		--call-bar-h: 0px;
@@ -367,6 +374,7 @@
 
 	html {
 		scroll-behavior: smooth;
+		scroll-padding-top: calc(var(--header-h) + 0.75rem);
 		text-rendering: optimizeLegibility;
 		-webkit-text-size-adjust: 100%;
 	}
@@ -411,9 +419,9 @@
 		cursor: pointer;
 	}
 
-	/* Anchor targets clear the sticky header. */
+	/* Extra gap only. html scroll-padding-top already clears the header. */
 	:target {
-		scroll-margin-top: var(--header-offset);
+		scroll-margin-top: 0.5rem;
 	}
 }
 
@@ -443,11 +451,11 @@
 	}
 
 	.prose h2[id] {
-		scroll-margin-top: calc(var(--header-h) + 1.5rem);
+		scroll-margin-top: 0.75rem;
 	}
 
 	#quote {
-		scroll-margin-top: calc(var(--header-h) + 1.25rem);
+		scroll-margin-top: 0.5rem;
 		scroll-margin-bottom: calc(var(--call-bar-h) + 1.25rem);
 	}
 
@@ -1322,7 +1330,7 @@
 		line-height: 1.2;
 		letter-spacing: -0.025em;
 		text-wrap: balance;
-		scroll-margin-top: var(--header-offset);
+		scroll-margin-top: 0.75rem;
 	}
 
 	.prose h2 {

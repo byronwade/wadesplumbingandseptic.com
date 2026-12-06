@@ -27,6 +27,7 @@ import {
 	type NavLink,
 } from "@/lib/navigation"
 import { freeQuoteCtaLabel, freeQuoteHref } from "@/lib/public-facts"
+import { handleQuoteCtaClick } from "@/lib/quote-nav"
 import { siteConfig } from "@/lib/site"
 import { cn } from "@/lib/utils"
 
@@ -236,8 +237,10 @@ export function SiteHeaderMobileMenu({
 						)}
 						href={freeQuoteHref as Route}
 						onClick={(event) => {
-							event.preventDefault()
+							handleQuoteCtaClick(event)
 							closeMenu()
+							if (event.defaultPrevented) return
+							event.preventDefault()
 							router.push(freeQuoteHref as Route)
 						}}
 					>

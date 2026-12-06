@@ -1,7 +1,11 @@
 import dynamic from "next/dynamic"
 import { Suspense } from "react"
 
+import { ProtectedContactLink } from "@/components/protected-contact"
+import { QuoteCallEmail } from "@/components/quote-call-email"
+import { QuoteHashFocus } from "@/components/quote-hash-focus"
 import { VirtualBusinessCard } from "@/components/virtual-business-card"
+import { contactInfo } from "@/lib/contact"
 import { callForFreeQuoteLabel, freeQuoteHash } from "@/lib/public-facts"
 import {
 	quoteEmailConfigured,
@@ -28,39 +32,67 @@ export function ContactLead({
 }) {
 	return (
 		<section
+			aria-labelledby="quote-heading"
 			className="container-shell section-y-tight pb-[calc(var(--space-section-y-tight)+var(--call-bar-h))]"
-			id={freeQuoteHash}
 		>
+			<QuoteHashFocus />
 			<div className="section-head mb-6 max-w-2xl">
 				<p className="spec-label">Free quote</p>
 				{quoteEmailReady ? (
 					<>
-						<h2 className="type-title">Tell us what you need</h2>
+						<h2 className="type-title" id="quote-heading" tabIndex={-1}>
+							Tell us what you need
+						</h2>
 						<p className="type-lead">
 							Name, phone, and a short note. We follow up during office hours.
-							Call if you can talk now.
+							Call{" "}
+							<ProtectedContactLink
+								className="text-foreground font-semibold whitespace-nowrap underline underline-offset-4"
+								kind="phone"
+							>
+								{contactInfo.phoneDisplay}
+							</ProtectedContactLink>{" "}
+							if you can talk now.
 						</p>
 					</>
 				) : (
 					<>
-						<h2 className="type-title">{callForFreeQuoteLabel}</h2>
+						<h2 className="type-title" id="quote-heading" tabIndex={-1}>
+							{callForFreeQuoteLabel}
+						</h2>
 						<p className="type-lead">
-							Call or email the office during weekday hours. Quotes are free.
-							Call if you can talk now.
+							Call{" "}
+							<ProtectedContactLink
+								className="text-foreground font-semibold whitespace-nowrap underline underline-offset-4"
+								kind="phone"
+							>
+								{contactInfo.phoneDisplay}
+							</ProtectedContactLink>{" "}
+							or email the office during weekday hours. Quotes are free.
 						</p>
 					</>
 				)}
 			</div>
 			<div
-				className={
-					quoteEmailReady
-						? "grid grid-cols-1 items-start gap-6 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-10"
-						: "grid grid-cols-1 items-start gap-6"
-				}
+				className="grid grid-cols-1 items-start gap-6 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-10"
+				id={freeQuoteHash}
 			>
 				{quoteEmailReady ? (
 					<QuoteForm initialError={initialError} towns={towns} />
-				) : null}
+				) : (
+					<div>
+						{initialError ? (
+							<div
+								className="border-destructive/40 bg-destructive/10 text-destructive mb-5 rounded-md border px-3 py-3 text-sm"
+								role="alert"
+								tabIndex={-1}
+							>
+								{initialError}
+							</div>
+						) : null}
+						<QuoteCallEmail />
+					</div>
+				)}
 				<VirtualBusinessCard id="contact-business-card" />
 			</div>
 		</section>

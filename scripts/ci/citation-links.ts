@@ -97,6 +97,11 @@ export function sameCitationDocument(from: URL, to: URL) {
 	)
 }
 
+/** CivicPlus Error.aspx is a crawler/CMS failure page, not a moved source. */
+export function citationLandingIsBlocked(url: URL) {
+	return /\/Error\.aspx$/i.test(url.pathname)
+}
+
 function statusKind(status: number) {
 	if (status >= 200 && status < 300) return "ok" as const
 	if (status >= 300 && status < 400) return "redirect" as const
@@ -121,6 +126,7 @@ export function followedCitationIssues(
 			} catch {
 				return [`${original.href}: malformed follow URL ${followedUrl}`]
 			}
+			if (citationLandingIsBlocked(finalUrl)) return []
 			if (!sameCitationDocument(original, finalUrl))
 				return [`${original.href}: redirects to ${finalUrl.href}`]
 			return []
@@ -215,6 +221,7 @@ export async function liveCitationIssues(url: string): Promise<string[]> {
 			} catch {
 				return [`${url}: malformed redirect ${location}`]
 			}
+			if (citationLandingIsBlocked(next)) return []
 			if (!sameCitationDocument(parsed, next)) {
 				return [`${url}: redirects to ${next.href}`]
 			}

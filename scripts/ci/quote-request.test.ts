@@ -2,6 +2,7 @@ import assert from "node:assert/strict"
 import test from "node:test"
 
 import { contactInfo } from "../../lib/contact"
+import { handleQuoteCtaClick, isModifiedClick } from "../../lib/quote-nav"
 import {
 	formatQuoteEmail,
 	canAcceptWithoutMailer,
@@ -142,4 +143,27 @@ test("no-JS redirects map to a visible form error", () => {
 	assert.equal(quoteFormErrorFromQuery("invalid"), quoteInvalidCopy)
 	assert.equal(quoteFormErrorFromQuery(undefined), null)
 	assert.equal(quoteFormErrorFromQuery(["error"]), quoteUnavailableCopy)
+})
+
+test("quote CTA clicks ignore modified and non-primary buttons", () => {
+	const base = {
+		altKey: false,
+		button: 0,
+		ctrlKey: false,
+		metaKey: false,
+		shiftKey: false,
+	}
+	assert.equal(isModifiedClick(base), false)
+	assert.equal(isModifiedClick({ ...base, metaKey: true }), true)
+	assert.equal(isModifiedClick({ ...base, button: 1 }), true)
+
+	let prevented = false
+	handleQuoteCtaClick({
+		...base,
+		metaKey: true,
+		preventDefault() {
+			prevented = true
+		},
+	})
+	assert.equal(prevented, false)
 })
