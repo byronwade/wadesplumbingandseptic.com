@@ -1,17 +1,17 @@
 ---
-title: "Plumber in Watsonville: septic inspection"
-heroTitle: "Plumber in Watsonville for septic inspection and engineered systems"
+title: "Plumber in Watsonville: plumbing repair"
+heroTitle: "Plumber in Watsonville for plumbing repair, water heaters, and sewer laterals"
 description: >-
-  Plumbing and septic inspection in Watsonville, plus engineered septic
-  systems. Call 831.225.4344. Quotes are free.
+  City plumbing, water heaters, and sewer laterals in Watsonville. Call
+  831.225.4344. Quotes are free.
 eyebrow: "Watsonville, CA"
 order: 50
 image: /images/locations/santa-cruz-plumber.webp
 imageAlt: Watsonville Pajaro Valley area homes served by Wade's Plumbing and Septic
-updated: "2026-12-05"
+updated: "2026-12-06"
 ---
 
-Need a plumber in Watsonville, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
+Wade's Plumbing & Septic does plumbing repair, water heater work, and sewer inspections in Watsonville, plus septic work on remaining Pajaro Valley lots. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Watsonville sits at the broad end of the Pajaro Valley, where agriculture, established neighborhoods, and newer subdivisions share the same groundwater basin. Downtown Victorians near Main Street, post-war homes south of Lake Watsonville, and rural parcels toward [Freedom](/service-area/freedom-ca-plumbing-septic-services) and [Corralitos](/service-area/corralitos-ca-plumbing-septic-services) each carry different pipe materials, foundation types, and wastewater rules.
 

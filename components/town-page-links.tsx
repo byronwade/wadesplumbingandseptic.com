@@ -21,7 +21,7 @@ export function TownPageLinks({ pathname }: { pathname: string }) {
 	if (!location) return null
 
 	const nearby = nearbyTownsFor(location)
-	const services = townServiceLinks()
+	const services = townServiceLinks(location)
 
 	return (
 		<section className="border-border bg-card border-y">

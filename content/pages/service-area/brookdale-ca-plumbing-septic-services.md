@@ -1,17 +1,17 @@
 ---
-title: "Plumber in Brookdale: septic inspection"
-heroTitle: "Plumber in Brookdale for septic inspection and engineered systems"
+title: "Plumber in Brookdale: septic inspection and plumbing repair"
+heroTitle: "Plumber in Brookdale for septic inspection, installation, and plumbing repair"
 description: >-
-  Plumbing and septic inspection in Brookdale, plus engineered septic
-  systems. Call 831.225.4344. Quotes are free.
+  Septic inspection, installation with engineers, and plumbing repair in
+  Brookdale. Call 831.225.4344. Quotes are free.
 eyebrow: "Brookdale, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: Brookdale canyon community along Highway 9 in the Santa Cruz Mountains
-updated: "2026-12-05"
+updated: "2026-12-06"
 ---
 
-Need a plumber in Brookdale, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
+Wade's Plumbing & Septic does septic inspection, septic installation with your engineer, plumbing repair, and water heater work in Brookdale on Highway 9 lots that drain to hillside tanks. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Brookdale is easy to miss if you are not looking: a tight bend in Highway 9 between Boulder Creek and Ben Lomond, redwoods pressing close to the road, and lots that were never laid out for a municipal sewer grid. Housing mixes lodge-era cottages, mid-century mountain homes, and newer rebuilds with modern interior plumbing still draining to a hillside tank. Shared driveways and easements are common.
 
@@ -41,7 +41,7 @@ The Santa Cruz County Sanitation District collects sewer for Live Oak, Capitola,
 
 Brookdale parcels are often compact. Setbacks to the creek corridor, neighbors uphill and downhill, and limited flat ground mean the original field was squeezed in, and it ages under pressure.
 
-- Inspections when buying, refinancing, or catching up after years without a written record
+- [Septic inspection at sale](/santa-cruz-septic-inspection-at-sale) when buying, refinancing, or catching up after years without a written record
 - Drainfield assessment when odors, wet spots, or slow drains point to leach failure, not a clog
 - [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
 - [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems

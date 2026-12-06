@@ -1,17 +1,17 @@
 ---
-title: "Plumber in Scotts Valley: septic inspection"
-heroTitle: "Plumber in Scotts Valley for septic inspection and engineered systems"
+title: "Plumber in Scotts Valley: plumbing repair"
+heroTitle: "Plumber in Scotts Valley for plumbing repair, water heaters, and sewer laterals"
 description: >-
-  Plumbing and septic inspection in Scotts Valley, plus engineered septic
-  systems. Call 831.225.4344. Quotes are free.
+  Hillside plumbing, water heaters, and sewer laterals in Scotts Valley.
+  Call 831.225.4344. Quotes are free.
 eyebrow: "Scotts Valley, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: Redwood hillside near Scotts Valley residential neighborhoods
-updated: "2026-12-05"
+updated: "2026-12-06"
 ---
 
-Need a plumber in Scotts Valley, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
+Wade's Plumbing & Septic does plumbing repair, water heater work, and sewer inspections in Scotts Valley, plus septic work on remaining hillside lots. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Scotts Valley reads suburban on a map but behaves like a mountain town once you leave the Highway 17 corridor. Granite Creek, Skypark, and the neighborhoods threading toward [Mount Hermon](/service-area/mount-hermon-ca-plumbing-septic-services) and [Felton](/service-area/felton-ca-plumbing-septic-services) mix 1970s tract homes, 1990s builds, and wooded lots where the sewer main ends and septic responsibility begins. Elevation and pine-redwood root systems shape plumbing problems as much as pipe age.
 
@@ -44,7 +44,7 @@ Much of the Scotts Valley core connects to city sewer, especially around the com
 
 Knowing your connection type before a kitchen expansion saves rework. We help owners map tank locations, cleanouts, and lateral paths when records are thin.
 
-- Lateral inspections before listing a home or after recurring backups
+- [Sewer line inspection](/service-offerings/sewer-line-inspection) before listing a home or after recurring backups
 - [Septic inspection at sale](/santa-cruz-septic-inspection-at-sale) when you are selling a remaining tank
 - [Leach field repair](/service-offerings/septic-tank-leach-field-repair-and-replacement) when lawns stay soggy long after rain stops
 - [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed

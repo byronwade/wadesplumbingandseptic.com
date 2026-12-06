@@ -1,17 +1,17 @@
 ---
-title: "Plumber in Freedom: septic inspection"
-heroTitle: "Plumber in Freedom for septic inspection and engineered systems"
+title: "Plumber in Freedom: plumbing and septic"
+heroTitle: "Plumber in Freedom for plumbing repair, sewer laterals, and septic work"
 description: >-
-  Plumbing and septic inspection in Freedom, plus engineered septic
-  systems. Call 831.225.4344. Quotes are free.
+  Pajaro Valley plumbing, sewer laterals, and septic work in Freedom.
+  Call 831.225.4344. Quotes are free.
 eyebrow: "Freedom, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp
 imageAlt: Rural south Santa Cruz County landscape near Freedom, California
-updated: "2026-12-05"
+updated: "2026-12-06"
 ---
 
-Need a plumber in Freedom, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
+Wade's Plumbing & Septic does plumbing repair, water heater work, sewer inspections, and septic installation with your engineer in Freedom. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Freedom sits in south Santa Cruz County farm country: Pajaro Valley bottomlands mixed with older residential pockets along Freedom Boulevard and scattered rural parcels west toward the foothills. Some lots connect to a county sanitation district that sends flow to the City of Watsonville plant. Others still run wells, septic systems, and agricultural water lines as everyday infrastructure.
 
@@ -41,7 +41,7 @@ The **Freedom County Sanitation District** provides sewage collection for connec
 
 A Freedom Boulevard address does not mean a sewer tap. Confirm connection type before you budget a remodel.
 
-- Inspections when buying property or adding a bedroom that increases design flow
+- [Septic inspection at sale](/santa-cruz-septic-inspection-at-sale) when buying property or adding a bedroom that increases design flow
 - Drainfield troubleshooting for surfacing effluent, slow drains throughout the house, or alarms on newer systems
 - [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
 - [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems

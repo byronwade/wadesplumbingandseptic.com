@@ -1,17 +1,17 @@
 ---
-title: "Plumber in Felton: septic inspection"
-heroTitle: "Plumber in Felton for septic inspection and engineered systems"
+title: "Plumber in Felton: septic inspection and plumbing repair"
+heroTitle: "Plumber in Felton for septic inspection, installation, and plumbing repair"
 description: >-
-  Plumbing and septic inspection in Felton, plus engineered septic
-  systems. Call 831.225.4344. Quotes are free.
+  Septic inspection, installation with engineers, and plumbing repair in
+  Felton. Call 831.225.4344. Quotes are free.
 eyebrow: "Felton, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp
 imageAlt: San Lorenzo River corridor and redwood canopy near Felton, California
-updated: "2026-12-05"
+updated: "2026-12-06"
 ---
 
-Need a plumber in Felton, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
+Wade's Plumbing & Septic does septic inspection, septic installation with your engineer, plumbing repair, and water heater work in Felton, from village cottages near Roaring Camp to Graham Hill Road hillside lots. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Felton sits where Highway 9 meets the San Lorenzo River, close enough to Scotts Valley for a grocery run and far enough into the redwoods that most lots still treat their own wastewater. Housing runs from village cottages near Roaring Camp and Henry Cowell to hillside places off Graham Hill Road, Felton Empire Grade, Felton Grove, and El Solyo Heights. Two houses in the same ZIP can have completely different supply and septic layouts.
 
@@ -44,7 +44,7 @@ The Santa Cruz County Sanitation District collects sewer for Live Oak, Capitola,
 
 A Highway 9 address does not mean a sewer tap. Most Felton parcels will stay on a tank and drainfield.
 
-- [Septic tank inspection](/service-offerings/septic-tank-inspection-and-assessment) when buying property or adding a bedroom that increases design flow
+- [Septic tank inspection](/service-offerings/septic-tank-inspection-and-assessment) when buying property or adding a bedroom that increases design flow, and [septic inspection at sale](/santa-cruz-septic-inspection-at-sale) for remaining tanks at transfer
 - [Leach field repair](/service-offerings/septic-tank-leach-field-repair-and-replacement) for surfacing effluent, slow drains throughout the house, or alarms on newer systems
 - [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
 - [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems

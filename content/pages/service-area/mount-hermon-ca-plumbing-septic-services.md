@@ -1,17 +1,17 @@
 ---
-title: "Plumber in Mount Hermon: septic inspection"
-heroTitle: "Plumber in Mount Hermon for septic inspection and engineered systems"
+title: "Plumber in Mount Hermon: septic inspection and plumbing"
+heroTitle: "Plumber in Mount Hermon for septic inspection, installation, and plumbing repair"
 description: >-
-  Plumbing and septic inspection in Mount Hermon, plus engineered septic
-  systems. Call 831.225.4344. Quotes are free.
+  Septic inspection, installation with engineers, and plumbing repair in
+  Mount Hermon. Call 831.225.4344. Quotes are free.
 eyebrow: "Mount Hermon, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp
 imageAlt: Forested residential roads near Mount Hermon and Scotts Valley border
-updated: "2026-12-05"
+updated: "2026-12-06"
 ---
 
-Need a plumber in Mount Hermon, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
+Wade's Plumbing & Septic does septic inspection, septic installation with your engineer, plumbing repair, and water heater work in Mount Hermon off Graham Hill Road. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Mount Hermon is its own pocket of the Santa Cruz Mountains, tucked off Graham Hill Road between [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services) and the San Lorenzo Valley. Most outsiders know the conference grounds. Residents know quiet roads, dark nights, and infrastructure that does not behave like town. A system that works in July can struggle in a rainy February when the drainfield is saturated and the house has had guests for a week.
 
@@ -41,7 +41,7 @@ The Santa Cruz County Sanitation District collects sewer for Live Oak, Capitola,
 
 A Graham Hill Road address does not mean a sewer tap. Onsite wastewater is the normal setup here.
 
-- Inspections when buying property or adding a bedroom that increases design flow
+- [Septic inspection at sale](/santa-cruz-septic-inspection-at-sale) when buying property or adding a bedroom that increases design flow
 - Drainfield troubleshooting for surfacing effluent, slow drains throughout the house, or alarms on newer systems
 - [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
 - [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems

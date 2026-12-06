@@ -1,17 +1,17 @@
 ---
-title: "Plumber in Zayante: septic inspection"
-heroTitle: "Plumber in Zayante for septic inspection and engineered systems"
+title: "Plumber in Zayante: septic inspection and plumbing repair"
+heroTitle: "Plumber in Zayante for septic inspection, installation, and plumbing repair"
 description: >-
-  Plumbing and septic inspection in Zayante, plus engineered septic
-  systems. Call 831.225.4344. Quotes are free.
+  Septic inspection, installation with engineers, and plumbing repair in
+  Zayante. Call 831.225.4344. Quotes are free.
 eyebrow: "Zayante, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: Remote redwood roads and rural homes in the Zayante area of Santa Cruz County
-updated: "2026-12-05"
+updated: "2026-12-06"
 ---
 
-Need a plumber in Zayante, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
+Wade's Plumbing & Septic does septic inspection, septic installation with your engineer, plumbing repair, and water heater work in Zayante on East Zayante Road canyon lots. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Zayante does not show up the same way on every map. The name covers homes off East Zayante Road, Old Felton Road, and side lanes that branch into forest, places where GPS confidence drops and the tank lid sits under duff and fir needles. Housing mixes full-time canyon homes, guest cabins, and workshops added over time to systems that were never designed for extra fixtures.
 
@@ -41,7 +41,7 @@ The Santa Cruz County Sanitation District collects sewer for Live Oak, Capitola,
 
 Zayante parcels are heavily wooded. Tanks get buried on slopes with limited leach-field options. A lid that is hard to find becomes a full drainfield replacement later.
 
-- Real estate inspections when buyers want clarity on a system with no paper trail
+- [Septic inspection at sale](/santa-cruz-septic-inspection-at-sale) when buyers want clarity on a system with no paper trail
 - Filter, baffle, and riser work so the next tank service does not start with a shovel
 - Leach field evaluation for surfacing effluent, persistent odors, or backups that do not respond to drain cleaning
 - [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed

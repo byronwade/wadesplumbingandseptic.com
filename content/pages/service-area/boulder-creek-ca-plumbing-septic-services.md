@@ -1,17 +1,17 @@
 ---
-title: "Plumber in Boulder Creek: septic inspection"
-heroTitle: "Plumber in Boulder Creek for septic inspection and engineered systems"
+title: "Plumber in Boulder Creek: septic inspection and plumbing"
+heroTitle: "Plumber in Boulder Creek for septic inspection, installation, and plumbing repair"
 description: >-
-  Plumbing and septic inspection in Boulder Creek, plus engineered septic
-  systems. Call 831.225.4344. Quotes are free.
+  Septic inspection, installation with engineers, and plumbing repair in
+  Boulder Creek. Call 831.225.4344. Quotes are free.
 eyebrow: "Boulder Creek, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp
 imageAlt: Boulder Creek redwood canyon and San Lorenzo River upstream of Felton
-updated: "2026-12-05"
+updated: "2026-12-06"
 ---
 
-Need a plumber in Boulder Creek, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
+Wade's Plumbing & Septic does septic inspection, septic installation with your engineer, plumbing repair, and water heater work in Boulder Creek, including Highway 9 village lots and canyon homes. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Highway 9 keeps climbing past Ben Lomond, and Boulder Creek is where the San Lorenzo Valley turns genuinely rural. Mailboxes sit farther apart. Driveways switchback. Housing mixes village lots near the highway, canyon homes toward Brookdale, and ridge parcels that burned in the CZU Lightning Complex and came back under current plumbing and septic rules. Two acres on the same road can have completely different soils.
 
@@ -41,7 +41,7 @@ The Santa Cruz County Sanitation District collects sewer for Live Oak, Capitola,
 
 If you are not in Bear Creek Estates or the CSA 07 collection area, you are on a tank and drainfield. Clay, rock, and slope can push effluent where it should not go.
 
-- Inspections when buying property or adding a bedroom that increases design flow
+- [Septic inspection at sale](/santa-cruz-septic-inspection-at-sale) when buying property or adding a bedroom that increases design flow
 - Drainfield troubleshooting for surfacing effluent, odors after laundry, or backups when the dishwasher runs
 - [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
 - [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems

@@ -1,17 +1,17 @@
 ---
-title: "Plumber in Day Valley: septic inspection"
-heroTitle: "Plumber in Day Valley for septic inspection and engineered systems"
+title: "Plumber in Day Valley: septic inspection and plumbing repair"
+heroTitle: "Plumber in Day Valley for septic inspection, installation, and plumbing repair"
 description: >-
-  Plumbing and septic inspection in Day Valley, plus engineered septic
-  systems. Call 831.225.4344. Quotes are free.
+  Septic inspection, installation with engineers, and plumbing repair in
+  Day Valley. Call 831.225.4344. Quotes are free.
 eyebrow: "Day Valley, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp
 imageAlt: Oak-studded hills and equestrian properties in Day Valley, Santa Cruz County
-updated: "2026-12-05"
+updated: "2026-12-06"
 ---
 
-Need a plumber in Day Valley, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
+Wade's Plumbing & Septic does septic inspection, septic installation with your engineer, plumbing repair, and water heater work in Day Valley on lots off Day Valley Road, Cox Road, and Pleasant Valley Road. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Day Valley is oak-covered hill country between [Aptos](/service-area/aptos-ca-plumbing-septic-services) and the Santa Cruz Mountains: winding lanes, horse properties, and homes set back from Day Valley Road, Cox Road, and Pleasant Valley Road. This is not suburban Aptos. Private septic systems, long supply runs, and barn plumbing are central to how parcels function.
 
@@ -41,7 +41,7 @@ The Santa Cruz County Sanitation District collects sewer for Live Oak, Capitola,
 
 Septic is the standard here. Lot size can allow a conventional gravity field on a flatter pad. Slope, rock, well setbacks, and creek setbacks can push a replacement toward an engineered design.
 
-- Inspections when buying rural acreage or adding a bedroom that increases design flow
+- [Septic inspection at sale](/santa-cruz-septic-inspection-at-sale) when buying rural acreage or adding a bedroom that increases design flow
 - Drainfield troubleshooting for surfacing effluent, slow drains throughout the house, or alarms on newer systems
 - [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
 - [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems

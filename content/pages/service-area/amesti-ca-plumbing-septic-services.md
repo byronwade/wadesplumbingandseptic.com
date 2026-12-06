@@ -1,17 +1,17 @@
 ---
-title: "Plumber in Amesti: septic inspection"
-heroTitle: "Plumber in Amesti for septic inspection and engineered systems"
+title: "Plumber in Amesti: plumbing and septic"
+heroTitle: "Plumber in Amesti for plumbing repair, sewer laterals, and septic work"
 description: >-
-  Plumbing and septic inspection in Amesti, plus engineered septic
-  systems. Call 831.225.4344. Quotes are free.
+  Pinto Lake plumbing, sewer laterals, and septic work in Amesti. Call
+  831.225.4344. Quotes are free.
 eyebrow: "Amesti, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: South Santa Cruz County rural property near Amesti, California
-updated: "2026-12-05"
+updated: "2026-12-06"
 ---
 
-Need a plumber in Amesti, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
+Wade's Plumbing & Septic does plumbing repair, water heater work, and septic installation with your engineer in Amesti, including remaining Pinto Lake tanks. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Amesti is an unincorporated Pajaro Valley community between [Watsonville](/service-area/watsonville-ca-plumbing-septic-services) and [Freedom](/service-area/freedom-ca-plumbing-septic-services): ranch houses, small farms, and residential pockets along Amesti Road, Green Valley Road, and the Pinto Lake shore. Some streets connect to a county sanitation district that sends flow to the City of Watsonville plant. Others still run onsite wastewater on clay soils with perched winter groundwater.
 
@@ -41,7 +41,7 @@ The **Freedom County Sanitation District** has two non-contiguous collection zon
 
 An Amesti Road address does not mean a sewer tap. County Service Area 12's adopted municipal service review describes the Pinto Lake and Amesti Road area as remaining onsite systems on small lots with public water, clay soils, and perched groundwater. A Central Coast Water Board Pinto Lake flyer says the Amesti neighborhood of Pinto Lake uses septic systems for wastewater disposal. Confirm connection type before you budget a remodel.
 
-- Inspections when buying property or adding a bedroom that increases design flow
+- [Septic inspection at sale](/santa-cruz-septic-inspection-at-sale) when buying property or adding a bedroom that increases design flow
 - Drainfield troubleshooting for surfacing effluent, slow drains throughout the house, or alarms on newer systems
 - [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
 - [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems

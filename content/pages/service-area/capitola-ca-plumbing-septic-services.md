@@ -1,17 +1,17 @@
 ---
-title: "Plumber in Capitola: septic inspection"
-heroTitle: "Plumber in Capitola for septic inspection and engineered systems"
+title: "Plumber in Capitola: plumbing repair"
+heroTitle: "Plumber in Capitola for plumbing repair, water heaters, and sewer laterals"
 description: >-
-  Plumbing and septic inspection in Capitola, plus engineered septic
-  systems. Call 831.225.4344. Quotes are free.
+  Village plumbing, water heaters, and sewer laterals in Capitola. Call
+  831.225.4344. Quotes are free.
 eyebrow: "Capitola, CA"
 order: 50
 image: /images/locations/santa-cruz-plumber.webp
 imageAlt: Capitola coastal neighborhood served by Wade's Plumbing and Septic
-updated: "2026-12-05"
+updated: "2026-12-06"
 ---
 
-Need a plumber in Capitola, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
+Wade's Plumbing & Septic does plumbing repair, water heater work, and sewer inspections in Capitola Village and near 41st Avenue. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Capitola Village is dense, walkable, and older than most of the county's postwar subdivisions. Short lots, shared walls, and buildings stacked toward the lagoon and Esplanade make plumbing access a different problem than a hillside ranch in Aptos. Condos and small apartments above shops add HOA rules, shared laterals, and tight mechanical closets. A few remaining parcels on the city edge still use septic.
 

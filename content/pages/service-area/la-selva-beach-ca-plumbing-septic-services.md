@@ -1,17 +1,17 @@
 ---
-title: "Plumber in La Selva Beach: septic inspection"
-heroTitle: "Plumber in La Selva Beach for septic inspection and engineered systems"
+title: "Plumber in La Selva Beach: plumbing and septic"
+heroTitle: "Plumber in La Selva Beach for plumbing repair, sewer laterals, and septic work"
 description: >-
-  Plumbing and septic inspection in La Selva Beach, plus engineered septic
-  systems. Call 831.225.4344. Quotes are free.
+  Beach plumbing, sewer laterals, and septic work in La Selva Beach.
+  Call 831.225.4344. Quotes are free.
 eyebrow: "La Selva Beach, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp
 imageAlt: La Selva Beach coastal community with wooded residential lots
-updated: "2026-12-05"
+updated: "2026-12-06"
 ---
 
-Need a plumber in La Selva Beach, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
+Wade's Plumbing & Septic does plumbing repair, water heater work, sewer inspections, and septic installation with your engineer in La Selva Beach. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 La Selva Beach trades boardwalk crowds for a quieter stretch of coast: surf in the morning, fog by afternoon, and streets from beach-adjacent homes near San Andreas Road to wooded lots blending toward [Corralitos](/service-area/corralitos-ca-plumbing-septic-services) and [Watsonville](/service-area/watsonville-ca-plumbing-septic-services). Housing ranges from mid-century beach houses to larger parcels where the tank is as important as the water heater.
 
@@ -41,7 +41,7 @@ The **Santa Cruz County Sanitation District** collects sewer for Live Oak, Capit
 
 A beach address does not mean a sewer tap. If you are unsure what serves your lot, we can help clarify before you budget a remodel or ADU.
 
-- Inspections when buying property or adding a bedroom that increases design flow
+- [Septic inspection at sale](/santa-cruz-septic-inspection-at-sale) when buying property or adding a bedroom that increases design flow
 - Drainfield troubleshooting for surfacing effluent, slow drains throughout the house, or alarms on newer systems
 - [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
 - [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems

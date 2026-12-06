@@ -1,5 +1,6 @@
 import { coreServiceSlugs } from "@/lib/public-facts"
 import {
+	isCountywideCoverage,
 	serviceAreaLocations,
 	type ServiceAreaLocation,
 } from "@/lib/service-areas"
@@ -101,8 +102,43 @@ export function locationFromPathname(pathname: string) {
 	return serviceAreaLocations.find((location) => location.href === pathname)
 }
 
-export function townServiceLinks() {
-	return coreServiceSlugs.map((slug) => townServiceCatalog[slug])
+/** Sale-time inspections named on every town hub, in addition to the core catalog. */
+export function townInspectionLinksFor(location: ServiceAreaLocation) {
+	const sewer = {
+		title: "Sewer inspection at sale",
+		href: "/service-offerings/sewer-line-inspection",
+	}
+	const septic = isCountywideCoverage(location.county)
+		? {
+				title: "Septic inspection at sale",
+				href: "/santa-cruz-septic-inspection-at-sale",
+			}
+		: {
+				title: "Septic tank inspection",
+				href: "/service-offerings/septic-tank-inspection-and-assessment",
+			}
+	return [sewer, septic]
+}
+
+export function townServiceLinks(location?: ServiceAreaLocation) {
+	const core = coreServiceSlugs.map((slug) => townServiceCatalog[slug])
+	if (!location) {
+		return [
+			...core,
+			{
+				title: "Sewer inspection at sale",
+				href: "/service-offerings/sewer-line-inspection",
+			},
+			{
+				title: "Septic inspection at sale",
+				href: "/santa-cruz-septic-inspection-at-sale",
+			},
+		]
+	}
+	const extra = townInspectionLinksFor(location).filter(
+		(item) => !core.some((service) => service.href === item.href),
+	)
+	return [...core, ...extra]
 }
 
 export function featuredTownLinks() {

@@ -2,17 +2,16 @@
 title: "Plumber in Saratoga (selected addresses)"
 heroTitle: "Plumber in Saratoga for selected foothill addresses"
 description: >-
-  Selected Saratoga foothill addresses only. Plumbing and septic
-  inspection, plus engineered systems. Confirm the address. Call
-  831.225.4344.
+  Selected Saratoga foothill addresses only. Plumbing repair and septic
+  work. Confirm the address. Call 831.225.4344.
 eyebrow: "Saratoga, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: Santa Cruz Mountains foothills near Saratoga, California
-updated: "2026-12-05"
+updated: "2026-12-06"
 ---
 
-Need a plumber on a selected Saratoga foothill address, a septic inspection, or an engineered septic system? Confirm the address first, then call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
+Wade's Plumbing & Septic does plumbing repair, water heater work, and septic installation with your engineer on selected Saratoga foothill addresses. Confirm the address first, then call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Saratoga is a Santa Clara County city on the east slope of the Santa Cruz Mountains, at the west edge of the Santa Clara Valley. Wade's Plumbing & Septic lists selected Saratoga addresses because they sit near the Santa Cruz County line, not because this site claims citywide or countywide Santa Clara County coverage. Confirm the address before we schedule. Downtown Saratoga, east-of-101 addresses, and jobs outside the selected foothill area are outside this listing.
 
@@ -44,7 +43,7 @@ Saratoga western hillside lots still on septic use Santa Clara County Environmen
 
 A Saratoga address does not mean a sewer tap. Confirm connection type before you budget a remodel.
 
-- Inspections when buying a hillside property or adding a bedroom that increases design flow
+- [Septic tank inspection](/service-offerings/septic-tank-inspection-and-assessment) when buying a hillside property or adding a bedroom that increases design flow
 - Drainfield troubleshooting for surfacing effluent, slow drains throughout the house, or alarms on newer systems
 - [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
 - [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems
