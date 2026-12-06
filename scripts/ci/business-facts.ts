@@ -119,8 +119,19 @@ export function businessFactIssues(source: string): string[] {
 	if (/\bdecades of experience\b/i.test(text)) {
 		issues.push("unverified years claim")
 	}
-	if (/\barrive on time\b|\bprompt service\b/i.test(text)) {
+	if (
+		/\barrive on time\b|\bprompt service\b|\barrive promptly\b|\bbooked quickly\b|\bget (?:you|us) booked quickly\b/i.test(
+			text,
+		)
+	) {
 		issues.push("unverified response-time claim")
+	}
+	if (
+		/\b(?:we|our team|Wade's|Wade’s)\b.{0,100}\bdesign(?:s|ed)? a (?:septic )?system\b/i.test(
+			text,
+		)
+	) {
+		issues.push("unverified design claim")
 	}
 	if (/\b0\s*%\s*interest\b/i.test(text)) {
 		issues.push("unverified financing claim")

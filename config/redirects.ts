@@ -340,11 +340,41 @@ export const siteRedirects: SiteRedirect[] = [
 			permanent: true,
 		}),
 	),
-	{
-		source: "/engineered-septic-systems-santa-cruz-county",
-		destination: "/service-offerings/engineered-septic-system-installation",
-		permanent: true,
-	},
+	// WordPress-era campaign LPs. Canonical service pages replaced them.
+	// Include /lp/ and /expert-tips/ so those prefixes do not hop through /:slug.
+	...[
+		[
+			"/septic-replacement-santa-cruz",
+			"/service-offerings/septic-system-installation",
+		],
+		[
+			"/engineered-septic-systems-santa-cruz-county",
+			"/service-offerings/engineered-septic-system-installation",
+		],
+		[
+			"/failed-septic-repair-replacement-santa-cruz-county",
+			"/service-offerings/septic-tank-repair-and-replacement",
+		],
+		[
+			"/plumbing-repair-services-santa-cruz-county",
+			"/service-offerings/pipe-repair-and-replacement",
+		],
+		[
+			"/water-main-sewer-line-repair-santa-cruz-county",
+			"/service-offerings/water-line-repair-and-installation",
+		],
+	].flatMap(([source, destination]) =>
+		[
+			[source, destination],
+			[`/lp${source}`, destination],
+			[`/expert-tips${source}`, destination],
+			[`${source}.md`, `${destination}.md`],
+		].map(([from, to]) => ({
+			source: from,
+			destination: to,
+			permanent: true,
+		})),
+	),
 	{
 		source: "/seasonal-septic-maintenance-santa-cruz",
 		destination: "/septic-system-seasonal-maintenance-santa-cruz",

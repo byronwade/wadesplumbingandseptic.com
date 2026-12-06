@@ -405,10 +405,11 @@ for (const collection of COLLECTIONS) {
 		if (
 			/\/(?:lp\/)?(?:engineered-septic-systems|failed-septic-repair|emergency-plumber|plumbing-repair-services|water-main-sewer-line-repair)-santa-cruz-county/i.test(
 				source,
-			)
+			) ||
+			/\/(?:lp\/)?septic-replacement-santa-cruz(?![\w-])/i.test(source)
 		) {
 			errors.push(
-				`${file}: links to a noindex campaign LP; point to /service-offerings/... instead`,
+				`${file}: links to a retired campaign LP; point to /service-offerings/... instead`,
 			)
 		}
 

@@ -27,11 +27,15 @@ const NOINDEX_LP_REWRITES = [
 	],
 	[
 		/\/(?:lp\/)?water-main-sewer-line-repair-santa-cruz-county\/?/g,
-		"/service-offerings/trenchless-sewer-line-replacement",
+		"/service-offerings/water-line-repair-and-installation",
 	],
 	[
 		/\/(?:lp\/)?emergency-plumber-santa-cruz-county\/?/g,
 		"/service-offerings/drain-cleaning",
+	],
+	[
+		/\/(?:lp\/)?septic-replacement-santa-cruz\/?/g,
+		"/service-offerings/septic-system-installation",
 	],
 	[
 		/\/santa-cruz\/water-heater-replacment\/?/g,
