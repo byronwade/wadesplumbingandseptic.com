@@ -26,8 +26,8 @@ Hillside homes in [Felton](/service-area/felton-ca-plumbing-septic-services), [B
 
 - County Environmental Health, not the installer, decides whether a conventional gravity field is allowed. Many mountain lots need enhanced treatment because of slope, soil, groundwater, or nitrate rules.
 - A qualified professional you hire runs the site evaluation with Environmental Health staff present. That person designs the system. Wade's installs it. Wade's does not replace the engineer and does not pump tanks.
-- If Environmental Health needs winter water table data, the observation window opens only after seasonal rainfall hits a county threshold. Missing that window postpones design review until the next winter.
-- New dispersal fields are not allowed on slopes over 30 percent. A replacement field on a 30 to 50 percent slope needs an approved slope stability report.
+- If Environmental Health requires winter water table observation, the window opens only after seasonal rainfall hits a county threshold. Missing that window postpones that winter-test path until the next winter. For repairs, and in dry winters, the county may waive the observation if a qualified professional can estimate the seasonal high groundwater.
+- New dispersal fields are not allowed on slopes over 30 percent. A replacement field on a 30 to 50 percent slope needs soil that is deep enough and an approved slope stability report.
 - Fast soils in nitrate concern areas (including the San Lorenzo River Watershed) need enhanced treatment with nitrogen reduction. After install, those systems need a county-approved service provider, not just a one-time construction permit.
 
 ## Why mountain lots so often need an engineered replacement
@@ -44,7 +44,7 @@ When a conventional field cannot meet those rules, the design uses extra treatme
 
 ## Slope: 30 percent is a hard line for new fields
 
-Chapter 7.38 is direct. Dispersal systems shall not be installed in or on slopes greater than 30 percent for new development. A replacement system may be installed on slopes between 30 and 50 percent if a slope stability report is prepared and approved. Slope restrictions apply to the leaching area and the expansion area reserved for a future field. A slope that was graded down from steeper than 30 percent does not count as flatter ground.
+Chapter 7.38 is direct. Dispersal systems shall not be installed in or on slopes greater than 30 percent for new development. A replacement system may be installed on slopes between 30 and 50 percent if a slope stability report is prepared and approved. That replacement path also requires soil that is deep enough. Slope restrictions apply to the leaching area and the expansion area reserved for a future field. A slope that was graded down from steeper than 30 percent does not count as flatter ground.
 
 County [site evaluation](https://scceh.com/NewHome/Programs/LandUse/SiteEvaluation.aspx) and [repair and upgrade](https://scceh.com/NewHome/Programs/LandUse/OWTSRepairUpgrades.aspx) pages both say a technical report is required when the dispersal area or expansion area is proposed on slopes over 30 percent. County [qualified professional rules](https://scceh.com/NewHome/Programs/LandUse/QualifiedProfessionals.aspx) reserve slope-stability reports to a California licensed professional geologist or certified engineering geologist.
 
@@ -52,17 +52,19 @@ That report is not something Wade's stamps. Wade's holds CSLB #1087260 in C-36 P
 
 ## Winter water testing can set the calendar
 
-If the parcel lacks usable groundwater data, or maps and files point to seasonal high water or long near-surface saturation, Environmental Health requires winter water table testing before it will review a design. County [site evaluation and testing procedures](https://scceh.com/Portals/6/Env_Health/LAMP/AppFSITEEvalandTestingProcedures.pdf) (LAMP Appendix F) set that window:
+When the Health Officer requires winter water table observation, that work happens in the rainy season after rainfall hits a county threshold. County [site evaluation and testing procedures](https://scceh.com/Portals/6/Env_Health/LAMP/AppFSITEEvalandTestingProcedures.pdf) (LAMP Appendix F) and Chapter 7.38 set that window:
 
 - The observation period starts when cumulative rainfall during the rainy season reaches 60 percent of the seasonal average.
 - It continues as long as 6 inches of rainfall has occurred within the prior 30-day period.
 - Environmental Health notifies the applicant in writing when the test period opens.
 - Site Evaluation forms, plans, the winter-water monitoring plan, and fees are due by January 1 unless Environmental Health approves another date.
-- A late submittal postpones septic application approval until a later winter testing period.
+- A late submittal postpones that winter-test path until a later winter testing period.
 
-Piezometers and near-surface saturation ports have to be in the ground before that official start, unless Environmental Health approves otherwise. The qualified professional, not the installer, collects the readings and files the report. Wade's does not run winter water tests.
+The Health Officer requires that observation based on geomorphology and historical information, unless the designer already has groundwater data the county will accept. For repairs, and in dry winters, the county may waive the observation if a qualified professional can estimate the seasonal high groundwater to the Health Officer's satisfaction.
 
-If you are planning a mountain replacement, ask the designer early whether last winter's data still counts or whether this winter's window is required. [Perc tests and site evaluation](/perc-test-site-evaluation-santa-cruz-septic) covers who files the Site Evaluation application.
+If winter testing is required, piezometers and near-surface saturation ports have to be in the ground before that official start, unless Environmental Health approves otherwise. The qualified professional, not the installer, collects the readings and files the report. Wade's does not run winter water tests.
+
+If you are planning a mountain replacement, ask the designer early whether existing groundwater data still counts, whether this winter's window is required, or whether an estimate is allowed. [Perc tests and site evaluation](/perc-test-site-evaluation-santa-cruz-septic) covers who files the Site Evaluation application.
 
 ## Nitrate concern areas in the San Lorenzo Valley
 
@@ -91,7 +93,7 @@ A sewage disposal permit is required to install, construct, upgrade, enlarge, re
 
 1. **Confirm the existing permit.** Bedroom count, square footage, and structures on file decide whether repair or upgrade standards apply. That split is on the [failed-system replacement](/failed-septic-engineered-replacement-santa-cruz) guide.
 2. **Hire the qualified professional.** That person files the Site Evaluation, walks the lot with Environmental Health, and tells you whether perc tests, soil pits, or winter water testing still apply.
-3. **Wait for the data the county still needs.** On many mountain lots that includes a winter window. Do not assume last decade's perc numbers still count.
+3. **Wait for the data the county still needs.** On some mountain lots that is a winter observation window. On a repair, the designer may be allowed to estimate seasonal high groundwater instead. Do not assume last decade's perc numbers still count.
 4. **Keep the tank emptied by a registered hauler when the inspection calls for it.** Use the county's [permitted pumper list](https://www.scceh.com/Portals/6/Env_Health/Land%20Use/Pumper%20Documents/PumperTruckCompanies.pdf). Wade's does not pump tanks.
 5. **Apply for the sewage disposal permit** with a complete design: scaled plot plan, tests, reports, and any slope or geotechnical work Environmental Health asked for.
 6. **Have a licensed installer build to that plan.** Wade's [installs conventional systems](/service-offerings/septic-system-installation) and [engineered systems](/service-offerings/engineered-septic-system-installation), and helps with [compliance and permitting paperwork](/service-offerings/septic-tank-system-compliance-and-permitting). County inspections happen during construction.
@@ -104,11 +106,11 @@ Wade's does not publish prices for this work. County pages that mention typical 
 
 ### Can I replace a failed septic on a steep Santa Cruz Mountains lot with a conventional leach field?
 
-Only if the site meets current conventional standards. New dispersal fields are not allowed on slopes over 30 percent. A replacement field on a 30 to 50 percent slope needs an approved slope stability report. Soil, groundwater, setbacks, and nitrate rules can still require enhanced treatment even on a flatter bench.
+Only if the site meets current conventional standards. New dispersal fields are not allowed on slopes over 30 percent. A replacement field on a 30 to 50 percent slope needs soil that is deep enough and an approved slope stability report. Soil, groundwater, setbacks, and nitrate rules can still require enhanced treatment even on a flatter bench.
 
 ### Does winter weather stop the replacement?
 
-It can delay the design. If Environmental Health requires winter water table testing, the qualified professional has to collect readings in the county's rainfall window. Missing the January 1 filing date postpones design review until a later winter. Installation still needs a sewage disposal permit and county inspections. Wade's does not run the winter test.
+It can delay the design when Environmental Health requires winter water table observation. The qualified professional then has to collect readings in the county's rainfall window, and a late January 1 filing postpones that path until a later winter. For repairs, and in dry winters, the county may waive the observation if a qualified professional can estimate the seasonal high groundwater. Installation still needs a sewage disposal permit and county inspections. Wade's does not run the winter test.
 
 ### Does Wade's design the mountain replacement or pump the old tank?
 
