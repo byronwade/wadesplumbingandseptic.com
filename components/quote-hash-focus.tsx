@@ -29,7 +29,6 @@ export function QuoteHashFocus() {
 			if (!link) return
 			if (!scrollToQuoteForm()) return
 			event.preventDefault()
-			event.stopImmediatePropagation()
 		}
 
 		document.addEventListener("click", onClick, true)

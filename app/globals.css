@@ -419,9 +419,9 @@
 		cursor: pointer;
 	}
 
-	/* Anchor targets clear the sticky header. */
+	/* Extra gap only. html scroll-padding-top already clears the header. */
 	:target {
-		scroll-margin-top: var(--header-offset);
+		scroll-margin-top: 0.5rem;
 	}
 }
 
@@ -1330,7 +1330,7 @@
 		line-height: 1.2;
 		letter-spacing: -0.025em;
 		text-wrap: balance;
-		scroll-margin-top: var(--header-offset);
+		scroll-margin-top: 0.75rem;
 	}
 
 	.prose h2 {

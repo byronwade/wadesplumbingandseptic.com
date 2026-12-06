@@ -177,6 +177,21 @@ test("the cinematic hero reserves space for the sticky mobile call bar", () => {
 		/scroll-padding-top:\s*calc\(var\(--header-h\) \+ 0\.75rem\)/,
 		"hash links must clear the sticky header",
 	)
+	assert.doesNotMatch(
+		css,
+		/:target\s*\{[^}]*--header-offset/,
+		"html scroll-padding already clears the header; :target must not add another header height",
+	)
+	assert.doesNotMatch(
+		css,
+		/\.prose h3,[\s\S]*scroll-margin-top:\s*var\(--header-offset\)/,
+		"prose headings must not stack a second header offset on top of scroll-padding",
+	)
+	assert.doesNotMatch(
+		fs.readFileSync("components/quote-hash-focus.tsx", "utf8"),
+		/stopImmediatePropagation/,
+		"same-page quote clicks must not block the mobile menu from closing",
+	)
 	assert.match(
 		css,
 		/100svh - var\(--header-h\) - var\(--call-bar-h\)/,
