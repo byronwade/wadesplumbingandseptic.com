@@ -191,10 +191,7 @@ test("catalog and company heroes lead with Get a Free Quote", () => {
 	)
 	assert.ok(contactHero.includes(freeQuoteCtaLabel), contactHero)
 	assert.ok(contactHero.includes(`href="${freeQuoteHref}"`), contactHero)
-	assert.ok(
-		contactHero.includes(`href="${siteConfig.phoneHref}"`),
-		contactHero,
-	)
+	assert.ok(contactHero.includes(`href="${siteConfig.phoneHref}"`), contactHero)
 	assert.ok(
 		contactHero.indexOf(freeQuoteCtaLabel) <
 			contactHero.indexOf(`href="${siteConfig.phoneHref}"`),

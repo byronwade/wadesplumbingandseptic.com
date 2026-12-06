@@ -4,6 +4,7 @@ import test from "node:test"
 import {
 	apexSiteUrlIssues,
 	bannedCitationUrlIssues,
+	citationLandingIsBlocked,
 	emptyMarkdownAltIssues,
 	extractMarkdownHttpLinks,
 	followedCitationIssues,
@@ -133,6 +134,22 @@ test("followed citations must land on the same document after host-only hops", (
 		followedCitationIssues(
 			new URL("https://oatey.com/faqs"),
 			"https://www.oatey.com/faqs",
+			200,
+		),
+		[],
+	)
+	assert.equal(
+		citationLandingIsBlocked(
+			new URL(
+				"https://www.watsonville.gov/Error.aspx?aspxerrorpath=/150/Building-Division",
+			),
+		),
+		true,
+	)
+	assert.deepEqual(
+		followedCitationIssues(
+			new URL("https://www.watsonville.gov/150/Building-Division"),
+			"https://www.watsonville.gov/Error.aspx?aspxerrorpath=/150/Building-Division",
 			200,
 		),
 		[],
