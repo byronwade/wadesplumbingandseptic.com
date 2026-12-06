@@ -154,4 +154,14 @@ test("followed citations must land on the same document after host-only hops", (
 		),
 		[],
 	)
+	assert.deepEqual(
+		followedCitationIssues(
+			new URL(
+				"https://www.usgs.gov/water-science-school/science/hardness-water",
+			),
+			"https://www.usgs.gov/water-science-school/science/hardness-water",
+			504,
+		),
+		[],
+	)
 })
