@@ -10,6 +10,7 @@ import {
 } from "@/lib/city-service-pages"
 import { getCollection } from "@/lib/content"
 import { getAllGlossaryEntries } from "@/lib/glossary"
+import { freeQuoteHref } from "@/lib/public-facts"
 import { getServiceImage } from "@/lib/service-images"
 import type { SearchDocument, SearchIntent } from "@/lib/search"
 import {
@@ -407,7 +408,7 @@ export async function getSearchIndex(): Promise<SearchDocument[]> {
 			type: "action",
 			title: "Get a Free Quote",
 			description: "Send project details and request a clear estimate.",
-			href: "/contact",
+			href: freeQuoteHref,
 			category: "Action",
 			keywords: keywordsFromText(
 				"quote",

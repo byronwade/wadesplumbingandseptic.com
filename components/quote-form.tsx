@@ -231,6 +231,9 @@ export function QuoteForm({
 			noValidate
 			onSubmit={onSubmit}
 		>
+			<p aria-atomic="true" aria-live="polite" className="sr-only">
+				{sending ? "Sending your quote request." : ""}
+			</p>
 			<div
 				aria-hidden="true"
 				className="pointer-events-none absolute -left-[10000px] h-px w-px overflow-hidden"
@@ -287,6 +290,7 @@ export function QuoteForm({
 						<p
 							className="text-destructive mt-1.5 text-sm"
 							id={`${nameId}-error`}
+							role="status"
 						>
 							{errors.name}
 						</p>
@@ -317,6 +321,7 @@ export function QuoteForm({
 							<p
 								className="text-destructive mt-1.5 text-sm"
 								id={`${phoneId}-error`}
+								role="status"
 							>
 								{errors.phone}
 							</p>
@@ -346,6 +351,7 @@ export function QuoteForm({
 							<p
 								className="text-destructive mt-1.5 text-sm"
 								id={`${emailId}-error`}
+								role="status"
 							>
 								{errors.email}
 							</p>
@@ -400,6 +406,7 @@ export function QuoteForm({
 						<p
 							className="text-destructive mt-1.5 text-sm"
 							id={`${messageId}-error`}
+							role="status"
 						>
 							{errors.message}
 						</p>

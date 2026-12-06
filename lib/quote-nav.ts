@@ -48,3 +48,13 @@ export function handleQuoteCtaClick(event: {
 	if (isModifiedClick(event)) return
 	if (scrollToQuoteForm()) event.preventDefault()
 }
+
+/**
+ * Search and command-menu navigation. Next client routing often treats
+ * /contact#quote as the current page when the visitor is already on
+ * /contact, so scroll first and only push when that is not possible.
+ */
+export function followQuoteHref(href: string, push: (href: string) => void) {
+	if (href === freeQuoteHref && scrollToQuoteForm()) return
+	push(href)
+}

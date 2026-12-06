@@ -25,6 +25,7 @@ import {
 	DialogTitle,
 } from "@/components/ui/dialog"
 import { cn } from "@/lib/utils"
+import { followQuoteHref } from "@/lib/quote-nav"
 import { getCachedSearchIndex, loadSearchIndex } from "@/lib/search-client"
 import {
 	groupSearchHits,
@@ -250,7 +251,7 @@ export function GlobalSearch({
 			window.location.href = hit.href
 			return
 		}
-		router.push(hit.href as never)
+		followQuoteHref(hit.href, (href) => router.push(href as never))
 	}
 
 	const onKeyDown = (event: React.KeyboardEvent<HTMLInputElement>) => {

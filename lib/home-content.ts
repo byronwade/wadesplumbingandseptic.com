@@ -1,5 +1,6 @@
 import {
 	assistantIntentFaqs,
+	freeQuoteHref,
 	drainCleaningFaq,
 	drainCleaningPermitFaq,
 	hydroJettingFaq,
@@ -86,7 +87,7 @@ export const serviceGroups = [
 	},
 	{
 		title: "New Construction",
-		href: "/contact",
+		href: freeQuoteHref,
 		linkLabel: "Discuss your build",
 		image: "/images/work/new-construction-rough-in.webp",
 		description:

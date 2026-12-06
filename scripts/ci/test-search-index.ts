@@ -19,6 +19,7 @@ runtime._load = function (request, parent, isMain) {
 async function main() {
 	const { getSearchIndex } = await import("../../lib/search-index")
 	const { searchDocuments } = await import("../../lib/search")
+	const { freeQuoteHref } = await import("../../lib/public-facts")
 	const { default: config } = await import("../../next.config")
 	const index = await getSearchIndex()
 	const paths = new Set(index.map(({ href }) => href))
@@ -74,6 +75,14 @@ async function main() {
 	check(
 		index.some(({ href }) => href.startsWith("tel:")),
 		"Call action remains available",
+	)
+	check(
+		index.some(
+			(document) =>
+				document.title === "Get a Free Quote" &&
+				document.href === freeQuoteHref,
+		),
+		"Get a Free Quote search action deep-links to the quote form",
 	)
 	for (const query of [
 		"engineered septic",

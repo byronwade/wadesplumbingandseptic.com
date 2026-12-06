@@ -2,7 +2,12 @@ import assert from "node:assert/strict"
 import test from "node:test"
 
 import { contactInfo } from "../../lib/contact"
-import { handleQuoteCtaClick, isModifiedClick } from "../../lib/quote-nav"
+import { freeQuoteHref } from "../../lib/public-facts"
+import {
+	followQuoteHref,
+	handleQuoteCtaClick,
+	isModifiedClick,
+} from "../../lib/quote-nav"
 import {
 	formatQuoteEmail,
 	canAcceptWithoutMailer,
@@ -166,4 +171,17 @@ test("quote CTA clicks ignore modified and non-primary buttons", () => {
 		},
 	})
 	assert.equal(prevented, false)
+})
+
+test("followQuoteHref pushes the quote hash when the form is not on this page", () => {
+	const pushed: string[] = []
+	followQuoteHref(freeQuoteHref, (href) => {
+		pushed.push(href)
+	})
+	assert.deepEqual(pushed, [freeQuoteHref])
+	pushed.length = 0
+	followQuoteHref("/services", (href) => {
+		pushed.push(href)
+	})
+	assert.deepEqual(pushed, ["/services"])
 })

@@ -11,6 +11,7 @@ import {
 	CommandItem,
 	CommandList,
 } from "@/components/ui/command"
+import { followQuoteHref } from "@/lib/quote-nav"
 import { getCachedSearchIndex, loadSearchIndex } from "@/lib/search-client"
 import {
 	groupSearchHits,
@@ -80,7 +81,7 @@ export function CommandMenuDialog({
 				window.location.href = href
 				return
 			}
-			router.push(href as never)
+			followQuoteHref(href, (next) => router.push(next as never))
 		},
 		[handleOpenChange, router],
 	)

@@ -13,9 +13,13 @@ import { isModifiedClick, scrollToQuoteForm } from "@/lib/quote-nav"
  */
 export function QuoteHashFocus() {
 	useEffect(() => {
-		if (window.location.hash === `#${freeQuoteHash}`) {
-			scrollToQuoteForm("auto")
+		function scrollIfQuoted() {
+			if (window.location.hash === `#${freeQuoteHash}`) {
+				scrollToQuoteForm("auto")
+			}
 		}
+
+		scrollIfQuoted()
 
 		function onClick(event: MouseEvent) {
 			if (isModifiedClick(event)) return
@@ -31,8 +35,12 @@ export function QuoteHashFocus() {
 			event.preventDefault()
 		}
 
+		window.addEventListener("hashchange", scrollIfQuoted)
 		document.addEventListener("click", onClick, true)
-		return () => document.removeEventListener("click", onClick, true)
+		return () => {
+			window.removeEventListener("hashchange", scrollIfQuoted)
+			document.removeEventListener("click", onClick, true)
+		}
 	}, [])
 
 	return null
