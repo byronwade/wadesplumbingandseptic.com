@@ -59,10 +59,12 @@ async function main() {
 		"failed-septic-repair-replacement-santa-cruz-county",
 		"plumbing-repair-services-santa-cruz-county",
 		"water-main-sewer-line-repair-santa-cruz-county",
+		"septic-replacement-santa-cruz",
+		"engineered-septic-systems-santa-cruz-county",
 	]) {
 		check(
-			paths.has(`/${slug}`),
-			`Live noindex ad page remains searchable: ${slug}`,
+			!paths.has(`/${slug}`),
+			`Retired campaign LP must not appear in search: ${slug}`,
 		)
 	}
 	for (const slug of ["thank-you", "contact-call-first"]) {

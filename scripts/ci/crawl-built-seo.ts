@@ -445,6 +445,24 @@ async function main() {
 		)
 	}
 
+	const campaignLp = await fetchOnce("/septic-replacement-santa-cruz", "manual")
+	if (
+		campaignLp.response.status !== 308 &&
+		campaignLp.response.status !== 301
+	) {
+		issues.push(
+			`/septic-replacement-santa-cruz: expected redirect to /service-offerings/septic-system-installation, got ${campaignLp.response.status}`,
+		)
+	} else if (
+		!(campaignLp.location ?? "").includes(
+			"/service-offerings/septic-system-installation",
+		)
+	) {
+		issues.push(
+			`/septic-replacement-santa-cruz: redirected to ${campaignLp.location} instead of /service-offerings/septic-system-installation`,
+		)
+	}
+
 	const retiredAlias = await fetchOnce("/services/septic-pumping", "manual")
 	if (
 		retiredAlias.response.status !== 308 &&

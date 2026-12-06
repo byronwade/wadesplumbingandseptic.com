@@ -876,6 +876,50 @@ test("legacy /services/{slug} aliases redirect to /service-offerings/{slug}", as
 	}
 })
 
+test("retired campaign landing pages 308 to canonical service pages", async () => {
+	const { default: nextConfig } = await import("../../next.config")
+	for (const [source, destination] of [
+		[
+			"/septic-replacement-santa-cruz",
+			"/service-offerings/septic-system-installation",
+		],
+		[
+			"/engineered-septic-systems-santa-cruz-county",
+			"/service-offerings/engineered-septic-system-installation",
+		],
+		[
+			"/failed-septic-repair-replacement-santa-cruz-county",
+			"/service-offerings/septic-tank-repair-and-replacement",
+		],
+		[
+			"/plumbing-repair-services-santa-cruz-county",
+			"/service-offerings/pipe-repair-and-replacement",
+		],
+		[
+			"/water-main-sewer-line-repair-santa-cruz-county",
+			"/service-offerings/water-line-repair-and-installation",
+		],
+	]) {
+		for (const [from, to] of [
+			[source, destination],
+			[`/lp${source}`, destination],
+			[`/expert-tips${source}`, destination],
+			[`${source}.md`, `${destination}.md`],
+		]) {
+			const response = await unstable_getResponseFromNextConfig({
+				url: `https://example.com${from}`,
+				nextConfig,
+			})
+			assert.equal(response.status, 308, from)
+			assert.equal(
+				response.headers.get("location"),
+				`https://example.com${to}`,
+				from,
+			)
+		}
+	}
+})
+
 test("pumping aliases 308 to inspection, not a pumping service page", async () => {
 	const { default: nextConfig } = await import("../../next.config")
 	for (const source of [

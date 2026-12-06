@@ -60,6 +60,9 @@ for (const text of [
 	"decades of experience",
 	"arrive on time",
 	"prompt service",
+	"our professional team will arrive promptly",
+	"get you booked quickly",
+	"our team will design a system tailored to your property",
 	"0% interest plans",
 	"Fast response",
 	"Phone calls are prioritized for fastest response",
@@ -119,6 +122,29 @@ for (const text of [
 		assert.ok(!businessFactIssues(text).includes("septic pumping offer"))
 	})
 }
+
+test("speed and design guards skip educational wording", () => {
+	assert.deepEqual(
+		businessFactIssues(
+			"On a septic system, fix it quickly, because that extra water goes to the drain field.",
+		),
+		[],
+	)
+	assert.deepEqual(
+		businessFactIssues(
+			"Your engineer will design a system the county can permit. Wade's installs to that plan.",
+		),
+		[],
+	)
+})
+
+test("flags Wade's claiming to design the septic system", () => {
+	assert.ok(
+		businessFactIssues(
+			"our team will design a system tailored to your property's needs",
+		).includes("unverified design claim"),
+	)
+})
 
 for (const text of [
 	"Licensed Contractor: C-42 license for California",
