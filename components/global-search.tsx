@@ -25,7 +25,11 @@ import {
 	DialogTitle,
 } from "@/components/ui/dialog"
 import { cn } from "@/lib/utils"
-import { followQuoteHref } from "@/lib/quote-nav"
+import {
+	beginQuoteOverlayNav,
+	completeQuoteOverlayNav,
+	followQuoteHref,
+} from "@/lib/quote-nav"
 import { getCachedSearchIndex, loadSearchIndex } from "@/lib/search-client"
 import {
 	groupSearchHits,
@@ -186,6 +190,7 @@ export function GlobalSearch({
 }) {
 	const router = useRouter()
 	const inputRef = React.useRef<HTMLInputElement>(null)
+	const pendingQuote = React.useRef(false)
 	const [query, setQuery] = React.useState("")
 	const [index, setIndex] = React.useState<SearchDocument[] | null>(() =>
 		getCachedSearchIndex(),
@@ -251,6 +256,10 @@ export function GlobalSearch({
 			window.location.href = hit.href
 			return
 		}
+		if (beginQuoteOverlayNav(hit.href)) {
+			pendingQuote.current = true
+			return
+		}
 		followQuoteHref(hit.href, (href) => router.push(href as never))
 	}
 
@@ -292,6 +301,13 @@ export function GlobalSearch({
 		<Dialog open={open} onOpenChange={handleOpenChange}>
 			<DialogContent
 				showCloseButton={false}
+				onCloseAutoFocus={(event) => {
+					if (pendingQuote.current) {
+						pendingQuote.current = false
+						completeQuoteOverlayNav(event)
+						return
+					}
+				}}
 				className={cn(
 					"bg-ink text-on-dark fixed inset-0 top-0 left-0 z-50 flex h-[100dvh] max-h-[100dvh] w-full max-w-none translate-x-0 translate-y-0 flex-col gap-0 overflow-hidden rounded-none border-0 p-0 shadow-none duration-0",
 					"!animate-none data-[state=closed]:!animate-none data-[state=open]:!animate-none",

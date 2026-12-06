@@ -4,6 +4,8 @@ import test from "node:test"
 import { contactInfo } from "../../lib/contact"
 import { freeQuoteHref } from "../../lib/public-facts"
 import {
+	beginQuoteOverlayNav,
+	completeQuoteOverlayNav,
 	followQuoteHref,
 	handleQuoteCtaClick,
 	isModifiedClick,
@@ -184,4 +186,16 @@ test("followQuoteHref pushes the quote hash when the form is not on this page", 
 		pushed.push(href)
 	})
 	assert.deepEqual(pushed, ["/services"])
+})
+
+test("quote overlay nav waits for the contact page window", () => {
+	assert.equal(beginQuoteOverlayNav(freeQuoteHref), false)
+	assert.equal(beginQuoteOverlayNav("/services"), false)
+	let prevented = false
+	completeQuoteOverlayNav({
+		preventDefault() {
+			prevented = true
+		},
+	})
+	assert.equal(prevented, true)
 })
