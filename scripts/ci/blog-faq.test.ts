@@ -41,6 +41,8 @@ const newPostSlugs = [
 	"winter-plumbing-checklist-santa-cruz-homes",
 	"water-pressure-problems-santa-cruz-homes",
 	"failed-septic-engineered-replacement-santa-cruz",
+	"santa-cruz-mountains-septic-replacement",
+	"santa-cruz-sewer-lateral-inspection-at-sale",
 ]
 
 test("faqSectionBody reads FAQ and Frequently asked questions headings", () => {

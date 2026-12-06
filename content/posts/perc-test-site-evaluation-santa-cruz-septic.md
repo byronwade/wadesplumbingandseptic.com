@@ -27,6 +27,7 @@ A perc test in Santa Cruz County is one part of a septic site evaluation run by 
 - A perc test is not a DIY check. County procedures call for six test holes, presoaking, and timed water-drop readings in minutes per inch.
 - Results feed the sewage disposal permit. A conventional leach field is allowed only when the soils, slope, and groundwater meet Chapter 7.38. Many [Felton](/service-area/felton-ca-plumbing-septic-services), [Ben Lomond](/service-area/ben-lomond-ca-plumbing-septic-services), and [Boulder Creek](/service-area/boulder-creek-ca-plumbing-septic-services) lots need an engineered system instead.
 - After the permit is issued, a licensed installer (Class A, C-36, or C-42, or Class B only with new construction) builds the system. That is the work Wade's does.
+- On many Santa Cruz Mountains lots, Environmental Health also requires winter water table testing before it will review a design. That window and the 30 percent slope limit are on [septic replacement in the Santa Cruz Mountains](/santa-cruz-mountains-septic-replacement).
 
 ## Who runs the evaluation
 
