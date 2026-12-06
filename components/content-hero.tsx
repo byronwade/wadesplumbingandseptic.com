@@ -79,6 +79,16 @@ export type ContentHeroVariant =
 	| "default"
 	| "marketing"
 
+export function heroCrumbsFromTrail(
+	items: Array<{ name: string; path: string }>,
+): HeroBreadcrumb[] {
+	return items.map((item, index) =>
+		index === items.length - 1
+			? { label: item.name }
+			: { href: item.path as Route, label: item.name },
+	)
+}
+
 function buildBreadcrumbs({
 	title,
 	parent,

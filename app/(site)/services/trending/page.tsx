@@ -3,12 +3,21 @@ import type { Route } from "next"
 import Link from "next/link"
 
 import { ContactCta } from "@/components/contact-cta"
-import { ContentHero } from "@/components/content-hero"
+import { ContentHero, heroCrumbsFromTrail } from "@/components/content-hero"
+import { JsonLd } from "@/components/json-ld"
 import { RankedContentArchive } from "@/components/ranked-content-archive"
 import { buttonVariants } from "@/components/ui/button-variants"
 import { PAGE_VIEW_TREND_DAYS } from "@/lib/page-views/types"
-import { buildPageMetadata } from "@/lib/seo"
+import {
+	breadcrumbJsonLd,
+	buildPageMetadata,
+	rankedArchiveBreadcrumbs,
+	rankedArchiveTitle,
+} from "@/lib/seo"
 import { cn } from "@/lib/utils"
+
+const archiveTitle = rankedArchiveTitle("services", "trending")
+const breadcrumbs = rankedArchiveBreadcrumbs("services", "trending")
 
 export const metadata: Metadata = buildPageMetadata({
 	title: "Trending Plumbing & Septic Services",
@@ -27,8 +36,8 @@ export default function TrendingServicesPage() {
 				image="/images/work/drain-cleaning-equipment.webp"
 				imageAlt="Drain cleaning equipment on a job site"
 				indexKind="service"
-				parent={{ href: "/services" as Route, label: "Services" }}
-				title="Trending Services"
+				breadcrumbs={heroCrumbsFromTrail(breadcrumbs)}
+				title={archiveTitle}
 				variant="index"
 			/>
 
@@ -69,6 +78,7 @@ export default function TrendingServicesPage() {
 			/>
 
 			<ContactCta title="Seeing the same problem at your place?" />
+			<JsonLd data={[breadcrumbJsonLd(breadcrumbs)]} />
 		</main>
 	)
 }

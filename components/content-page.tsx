@@ -1,8 +1,6 @@
-import type { Route } from "next"
-
 import { isSepticWork } from "@/lib/answer-first"
 import type { ContentDocument } from "@/lib/content"
-import { faqSectionBody, splitContentBands } from "@/lib/content-conversion"
+import { faqMarkdownForPage } from "@/lib/content-conversion"
 import { resolveContentLayout } from "@/lib/content-layout"
 import type { PageViewStats } from "@/lib/page-views"
 import { townAssistantFaqs } from "@/lib/public-facts"
@@ -11,6 +9,7 @@ import {
 	articleJsonLd,
 	breadcrumbJsonLd,
 	cityNameFromServiceArea,
+	contentPageBreadcrumbs,
 	extractFaqPairs,
 	faqPageJsonLd,
 	serviceAreaJsonLd,
@@ -34,7 +33,7 @@ import { CityServiceGuides } from "@/components/city-service-guides"
 import { TownPageLinks } from "@/components/town-page-links"
 import { ContentConversionCta } from "@/components/content-conversion-cta"
 import { ContentGallery } from "@/components/content-gallery"
-import { ContentHero } from "@/components/content-hero"
+import { ContentHero, heroCrumbsFromTrail } from "@/components/content-hero"
 import { ContentSectionBands } from "@/components/content-section-bands"
 import { GoogleReviewInvite } from "@/components/google-reviews"
 import { HomeFaq } from "@/components/home-faq"
@@ -72,38 +71,12 @@ export function ContentPage({
 	const layout = resolveContentLayout(document, { isPost })
 	const marketing = layout === "marketing"
 
-	const breadcrumbs = [
-		{ name: "Home", path: "/" },
-		...(isPost
-			? [{ name: "Expert Tips", path: "/expert-tips" }]
-			: isServiceArea
-				? [{ name: "Service Areas", path: "/service-areas" }]
-				: isFaq
-					? [{ name: "Company", path: "/about-us" }]
-					: []),
-		{ name: document.title, path: `/${document.slug}` },
-	]
+	const breadcrumbs = contentPageBreadcrumbs(document, { isPost })
 
-	const parent = isPost
-		? { href: "/expert-tips" as Route, label: "Expert Tips" }
-		: isServiceArea
-			? { href: "/service-areas" as Route, label: "Service Areas" }
-			: undefined
-
-	// About Us has a reviewed general FAQ and a separate legacy commercial
-	// section. Only the reviewed answers belong in its structured data. City
-	// pages carry the same "Frequently Asked Questions" section.
-	const faqContent = isFaq
-		? document.content
-		: document.slug === "about-us" ||
-			  document.slug === "contact" ||
-			  isServiceArea
-			? splitContentBands(document.content).sections.find(
-					(section) => section.heading === "Frequently Asked Questions",
-				)?.body
-			: isPost
-				? faqSectionBody(document.content)
-				: undefined
+	const faqContent = faqMarkdownForPage(document.content, document.slug, {
+		isPost,
+		isFaq,
+	})
 	const townLocation = isServiceArea
 		? serviceAreaLocations.find((area) => area.href === `/${document.slug}`)
 		: undefined
@@ -202,13 +175,13 @@ export function ContentPage({
 		<main id="main-content">
 			{isPost ? <PageViewTracker kind="tip" slug={document.slug} /> : null}
 			<ContentHero
+				breadcrumbs={heroCrumbsFromTrail(breadcrumbs)}
 				description={document.description}
 				eyebrow={document.eyebrow ?? document.category}
 				image={document.image}
 				imageAlt={document.imageAlt}
 				meta={articleMeta}
 				pageCta={document.slug === "contact" ? "call" : "contact"}
-				parent={parent}
 				title={document.heroTitle ?? document.title}
 				variant={isPost ? "article" : "page"}
 			/>

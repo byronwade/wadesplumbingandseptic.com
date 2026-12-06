@@ -106,15 +106,74 @@ export function headingCount(html: string) {
 	return [...stripNonMarkup(html).matchAll(/<h1\b/gi)].length
 }
 
-export function visiblePageText(html: string) {
-	return stripNonMarkup(html)
-		.replace(/<[^>]+>/g, " ")
+export function decodeHtmlText(text: string) {
+	return text
 		.replace(/&nbsp;/g, " ")
 		.replace(/&amp;/g, "&")
 		.replace(/&apos;|&#39;|&#x27;/gi, "'")
 		.replace(/&quot;/g, '"')
+}
+
+export function visiblePageText(html: string) {
+	return decodeHtmlText(stripNonMarkup(html).replace(/<[^>]+>/g, " "))
 		.replace(/\s+/g, " ")
 		.trim()
+}
+
+export type HtmlBreadcrumb = {
+	name: string
+	href: string | null
+}
+
+export function extractBreadcrumbLabels(html: string): HtmlBreadcrumb[] {
+	const markup = stripNonMarkup(html)
+	const nav = markup.match(
+		/<nav[^>]*aria-label=["']Breadcrumb["'][^>]*>([\s\S]*?)<\/nav>/i,
+	)
+	if (!nav?.[1]) return []
+	const crumbs: HtmlBreadcrumb[] = []
+	for (const match of nav[1].matchAll(/<li\b[^>]*>([\s\S]*?)<\/li>/gi)) {
+		const inner = match[1] ?? ""
+		const href =
+			inner.match(/<a\b[^>]*href=["']([^"']+)["'][^>]*>/i)?.[1] ?? null
+		const name = decodeHtmlText(
+			inner
+				.replace(/<svg[\s\S]*?<\/svg>/gi, " ")
+				.replace(/<[^>]+>/g, " ")
+				.replace(/\s+/g, " ")
+				.trim(),
+		)
+		if (name) crumbs.push({ name, href })
+	}
+	return crumbs
+}
+
+export function markdownAlternateHref(html: string) {
+	for (const match of html.matchAll(/<link\b([^>]*)>/gi)) {
+		const open = match[1] ?? ""
+		const rel = attr(open, "rel") ?? ""
+		const type = attr(open, "type") ?? ""
+		if (!/\balternate\b/i.test(rel)) continue
+		if (!/text\/markdown/i.test(type)) continue
+		return attr(open, "href") ?? undefined
+	}
+	return undefined
+}
+
+export function visibleFaqHeadings(html: string) {
+	const markup = stripNonMarkup(html)
+	const headings: string[] = []
+	for (const match of markup.matchAll(/<h2\b[^>]*>([\s\S]*?)<\/h2>/gi)) {
+		const text = decodeHtmlText(
+			(match[1] ?? "")
+				.replace(/<[^>]+>/g, " ")
+				.replace(/\s+/g, " ")
+				.trim(),
+		)
+		if (/^(frequently asked questions|faq|questions people ask)$/i.test(text))
+			headings.push(text)
+	}
+	return headings
 }
 
 export function visibleLead(html: string) {

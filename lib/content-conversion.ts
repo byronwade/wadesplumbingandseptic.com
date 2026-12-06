@@ -94,6 +94,29 @@ export function faqSectionBody(content: string): string | undefined {
 	return body || undefined
 }
 
+/**
+ * Visible Q&A markdown that feeds FAQPage schema. About Us keeps the reviewed
+ * FAQ plus the commercial Q&A that still renders on the page.
+ */
+export function faqMarkdownForPage(
+	content: string,
+	slug: string,
+	options?: { isPost?: boolean; isFaq?: boolean },
+) {
+	if (options?.isFaq) return content
+	if (options?.isPost) return faqSectionBody(content)
+	const matched = splitH2Sections(content).filter((section) => {
+		if (FAQ_HEADING.test(section.heading)) return true
+		return slug === "about-us" && /^commercial work$/i.test(section.heading)
+	})
+	if (!matched.length) return undefined
+	const body = matched
+		.map((section) => section.body)
+		.join("\n\n")
+		.trim()
+	return body || undefined
+}
+
 /** Intro copy before the first H2, plus each H2 section for banded layouts. */
 export function splitContentBands(content: string) {
 	const sections = splitH2Sections(content)

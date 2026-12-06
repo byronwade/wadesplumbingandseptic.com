@@ -3,7 +3,7 @@ import { CompactBusinessFacts } from "@/components/business-facts"
 import { ServiceCityLinks } from "@/components/city-service-guides"
 import { ServiceTownLinks } from "@/components/service-town-links"
 import { ContentConversionCta } from "@/components/content-conversion-cta"
-import { ContentHero } from "@/components/content-hero"
+import { ContentHero, heroCrumbsFromTrail } from "@/components/content-hero"
 import { GoogleReviewInvite } from "@/components/google-reviews"
 import { JsonLd } from "@/components/json-ld"
 import { PageViewTracker } from "@/components/page-view-tracker"
@@ -16,7 +16,12 @@ import type { PageViewStats } from "@/lib/page-views"
 import type { RelatedContent } from "@/lib/related-content"
 import { getServiceImage } from "@/lib/service-images"
 import { parseServiceSections } from "@/lib/service-sections"
-import { breadcrumbJsonLd, serviceFaqJsonLd, serviceJsonLd } from "@/lib/seo"
+import {
+	breadcrumbJsonLd,
+	serviceFaqJsonLd,
+	serviceJsonLd,
+	servicePageBreadcrumbs,
+} from "@/lib/seo"
 import { siteConfig } from "@/lib/site"
 
 export function ServiceLandingPage({
@@ -31,6 +36,7 @@ export function ServiceLandingPage({
 	const image = getServiceImage(service.category, service.image)
 	const category = service.category ?? "Service"
 	const { sections } = parseServiceSections(service.content)
+	const breadcrumbs = servicePageBreadcrumbs(service)
 	const faqSchema = serviceFaqJsonLd(
 		sections.filter((section) => section.kind === "faq").flatMap((s) => s.faqs),
 	)
@@ -39,11 +45,11 @@ export function ServiceLandingPage({
 		<main id="main-content">
 			<PageViewTracker kind="service" slug={service.slug} />
 			<ContentHero
+				breadcrumbs={heroCrumbsFromTrail(breadcrumbs)}
 				description={service.description}
 				eyebrow={category}
 				image={image}
 				imageAlt={service.imageAlt ?? service.title}
-				parent={{ href: "/services", label: "Services" }}
 				title={service.heroTitle ?? service.title}
 				variant="service"
 			/>
@@ -107,14 +113,7 @@ export function ServiceLandingPage({
 				data={[
 					serviceJsonLd(service),
 					...(faqSchema ? [faqSchema] : []),
-					breadcrumbJsonLd([
-						{ name: "Home", path: "/" },
-						{ name: "Services", path: "/services" },
-						{
-							name: service.title,
-							path: `/service-offerings/${service.slug}`,
-						},
-					]),
+					breadcrumbJsonLd(breadcrumbs),
 				]}
 			/>
 		</main>

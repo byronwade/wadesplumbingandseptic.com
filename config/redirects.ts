@@ -301,8 +301,10 @@ export const siteRedirects: SiteRedirect[] = [
 	),
 	{
 		// WordPress-era aliases. Canonical service URLs live under
-		// /service-offerings/. Ranked archives keep their own routes.
-		source: "/services/:slug((?!(?:popular|trending)(?:/|$))[^/]+)",
+		// /service-offerings/. Ranked archives keep their HTML routes and
+		// `{path}.md` twins (the slug matcher would otherwise treat
+		// popular.md as a service slug).
+		source: "/services/:slug((?!(?:popular|trending)(?:\\.md)?(?:/|$))[^/]+)",
 		destination: "/service-offerings/:slug",
 		permanent: true,
 	},
@@ -395,7 +397,9 @@ export const siteRedirects: SiteRedirect[] = [
 	},
 	{
 		// Ranked archives are real pages, not legacy article slugs.
-		source: "/expert-tips/:slug((?!(?:popular|trending)(?:/|$))[^/]+)",
+		// Exclude `.md` twins too: `/expert-tips/popular.md` is not an article.
+		source:
+			"/expert-tips/:slug((?!(?:popular|trending)(?:\\.md)?(?:/|$))[^/]+)",
 		destination: "/:slug",
 		permanent: true,
 	},

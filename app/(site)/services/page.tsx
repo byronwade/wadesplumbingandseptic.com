@@ -22,9 +22,10 @@ import { siteConfig } from "@/lib/site"
 
 const description =
 	"Plumbing, drain, and septic installation in Santa Cruz County plus selected Los Gatos, Saratoga, and Las Lomas addresses. Quotes are free."
+const pageHeading = "Plumbing & Septic Services"
 
 export const metadata: Metadata = buildPageMetadata({
-	title: "Plumbing & Septic Services",
+	title: pageHeading,
 	description,
 	pathname: "/services",
 	image: "/images/work/commercial-plumbing-installation.webp",
@@ -42,7 +43,7 @@ export default async function ServicesPage() {
 				image="/images/work/commercial-plumbing-installation.webp"
 				imageAlt="Professional plumbing installation"
 				indexKind="service"
-				title="Plumbing & Septic Services"
+				title={pageHeading}
 				variant="index"
 			/>
 
@@ -100,7 +101,7 @@ export default async function ServicesPage() {
 			<JsonLd
 				data={[
 					collectionPageJsonLd({
-						name: "Plumbing & Septic Services",
+						name: pageHeading,
 						description,
 						pathname: "/services",
 						items: items.map((item) => ({
@@ -110,7 +111,7 @@ export default async function ServicesPage() {
 					}),
 					breadcrumbJsonLd([
 						{ name: "Home", path: "/" },
-						{ name: "Services", path: "/services" },
+						{ name: pageHeading, path: "/services" },
 					]),
 				]}
 			/>

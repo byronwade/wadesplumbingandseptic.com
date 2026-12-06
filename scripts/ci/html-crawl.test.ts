@@ -6,15 +6,18 @@ import {
 	scriptSrcs,
 	canonicalHref,
 	classifyHref,
+	extractBreadcrumbLabels,
 	extractIds,
 	extractImages,
 	extractLinks,
 	hasInterFontPreload,
 	headingCount,
+	markdownAlternateHref,
 	metaDescription,
 	pageTitle,
 	resolveInternalHref,
 	siteHostKind,
+	visibleFaqHeadings,
 	visiblePageText,
 } from "./html-crawl"
 
@@ -180,4 +183,25 @@ test("internal hrefs resolve hashes against the current page", () => {
 	assert.equal(siteHostKind("www.wadesplumbingandseptic.com"), "www")
 	assert.equal(siteHostKind("wadesplumbingandseptic.com"), "apex")
 	assert.equal(siteHostKind("example.com"), "other")
+})
+
+test("breadcrumb, markdown alternate, and FAQ heading helpers read the live markup", () => {
+	const html = `
+		<link rel="alternate" type="text/markdown" href="/felton.md">
+		<nav aria-label="Breadcrumb">
+			<ol>
+				<li><a href="/">Home</a></li>
+				<li><a href="/service-areas">Service Areas</a></li>
+				<li><span aria-current="page">Plumber in Felton</span></li>
+			</ol>
+		</nav>
+		<h2>Frequently asked questions</h2>
+		<h2>Sources</h2>
+	`
+	assert.deepEqual(
+		extractBreadcrumbLabels(html).map((crumb) => crumb.name),
+		["Home", "Service Areas", "Plumber in Felton"],
+	)
+	assert.equal(markdownAlternateHref(html), "/felton.md")
+	assert.deepEqual(visibleFaqHeadings(html), ["Frequently asked questions"])
 })

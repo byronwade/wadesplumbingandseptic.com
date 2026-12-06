@@ -248,6 +248,7 @@ export function jsonLdRequiredFieldIssues(
 
 		if (types.includes("BlogPosting") || types.includes("Article")) {
 			for (const field of [
+				"@id",
 				"headline",
 				"image",
 				"url",
@@ -256,6 +257,11 @@ export function jsonLdRequiredFieldIssues(
 				"author",
 			] as const) {
 				if (!hasField(node, field)) issues.push(`${here}: missing ${field}`)
+			}
+			for (const field of ["datePublished", "dateModified"] as const) {
+				const value = node[field]
+				if (typeof value === "string" && !/^\d{4}-\d{2}-\d{2}$/.test(value))
+					issues.push(`${here}: ${field} must be a calendar day`)
 			}
 		}
 
@@ -281,5 +287,71 @@ export function jsonLdRequiredFieldIssues(
 		}
 	}
 
+	return issues
+}
+
+export type VisibleBreadcrumb = {
+	name: string
+	href: string | null
+}
+
+/**
+ * BreadcrumbList names (and ancestor hrefs) must match the visible trail.
+ * Pages with no breadcrumb nav (home) skip this check.
+ */
+export function breadcrumbJsonLdMatchIssues(
+	nodes: JsonLdNode[],
+	visible: VisibleBreadcrumb[],
+	source: string,
+	origin: string,
+): string[] {
+	if (visible.length === 0) return []
+	const list = nodes.find((node) =>
+		schemaTypes(node["@type"]).includes("BreadcrumbList"),
+	)
+	if (!list) return [`${source}: visible breadcrumbs without BreadcrumbList`]
+	const items = Array.isArray(list.itemListElement) ? list.itemListElement : []
+	const jsonNames = items.map((item) => {
+		if (!item || typeof item !== "object") return ""
+		const name = (item as JsonLdNode).name
+		return typeof name === "string" ? name : ""
+	})
+	const visibleNames = visible.map((crumb) => crumb.name)
+	if (
+		jsonNames.length !== visibleNames.length ||
+		jsonNames.some((name, index) => name !== visibleNames[index])
+	) {
+		return [
+			`${source}: BreadcrumbList [${jsonNames.join(" > ")}] does not match visible [${visibleNames.join(" > ")}]`,
+		]
+	}
+	const issues: string[] = []
+	items.forEach((item, index) => {
+		if (index === items.length - 1) return
+		if (!item || typeof item !== "object") return
+		const href = visible[index]?.href
+		if (!href) {
+			issues.push(`${source}: visible crumb ${index} is missing a link`)
+			return
+		}
+		const listed = (item as JsonLdNode).item
+		const listedUrl = typeof listed === "string" ? listed : ""
+		let expectedPath = href
+		try {
+			expectedPath = new URL(href, origin).pathname
+		} catch {
+			// Keep the raw href when it is already a path.
+		}
+		let listedPath = listedUrl
+		try {
+			listedPath = listedUrl ? new URL(listedUrl).pathname : ""
+		} catch {
+			listedPath = listedUrl
+		}
+		if ((listedPath || "/") !== (expectedPath || "/"))
+			issues.push(
+				`${source}: breadcrumb ${index} item ${listedUrl} != visible ${href}`,
+			)
+	})
 	return issues
 }

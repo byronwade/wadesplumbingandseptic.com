@@ -193,8 +193,11 @@ test("every schema node points at one business and one website @id", () => {
 	const article = articleJsonLd(document)
 	assert.deepEqual(article["@type"], ["BlogPosting", "Article"])
 	assert.equal(article.url, `${siteConfig.url}/sample-article`)
+	assert.equal(article["@id"], `${siteConfig.url}/sample-article#article`)
 	assert.equal(article.datePublished, "2026-04-13")
 	assert.equal(article.dateModified, "2026-04-13")
+	assert.deepEqual(article.isPartOf, { "@id": websiteId })
+	assert.deepEqual(article.about, { "@id": businessId })
 	const refreshed = articleJsonLd({
 		...document,
 		updated: "2026-11-24",
@@ -768,6 +771,16 @@ for (const archive of ["popular", "trending"]) {
 			assert.equal(response.headers.get("location"), null)
 		}
 	})
+
+	test(`services ${archive} markdown twin is not redirected`, async () => {
+		const { default: nextConfig } = await import("../../next.config")
+		const response = await unstable_getResponseFromNextConfig({
+			url: `https://example.com/services/${archive}.md`,
+			nextConfig,
+		})
+		assert.equal(response.status, 200)
+		assert.equal(response.headers.get("location"), null)
+	})
 }
 
 test("canonical origin is the www plumbing domain, never wadesinc.io", () => {
@@ -919,6 +932,16 @@ for (const archive of ["popular", "trending"]) {
 			assert.equal(response.status, 200)
 			assert.equal(response.headers.get("location"), null)
 		}
+	})
+
+	test(`expert-tips ${archive} markdown twin is not redirected`, async () => {
+		const { default: nextConfig } = await import("../../next.config")
+		const response = await unstable_getResponseFromNextConfig({
+			url: `https://example.com/expert-tips/${archive}.md`,
+			nextConfig,
+		})
+		assert.equal(response.status, 200)
+		assert.equal(response.headers.get("location"), null)
 	})
 }
 

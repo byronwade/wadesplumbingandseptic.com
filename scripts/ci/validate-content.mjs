@@ -60,6 +60,12 @@ for (const collection of COLLECTIONS) {
 			warnings.push(`${file}: post missing date`)
 		}
 
+		if (collection === "posts" && !data.updated) {
+			errors.push(
+				`${file}: post missing updated (BlogPosting dateModified must match the refresh day)`,
+			)
+		}
+
 		if (!data.date && !data.updated) {
 			errors.push(
 				`${file}: missing date or updated (sitemap lastmod cannot use file mtime)`,
