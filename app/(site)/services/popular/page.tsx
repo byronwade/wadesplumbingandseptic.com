@@ -3,11 +3,20 @@ import type { Route } from "next"
 import Link from "next/link"
 
 import { ContactCta } from "@/components/contact-cta"
-import { ContentHero } from "@/components/content-hero"
+import { ContentHero, heroCrumbsFromTrail } from "@/components/content-hero"
+import { JsonLd } from "@/components/json-ld"
 import { RankedContentArchive } from "@/components/ranked-content-archive"
 import { buttonVariants } from "@/components/ui/button-variants"
-import { buildPageMetadata } from "@/lib/seo"
+import {
+	breadcrumbJsonLd,
+	buildPageMetadata,
+	rankedArchiveBreadcrumbs,
+	rankedArchiveTitle,
+} from "@/lib/seo"
 import { cn } from "@/lib/utils"
+
+const archiveTitle = rankedArchiveTitle("services", "popular")
+const breadcrumbs = rankedArchiveBreadcrumbs("services", "popular")
 
 export const metadata: Metadata = buildPageMetadata({
 	title: "Most Popular Plumbing & Septic Services",
@@ -26,8 +35,8 @@ export default function PopularServicesPage() {
 				image="/images/work/commercial-plumbing-installation.webp"
 				imageAlt="Professional plumbing installation"
 				indexKind="service"
-				parent={{ href: "/services" as Route, label: "Services" }}
-				title="Most Popular Services"
+				breadcrumbs={heroCrumbsFromTrail(breadcrumbs)}
+				title={archiveTitle}
 				variant="index"
 			/>
 
@@ -68,6 +77,7 @@ export default function PopularServicesPage() {
 			/>
 
 			<ContactCta title="Looking for a specific repair?" />
+			<JsonLd data={[breadcrumbJsonLd(breadcrumbs)]} />
 		</main>
 	)
 }

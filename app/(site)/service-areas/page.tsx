@@ -31,6 +31,7 @@ import { siteConfig } from "@/lib/site"
 
 const description =
 	"Map of Wade's coverage across Santa Cruz County, selected Los Gatos and Saratoga foothill addresses, and selected Las Lomas addresses."
+const pageHeading = "Plumbing & septic service areas"
 
 export const metadata: Metadata = buildPageMetadata({
 	title: "Plumbing & Septic Service Areas",
@@ -100,7 +101,7 @@ export default function ServiceAreasPage() {
 				eyebrow="Local coverage"
 				image="/images/locations/santa-cruz-redwoods.webp"
 				imageAlt="Coastal redwoods in the Santa Cruz County service area"
-				title="Plumbing & septic service areas"
+				title={pageHeading}
 				variant="page"
 			/>
 
@@ -185,7 +186,7 @@ export default function ServiceAreasPage() {
 					webPageJsonLd(document),
 					breadcrumbJsonLd([
 						{ name: "Home", path: "/" },
-						{ name: "Service Areas", path: "/service-areas" },
+						{ name: pageHeading, path: "/service-areas" },
 					]),
 					{
 						"@context": "https://schema.org",

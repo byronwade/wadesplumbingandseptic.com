@@ -6,16 +6,21 @@ import {
 	articleJsonLd,
 	breadcrumbJsonLd,
 	companyFactsJsonLd,
+	contentPageBreadcrumbs,
 	faqPageJsonLd,
 	listedServicesJsonLd,
 	localBusinessJsonLd,
 	offerCatalogDriftIssues,
+	rankedArchiveBreadcrumbs,
 	serviceJsonLd,
+	servicePageBreadcrumbs,
 } from "../../lib/seo"
 import { listedServicePages } from "../../lib/service-listings"
 import type { ContentDocument } from "../../lib/content"
 import { normalizeConversion } from "../../lib/content-conversion"
 import {
+	breadcrumbJsonLdMatchIssues,
+	collectJsonLdNodes,
 	jsonLdParseIssues,
 	jsonLdQuoteFormIssues,
 	jsonLdRequiredFieldIssues,
@@ -168,6 +173,102 @@ test("JSON-LD must not advertise a hidden quote form", () => {
 			"@type": "LocalBusiness",
 			potentialAction: { "@type": "ReserveAction" },
 		}).some((issue) => issue.includes("potentialAction")),
+	)
+})
+
+test("article JSON-LD requires a stable @id and a calendar-day dateModified", () => {
+	assert.equal(
+		articleJsonLd(document)["@id"],
+		"https://www.wadesplumbingandseptic.com/drain-cleaning#article",
+	)
+	assert.ok(
+		jsonLdRequiredFieldIssues({
+			"@type": "BlogPosting",
+			headline: "A guide",
+			image: "https://www.wadesplumbingandseptic.com/images/example.webp",
+			url: "https://www.wadesplumbingandseptic.com/a-guide",
+			datePublished: "2026-11-25",
+			dateModified: "2026-11-25T18:00:00.000Z",
+			author: { "@type": "Organization", name: "Wade's Plumbing & Septic" },
+			"@id": "https://www.wadesplumbingandseptic.com/a-guide#article",
+		}).some((issue) => issue.includes("calendar day")),
+	)
+})
+
+test("visible breadcrumbs and BreadcrumbList must use the same labels", () => {
+	const town = contentPageBreadcrumbs({
+		slug: "service-area/felton-ca-plumbing-septic-services",
+		title: "Plumber in Felton: septic inspection",
+		heroTitle: "Plumber in Felton for septic inspection and engineered systems",
+	})
+	assert.deepEqual(
+		town.map((item) => item.name),
+		[
+			"Home",
+			"Service Areas",
+			"Plumber in Felton for septic inspection and engineered systems",
+		],
+	)
+	const faq = contentPageBreadcrumbs({ slug: "faq", title: "FAQ" })
+	assert.deepEqual(
+		faq.map((item) => item.name),
+		["Home", "About Us", "FAQ"],
+	)
+	const service = servicePageBreadcrumbs({
+		slug: "engineered-septic-system-installation",
+		title: "Engineered Septic System Installation in Santa Cruz County",
+		heroTitle: "Engineered Septic Installation in Santa Cruz County",
+	})
+	assert.equal(
+		service.at(-1)?.name,
+		"Engineered Septic Installation in Santa Cruz County",
+	)
+	const jsonLd = breadcrumbJsonLd(town)
+	assert.deepEqual(
+		breadcrumbJsonLdMatchIssues(
+			collectJsonLdNodes(jsonLd),
+			[
+				{ name: "Home", href: "/" },
+				{ name: "Service Areas", href: "/service-areas" },
+				{
+					name: "Plumber in Felton for septic inspection and engineered systems",
+					href: null,
+				},
+			],
+			"/service-area/felton-ca-plumbing-septic-services",
+			"https://www.wadesplumbingandseptic.com",
+		),
+		[],
+	)
+	assert.ok(
+		breadcrumbJsonLdMatchIssues(
+			collectJsonLdNodes(jsonLd),
+			[
+				{ name: "Home", href: "/" },
+				{ name: "Service Areas", href: "/service-areas" },
+				{
+					name: "Plumber in Felton: septic inspection",
+					href: null,
+				},
+			],
+			"/service-area/felton-ca-plumbing-septic-services",
+			"https://www.wadesplumbingandseptic.com",
+		).some((issue) => issue.includes("does not match visible")),
+	)
+	assert.deepEqual(
+		rankedArchiveBreadcrumbs("tips", "popular").map((item) => item.name),
+		["Home", "Expert Tips", "Most Popular Guides"],
+	)
+	assert.deepEqual(
+		rankedArchiveBreadcrumbs("services", "trending").map((item) => [
+			item.name,
+			item.path,
+		]),
+		[
+			["Home", "/"],
+			["Services", "/services"],
+			["Trending Services", "/services/trending"],
+		],
 	)
 })
 

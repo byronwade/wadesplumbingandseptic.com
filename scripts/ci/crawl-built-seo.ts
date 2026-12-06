@@ -7,6 +7,9 @@ import matter from "gray-matter"
 import { contactInfo } from "../../lib/contact"
 import {
 	RECENT_GUIDE_COUNT,
+	extractLlmsSitePaths,
+	htmlPathnameFromMarkdown,
+	markdownPathname,
 	selectIndexableGuides,
 	selectRecentGuides,
 } from "../../lib/llms"
@@ -28,19 +31,24 @@ import {
 	canonicalHref,
 	classifyHref,
 	decodeFragment,
+	decodeHtmlText,
+	extractBreadcrumbLabels,
 	extractIds,
 	extractImages,
 	extractLinks,
 	hasInterFontPreload,
 	headingCount,
+	markdownAlternateHref,
 	metaDescription,
 	pageTitle,
 	resolveInternalHref,
+	visibleFaqHeadings,
 	visibleLead,
 	visiblePageText,
 	type HtmlImage,
 } from "./html-crawl"
 import {
+	breadcrumbJsonLdMatchIssues,
 	collectJsonLdNodes,
 	advertisedQuoteFormCopy,
 	jsonLdParseIssues,
@@ -163,7 +171,11 @@ function guidesFromDisk() {
 		RECENT_GUIDE_COUNT,
 		"content/posts must have enough indexable guides for llms.txt",
 	)
-	return { recent, all: selectIndexableGuides(posts) }
+	return {
+		recent,
+		all: selectIndexableGuides(posts),
+		bySlug: new Map(posts.map((post) => [post.slug, post])),
+	}
 }
 
 function assertSitemapParser() {
@@ -225,13 +237,6 @@ function needsQuickAnswer(pathname: string, nodes: JsonLdNode[]) {
 		isServiceOrTown(pathname) ||
 		nodes.some((node) => nodeHasType(node, "BlogPosting"))
 	)
-}
-
-function decodeHtmlText(text: string) {
-	return text
-		.replace(/&amp;/g, "&")
-		.replace(/&#x27;|&apos;|&#39;/g, "'")
-		.replace(/&quot;/g, '"')
 }
 
 function titleNamesServiceOrTown(pathname: string, title: string) {
@@ -462,7 +467,11 @@ async function main() {
 	const llmsFull = await fetchOnce("/llms-full.txt", "follow")
 	assert.equal(llms.response.status, 200)
 	assert.equal(llmsFull.response.status, 200)
-	const { recent: recentGuides, all: allGuides } = guidesFromDisk()
+	const {
+		recent: recentGuides,
+		all: allGuides,
+		bySlug: postsBySlug,
+	} = guidesFromDisk()
 	for (const [name, body] of [
 		["llms.txt", llms.body],
 		["llms-full.txt", llmsFull.body],
@@ -553,6 +562,7 @@ async function main() {
 	const pages = new Map<string, PageRecord>()
 	const pending = new Set<string>()
 	const assets = new Set<string>()
+	const markdownTwins = new Set<string>()
 	const blockingScripts = new Set<string>()
 	const leadScripts = new Map<string, Set<string>>()
 	const assetSizes = new Map<string, number>()
@@ -635,6 +645,19 @@ async function main() {
 		const nodes = blocks.flatMap((block) => collectJsonLdNodes(block))
 		const visible = visiblePageText(body)
 		const formBooking = `request a free quote at ${expectedUrl}/contact`
+		const hasFaqPage = nodes.some((node) => nodeHasType(node, "FAQPage"))
+		const faqHeadings = visibleFaqHeadings(body)
+		if (
+			(faqHeadings.length > 0 ||
+				pathname === "/" ||
+				pathname === "/faq" ||
+				pathname === "/facts" ||
+				pathname === "/about-us" ||
+				pathname === "/contact") &&
+			!hasFaqPage
+		) {
+			issues.push(`${pathname}: visible FAQ is missing FAQPage JSON-LD`)
+		}
 		for (const node of nodes) {
 			if (!nodeHasType(node, "FAQPage")) continue
 			const questions = Array.isArray(node.mainEntity) ? node.mainEntity : []
@@ -658,6 +681,39 @@ async function main() {
 							`${pathname}: FAQ answer still points at the contact form while quote email is unconfigured: ${question}`,
 						)
 				}
+			}
+		}
+		issues.push(
+			...breadcrumbJsonLdMatchIssues(
+				nodes,
+				extractBreadcrumbLabels(body),
+				pathname,
+				origin,
+			),
+		)
+		if (!visible.includes("831.225.4344"))
+			issues.push(`${pathname}: footer/page missing phone 831.225.4344`)
+		if (!visible.includes(expectedStreet))
+			issues.push(`${pathname}: footer/page missing ${expectedStreet}`)
+		if (!visible.includes("Monday to Friday, 9:00 AM to 5:00 PM"))
+			issues.push(`${pathname}: footer/page missing weekday hours`)
+		const posting = nodes.find((node) => nodeHasType(node, "BlogPosting"))
+		if (posting) {
+			const slug = pathname.replace(/^\//, "")
+			const post = postsBySlug.get(slug)
+			const expectedModified = post?.updated ?? post?.date
+			if (expectedModified && posting.dateModified !== expectedModified) {
+				issues.push(
+					`${pathname}: dateModified ${String(posting.dateModified)} != ${expectedModified}`,
+				)
+			}
+			if (post?.date && posting.datePublished !== post.date) {
+				issues.push(
+					`${pathname}: datePublished ${String(posting.datePublished)} != ${post.date}`,
+				)
+			}
+			if (posting["@id"] !== `${expectedUrl}${pathname}#article`) {
+				issues.push(`${pathname}: BlogPosting @id ${String(posting["@id"])}`)
 			}
 		}
 		if (
@@ -732,6 +788,10 @@ async function main() {
 		}
 		if (
 			pathname === "/" ||
+			pathname === "/contact" ||
+			pathname === "/about-us" ||
+			pathname === "/faq" ||
+			pathname === "/facts" ||
 			isServicePage(pathname) ||
 			isTownHub(pathname) ||
 			isCityServicePage(pathname) ||
@@ -774,8 +834,25 @@ async function main() {
 		const canonical = canonicalHref(body)
 		const expectedCanonical = `${expectedUrl}${pathname === "/" ? "" : pathname}`
 		const noindex = robotsNoindex(body)
-		if (!noindex && !/type=["']text\/markdown["']/.test(body))
-			issues.push(`${pathname}: missing text/markdown alternate`)
+		if (!noindex) {
+			const expectedMd = markdownPathname(pathname)
+			markdownTwins.add(expectedMd)
+			assets.add(expectedMd)
+			const alternate = markdownAlternateHref(body)
+			if (!alternate)
+				issues.push(`${pathname}: missing text/markdown alternate`)
+			else {
+				const resolved = resolveInternalHref(alternate, pathname, origin)
+				const alternatePath =
+					resolved && !("external" in resolved) && !("invalid" in resolved)
+						? resolved.pathname
+						: alternate
+				if (alternatePath !== expectedMd)
+					issues.push(
+						`${pathname}: markdown alternate ${alternate} != ${expectedMd}`,
+					)
+			}
+		}
 		if (!title) issues.push(`${pathname}: missing title`)
 		if (!description) issues.push(`${pathname}: missing meta description`)
 		const decodedTitle = decodeHtmlText(title)
@@ -940,6 +1017,21 @@ async function main() {
 		inspectHtml(pathname, body)
 	}
 
+	for (const listed of [
+		...extractLlmsSitePaths(llms.body),
+		...extractLlmsSitePaths(llmsFull.body),
+	]) {
+		if (
+			listed.endsWith(".md") ||
+			listed.endsWith(".txt") ||
+			listed.endsWith(".xml")
+		) {
+			assets.add(listed)
+			continue
+		}
+		noteTarget(htmlPathnameFromMarkdown(listed), "/llms.txt")
+	}
+
 	await mapPool(htmlEntries, 8, async (entry) => {
 		const pathname = new URL(entry.loc).pathname
 		await loadPage(pathname === "/" ? "/" : pathname, true)
@@ -956,6 +1048,15 @@ async function main() {
 	for (const pathname of pending) {
 		if (!pages.has(pathname))
 			issues.push(`${pathname}: linked internally but never fetched`)
+	}
+
+	for (const pathname of sitemapPaths) {
+		if (!isHtmlPath(pathname)) continue
+		const page = pages.get(pathname === "/" ? "/" : pathname)
+		if (!page || page.status !== 200 || page.noindex) continue
+		const twin = markdownPathname(pathname)
+		if (!assets.has(twin) && !markdownTwins.has(twin))
+			issues.push(`${pathname}: markdown twin ${twin} was not queued`)
 	}
 
 	for (const [target, sources] of fragments) {

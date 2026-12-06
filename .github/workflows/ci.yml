@@ -73,6 +73,20 @@ jobs:
       - name: Prettier
         run: npm run format:check
 
+  seo:
+    name: SEO
+    runs-on: [self-hosted, linux, x64, wades, wades-ci]
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: ./.github/actions/setup-node
+
+      - name: Source SEO guards
+        run: npm run seo:check
+
   build:
     name: Build
     runs-on: [self-hosted, linux, x64, wades, wades-ci]
@@ -150,9 +164,9 @@ jobs:
 
   gate:
     name: CI gate
-    needs: [policy, lint, typecheck, format, build]
+    needs: [policy, lint, typecheck, format, seo, build]
     runs-on: [self-hosted, linux, x64, wades, wades-ci]
     timeout-minutes: 5
     steps:
       - name: All required checks passed
-        run: echo "policy, lint, typecheck, format, and build succeeded on self-hosted runners"
+        run: echo "policy, lint, typecheck, format, seo, and build succeeded on self-hosted runners"

@@ -19,8 +19,10 @@ import {
 import { absoluteUrl, breadcrumbJsonLd, buildPageMetadata } from "@/lib/seo"
 import { cn } from "@/lib/utils"
 
+const pageHeading = "Plumbing & Septic Glossary"
+
 export const metadata: Metadata = buildPageMetadata({
-	title: "Plumbing & Septic Glossary",
+	title: pageHeading,
 	description:
 		"Two plain-English glossaries for Santa Cruz County homeowners: plumbing terms and septic system terms from Wade's licensed local team.",
 	pathname: "/glossary",
@@ -147,7 +149,7 @@ export default function GlossaryIndexPage() {
 				eyebrow="Reference"
 				image="/images/work/precision-valve-installation.webp"
 				imageAlt="Professional plumbing workmanship"
-				title="Plumbing & Septic Glossary"
+				title={pageHeading}
 				variant="page"
 			/>
 			<GlossaryIndexBody />
@@ -160,7 +162,7 @@ export default function GlossaryIndexPage() {
 					{
 						"@context": "https://schema.org",
 						"@type": "CollectionPage",
-						name: "Plumbing & Septic Glossary",
+						name: pageHeading,
 						description:
 							"Plumbing and septic glossaries for Santa Cruz County homeowners.",
 						url: absoluteUrl("/glossary"),
@@ -179,7 +181,7 @@ export default function GlossaryIndexPage() {
 					},
 					breadcrumbJsonLd([
 						{ name: "Home", path: "/" },
-						{ name: "Glossary", path: "/glossary" },
+						{ name: pageHeading, path: "/glossary" },
 					]),
 				]}
 			/>

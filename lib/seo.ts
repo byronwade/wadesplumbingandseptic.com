@@ -308,6 +308,7 @@ export function articleJsonLd(document: ContentDocument) {
 	return {
 		"@context": "https://schema.org",
 		"@type": ["BlogPosting", "Article"],
+		"@id": `${url}#article`,
 		headline: document.title,
 		description: document.description,
 		url,
@@ -340,8 +341,114 @@ export function articleJsonLd(document: ContentDocument) {
 			"@type": "WebPage",
 			"@id": url,
 		},
+		isPartOf: {
+			"@id": websiteId,
+		},
+		about: {
+			"@id": businessId,
+		},
 		inLanguage: "en-US",
 	}
+}
+
+/** Visible trail and BreadcrumbList must share this list (heroTitle when set). */
+export function contentPageBreadcrumbs(
+	document: Pick<ContentDocument, "slug" | "title" | "heroTitle">,
+	options?: { isPost?: boolean },
+) {
+	const isPost = Boolean(options?.isPost)
+	const isServiceArea = document.slug.startsWith("service-area/")
+	const isFaq = document.slug === "faq"
+	const currentName = document.heroTitle?.trim() || document.title
+	return [
+		{ name: "Home", path: "/" },
+		...(isPost ? [{ name: "Expert Tips", path: "/expert-tips" }] : []),
+		...(isServiceArea
+			? [{ name: "Service Areas", path: "/service-areas" }]
+			: []),
+		...(isFaq ? [{ name: "About Us", path: "/about-us" }] : []),
+		{ name: currentName, path: `/${document.slug}` },
+	]
+}
+
+export function servicePageBreadcrumbs(
+	service: Pick<ContentDocument, "slug" | "title" | "heroTitle">,
+) {
+	const currentName = service.heroTitle?.trim() || service.title
+	return [
+		{ name: "Home", path: "/" },
+		{ name: "Services", path: "/services" },
+		{
+			name: currentName,
+			path: `/service-offerings/${service.slug}`,
+		},
+	]
+}
+
+export type RankedArchiveFamily = "tips" | "services"
+export type RankedArchiveSort = "popular" | "trending"
+
+function rankedArchiveParent(family: RankedArchiveFamily) {
+	switch (family) {
+		case "tips":
+			return { name: "Expert Tips", path: "/expert-tips" }
+		case "services":
+			return { name: "Services", path: "/services" }
+		default: {
+			const exhaustive: never = family
+			return exhaustive
+		}
+	}
+}
+
+/** Visible H1 and BreadcrumbList last crumb for ranked archive pages. */
+export function rankedArchiveTitle(
+	family: RankedArchiveFamily,
+	archive: RankedArchiveSort,
+) {
+	switch (family) {
+		case "tips":
+			switch (archive) {
+				case "popular":
+					return "Most Popular Guides"
+				case "trending":
+					return "Trending Guides"
+				default: {
+					const exhaustive: never = archive
+					return exhaustive
+				}
+			}
+		case "services":
+			switch (archive) {
+				case "popular":
+					return "Most Popular Services"
+				case "trending":
+					return "Trending Services"
+				default: {
+					const exhaustive: never = archive
+					return exhaustive
+				}
+			}
+		default: {
+			const exhaustive: never = family
+			return exhaustive
+		}
+	}
+}
+
+export function rankedArchiveBreadcrumbs(
+	family: RankedArchiveFamily,
+	archive: RankedArchiveSort,
+) {
+	const parent = rankedArchiveParent(family)
+	return [
+		{ name: "Home", path: "/" },
+		parent,
+		{
+			name: rankedArchiveTitle(family, archive),
+			path: `${parent.path}/${archive}`,
+		},
+	]
 }
 
 export function webPageJsonLd(document: ContentDocument) {

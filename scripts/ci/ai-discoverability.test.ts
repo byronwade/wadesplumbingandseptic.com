@@ -210,6 +210,7 @@ test("sitemap lastmod is at least the frontmatter updated day for refreshed page
 	}
 	checkDir("content/services", (slug) => `/service-offerings/${slug}`)
 	checkDir("content/pages/service-area", (slug) => `/service-area/${slug}`)
+	checkDir("content/posts", (slug) => `/${slug}`)
 	assert.deepEqual(problems, [])
 })
 

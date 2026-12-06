@@ -6,6 +6,7 @@ import test from "node:test"
 import matter from "gray-matter"
 
 import {
+	faqMarkdownForPage,
 	faqSectionBody,
 	normalizeConversion,
 } from "../../lib/content-conversion"
@@ -147,4 +148,49 @@ test("sale inspection post keeps FAQPage pairs and Service schema on the post UR
 	assert.equal(service.serviceType, "Septic inspection")
 	assert.deepEqual(jsonLdBusinessFactIssues(service), [])
 	assert.deepEqual(jsonLdBusinessFactIssues(faqPageJsonLd(pairs)), [])
+})
+
+function frontmatterDay(value: unknown) {
+	if (!value) return undefined
+	if (value instanceof Date) return value.toISOString().slice(0, 10)
+	return String(value).slice(0, 10)
+}
+
+test("every post BlogPosting dateModified matches the refresh day", () => {
+	for (const file of postFiles) {
+		const slug = file.replace(/\.md$/, "")
+		const { data, content } = matter(
+			fs.readFileSync(path.join(postsDir, file), "utf8"),
+		)
+		if (data.noindex) continue
+		const updated = frontmatterDay(data.updated ?? data.date)
+		assert.ok(updated, `${file}: missing updated or date`)
+		const article = articleJsonLd({
+			slug,
+			title: String(data.title),
+			description: String(data.description),
+			date: frontmatterDay(data.date),
+			updated,
+			content,
+			conversion: normalizeConversion(null, {
+				slug,
+				title: String(data.title),
+				description: String(data.description),
+			}),
+		})
+		assert.equal(article.dateModified, updated, file)
+		assert.equal(article["@id"], `${siteConfig.url}/${slug}#article`, file)
+	}
+})
+
+test("about-us FAQPage markdown includes the visible commercial questions", () => {
+	const raw = fs.readFileSync("content/pages/about-us.md", "utf8")
+	const { content } = matter(raw)
+	const body = faqMarkdownForPage(content, "about-us")
+	assert.ok(body)
+	const pairs = extractFaqPairs(body)
+	assert.ok(
+		pairs.some((pair) => /commercial work/i.test(pair.question)),
+		pairs.map((pair) => pair.question).join(" | "),
+	)
 })
