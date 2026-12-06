@@ -12,6 +12,10 @@ const serviceLinks = [
 	{ href: "/service-offerings/drain-cleaning", label: "Drain Cleaning" },
 	{ href: "/service-offerings/leak-detection", label: "Leak Detection" },
 	{
+		href: "/service-offerings/pipe-repair-and-replacement",
+		label: "Pipe Repair and Repiping",
+	},
+	{
 		href: "/service-offerings/water-heater-installation",
 		label: "Water Heaters",
 	},

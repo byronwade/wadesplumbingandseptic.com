@@ -1,17 +1,17 @@
 ---
-title: "Plumber in Live Oak: septic inspection"
-heroTitle: "Plumber in Live Oak for septic inspection and engineered systems"
+title: "Plumber in Live Oak: plumbing repair"
+heroTitle: "Plumber in Live Oak for plumbing repair, water heaters, and sewer laterals"
 description: >-
-  Plumbing and septic inspection in Live Oak, plus engineered septic
-  systems. Call 831.225.4344. Quotes are free.
+  Unincorporated plumbing, water heaters, and sewer laterals in Live
+  Oak. Call 831.225.4344. Quotes are free.
 eyebrow: "Live Oak, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: Mid-county residential streets typical of Live Oak neighborhoods
-updated: "2026-12-05"
+updated: "2026-12-06"
 ---
 
-Need a plumber in Live Oak, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
+Wade's Plumbing & Septic does plumbing repair, water heater work, and sewer inspections in unincorporated Live Oak, including remaining septic lots. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Live Oak sits between Santa Cruz and Capitola without being either city. It is unincorporated Santa Cruz County: county building permits, county sanitation on many streets, and remaining septic parcels that never connected when the sewer main went in a block over. 17th Avenue, Portola, and the grid toward [Twin Lakes](/service-area/twin-lakes-ca-plumbing-septic-services) mix postwar cottages, 1970s infill, and ADUs squeezed onto lots that were never designed for a second kitchen.
 
@@ -38,13 +38,14 @@ Live Oak is unincorporated. Plumbing permits go through **Santa Cruz County Buil
 
 Drinking-water agency names in Live Oak are not as clean as a city water department. County General Plan Appendix L lists City of Santa Cruz Water for Live Oak and also lists Soquel Creek Water District in a Soquel, Live Oak, Aptos, and Capitola grouping. Soquel Creek's own published Facts, Figures & Maps list does not include Live Oak. We do not pick a winner in that conflict. Confirm the name on your bill before you call the wrong utility about a meter or a leak.
 
-Many Live Oak streets are on public sewer. The **Santa Cruz County Sanitation District** provides collection for Live Oak (and for the City of Capitola and portions of Aptos and Soquel) and sends that flow to the City of Santa Cruz plant at Neary Lagoon. Remaining tanks are not a city sewer extension waiting to happen. Unincorporated Live Oak parcels that stayed on septic keep using onsite wastewater until the owner connects, if a main is even available. Those permits go through Santa Cruz County Environmental Health.
+Many Live Oak streets are on public sewer. The **Santa Cruz County Sanitation District** provides collection for Live Oak (and for the City of Capitola and portions of Aptos and Soquel) and sends that flow to the City of Santa Cruz plant at Neary Lagoon. See [sewer line inspection](/service-offerings/sewer-line-inspection) for a camera of the owner lateral. Remaining tanks are not a city sewer extension waiting to happen. Unincorporated Live Oak parcels that stayed on septic keep using onsite wastewater until the owner connects, if a main is even available. Those permits go through Santa Cruz County Environmental Health.
 
 ## Remaining septic in an otherwise sewered grid
 
 A sewered neighbor does not mean your lot is sewered. Live Oak still has tanks on lots that missed a past extension, or where connecting would require a long private lateral across other parcels. We help owners confirm connection type before a kitchen expansion or ADU.
 
-- Lateral inspections before listing a home or after recurring backups
+- [Sewer line inspection](/service-offerings/sewer-line-inspection) before listing a home or after recurring backups
+- [Septic inspection at sale](/santa-cruz-septic-inspection-at-sale) for remaining tanks at transfer
 - [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a remaining tank's baffle, lid, or structure has failed
 - [Leach field repair](/service-offerings/septic-tank-leach-field-repair-and-replacement) when a remaining field is wet or odorous after the yard dries
 - [Septic system installation](/service-offerings/septic-system-installation) and [engineered septic installation](/service-offerings/engineered-septic-system-installation) when a remaining parcel needs a new or replacement system

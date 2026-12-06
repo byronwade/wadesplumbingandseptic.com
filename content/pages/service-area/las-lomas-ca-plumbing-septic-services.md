@@ -1,17 +1,17 @@
 ---
-title: "Plumber in Las Lomas: septic inspection"
-heroTitle: "Plumber in Las Lomas for septic inspection and engineered systems"
+title: "Plumber in Las Lomas (selected addresses)"
+heroTitle: "Plumber in Las Lomas for selected Pajaro Valley addresses"
 description: >-
-  Plumbing and septic inspection in Las Lomas, plus engineered septic
-  systems. Call 831.225.4344. Quotes are free.
+  Selected Las Lomas addresses only. Plumbing repair and septic work.
+  Confirm the address. Call 831.225.4344.
 eyebrow: "Las Lomas, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: Pajaro Valley residential streets near Las Lomas, California
-updated: "2026-12-05"
+updated: "2026-12-06"
 ---
 
-Need a plumber in Las Lomas, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
+Wade's Plumbing & Septic does plumbing repair, water heater work, and septic installation with your engineer on selected Las Lomas addresses next to the Santa Cruz County line. Confirm the address first, then call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Las Lomas is a Monterey County census-designated place just south of the Santa Cruz County line, across the Pajaro River from [Watsonville](/service-area/watsonville-ca-plumbing-septic-services). The hub is listed because the community sits next to Wade's Santa Cruz County service area, not because this site claims countywide Monterey County coverage. Confirm the address before we schedule. Some streets connect to a Monterey County sanitation district that sends flow to the City of Watsonville plant. Others still use onsite wastewater.
 
@@ -43,7 +43,7 @@ Las Lomas lots outside the Pajaro County Sanitation District still use Monterey 
 
 A Las Lomas address does not mean a sewer tap. Confirm connection type before you budget a remodel.
 
-- Inspections when buying property or adding a bedroom that increases design flow
+- [Septic tank inspection](/service-offerings/septic-tank-inspection-and-assessment) when buying property or adding a bedroom that increases design flow
 - Drainfield troubleshooting for surfacing effluent, slow drains throughout the house, or alarms on newer systems
 - [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
 - [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems

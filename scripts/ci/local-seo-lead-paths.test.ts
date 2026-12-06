@@ -110,6 +110,14 @@ test("contact copy only names towns already on the service-area map", () => {
 		contact.includes(siteConfig.googleReviewUrl),
 		"contact.md should use the confirmed Google review URL",
 	)
+	assert.ok(
+		contact.includes("/review"),
+		"contact.md should name the /review short path",
+	)
+	const thankYou = fs.readFileSync("content/pages/thank-you.md", "utf8")
+	assert.match(thankYou, /Leave us a Google review/)
+	assert.ok(thankYou.includes(siteConfig.googleReviewUrl), thankYou)
+	assert.ok(thankYou.includes("/review"), thankYou)
 })
 
 test("Google review CTA uses /review and an honest label", () => {
@@ -139,6 +147,10 @@ test("footer review button and featured towns stay inside the mapped catalog", (
 	const html = renderToStaticMarkup(createElement(SiteFooter))
 	assert.ok(html.includes("Leave us a Google review"), html)
 	assert.ok(html.includes('href="/review"'), html)
+	assert.ok(
+		html.includes("/service-offerings/pipe-repair-and-replacement"),
+		html,
+	)
 	assert.ok(html.includes(freeQuoteCtaLabel), html)
 	assert.ok(html.includes(`href="${freeQuoteHref}"`), html)
 	for (const location of serviceAreaLocations.filter(

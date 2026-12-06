@@ -1,17 +1,17 @@
 ---
-title: "Plumber in Bonny Doon: septic inspection"
-heroTitle: "Plumber in Bonny Doon for septic inspection and engineered systems"
+title: "Plumber in Bonny Doon: septic inspection and plumbing repair"
+heroTitle: "Plumber in Bonny Doon for septic inspection, installation, and plumbing repair"
 description: >-
-  Plumbing and septic inspection in Bonny Doon, plus engineered septic
-  systems. Call 831.225.4344. Quotes are free.
+  Septic inspection, installation with engineers, and plumbing repair in
+  Bonny Doon. Call 831.225.4344. Quotes are free.
 eyebrow: "Bonny Doon, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: Bonny Doon ridge roads, vineyards, and redwood forest in the Santa Cruz Mountains
-updated: "2026-12-05"
+updated: "2026-12-06"
 ---
 
-Need a plumber in Bonny Doon, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
+Wade's Plumbing & Septic does septic inspection, septic installation with your engineer, plumbing repair, and water heater work on Bonny Doon ridge lots off Pine Flat Road, Bonny Doon Road, and Empire Grade. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Bonny Doon is ridge country. Pine Flat Road, Bonny Doon Road, and Empire Grade mean switchbacks, ocean glimpses through fog, and properties where the driveway is the first logistics problem. Housing mixes homesteads, vineyard and orchard parcels, and post-CZU rebuilds with new interior plumbing still tied to older site utilities. Flat leach fields are rare.
 
@@ -40,7 +40,7 @@ The Santa Cruz County Sanitation District collects sewer for Live Oak, Capitola,
 Percolation can vary within a single parcel. Vineyards and orchard land add setback questions. Many systems are decades old; some were never permitted to today's standards.
 
 - Locating and documenting tanks when ownership changed and records did not
-- Inspections when buying property or adding a bedroom that increases design flow
+- [Septic inspection at sale](/santa-cruz-septic-inspection-at-sale) when buying property or adding a bedroom that increases design flow
 - Drainfield troubleshooting for surfacing, odors, or persistent backups
 - [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
 - [Septic system installation](/service-offerings/septic-system-installation) and [engineered septic installation](/service-offerings/engineered-septic-system-installation) when gravity layouts will not work

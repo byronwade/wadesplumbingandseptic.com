@@ -1,17 +1,17 @@
 ---
-title: "Plumber in Soquel: septic inspection"
-heroTitle: "Plumber in Soquel for septic inspection and engineered systems"
+title: "Plumber in Soquel: plumbing and septic"
+heroTitle: "Plumber in Soquel for plumbing repair, sewer laterals, and septic work"
 description: >-
-  Plumbing and septic inspection in Soquel, plus engineered septic
-  systems. Call 831.225.4344. Quotes are free.
+  Village plumbing, sewer laterals, and septic work in Soquel. Call
+  831.225.4344. Quotes are free.
 eyebrow: "Soquel, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp
 imageAlt: Creek and redwood landscape typical of Soquel village and hillside lots
-updated: "2026-12-05"
+updated: "2026-12-06"
 ---
 
-Need a plumber in Soquel, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
+Wade's Plumbing & Septic does plumbing repair, water heater work, sewer inspections, and septic installation with your engineer in Soquel. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Soquel Village can feel suburban from Soquel Drive, then turn into creek-side and mountain-edge lots within a few blocks. Porter Street and the old commercial strip sit close to Soquel Creek. Streets climbing toward [Day Valley](/service-area/day-valley-ca-plumbing-septic-services) and the redwoods mix 1920s cottages, mid-century ranches, and larger parcels that never connected to a sewer main. The village feel does not mean city jurisdiction.
 
@@ -33,7 +33,7 @@ Soquel Creek Water District is named for this community and lists Soquel in its 
 
 ## County permits, Soquel Creek water, mixed sewer and septic
 
-Soquel is unincorporated. Plumbing permits go through **Santa Cruz County Building Permits**, not City of Capitola Building. County Building Permits says a plumbing permit is required when plumbing, gas or drainage piping, a fixture, or water heating or treatment equipment is installed, altered, repaired, or replaced, unless an exemption applies. We pull the permit for the work we do.
+Soquel is unincorporated. Plumbing permits go through **Santa Cruz County Building Permits**, not City of Capitola Building. County Building Permits says a plumbing permit is required when plumbing, gas or drainage piping, a fixture, or water heating or treatment equipment is installed, altered, repaired, or replaced, unless an exemption applies. We pull the permit for the work we do. See [sewer line inspection](/service-offerings/sewer-line-inspection) for a camera of the owner lateral before a sale or after a backup.
 
 Drinking water for published Soquel addresses is **Soquel Creek Water District**. The district's list includes Soquel along with Aptos, La Selva Beach, Opal Cliffs, Rio Del Mar, Seascape, and portions of Capitola. Confirm the name on your bill. If a Soquel Creek customer has a plumbing leak, the district's water-waste rules call for repair within 72 hours. That clock belongs to the district, not to Wade's office hours.
 
@@ -43,7 +43,7 @@ Sewer exists on portions of Soquel. The **Santa Cruz County Sanitation District*
 
 A Soquel Drive address does not guarantee a sewer tap. Many parcels along the creek and up the draws stay on onsite wastewater because a main was never extended, or because slope and setbacks make a connection impractical.
 
-- Inspections when buying property or adding a bedroom that increases design flow
+- [Septic inspection at sale](/santa-cruz-septic-inspection-at-sale) when buying property or adding a bedroom that increases design flow
 - [Leach field repair](/service-offerings/septic-tank-leach-field-repair-and-replacement) for surfacing effluent after winter saturation near the creek
 - [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
 - [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems

@@ -1,17 +1,17 @@
 ---
-title: "Plumber in Paradise Park: septic inspection"
-heroTitle: "Plumber in Paradise Park for septic inspection and engineered systems"
+title: "Plumber in Paradise Park: septic inspection and plumbing repair"
+heroTitle: "Plumber in Paradise Park for septic inspection, installation, and plumbing repair"
 description: >-
-  Plumbing and septic inspection in Paradise Park, plus engineered septic
-  systems. Call 831.225.4344. Quotes are free.
+  Septic inspection, installation with engineers, and plumbing repair in
+  Paradise Park. Call 831.225.4344. Quotes are free.
 eyebrow: "Paradise Park, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp
 imageAlt: San Lorenzo River corridor cabins near Paradise Park, Santa Cruz County
-updated: "2026-12-05"
+updated: "2026-12-06"
 ---
 
-Need a plumber in Paradise Park, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
+Wade's Plumbing & Septic does septic inspection, septic installation with your engineer, plumbing repair, and water heater work in Paradise Park, a private San Lorenzo River community off Highway 9. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Paradise Park is a private river-corridor community off Highway 9, just north of [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services) and south of [Felton](/service-area/felton-ca-plumbing-septic-services). Cabins sit close together among redwoods along the San Lorenzo River. Access is through a private entrance. Plumbing and septic work has to account for tight lots, older cabin piping, and onsite wastewater.
 
@@ -39,7 +39,7 @@ The Santa Cruz County Sanitation District collects sewer for Live Oak, Capitola,
 
 Septic is the default here. Tight lots, redwood roots, and river setbacks can limit a replacement field. Engineered designs show up when a standard gravity field will not fit.
 
-- Inspections when buying a cabin or adding a bedroom that increases design flow
+- [Septic inspection at sale](/santa-cruz-septic-inspection-at-sale) when buying a cabin or adding a bedroom that increases design flow
 - Drainfield troubleshooting for surfacing effluent, slow drains throughout the house, or alarms on newer systems
 - [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
 - [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems

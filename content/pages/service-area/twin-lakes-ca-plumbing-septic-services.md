@@ -1,17 +1,17 @@
 ---
-title: "Plumber in Twin Lakes: septic inspection"
-heroTitle: "Plumber in Twin Lakes for septic inspection and engineered systems"
+title: "Plumber in Twin Lakes: plumbing repair"
+heroTitle: "Plumber in Twin Lakes for plumbing repair, water heaters, and sewer laterals"
 description: >-
-  Plumbing and septic inspection in Twin Lakes, plus engineered septic
-  systems. Call 831.225.4344. Quotes are free.
+  Beach-lot plumbing, water heaters, and sewer laterals in Twin Lakes.
+  Call 831.225.4344. Quotes are free.
 eyebrow: "Twin Lakes, CA"
 order: 50
 image: /images/locations/santa-cruz-plumber.webp
 imageAlt: Twin Lakes coastal community between Santa Cruz and Capitola
-updated: "2026-12-05"
+updated: "2026-12-06"
 ---
 
-Need a plumber in Twin Lakes, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
+Wade's Plumbing & Septic does plumbing repair, water heater work, and sewer inspections on Twin Lakes beach lots between Santa Cruz and Capitola. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Twin Lakes is easy to miss on a commute, until a winter storm pushes surf close to the beach flats or a summer rental week ends with a plumbing surprise. Sandwiched between [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services) and [Capitola](/service-area/capitola-ca-plumbing-septic-services), this small beach neighborhood mixes narrow ocean-side lots, modest single-story homes, and a few properties climbing the bluff where wastewater setups change with elevation.
 
@@ -41,7 +41,8 @@ Many Twin Lakes streets are on public sewer. The **Santa Cruz County Sanitation 
 
 A sewered neighbor does not mean your lot is sewered. Mixing up sewer and septic symptoms costs time. We verify connection type on site before quoting major excavation.
 
-- Lateral inspections before listing a home or after recurring backups
+- [Sewer line inspection](/service-offerings/sewer-line-inspection) before listing a home or after recurring backups
+- [Septic inspection at sale](/santa-cruz-septic-inspection-at-sale) for remaining tanks at transfer
 - [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a remaining tank's baffle, lid, or structure has failed
 - [Septic system installation](/service-offerings/septic-system-installation) and [engineered septic installation](/service-offerings/engineered-septic-system-installation) when a remaining parcel needs a new or replacement system
 - Coordination with your engineer and Santa Cruz County Environmental Health for the sewage disposal permit

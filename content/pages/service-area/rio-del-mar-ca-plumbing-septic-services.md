@@ -1,17 +1,17 @@
 ---
-title: "Plumber in Rio Del Mar: septic inspection"
-heroTitle: "Plumber in Rio Del Mar for septic inspection and engineered systems"
+title: "Plumber in Rio Del Mar: plumbing and septic"
+heroTitle: "Plumber in Rio Del Mar for plumbing repair, sewer laterals, and septic work"
 description: >-
-  Plumbing and septic inspection in Rio Del Mar, plus engineered septic
-  systems. Call 831.225.4344. Quotes are free.
+  Coastal plumbing, sewer laterals, and septic work in Rio Del Mar. Call
+  831.225.4344. Quotes are free.
 eyebrow: "Rio Del Mar, CA"
 order: 50
 image: /images/locations/santa-cruz-plumber.webp
 imageAlt: Rio Del Mar beach neighborhood near Aptos with coastal residential homes
-updated: "2026-12-05"
+updated: "2026-12-06"
 ---
 
-Need a plumber in Rio Del Mar, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
+Wade's Plumbing & Septic does plumbing repair, water heater work, sewer inspections, and septic installation with your engineer in Rio Del Mar. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Rio Del Mar is a beach town in practice if not on every map label. The flat grid near Rio Del Mar Beach and the Esplanade holds mid-century homes, weekend retreats, and full-time families who chose the walk to sand over hillside views. Climb toward the bluff or inland toward [Aptos](/service-area/aptos-ca-plumbing-septic-services) and lots widen, septic tanks replace sewer mains, and plumbing access gets more interesting.
 
@@ -31,7 +31,7 @@ Soquel Creek Water District classifies its groundwater as hard to very hard. In 
 
 ## County permits, Soquel Creek water, sewer and septic
 
-Rio Del Mar is unincorporated. Plumbing permits go through **Santa Cruz County Building Permits**, not a city building department. County Building Permits says a plumbing permit is required when plumbing, gas or drainage piping, a fixture, or water heating or treatment equipment is installed, altered, repaired, or replaced, unless an exemption applies. A plumbing permit is required to replace a water heater. We pull the permit for the work we do.
+Rio Del Mar is unincorporated. Plumbing permits go through **Santa Cruz County Building Permits**, not a city building department. County Building Permits says a plumbing permit is required when plumbing, gas or drainage piping, a fixture, or water heating or treatment equipment is installed, altered, repaired, or replaced, unless an exemption applies. A plumbing permit is required to replace a water heater. We pull the permit for the work we do. See [sewer line inspection](/service-offerings/sewer-line-inspection) for a camera of the owner lateral before a sale or after a backup.
 
 Drinking water for published Rio Del Mar addresses is **Soquel Creek Water District**. The district's Facts, Figures & Maps page lists Aptos, La Selva Beach, Opal Cliffs, Rio Del Mar, Seascape, Soquel, and portions of Capitola. Confirm the name on your bill. Soquel Creek tells its customers to repair irrigation and plumbing leaks within 72 hours. That is a district water-waste rule, not a promise about our office hours.
 
@@ -41,7 +41,7 @@ Sewer exists along parts of the coastal corridor. The **Santa Cruz County Sanita
 
 A beach-flat neighbor on sewer does not mean your lot is sewered. Confirm wastewater type before you budget a kitchen remodel.
 
-- Inspections when buying property or adding a bedroom that increases design flow
+- [Septic inspection at sale](/santa-cruz-septic-inspection-at-sale) when buying property or adding a bedroom that increases design flow
 - Drainfield troubleshooting for surfacing effluent, slow drains throughout the house, or alarms on newer systems
 - [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
 - [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems

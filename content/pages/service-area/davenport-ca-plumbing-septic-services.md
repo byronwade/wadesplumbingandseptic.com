@@ -1,17 +1,17 @@
 ---
-title: "Plumber in Davenport: septic inspection"
-heroTitle: "Plumber in Davenport for septic inspection and engineered systems"
+title: "Plumber in Davenport: septic inspection and plumbing repair"
+heroTitle: "Plumber in Davenport for septic inspection, installation, and plumbing repair"
 description: >-
-  Plumbing and septic inspection in Davenport, plus engineered septic
-  systems. Call 831.225.4344. Quotes are free.
+  Septic inspection, installation with engineers, and plumbing repair in
+  Davenport. Call 831.225.4344. Quotes are free.
 eyebrow: "Davenport, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: Coastal North Coast landscape near Davenport, California along Highway 1
-updated: "2026-12-05"
+updated: "2026-12-06"
 ---
 
-Need a plumber in Davenport, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
+Wade's Plumbing & Septic does septic inspection, septic installation with your engineer, plumbing repair, and water heater work in Davenport, including village cottages and bluff lots on Highway 1. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Davenport sits on Highway 1 where the Santa Cruz Mountains meet the Pacific: fog, winter wind, and a scatter of homes from village cottages to hillside ranches looking down on the ocean. The village is not Felton with a salt-air discount. Metal corrodes faster. Marine clay shifts. Some lots connect to a county sanitation district that also treats drinking water. Others still run a tank and drainfield on the bluff or the dairy flats.
 
@@ -43,7 +43,7 @@ The Santa Cruz County Sanitation District collects sewer for Live Oak, Capitola,
 
 A Highway 1 address does not mean a sewer tap. If you are outside the Davenport County Sanitation District, onsite wastewater is the normal setup.
 
-- Inspections when buying property or adding a bedroom that increases design flow
+- [Septic inspection at sale](/santa-cruz-septic-inspection-at-sale) when buying property or adding a bedroom that increases design flow
 - Drainfield troubleshooting for surfacing effluent, slow drains throughout the house, or alarms on newer systems
 - [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
 - [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems

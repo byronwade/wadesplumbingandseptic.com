@@ -1,17 +1,17 @@
 ---
-title: "Plumber in Interlaken: septic inspection"
-heroTitle: "Plumber in Interlaken for septic inspection and engineered systems"
+title: "Plumber in Interlaken: plumbing and septic"
+heroTitle: "Plumber in Interlaken for plumbing repair, sewer laterals, and septic work"
 description: >-
-  Plumbing and septic inspection in Interlaken, plus engineered septic
-  systems. Call 831.225.4344. Quotes are free.
+  Pajaro Valley plumbing, sewer laterals, and septic work in Interlaken.
+  Call 831.225.4344. Quotes are free.
 eyebrow: "Interlaken, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: Pajaro Valley residential streets near Interlaken, California
-updated: "2026-12-05"
+updated: "2026-12-06"
 ---
 
-Need a plumber in Interlaken, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
+Wade's Plumbing & Septic does plumbing repair, water heater work, and septic installation with your engineer in Interlaken. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Interlaken sits in the Pajaro Valley north of [Watsonville](/service-area/watsonville-ca-plumbing-septic-services), around College Road, East Lake Avenue, and the streets that climb toward [Amesti](/service-area/amesti-ca-plumbing-septic-services). Housing is a mix of ranch houses, small farms, and later infill. Some parcels sit in a sanitary district that sends wastewater to the City of Watsonville plant. Others still use onsite systems.
 
@@ -43,7 +43,7 @@ Interlaken lots outside the Salsipuedes Sanitary District still use Santa Cruz C
 
 An East Lake Avenue address does not mean a sewer tap. Confirm connection type before you budget a remodel.
 
-- Inspections when buying property or adding a bedroom that increases design flow
+- [Septic inspection at sale](/santa-cruz-septic-inspection-at-sale) when buying property or adding a bedroom that increases design flow
 - Drainfield troubleshooting for surfacing effluent, slow drains throughout the house, or alarms on newer systems
 - [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
 - [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems

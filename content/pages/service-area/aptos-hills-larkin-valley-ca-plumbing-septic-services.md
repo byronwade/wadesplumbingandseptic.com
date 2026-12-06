@@ -1,17 +1,17 @@
 ---
-title: "Plumber in Aptos Hills-Larkin Valley: septic inspection"
-heroTitle: "Plumber in Aptos Hills-Larkin Valley for septic inspection and engineered systems"
+title: "Plumber in Aptos Hills-Larkin Valley: septic inspection and plumbing repair"
+heroTitle: "Plumber in Aptos Hills-Larkin Valley for septic inspection and installation"
 description: >-
-  Plumbing and septic inspection in Aptos Hills-Larkin Valley, plus
-  engineered septic systems. Call 831.225.4344. Quotes are free.
+  Septic inspection, installation with engineers, and plumbing repair in
+  Aptos Hills-Larkin Valley. Call 831.225.4344. Quotes are free.
 eyebrow: "Aptos Hills-Larkin Valley, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: Equestrian property and oak hills in Aptos Hills-Larkin Valley, California
-updated: "2026-12-05"
+updated: "2026-12-06"
 ---
 
-Need a plumber in Aptos Hills-Larkin Valley, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
+Wade's Plumbing & Septic does septic inspection, septic installation with your engineer, plumbing repair, and water heater work on Aptos Hills-Larkin Valley acreage off Larkin Valley Road. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Aptos Hills-Larkin Valley is oak-studded hill country above [Aptos](/service-area/aptos-ca-plumbing-septic-services): equestrian properties, custom homes on multi-acre parcels, and lanes off Larkin Valley Road. This is not suburban Aptos. Private wells, septic systems, and barn plumbing are central to how properties function day to day.
 
@@ -41,7 +41,7 @@ The Santa Cruz County Sanitation District collects sewer for Live Oak, Capitola,
 
 Nearly every parcel here operates on private septic. Systems may be conventional gravity fields on flatter pads or engineered designs on steeper building sites. Bedroom counts, ADUs, and caretaker units affect required tank capacity.
 
-- Inspections when buying rural acreage or adding a bedroom that increases design flow
+- [Septic inspection at sale](/santa-cruz-septic-inspection-at-sale) when buying rural acreage or adding a bedroom that increases design flow
 - Drainfield troubleshooting for surfacing effluent, slow drains throughout the house, or alarms on newer systems
 - [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
 - [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems

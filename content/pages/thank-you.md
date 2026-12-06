@@ -5,7 +5,7 @@ eyebrow: Message Received
 image: /images/team/wades-team.webp
 imageAlt: Wade's Plumbing & Septic team
 noindex: true
-updated: "2026-11-23"
+updated: "2026-12-06"
 ---
 
 ## We got your message
@@ -18,7 +18,7 @@ Call or text [831.225.4344](tel:+18312254344) during business hours, Monday to F
 
 ### If we recently completed work
 
-The most helpful place to share how the job went is Google. [Leave us a Google review](https://g.page/r/CblD5bImAMZtEAE/review). Honest notes about the actual work (and the town, if you want) help neighbors choose a licensed local company.
+The most helpful place to share how the job went is Google. [Leave us a Google review](https://g.page/r/CblD5bImAMZtEAE/review). The short site address `/review` goes to the same Google review form. Honest notes about the actual work (and the town, if you want) help neighbors choose a licensed local company.
 
 ### While you wait
 

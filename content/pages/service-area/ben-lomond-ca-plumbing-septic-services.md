@@ -1,17 +1,17 @@
 ---
-title: "Plumber in Ben Lomond: septic inspection"
-heroTitle: "Plumber in Ben Lomond for septic inspection and engineered systems"
+title: "Plumber in Ben Lomond: septic inspection and plumbing repair"
+heroTitle: "Plumber in Ben Lomond for septic inspection, installation, and plumbing repair"
 description: >-
-  Plumbing and septic inspection in Ben Lomond, plus engineered septic
-  systems. Call 831.225.4344. Quotes are free.
+  Septic inspection, installation with engineers, and plumbing repair in
+  Ben Lomond. Call 831.225.4344. Quotes are free.
 eyebrow: "Ben Lomond, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: Redwood forest and mountain homes in Ben Lomond, California
-updated: "2026-12-05"
+updated: "2026-12-06"
 ---
 
-Need a plumber in Ben Lomond, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
+Wade's Plumbing & Septic does septic inspection, septic installation with your engineer, plumbing repair, and water heater work in Ben Lomond along Highway 9 and the San Lorenzo Valley. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Ben Lomond does not announce itself as a suburb. Past Felton on Highway 9 the road narrows, the canopy closes in, and driveways point uphill at angles that change where a tank and drainfield can sit. Housing mixes full-time canyon homes, older cabins, and lots climbing toward Alba Road and the ridges. Two neighboring parcels can perk completely differently.
 
@@ -41,7 +41,7 @@ The Santa Cruz County Sanitation District collects sewer for Live Oak, Capitola,
 
 Nearly every Ben Lomond parcel relies on onsite wastewater. Percolation changes with elevation. A standard gravity field that fits a lower lot may not fit a pad cut into the hill.
 
-- Inspections when buying property or adding a bedroom that increases design flow
+- [Septic inspection at sale](/santa-cruz-septic-inspection-at-sale) when buying property or adding a bedroom that increases design flow
 - Drainfield troubleshooting when wet spots appear downhill from the tank or every fixture slows during laundry
 - [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
 - [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems

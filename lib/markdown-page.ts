@@ -241,7 +241,7 @@ function markdownForTownHub(document: ContentDocument): MarkdownPage {
 	}
 
 	const quoteEmailReady = quoteEmailConfigured()
-	const services = townServiceLinks()
+	const services = townServiceLinks(location)
 		.map((service) => listedLink(service.title, service.href))
 		.join("\n")
 	const nearby = nearbyTownsFor(location)

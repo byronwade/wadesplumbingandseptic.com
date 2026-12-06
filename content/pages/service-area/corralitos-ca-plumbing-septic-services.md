@@ -1,17 +1,17 @@
 ---
-title: "Plumber in Corralitos: septic inspection"
-heroTitle: "Plumber in Corralitos for septic inspection and engineered systems"
+title: "Plumber in Corralitos: septic inspection and plumbing repair"
+heroTitle: "Plumber in Corralitos for septic inspection, installation, and plumbing repair"
 description: >-
-  Plumbing and septic inspection in Corralitos, plus engineered septic
-  systems. Call 831.225.4344. Quotes are free.
+  Septic inspection, installation with engineers, and plumbing repair in
+  Corralitos. Call 831.225.4344. Quotes are free.
 eyebrow: "Corralitos, CA"
 order: 50
 image: /images/locations/santa-cruz-plumber.webp
 imageAlt: Corralitos orchard and hillside countryside in Santa Cruz County
-updated: "2026-12-05"
+updated: "2026-12-06"
 ---
 
-Need a plumber in Corralitos, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
+Wade's Plumbing & Septic does septic inspection, septic installation with your engineer, plumbing repair, and water heater work in Corralitos on orchard and hillside lots. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Corralitos is apple country, wine country, and quiet hillside living on one corridor. Corralitos Road winds past orchards, tasting rooms, horse properties, and homes on acreage tucked into oak and madrone woodland. Properties here are spread out, often on septic, frequently on wells, and built on slopes where seasonal creeks and setbacks shape what a replacement system can look like.
 
@@ -39,7 +39,7 @@ The Santa Cruz County Sanitation District collects sewer for Live Oak, Capitola,
 
 Septic is standard in Corralitos. Hillside lots may need engineered systems, pressure distribution, or other alternative dispersal where conventional gravity fields were not feasible. Flatter orchard parcels often have older conventional tanks and leach lines.
 
-- Real estate inspections with documentation for buyers and sellers
+- [Septic inspection at sale](/santa-cruz-septic-inspection-at-sale) with documentation for buyers and sellers
 - Troubleshooting slow drains, backups, and alarm conditions
 - Leach field and drainfield evaluation on sloped or wooded parcels
 - [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed

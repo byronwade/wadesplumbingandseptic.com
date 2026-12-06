@@ -1,17 +1,17 @@
 ---
-title: "Plumber in Lompico: septic inspection"
-heroTitle: "Plumber in Lompico for septic inspection and engineered systems"
+title: "Plumber in Lompico: septic inspection and plumbing repair"
+heroTitle: "Plumber in Lompico for septic inspection, installation, and plumbing repair"
 description: >-
-  Plumbing and septic inspection in Lompico, plus engineered septic
-  systems. Call 831.225.4344. Quotes are free.
+  Septic inspection, installation with engineers, and plumbing repair in
+  Lompico. Call 831.225.4344. Quotes are free.
 eyebrow: "Lompico, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp
 imageAlt: Rural forest roads and mountain homes in the Lompico community near Zayante
-updated: "2026-12-05"
+updated: "2026-12-06"
 ---
 
-Need a plumber in Lompico, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
+Wade's Plumbing & Septic does septic inspection, septic installation with your engineer, plumbing repair, and water heater work in Lompico, where lots use a tank and drainfield instead of a city sewer main. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Lompico is a Santa Cruz County place you commit to. The road in, homes set back among madrone and redwood, and parcels that were never meant for tract-housing infrastructure. There is no city sewer main at the corner. Your tank and drainfield are the wastewater utility. When they fail, you are not calling a municipal crew.
 
@@ -42,7 +42,7 @@ The Santa Cruz County Sanitation District collects sewer for Live Oak, Capitola,
 Systems range from maintained and inspected to tanks nobody has mapped since the last sale. Steep lots send effluent where gravity prefers.
 
 - Tank location and lid exposure when records are missing
-- Inspections for sales, refinancing, or catching up after years without service
+- [Septic inspection at sale](/santa-cruz-septic-inspection-at-sale) for sales, refinancing, or catching up after years without service
 - Failed drainfield diagnosis: wet areas downhill, sewage odors, backups during heavy use
 - [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
 - [Septic system installation](/service-offerings/septic-system-installation) and [engineered septic installation](/service-offerings/engineered-septic-system-installation) when slopes and setbacks will not allow a straight swap

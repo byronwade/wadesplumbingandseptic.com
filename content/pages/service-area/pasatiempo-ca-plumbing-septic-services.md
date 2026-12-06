@@ -1,17 +1,17 @@
 ---
-title: "Plumber in Pasatiempo: septic inspection"
-heroTitle: "Plumber in Pasatiempo for septic inspection and engineered systems"
+title: "Plumber in Pasatiempo: plumbing and septic"
+heroTitle: "Plumber in Pasatiempo for plumbing repair, sewer laterals, and septic work"
 description: >-
-  Plumbing and septic inspection in Pasatiempo, plus engineered septic
-  systems. Call 831.225.4344. Quotes are free.
+  Hillside plumbing, sewer laterals, and septic work in Pasatiempo. Call
+  831.225.4344. Quotes are free.
 eyebrow: "Pasatiempo, CA"
 order: 50
 image: /images/locations/santa-cruz-plumber.webp
 imageAlt: Pasatiempo hillside homes overlooking the golf course in Santa Cruz County
-updated: "2026-12-05"
+updated: "2026-12-06"
 ---
 
-Need a plumber in Pasatiempo, a septic inspection, or an engineered septic system? Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
+Wade's Plumbing & Septic does plumbing repair, water heater work, and septic installation with your engineer in Pasatiempo. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
 
 Pasatiempo is a hillside community built around Pasatiempo Golf Club: winding roads, custom homes with canyon and fairway views, and a character distinct from both [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services) below and [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services) above. Two houses on the same hillside can have completely different wastewater setups. A named County Service Area collects sewer for Rolling Woods and Woods Cove. Many other lots still treat their own wastewater.
 
@@ -41,7 +41,7 @@ The County Sustainability Update Draft EIR lists **City of Santa Cruz Water** fo
 
 A fairway view does not mean a sewer tap. Confirm connection type during a sale or before a kitchen expansion.
 
-- Inspections when buying property or adding a bedroom that increases design flow
+- [Septic inspection at sale](/santa-cruz-septic-inspection-at-sale) when buying property or adding a bedroom that increases design flow
 - Drainfield troubleshooting for surfacing effluent, slow drains throughout the house, or alarms on newer systems
 - [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
 - [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems
