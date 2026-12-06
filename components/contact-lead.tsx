@@ -34,6 +34,7 @@ export function ContactLead({
 		<section
 			aria-labelledby="quote-heading"
 			className="container-shell section-y-tight pb-[calc(var(--space-section-y-tight)+var(--call-bar-h))]"
+			id={freeQuoteHash}
 		>
 			<QuoteHashFocus />
 			<div className="section-head mb-6 max-w-2xl">
@@ -73,10 +74,7 @@ export function ContactLead({
 					</>
 				)}
 			</div>
-			<div
-				className="grid grid-cols-1 items-start gap-6 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-10"
-				id={freeQuoteHash}
-			>
+			<div className="grid grid-cols-1 items-start gap-6 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-10">
 				{quoteEmailReady ? (
 					<QuoteForm initialError={initialError} towns={towns} />
 				) : (
