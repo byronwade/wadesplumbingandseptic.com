@@ -1,10 +1,8 @@
 name: IndexNow
 
-# After a production deploy, tell IndexNow search engines (Bing and partners)
-# which pages' content changed so they recrawl them promptly. Run it by hand
-# with "all" to submit every sitemap URL once.
+# Manual only. Do not ping production IndexNow from CI on every deploy.
+# Locally: npm run indexnow -- --changed origin/main HEAD --dry-run
 on:
-  deployment_status:
   workflow_dispatch:
     inputs:
       scope:
@@ -19,36 +17,24 @@ concurrency:
 
 permissions:
   contents: read
-  deployments: read
 
 jobs:
   submit:
     name: Submit changed pages
-    if: >-
-      github.event_name == 'workflow_dispatch' ||
-      (github.event.deployment_status.state == 'success' &&
-       github.event.deployment.environment == 'Production')
     runs-on: [self-hosted, linux, x64, wades, wades-ci]
     timeout-minutes: 10
     steps:
       - name: Checkout
         uses: actions/checkout@v4
         with:
-          ref: ${{ github.event.deployment.sha || github.sha }}
           fetch-depth: 0
 
       - name: Submit to IndexNow
         env:
           SCOPE: ${{ inputs.scope || 'changed' }}
-          DEPLOYMENT_ID: ${{ github.event.deployment.id }}
-          GITHUB_TOKEN: ${{ github.token }}
         run: |
           if [ "$SCOPE" = "all" ]; then
             node scripts/indexnow.mjs --all
-          elif [ -n "$DEPLOYMENT_ID" ]; then
-            # A deploy can carry several commits, so compare with the last
-            # production deploy that succeeded, not just the previous commit.
-            node scripts/indexnow.mjs --since-last-deploy
           else
             node scripts/indexnow.mjs --changed HEAD~1 HEAD
           fi

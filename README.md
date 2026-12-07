@@ -161,6 +161,29 @@ See [`docs/seo-agent/MANUAL_SETUP.md`](docs/seo-agent/MANUAL_SETUP.md) for
 owner setup and [`docs/seo-agent/BUILD_SPEC.md`](docs/seo-agent/BUILD_SPEC.md)
 for the safety contract.
 
+## IndexNow (search recrawl)
+
+After a production content change, tell Bing and IndexNow partners which URLs
+changed. Run this by hand from a machine that can reach the live site. Do not
+run it from CI against production.
+
+```bash
+# Show which content URLs changed between two git refs, without submitting
+npm run indexnow -- --changed origin/main HEAD --dry-run
+
+# Submit those changed URLs
+npm run indexnow -- --changed origin/main HEAD
+
+# Preview or submit every URL in the live sitemap
+npm run indexnow -- --all --dry-run
+npm run indexnow -- --all
+```
+
+The public key file is `public/<32-hex>.txt`. Search engines confirm it at
+`https://www.wadesplumbingandseptic.com/<key>.txt`. `--since-last-deploy`
+needs `GITHUB_REPOSITORY`, `GITHUB_TOKEN`, and `DEPLOYMENT_ID` and is for a
+manual post-deploy run, not CI.
+
 ## CI (self-hosted only)
 
 GitHub Actions workflows run exclusively on **local self-hosted runners** - not

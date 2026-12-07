@@ -140,6 +140,7 @@ export function jsonLdQuoteFormIssues(data: unknown, source = "$"): string[] {
 
 export function jsonLdParseIssues(blocks: unknown[], source: string): string[] {
 	const issues: string[] = []
+	const parsed: unknown[] = []
 	for (const [index, block] of blocks.entries()) {
 		if (
 			block &&
@@ -148,9 +149,104 @@ export function jsonLdParseIssues(blocks: unknown[], source: string): string[] {
 		)
 			issues.push(`${source}: JSON-LD block ${index} does not parse`)
 		else {
+			parsed.push(block)
 			issues.push(...jsonLdTypeIssues(block, `${source}[${index}]`))
 			issues.push(...jsonLdRequiredFieldIssues(block, `${source}[${index}]`))
 			issues.push(...jsonLdQuoteFormIssues(block, `${source}[${index}]`))
+		}
+	}
+	issues.push(
+		...jsonLdIdConflictIssues(
+			parsed.flatMap((block) => collectJsonLdNodes(block)),
+			source,
+		),
+	)
+	return issues
+}
+
+/**
+ * Schema.org families that may share an @id on this site. Plumber is a
+ * LocalBusiness is an Organization, so author/publisher Organization nodes
+ * may reuse /#business. Place and AdministrativeArea are geographic. Article
+ * and BlogPosting are the same post.
+ */
+const jsonLdIdFamilies: Record<string, string> = {
+	Organization: "business",
+	LocalBusiness: "business",
+	HomeAndConstructionBusiness: "business",
+	Plumber: "business",
+	Place: "place",
+	AdministrativeArea: "place",
+	Article: "article",
+	BlogPosting: "article",
+	Service: "service",
+	WebSite: "website",
+	WebPage: "webpage",
+	FAQPage: "faq",
+	BreadcrumbList: "breadcrumb",
+	ItemList: "list",
+	DefinedTermSet: "terms",
+	DefinedTerm: "term",
+}
+
+function jsonLdIdFamily(type: string) {
+	return jsonLdIdFamilies[type] ?? type
+}
+
+const jsonLdIdScalarKeys = [
+	"name",
+	"url",
+	"telephone",
+	"headline",
+	"email",
+] as const
+
+/**
+ * Typed nodes that reuse an @id must describe the same entity. Reference-only
+ * `{ "@id": "..." }` pointers are ignored. Duplicate Place expansions with the
+ * same name/url are allowed (LocalBusiness and Service both list towns).
+ */
+export function jsonLdIdConflictIssues(
+	nodes: JsonLdNode[],
+	source = "$",
+): string[] {
+	const byId = new Map<string, JsonLdNode[]>()
+	for (const node of nodes) {
+		const id = node["@id"]
+		if (typeof id !== "string" || !id.trim()) continue
+		if (schemaTypes(node["@type"]).length === 0) continue
+		const group = byId.get(id)
+		if (group) group.push(node)
+		else byId.set(id, [node])
+	}
+
+	const issues: string[] = []
+	for (const [id, group] of byId) {
+		const families = new Set<string>()
+		for (const node of group) {
+			for (const type of schemaTypes(node["@type"]))
+				families.add(jsonLdIdFamily(type))
+		}
+		if (families.size > 1) {
+			issues.push(
+				`${source}: @id ${id} mixes types ${[...families].sort().join(", ")}`,
+			)
+		}
+		for (const key of jsonLdIdScalarKeys) {
+			const values = [
+				...new Set(
+					group.flatMap((node) => {
+						const value = node[key]
+						return typeof value === "string" && value.trim()
+							? [value.trim()]
+							: []
+					}),
+				),
+			].sort()
+			if (values.length > 1)
+				issues.push(
+					`${source}: @id ${id} has conflicting ${key}: ${values.join(" | ")}`,
+				)
 		}
 	}
 	return issues

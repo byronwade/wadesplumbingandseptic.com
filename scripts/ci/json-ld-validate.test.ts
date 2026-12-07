@@ -21,6 +21,7 @@ import { normalizeConversion } from "../../lib/content-conversion"
 import {
 	breadcrumbJsonLdMatchIssues,
 	collectJsonLdNodes,
+	jsonLdIdConflictIssues,
 	jsonLdParseIssues,
 	jsonLdQuoteFormIssues,
 	jsonLdRequiredFieldIssues,
@@ -276,4 +277,57 @@ test("unparseable ld+json blocks are reported", () => {
 	const html = `<script type="application/ld+json">{not json</script>`
 	const issues = jsonLdParseIssues(parseJsonLdScripts(html), "/broken")
 	assert.ok(issues.some((issue) => issue.includes("does not parse")))
+})
+
+test("JSON-LD @id reuse is a conflict only when types or scalars disagree", () => {
+	const business = localBusinessJsonLd()
+	const service = serviceJsonLd(document)
+	const article = articleJsonLd(document)
+	assert.deepEqual(
+		jsonLdIdConflictIssues(
+			[
+				...collectJsonLdNodes(business),
+				...collectJsonLdNodes(service),
+				...collectJsonLdNodes(article),
+			],
+			"/drain-cleaning",
+		),
+		[],
+	)
+	assert.ok(
+		jsonLdIdConflictIssues(
+			[
+				{
+					"@type": "Service",
+					"@id": "https://www.wadesplumbingandseptic.com/#business",
+					name: "Drain Cleaning",
+				},
+				{
+					"@type": "Plumber",
+					"@id": "https://www.wadesplumbingandseptic.com/#business",
+					name: "Wade's Plumbing & Septic",
+				},
+			],
+			"/conflict",
+		).some((issue) => issue.includes("mixes types")),
+	)
+	assert.ok(
+		jsonLdIdConflictIssues(
+			[
+				{
+					"@type": "Place",
+					"@id":
+						"https://www.wadesplumbingandseptic.com/service-area/felton-ca-plumbing-septic-services#area",
+					name: "Felton",
+				},
+				{
+					"@type": "Place",
+					"@id":
+						"https://www.wadesplumbingandseptic.com/service-area/felton-ca-plumbing-septic-services#area",
+					name: "Santa Cruz",
+				},
+			],
+			"/conflict",
+		).some((issue) => issue.includes("conflicting name")),
+	)
 })
