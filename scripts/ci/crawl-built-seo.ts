@@ -91,11 +91,28 @@ const LEAD_JS_BUDGET_PATHS = new Set([
 	"/service-offerings/drain-cleaning",
 	"/service-offerings/water-heater-installation",
 	"/service-offerings/septic-system-installation",
+	"/service-offerings/septic-tank-repair-and-replacement",
+	"/service-offerings/engineered-septic-system-installation",
+	"/service-offerings/pipe-repair-and-replacement",
+	"/service-offerings/septic-tank-inspection-and-assessment",
 	"/service-area/santa-cruz-ca-plumbing-septic-services",
 ])
 /** Uncompressed first-load JS. Measured home was about 586KB; maplibre alone is 926KB. */
 const FIRST_LOAD_JS_BUDGET_BYTES = 700_000
 const BANNED_FIRST_LOAD_SCRIPT = /maplibre/i
+/**
+ * Uncompressed HTML. Home stays large on purpose (FAQPage plus layout
+ * JSON-LD). Fail if a refresh dumps more copy into the first document.
+ */
+const HTML_BYTE_BUDGETS = new Map<string, number>([
+	["/", 800_000],
+	["/contact", 400_000],
+	["/service-offerings/pipe-repair-and-replacement", 500_000],
+	["/service-offerings/septic-tank-repair-and-replacement", 500_000],
+	["/service-offerings/engineered-septic-system-installation", 500_000],
+	["/service-offerings/septic-tank-inspection-and-assessment", 500_000],
+	["/service-offerings/septic-system-installation", 500_000],
+])
 
 type PageRecord = {
 	pathname: string
@@ -491,6 +508,42 @@ async function main() {
 		issues.push(
 			`/septic-replacement-santa-cruz: redirected to ${campaignLp.location} instead of /service-offerings/septic-system-installation`,
 		)
+	}
+
+	for (const [from, expected] of [
+		["/lp/emergency-plumber-santa-cruz-county", "/contact"],
+		["/expert-tips/emergency-plumber-santa-cruz-county", "/contact"],
+		["/lp/about", "/about-us"],
+		[
+			"/lp/septic-pumping-essentials-santa-cruz",
+			"/service-offerings/septic-tank-inspection-and-assessment",
+		],
+	] as const) {
+		const hop = await fetchOnce(from, "manual")
+		if (hop.response.status !== 308 && hop.response.status !== 301) {
+			issues.push(
+				`${from}: expected redirect to ${expected}, got ${hop.response.status}`,
+			)
+			continue
+		}
+		if (!(hop.location ?? "").includes(expected)) {
+			issues.push(
+				`${from}: redirected to ${hop.location} instead of ${expected}`,
+			)
+			continue
+		}
+		const nextUrl = hop.location ? new URL(hop.location, hop.url).href : ""
+		if (!nextUrl) continue
+		try {
+			const second = await fetchOnce(nextUrl, "manual")
+			if (second.response.status >= 300 && second.response.status < 400) {
+				issues.push(
+					`${from}: redirect chain ${hop.location} -> ${second.location}`,
+				)
+			}
+		} catch {
+			// First hop is already recorded.
+		}
 	}
 
 	const retiredAlias = await fetchOnce("/services/septic-pumping", "manual")
@@ -1072,6 +1125,13 @@ async function main() {
 		if (!record.isHtml) {
 			pages.set(pathname, record)
 			return
+		}
+
+		const htmlBudget = HTML_BYTE_BUDGETS.get(pathname)
+		if (htmlBudget && body.length > htmlBudget) {
+			issues.push(
+				`${pathname}: HTML is ${body.length} bytes (budget ${htmlBudget})`,
+			)
 		}
 
 		record.ids = extractIds(body)

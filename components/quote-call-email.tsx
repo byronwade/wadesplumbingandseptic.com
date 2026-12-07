@@ -16,7 +16,7 @@ import { cn } from "@/lib/utils"
  */
 export function QuoteCallEmail() {
 	return (
-		<div className="border-border bg-card rounded-xl border p-5 shadow-[var(--shadow-panel)] sm:p-7">
+		<div className="border-border bg-card min-w-0 rounded-xl border p-5 shadow-[var(--shadow-panel)] sm:p-7">
 			<dl className="grid gap-5">
 				<div>
 					<dt className="text-sm font-semibold">Phone</dt>
