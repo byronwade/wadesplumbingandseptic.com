@@ -66,7 +66,9 @@ const requiredBots = [
 	"OAI-SearchBot",
 	"ChatGPT-User",
 	"PerplexityBot",
+	"Perplexity-User",
 	"ClaudeBot",
+	"Claude-SearchBot",
 	"Google-Extended",
 	"Applebot-Extended",
 	"Bingbot",
@@ -115,6 +117,24 @@ function schemaTypes(value: unknown) {
 
 function nodeHasType(node: JsonLdNode, type: string) {
 	return schemaTypes(node["@type"]).includes(type)
+}
+
+function jsonLdProviderId(node: JsonLdNode) {
+	const provider = node.provider
+	if (typeof provider === "string") return provider
+	if (provider && typeof provider === "object" && !Array.isArray(provider))
+		return (provider as JsonLdNode)["@id"]
+	return undefined
+}
+
+function indexNowKeyFromPublic() {
+	const names = fs
+		.readdirSync("public")
+		.filter((name) => /^[a-f0-9]{32}\.txt$/.test(name))
+	if (names.length !== 1) return null
+	const key = names[0]!.slice(0, -4)
+	const body = fs.readFileSync(path.join("public", names[0]!), "utf8").trim()
+	return body === key ? key : null
 }
 
 async function fetchOnce(path: string, redirect: RequestRedirect = "manual") {
@@ -397,6 +417,16 @@ async function main() {
 		robots.body,
 		/User-agent: \*\nDisallow: \/$/m,
 		"robots.txt must not blanket-block the site",
+	)
+
+	const indexNowKey = indexNowKeyFromPublic()
+	assert.ok(indexNowKey, "public/ must contain one matching IndexNow key file")
+	const indexNow = await fetchOnce(`/${indexNowKey}.txt`, "manual")
+	assert.equal(indexNow.response.status, 200, "IndexNow key file must be 200")
+	assert.equal(
+		indexNow.body.trim(),
+		indexNowKey,
+		"IndexNow key file body must match its filename",
 	)
 
 	assertSitemapParser()
@@ -743,28 +773,40 @@ async function main() {
 				`${pathname}: facts still tell assistants to use the contact page while quote email is unconfigured`,
 			)
 		}
-		if (pathname.startsWith("/service-offerings/")) {
+		if (isServicePage(pathname)) {
 			const service = nodes.find(
 				(node) =>
 					nodeHasType(node, "Service") &&
 					typeof node["@id"] === "string" &&
 					node["@id"].endsWith("#service"),
 			)
-			const areas = Array.isArray(service?.areaServed) ? service.areaServed : []
-			const names = areas.flatMap((area) =>
-				area &&
-				typeof area === "object" &&
-				"name" in area &&
-				typeof (area as JsonLdNode).name === "string"
-					? [(area as JsonLdNode).name as string]
-					: [],
-			)
-			for (const name of [
-				"Santa Cruz County, California",
-				...serviceAreaLocations.map((location) => location.name),
-			]) {
-				if (!names.includes(name))
-					issues.push(`${pathname}: Service areaServed missing ${name}`)
+			if (!service) {
+				issues.push(`${pathname}: Service missing @id #service`)
+			} else {
+				if (service["@id"] !== `${expectedUrl}${pathname}#service`)
+					issues.push(`${pathname}: Service @id ${String(service["@id"])}`)
+				if (jsonLdProviderId(service) !== `${expectedUrl}/#business`)
+					issues.push(
+						`${pathname}: Service provider ${String(jsonLdProviderId(service))} is not the Plumber @id`,
+					)
+				const areas = Array.isArray(service.areaServed)
+					? service.areaServed
+					: []
+				const names = areas.flatMap((area) =>
+					area &&
+					typeof area === "object" &&
+					"name" in area &&
+					typeof (area as JsonLdNode).name === "string"
+						? [(area as JsonLdNode).name as string]
+						: [],
+				)
+				for (const name of [
+					"Santa Cruz County, California",
+					...serviceAreaLocations.map((location) => location.name),
+				]) {
+					if (!names.includes(name))
+						issues.push(`${pathname}: Service areaServed missing ${name}`)
+				}
 			}
 		}
 		const plumbers = nodes.filter((node) => nodeHasType(node, "Plumber"))
@@ -845,6 +887,10 @@ async function main() {
 			if (!service) issues.push(`${pathname}: Service missing @id #service`)
 			else if (service["@id"] !== `${expectedUrl}${pathname}#service`)
 				issues.push(`${pathname}: Service @id ${String(service["@id"])}`)
+			else if (jsonLdProviderId(service) !== `${expectedUrl}/#business`)
+				issues.push(
+					`${pathname}: Service provider ${String(jsonLdProviderId(service))} is not the Plumber @id`,
+				)
 		}
 
 		const title = pageTitle(body)

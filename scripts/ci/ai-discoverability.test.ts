@@ -45,11 +45,15 @@ moduleWithLoad._load = function patchedLoad(request, parent, isMain) {
 test("robots.txt welcomes the named AI crawlers", () => {
 	for (const bot of [
 		"GPTBot",
-		"ClaudeBot",
-		"PerplexityBot",
-		"Google-Extended",
 		"OAI-SearchBot",
 		"ChatGPT-User",
+		"PerplexityBot",
+		"Perplexity-User",
+		"ClaudeBot",
+		"Claude-SearchBot",
+		"Google-Extended",
+		"Applebot-Extended",
+		"Bingbot",
 		"CCBot",
 	]) {
 		assert.ok(welcomedCrawlers.includes(bot), bot)

@@ -1167,6 +1167,7 @@ test("robots.txt welcomes search and AI crawlers with the same private paths blo
 		"ClaudeBot",
 		"Claude-SearchBot",
 		"PerplexityBot",
+		"Perplexity-User",
 		"Google-Extended",
 		"Applebot-Extended",
 		"Bingbot",

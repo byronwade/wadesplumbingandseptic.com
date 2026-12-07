@@ -4,12 +4,15 @@
  * share the protocol) which pages changed, so they recrawl them right away.
  * Bing's index also feeds Copilot and ChatGPT search.
  *
- *   node scripts/indexnow.mjs --all                 every URL in the live sitemap
- *   node scripts/indexnow.mjs --changed BASE HEAD   pages whose content changed
- *   node scripts/indexnow.mjs --since-last-deploy   pages changed since the
+ *   npm run indexnow -- --all                       every URL in the live sitemap
+ *   npm run indexnow -- --changed BASE HEAD         pages whose content changed
+ *   npm run indexnow -- --since-last-deploy         pages changed since the
  *     previous successful production deploy (needs GITHUB_REPOSITORY,
  *     GITHUB_TOKEN and DEPLOYMENT_ID; falls back to the sitemap)
  *   add --dry-run to print the URLs without submitting them
+ *
+ * Run this by hand after a production content change. Do not run it from CI
+ * against production.
  *
  * The key is public by design: search engines confirm it by fetching
  * https://www.wadesplumbingandseptic.com/<key>.txt from public/.
