@@ -121,6 +121,15 @@ assert.ok(
 	reached.includes("components/office-hours-script.tsx"),
 	"The root layout must mount the office-hours boot script so open/closed status works without a React island.",
 )
+assert.ok(
+	reached.includes("components/problem-finder.tsx"),
+	"Homepage symptom links must be a server component in the first-load graph so they stay crawlable without a client island.",
+)
+assert.doesNotMatch(
+	readFileSync(join(root, "components/problem-finder.tsx"), "utf8"),
+	/^["']use client["']/,
+	"Homepage symptom list must stay a server component. Do not intercept those hrefs in a client onClick.",
+)
 assert.doesNotMatch(
 	readFileSync(join(root, "components/office-status.tsx"), "utf8"),
 	/^["']use client["']/,

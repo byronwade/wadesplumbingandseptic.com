@@ -4,6 +4,7 @@ import { join } from "node:path"
 import { createElement } from "react"
 import { renderToStaticMarkup } from "react-dom/server"
 
+import { ContentHero } from "../../components/content-hero"
 import { HomeHeroMedia } from "../../components/home-hero-media"
 import { LocalImage } from "../../components/local-image"
 import {
@@ -165,6 +166,32 @@ assert.match(
 )
 assert.match(local, /loading="lazy"/)
 
+const articleHero = renderToStaticMarkup(
+	createElement(ContentHero, {
+		description: "County reserve rules for a second drainfield.",
+		image: "/images/work/completed-multi-tank.webp",
+		imageAlt: "Completed multi-tank septic installation",
+		title: "Septic expansion areas",
+		variant: "article",
+	}),
+)
+const articleImg = articleHero.match(/<img\b[^>]*>/)?.[0] ?? ""
+assert.match(
+	articleImg,
+	/loading="eager"/,
+	`Guide hero is in the first screen on phones and must not lazy-load: ${articleImg}`,
+)
+assert.match(
+	articleImg,
+	/fetchPriority="high"/i,
+	`Guide hero must keep high priority: ${articleImg}`,
+)
+assert.match(
+	articleHero,
+	/rel="preload"[^>]*as="image"/,
+	`Guide hero must preload the LCP photograph: ${articleHero}`,
+)
+
 const headerSource = readFileSync(
 	join(__dirname, "../../components/site-header.tsx"),
 	"utf8",
@@ -177,5 +204,5 @@ assert.doesNotMatch(
 assert.match(headerSource, /BrandMark/)
 
 console.log(
-	"Image delivery policy passes: local images bypass /_next/image; homepage hero loads eagerly with sync decode, both sources, and a mobile preload.",
+	"Image delivery policy passes: local images bypass /_next/image; homepage and guide heroes load eagerly with sync decode, both sources, and a mobile preload.",
 )

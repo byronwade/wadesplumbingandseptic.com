@@ -6,6 +6,27 @@ export function stripLeadingMarkdownImage(content: string): string {
 	return content.replace(/^\s*!\[[^\]]*]\([^)]+\)\s*/, "").replace(/^\n+/, "")
 }
 
+function escapeRegExp(value: string) {
+	return value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
+}
+
+/**
+ * Drop in-body markdown photos that repeat the featured hero. Several posts
+ * put the same file after the first paragraph, so phones decoded the LCP
+ * photograph twice.
+ */
+export function stripFeaturedMarkdownImage(
+	content: string,
+	image?: string,
+): string {
+	const next = stripLeadingMarkdownImage(content)
+	if (!image) return next
+	const featured = new RegExp(
+		String.raw`(?:^|\n)\s*!\[[^\]]*]\(${escapeRegExp(image)}(?:\s+"[^"]*")?\)\s*(?:\n|$)`,
+	)
+	return next.replace(featured, "\n\n").replace(/\n{3,}/g, "\n\n")
+}
+
 /**
  * Strip WordPress-era guide chrome that still leaks into migrated markdown:
  * glued "In This Guide4 min read" lines, empty TOC headings, and double-numbered

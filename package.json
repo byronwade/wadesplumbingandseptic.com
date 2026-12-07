@@ -48,7 +48,7 @@
 		"ci:images": "tsx scripts/ci/test-image-delivery.ts",
 		"ci:shell-weight": "tsx scripts/ci/test-shell-weight.ts",
 		"ci:icons": "node scripts/generate-icon-data.mjs --check",
-		"ci:markdown": "tsx --test scripts/ci/markdown-content.test.ts",
+		"ci:markdown": "tsx --test scripts/ci/markdown-content.test.ts scripts/ci/sanitize-content.test.ts",
 		"ci:seo-meta": "tsx scripts/ci/test-seo-meta.ts",
 		"ci:indexnow": "node --test scripts/ci/indexnow.test.mjs",
 		"ci:problem-finder": "tsx --test scripts/ci/problem-finder.test.ts",
