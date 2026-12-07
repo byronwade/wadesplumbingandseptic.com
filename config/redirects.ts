@@ -96,8 +96,50 @@ function legacyHostRedirects(): SiteRedirect[] {
 	)
 }
 
+function isParameterizedSource(source: string) {
+	return source.includes(":") || source.includes("*")
+}
+
+function pathSegments(source: string) {
+	return source.replace(/\/$/, "").split("/").filter(Boolean)
+}
+
+/** WordPress-era prefixes that rewrite to /:slug and would otherwise chain. */
+const CATCH_ALL_PREFIXES = ["/lp", "/expert-tips"] as const
+
+/**
+ * `/lp/:slug` and `/expert-tips/:slug` rewrite to `/:slug`. If that slug is
+ * itself a redirect, crawlers see a two-hop chain. Emit one-hop aliases so
+ * those prefixes land on the live URL.
+ */
+export function catchAllPrefixBypasses(rules: SiteRedirect[]): SiteRedirect[] {
+	const exactSources = new Set(
+		rules
+			.filter(
+				(rule) => !rule.has?.length && !isParameterizedSource(rule.source),
+			)
+			.map((rule) => rule.source),
+	)
+	const extras: SiteRedirect[] = []
+	for (const rule of rules) {
+		if (rule.has?.length || isParameterizedSource(rule.source)) continue
+		if (pathSegments(rule.source).length !== 1) continue
+		for (const prefix of CATCH_ALL_PREFIXES) {
+			const from = `${prefix}${rule.source}`
+			if (exactSources.has(from)) continue
+			extras.push({
+				source: from,
+				destination: rule.destination,
+				permanent: true,
+			})
+			exactSources.add(from)
+		}
+	}
+	return extras
+}
+
 /** Routing configuration shared by Next and the server-side search inventory. */
-export const siteRedirects: SiteRedirect[] = [
+const configuredRedirects: SiteRedirect[] = [
 	...legacyHostRedirects(),
 	// Retired availability pages resolve directly to a schedulable service.
 	{
@@ -439,6 +481,22 @@ export const siteRedirects: SiteRedirect[] = [
 		destination: "/how-to-locate-trustworthy-plumbing-services-nearby",
 		permanent: true,
 	},
+]
+
+/**
+ * Host rules first, then exact paths, then /lp and /expert-tips one-hop
+ * aliases, then parameterized catch-alls. First match wins, so the aliases
+ * must sit above `/lp/:slug` and `/expert-tips/:slug`.
+ */
+export const siteRedirects: SiteRedirect[] = [
+	...configuredRedirects.filter((rule) => Boolean(rule.has?.length)),
+	...configuredRedirects.filter(
+		(rule) => !rule.has?.length && !isParameterizedSource(rule.source),
+	),
+	...catchAllPrefixBypasses(configuredRedirects),
+	...configuredRedirects.filter(
+		(rule) => !rule.has?.length && isParameterizedSource(rule.source),
+	),
 ]
 
 /** Literal, unconditional redirects. Legacy parameter routes are not search URLs. */

@@ -77,6 +77,7 @@ test("the call-or-email block has phone, email, hours, and no form", () => {
 	assert.ok(html.includes(`href="${contactInfo.emailHref}"`), html)
 	assert.ok(html.includes(contactInfo.email), html)
 	assert.ok(html.includes(weekdayHoursPhrase()), html)
+	assert.ok(html.includes("min-w-0"), html)
 	assert.doesNotMatch(html, /Satisfaction guaranteed|Since 2005|Fast response/)
 	assert.doesNotMatch(html, /24\/7|emergency|pumping/i)
 	assert.doesNotMatch(html, /\$\d/)

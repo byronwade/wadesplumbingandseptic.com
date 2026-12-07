@@ -1013,6 +1013,9 @@ test("legacy expert-tip article redirects preserve destinations and query string
 			"understanding-the-cost-of-septic-pumping-in-santa-cruz-county",
 			"/service-offerings/septic-tank-inspection-and-assessment",
 		],
+		["emergency-plumber-santa-cruz-county", "/contact"],
+		["about", "/about-us"],
+		["blog", "/expert-tips"],
 	]) {
 		const response = await unstable_getResponseFromNextConfig({
 			url: `https://example.com/expert-tips/${slug}?ref=guide`,
