@@ -177,8 +177,13 @@ test("article heroes put Call and Free Quote above the fold on guides", () => {
 			html.indexOf(`href="${siteConfig.phoneHref}"`),
 		html,
 	)
-	assert.doesNotMatch(html, /fetchPriority="high"/i)
-	assert.doesNotMatch(html, /rel="preload"/)
+	assert.ok(
+		html.indexOf(freeQuoteCtaLabel) < html.indexOf("hero-article-media"),
+		"Call and Get a Free Quote must stay above the guide photo",
+	)
+	assert.match(html, /fetchPriority="high"/i)
+	assert.match(html, /rel="preload"/)
+	assert.match(html, /loading="eager"/)
 })
 
 test("page-hero photo wash is hidden on phones so it cannot be the LCP", () => {

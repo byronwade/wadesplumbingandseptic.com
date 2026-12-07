@@ -1,5 +1,4 @@
 import type { Metadata } from "next"
-import dynamic from "next/dynamic"
 import Link from "next/link"
 import {
 	ArrowUpRight,
@@ -19,6 +18,7 @@ import { HomeBelowFold } from "@/components/home-below-fold"
 import { HomeHeroMedia } from "@/components/home-hero-media"
 import { JsonLd } from "@/components/json-ld"
 import { LeadActions } from "@/components/lead-actions"
+import { ProblemFinder } from "@/components/problem-finder"
 import {
 	faqs,
 	heroQuickLinks,
@@ -35,10 +35,6 @@ import {
 	listedServicesJsonLd,
 } from "@/lib/seo"
 import { siteConfig } from "@/lib/site"
-
-const ProblemFinder = dynamic(() =>
-	import("@/components/problem-finder").then((mod) => mod.ProblemFinder),
-)
 
 export const metadata: Metadata = buildPageMetadata({
 	title: "Santa Cruz Plumbing & Septic",

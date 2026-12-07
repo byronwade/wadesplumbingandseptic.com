@@ -23,7 +23,7 @@ import {
 import { siteConfig } from "@/lib/site"
 import { extractSectionHeadings } from "@/lib/heading-anchors"
 import { estimateReadingMinutes, formatReadingTime } from "@/lib/reading-time"
-import { stripLeadingMarkdownImage } from "@/lib/sanitize-content"
+import { stripFeaturedMarkdownImage } from "@/lib/sanitize-content"
 
 import { AnswerFirst } from "@/components/answer-first"
 import { ArticleAside } from "@/components/article-aside"
@@ -123,7 +123,7 @@ export function ContentPage({
 
 	const articleBody =
 		isPost && document.image
-			? stripLeadingMarkdownImage(document.content)
+			? stripFeaturedMarkdownImage(document.content, document.image)
 			: document.content
 
 	const readingTime = isPost

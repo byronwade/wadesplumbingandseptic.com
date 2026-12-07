@@ -710,6 +710,11 @@ async function main() {
 				`${pathname}: symptom list missing crawlable drain-cleaning link`,
 			)
 		}
+		if (pathname === "/" && /<select\b/i.test(body)) {
+			issues.push(
+				`${pathname}: homepage <select> pulls a client island; symptom rows must stay plain links`,
+			)
+		}
 		for (const src of blockingScriptSrcs(body)) {
 			if (!src.startsWith("/_next/static/")) continue
 			const assetPath = src.split("?")[0] ?? src

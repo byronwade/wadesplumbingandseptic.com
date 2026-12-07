@@ -43,6 +43,9 @@ test("homepage symptom list is crawlable links to the best-fit service", () => {
 		}),
 	)
 	assert.ok(html.includes("problem-finder-title"), html)
+	assert.doesNotMatch(html, /<select\b/)
+	assert.ok(html.includes('href="/service-areas"'), html)
+	assert.ok(html.includes("Get a Free Quote"), html)
 	for (const problem of finderProblems) {
 		const href = problemBestFitPath(problem)
 		assert.ok(
@@ -53,6 +56,10 @@ test("homepage symptom list is crawlable links to the best-fit service", () => {
 		assert.ok(
 			html.includes(problem.label) || html.includes(encodedLabel),
 			problem.label,
+		)
+		assert.ok(
+			html.includes(problem.services[0].label),
+			problem.services[0].label,
 		)
 	}
 })

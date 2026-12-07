@@ -258,10 +258,15 @@ export function ContentHero({
 						<figure className="hero-article-media mt-8 sm:mt-10">
 							<div className="relative aspect-[16/10] overflow-hidden rounded-lg sm:aspect-[2/1] lg:aspect-[12/5]">
 								{/*
-								  Title and CTAs are the first-screen LCP on guides. Eager
-								  photo download raced that type on phones.
+								  On a 390px phone the figure starts around 590px, still in
+								  the first screen, and Lighthouse treats it as LCP. Lazy
+								  loading that photo adds ~2s of load delay.
 								*/}
-								<ContentHeroImage alt={imageAlt?.trim() || title} src={image} />
+								<ContentHeroImage
+									alt={imageAlt?.trim() || title}
+									priority
+									src={image}
+								/>
 							</div>
 						</figure>
 					) : null}
