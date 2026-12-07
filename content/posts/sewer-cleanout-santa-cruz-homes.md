@@ -51,7 +51,7 @@ Video inspections in the district are required for:
 - A new building
 - More than two overflows within 12 months
 
-The plumber submits the video for district review. Required repairs have to finish before escrow closes unless the county approves a [transfer of responsibility](/santa-cruz-sewer-lateral-inspection-at-sale). Work in the public right-of-way must be done by a contractor on the district's authorized list. Wade's does not claim a place on that list. Confirm it with Public Works.
+The plumber submits the video for district review. Required repairs have to finish before escrow closes unless the county approves a [transfer of responsibility](/sewer-line-repair-essentials-santa-cruz). That district form is not the City of Santa Cruz sale ordinance. City laterals use a separate [time-of-sale inspection](/santa-cruz-sewer-lateral-inspection-at-sale). Work in the public right-of-way must be done by a contractor on the district's authorized list. Wade's does not claim a place on that list. Confirm it with Public Works.
 
 Other cities ([Capitola](/service-area/capitola-ca-plumbing-septic-services), [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services), [Watsonville](/service-area/watsonville-ca-plumbing-septic-services)) have their own building and sewer departments. Confirm the cleanout and lateral rules with the agency that bills the sewer.
 
