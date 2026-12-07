@@ -43,6 +43,8 @@ const newPostSlugs = [
 	"failed-septic-engineered-replacement-santa-cruz",
 	"santa-cruz-mountains-septic-replacement",
 	"santa-cruz-sewer-lateral-inspection-at-sale",
+	"septic-expansion-area-santa-cruz",
+	"sewer-cleanout-santa-cruz-homes",
 ]
 
 test("faqSectionBody reads FAQ and Frequently asked questions headings", () => {
