@@ -1,4 +1,5 @@
 import type { ContentDocument } from "@/lib/content"
+import { guideCategorySlugs } from "@/lib/guide-categories"
 import {
 	bookFreeQuoteLine,
 	factsPagePath,
@@ -9,6 +10,7 @@ import {
 	servicesSummary,
 } from "@/lib/public-facts"
 import { crawlerDisallow } from "@/lib/robots"
+import { serviceCategorySlugs } from "@/lib/service-categories"
 import { siteConfig } from "@/lib/site"
 
 export const LLMS_FULL_PATH = "/llms-full.txt"
@@ -85,12 +87,33 @@ export function selectRecentGuides<T extends RecentGuideSource>(
 }
 
 /**
- * Existing pages copied in full into llms-full.txt. Warranties, about-us,
- * testimonials, and insurance claims are listed from llms.txt instead of
- * being copied here. Rebates stay out of both files: that page describes
- * possible programs, not confirmed current offers.
+ * Existing pages copied in full into llms-full.txt under Key pages. Company
+ * story, policy, and hub pages live under About and policies instead.
+ * Rebates stay out of both files: that page describes possible programs, not
+ * confirmed current offers.
  */
 export const llmsFullPageSlugs = ["faq", "contact", "service-areas"] as const
+
+/**
+ * Company story, service hubs, and policy pages copied from markdown twins
+ * into llms-full.txt under "# About and policies". Testimonials is included
+ * because the live page links Google and states it does not publish ratings
+ * or review counts; it quotes no reviews. Promotions and rebates stay out.
+ */
+export const llmsFullAboutPathnames: readonly string[] = [
+	"/about-us",
+	"/services",
+	...serviceCategorySlugs.map((slug) => `/service-category/${slug}`),
+	"/warranties",
+	"/financing",
+	"/insurance-claims",
+	"/septic-solutions",
+	"/testimonials",
+]
+
+/** Category archives copied as title-plus-links (guide bodies are already inlined). */
+export const llmsFullCategoryArchivePathnames: readonly string[] =
+	guideCategorySlugs.map((slug) => `/category/${slug}`)
 
 /** First sentence of a description, for one-line llms listings. */
 export function oneLineSummary(text: string) {

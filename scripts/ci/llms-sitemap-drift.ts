@@ -45,6 +45,8 @@ async function main() {
 		extractLlmsSitePaths,
 		htmlPathnameFromMarkdown,
 		isStaticSitePath,
+		llmsFullAboutPathnames,
+		llmsFullCategoryArchivePathnames,
 		markdownPageUrl,
 	} = await import("../../lib/llms")
 	const { siteConfig } = await import("../../lib/site")
@@ -156,12 +158,32 @@ Source: ${siteConfig.url}/service-offerings/drain-cleaning`,
 			["/glossary"],
 			llmsFullHtmlPaths,
 		),
+		...missingFrom(
+			"llms-full.txt missing about page",
+			[...llmsFullAboutPathnames],
+			llmsFullHtmlPaths,
+		),
+		...missingFrom(
+			"llms-full.txt missing category archive",
+			liveCategories,
+			llmsFullHtmlPaths,
+		),
 	]
 
+	if (!llmsFull.includes("# About and policies"))
+		problems.push("llms-full.txt missing # About and policies section")
 	if (!llmsFull.includes("# Glossary"))
 		problems.push("llms-full.txt missing # Glossary section")
 	if (!llmsFull.includes(`Source: ${siteConfig.url}/glossary`))
 		problems.push("llms-full.txt missing glossary Source line")
+	for (const path of llmsFullAboutPathnames) {
+		if (!llmsFull.includes(`Source: ${siteConfig.url}${path}`))
+			problems.push(`llms-full.txt missing about body ${path}`)
+	}
+	for (const path of llmsFullCategoryArchivePathnames) {
+		if (!llmsFull.includes(`Source: ${siteConfig.url}${path}`))
+			problems.push(`llms-full.txt missing category archive body ${path}`)
+	}
 	for (const { topic, term } of glossaryEntries) {
 		if (!llmsFull.includes(`[${term.term}](`))
 			problems.push(`llms-full.txt missing glossary term ${term.slug}`)
@@ -240,7 +262,7 @@ Source: ${siteConfig.url}/service-offerings/drain-cleaning`,
 
 	assert.deepEqual(problems, [])
 	console.log(
-		`llms/sitemap/route drift check passed (${liveServices.length} services, ${liveTowns.length} towns, ${liveGuides.length} guides, ${liveCityServices.length} city-service pages, ${liveCategories.length} category archives, ${glossaryEntries.length} glossary terms, ${sitemapPaths.size} sitemap URLs)`,
+		`llms/sitemap/route drift check passed (${liveServices.length} services, ${liveTowns.length} towns, ${liveGuides.length} guides, ${liveCityServices.length} city-service pages, ${liveCategories.length} category archives, ${llmsFullAboutPathnames.length} about pages, ${glossaryEntries.length} glossary terms, ${sitemapPaths.size} sitemap URLs)`,
 	)
 }
 
