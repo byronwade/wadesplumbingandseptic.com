@@ -125,6 +125,11 @@ Source: ${siteConfig.url}/service-offerings/drain-cleaning`,
 			liveGuides,
 			llmsFullHtmlPaths,
 		),
+		...missingFrom(
+			"llms-full.txt missing city-service",
+			liveCityServices,
+			llmsFullHtmlPaths,
+		),
 	]
 
 	const pumpingPaths = [

@@ -80,10 +80,10 @@ export function selectRecentGuides<T extends RecentGuideSource>(
 }
 
 /**
- * Existing pages copied in full into llms-full.txt. Warranties, promotions,
- * testimonials, insurance claims and about-us are left out on purpose: they
- * hold claims still waiting on owner confirmation, so they stay linked from
- * llms.txt instead of being repeated as reference text.
+ * Existing pages copied in full into llms-full.txt. Warranties, about-us,
+ * testimonials, and insurance claims are listed from llms.txt instead of
+ * being copied here. Rebates stay out of both files: that page describes
+ * possible programs, not confirmed current offers.
  */
 export const llmsFullPageSlugs = ["faq", "contact", "service-areas"] as const
 
@@ -182,6 +182,11 @@ Base URL: ${siteConfig.url}/`
 /** Nest page headings one level under the section title. */
 function demoteHeadings(markdown: string) {
 	return markdown.replace(/^#{1,5} /gm, (heading) => `#${heading}`)
+}
+
+/** Demote a markdown twin so it nests under an llms-full.txt section heading. */
+export function llmsFullFromMarkdownTwin(body: string) {
+	return demoteHeadings(body.trim())
 }
 
 /** Point root-relative Markdown links at the live site so they work off-site. */

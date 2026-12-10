@@ -1,6 +1,8 @@
+import { cityServicePages, cityServicePath } from "@/lib/city-service-pages"
 import { getAllRoutes } from "@/lib/content"
 import {
 	llmsBusinessSummary,
+	llmsFullFromMarkdownTwin,
 	llmsFullPageSlugs,
 	llmsFullSection,
 	llmsLinkLine,
@@ -9,6 +11,7 @@ import {
 	selectIndexableGuides,
 	selectRecentGuides,
 } from "@/lib/llms"
+import { markdownForPathname } from "@/lib/markdown-page"
 import {
 	factsPagePath,
 	factsPageTitle,
@@ -68,6 +71,16 @@ export async function GET() {
 		listed,
 	).join("\n")
 
+	const cityServiceSections = (
+		await Promise.all(
+			cityServicePages.map(async (page) => {
+				const pathname = cityServicePath(page.citySlug, page.serviceSlug)
+				const twin = await markdownForPathname(pathname)
+				return twin ? llmsFullFromMarkdownTwin(twin.body) : null
+			}),
+		)
+	).filter((section): section is string => Boolean(section))
+
 	const body = `${llmsBusinessSummary()}
 Index: ${siteConfig.url}/llms.txt
 
@@ -88,6 +101,10 @@ ${allGuideLines}
 # Service areas
 
 ${areaLines}
+
+# Local service guides
+
+${cityServiceSections.join("\n\n")}
 
 # Key pages
 

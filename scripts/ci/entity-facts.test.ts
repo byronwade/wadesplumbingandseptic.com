@@ -319,6 +319,17 @@ test("llms-full.txt carries the summary, every service and the key pages", async
 	assert.ok(body.includes("# Recent guides"))
 	assert.ok(body.includes("# Guides"))
 	assert.ok(body.includes("# Service areas"))
+	assert.ok(body.includes("# Local service guides"))
+	const { cityServicePages, cityServicePath } =
+		await import("../../lib/city-service-pages")
+	assert.ok(cityServicePages.length > 0, "expected city-service pages")
+	for (const page of cityServicePages) {
+		const pathname = cityServicePath(page.citySlug, page.serviceSlug)
+		assert.ok(
+			body.includes(`Source: ${siteConfig.url}${pathname}`),
+			`llms-full city-service: ${pathname}`,
+		)
+	}
 	const recent = selectRecentGuides(posts)
 	assert.equal(recent.length, RECENT_GUIDE_COUNT)
 	for (const guide of recent)

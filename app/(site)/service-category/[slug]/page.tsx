@@ -1,12 +1,11 @@
 import type { Metadata } from "next"
 import { cacheLife, cacheTag } from "next/cache"
 import { notFound } from "next/navigation"
-import { Suspense } from "react"
 
 import { ContactCta } from "@/components/contact-cta"
+import { ContentCard } from "@/components/content-card"
 import { ContentHero } from "@/components/content-hero"
 import { JsonLd } from "@/components/json-ld"
-import { RequestArchive } from "@/components/request-archive"
 import { RelatedContentSectionsWithStats } from "@/components/related-content-with-stats"
 import { toArchiveItem } from "@/lib/archive"
 import { getCollection, type ContentDocument } from "@/lib/content"
@@ -93,15 +92,35 @@ async function RankedCategoryArchive({
 	)
 
 	return (
-		<RequestArchive
-			allLabel={`${label} services`}
-			emptyLabel="No services in this category."
-			items={items}
-			noun={{ singular: "service", plural: "services" }}
-			pageSize={13}
-			showFilters={false}
-			variant="service"
-		/>
+		<section className="container-shell section-y">
+			<div
+				className="border-border mb-[var(--space-block)] border-b pb-6"
+				id="archive-filters"
+			>
+				<div className="section-head">
+					<p className="spec-label">
+						{items.length} {items.length === 1 ? "service" : "services"}
+					</p>
+					<h2 className="type-title">{label} services</h2>
+				</div>
+			</div>
+			{items.length ? (
+				<div className="card-rail defer-paint">
+					{items.map((item, index) => (
+						<ContentCard
+							featured={index === 0}
+							item={item}
+							key={item.slug}
+							variant="service"
+						/>
+					))}
+				</div>
+			) : (
+				<p className="text-muted-foreground py-16 text-center text-sm font-semibold">
+					No services in this category.
+				</p>
+			)}
+		</section>
 	)
 }
 
@@ -129,19 +148,11 @@ export default async function ServiceCategoryPage({
 				title={`${data.category.label} Services`}
 				variant="index"
 			/>
-			<Suspense
-				fallback={
-					<section className="container-shell section-y">
-						Loading services…
-					</section>
-				}
-			>
-				<RankedCategoryArchive
-					contentCategory={data.category.contentCategory}
-					label={data.category.label}
-					services={data.services}
-				/>
-			</Suspense>
+			<RankedCategoryArchive
+				contentCategory={data.category.contentCategory}
+				label={data.category.label}
+				services={data.services}
+			/>
 			<RelatedContentSectionsWithStats
 				postsTitle="Related expert tips"
 				related={data.related}
