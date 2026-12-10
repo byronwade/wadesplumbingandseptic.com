@@ -44,7 +44,7 @@ When you flush, the flapper at the bottom of the tank lifts and the tank empties
 
 A running toilet wastes water whether you are on a water district or a private well. On septic, EPA lists a running toilet as one of the leaks to fix to protect the system, because the extra water flows through the tank to the drain field. Too much water can slow treatment and flood the field. See our guides to [septic system maintenance](/the-complete-guide-to-septic-system-maintenance) and [drain field warning signs](/signs-your-drain-field-needs-professional-repair).
 
-A toilet that leaks silently is also one of the most common hidden household leaks. Our [hidden water leak guide](/6-signs-you-have-a-hidden-water-leak) covers the water meter test.
+A toilet that leaks silently is also one of the most common hidden household leaks. Our [hidden water leak guide](/6-signs-you-have-a-hidden-water-leak) covers the water meter test. If the tank is cracked and you need a new toilet, [how to choose a toilet](/5-types-of-toilets-how-to-choose-the-right-one-for-your-home) covers flush types and California's 1.28 gallon limit.
 
 ## When to call a plumber
 

@@ -53,7 +53,7 @@ Flapper, fill valve, supply stop, wax ring, flange, or a clog past the bowl. If 
 
 ### Explain repair versus replace
 
-Simple parts stay. A cracked bowl, a flange that will not seal, or a toilet that will not hold water usually means a new unit. See [fixture installation](/service-offerings/fixture-installation) when you are also replacing the sink or trim.
+Simple parts stay. A cracked bowl, a flange that will not seal, or a toilet that will not hold water usually means a new unit. See [fixture installation](/service-offerings/fixture-installation) when you are also replacing the sink or trim. If you are choosing the replacement toilet, [how to choose a toilet](/5-types-of-toilets-how-to-choose-the-right-one-for-your-home) covers flush types, California's 1.28 gallon limit, and what to measure.
 
 ### Quote a flat rate, then repair
 

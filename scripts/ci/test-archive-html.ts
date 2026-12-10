@@ -81,6 +81,19 @@ async function main() {
 					/class="[^"]*\bcard-rail\b/,
 					"Server-rendered cards",
 				)
+				const pathname = path.split("?")[0] ?? path
+				if (
+					pathname === "/expert-tips" ||
+					pathname === "/expert-tips/popular" ||
+					pathname === "/expert-tips/trending" ||
+					pathname.startsWith("/category/")
+				) {
+					assert.match(
+						markup,
+						/aria-label="Every guide"/,
+						"Server-rendered Every guide catalog",
+					)
+				}
 				assert.match(
 					html,
 					/self\.__next_f/,

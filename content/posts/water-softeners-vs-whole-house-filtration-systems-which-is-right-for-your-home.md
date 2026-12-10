@@ -54,7 +54,7 @@ CDC advises checking a filter's label for the specific substances it can remove 
 | Sediment or grit                          | No       | Yes, with a sediment prefilter |
 | A specific health contaminant             | No       | Only if certified for that one |
 
-Some homes use both: a filter for taste, odor or sediment and a softener for hardness.
+Some homes use both: a filter for taste, odor or sediment and a softener for hardness. Our [water filtration guide](/efficient-water-filtration-santa-cruz) covers how to match a filter to a water report or well test.
 
 ## Softeners and septic systems in Santa Cruz County
 

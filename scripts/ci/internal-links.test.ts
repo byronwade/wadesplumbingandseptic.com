@@ -8,20 +8,27 @@ import { renderToStaticMarkup } from "react-dom/server"
 
 import { CityServiceGuides } from "../../components/city-service-guides"
 import { ContentCard } from "../../components/content-card"
+import { GuideDirectory } from "../../components/guide-directory"
 import { GuideLocalLinks } from "../../components/guide-local-links"
 import { RelatedContentSections } from "../../components/related-content"
 import { ServiceDirectory } from "../../components/service-directory"
 import { ServiceTownLinks } from "../../components/service-town-links"
 import { TownPageLinks } from "../../components/town-page-links"
+import { cityServicePages, cityServicePath } from "../../lib/city-service-pages"
+import {
+	guideCategoryLabel,
+	guideCategorySlugs,
+	guideTopicSlug,
+} from "../../lib/guide-categories"
+import { postCategoryAliases } from "../../lib/post-categories"
 import { freeQuoteCtaLabel, freeQuoteHref } from "../../lib/public-facts"
-import { relatedTownsFor } from "../../lib/related-towns"
 import {
 	rankDocuments,
 	scoreCandidate,
 	seedFromDocument,
 	type RelatedSeedDocument,
 } from "../../lib/related-score"
-import { cityServicePages, cityServicePath } from "../../lib/city-service-pages"
+import { relatedTownsFor } from "../../lib/related-towns"
 import { serviceAreaLocations } from "../../lib/service-areas"
 import { townGuideLinks } from "../../lib/town-page-links"
 
@@ -202,6 +209,67 @@ test("home lists every town and the services directory lists every service", () 
 	)
 	for (const service of services)
 		assert.ok(html.includes(`/service-offerings/${service.slug}`), service.slug)
+})
+
+test("expert tips directory lists every indexable guide grouped by topic", () => {
+	assert.deepEqual(
+		[...guideCategorySlugs].slice().sort(),
+		Object.keys(postCategoryAliases).slice().sort(),
+	)
+	assert.equal(guideTopicSlug("Plumbing Tips"), "plumbing-tips")
+	assert.equal(
+		guideTopicSlug("Septic Issues in Santa Cruz County"),
+		"septic-issues-in-santa-cruz-county",
+	)
+	assert.equal(guideCategoryLabel("plumbing-tips"), "Plumbing Tips")
+	assert.equal(
+		guideCategoryLabel("septic-issues-in-santa-cruz-county"),
+		"Septic Guidance",
+	)
+
+	const guides = fs
+		.readdirSync(postsDir)
+		.filter((name) => name.endsWith(".md"))
+		.map((name) => {
+			const raw = fs.readFileSync(path.join(postsDir, name), "utf8")
+			return {
+				slug: name.replace(/\.md$/, ""),
+				title: raw.match(/^title:\s*["']?(.+?)["']?\s*$/m)?.[1]?.trim() ?? name,
+				category: raw.match(/^category:\s*(.+)$/m)?.[1]?.trim(),
+			}
+		})
+	assert.ok(guides.length >= 65, `${guides.length} guides`)
+	const html = renderToStaticMarkup(createElement(GuideDirectory, { guides }))
+	assert.match(html, /aria-label="Every guide"/)
+	assert.match(html, />Every guide</)
+	for (const guide of guides)
+		assert.ok(html.includes(`href="/${guide.slug}"`), guide.slug)
+})
+
+test("ranked tip archives keep cards in the static shell and add the catalog outside Suspense", () => {
+	const ranked = fs.readFileSync(
+		path.join("components", "ranked-content-archive.tsx"),
+		"utf8",
+	)
+	assert.match(ranked, /DefaultFilterableArchive/)
+	assert.equal(ranked.includes("Loading"), false)
+	const expertTips = fs.readFileSync(
+		path.join("app", "(site)", "expert-tips", "page.tsx"),
+		"utf8",
+	)
+	assert.match(expertTips, /<GuideDirectory/)
+	assert.match(expertTips, /<RankedContentArchive/)
+	assert.ok(
+		expertTips.indexOf("<GuideDirectory") <
+			expertTips.indexOf("<RankedContentArchive"),
+	)
+	const articleArchive = fs.readFileSync(
+		path.join("components", "article-archive.tsx"),
+		"utf8",
+	)
+	assert.match(articleArchive, /<GuideDirectory/)
+	assert.match(articleArchive, /DefaultFilterableArchive/)
+	assert.equal(articleArchive.includes("Loading"), false)
 })
 
 test("glossary term pages keep the same Call and Free Quote band as glossary hubs", () => {

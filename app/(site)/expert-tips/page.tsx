@@ -2,8 +2,9 @@ import type { Metadata } from "next"
 
 import { ContactCta } from "@/components/contact-cta"
 import { ContentHero } from "@/components/content-hero"
-import { RankedContentArchive } from "@/components/ranked-content-archive"
+import { GuideDirectory } from "@/components/guide-directory"
 import { JsonLd } from "@/components/json-ld"
+import { RankedContentArchive } from "@/components/ranked-content-archive"
 import { TipTopicLinks } from "@/components/tip-topic-links"
 import { getCollection } from "@/lib/content"
 import {
@@ -39,6 +40,8 @@ export default async function ExpertTipsPage() {
 			/>
 
 			<TipTopicLinks />
+
+			<GuideDirectory guides={items} />
 
 			<RankedContentArchive
 				allLabel="All guides"

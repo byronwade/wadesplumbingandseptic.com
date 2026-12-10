@@ -91,7 +91,7 @@ If the wet area is from a plumbing leak rather than groundwater, see [leak detec
 
 Kitchen and bath drains slow more often in winter because more people are home and grease, wipes, and food waste go down the pipes. Keep grease out of the kitchen sink. If several fixtures slow at once on a sewer house, that can be a main line. On a septic house, it can also be a wet drainfield. Our [slow drains guide](/slow-drains-solutions-santa-cruz) covers the indoor side.
 
-If you are on septic, spread laundry across the week and fix running toilets. EPA estimates a single leaky toilet can add as much as 200 gallons a day, all of which goes to the tank and field. Wade's does not pump tanks. If an inspection shows the tank needs emptying, book a pumping company while the ground is dry.
+If you are on septic, spread laundry across the week and fix running toilets. EPA estimates a single leaky toilet can add as much as 200 gallons a day, all of which goes to the tank and field. Wade's does not pump tanks. If an inspection shows the tank needs emptying, book a pumping company while the ground is dry. The [seasonal septic maintenance calendar](/septic-system-seasonal-maintenance-santa-cruz) puts those winter habits next to the county rainy season window.
 
 ## Frequently asked questions
 
