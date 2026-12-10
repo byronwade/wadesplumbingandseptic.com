@@ -11,12 +11,14 @@ import {
 	extractImages,
 	extractLinks,
 	hasInterFontPreload,
+	hasSuspenseLoadingFallback,
 	headingCount,
 	markdownAlternateHref,
 	metaDescription,
 	pageTitle,
 	resolveInternalHref,
 	siteHostKind,
+	suspenseLoadingFallbacks,
 	visibleFaqHeadings,
 	visiblePageText,
 } from "./html-crawl"
@@ -204,4 +206,47 @@ test("breadcrumb, markdown alternate, and FAQ heading helpers read the live mark
 	)
 	assert.equal(markdownAlternateHref(html), "/felton.md")
 	assert.deepEqual(visibleFaqHeadings(html), ["Frequently asked questions"])
+})
+
+test("Suspense loading fallbacks match the PPR archive placeholder and ignore glossary copy", () => {
+	const productionArchive = `
+		<main>
+			<!--$?--><template id="B:0"></template><section class="container-shell section-y">Loading…</section><!--/$-->
+			<div hidden id="S:0"><section id="archive-filters">cards</section></div>
+			<script>$RC("B:0","S:0")</script>
+		</main>
+	`
+	assert.equal(hasSuspenseLoadingFallback(productionArchive), true)
+	assert.deepEqual(suspenseLoadingFallbacks(productionArchive), ["Loading…"])
+
+	const loadingServices = `
+		<!--$?--><template id="B:0"></template><section>Loading services…</section><!--/$-->
+	`
+	assert.equal(hasSuspenseLoadingFallback(loadingServices), true)
+	assert.deepEqual(suspenseLoadingFallbacks(loadingServices), [
+		"Loading services…",
+	])
+
+	const loadingGuides = `
+		<!--$?--><template id="B:0"></template><section class="container-shell section-y">Loading guides…</section><!--/$-->
+	`
+	assert.equal(hasSuspenseLoadingFallback(loadingGuides), true)
+	assert.deepEqual(suspenseLoadingFallbacks(loadingGuides), ["Loading guides…"])
+
+	const staticArchive = `
+		<main>
+			<section class="container-shell section-y">
+				<div id="archive-filters"><h2>All services</h2></div>
+				<div class="card-rail"><a href="/service-offerings/drain-cleaning">Drain Cleaning</a></div>
+			</section>
+			<p>Soil Loading Rate is a septic design term.</p>
+		</main>
+	`
+	assert.equal(hasSuspenseLoadingFallback(staticArchive), false)
+	assert.deepEqual(suspenseLoadingFallbacks(staticArchive), [])
+
+	const contactFallback = `
+		<!--$?--><template id="B:0"></template><section>Call for a free quote</section><!--/$-->
+	`
+	assert.equal(hasSuspenseLoadingFallback(contactFallback), false)
 })

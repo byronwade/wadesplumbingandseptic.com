@@ -37,6 +37,7 @@ import {
 	extractImages,
 	extractLinks,
 	hasInterFontPreload,
+	hasSuspenseLoadingFallback,
 	headingCount,
 	markdownAlternateHref,
 	metaDescription,
@@ -698,6 +699,10 @@ async function main() {
 	}
 
 	function inspectHtml(pathname: string, body: string) {
+		if (hasSuspenseLoadingFallback(body))
+			issues.push(
+				`${pathname}: Suspense fallback is Loading… (or Loading services… / Loading guides…)`,
+			)
 		if (!hasInterFontPreload(body))
 			issues.push(`${pathname}: missing Inter font preload`)
 		if (!/rel=["']describedby["']/.test(body) || !body.includes("/llms.txt"))

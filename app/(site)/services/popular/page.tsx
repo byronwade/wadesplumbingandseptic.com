@@ -26,7 +26,7 @@ export const metadata: Metadata = buildPageMetadata({
 	image: "/images/work/commercial-plumbing-installation.webp",
 })
 
-export default function PopularServicesPage() {
+export default async function PopularServicesPage() {
 	return (
 		<main id="main-content">
 			<ContentHero

@@ -2,6 +2,7 @@ import { Suspense } from "react"
 
 import { ContactCta } from "@/components/contact-cta"
 import { ContentHero } from "@/components/content-hero"
+import { DefaultFilterableArchive } from "@/components/filterable-archive"
 import { RequestArchive } from "@/components/request-archive"
 import { RelatedContentSectionsWithStats } from "@/components/related-content-with-stats"
 import { toArchiveItem } from "@/lib/archive"
@@ -9,34 +10,7 @@ import type { ContentDocument } from "@/lib/content"
 import { rankItemsWithLiveStats } from "@/lib/page-views/live"
 import type { RelatedContent } from "@/lib/related-content"
 
-async function RankedArticleArchive({
-	title,
-	posts,
-}: {
-	title: string
-	posts: ContentDocument[]
-}) {
-	const items = await rankItemsWithLiveStats(
-		posts.map((post) =>
-			toArchiveItem(post, `/${post.slug}`, post.category ?? "Expert Tips"),
-		),
-		"tip",
-	)
-
-	return (
-		<RequestArchive
-			allLabel={title}
-			emptyLabel="No guides in this category."
-			items={items}
-			noun={{ singular: "guide", plural: "guides" }}
-			pageSize={10}
-			showFilters={false}
-			variant="tip"
-		/>
-	)
-}
-
-export function ArticleArchive({
+export async function ArticleArchive({
 	title,
 	description,
 	posts,
@@ -47,6 +21,22 @@ export function ArticleArchive({
 	posts: ContentDocument[]
 	related?: RelatedContent
 }) {
+	const items = await rankItemsWithLiveStats(
+		posts.map((post) =>
+			toArchiveItem(post, `/${post.slug}`, post.category ?? "Expert Tips"),
+		),
+		"tip",
+	)
+	const archive = {
+		allLabel: title,
+		emptyLabel: "No guides in this category.",
+		items,
+		noun: { singular: "guide", plural: "guides" },
+		pageSize: 10,
+		showFilters: false,
+		variant: "tip" as const,
+	}
+
 	return (
 		<main id="main-content">
 			<ContentHero
@@ -59,14 +49,8 @@ export function ArticleArchive({
 				title={title}
 				variant="index"
 			/>
-			<Suspense
-				fallback={
-					<section className="container-shell section-y">
-						Loading guides…
-					</section>
-				}
-			>
-				<RankedArticleArchive posts={posts} title={title} />
+			<Suspense fallback={<DefaultFilterableArchive {...archive} />}>
+				<RequestArchive {...archive} />
 			</Suspense>
 			{related ? (
 				<RelatedContentSectionsWithStats
