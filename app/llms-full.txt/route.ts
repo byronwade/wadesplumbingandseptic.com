@@ -19,6 +19,15 @@ import {
 } from "@/lib/public-facts"
 import { siteConfig } from "@/lib/site"
 
+async function sectionFromMarkdownTwin(pathname: string) {
+	const twin = await markdownForPathname(pathname)
+	return twin ? llmsFullFromMarkdownTwin(twin.body) : null
+}
+
+function presentSections(sections: Array<string | null>) {
+	return sections.filter((section): section is string => Boolean(section))
+}
+
 /** Full-text companion to /llms.txt for AI assistants that read one file. */
 export async function GET() {
 	const { services, pages, posts } = await getAllRoutes()
@@ -36,28 +45,6 @@ export async function GET() {
 	)
 
 	const listed = new Set<string>()
-	const recentGuideLines = rememberLlmsListings(
-		selectRecentGuides(posts).map((post) =>
-			llmsLinkLine(
-				post.title,
-				markdownPageUrl(`/${post.slug}`),
-				post.description,
-			),
-		),
-		listed,
-	).join("\n")
-
-	const allGuideLines = rememberLlmsListings(
-		selectIndexableGuides(posts).map((post) =>
-			llmsLinkLine(
-				post.title,
-				markdownPageUrl(`/${post.slug}`),
-				post.description,
-			),
-		),
-		listed,
-	).join("\n")
-
 	const areaLines = rememberLlmsListings(
 		pages
 			.filter((page) => page.slug.startsWith("service-area/"))
@@ -71,15 +58,34 @@ export async function GET() {
 		listed,
 	).join("\n")
 
-	const cityServiceSections = (
+	const cityServiceSections = presentSections(
 		await Promise.all(
-			cityServicePages.map(async (page) => {
-				const pathname = cityServicePath(page.citySlug, page.serviceSlug)
-				const twin = await markdownForPathname(pathname)
-				return twin ? llmsFullFromMarkdownTwin(twin.body) : null
-			}),
-		)
-	).filter((section): section is string => Boolean(section))
+			cityServicePages.map((page) =>
+				sectionFromMarkdownTwin(
+					cityServicePath(page.citySlug, page.serviceSlug),
+				),
+			),
+		),
+	)
+
+	const glossarySection = await sectionFromMarkdownTwin("/glossary")
+
+	const recentGuides = selectRecentGuides(posts)
+	const recentSlugs = new Set(recentGuides.map((guide) => guide.slug))
+	const remainingGuides = selectIndexableGuides(posts).filter(
+		(guide) => !recentSlugs.has(guide.slug),
+	)
+
+	const recentGuideSections = presentSections(
+		await Promise.all(
+			recentGuides.map((guide) => sectionFromMarkdownTwin(`/${guide.slug}`)),
+		),
+	)
+	const remainingGuideSections = presentSections(
+		await Promise.all(
+			remainingGuides.map((guide) => sectionFromMarkdownTwin(`/${guide.slug}`)),
+		),
+	)
 
 	const body = `${llmsBusinessSummary()}
 Index: ${siteConfig.url}/llms.txt
@@ -90,13 +96,17 @@ Source: ${siteConfig.url}${factsPagePath}
 
 ${factsPlainText()}
 
+# Glossary
+
+${glossarySection ?? ""}
+
 # Recent guides
 
-${recentGuideLines}
+${recentGuideSections.join("\n\n")}
 
 # Guides
 
-${allGuideLines}
+${remainingGuideSections.join("\n\n")}
 
 # Service areas
 

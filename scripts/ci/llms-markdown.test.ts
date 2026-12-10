@@ -233,10 +233,56 @@ test("llms.txt file lists point at markdown copies", async () => {
 	assert.ok(body.includes(markdownPageUrl("/service-category/commercial")))
 	assert.ok(body.includes(markdownPageUrl("/testimonials")))
 	assert.ok(body.includes(markdownPageUrl("/insurance-claims")))
+	const { guideCategorySlugs } = await import("../../lib/guide-categories")
+	for (const slug of guideCategorySlugs) {
+		assert.ok(
+			body.includes(markdownPageUrl(`/category/${slug}`)),
+			`/category/${slug}.md`,
+		)
+	}
 	assert.equal(
 		body.includes(markdownPageUrl("/rebates")),
 		false,
 		"rebates stay out of llms.txt until current programs are confirmed",
+	)
+	assert.equal(body.includes(markdownPageUrl("/careers")), false)
+	assert.equal(body.includes(markdownPageUrl("/privacy-policy")), false)
+	assert.equal(body.includes(markdownPageUrl("/terms-of-service")), false)
+})
+
+test("llms-full.txt copies the glossary hub and every guide markdown twin", async () => {
+	const { GET } = await import("../../app/llms-full.txt/route")
+	const { getAllGlossaryEntries, glossaryTermPath } =
+		await import("../../lib/glossary")
+	const { getAllRoutes } = await import("../../lib/content")
+	const { markdownPageUrl, selectIndexableGuides } =
+		await import("../../lib/llms")
+	const { siteConfig } = await import("../../lib/site")
+	const response: Response = await GET()
+	const body = await response.text()
+	assert.ok(body.includes("# Glossary"))
+	assert.ok(body.includes(`Source: ${siteConfig.url}/glossary`))
+	const glossaryEntries = await getAllGlossaryEntries()
+	assert.ok(glossaryEntries.length > 0, "expected glossary terms")
+	for (const { topic, term } of glossaryEntries) {
+		assert.ok(body.includes(`[${term.term}](`), `glossary term ${term.slug}`)
+		assert.ok(
+			body.includes(markdownPageUrl(glossaryTermPath(topic, term.slug))),
+			`glossary term link ${term.slug}`,
+		)
+	}
+	const { posts } = await getAllRoutes()
+	const guides = selectIndexableGuides(posts)
+	assert.ok(guides.length > 0, "expected indexable guides")
+	for (const guide of guides) {
+		assert.ok(
+			body.includes(`Source: ${siteConfig.url}/${guide.slug}`),
+			`guide body ${guide.slug}`,
+		)
+	}
+	assert.ok(
+		Buffer.byteLength(body, "utf8") < 1_500_000,
+		`llms-full.txt is ${Buffer.byteLength(body, "utf8")} bytes; stay under 1.5 MB`,
 	)
 })
 

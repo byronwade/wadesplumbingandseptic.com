@@ -41,8 +41,12 @@ function missingFrom(label: string, required: string[], haystack: Set<string>) {
 }
 
 async function main() {
-	const { extractLlmsSitePaths, htmlPathnameFromMarkdown } =
-		await import("../../lib/llms")
+	const {
+		extractLlmsSitePaths,
+		htmlPathnameFromMarkdown,
+		isStaticSitePath,
+		markdownPageUrl,
+	} = await import("../../lib/llms")
 	const { siteConfig } = await import("../../lib/site")
 	const extracted = extractLlmsSitePaths(
 		`Website: ${siteConfig.url}
@@ -60,6 +64,9 @@ Source: ${siteConfig.url}/service-offerings/drain-cleaning`,
 	const { serviceAreaLocations } = await import("../../lib/service-areas")
 	const { cityServicePages, cityServicePath } =
 		await import("../../lib/city-service-pages")
+	const { getAllGlossaryEntries, glossaryTermPath } =
+		await import("../../lib/glossary")
+	const { guideCategorySlugs } = await import("../../lib/guide-categories")
 	const { GET: llmsGet } = await import("../../app/llms.txt/route")
 	const { GET: llmsFullGet } = await import("../../app/llms-full.txt/route")
 	const { siteRedirects } = await import("../../config/redirects")
@@ -82,11 +89,15 @@ Source: ${siteConfig.url}/service-offerings/drain-cleaning`,
 	const liveCityServices = cityServicePages.map((page) =>
 		cityServicePath(page.citySlug, page.serviceSlug),
 	)
+	const liveCategories = guideCategorySlugs.map((slug) => `/category/${slug}`)
+	const glossaryEntries = await getAllGlossaryEntries()
 
 	assert.ok(liveServices.length > 0, "expected published services")
 	assert.ok(liveTowns.length > 0, "expected town hubs")
 	assert.ok(liveGuides.length > 0, "expected indexable guides")
 	assert.ok(liveCityServices.length > 0, "expected city x service pages")
+	assert.ok(liveCategories.length > 0, "expected guide category archives")
+	assert.ok(glossaryEntries.length > 0, "expected glossary terms")
 
 	const llms = await (await llmsGet()).text()
 	const llmsFull = await (await llmsFullGet()).text()
@@ -130,7 +141,48 @@ Source: ${siteConfig.url}/service-offerings/drain-cleaning`,
 			liveCityServices,
 			llmsFullHtmlPaths,
 		),
+		...missingFrom(
+			"llms.txt missing category archive",
+			liveCategories,
+			llmsHtmlPaths,
+		),
+		...missingFrom(
+			"sitemap missing category archive",
+			liveCategories,
+			sitemapPaths,
+		),
+		...missingFrom(
+			"llms-full.txt missing glossary hub",
+			["/glossary"],
+			llmsFullHtmlPaths,
+		),
 	]
+
+	if (!llmsFull.includes("# Glossary"))
+		problems.push("llms-full.txt missing # Glossary section")
+	if (!llmsFull.includes(`Source: ${siteConfig.url}/glossary`))
+		problems.push("llms-full.txt missing glossary Source line")
+	for (const { topic, term } of glossaryEntries) {
+		if (!llmsFull.includes(`[${term.term}](`))
+			problems.push(`llms-full.txt missing glossary term ${term.slug}`)
+		if (!llmsFull.includes(markdownPageUrl(glossaryTermPath(topic, term.slug))))
+			problems.push(`llms-full.txt missing glossary term link ${term.slug}`)
+	}
+	for (const path of liveGuides) {
+		if (!llmsFull.includes(`Source: ${siteConfig.url}${path}`))
+			problems.push(`llms-full.txt missing guide body ${path}`)
+	}
+
+	const omittedFromLlms = [
+		"/rebates",
+		"/careers",
+		"/privacy-policy",
+		"/terms-of-service",
+	]
+	for (const path of omittedFromLlms) {
+		if (llmsHtmlPaths.has(path) || llmsPaths.has(path))
+			problems.push(`llms.txt names omitted URL ${path}`)
+	}
 
 	const pumpingPaths = [
 		"/service-offerings/septic-pumping",
@@ -164,6 +216,7 @@ Source: ${siteConfig.url}/service-offerings/drain-cleaning`,
 	for (const path of llmsPaths) {
 		const htmlPath = htmlPathnameFromMarkdown(path)
 		if (allowedLlmsOnly.has(htmlPath)) continue
+		if (isStaticSitePath(htmlPath) || isStaticSitePath(path)) continue
 		if (!sitemapPaths.has(htmlPath))
 			problems.push(`llms.txt names a URL that is not in the sitemap: ${path}`)
 		if (
@@ -178,6 +231,7 @@ Source: ${siteConfig.url}/service-offerings/drain-cleaning`,
 	for (const path of llmsFullPaths) {
 		const htmlPath = htmlPathnameFromMarkdown(path)
 		if (allowedLlmsOnly.has(htmlPath)) continue
+		if (isStaticSitePath(htmlPath) || isStaticSitePath(path)) continue
 		if (!sitemapPaths.has(htmlPath))
 			problems.push(
 				`llms-full.txt names a URL that is not in the sitemap: ${path}`,
@@ -186,7 +240,7 @@ Source: ${siteConfig.url}/service-offerings/drain-cleaning`,
 
 	assert.deepEqual(problems, [])
 	console.log(
-		`llms/sitemap/route drift check passed (${liveServices.length} services, ${liveTowns.length} towns, ${liveGuides.length} guides, ${liveCityServices.length} city-service pages, ${sitemapPaths.size} sitemap URLs)`,
+		`llms/sitemap/route drift check passed (${liveServices.length} services, ${liveTowns.length} towns, ${liveGuides.length} guides, ${liveCityServices.length} city-service pages, ${liveCategories.length} category archives, ${glossaryEntries.length} glossary terms, ${sitemapPaths.size} sitemap URLs)`,
 	)
 }
 

@@ -89,6 +89,19 @@ test("llms.txt lists each URL once, keeping the featured copy", async () => {
 	for (const page of keyPages)
 		assert.ok(body.includes(markdownPageUrl(page.href)), page.href)
 
+	const { guideCategorySlugs } = await import("../../lib/guide-categories")
+	for (const slug of guideCategorySlugs) {
+		assert.ok(
+			body.includes(markdownPageUrl(`/category/${slug}`)),
+			`/category/${slug}.md`,
+		)
+		assert.equal(
+			body.split(markdownPageUrl(`/category/${slug}`)).length - 1,
+			1,
+			`/category/${slug}.md should appear once`,
+		)
+	}
+
 	assert.equal(
 		body.split(markdownPageUrl("/services")).length - 1,
 		1,
