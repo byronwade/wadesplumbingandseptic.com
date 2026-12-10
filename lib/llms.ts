@@ -115,6 +115,17 @@ export const llmsFullAboutPathnames: readonly string[] = [
 export const llmsFullCategoryArchivePathnames: readonly string[] =
 	guideCategorySlugs.map((slug) => `/category/${slug}`)
 
+/**
+ * Short homeowner compare and maintenance pages copied in full into
+ * llms-full.txt. Combined they are about 10 KB.
+ */
+export const llmsFullHomeownerGuidePathnames = [
+	"/compare/conventional-vs-engineered-septic",
+	"/compare/hydro-jetting-vs-snaking",
+	"/compare/repair-vs-replace-water-heater",
+	"/maintenance-guide",
+] as const
+
 /** First sentence of a description, for one-line llms listings. */
 export function oneLineSummary(text: string) {
 	const normalized = text.replace(/\s+/g, " ").trim()
@@ -210,6 +221,63 @@ Base URL: ${siteConfig.url}/`
 /** Nest page headings one level under the section title. */
 function demoteHeadings(markdown: string) {
 	return markdown.replace(/^#{1,5} /gm, (heading) => `#${heading}`)
+}
+
+/**
+ * Town-hub H2s that repeat on every page: FAQ, citations, nearby lists, and
+ * the closing CTA. Unique local copy (intro, plumbing, permits, septic,
+ * weather) is everything else.
+ */
+export function isLlmsFullTownBoilerplateHeading(heading: string) {
+	const title = heading.trim()
+	if (title === "Questions people ask") return true
+	if (title === "Frequently Asked Questions") return true
+	if (title === "Sources") return true
+	if (title === "Nearby communities we serve") return true
+	if (title.startsWith("Services Wade's provides")) return true
+	if (title.startsWith("Serving ")) return true
+	return false
+}
+
+/** Drop matching `##` sections, keeping the preamble and remaining headings. */
+export function dropMarkdownH2Sections(
+	markdown: string,
+	shouldDrop: (heading: string) => boolean,
+) {
+	const parts = markdown.split(/(?=^## )/m)
+	const kept: string[] = []
+	for (const part of parts) {
+		const heading = part.match(/^##[ \t]+(.+?)\s*$/m)?.[1]
+		if (heading && shouldDrop(heading)) continue
+		kept.push(part)
+	}
+	return kept.join("").replace(/\n{3,}/g, "\n\n")
+}
+
+/** Unique town-hub narrative: intro, plumbing, permits, septic, terrain. */
+export function townHubNarrativeMarkdown(content: string) {
+	return dropMarkdownH2Sections(
+		content,
+		isLlmsFullTownBoilerplateHeading,
+	).trim()
+}
+
+/**
+ * Town hub copy for llms-full.txt. Uses the same markdown-twin link rewrite
+ * as other copied pages, but omits FAQ, Sources, and nearby-list boilerplate.
+ */
+export function llmsFullTownGuideSection(
+	document: ContentDocument,
+	url: string,
+) {
+	const narrative = townHubNarrativeMarkdown(document.content)
+	return llmsFullFromMarkdownTwin(
+		`# ${document.title}
+
+Source: ${url}
+
+${agentPageLinks(narrative)}`,
+	)
 }
 
 /** Demote a markdown twin so it nests under an llms-full.txt section heading. */

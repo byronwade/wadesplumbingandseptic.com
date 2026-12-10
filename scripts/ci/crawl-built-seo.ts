@@ -605,6 +605,14 @@ async function main() {
 		llmsFull.body.includes("# About and policies"),
 		"llms-full.txt should include About and policies",
 	)
+	assert.ok(
+		llmsFull.body.includes("# Town guides"),
+		"llms-full.txt should include Town guides",
+	)
+	assert.ok(
+		llmsFull.body.includes("# Compare and maintenance"),
+		"llms-full.txt should include Compare and maintenance",
+	)
 	for (const pathname of [
 		"/about-us",
 		"/services",
@@ -617,12 +625,28 @@ async function main() {
 		"/septic-solutions",
 		"/testimonials",
 		"/category/plumbing-tips",
+		"/compare/hydro-jetting-vs-snaking",
+		"/maintenance-guide",
 	]) {
 		assert.ok(
 			llmsFull.body.includes(`Source: ${expectedUrl}${pathname}`),
 			`llms-full.txt about ${pathname}`,
 		)
 	}
+	for (const location of serviceAreaLocations) {
+		assert.ok(
+			llmsFull.body.includes(`Source: ${expectedUrl}${location.href}`),
+			`llms-full.txt town ${location.href}`,
+		)
+	}
+	assert.ok(
+		llmsFull.body.includes("Bear Creek Estates"),
+		"llms-full.txt should include Boulder Creek Bear Creek Estates copy",
+	)
+	assert.ok(
+		llmsFull.body.includes("Seabright"),
+		"llms-full.txt should include Santa Cruz Seabright copy",
+	)
 	assert.ok(
 		llms.body.includes("Base URL: https://www.wadesplumbingandseptic.com/"),
 		"llms.txt should advertise the v2.1 Base URL",
