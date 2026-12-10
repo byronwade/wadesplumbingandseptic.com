@@ -16,6 +16,7 @@ import { ServiceTownLinks } from "../../components/service-town-links"
 import { TownPageLinks } from "../../components/town-page-links"
 import { cityServicePages, cityServicePath } from "../../lib/city-service-pages"
 import {
+	catalogSlugForGuide,
 	guideCategoryLabel,
 	guideCategorySlugs,
 	guideTopicSlug,
@@ -226,6 +227,39 @@ test("expert tips directory lists every indexable guide grouped by topic", () =>
 		guideCategoryLabel("septic-issues-in-santa-cruz-county"),
 		"Septic Guidance",
 	)
+	assert.equal(catalogSlugForGuide("Plumbing Tips"), "plumbing-tips")
+	assert.equal(catalogSlugForGuide("Plumbing Maintenance"), "plumbing-tips")
+	assert.equal(catalogSlugForGuide("Septic Maintenance"), "septic-maintenance")
+	assert.equal(
+		catalogSlugForGuide("Septic Guidance"),
+		"septic-issues-in-santa-cruz-county",
+	)
+	assert.equal(
+		catalogSlugForGuide("Santa Cruz Plumbing"),
+		"septic-issues-in-santa-cruz-county",
+	)
+	assert.equal(catalogSlugForGuide("DIY Projects"), "diy-projects")
+	assert.equal(catalogSlugForGuide("Expert Tips"), "other")
+
+	const aliasHtml = renderToStaticMarkup(
+		createElement(GuideDirectory, {
+			guides: [
+				{
+					slug: "alias-plumbing-maintenance",
+					title: "Alias plumbing maintenance",
+					category: "Plumbing Maintenance",
+				},
+				{
+					slug: "alias-septic-guidance",
+					title: "Alias septic guidance",
+					category: "Septic Guidance",
+				},
+			],
+		}),
+	)
+	assert.equal(aliasHtml.includes(">Other<"), false)
+	assert.match(aliasHtml, /Plumbing Tips[\s\S]*alias-plumbing-maintenance/)
+	assert.match(aliasHtml, /Septic Guidance[\s\S]*alias-septic-guidance/)
 
 	const guides = fs
 		.readdirSync(postsDir)

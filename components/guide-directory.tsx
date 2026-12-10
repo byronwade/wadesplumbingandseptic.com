@@ -2,9 +2,9 @@ import type { Route } from "next"
 
 import { CatalogNav } from "@/components/catalog-nav"
 import {
+	catalogSlugForGuide,
 	guideCategoryLabel,
 	guideCategorySlugs,
-	guideTopicSlug,
 } from "@/lib/guide-categories"
 
 type DirectoryGuide = {
@@ -26,7 +26,8 @@ export function GuideDirectory({ guides }: { guides: DirectoryGuide[] }) {
 		label: guideCategoryLabel(slug),
 		items: indexable
 			.filter(
-				(guide) => guideTopicSlug(guide.category ?? "Expert Tips") === slug,
+				(guide) =>
+					catalogSlugForGuide(guide.category ?? "Expert Tips") === slug,
 			)
 			.slice()
 			.sort((left, right) => left.title.localeCompare(right.title))
