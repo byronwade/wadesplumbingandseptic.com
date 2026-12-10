@@ -31,6 +31,32 @@ const SORT_OPTIONS: Array<{ value: ArchiveSort; label: string }> = [
 
 const DEFAULT_PAGE_SIZE = 12
 
+type ArchiveSearchParams = {
+	get(name: string): string | null
+	toString(): string
+}
+
+const EMPTY_SEARCH_PARAMS: ArchiveSearchParams = {
+	get() {
+		return null
+	},
+	toString() {
+		return ""
+	},
+}
+
+type FilterableArchiveProps = {
+	items: ArchiveItem[]
+	variant: "service" | "tip"
+	pageSize?: number
+	allLabel?: string
+	emptyLabel?: string
+	noun?: { singular: string; plural: string }
+	showFilters?: boolean
+	showSort?: boolean
+	lockedSort?: boolean
+}
+
 function parsePage(value: string | null) {
 	const page = Number(value ?? "1")
 	return Number.isFinite(page) && page >= 1 ? Math.floor(page) : 1
@@ -113,7 +139,7 @@ function ArchiveSelect({
 	)
 }
 
-export function FilterableArchive({
+function ArchiveBody({
 	items,
 	variant,
 	pageSize = DEFAULT_PAGE_SIZE,
@@ -123,20 +149,10 @@ export function FilterableArchive({
 	showFilters = true,
 	showSort = false,
 	lockedSort = false,
-}: {
-	items: ArchiveItem[]
-	variant: "service" | "tip"
-	pageSize?: number
-	allLabel?: string
-	emptyLabel?: string
-	noun?: { singular: string; plural: string }
-	showFilters?: boolean
-	showSort?: boolean
-	lockedSort?: boolean
-}) {
+	searchParams,
+}: FilterableArchiveProps & { searchParams: ArchiveSearchParams }) {
 	const router = useRouter()
 	const pathname = usePathname()
-	const searchParams = useSearchParams()
 
 	const requestedCategory = searchParams.get("category")
 	const requestedPage = parsePage(searchParams.get("page"))
@@ -432,4 +448,14 @@ export function FilterableArchive({
 			) : null}
 		</section>
 	)
+}
+
+/** Default (no-query) archive. Safe for a Suspense fallback and the static shell. */
+export function DefaultFilterableArchive(props: FilterableArchiveProps) {
+	return <ArchiveBody {...props} searchParams={EMPTY_SEARCH_PARAMS} />
+}
+
+export function FilterableArchive(props: FilterableArchiveProps) {
+	const searchParams = useSearchParams()
+	return <ArchiveBody {...props} searchParams={searchParams} />
 }

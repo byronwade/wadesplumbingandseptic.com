@@ -1,5 +1,6 @@
 import { Suspense } from "react"
 
+import { DefaultFilterableArchive } from "@/components/filterable-archive"
 import { RequestArchive } from "@/components/request-archive"
 import { toArchiveItem, type ArchiveItem } from "@/lib/archive"
 import { getCollection } from "@/lib/content"
@@ -24,46 +25,20 @@ async function tipItems() {
 	)
 }
 
-async function RankedArchiveBody({
-	variant,
-	sort = "default",
-	pageSize,
-	allLabel,
-	emptyLabel,
-	noun,
-	showFilters = true,
-	lockedSort = false,
-}: {
-	variant: "service" | "tip"
-	sort?: ArchiveSort
-	pageSize: number
-	allLabel: string
-	emptyLabel: string
-	noun: { singular: string; plural: string }
-	showFilters?: boolean
-	lockedSort?: boolean
-}) {
-	const items: ArchiveItem[] =
-		variant === "service" ? await serviceItems() : await tipItems()
-	const withStats = await rankItemsWithLiveStats(items, variant)
-	const ranked = lockedSort ? sortArchiveItems(withStats, sort) : withStats
-
-	return (
-		<RequestArchive
-			allLabel={allLabel}
-			emptyLabel={emptyLabel}
-			items={ranked}
-			lockedSort={lockedSort}
-			noun={noun}
-			pageSize={pageSize}
-			showFilters={showFilters}
-			showSort={!lockedSort}
-			variant={variant}
-		/>
-	)
+async function archiveItems(variant: "service" | "tip") {
+	switch (variant) {
+		case "service":
+			return serviceItems()
+		case "tip":
+			return tipItems()
+		default: {
+			const exhaustive: never = variant
+			throw new Error(`Unhandled archive variant: ${exhaustive}`)
+		}
+	}
 }
 
-export function RankedContentArchive({
+export async function RankedContentArchive({
 	variant,
 	sort = "default",
 	pageSize,
@@ -83,24 +58,27 @@ export function RankedContentArchive({
 	/** When true, hide the sort control (dedicated popular/trending pages). */
 	lockedSort?: boolean
 }) {
-	/* Suspense is required for FilterableArchive's useSearchParams, but must
-	   not wrap the page hero (empty-main shells broke mobile navigation). */
+	const items: ArchiveItem[] = await archiveItems(variant)
+	const withStats = await rankItemsWithLiveStats(items, variant)
+	const ranked = lockedSort ? sortArchiveItems(withStats, sort) : withStats
+	const archive = {
+		allLabel,
+		emptyLabel,
+		items: ranked,
+		lockedSort,
+		noun,
+		pageSize,
+		showFilters,
+		showSort: !lockedSort,
+		variant,
+	}
+
+	/* RequestArchive awaits io() so useSearchParams does not duplicate tags.
+	   Ranked cards are already known, so the static shell can show them
+	   instead of a loading placeholder. */
 	return (
-		<Suspense
-			fallback={
-				<section className="container-shell section-y">Loading…</section>
-			}
-		>
-			<RankedArchiveBody
-				allLabel={allLabel}
-				emptyLabel={emptyLabel}
-				lockedSort={lockedSort}
-				noun={noun}
-				pageSize={pageSize}
-				showFilters={showFilters}
-				sort={sort}
-				variant={variant}
-			/>
+		<Suspense fallback={<DefaultFilterableArchive {...archive} />}>
+			<RequestArchive {...archive} />
 		</Suspense>
 	)
 }

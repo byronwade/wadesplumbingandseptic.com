@@ -120,6 +120,40 @@ export function visiblePageText(html: string) {
 		.trim()
 }
 
+/** React PPR/streaming pending boundary. Fallback HTML sits inside this pair. */
+const SUSPENSE_PENDING_BLOCK = /<!--\$\?-->[\s\S]*?<!--\/\$-->/g
+
+/**
+ * Visible Suspense fallback copy that hides the real archive from no-JS
+ * crawlers. Do not treat glossary "Soil Loading Rate" or similar as a hit.
+ */
+const SUSPENSE_LOADING_PLACEHOLDER =
+	/Loading(?: services| guides)?(?:\u2026|&hellip;|\.{3})/
+
+const LOADING_PLACEHOLDER_ELEMENT =
+	/<(?:section|div|p|span)\b[^>]*>\s*Loading(?: services| guides)?(?:\u2026|&hellip;|\.{3})\s*<\/(?:section|div|p|span)>/i
+
+export function suspenseLoadingFallbacks(html: string): string[] {
+	const markup = stripNonMarkup(html)
+	const found: string[] = []
+	for (const match of markup.matchAll(SUSPENSE_PENDING_BLOCK)) {
+		const text = decodeHtmlText(match[0].replace(/<[^>]+>/g, " "))
+			.replace(/\s+/g, " ")
+			.trim()
+		const hit = text.match(SUSPENSE_LOADING_PLACEHOLDER)
+		if (hit?.[0]) found.push(hit[0])
+	}
+	if (found.length === 0 && LOADING_PLACEHOLDER_ELEMENT.test(markup)) {
+		const hit = markup.match(SUSPENSE_LOADING_PLACEHOLDER)
+		if (hit?.[0]) found.push(hit[0])
+	}
+	return found
+}
+
+export function hasSuspenseLoadingFallback(html: string) {
+	return suspenseLoadingFallbacks(html).length > 0
+}
+
 export type HtmlBreadcrumb = {
 	name: string
 	href: string | null
