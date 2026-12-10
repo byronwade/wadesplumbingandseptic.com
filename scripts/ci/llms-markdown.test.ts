@@ -227,4 +227,33 @@ test("llms.txt file lists point at markdown copies", async () => {
 		false,
 		"service listings should use .md URLs, not HTML",
 	)
+	assert.ok(body.includes(markdownPageUrl("/faq")))
+	assert.ok(body.includes(markdownPageUrl("/service-category/plumbing")))
+	assert.ok(body.includes(markdownPageUrl("/service-category/septic")))
+	assert.ok(body.includes(markdownPageUrl("/service-category/commercial")))
+	assert.ok(body.includes(markdownPageUrl("/testimonials")))
+	assert.ok(body.includes(markdownPageUrl("/insurance-claims")))
+	assert.equal(
+		body.includes(markdownPageUrl("/rebates")),
+		false,
+		"rebates stay out of llms.txt until current programs are confirmed",
+	)
+})
+
+test("llms-full.txt copies every city-service markdown twin", async () => {
+	const { GET } = await import("../../app/llms-full.txt/route")
+	const { cityServicePages, cityServicePath } =
+		await import("../../lib/city-service-pages")
+	const { siteConfig } = await import("../../lib/site")
+	const response: Response = await GET()
+	const body = await response.text()
+	assert.ok(body.includes("# Local service guides"))
+	assert.ok(cityServicePages.length > 0, "expected city-service pages")
+	for (const page of cityServicePages) {
+		const pathname = cityServicePath(page.citySlug, page.serviceSlug)
+		assert.ok(body.includes(`Source: ${siteConfig.url}${pathname}`), pathname)
+	}
+	assert.ok(
+		body.includes("Aptos and Rio Del Mar area lines collect grease and roots"),
+	)
 })
