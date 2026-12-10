@@ -317,6 +317,107 @@ test("llms-full.txt copies about, policy, and category archive markdown twins", 
 	)
 })
 
+test("town hub narrative keeps unique local copy and drops boilerplate", async () => {
+	const { townHubNarrativeMarkdown } = await import("../../lib/llms")
+	const narrative =
+		townHubNarrativeMarkdown(`Wade's does plumbing in Example Town.
+
+## Plumbing Wade's does in Example Town
+
+Pipe repair on mixed-era laterals.
+
+## County permits, SLVWD water, septic with documented sewer exceptions
+
+Bear Creek Estates / CSA 07 sewer exceptions.
+
+## Septic on steep lots
+
+Engineered install with your engineer.
+
+## Freeze, access, and nearby towns
+
+Upstream canyons freeze harder than Felton.
+
+## Frequently Asked Questions
+
+### Does Wade's serve Example Town?
+
+Yes.
+
+## Sources
+
+- Example source
+
+## Serving Example Town
+
+Call for a free quote.
+`)
+	assert.ok(narrative.includes("Wade's does plumbing in Example Town."))
+	assert.ok(narrative.includes("## Plumbing Wade's does in Example Town"))
+	assert.ok(narrative.includes("Bear Creek Estates / CSA 07 sewer exceptions."))
+	assert.ok(narrative.includes("## Freeze, access, and nearby towns"))
+	assert.equal(narrative.includes("Frequently Asked Questions"), false)
+	assert.equal(narrative.includes("## Sources"), false)
+	assert.equal(narrative.includes("Serving Example Town"), false)
+	assert.equal(narrative.includes("Does Wade's serve Example Town?"), false)
+})
+
+test("llms-full.txt copies unique town hub narrative for every town", async () => {
+	const { GET } = await import("../../app/llms-full.txt/route")
+	const { serviceAreaLocations } = await import("../../lib/service-areas")
+	const { siteConfig } = await import("../../lib/site")
+	const response: Response = await GET()
+	const body = await response.text()
+	assert.ok(body.includes("# Town guides"))
+	assert.ok(serviceAreaLocations.length === 30, "expected 30 town hubs")
+	const townStart = body.indexOf("# Town guides")
+	const townEnd = body.indexOf("# Compare and maintenance")
+	assert.ok(townStart >= 0, "missing # Town guides")
+	assert.ok(
+		townEnd > townStart,
+		"missing # Compare and maintenance after towns",
+	)
+	const townSection = body.slice(townStart, townEnd)
+	for (const location of serviceAreaLocations) {
+		assert.ok(
+			townSection.includes(`Source: ${siteConfig.url}${location.href}`),
+			`town body ${location.href}`,
+		)
+	}
+	assert.equal(
+		[...townSection.matchAll(/^### Plumbing Wade's does /gm)].length,
+		30,
+		"each town should keep its unique plumbing heading",
+	)
+	assert.ok(
+		townSection.includes("Bear Creek Estates"),
+		"Boulder Creek sewer exceptions",
+	)
+	assert.ok(townSection.includes("CSA 07"), "Boulder Creek CSA 07")
+	assert.ok(townSection.includes("Westside"), "Santa Cruz Westside")
+	assert.ok(townSection.includes("Seabright"), "Santa Cruz Seabright")
+	assert.equal(townSection.includes("Questions people ask"), false)
+	assert.equal(townSection.includes("Frequently Asked Questions"), false)
+	assert.equal(townSection.includes("Nearby communities we serve"), false)
+	assert.equal(
+		townSection.includes("## Sources") || townSection.includes("### Sources"),
+		false,
+		"town Sources blocks should be dropped",
+	)
+	assert.ok(body.includes("# Compare and maintenance"))
+	const { llmsFullHomeownerGuidePathnames } = await import("../../lib/llms")
+	for (const pathname of llmsFullHomeownerGuidePathnames) {
+		assert.ok(
+			body.includes(`Source: ${siteConfig.url}${pathname}`),
+			`homeowner guide ${pathname}`,
+		)
+	}
+	assert.ok(
+		Buffer.byteLength(body, "utf8") < 1_500_000,
+		`llms-full.txt is ${Buffer.byteLength(body, "utf8")} bytes; stay under 1.5 MB`,
+	)
+})
+
 test("llms-full.txt copies every city-service markdown twin", async () => {
 	const { GET } = await import("../../app/llms-full.txt/route")
 	const { cityServicePages, cityServicePath } =

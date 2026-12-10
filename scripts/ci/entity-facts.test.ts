@@ -17,6 +17,7 @@ import {
 	isStaticSitePath,
 	llmsFullAboutPathnames,
 	llmsFullCategoryArchivePathnames,
+	llmsFullHomeownerGuidePathnames,
 	llmsFullPageSlugs,
 	oneLineSummary,
 	selectIndexableGuides,
@@ -341,6 +342,8 @@ test("llms-full.txt carries the summary, every service and the key pages", async
 	assert.ok(body.includes("# Recent guides"))
 	assert.ok(body.includes("# Guides"))
 	assert.ok(body.includes("# Service areas"))
+	assert.ok(body.includes("# Town guides"))
+	assert.ok(body.includes("# Compare and maintenance"))
 	assert.ok(body.includes("# Local service guides"))
 	const { cityServicePages, cityServicePath } =
 		await import("../../lib/city-service-pages")
@@ -366,8 +369,13 @@ test("llms-full.txt carries the summary, every service and the key pages", async
 		)
 	for (const location of serviceAreaLocations)
 		assert.ok(
-			body.includes(`${siteConfig.url}${location.href}`),
+			body.includes(`Source: ${siteConfig.url}${location.href}`),
 			`llms-full town: ${location.href}`,
+		)
+	for (const pathname of llmsFullHomeownerGuidePathnames)
+		assert.ok(
+			body.includes(`Source: ${siteConfig.url}${pathname}`),
+			`llms-full homeowner guide: ${pathname}`,
 		)
 
 	assert.ok(!body.includes("](/"), "Root-relative links must be absolute")

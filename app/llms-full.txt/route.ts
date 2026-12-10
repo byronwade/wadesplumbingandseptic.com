@@ -5,8 +5,10 @@ import {
 	llmsFullAboutPathnames,
 	llmsFullCategoryArchivePathnames,
 	llmsFullFromMarkdownTwin,
+	llmsFullHomeownerGuidePathnames,
 	llmsFullPageSlugs,
 	llmsFullSection,
+	llmsFullTownGuideSection,
 	llmsLinkLine,
 	markdownPageUrl,
 	rememberLlmsListings,
@@ -19,6 +21,7 @@ import {
 	factsPageTitle,
 	factsPlainText,
 } from "@/lib/public-facts"
+import { serviceAreaLocations } from "@/lib/service-areas"
 import { siteConfig } from "@/lib/site"
 
 async function sectionFromMarkdownTwin(pathname: string) {
@@ -47,18 +50,24 @@ export async function GET() {
 	)
 
 	const listed = new Set<string>()
+	const pagesByHref = new Map(pages.map((page) => [`/${page.slug}`, page]))
+	const townHubPages = serviceAreaLocations.flatMap((location) => {
+		const page = pagesByHref.get(location.href)
+		return page ? [page] : []
+	})
 	const areaLines = rememberLlmsListings(
-		pages
-			.filter((page) => page.slug.startsWith("service-area/"))
-			.map((page) =>
-				llmsLinkLine(
-					page.title,
-					markdownPageUrl(`/${page.slug}`),
-					page.description,
-				),
+		townHubPages.map((page) =>
+			llmsLinkLine(
+				page.title,
+				markdownPageUrl(`/${page.slug}`),
+				page.description,
 			),
+		),
 		listed,
 	).join("\n")
+	const townGuideSections = townHubPages.map((page) =>
+		llmsFullTownGuideSection(page, `${siteConfig.url}/${page.slug}`),
+	)
 
 	const cityServiceSections = presentSections(
 		await Promise.all(
@@ -80,6 +89,13 @@ export async function GET() {
 	const categoryArchiveSections = presentSections(
 		await Promise.all(
 			llmsFullCategoryArchivePathnames.map((pathname) =>
+				sectionFromMarkdownTwin(pathname),
+			),
+		),
+	)
+	const homeownerGuideSections = presentSections(
+		await Promise.all(
+			llmsFullHomeownerGuidePathnames.map((pathname) =>
 				sectionFromMarkdownTwin(pathname),
 			),
 		),
@@ -134,6 +150,14 @@ ${remainingGuideSections.join("\n\n")}
 # Service areas
 
 ${areaLines}
+
+# Town guides
+
+${townGuideSections.join("\n\n")}
+
+# Compare and maintenance
+
+${homeownerGuideSections.join("\n\n")}
 
 # Local service guides
 

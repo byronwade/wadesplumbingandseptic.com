@@ -47,6 +47,7 @@ async function main() {
 		isStaticSitePath,
 		llmsFullAboutPathnames,
 		llmsFullCategoryArchivePathnames,
+		llmsFullHomeownerGuidePathnames,
 		markdownPageUrl,
 	} = await import("../../lib/llms")
 	const { siteConfig } = await import("../../lib/site")
@@ -168,10 +169,19 @@ Source: ${siteConfig.url}/service-offerings/drain-cleaning`,
 			liveCategories,
 			llmsFullHtmlPaths,
 		),
+		...missingFrom(
+			"llms-full.txt missing homeowner guide",
+			[...llmsFullHomeownerGuidePathnames],
+			llmsFullHtmlPaths,
+		),
 	]
 
 	if (!llmsFull.includes("# About and policies"))
 		problems.push("llms-full.txt missing # About and policies section")
+	if (!llmsFull.includes("# Town guides"))
+		problems.push("llms-full.txt missing # Town guides section")
+	if (!llmsFull.includes("# Compare and maintenance"))
+		problems.push("llms-full.txt missing # Compare and maintenance section")
 	if (!llmsFull.includes("# Glossary"))
 		problems.push("llms-full.txt missing # Glossary section")
 	if (!llmsFull.includes(`Source: ${siteConfig.url}/glossary`))
@@ -193,6 +203,39 @@ Source: ${siteConfig.url}/service-offerings/drain-cleaning`,
 	for (const path of liveGuides) {
 		if (!llmsFull.includes(`Source: ${siteConfig.url}${path}`))
 			problems.push(`llms-full.txt missing guide body ${path}`)
+	}
+	for (const path of liveTowns) {
+		if (!llmsFull.includes(`Source: ${siteConfig.url}${path}`))
+			problems.push(`llms-full.txt missing town body ${path}`)
+	}
+	for (const path of llmsFullHomeownerGuidePathnames) {
+		if (!llmsFull.includes(`Source: ${siteConfig.url}${path}`))
+			problems.push(`llms-full.txt missing homeowner guide body ${path}`)
+	}
+	const townStart = llmsFull.indexOf("# Town guides")
+	const townEnd = llmsFull.indexOf("# Compare and maintenance")
+	if (townStart >= 0 && townEnd > townStart) {
+		const townSection = llmsFull.slice(townStart, townEnd)
+		const plumbingHeadings = [
+			...townSection.matchAll(/^### Plumbing Wade's does /gm),
+		]
+		if (plumbingHeadings.length !== liveTowns.length) {
+			problems.push(
+				`llms-full.txt town plumbing headings ${plumbingHeadings.length}, expected ${liveTowns.length}`,
+			)
+		}
+		if (townSection.includes("Questions people ask"))
+			problems.push(
+				"llms-full.txt town guides still include Questions people ask",
+			)
+		if (townSection.includes("Frequently Asked Questions"))
+			problems.push(
+				"llms-full.txt town guides still include Frequently Asked Questions",
+			)
+		if (townSection.includes("Nearby communities we serve"))
+			problems.push(
+				"llms-full.txt town guides still include Nearby communities we serve",
+			)
 	}
 
 	const omittedFromLlms = [
@@ -262,7 +305,7 @@ Source: ${siteConfig.url}/service-offerings/drain-cleaning`,
 
 	assert.deepEqual(problems, [])
 	console.log(
-		`llms/sitemap/route drift check passed (${liveServices.length} services, ${liveTowns.length} towns, ${liveGuides.length} guides, ${liveCityServices.length} city-service pages, ${liveCategories.length} category archives, ${llmsFullAboutPathnames.length} about pages, ${glossaryEntries.length} glossary terms, ${sitemapPaths.size} sitemap URLs)`,
+		`llms/sitemap/route drift check passed (${liveServices.length} services, ${liveTowns.length} towns, ${liveGuides.length} guides, ${liveCityServices.length} city-service pages, ${liveCategories.length} category archives, ${llmsFullAboutPathnames.length} about pages, ${llmsFullHomeownerGuidePathnames.length} homeowner guides, ${glossaryEntries.length} glossary terms, ${sitemapPaths.size} sitemap URLs)`,
 	)
 }
 
