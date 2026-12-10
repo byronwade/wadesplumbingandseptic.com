@@ -13,6 +13,7 @@ import {
 	selectIndexableGuides,
 	selectRecentGuides,
 } from "@/lib/llms"
+import { guideCategoryLabel, guideCategorySlugs } from "@/lib/guide-categories"
 import { bestGuides, coreServiceSlugs, keyPages } from "@/lib/public-facts"
 import { siteConfig } from "@/lib/site"
 
@@ -65,6 +66,16 @@ export async function GET() {
 		listed,
 	).join("\n")
 
+	const categoryLines = rememberLlmsListings(
+		guideCategorySlugs.map((slug) =>
+			llmsLinkLine(
+				guideCategoryLabel(slug),
+				markdownPageUrl(`/category/${slug}`),
+			),
+		),
+		listed,
+	).join("\n")
+
 	const recentGuideLines = rememberLlmsListings(
 		selectRecentGuides(posts).map((post) =>
 			llmsLinkLine(
@@ -114,7 +125,7 @@ export async function GET() {
 	).join("\n")
 
 	const body = `${llmsBusinessSummary()}
-Full text of every service and key pages: ${siteConfig.url}${LLMS_FULL_PATH}
+Full text of every service, the glossary, Expert Tips guides, and key pages: ${siteConfig.url}${LLMS_FULL_PATH}
 
 ## Services
 
@@ -127,6 +138,8 @@ ${allServicesLine}
 ${guideLines}
 
 ${expertTipsLine}
+
+${categoryLines}
 
 ## Recent guides
 

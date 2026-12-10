@@ -17,6 +17,11 @@ export const LLMS_TXT_PATH = "/llms.txt"
 const STATIC_HREF =
 	/\.(?:webp|png|jpe?g|gif|svg|pdf|txt|vcf|webmanifest|mp4|xml|css|js)$/i
 
+/** Asset and crawler files that llms copies may name without a sitemap HTML row. */
+export function isStaticSitePath(pathname: string) {
+	return STATIC_HREF.test(pathname)
+}
+
 /** Newest Expert Tips posts listed in llms.txt / llms-full.txt. */
 export const RECENT_GUIDE_COUNT = 8
 

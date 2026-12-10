@@ -14,6 +14,7 @@ import {
 	LLMS_FULL_PATH,
 	RECENT_GUIDE_COUNT,
 	htmlPathnameFromMarkdown,
+	isStaticSitePath,
 	llmsFullPageSlugs,
 	oneLineSummary,
 	selectIndexableGuides,
@@ -316,6 +317,8 @@ test("llms-full.txt carries the summary, every service and the key pages", async
 	assert.ok(body.includes(`License: ${siteConfig.licenses}`))
 	for (const slug of ["warranties", "promotions", "testimonials", "about-us"])
 		assert.ok(!lines.includes(`Source: ${siteConfig.url}/${slug}`), slug)
+	assert.ok(body.includes("# Glossary"))
+	assert.ok(body.includes(`Source: ${siteConfig.url}/glossary`))
 	assert.ok(body.includes("# Recent guides"))
 	assert.ok(body.includes("# Guides"))
 	assert.ok(body.includes("# Service areas"))
@@ -339,7 +342,7 @@ test("llms-full.txt carries the summary, every service and the key pages", async
 		)
 	for (const guide of selectIndexableGuides(posts))
 		assert.ok(
-			body.includes(`${siteConfig.url}/${guide.slug}`),
+			body.includes(`Source: ${siteConfig.url}/${guide.slug}`),
 			`llms-full guide: ${guide.slug}`,
 		)
 	for (const location of serviceAreaLocations)
@@ -1064,6 +1067,7 @@ test("llms.txt and llms-full.txt link only to live, indexable pages", async () =
 		for (const url of links) {
 			const pathname = url.slice(siteConfig.url.length) || "/"
 			const htmlPath = htmlPathnameFromMarkdown(pathname)
+			if (isStaticSitePath(htmlPath) || isStaticSitePath(pathname)) continue
 			const htmlUrl =
 				htmlPath === "/" ? siteConfig.url : `${siteConfig.url}${htmlPath}`
 			const redirect = redirects.find(
