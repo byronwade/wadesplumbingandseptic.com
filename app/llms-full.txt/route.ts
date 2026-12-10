@@ -2,6 +2,8 @@ import { cityServicePages, cityServicePath } from "@/lib/city-service-pages"
 import { getAllRoutes } from "@/lib/content"
 import {
 	llmsBusinessSummary,
+	llmsFullAboutPathnames,
+	llmsFullCategoryArchivePathnames,
 	llmsFullFromMarkdownTwin,
 	llmsFullPageSlugs,
 	llmsFullSection,
@@ -68,6 +70,21 @@ export async function GET() {
 		),
 	)
 
+	const aboutSections = presentSections(
+		await Promise.all(
+			llmsFullAboutPathnames.map((pathname) =>
+				sectionFromMarkdownTwin(pathname),
+			),
+		),
+	)
+	const categoryArchiveSections = presentSections(
+		await Promise.all(
+			llmsFullCategoryArchivePathnames.map((pathname) =>
+				sectionFromMarkdownTwin(pathname),
+			),
+		),
+	)
+
 	const glossarySection = await sectionFromMarkdownTwin("/glossary")
 
 	const recentGuides = selectRecentGuides(posts)
@@ -95,6 +112,12 @@ Index: ${siteConfig.url}/llms.txt
 Source: ${siteConfig.url}${factsPagePath}
 
 ${factsPlainText()}
+
+# About and policies
+
+${aboutSections.join("\n\n")}
+
+${categoryArchiveSections.join("\n\n")}
 
 # Glossary
 

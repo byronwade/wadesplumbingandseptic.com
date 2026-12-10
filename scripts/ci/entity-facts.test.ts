@@ -15,6 +15,8 @@ import {
 	RECENT_GUIDE_COUNT,
 	htmlPathnameFromMarkdown,
 	isStaticSitePath,
+	llmsFullAboutPathnames,
+	llmsFullCategoryArchivePathnames,
 	llmsFullPageSlugs,
 	oneLineSummary,
 	selectIndexableGuides,
@@ -315,7 +317,24 @@ test("llms-full.txt carries the summary, every service and the key pages", async
 	assert.ok(lines.includes(`Source: ${siteConfig.url}${factsPagePath}`))
 	assert.ok(body.includes(`Business: ${siteConfig.name}`))
 	assert.ok(body.includes(`License: ${siteConfig.licenses}`))
-	for (const slug of ["warranties", "promotions", "testimonials", "about-us"])
+	assert.ok(body.includes("# About and policies"))
+	for (const pathname of llmsFullAboutPathnames)
+		assert.ok(
+			body.includes(`Source: ${siteConfig.url}${pathname}`),
+			`llms-full about: ${pathname}`,
+		)
+	for (const pathname of llmsFullCategoryArchivePathnames)
+		assert.ok(
+			body.includes(`Source: ${siteConfig.url}${pathname}`),
+			`llms-full category archive: ${pathname}`,
+		)
+	for (const slug of [
+		"promotions",
+		"rebates",
+		"careers",
+		"privacy-policy",
+		"terms-of-service",
+	])
 		assert.ok(!lines.includes(`Source: ${siteConfig.url}/${slug}`), slug)
 	assert.ok(body.includes("# Glossary"))
 	assert.ok(body.includes(`Source: ${siteConfig.url}/glossary`))

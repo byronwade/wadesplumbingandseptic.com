@@ -602,6 +602,28 @@ async function main() {
 		)
 	}
 	assert.ok(
+		llmsFull.body.includes("# About and policies"),
+		"llms-full.txt should include About and policies",
+	)
+	for (const pathname of [
+		"/about-us",
+		"/services",
+		"/service-category/plumbing",
+		"/service-category/septic",
+		"/service-category/commercial",
+		"/warranties",
+		"/financing",
+		"/insurance-claims",
+		"/septic-solutions",
+		"/testimonials",
+		"/category/plumbing-tips",
+	]) {
+		assert.ok(
+			llmsFull.body.includes(`Source: ${expectedUrl}${pathname}`),
+			`llms-full.txt about ${pathname}`,
+		)
+	}
+	assert.ok(
 		llms.body.includes("Base URL: https://www.wadesplumbingandseptic.com/"),
 		"llms.txt should advertise the v2.1 Base URL",
 	)

@@ -286,6 +286,37 @@ test("llms-full.txt copies the glossary hub and every guide markdown twin", asyn
 	)
 })
 
+test("llms-full.txt copies about, policy, and category archive markdown twins", async () => {
+	const { GET } = await import("../../app/llms-full.txt/route")
+	const { llmsFullAboutPathnames, llmsFullCategoryArchivePathnames } =
+		await import("../../lib/llms")
+	const { siteConfig } = await import("../../lib/site")
+	const response: Response = await GET()
+	const body = await response.text()
+	assert.ok(body.includes("# About and policies"))
+	assert.ok(llmsFullAboutPathnames.length > 0, "expected about pages")
+	for (const pathname of llmsFullAboutPathnames) {
+		assert.ok(
+			body.includes(`Source: ${siteConfig.url}${pathname}`),
+			`about body ${pathname}`,
+		)
+	}
+	assert.ok(llmsFullCategoryArchivePathnames.length > 0, "expected archives")
+	for (const pathname of llmsFullCategoryArchivePathnames) {
+		assert.ok(
+			body.includes(`Source: ${siteConfig.url}${pathname}`),
+			`category archive ${pathname}`,
+		)
+	}
+	assert.ok(body.includes("family-owned plumbing and septic company"))
+	assert.ok(body.includes("We do not publish star ratings or review counts"))
+	assert.ok(body.includes("from Wade's licensed plumbing and septic team"))
+	assert.ok(
+		Buffer.byteLength(body, "utf8") < 1_500_000,
+		`llms-full.txt is ${Buffer.byteLength(body, "utf8")} bytes; stay under 1.5 MB`,
+	)
+})
+
 test("llms-full.txt copies every city-service markdown twin", async () => {
 	const { GET } = await import("../../app/llms-full.txt/route")
 	const { cityServicePages, cityServicePath } =
