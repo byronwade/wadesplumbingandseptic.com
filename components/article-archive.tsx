@@ -3,10 +3,11 @@ import { Suspense } from "react"
 import { ContactCta } from "@/components/contact-cta"
 import { ContentHero } from "@/components/content-hero"
 import { DefaultFilterableArchive } from "@/components/filterable-archive"
-import { RequestArchive } from "@/components/request-archive"
+import { GuideDirectory } from "@/components/guide-directory"
 import { RelatedContentSectionsWithStats } from "@/components/related-content-with-stats"
+import { RequestArchive } from "@/components/request-archive"
 import { toArchiveItem } from "@/lib/archive"
-import type { ContentDocument } from "@/lib/content"
+import { getCollection, type ContentDocument } from "@/lib/content"
 import { rankItemsWithLiveStats } from "@/lib/page-views/live"
 import type { RelatedContent } from "@/lib/related-content"
 
@@ -21,6 +22,7 @@ export async function ArticleArchive({
 	posts: ContentDocument[]
 	related?: RelatedContent
 }) {
+	const catalogGuides = await getCollection("posts")
 	const items = await rankItemsWithLiveStats(
 		posts.map((post) =>
 			toArchiveItem(post, `/${post.slug}`, post.category ?? "Expert Tips"),
@@ -49,6 +51,7 @@ export async function ArticleArchive({
 				title={title}
 				variant="index"
 			/>
+			<GuideDirectory guides={catalogGuides} />
 			<Suspense fallback={<DefaultFilterableArchive {...archive} />}>
 				<RequestArchive {...archive} />
 			</Suspense>

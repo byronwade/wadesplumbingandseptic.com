@@ -64,6 +64,7 @@ Both USGS and Soquel Creek Water District note that hardness itself is not a hea
 - **Do nothing and clean regularly.** For moderately hard water, descaling aerators, showerheads and fixtures and flushing the water heater may be enough.
 - **Ion exchange water softener.** Swaps calcium and magnesium for sodium or potassium. Soquel Creek Water District notes that EPA recommends choosing a softener certified by NSF International, UL or the Water Quality Association. Regeneration produces salty brine that has to go somewhere.
 - **Salt-free conditioners.** These do not remove minerals; they are marketed to reduce scale. Our [softener versus conditioner comparison](/salt-water-softeners-vs-water-conditioners-which-is-right-for-you) covers the tradeoffs.
+- **A filter, not a softener.** Taste, odor, sediment, or a specific contaminant is a filtration job, not a hardness job. Our [water filtration guide](/efficient-water-filtration-santa-cruz) covers how to match a filter to a water report or well test.
 
 ### If your home is on septic
 

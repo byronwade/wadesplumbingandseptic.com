@@ -26,7 +26,7 @@ Typical filtration work includes:
 - Routing filter discharge so it does not go to a septic tank or leach field
 - Pointing you to [water softener maintenance](/service-offerings/water-softener-maintenance) when hardness, not sediment or taste, is the actual request
 
-Soquel Creek Water District classifies its groundwater as hard to very hard. That is a district water-quality fact, not a treatment sales pitch, and it does not mean every house on that map needs a filter. City of Santa Cruz Water describes its supply as moderately hard. Read the name on your water bill. Public-water customers can also read the latest Consumer Confidence Report for their system. EPA's CCR page explains that report. Well owners use a lab, not Wade's, for a water test.
+Soquel Creek Water District classifies its groundwater as hard to very hard. That is a district water-quality fact, not a treatment sales pitch, and it does not mean every house on that map needs a filter. City of Santa Cruz Water describes its supply as moderately hard. Read the name on your water bill. Public-water customers can also read the latest Consumer Confidence Report for their system. EPA's CCR page explains that report. Well owners use a lab, not Wade's, for a water test. The [home water filtration guide](/efficient-water-filtration-santa-cruz) walks through that CCR versus well-test choice and the filter types that follow.
 
 County Environmental Health OWTS pages treat water-treatment discharge as something that shall not go to an onsite wastewater system. A filter that backwashes into a septic tank is the wrong layout. We will say so before we install.
 

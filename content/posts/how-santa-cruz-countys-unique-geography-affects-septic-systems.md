@@ -37,7 +37,7 @@ Not every step is needed if earlier data still applies. The county tells the own
 
 Many homes in the Santa Cruz Mountains sit on steep lots. The ordinance does not allow a dispersal area on slopes over 30 percent for new development. For a replacement system, a dispersal area on slopes between 30 and 50 percent can be allowed when the soil is deep enough and a slope stability report is approved. Slopes that were graded down from steeper than 30 percent do not count as flatter ground.
 
-If the dispersal area is on a slope over 30 percent, or the county thinks effluent could make the slope unstable, a technical report from a certified engineering geologist or registered geologist is required. No system part may sit within 100 feet of an unstable land mass or slide area unless a geotechnical report approves a closer setback.
+If the dispersal area is on a slope over 30 percent, or the county thinks effluent could make the slope unstable, a technical report from a certified engineering geologist or registered geologist is required. No system part may sit within 100 feet of an unstable land mass or slide area unless a geotechnical report approves a closer setback. After a wildfire, lids, drainage, and the ground around an existing system can change even if the tank is still in the ground. See [septic systems after wildfire](/septic-system-challenges-santa-cruz-fire).
 
 ![Finished septic system on a wooded hillside lot with tank lids in a concrete pad, control panels and retaining walls](/images/work/engineered-retaining-wall.webp)
 

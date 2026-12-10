@@ -4,9 +4,11 @@ import Link from "next/link"
 
 import { ContactCta } from "@/components/contact-cta"
 import { ContentHero, heroCrumbsFromTrail } from "@/components/content-hero"
+import { GuideDirectory } from "@/components/guide-directory"
 import { JsonLd } from "@/components/json-ld"
 import { RankedContentArchive } from "@/components/ranked-content-archive"
 import { buttonVariants } from "@/components/ui/button-variants"
+import { getCollection } from "@/lib/content"
 import {
 	breadcrumbJsonLd,
 	buildPageMetadata,
@@ -27,6 +29,8 @@ export const metadata: Metadata = buildPageMetadata({
 })
 
 export default async function PopularTipsPage() {
+	const guides = await getCollection("posts")
+
 	return (
 		<main id="main-content">
 			<ContentHero
@@ -65,6 +69,8 @@ export default async function PopularTipsPage() {
 					</Link>
 				</div>
 			</section>
+
+			<GuideDirectory guides={guides} />
 
 			<RankedContentArchive
 				allLabel="Most popular guides"

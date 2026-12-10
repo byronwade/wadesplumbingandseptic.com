@@ -26,7 +26,7 @@ Typical fixture work includes:
 - Supply stops that no longer shut off
 - Low flow from mineral scale that cleaning does not restore
 
-Showers with valve or pan work are on [shower installation and repair](/service-offerings/shower-installation-and-repair). Kitchen grinders are on [garbage disposal installation](/service-offerings/garbage-disposal-installation). Running, leaking, or clogged toilets as a repair (not a remodel swap) are on [toilet repair](/service-offerings/toilet-repair). Larger supply work is [pipe repair and replacement](/service-offerings/pipe-repair-and-replacement).
+Showers with valve or pan work are on [shower installation and repair](/service-offerings/shower-installation-and-repair). Kitchen grinders are on [garbage disposal installation](/service-offerings/garbage-disposal-installation). Running, leaking, or clogged toilets as a repair (not a remodel swap) are on [toilet repair](/service-offerings/toilet-repair). Larger supply work is [pipe repair and replacement](/service-offerings/pipe-repair-and-replacement). When the job is a new toilet, [how to choose a toilet](/5-types-of-toilets-how-to-choose-the-right-one-for-your-home) covers flush types, California's 1.28 gallon limit, and what to measure.
 
 ## When a new fixture is the right job
 

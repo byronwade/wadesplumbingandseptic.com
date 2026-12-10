@@ -20,7 +20,7 @@ Replacing a failed septic system on a Santa Cruz Mountains lot is a county Envir
 
 This is the mountain version of the job. For how the county sorts a failed system as a repair, an upgrade, or new-development work, start with [replacing a failed septic system in Santa Cruz County](/failed-septic-engineered-replacement-santa-cruz). For the perc test itself, see [perc tests and site evaluation](/perc-test-site-evaluation-santa-cruz-septic).
 
-Hillside homes in [Felton](/service-area/felton-ca-plumbing-septic-services), [Ben Lomond](/service-area/ben-lomond-ca-plumbing-septic-services), and [Boulder Creek](/service-area/boulder-creek-ca-plumbing-septic-services) run into these constraints often. The same county rules apply in [Bonny Doon](/service-area/bonny-doon-ca-plumbing-septic-services) and other unincorporated mountain parcels.
+Hillside homes in [Felton](/service-area/felton-ca-plumbing-septic-services), [Ben Lomond](/service-area/ben-lomond-ca-plumbing-septic-services), and [Boulder Creek](/service-area/boulder-creek-ca-plumbing-septic-services) run into these constraints often. The same county rules apply in [Bonny Doon](/service-area/bonny-doon-ca-plumbing-septic-services) and other unincorporated mountain parcels. If a fire damaged lids, risers, or drainage around an existing system, start with [septic systems after wildfire](/septic-system-challenges-santa-cruz-fire) before you assume the field has to be replaced.
 
 ## Quick answer
 

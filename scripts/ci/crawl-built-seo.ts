@@ -720,6 +720,15 @@ async function main() {
 				`${pathname}: homepage <select> pulls a client island; symptom rows must stay plain links`,
 			)
 		}
+		if (
+			(pathname === "/expert-tips" ||
+				pathname === "/expert-tips/popular" ||
+				pathname === "/expert-tips/trending" ||
+				pathname.startsWith("/category/")) &&
+			!/aria-label="Every guide"/.test(body)
+		) {
+			issues.push(`${pathname}: missing crawlable Every guide catalog`)
+		}
 		for (const src of blockingScriptSrcs(body)) {
 			if (!src.startsWith("/_next/static/")) continue
 			const assetPath = src.split("?")[0] ?? src
@@ -1293,11 +1302,38 @@ async function main() {
 			hopQueue.push(next)
 		}
 	}
+	const guidePaths = new Set(allGuides.map((guide) => `/${guide.slug}`))
+	const expertTipsLinks = outbound.get("/expert-tips") ?? new Set()
+	for (const guidePath of guidePaths) {
+		if (!expertTipsLinks.has(guidePath))
+			issues.push(`/expert-tips: missing crawlable <a href> to ${guidePath}`)
+	}
+
+	const inbound = new Map<string, Set<string>>()
+	for (const [from, tos] of outbound) {
+		for (const to of tos) {
+			if (to === from) continue
+			const sources = inbound.get(to) ?? new Set()
+			sources.add(from)
+			inbound.set(to, sources)
+		}
+	}
+	for (const pathname of sitemapPaths) {
+		if (!isHtmlPath(pathname) || pathname === "/") continue
+		const page = pages.get(pathname)
+		if (!page || page.status !== 200 || page.noindex) continue
+		const sources = inbound.get(pathname)
+		if (!sources || sources.size === 0) {
+			issues.push(`${pathname}: no crawlable inbound <a href> from other pages`)
+		}
+	}
+
 	for (const pathname of sitemapPaths) {
 		if (
 			!isServicePage(pathname) &&
 			!isTownHub(pathname) &&
-			!isCityServicePage(pathname)
+			!isCityServicePage(pathname) &&
+			!guidePaths.has(pathname)
 		)
 			continue
 		const hops = hopsFromHome.get(pathname)

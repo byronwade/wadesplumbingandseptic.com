@@ -17,7 +17,7 @@ imageAlt: Completed multi-tank septic system ready for the wet season
 
 ## Quick answer
 
-A septic system works by letting treated water soak into the soil of the drainfield. When weeks of rain fill that soil with water, the drainfield can only accept so much more, so the whole system slows down. The best prep is simple: keep roof and yard water away from the drainfield, fix leaks and running toilets now, spread out laundry and other heavy water use, and know the warning signs that mean it is time to call for an evaluation.
+A septic system works by letting treated water soak into the soil of the drainfield. When weeks of rain fill that soil with water, the drainfield can only accept so much more, so the whole system slows down. The best prep is simple: keep roof and yard water away from the drainfield, fix leaks and running toilets now, spread out laundry and other heavy water use, and know the warning signs that mean it is time to call for an evaluation. For the rest of the year, the [seasonal septic maintenance calendar](/septic-system-seasonal-maintenance-santa-cruz) covers late summer inspections, winter water use, and spring checks.
 
 - Point downspouts, sump pump discharge and yard drains away from the tank and drainfield.
 - Repair running toilets and dripping fixtures before the first big storm.

@@ -83,6 +83,8 @@ Call for help if:
 - A leak keeps coming back after you have reseated the connections
 - You find water damage in the cabinet or the wall behind the sink
 
+If you are unsure whether this job stays DIY, [plumber or DIY](/should-you-call-a-plumber-or-fix-it-yourself) covers permits and when to stop.
+
 ## Frequently asked questions
 
 ### Do I need to replace the shutoff valves too?
