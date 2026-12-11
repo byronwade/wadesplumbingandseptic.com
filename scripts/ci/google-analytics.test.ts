@@ -16,6 +16,7 @@ import {
 import {
 	leadEventFromAnchorHref,
 	leadEventFromFormAction,
+	leadEventFromFormSubmit,
 	sendGaLeadEvent,
 	type GaLeadEvent,
 } from "../../lib/ga-lead-events"
@@ -100,6 +101,11 @@ test("delegated lead events cover tel, mailto, /review, and the quote form", () 
 		leadEventFromFormAction("https://example.com/search", "Free quote request"),
 		{ name: "generate_lead", params: { method: "form" } },
 	)
+	assert.deepEqual(leadEventFromFormSubmit("/api/quote", null, false), {
+		name: "generate_lead",
+		params: { method: "form" },
+	})
+	assert.equal(leadEventFromFormSubmit("/api/quote", null, true), null)
 })
 
 test("lead events ignore unrelated links and never include PII params", () => {
@@ -150,6 +156,15 @@ test("sendGaLeadEvent forwards names and method only", () => {
 		["event", "phone_call_click"],
 		["event", "generate_lead", { method: "form" }],
 	])
+})
+
+test("quote form fires generate_lead only after a successful API response", () => {
+	const source = readFileSync(join(root, "components/quote-form.tsx"), "utf8")
+	assert.match(source, /from "@\/lib\/ga-lead-events"/)
+	assert.match(source, /sendGaLeadEvent\(QUOTE_FORM_LEAD_EVENT\)/)
+	const successIndex = source.indexOf('setStatus("success")')
+	const sendIndex = source.indexOf("sendGaLeadEvent(QUOTE_FORM_LEAD_EVENT)")
+	assert.ok(successIndex !== -1 && sendIndex > successIndex)
 })
 
 test("privacy policy states Google Analytics cookies measure traffic", () => {

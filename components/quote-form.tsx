@@ -12,6 +12,7 @@ import {
 import { Button } from "@/components/ui/button"
 import { buttonVariants } from "@/components/ui/button-variants"
 import { contactInfo } from "@/lib/contact"
+import { QUOTE_FORM_LEAD_EVENT, sendGaLeadEvent } from "@/lib/ga-lead-events"
 import {
 	parseQuoteRequest,
 	quoteSuccessCopy,
@@ -174,6 +175,7 @@ export function QuoteForm({
 			}
 
 			setStatus("success")
+			sendGaLeadEvent(QUOTE_FORM_LEAD_EVENT)
 		} catch {
 			setFormError(quoteUnavailableCopy)
 			setStatus("error")

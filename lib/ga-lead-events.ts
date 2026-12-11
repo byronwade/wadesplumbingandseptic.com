@@ -44,20 +44,35 @@ export function leadEventFromAnchorHref(
 	return null
 }
 
+export const QUOTE_FORM_LEAD_EVENT: GaLeadEvent = {
+	name: "generate_lead",
+	params: { method: "form" },
+}
+
 /** Classify a form submit. Only the quote form is tracked; no field values. */
 export function leadEventFromFormAction(
 	action: string | null | undefined,
 	ariaLabel?: string | null,
 ): GaLeadEvent | null {
-	if (ariaLabel?.trim() === "Free quote request") {
-		return { name: "generate_lead", params: { method: "form" } }
-	}
+	if (ariaLabel?.trim() === "Free quote request") return QUOTE_FORM_LEAD_EVENT
 	if (!action) return null
 	const pathname = sitePathname(action.trim())
-	if (pathname === "/api/quote") {
-		return { name: "generate_lead", params: { method: "form" } }
-	}
+	if (pathname === "/api/quote") return QUOTE_FORM_LEAD_EVENT
 	return null
+}
+
+/**
+ * Native (no-JS) quote POSTs still bubble here. React's handler calls
+ * preventDefault first, so invalid and in-flight JS submits are skipped;
+ * successful JS submits fire from QuoteForm after `/api/quote` returns OK.
+ */
+export function leadEventFromFormSubmit(
+	action: string | null | undefined,
+	ariaLabel: string | null | undefined,
+	defaultPrevented: boolean,
+): GaLeadEvent | null {
+	if (defaultPrevented) return null
+	return leadEventFromFormAction(action, ariaLabel)
 }
 
 export function sendGaLeadEvent(event: GaLeadEvent) {
@@ -98,9 +113,10 @@ export function bindGaLeadEvents(root: ParentNode = document) {
 	function onSubmit(event: Event) {
 		const target = event.target
 		if (!(target instanceof HTMLFormElement)) return
-		const lead = leadEventFromFormAction(
+		const lead = leadEventFromFormSubmit(
 			target.getAttribute("action"),
 			target.getAttribute("aria-label"),
+			event.defaultPrevented,
 		)
 		if (lead) sendGaLeadEvent(lead)
 	}
