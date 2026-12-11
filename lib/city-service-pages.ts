@@ -1,3 +1,4 @@
+import { cityServiceRefresh } from "@/lib/city-service-refresh"
 import { serviceAreaLocations } from "@/lib/service-areas"
 
 /**
@@ -5,15 +6,45 @@ import { serviceAreaLocations } from "@/lib/service-areas"
  * Every row must include unique localAngle + commonIssues (enforced by CI).
  * Do not publish city-name find/replace stubs.
  */
+export type CityServiceSource = {
+	publisher: string
+	title: string
+	href: string
+}
+
 export type CityServicePage = {
 	citySlug: string
 	serviceSlug: string
 	serviceTitle: string
 	localAngle: string
+	/** Extra local paragraphs (markdown). Shown on HTML and in the .md twin. */
+	localDetail?: string
+	/** Unique H2 for the extra local copy in the markdown twin and llms-full. */
+	localHeading?: string
 	commonIssues: [string, string, string, ...string[]]
 	permitNote?: string
 	nearbySlugs: [string, string, ...string[]]
 	faq?: Array<{ question: string; answer: string }>
+	sources?: CityServiceSource[]
+	/** Complete meta description, 70 to 155 characters, no trailing ellipsis. */
+	metaDescription?: string
+	relatedGuides?: Array<{ title: string; href: string }>
+}
+
+export function cityServiceSourcesMarkdown(
+	sources: CityServiceSource[] | undefined,
+) {
+	if (!sources?.length) return ""
+	const lines = sources.map(
+		(source) => `- ${source.publisher}, [${source.title}](${source.href})`,
+	)
+	return `## Sources
+
+${lines.join("\n")}`
+}
+
+export function cityServiceKey(citySlug: string, serviceSlug: string) {
+	return `${citySlug}/${serviceSlug}`
 }
 
 const serviceTitles: Record<string, string> = {
@@ -29,7 +60,7 @@ const serviceTitles: Record<string, string> = {
 	"trenchless-sewer-line-replacement": "Trenchless Sewer Line Replacement",
 }
 
-export const cityServicePages: CityServicePage[] = [
+const cityServicePageRows: CityServicePage[] = [
 	{
 		citySlug: "felton",
 		serviceSlug: "septic-tank-inspection-and-assessment",
@@ -530,6 +561,17 @@ export const cityServicePages: CityServicePage[] = [
 		],
 	},
 ]
+
+function applyCityServiceRefresh(page: CityServicePage): CityServicePage {
+	const extra =
+		cityServiceRefresh[cityServiceKey(page.citySlug, page.serviceSlug)]
+	if (!extra) return page
+	return { ...page, ...extra }
+}
+
+export const cityServicePages: CityServicePage[] = cityServicePageRows.map(
+	applyCityServiceRefresh,
+)
 
 export function cityServicePath(citySlug: string, serviceSlug: string) {
 	return `/service-area/${citySlug}/${serviceSlug}`

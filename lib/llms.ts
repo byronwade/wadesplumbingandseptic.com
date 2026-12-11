@@ -263,6 +263,78 @@ export function townHubNarrativeMarkdown(content: string) {
 }
 
 /**
+ * City × service H2s that repeat on every page, plus the short Common issues
+ * list already restated in the unique local copy and FAQs. Unique local
+ * narrative, unique FAQs, and Sources stay in llms-full.txt.
+ */
+export function isLlmsFullCityServiceBoilerplateHeading(heading: string) {
+	const title = heading.trim()
+	if (title === "Nearby towns") return true
+	if (title === "Common issues") return true
+	return false
+}
+
+/**
+ * Opening answer-first paragraph that repeats on every city × service twin.
+ * The unique localAngle and localDetail that follow are kept.
+ */
+export function dropCityServiceAnswerFirstPreamble(markdown: string) {
+	return markdown
+		.replace(/^Wade's Plumbing & Septic provides .+\n+/m, "")
+		.replace(/\n{3,}/g, "\n\n")
+}
+
+/**
+ * Default city-service FAQ items that only restate coverage or the quote CTA.
+ * Authored local FAQs stay.
+ */
+export function isLlmsFullCityServiceBoilerplateFaq(question: string) {
+	const title = question.trim()
+	if (title === "How do I get a free quote?") return true
+	if (/^Does Wade's Plumbing & Septic provide /i.test(title)) return true
+	if (/^What .+ issues come up in /i.test(title)) return true
+	return false
+}
+
+/** Drop matching `###` sections, keeping the preamble and remaining headings. */
+export function dropMarkdownH3Sections(
+	markdown: string,
+	shouldDrop: (heading: string) => boolean,
+) {
+	const parts = markdown.split(/(?=^### )/m)
+	const kept: string[] = []
+	for (const part of parts) {
+		const heading = part.match(/^###[ \t]+(.+?)\s*$/m)?.[1]
+		if (heading && shouldDrop(heading)) continue
+		kept.push(part)
+	}
+	return kept.join("").replace(/\n{3,}/g, "\n\n")
+}
+
+/**
+ * City × service copy for llms-full.txt: unique local narrative, unique FAQs,
+ * and Sources, without Nearby towns lists or generic quote/coverage FAQs.
+ */
+export function cityServiceNarrativeMarkdown(markdown: string) {
+	return dropCityServiceAnswerFirstPreamble(
+		dropMarkdownH3Sections(
+			dropMarkdownH2Sections(markdown, isLlmsFullCityServiceBoilerplateHeading),
+			isLlmsFullCityServiceBoilerplateFaq,
+		),
+	).trim()
+}
+
+/**
+ * One city × service page for llms-full.txt. Uses the markdown-twin body and
+ * drops Nearby towns, Common issues, the repeated answer-first opening, and
+ * generic coverage/quote FAQs so the 1.6 MB cap still holds. HTML pages and
+ * .md twins keep those sections.
+ */
+export function llmsFullCityServiceSection(twinBody: string) {
+	return llmsFullFromMarkdownTwin(cityServiceNarrativeMarkdown(twinBody))
+}
+
+/**
  * Glossary term H2s that only repeat links already in the hub, services, and
  * other term pages. Definition, Santa Cruz County, and Homeowner tip stay.
  */
