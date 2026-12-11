@@ -175,6 +175,49 @@ async function main() {
 		}
 	}
 
+	const saleFaq = cityServicePages
+		.find(
+			(item) =>
+				item.citySlug === "scotts-valley" &&
+				item.serviceSlug === "septic-tank-maintenance-and-care",
+		)
+		?.faq?.find((item) => /sell a Scotts Valley home/i.test(item.question))
+	if (
+		!saleFaq?.answer.includes("30 days of close") ||
+		!saleFaq.answer.includes("90 days of close")
+	) {
+		errors.push(
+			"scotts-valley/septic-tank-maintenance-and-care: sale FAQ must keep the 30-day permit filing window and 90-day finish window",
+		)
+	}
+
+	const requiredSourceHrefs = {
+		"boulder-creek/septic-tank-maintenance-and-care": [
+			"slvwd.com/175/History",
+			"CSA07-BoulderCreekSanitation",
+		],
+		"bonny-doon/septic-tank-maintenance-and-care": [
+			"slvwd.com/169/About-Us",
+			"4.16_Utilities%20DEIR.pdf",
+			"SantaCruzCountySanitationDistrict",
+		],
+		"scotts-valley/septic-tank-maintenance-and-care": [
+			"svwd.org/About",
+			"SantaCruzCountySanitationDistrict",
+		],
+	}
+	for (const [key, needles] of Object.entries(requiredSourceHrefs)) {
+		const page = cityServicePages.find(
+			(item) => `${item.citySlug}/${item.serviceSlug}` === key,
+		)
+		const hrefs = (page?.sources ?? []).map((source) => source.href).join("\n")
+		for (const needle of needles) {
+			if (!hrefs.includes(needle)) {
+				errors.push(`${key}: sources must include ${needle}`)
+			}
+		}
+	}
+
 	const metaDescriptions = new Map()
 	for (const page of cityServicePages) {
 		const key = `${page.citySlug}/${page.serviceSlug}`
