@@ -263,6 +263,34 @@ export function townHubNarrativeMarkdown(content: string) {
 }
 
 /**
+ * Glossary term H2s that only repeat links already in the hub, services, and
+ * other term pages. Definition, Santa Cruz County, and Homeowner tip stay.
+ */
+export function isLlmsFullGlossaryBoilerplateHeading(heading: string) {
+	const title = heading.trim()
+	if (title === "Related services") return true
+	if (title === "Related terms") return true
+	return false
+}
+
+/** Term-page narrative for llms-full.txt, without duplicated related lists. */
+export function glossaryTermNarrativeMarkdown(markdown: string) {
+	return dropMarkdownH2Sections(
+		markdown,
+		isLlmsFullGlossaryBoilerplateHeading,
+	).trim()
+}
+
+/**
+ * One glossary term for llms-full.txt. Uses the markdown-twin body (title,
+ * Source, lead, also-known-as, definition, local context, homeowner tip) and
+ * drops Related services / Related terms so the 1.5 MB cap still holds.
+ */
+export function llmsFullGlossaryTermSection(twinBody: string) {
+	return llmsFullFromMarkdownTwin(glossaryTermNarrativeMarkdown(twinBody))
+}
+
+/**
  * Town hub copy for llms-full.txt. Uses the same markdown-twin link rewrite
  * as other copied pages, but omits FAQ, Sources, and nearby-list boilerplate.
  */

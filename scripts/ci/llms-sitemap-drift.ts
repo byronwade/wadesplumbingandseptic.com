@@ -94,6 +94,9 @@ Source: ${siteConfig.url}/service-offerings/drain-cleaning`,
 	)
 	const liveCategories = guideCategorySlugs.map((slug) => `/category/${slug}`)
 	const glossaryEntries = await getAllGlossaryEntries()
+	const liveGlossaryTerms = glossaryEntries.map(({ topic, term }) =>
+		glossaryTermPath(topic, term.slug),
+	)
 
 	assert.ok(liveServices.length > 0, "expected published services")
 	assert.ok(liveTowns.length > 0, "expected town hubs")
@@ -155,8 +158,18 @@ Source: ${siteConfig.url}/service-offerings/drain-cleaning`,
 			sitemapPaths,
 		),
 		...missingFrom(
+			"llms.txt missing glossary term",
+			liveGlossaryTerms,
+			llmsHtmlPaths,
+		),
+		...missingFrom(
 			"llms-full.txt missing glossary hub",
 			["/glossary"],
+			llmsFullHtmlPaths,
+		),
+		...missingFrom(
+			"llms-full.txt missing glossary term",
+			liveGlossaryTerms,
 			llmsFullHtmlPaths,
 		),
 		...missingFrom(
@@ -194,11 +207,43 @@ Source: ${siteConfig.url}/service-offerings/drain-cleaning`,
 		if (!llmsFull.includes(`Source: ${siteConfig.url}${path}`))
 			problems.push(`llms-full.txt missing category archive body ${path}`)
 	}
+	if (!llms.includes("## Plumbing glossary"))
+		problems.push("llms.txt missing ## Plumbing glossary section")
+	if (!llms.includes("## Septic glossary"))
+		problems.push("llms.txt missing ## Septic glossary section")
 	for (const { topic, term } of glossaryEntries) {
+		const termPath = glossaryTermPath(topic, term.slug)
 		if (!llmsFull.includes(`[${term.term}](`))
 			problems.push(`llms-full.txt missing glossary term ${term.slug}`)
-		if (!llmsFull.includes(markdownPageUrl(glossaryTermPath(topic, term.slug))))
+		if (!llmsFull.includes(markdownPageUrl(termPath)))
 			problems.push(`llms-full.txt missing glossary term link ${term.slug}`)
+		if (!llmsFull.includes(`Source: ${siteConfig.url}${termPath}`))
+			problems.push(`llms-full.txt missing glossary term body ${term.slug}`)
+		if (!llmsFull.includes(term.localContext))
+			problems.push(
+				`llms-full.txt missing glossary term Santa Cruz County copy ${term.slug}`,
+			)
+	}
+	const glossaryStart = llmsFull.indexOf("# Glossary")
+	const glossaryEnd = llmsFull.indexOf("# Recent guides")
+	if (glossaryStart >= 0 && glossaryEnd > glossaryStart) {
+		const glossarySection = llmsFull.slice(glossaryStart, glossaryEnd)
+		const countyHeadings = [
+			...glossarySection.matchAll(/^### Santa Cruz County$/gm),
+		]
+		if (countyHeadings.length !== liveGlossaryTerms.length) {
+			problems.push(
+				`llms-full.txt glossary Santa Cruz County headings ${countyHeadings.length}, expected ${liveGlossaryTerms.length}`,
+			)
+		}
+		if (glossarySection.includes("### Related services"))
+			problems.push(
+				"llms-full.txt glossary terms still include Related services",
+			)
+		if (glossarySection.includes("### Related terms"))
+			problems.push("llms-full.txt glossary terms still include Related terms")
+	} else {
+		problems.push("llms-full.txt missing glossary section bounds")
 	}
 	for (const path of liveGuides) {
 		if (!llmsFull.includes(`Source: ${siteConfig.url}${path}`))

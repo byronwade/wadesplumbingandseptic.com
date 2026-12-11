@@ -4,6 +4,8 @@ import {
 	getCityLocation,
 } from "@/lib/city-service-pages"
 import { getAllRoutes } from "@/lib/content"
+import { getAllGlossaryEntries, glossaryTermPath } from "@/lib/glossary"
+import type { GlossaryTopic } from "@/lib/glossary/types"
 import {
 	LLMS_FULL_PATH,
 	llmsBusinessSummary,
@@ -16,6 +18,19 @@ import {
 import { guideCategoryLabel, guideCategorySlugs } from "@/lib/guide-categories"
 import { bestGuides, coreServiceSlugs, keyPages } from "@/lib/public-facts"
 import { siteConfig } from "@/lib/site"
+
+function glossaryTopicHeading(topic: GlossaryTopic) {
+	switch (topic) {
+		case "plumbing":
+			return "Plumbing glossary"
+		case "septic":
+			return "Septic glossary"
+		default: {
+			const _exhaustive: never = topic
+			return _exhaustive
+		}
+	}
+}
 
 export async function GET() {
 	const { services, pages, posts } = await getAllRoutes()
@@ -124,6 +139,32 @@ export async function GET() {
 		listed,
 	).join("\n")
 
+	const glossaryEntries = await getAllGlossaryEntries()
+	const plumbingGlossaryLines = rememberLlmsListings(
+		glossaryEntries
+			.filter((entry) => entry.topic === "plumbing")
+			.map(({ topic, term }) =>
+				llmsLinkLine(
+					term.term,
+					markdownPageUrl(glossaryTermPath(topic, term.slug)),
+					term.shortDefinition,
+				),
+			),
+		listed,
+	).join("\n")
+	const septicGlossaryLines = rememberLlmsListings(
+		glossaryEntries
+			.filter((entry) => entry.topic === "septic")
+			.map(({ topic, term }) =>
+				llmsLinkLine(
+					term.term,
+					markdownPageUrl(glossaryTermPath(topic, term.slug)),
+					term.shortDefinition,
+				),
+			),
+		listed,
+	).join("\n")
+
 	const body = `${llmsBusinessSummary()}
 Full text of every service, the glossary, Expert Tips guides, and key pages: ${siteConfig.url}${LLMS_FULL_PATH}
 
@@ -160,6 +201,14 @@ ${cityServiceLines}
 ## Important pages
 
 ${keyPageLines}
+
+## ${glossaryTopicHeading("plumbing")}
+
+${plumbingGlossaryLines}
+
+## ${glossaryTopicHeading("septic")}
+
+${septicGlossaryLines}
 `
 
 	return new Response(body, {
