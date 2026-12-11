@@ -33,7 +33,7 @@ These signs do not prove the tank is full. They can mean the field, tank, or pip
 
 - Persistent odors near the tank or drainfield
 - Slow drains in more than one fixture
-- Standing water or unusually green patches over the field
+- Soggy ground, odor, or surfacing water over the drainfield
 - Backups that return after a licensed hauler empties the tank
 - A failed [drainfield](/service-offerings/septic-tank-leach-field-repair-and-replacement) that cannot be repaired in place
 - A new home, rebuild, or vacant parcel that needs its first permitted system

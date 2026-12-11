@@ -390,7 +390,7 @@ const cityServicePageRows: CityServicePage[] = [
 				question:
 					"What does the county require when I sell a Ben Lomond home on septic?",
 				answer:
-					"Since July 1, 2023, the seller needs a septic tank inspection report and a disclosure form signed by seller and buyer before close of escrow. The pumping report must be less than 12 months old and include a flow test of the leach field using at least 250 gallons. Homes on public sewer, systems installed under permit in the last 5 years, and systems repaired under permit in the last 3 years are exempt. Starting early gives you time to fix lids, risers or filters before the report.",
+					"County Environmental Health's Rural Real Estate Sales page is the homeowner version of the transfer rules. Homes on public sewer, systems installed under permit in the last 5 years, and systems repaired under permit in the last 3 years are exempt. Starting early gives you time to fix lids, risers or filters before the hauler's pumping report. Wade's inspects the tank, filter, and lids. Wade's does not pump tanks.",
 			},
 			{
 				question: "Do I need a permit to fix my septic system?",
@@ -438,7 +438,7 @@ const cityServicePageRows: CityServicePage[] = [
 			{
 				question: "What are the signs a Felton septic system is failing?",
 				answer:
-					"Watch for slow drains all through the house, gurgling, sewage smells outdoors, wet or unusually green patches over the field in dry weather, and backups after heavy water use like laundry days. Any of these is worth a call before it turns into a field replacement.",
+					"Watch for slow drains all through the house, gurgling, sewage smells outdoors, soggy ground, odor or surfacing water over the field in dry weather, and backups after heavy water use like laundry days. Any of these is worth a call before it turns into a field replacement.",
 			},
 		],
 	},
@@ -478,7 +478,7 @@ const cityServicePageRows: CityServicePage[] = [
 				question:
 					"What septic paperwork is needed to sell a home in Boulder Creek?",
 				answer:
-					"Since July 1, 2023, the seller needs a septic tank inspection report and a disclosure form before close of escrow, with a pumping report less than 12 months old that includes a leach field flow test of at least 250 gallons. If the home has an enhanced treatment system, the buyer must also get a service provider inspection report from the last 6 months.",
+					"County Environmental Health's Rural Real Estate Sales page covers the transfer inspection, disclosure, and the hauler's pumping report with a leach field flow test. If the home has an enhanced treatment system, the buyer must also get a service provider inspection report from the last 6 months. Wade's inspects the tank, filter, pump, and alarm. Wade's does not pump tanks.",
 			},
 		],
 	},
@@ -556,7 +556,7 @@ const cityServicePageRows: CityServicePage[] = [
 				question:
 					"What septic report is needed to sell a Scotts Valley home on septic?",
 				answer:
-					"Since July 1, 2023, the seller needs a septic tank inspection report and a disclosure form before close of escrow, and the pumping report must be under 12 months old with a leach field flow test of at least 250 gallons. If the report finds a failure, it must be repaired under a county permit within 90 days of closing.",
+					"County Environmental Health's Rural Real Estate Sales page covers remaining tanks at transfer. Homes on public sewer are exempt. If the report finds a failure, it must be repaired under a county permit, or buyer and seller file a Transfer of Responsibility so the buyer finishes the work within 90 days of closing. Wade's inspects remaining tanks. Wade's does not pump tanks.",
 			},
 		],
 	},

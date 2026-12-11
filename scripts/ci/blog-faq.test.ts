@@ -280,3 +280,28 @@ test("Best guides pages have FAQPage-ready pairs, Sources, and complete meta", (
 		)
 	}
 })
+
+test("septic warning copy does not use unsourced lush-grass wording", () => {
+	const files = [
+		"content/services/septic-system-installation.md",
+		"content/services/sewer-camera-inspection.md",
+		"content/posts/septic-system-seasonal-maintenance-santa-cruz.md",
+	]
+	for (const file of files) {
+		const raw = fs.readFileSync(file, "utf8")
+		assert.doesNotMatch(
+			raw,
+			/unusually green patches|lush grass/i,
+			`${file}: do not list unsourced lush-grass as a septic symptom`,
+		)
+	}
+	const zayante = fs.readFileSync(
+		"content/pages/service-area/zayante-ca-plumbing-septic-services.md",
+		"utf8",
+	)
+	assert.match(
+		zayante,
+		/green patch or a sinkhole/,
+		"leave Zayante water-line leak wording alone",
+	)
+})

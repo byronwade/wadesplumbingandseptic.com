@@ -260,9 +260,20 @@ const engineeredGuides = [
 	},
 ]
 
+const septicCareGuides = [
+	{
+		title: "Septic inspection at sale",
+		href: "/santa-cruz-septic-inspection-at-sale",
+	},
+	{
+		title: "Septic trouble signs",
+		href: "/septic-trouble-signs-santa-cruz",
+	},
+]
+
 /**
- * Deep-refresh fields for the 20 thin city × service pages, plus complete
- * meta descriptions for the 5 septic-care pages whose generated slots truncated.
+ * Deep-refresh fields for all 25 city × service pages: unique localDetail,
+ * localHeading, Sources, related guides, and complete meta descriptions.
  */
 export const cityServiceRefresh: Record<string, Partial<CityServicePage>> = {
 	"aptos/hydro-jetting": {
@@ -1100,23 +1111,118 @@ The Santa Cruz Water Department says it delivers water from local sources throug
 		relatedGuides: heaterGuides,
 	},
 	"ben-lomond/septic-tank-maintenance-and-care": {
+		localHeading: "Cabin tanks, risers, and filter care near the river",
+		localDetail: `Ben Lomond is unincorporated. Plumbing permits go through Santa Cruz County Building Permits. Septic permits go through Santa Cruz County Environmental Health. County Environmental Health lists replacement of sanitary tees, effluent filters, and lids as minor maintenance that does not need a sewage disposal permit. Risers that bring buried lids to grade, filter cleaning, and pump or alarm checks are that class of work. A cracked tank or a failed field is a different job and needs a permit. Perc tests and the design come from your engineer or another qualified professional. Wade's inspects tanks, services filters, and installs to the permitted plan. Wade's does not pump tanks.
+
+Former cabins along Highway 9 often run full-time households on small tanks, with lids that disappeared under duff. EPA's homeowner guidance is a professional inspection at least every three years for a typical household system, and generally once a year for systems with pumps. Santa Cruz County Environmental Health Maintenance of an OWTS recommends pumping every 5 to 10 years; a county registered liquid waste hauler does that emptying. Keep roof and yard drains off the leach field, plant grass or shallow rooted plants, and keep deep roots and vehicles off it. Call if several drains slow, you smell sewage outdoors, or the ground over the tank or field stays soggy, with odor or surfacing water, when it has not rained. See [septic inspection and filter care](/service-offerings/septic-tank-maintenance-and-care) and [septic trouble signs](/septic-trouble-signs-santa-cruz).`,
+		sources: [
+			src.owtsMaintain,
+			src.ruralSales,
+			src.epaSeptic,
+			src.pumper,
+			src.owtsNew,
+			src.countyPermit,
+			src.sccsd,
+		],
 		metaDescription:
 			"Septic inspection and filter care for Ben Lomond homes on the San Lorenzo. We do not pump tanks. Quotes are free. Call 831.225.4344.",
+		relatedGuides: [
+			...septicCareGuides,
+			{
+				title: "Saturated drainfield care",
+				href: "/saturated-drainfield-rainy-season-santa-cruz",
+			},
+		],
 	},
 	"felton/septic-tank-maintenance-and-care": {
+		localHeading: "River flats versus hillside lots: runoff, roots, and access",
+		localDetail: `Felton is unincorporated. Plumbing permits go through Santa Cruz County Building Permits. Septic permits go through Santa Cruz County Environmental Health. The Santa Cruz County Sanitation District does not collect sewer here. River-flat lots near the San Lorenzo sit wet through winter, so roof and driveway runoff on the leach field is the usual overload. Hillside lots up Zayante, Lompico, and Felton Empire roads hide tanks under redwood duff, with roots in lids, joints, and laterals. County Environmental Health says not to drive over, build over, or dig into the leach field, and to plant grass or shallow rooted plants instead of trees. Direct land and roof drains away from the field.
+
+County Environmental Health lists replacement of sanitary tees, effluent filters, and lids as minor maintenance that does not need a sewage disposal permit. Risers make the next inspection and the hauler's visit possible without digging. EPA's homeowner guidance is a professional inspection at least every three years for a typical household system, and generally once a year for systems with pumps. Emptying is a separate visit by a county registered liquid waste hauler. Wade's inspects tanks, cleans and replaces effluent filters, and adds risers. Wade's does not pump tanks. Call if several drains slow, you smell sewage outdoors, or the ground over the field stays soggy, with odor or surfacing water, after the rest of the yard has dried. See [septic inspection and filter care](/service-offerings/septic-tank-maintenance-and-care) and [saturated drainfield care](/saturated-drainfield-rainy-season-santa-cruz).`,
+		sources: [
+			src.owtsMaintain,
+			src.ruralSales,
+			src.epaSeptic,
+			src.pumper,
+			src.owtsRepair,
+			src.countyPermit,
+			src.sccsd,
+		],
 		metaDescription:
 			"Septic inspection and filter care for Felton hillside and river-flat homes. We do not pump tanks. Quotes are free. Call 831.225.4344.",
+		relatedGuides: [
+			...septicCareGuides,
+			{
+				title: "Saturated drainfield care",
+				href: "/saturated-drainfield-rainy-season-santa-cruz",
+			},
+		],
 	},
 	"boulder-creek/septic-tank-maintenance-and-care": {
+		localHeading: "Redwood lots, pumps, alarms, and winter power outages",
+		localDetail: `Boulder Creek is unincorporated. Plumbing permits go through Santa Cruz County Building Permits. Septic permits go through Santa Cruz County Environmental Health. The Santa Cruz County Sanitation District does not collect sewer here. Two documented exceptions sit on small community systems: San Lorenzo Valley Water District's Bear Creek Estates wastewater system (about 56 homes) and County Public Works CSA 07. Lots outside those pockets stay on a tank and drainfield, often with a pump and alarm to move effluent uphill.
+
+County Environmental Health lists pumps, valves, lids, risers, and electrical parts as minor maintenance that does not need a sewage disposal permit. After a storm or outage, an alarm usually means the pump tank is high. Cut water use and have the pump, floats, and wiring checked. Redwood roots find lids, joints, distribution boxes, and leach lines; keep deep rooted plants off the field and plant grass or shallow rooted plants instead. Owners of enhanced treatment or alternative dispersal systems must contract with an approved Onsite System Service Provider. Do not assume the installer is also that provider. EPA's homeowner guidance is generally a yearly inspection when the system has pumps. Emptying is done by a county registered liquid waste hauler. Wade's does not pump tanks. See [septic inspection and filter care](/service-offerings/septic-tank-maintenance-and-care) and [septic tank alarm installation](/service-offerings/septic-tank-alarm-installation).`,
+		sources: [
+			src.owtsMaintain,
+			src.ruralSales,
+			src.epaSeptic,
+			src.pumper,
+			src.enhanced,
+			src.countyPermit,
+			src.sccsd,
+		],
 		metaDescription:
 			"Septic inspection and filter care for Boulder Creek pump and alarm systems. We do not pump tanks. Quotes are free. Call 831.225.4344.",
+		relatedGuides: septicCareGuides,
 	},
 	"bonny-doon/septic-tank-maintenance-and-care": {
+		localHeading:
+			"Wells, CZU rebuilds, and enhanced-treatment service contracts",
+		localDetail: `Bonny Doon is unincorporated. Plumbing permits go through Santa Cruz County Building Permits. Septic permits go through Santa Cruz County Environmental Health. The Santa Cruz County Sanitation District does not collect sewer here. Most parcels pair a private well with a tank and drainfield on the same lot, so setbacks and a healthy field protect the water source as well as the house. San Lorenzo Valley Water District's published town list does not include Bonny Doon. Confirm the name on your bill if you are on City of Santa Cruz Water instead of a well.
+
+County Environmental Health requires owners of enhanced treatment or alternative dispersal systems to contract with an approved Onsite System Service Provider. Many CZU rebuilds use those systems. Do not assume the installer is also that provider. County Environmental Health lists replacement of sanitary tees, effluent filters, and lids as minor maintenance that does not need a sewage disposal permit. Risers help on long driveways where a hauler needs a clear lid. Keep vehicles, buildings, pools, and paving off the leach field, and send roof and yard drains away from it. EPA's homeowner guidance is a professional inspection at least every three years for a typical household system, and generally once a year for systems with pumps. Emptying is done by a county registered liquid waste hauler. Wade's inspects tanks and filters and installs to the permitted plan. Wade's does not pump tanks. See [septic inspection and filter care](/service-offerings/septic-tank-maintenance-and-care) and [enhanced septic operating permits](/enhanced-septic-operating-permit-santa-cruz).`,
+		sources: [
+			src.owtsMaintain,
+			src.ruralSales,
+			src.epaSeptic,
+			src.pumper,
+			src.enhanced,
+			src.owtsNew,
+			src.lamp,
+		],
 		metaDescription:
 			"Septic inspection and filter care for Bonny Doon well-and-septic parcels. We do not pump tanks. Quotes are free. Call 831.225.4344.",
+		relatedGuides: [
+			...septicCareGuides,
+			{
+				title: "Enhanced septic operating permits",
+				href: "/enhanced-septic-operating-permit-santa-cruz",
+			},
+		],
 	},
 	"scotts-valley/septic-tank-maintenance-and-care": {
+		localHeading: "City sewer versus hillside tanks, and ADU load",
+		localDetail: `Inside Scotts Valley city limits, plumbing permits are a City of Scotts Valley Building Department job. Remaining hillside tanks and drainfields are still permitted through Santa Cruz County Environmental Health, not the city sewer plant. Much of the core connects to city sewer. Parcels toward Pasatiempo, the north end of town, or roads climbing toward Mount Hermon may still use onsite wastewater. A sewered neighbor does not mean your lot is sewered. Check your sewer bill, look for a tank lid or riser, and look up the parcel in County Environmental Health files.
+
+County Environmental Health treats an additional tank or system for an accessory dwelling unit, extra bedrooms, or more than 500 added square feet as an upgrade that must meet current standards. Repair standards only cover a one time addition of up to 500 square feet with no new bedrooms. County Environmental Health lists replacement of sanitary tees, effluent filters, and lids as minor maintenance that does not need a sewage disposal permit. EPA's homeowner guidance is a professional inspection at least every three years for a typical household system. Emptying is done by a county registered liquid waste hauler. Wade's inspects remaining tanks and filters. Wade's does not pump tanks. Homes on public sewer are exempt from the county septic sale report. See [septic inspection and filter care](/service-offerings/septic-tank-maintenance-and-care) and [adding an ADU on a Santa Cruz County septic](/adding-adu-bedroom-septic-santa-cruz).`,
+		sources: [
+			src.owtsMaintain,
+			src.ruralSales,
+			src.epaSeptic,
+			src.pumper,
+			src.owtsRepair,
+			src.svBuilding,
+			src.owtsNew,
+		],
 		metaDescription:
 			"Septic inspection and filter care for remaining Scotts Valley septic lots. We do not pump tanks. Quotes are free. Call 831.225.4344.",
+		relatedGuides: [
+			...septicCareGuides,
+			{
+				title: "Adding an ADU on a Santa Cruz County septic",
+				href: "/adding-adu-bedroom-septic-santa-cruz",
+			},
+		],
 	},
 }
