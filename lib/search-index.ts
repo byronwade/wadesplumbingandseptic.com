@@ -373,6 +373,7 @@ export async function getSearchIndex(): Promise<SearchDocument[]> {
 					),
 					body: [
 						page.localAngle,
+						page.localDetail ?? "",
 						...page.commonIssues,
 						page.permitNote ?? "",
 					].join(" "),

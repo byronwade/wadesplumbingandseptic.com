@@ -59,15 +59,117 @@ async function main() {
 		const haystack = [
 			page.serviceTitle,
 			page.localAngle,
+			page.localDetail ?? "",
+			page.localHeading ?? "",
+			page.metaDescription ?? "",
 			...(page.commonIssues ?? []),
 			page.permitNote ?? "",
 			...(page.faq ?? []).flatMap((item) => [item.question, item.answer]),
+			...(page.sources ?? []).flatMap((source) => [
+				source.publisher,
+				source.title,
+			]),
+			...(page.relatedGuides ?? []).map((guide) => guide.title),
 		].join("\n")
 		if (banned.test(haystack)) {
 			errors.push(
 				`${key}: banned dash, spammy phrase, or 24/7/emergency-line claim`,
 			)
 		}
+
+		if (page.metaDescription) {
+			const meta = String(page.metaDescription).trim()
+			if (meta.length > 155) {
+				errors.push(
+					`${key}: metaDescription is ${meta.length} characters (max 155)`,
+				)
+			}
+			if (/…|\.\.\.$/.test(meta)) {
+				errors.push(`${key}: metaDescription is truncated with an ellipsis`)
+			}
+		}
+
+		if (page.sources) {
+			if (page.sources.length < 3) {
+				errors.push(
+					`${key}: sources has ${page.sources.length}; need at least 3`,
+				)
+			}
+			for (const source of page.sources) {
+				if (!source.publisher?.trim() || !source.title?.trim()) {
+					errors.push(`${key}: source missing publisher or title`)
+				}
+				if (!/^https:\/\//.test(source.href ?? "")) {
+					errors.push(`${key}: source href must be https (${source.href})`)
+				}
+			}
+		}
+
+		if (page.faq && page.faq.length < 2) {
+			errors.push(
+				`${key}: authored faq has ${page.faq.length}; need at least 2`,
+			)
+		}
+	}
+
+	const deepRefresh = [
+		"aptos/hydro-jetting",
+		"rio-del-mar/drain-cleaning",
+		"davenport/leak-detection",
+		"live-oak/drain-cleaning",
+		"capitola/drain-cleaning",
+		"aptos/water-heater-installation",
+		"santa-cruz/hydro-jetting",
+		"santa-cruz/drain-cleaning",
+		"scotts-valley/drain-cleaning",
+		"lompico/septic-tank-inspection-and-assessment",
+		"watsonville/drain-cleaning",
+		"scotts-valley/water-heater-installation",
+		"zayante/septic-tank-inspection-and-assessment",
+		"soquel/trenchless-sewer-line-replacement",
+		"brookdale/septic-tank-inspection-and-assessment",
+		"watsonville/water-heater-installation",
+		"felton/septic-tank-inspection-and-assessment",
+		"bonny-doon/engineered-septic-system-installation",
+		"ben-lomond/engineered-septic-system-installation",
+		"santa-cruz/water-heater-installation",
+	]
+	for (const key of deepRefresh) {
+		const page = cityServicePages.find(
+			(item) => `${item.citySlug}/${item.serviceSlug}` === key,
+		)
+		if (!page) {
+			errors.push(`${key}: missing from cityServicePages`)
+			continue
+		}
+		if (!page.localDetail || page.localDetail.trim().length < 400) {
+			errors.push(`${key}: localDetail too short for a deep city-service page`)
+		}
+		if (!page.localHeading?.trim()) {
+			errors.push(`${key}: missing unique localHeading`)
+		}
+		if (!page.sources || page.sources.length < 3) {
+			errors.push(`${key}: deep page needs a Sources list`)
+		}
+		if (!page.faq || page.faq.length < 2) {
+			errors.push(`${key}: deep page needs at least 2 unique FAQs`)
+		}
+		if (!page.metaDescription?.trim()) {
+			errors.push(`${key}: deep page needs a complete metaDescription`)
+		}
+	}
+
+	const metaDescriptions = new Map()
+	for (const page of cityServicePages) {
+		const key = `${page.citySlug}/${page.serviceSlug}`
+		const meta = String(page.metaDescription ?? "").trim()
+		if (!meta) continue
+		if (metaDescriptions.has(meta)) {
+			errors.push(
+				`${key}: duplicate metaDescription (also ${metaDescriptions.get(meta)})`,
+			)
+		}
+		metaDescriptions.set(meta, key)
 	}
 
 	console.log(`Validated ${cityServicePages.length} city × service pages`)

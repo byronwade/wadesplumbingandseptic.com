@@ -517,7 +517,70 @@ test("llms-full.txt copies unique town hub narrative for every town", async () =
 	)
 })
 
-test("llms-full.txt copies every city-service markdown twin", async () => {
+test("city-service narrative keeps unique local copy and drops boilerplate", async () => {
+	const { cityServiceNarrativeMarkdown } = await import("../../lib/llms")
+	const narrative =
+		cityServiceNarrativeMarkdown(`Wade's Plumbing & Septic provides hydro jetting in Aptos. Quotes are free.
+
+Unique Aptos laterals collect grease and roots.
+
+## Common issues
+
+- Roots at mid-yard bellies
+
+## FAQs
+
+### Does Wade's Plumbing & Septic provide hydro jetting in Aptos?
+
+Yes.
+
+### How do I get a free quote?
+
+Call.
+
+### What hydro jetting issues come up in Aptos?
+
+Grease.
+
+### When is hydro jetting the right call in Aptos instead of snaking?
+
+When the camera shows an intact pipe.
+
+## Sources
+
+- County example source
+
+## Nearby towns
+
+- Capitola
+`)
+	assert.ok(
+		narrative.includes("Unique Aptos laterals collect grease and roots."),
+	)
+	assert.equal(
+		narrative.includes("Wade's Plumbing & Septic provides hydro jetting"),
+		false,
+	)
+	assert.equal(narrative.includes("## Common issues"), false)
+	assert.ok(narrative.includes("## Sources"))
+	assert.ok(
+		narrative.includes(
+			"When is hydro jetting the right call in Aptos instead of snaking?",
+		),
+	)
+	assert.equal(narrative.includes("Nearby towns"), false)
+	assert.equal(narrative.includes("How do I get a free quote?"), false)
+	assert.equal(
+		narrative.includes("Does Wade's Plumbing & Septic provide hydro jetting"),
+		false,
+	)
+	assert.equal(
+		narrative.includes("What hydro jetting issues come up in Aptos?"),
+		false,
+	)
+})
+
+test("llms-full.txt copies unique city-service narrative for every page", async () => {
 	const { GET } = await import("../../app/llms-full.txt/route")
 	const { cityServicePages, cityServicePath } =
 		await import("../../lib/city-service-pages")
@@ -526,11 +589,44 @@ test("llms-full.txt copies every city-service markdown twin", async () => {
 	const body = await response.text()
 	assert.ok(body.includes("# Local service guides"))
 	assert.ok(cityServicePages.length > 0, "expected city-service pages")
+	const start = body.indexOf("# Local service guides")
+	const end = body.indexOf("# Key pages")
+	assert.ok(start >= 0, "missing # Local service guides")
+	assert.ok(end > start, "missing # Key pages after local service guides")
+	const section = body.slice(start, end)
 	for (const page of cityServicePages) {
 		const pathname = cityServicePath(page.citySlug, page.serviceSlug)
-		assert.ok(body.includes(`Source: ${siteConfig.url}${pathname}`), pathname)
+		assert.ok(
+			section.includes(`Source: ${siteConfig.url}${pathname}`),
+			pathname,
+		)
+		assert.ok(
+			section.includes(page.localAngle.slice(0, 48)),
+			`unique angle missing for ${pathname}`,
+		)
+		if (page.localHeading) {
+			assert.ok(
+				section.includes(page.localHeading),
+				`local heading missing for ${pathname}`,
+			)
+		}
+		if (page.sources?.length) {
+			assert.ok(
+				section.includes(page.sources[0]!.title),
+				`sources missing for ${pathname}`,
+			)
+		}
 	}
 	assert.ok(
-		body.includes("Aptos and Rio Del Mar area lines collect grease and roots"),
+		section.includes(
+			"Aptos and Rio Del Mar area lines collect grease and roots",
+		),
+	)
+	assert.equal(section.includes("Nearby towns"), false)
+	assert.equal(section.includes("How do I get a free quote?"), false)
+	assert.equal(section.includes("Common issues"), false)
+	assert.ok(
+		Buffer.byteLength(body, "utf8") < 1_600_000,
+		`llms-full.txt is ${Buffer.byteLength(body, "utf8")} bytes; stay under 1.6 MB`,
 	)
 })

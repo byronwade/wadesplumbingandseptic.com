@@ -5,6 +5,7 @@ import {
 	llmsBusinessSummary,
 	llmsFullAboutPathnames,
 	llmsFullCategoryArchivePathnames,
+	llmsFullCityServiceSection,
 	llmsFullFromMarkdownTwin,
 	llmsFullGlossaryTermSection,
 	llmsFullHomeownerGuidePathnames,
@@ -34,6 +35,11 @@ async function sectionFromMarkdownTwin(pathname: string) {
 async function glossaryTermSectionFromMarkdownTwin(pathname: string) {
 	const twin = await markdownForPathname(pathname)
 	return twin ? llmsFullGlossaryTermSection(twin.body) : null
+}
+
+async function cityServiceSectionFromMarkdownTwin(pathname: string) {
+	const twin = await markdownForPathname(pathname)
+	return twin ? llmsFullCityServiceSection(twin.body) : null
 }
 
 function presentSections(sections: Array<string | null>) {
@@ -79,7 +85,7 @@ export async function GET() {
 	const cityServiceSections = presentSections(
 		await Promise.all(
 			cityServicePages.map((page) =>
-				sectionFromMarkdownTwin(
+				cityServiceSectionFromMarkdownTwin(
 					cityServicePath(page.citySlug, page.serviceSlug),
 				),
 			),

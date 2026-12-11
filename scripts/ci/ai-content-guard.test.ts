@@ -262,7 +262,15 @@ test("llms.txt, llms-full.txt, markdown twins, and JSON-LD have no banned claims
 			errors,
 			`city-service copy ${page.citySlug}/${page.serviceSlug}`,
 			businessFactIssues(
-				[page.localAngle, page.permitNote, ...page.commonIssues]
+				[
+					page.localAngle,
+					page.localDetail,
+					page.localHeading,
+					page.permitNote,
+					page.metaDescription,
+					...page.commonIssues,
+					...(page.faq ?? []).flatMap((item) => [item.question, item.answer]),
+				]
 					.filter(Boolean)
 					.join("\n"),
 			),

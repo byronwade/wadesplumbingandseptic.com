@@ -11,6 +11,7 @@ import { FreeQuoteButton } from "@/components/free-quote-button"
 import { ContentHero } from "@/components/content-hero"
 import { GoogleReviewInvite } from "@/components/google-reviews"
 import { JsonLd } from "@/components/json-ld"
+import { MarkdownContent } from "@/components/markdown-content"
 import { cityServiceFaqs, isSepticWork } from "@/lib/answer-first"
 import { contactInfo } from "@/lib/contact"
 import {
@@ -57,9 +58,12 @@ export async function generateMetadata({
 	const septicNote = isSepticWork(page.serviceTitle)
 		? " We do not pump tanks."
 		: ""
+	const description =
+		page.metaDescription?.trim() ||
+		`${page.serviceTitle} for ${location.name} homes.${septicNote} ${issue}. Quotes are free. Call 831.225.4344.`
 	return buildPageMetadata({
 		title: `${page.serviceTitle} in ${location.name}, CA`,
-		description: `${page.serviceTitle} for ${location.name} homes.${septicNote} ${issue}. Quotes are free. Call 831.225.4344 ${weekdayHoursPhrase()}.`,
+		description,
 		pathname: cityServicePath(city, service),
 		image: "/images/locations/santa-cruz-plumber.webp",
 	})
@@ -164,6 +168,12 @@ export default async function CityServicePage({
 						Why this matters in {location.name}
 					</h2>
 					<p className="type-lead mt-4">{page.localAngle}</p>
+					{page.localDetail ? (
+						<MarkdownContent
+							className="type-body text-muted-foreground mt-4"
+							content={page.localDetail}
+						/>
+					) : null}
 					<div className="mt-8 flex min-w-0 flex-col flex-wrap items-stretch gap-3 sm:flex-row sm:items-center">
 						<CallButton
 							className="w-full sm:w-auto"
@@ -240,6 +250,17 @@ export default async function CityServicePage({
 								All {location.name} plumbing and septic
 							</Link>
 						</li>
+						{(page.relatedGuides ?? []).map((guide) => (
+							<li key={guide.href}>
+								<Link
+									prefetch={false}
+									className="text-primary underline-offset-4 hover:underline"
+									href={guide.href as Route}
+								>
+									{guide.title}
+								</Link>
+							</li>
+						))}
 					</ul>
 				</div>
 			</section>
@@ -261,6 +282,30 @@ export default async function CityServicePage({
 								))}
 							</dl>
 						</div>
+					</div>
+				</section>
+			) : null}
+
+			{page.sources?.length ? (
+				<section className="container-shell section-y">
+					<div className="mx-auto max-w-3xl">
+						<p className="spec-label">Citations</p>
+						<h2 className="type-title mt-3">Sources</h2>
+						<ul className="type-body text-muted-foreground mt-6 grid gap-2">
+							{page.sources.map((source) => (
+								<li key={source.href}>
+									{source.publisher},{" "}
+									<a
+										className="text-primary font-semibold underline-offset-4 hover:underline"
+										href={source.href}
+										rel="noreferrer"
+										target="_blank"
+									>
+										{source.title}
+									</a>
+								</li>
+							))}
+						</ul>
 					</div>
 				</section>
 			) : null}

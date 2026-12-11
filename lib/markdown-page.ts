@@ -7,6 +7,7 @@ import {
 import {
 	cityServicePages,
 	cityServicePath,
+	cityServiceSourcesMarkdown,
 	getCityLocation,
 	getCityServicePage,
 } from "@/lib/city-service-pages"
@@ -196,6 +197,14 @@ async function markdownForCityService(
 		quoteEmailReady,
 	)
 	const permit = page.permitNote ? `\n\n${page.permitNote}` : ""
+	const localExtra = page.localDetail
+		? `\n\n${page.localHeading ? `## ${page.localHeading}\n\n` : ""}${page.localDetail}`
+		: ""
+	const sources = cityServiceSourcesMarkdown(page.sources)
+	const guides = (page.relatedGuides ?? [])
+		.map((guide) => listedLink(guide.title, guide.href))
+		.filter(Boolean)
+		.join("\n")
 	const body = `${answerFirstPlain({
 		work,
 		place: location.name,
@@ -204,20 +213,21 @@ async function markdownForCityService(
 		quoteEmailReady,
 	})}
 
-${page.localAngle}${permit}
+${page.localAngle}${localExtra}${permit}
 
 ## Common issues
 
 ${issues}
 
 ${faqMarkdown(faqs)}
-
+${sources ? `\n${sources}\n` : ""}
 ## Nearby towns
 
 ${nearby}
 
 - [${page.serviceTitle}](${markdownPageUrl(`/service-offerings/${page.serviceSlug}`)})
 - [${location.name} plumbing and septic](${markdownPageUrl(location.href)})
+${guides ? `\n${guides}` : ""}
 `
 	return wrapPage(title, cityServicePath(citySlug, serviceSlug), body)
 }
