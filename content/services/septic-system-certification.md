@@ -37,7 +37,7 @@ These are the usual triggers. They do not prove the tank is full:
 - A county letter, EH Files gap, or missing permit history
 - An enhanced treatment system that needs a recent OSSP report at sale
 
-County Code section 7.38.216 (rural real estate) requires a septic tank inspection report at transfer of a remaining tank, with exemptions for public sewer, vacant parcels, a new OWTS under permit within 5 years, a repair or upgrade under permit within 3 years, and certain transfers without consideration. If that inspection shows the OWTS is failing, repairs that meet county standards must be completed before sale, or the buyer can take responsibility within 90 days on a filed transfer form.
+County Code section 7.38.216 (rural real estate) requires a septic tank inspection report at transfer of a remaining tank, with exemptions for public sewer, vacant parcels, a new OWTS under permit within 5 years, a repair or upgrade under permit within 3 years, and certain transfers without consideration. If that inspection shows the OWTS is failing, the seller completes repairs that meet county standards before sale, or buyer and seller file a Transfer of Responsibility form with Environmental Health. The buyer then applies for the repair permit within 30 days of close and finishes the work within 90 days of close. Details are in [septic inspection at sale](/santa-cruz-septic-inspection-at-sale).
 
 ## How a certification visit works
 
@@ -91,7 +91,7 @@ County rural real estate rules require a septic tank inspection report at transf
 
 ### What if the system fails the inspection?
 
-We explain repair, replacement with your engineer, or abandonment when the house is connecting to sewer. Failures or structural defects must be corrected under an Environmental Health permit, or the buyer can take responsibility on a filed form. Wade's does not pump tanks.
+We explain repair, replacement with your engineer, or abandonment when the house is connecting to sewer. Failures or structural defects must be corrected under an Environmental Health permit before sale, or buyer and seller file a Transfer of Responsibility form with Environmental Health. The buyer then applies for the repair permit within 30 days of close and finishes the work within 90 days of close. Wade's does not pump tanks.
 
 ### Is Wade's report the county point-of-sale pumping report?
 

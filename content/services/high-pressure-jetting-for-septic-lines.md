@@ -15,9 +15,9 @@ Wade's Plumbing & Septic jets septic and effluent lines for Santa Cruz County ho
 
 ## About high-pressure jetting for septic lines
 
-This page is jetting the septic piping: the house-to-tank run, the tank outlet, distribution lines, and drainfield laterals when those pipes are blocked and the soil still perks. It is not tank pumping and not a new field. Wade's does not pump tanks.
+This page is jetting the septic effluent side: the tank outlet, distribution lines, and drainfield laterals when those pipes are blocked and the soil still perks. It is not tank pumping and not a new field. Wade's does not pump tanks.
 
-House drains on a sewer connection, and the broader hydro-jetting method, are [hydro jetting](/service-offerings/hydro-jetting). That page covers when jetting is the right fix, when a broken pipe is not, and how to get a free quote. Use this page when the clog is on a septic property's effluent side. A failed field is [leach field repair](/service-offerings/septic-tank-leach-field-repair-and-replacement). Jetting a pipe does not repair soil that no longer percolates.
+House drains, building sewers, and the house-to-tank run are [hydro jetting](/service-offerings/hydro-jetting). That page covers when jetting is the right fix, when a broken pipe is not, and how to get a free quote. Use this page when the clog is on a septic property's effluent side. A failed field is [leach field repair](/service-offerings/septic-tank-leach-field-repair-and-replacement). Jetting a pipe does not repair soil that no longer percolates.
 
 Typical septic-line jetting includes:
 
@@ -38,7 +38,7 @@ These signs do not prove the tank is full. They can mean a blocked pipe:
 - A camera that shows roots or sludge in the outlet or distribution lines
 - Recurring backups that snaking does not hold
 
-If wet ground or unusually green grass sits over the field after a hauler emptied the tank, the soil may have failed. Start with a [septic tank inspection](/service-offerings/septic-tank-inspection-and-assessment) before another jetting pass. EPA's septic-care page says not to park on the drainfield and to keep roof water off it; extra water and compaction are soil problems, not pipe problems.
+If wet ground, odors, or backups return after a hauler empties the tank, start with a [septic tank inspection](/service-offerings/septic-tank-inspection-and-assessment) before another jetting pass. EPA's septic-care page lists slow drains, sewage smells, standing water or muddy soil around the system, and bright green, spongy grass on the drainfield as warning signs. Those signs need an inspection. They do not, by themselves, prove the soil has failed or that another jetting pass is the wrong next step. Extra roof water and parking on the field are soil and compaction problems, not pipe problems.
 
 ## How septic-line jetting works
 
@@ -93,7 +93,7 @@ Only if the laterals are blocked. If the soil is saturated or failed, the field 
 
 ### How is this different from hydro jetting?
 
-[Hydro jetting](/service-offerings/hydro-jetting) is the method on house drains and building sewers. This page is that method on septic effluent lines and laterals. The tool is the same family. The pipe is not.
+[Hydro jetting](/service-offerings/hydro-jetting) is the method on house drains, building sewers, and the house-to-tank run. This page is that method on septic effluent lines and laterals after the tank. The tool is the same family. The pipe is not.
 
 ### How do I get a quote for septic-line jetting?
 

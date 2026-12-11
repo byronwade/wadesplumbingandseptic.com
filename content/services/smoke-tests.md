@@ -19,11 +19,11 @@ Smoke testing finds openings in a drain, vent, or sewer line by introducing a va
 
 Typical smoke-test work includes:
 
-- Sewer odor indoors with no obvious clog
-- Odor in a crawlspace, attic, or along a buried line
-- A camera pass that did not explain the smell
-- A suspected illegal tie-in (roof drain or yard drain into the sanitary line)
-- Recurring backups after [drain cleaning](/service-offerings/drain-cleaning)
+- Injecting a non-toxic vapor into a cleanout or manhole and walking the run for escape
+- Flagging smoke at a window, yard drain, roof leader, or storm inlet (not at a roof vent)
+- Checking floor and sink traps so dry traps are not mistaken for a broken line
+- Pairing the test with a camera when the opening still needs a look inside the pipe
+- Writing what we found so the repair is a known opening, not a guess after [drain cleaning](/service-offerings/drain-cleaning)
 
 A camera still belongs on the visit when we need to see inside the pipe. See [sewer camera inspection](/service-offerings/sewer-camera-inspection) and [video inspections](/service-offerings/video-inspections). Smoke finds openings. A camera shows what is inside the pipe. Many odor jobs use both.
 
