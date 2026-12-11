@@ -6,10 +6,10 @@ description: >-
   in Santa Cruz County, California.
 eyebrow: Legal
 order: 11
-updated: "2026-12-05"
+updated: "2026-12-11"
 ---
 
-Last updated: December 5, 2026
+Last updated: December 11, 2026
 
 Wade's Plumbing & Septic ("Wade's," "we," "us," or "our") respects your privacy.
 This Privacy Policy explains what information we collect when you use
@@ -57,8 +57,9 @@ When you visit the website, we and our service providers may collect:
 - Pages viewed, referring URL, and approximate time on page
 - Device and browser information, such as IP address, user agent, and screen
   size
-- Cookie or similar identifiers used for essential site functions, analytics,
-  and (where used) measuring unique page views on service and tip pages
+- Cookie or similar identifiers used for essential site functions, Google
+  Analytics traffic measurement, and (where used) measuring unique page views
+  on service and tip pages
 
 ### Information from service work
 
@@ -87,11 +88,11 @@ using the instructions in the message or by contacting us.
 ## Cookies and similar technologies
 
 We use cookies and similar technologies that are necessary for the site to
-function, and we may use analytics tools (such as Vercel Analytics) and
-first-party view tracking to understand which pages are visited. You can control
-cookies through your browser settings. Blocking some cookies may affect site
-features such as remembering that you already viewed a page for unique-view
-counting.
+function. We use Google Analytics cookies to measure traffic. We may also use
+Vercel Analytics and first-party view tracking to understand which pages are
+visited. You can control cookies through your browser settings. Blocking some
+cookies may affect site features such as remembering that you already viewed a
+page for unique-view counting.
 
 ## How we share information
 
