@@ -116,8 +116,9 @@ export const llmsFullCategoryArchivePathnames: readonly string[] =
 	guideCategorySlugs.map((slug) => `/category/${slug}`)
 
 /**
- * Short homeowner compare and maintenance pages copied in full into
- * llms-full.txt. Combined they are about 10 KB.
+ * Homeowner compare and maintenance pages copied into llms-full.txt. Unique
+ * narrative, FAQs, and Sources stay; Related services lists and closing CTAs
+ * are dropped so the 1.6 MB cap still holds after a deep refresh.
  */
 export const llmsFullHomeownerGuidePathnames = [
 	"/compare/conventional-vs-engineered-septic",
@@ -363,6 +364,66 @@ export function llmsFullGlossaryTermSection(twinBody: string) {
 }
 
 /**
+ * H2s that repeat on compare, maintenance, septic-solutions, and service
+ * pages: related-link lists and the closing Serving / quote CTA. Unique
+ * narrative, FAQs, and Sources stay in llms-full.txt.
+ */
+export function isLlmsFullRepeatedBoilerplateHeading(heading: string) {
+	const title = heading.trim()
+	if (title === "Related services") return true
+	if (title === "Related guides") return true
+	if (title === "Serving Santa Cruz County, CA") return true
+	if (title.startsWith("Ready for a free quote")) return true
+	if (title.startsWith("Serving ")) return true
+	return false
+}
+
+/** Unique guide or service copy for llms-full.txt, without repeated lists. */
+export function repeatedBoilerplateNarrativeMarkdown(markdown: string) {
+	return dropMarkdownH2Sections(
+		markdown,
+		isLlmsFullRepeatedBoilerplateHeading,
+	).trim()
+}
+
+/**
+ * Service H2s that repeat across the catalog. Unique narrative and FAQs stay.
+ * Sources lists are dropped here because the same county and EPA URLs appear
+ * on most of the 48 service pages and add tens of KB; HTML and .md twins keep
+ * the lists.
+ */
+export function isLlmsFullServiceBoilerplateHeading(heading: string) {
+	if (isLlmsFullRepeatedBoilerplateHeading(heading)) return true
+	return heading.trim() === "Sources"
+}
+
+/** Service copy for llms-full.txt: unique body and FAQs, no Serving or Sources. */
+export function serviceNarrativeMarkdown(markdown: string) {
+	return dropMarkdownH2Sections(
+		markdown,
+		isLlmsFullServiceBoilerplateHeading,
+	).trim()
+}
+
+/**
+ * One homeowner compare or maintenance page for llms-full.txt. Uses the
+ * markdown-twin body and drops Related services plus closing quote CTAs.
+ */
+export function llmsFullHomeownerGuideSection(twinBody: string) {
+	return llmsFullFromMarkdownTwin(
+		repeatedBoilerplateNarrativeMarkdown(twinBody),
+	)
+}
+
+/**
+ * Expert Tips guide copy for llms-full.txt. Same unique narrative and FAQs
+ * as the twin, without repeated Sources lists (those stay on HTML and .md).
+ */
+export function llmsFullBlogGuideSection(twinBody: string) {
+	return llmsFullFromMarkdownTwin(serviceNarrativeMarkdown(twinBody))
+}
+
+/**
  * Town hub copy for llms-full.txt. Uses the same markdown-twin link rewrite
  * as other copied pages, but omits FAQ, Sources, and nearby-list boilerplate.
  */
@@ -428,4 +489,17 @@ export function llmsFullSection(document: ContentDocument, url: string) {
 Source: ${url}
 
 ${absolutizeMarkdownLinks(unlinkBlockedPaths(demoteHeadings(document.content.trim())))}`
+}
+
+/**
+ * One service page for llms-full.txt. Same as llmsFullSection, minus the
+ * repeated Serving CTA that appears on every service page.
+ */
+export function llmsFullServiceSection(document: ContentDocument, url: string) {
+	const content = serviceNarrativeMarkdown(document.content)
+	return `## ${document.title}
+
+Source: ${url}
+
+${absolutizeMarkdownLinks(unlinkBlockedPaths(demoteHeadings(content)))}`
 }
