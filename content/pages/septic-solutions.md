@@ -64,16 +64,16 @@ Side-by-side homeowner context is in [conventional versus engineered septic](/co
 
 ## When a septic system needs a look
 
-These signs do not prove the tank is full. They do mean the system is due for an inspection:
+These signs do not prove the tank is full. They are starting points for an inspection, not a diagnosis. The [septic trouble signs](/septic-trouble-signs-santa-cruz) guide maps each one to the tank, pump, or field using EPA homeowner guidance.
 
-- Slow drains in more than one fixture
-- Odors at the tank or field
-- Standing water or unusually green patches over the field
-- An alarm on a pumped or engineered system
-- Backups that return after a licensed hauler emptied the tank
+- Slow drains in more than one fixture: the main line to the tank, a clogged effluent filter or outlet, or a full tank
+- Odors at the tank: loose or cracked lids, or a tank that is too full
+- Soggy ground, odor, or surfacing water over the drainfield: an overloaded or failing drainfield. After storms, the same wet look can be saturated soil or rainwater getting into the tank. Inspect before assuming [drainfield repair](/service-offerings/drainfield-repair-and-replacement) or [leach field repair](/service-offerings/septic-tank-leach-field-repair-and-replacement)
+- An alarm on a pumped or engineered system: high water in a pump tank
+- Backups that return after a licensed hauler emptied the tank: the outlet, a line, or the field, not another pump-out
 - A sale, ADU, or bedroom addition that will put more load on the tank. See [septic inspection at sale](/santa-cruz-septic-inspection-at-sale) and [adding an ADU](/adding-adu-bedroom-septic-santa-cruz)
 
-Wet ground over the field is [drainfield repair](/service-offerings/drainfield-repair-and-replacement) or [leach field repair](/service-offerings/septic-tank-leach-field-repair-and-replacement), not another filter rinse. A failed field that cannot stay is a permitted replacement with your engineer. See [failed septic engineered replacement](/failed-septic-engineered-replacement-santa-cruz).
+A field that cannot stay after that inspection is a permitted replacement with your engineer. See [failed septic engineered replacement](/failed-septic-engineered-replacement-santa-cruz).
 
 ## Permits, pumping, and what stays out of the tank
 
