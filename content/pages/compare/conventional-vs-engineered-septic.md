@@ -2,7 +2,7 @@
 title: Conventional vs Engineered Septic in Santa Cruz County
 description: >-
   Conventional versus engineered septic in Santa Cruz County: soil, setbacks,
-  and who decides. Call 831.225.4344.
+  and who decides. Call 831.225.4344. Quotes are free.
 eyebrow: Compare
 order: 40
 image: /images/work/engineered-septic-hero.webp

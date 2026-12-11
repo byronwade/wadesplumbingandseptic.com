@@ -2,8 +2,7 @@
 title: Winter Plumbing Checklist for Santa Cruz County Homes
 description: >-
   A winter plumbing checklist for Santa Cruz County homes on the coast and in
-  the mountains: shutoffs, hose bibs, water heaters, sump drainage, and
-  exposed pipes.
+  the mountains: shutoffs, hose bibs, water heaters, and exposed pipes.
 category: Plumbing Tips
 date: "2026-11-29"
 updated: "2026-12-05"

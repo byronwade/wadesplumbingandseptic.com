@@ -1,9 +1,8 @@
 ---
 title: Septic Safety During and After Floods in Santa Cruz County
 description: >-
-  What to do with a septic system when the ground floods: use less water, do
-  not pump a tank in saturated soil, and the EPA steps for checking and
-  cleaning up once floodwater recedes.
+  What to do with a Santa Cruz County septic system when the ground floods: use
+  less water, and follow EPA steps after floodwater recedes.
 category: Septic Issues in Santa Cruz County
 date: "2026-04-25"
 updated: "2026-12-05"

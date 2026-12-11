@@ -1,9 +1,8 @@
 ---
 title: What a Sewer Camera Inspection Shows in Santa Cruz
 description: >-
-  How a sewer camera inspection works, what the recording can show, when Santa
-  Cruz County homeowners need one, and how it fits with drain cleaning, jetting
-  and lateral repairs.
+  How a sewer camera inspection works for Santa Cruz County homes, what the
+  recording can show, and when homeowners need one.
 category: Plumbing Tips
 date: "2026-11-24"
 updated: "2026-12-05"

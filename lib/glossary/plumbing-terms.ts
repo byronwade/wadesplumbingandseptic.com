@@ -810,7 +810,7 @@ export const plumbingTerms: GlossaryTerm[] = [
 		slug: "shower-valve",
 		term: "Shower Valve",
 		shortDefinition:
-			"The in-wall valve that mixes hot and cold water and controls flow to the shower head and tub spout. Cartridge or valve body leaks often hide inside the wall.",
+			"The in-wall valve that mixes hot and cold water and controls flow to the shower head and tub spout. Leaks often hide in the wall.",
 		definition:
 			"Shower valves include pressure-balance and thermostatic types that regulate temperature and flow behind the finish trim. Cartridges seal against mixing leaks; valve bodies tie into hot and cold supplies before the wall is tiled.\n\nLeaks may show as stains on adjacent walls or low pressure at the head. Access panels or careful tile removal allow service without replacing the entire shower.",
 		localContext:
@@ -914,7 +914,7 @@ export const plumbingTerms: GlossaryTerm[] = [
 		term: "T&P Relief Valve",
 		alsoKnownAs: ["Temperature and Pressure Relief Valve", "T&P Valve"],
 		shortDefinition:
-			"A safety valve on tank water heaters that opens if temperature or pressure exceeds safe limits. Discharge pipe must route to a visible floor drain or exterior.",
+			"A safety valve on tank water heaters that opens if temperature or pressure exceeds safe limits. Route the discharge pipe to a visible drain.",
 		definition:
 			"The T and P relief valve monitors water heater tank conditions. If the thermostat fails or pressure spikes, the valve opens to release hot water and prevent tank rupture.\n\nDischarge piping must be rigid or semi-rigid copper or CPVC, terminate near the floor, and never be capped. Dripping valves may indicate expansion tank issues, excessive pressure, or a failing valve.",
 		localContext:

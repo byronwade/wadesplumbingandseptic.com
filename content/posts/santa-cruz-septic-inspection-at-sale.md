@@ -1,8 +1,8 @@
 ---
 title: Santa Cruz County Septic Inspection at Sale
 description: >-
-  Santa Cruz County POS septic inspection: 250 gallon flow test, exemptions,
-  and what the seller gets. Call 831.225.4344.
+  Santa Cruz County point of sale septic inspection: 250 gallon flow test,
+  exemptions, and what the seller receives. Call 831.225.4344.
 category: Septic Issues in Santa Cruz County
 date: "2026-11-25"
 updated: "2026-12-05"

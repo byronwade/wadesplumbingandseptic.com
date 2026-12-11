@@ -1,9 +1,8 @@
 ---
 title: Septic Tank Repair and Replacement in Santa Cruz County
 description: >-
-  Septic tank repair and replacement for Santa Cruz County homes. Repair versus
-  replacement, county permits, and a free quote. Call 831.225.4344. Quotes are
-  free.
+  Septic tank repair and replacement for Santa Cruz County homes, including
+  county permits. Call 831.225.4344. Quotes are free.
 category: Septic
 order: 7
 featured: true

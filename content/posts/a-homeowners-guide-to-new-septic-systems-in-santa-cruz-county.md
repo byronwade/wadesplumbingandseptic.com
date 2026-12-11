@@ -1,9 +1,8 @@
 ---
 title: Santa Cruz County Guide to New Septic Systems
 description: >-
-  What to expect when a Santa Cruz County home needs a new or replacement
-  septic system: county permitting through Environmental Health, working with
-  an engineer, enhanced treatment, and what Wade's installs.
+  What to expect when a Santa Cruz County home needs a new septic system, from
+  county permits to working with an engineer. Call for a free quote.
 category: Septic Maintenance
 date: "2025-05-11"
 updated: "2026-12-05"

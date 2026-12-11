@@ -2,8 +2,8 @@
 title: Commercial Plumbing Maintenance in Santa Cruz County
 heroTitle: Business Plumbing Care in Santa Cruz County
 description: >-
-  Scheduled commercial plumbing maintenance for Santa Cruz County businesses.
-  Reduce problems and keep systems code-ready. Call 831.225.4344. Quotes are free.
+  Scheduled commercial plumbing maintenance for Santa Cruz County businesses, to
+  keep systems code-ready. Call 831.225.4344. Quotes are free.
 category: Commercial
 order: 20
 image: /images/work/commercial-plumbing-installation.webp

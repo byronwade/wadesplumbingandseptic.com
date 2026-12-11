@@ -1,8 +1,8 @@
 ---
 title: Plumbing Fixture Installation in Santa Cruz County
 description: >-
-  Sink, faucet, and toilet installation for Santa Cruz County homes. Permits
-  and a free quote. Call 831.225.4344.
+  Sink, faucet, and toilet installation for Santa Cruz County homes, including
+  permits when required. Call 831.225.4344. Quotes are free.
 category: Plumbing
 order: 27
 featured: true

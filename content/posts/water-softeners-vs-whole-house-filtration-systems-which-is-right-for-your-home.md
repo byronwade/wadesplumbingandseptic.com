@@ -1,9 +1,8 @@
 ---
 title: "Water Softener vs Whole House Filter: Which Do You Need?"
 description: >-
-  How water softeners and whole house filters differ, how to find out what is
-  in your water first, what filter certifications mean, and the Santa Cruz
-  County rule on softener brine and septic systems.
+  How water softeners and whole house filters differ, and the Santa Cruz County
+  rule on softener brine for homes on septic.
 category: Plumbing Tips
 date: "2025-07-01"
 updated: "2026-12-05"

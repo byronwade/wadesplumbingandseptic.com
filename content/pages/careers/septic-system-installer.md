@@ -1,9 +1,8 @@
 ---
 title: Septic System Installer
-description:
-  Experienced septic system installer needed to install and repair septic
-  systems. Heavy equipment operation experience preferred with excellent benefits
-  package.
+description: >-
+  Septic system installer opening at Wade's for Santa Cruz County installs and
+  repairs. Heavy equipment experience preferred. Apply with your background.
 eyebrow: Careers
 image: /images/team/byron-working.webp
 imageAlt: Wade's Plumbing & Septic field team at work

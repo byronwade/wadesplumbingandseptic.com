@@ -22,7 +22,7 @@ const breadcrumbs = rankedArchiveBreadcrumbs("services", "trending")
 export const metadata: Metadata = buildPageMetadata({
 	title: "Trending Plumbing & Septic Services",
 	description:
-		"Services gaining the most unique interest over the last week from Santa Cruz County homeowners.",
+		"Santa Cruz County plumbing and septic services gaining the most unique interest this week from local homeowners. Quotes are free.",
 	pathname: "/services/trending",
 	image: "/images/work/commercial-plumbing-installation.webp",
 })

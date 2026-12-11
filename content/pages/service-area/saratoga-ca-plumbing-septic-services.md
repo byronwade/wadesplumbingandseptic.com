@@ -2,8 +2,8 @@
 title: "Plumber in Saratoga (selected addresses)"
 heroTitle: "Plumber in Saratoga for selected foothill addresses"
 description: >-
-  Selected Saratoga foothill addresses only. Plumbing repair and septic
-  work. Confirm the address. Call 831.225.4344.
+  Plumbing repair and septic work for selected Saratoga foothill addresses only.
+  Confirm the street first. Call 831.225.4344.
 eyebrow: "Saratoga, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp

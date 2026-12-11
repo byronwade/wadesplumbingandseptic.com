@@ -1,9 +1,8 @@
 ---
 title: "Plumbing Maintenance and Repairs in Santa Cruz County"
 description: >-
-  A practical hub for Santa Cruz County homeowners: leak checks, drains, water
-  heaters, pipes and septic care, with links to the detailed guides on this
-  site. Quotes are free.
+  A plumbing and septic hub for Santa Cruz County homeowners: leak checks,
+  drains, water heaters, pipes, and septic care. Quotes are free.
 category: Plumbing Tips
 date: "2025-05-11"
 updated: "2026-12-05"

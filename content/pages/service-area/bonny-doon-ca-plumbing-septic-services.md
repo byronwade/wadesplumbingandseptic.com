@@ -2,8 +2,8 @@
 title: "Plumber in Bonny Doon: septic inspection and plumbing repair"
 heroTitle: "Plumber in Bonny Doon for septic inspection, installation, and plumbing repair"
 description: >-
-  Septic inspection, installation with engineers, and plumbing repair in
-  Bonny Doon. Call 831.225.4344. Quotes are free.
+  Septic inspection, installation with engineers, and plumbing repair for Bonny
+  Doon homes. Call 831.225.4344. Quotes are free.
 eyebrow: "Bonny Doon, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp

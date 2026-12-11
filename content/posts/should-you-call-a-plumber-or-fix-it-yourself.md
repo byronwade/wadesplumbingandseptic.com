@@ -1,9 +1,8 @@
 ---
 title: "Plumber or DIY? How to Decide, Including Permits"
 description: >-
-  Which plumbing repairs homeowners can usually handle, which ones need a
-  plumber, when Santa Cruz County requires a plumbing permit, and what California
-  license rules mean when you hire help.
+  Which plumbing repairs Santa Cruz County homeowners can usually handle, which
+  need a plumber, and when a county permit is required.
 category: Plumbing Tips
 date: "2025-05-20"
 updated: "2026-12-05"

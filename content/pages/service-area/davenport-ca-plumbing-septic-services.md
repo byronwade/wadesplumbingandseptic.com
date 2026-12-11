@@ -2,8 +2,8 @@
 title: "Plumber in Davenport: septic inspection and plumbing repair"
 heroTitle: "Plumber in Davenport for septic inspection, installation, and plumbing repair"
 description: >-
-  Septic inspection, installation with engineers, and plumbing repair in
-  Davenport. Call 831.225.4344. Quotes are free.
+  Septic inspection, installation with engineers, and plumbing repair for
+  Davenport homes. Call 831.225.4344. Quotes are free.
 eyebrow: "Davenport, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp

@@ -1,10 +1,8 @@
 ---
 title: "Septic Tank Care Checklist for Santa Cruz County"
 description: >-
-  A short septic tank care checklist for Santa Cruz County homeowners: EPA
-  inspection intervals, when the tank needs emptying, what never goes down the
-  drain, and drainfield habits. Wade's inspects and installs; it does not pump
-  tanks.
+  A septic tank care checklist for Santa Cruz County homes: EPA inspection
+  intervals, drainfield habits, and what never goes down the drain.
 category: Septic Maintenance
 date: "2025-05-11"
 updated: "2026-12-05"

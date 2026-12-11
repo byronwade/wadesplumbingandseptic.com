@@ -2,8 +2,8 @@
 title: "Plumber in Twin Lakes: plumbing repair"
 heroTitle: "Plumber in Twin Lakes for plumbing repair, water heaters, and sewer laterals"
 description: >-
-  Beach-lot plumbing, water heaters, and sewer laterals in Twin Lakes.
-  Call 831.225.4344. Quotes are free.
+  Beach-lot plumbing, water heaters, and sewer laterals for Twin Lakes homes in
+  Santa Cruz County. Call 831.225.4344. Quotes are free.
 eyebrow: "Twin Lakes, CA"
 order: 50
 image: /images/locations/santa-cruz-plumber.webp

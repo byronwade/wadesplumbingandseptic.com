@@ -1,6 +1,8 @@
 ---
 title: Thank You
-description: Thanks for contacting Wade's Plumbing & Septic. We received your message and will follow up shortly.
+description: >-
+  Thanks for contacting Wade's Plumbing & Septic in Santa Cruz County. We
+  received your message and will follow up during weekday hours.
 eyebrow: Message Received
 image: /images/team/wades-team.webp
 imageAlt: Wade's Plumbing & Septic team

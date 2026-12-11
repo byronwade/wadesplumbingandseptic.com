@@ -24,7 +24,7 @@ const breadcrumbs = rankedArchiveBreadcrumbs("tips", "trending")
 export const metadata: Metadata = buildPageMetadata({
 	title: "Trending Expert Tips",
 	description:
-		"Guides homeowners are reading most right now, ranked by unique views over the last week.",
+		"Santa Cruz County plumbing and septic guides homeowners are reading most this week, ranked by unique views. Quotes are free.",
 	pathname: "/expert-tips/trending",
 	image: "/images/team/byron-working.webp",
 })

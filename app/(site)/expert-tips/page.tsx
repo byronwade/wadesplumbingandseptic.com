@@ -14,7 +14,7 @@ import {
 } from "@/lib/seo"
 
 const description =
-	"Practical plumbing and septic education for Santa Cruz County homeowners from Wade's licensed local team."
+	"Practical plumbing and septic education for Santa Cruz County homeowners from Wade's licensed local team. Quotes are free."
 
 export const metadata: Metadata = buildPageMetadata({
 	title: "Expert Plumbing & Septic Tips",

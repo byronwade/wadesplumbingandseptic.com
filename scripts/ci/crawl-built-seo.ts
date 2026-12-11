@@ -18,6 +18,7 @@ import { weekdayHoursPhrase } from "../../lib/public-facts"
 import { quoteEmailConfigured } from "../../lib/quote-request"
 import {
 	META_DESCRIPTION_MAX,
+	OG_DESCRIPTION_MAX,
 	TITLE_MAX,
 	areaServedDriftIssues,
 	offerCatalogDriftIssues,
@@ -42,6 +43,7 @@ import {
 	headingCount,
 	markdownAlternateHref,
 	metaDescription,
+	ogDescription,
 	pageTitle,
 	resolveInternalHref,
 	visibleFaqHeadings,
@@ -1055,6 +1057,7 @@ async function main() {
 
 		const title = pageTitle(body)
 		const description = metaDescription(body)
+		const socialDescription = ogDescription(body)
 		const canonical = canonicalHref(body)
 		const expectedCanonical = `${expectedUrl}${pathname === "/" ? "" : pathname}`
 		const noindex = robotsNoindex(body)
@@ -1089,6 +1092,15 @@ async function main() {
 			issues.push(
 				`${pathname}: meta description is ${decodedDescription.length} characters`,
 			)
+		if (decodedDescription.endsWith("…") || decodedDescription.endsWith("..."))
+			issues.push(`${pathname}: meta description ends with an ellipsis`)
+		const decodedOg = decodeHtmlText(socialDescription)
+		if (decodedOg && decodedOg.length > OG_DESCRIPTION_MAX)
+			issues.push(
+				`${pathname}: og:description is ${decodedOg.length} characters`,
+			)
+		if (decodedOg.endsWith("…") || decodedOg.endsWith("..."))
+			issues.push(`${pathname}: og:description ends with an ellipsis`)
 		if (!noindex) {
 			if (titles.has(decodedTitle))
 				issues.push(

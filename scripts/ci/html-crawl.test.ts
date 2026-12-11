@@ -15,6 +15,7 @@ import {
 	headingCount,
 	markdownAlternateHref,
 	metaDescription,
+	ogDescription,
 	pageTitle,
 	resolveInternalHref,
 	siteHostKind,
@@ -28,6 +29,7 @@ const sample = `
   <head>
     <title>Drain Cleaning | Wade's Plumbing &amp; Septic</title>
     <meta name="description" content="Drain cleaning in Santa Cruz County.">
+    <meta property="og:description" content="Drain cleaning for Santa Cruz County homes.">
     <link rel="canonical" href="https://www.wadesplumbingandseptic.com/service-offerings/drain-cleaning">
     <script type="application/ld+json">{"@type":"Service"}</script>
   </head>
@@ -48,6 +50,10 @@ test("HTML inventory reads title, description, canonical, links, images, and ids
 		"Drain Cleaning | Wade's Plumbing &amp; Septic",
 	)
 	assert.equal(metaDescription(sample), "Drain cleaning in Santa Cruz County.")
+	assert.equal(
+		ogDescription(sample),
+		"Drain cleaning for Santa Cruz County homes.",
+	)
 	assert.equal(
 		canonicalHref(sample),
 		"https://www.wadesplumbingandseptic.com/service-offerings/drain-cleaning",

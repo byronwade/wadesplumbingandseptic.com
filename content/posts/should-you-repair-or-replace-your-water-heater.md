@@ -1,9 +1,8 @@
 ---
 title: Should You Repair or Replace Your Water Heater?
 description: >-
-  How to decide whether to repair or replace a water heater: the warning signs,
-  what age and repair history tell you, efficient replacement options, the
-  California earthquake strapping rule, and when a plumbing permit is required.
+  How to decide whether to repair or replace a Santa Cruz County water heater,
+  including earthquake strapping and when a permit is required.
 category: Plumbing Tips
 date: "2025-06-17"
 updated: "2026-12-05"

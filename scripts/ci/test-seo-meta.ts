@@ -1,10 +1,15 @@
 import assert from "node:assert/strict"
 import { readdirSync, readFileSync } from "node:fs"
+import path from "node:path"
 
 import matter from "gray-matter"
 
 import { cityServicePages, getCityLocation } from "../../lib/city-service-pages"
+import { plumbingTerms } from "../../lib/glossary/plumbing-terms"
+import { septicTerms } from "../../lib/glossary/septic-terms"
+import { postCategoryDescriptions } from "../../lib/post-categories"
 import { serviceAreaLocations } from "../../lib/service-areas"
+import { serviceCategories } from "../../lib/service-categories"
 import {
 	OG_DESCRIPTION_MAX,
 	META_DESCRIPTION_MAX,
@@ -24,8 +29,30 @@ const og = clampDescription(long, OG_DESCRIPTION_MAX)
 const meta = clampDescription(long, META_DESCRIPTION_MAX)
 assert.ok(og.length <= OG_DESCRIPTION_MAX, `og too long: ${og.length}`)
 assert.ok(meta.length <= META_DESCRIPTION_MAX, `meta too long: ${meta.length}`)
-assert.ok(og.endsWith("…"))
+assert.equal(
+	og,
+	"Licensed plumbing and engineered septic service in Santa Cruz County and selected Santa Clara County communities.",
+)
+assert.equal(
+	meta,
+	"Licensed plumbing and engineered septic service in Santa Cruz County and selected Santa Clara County communities. Clear pricing, no upselling.",
+)
+assert.equal(og.endsWith("…"), false)
+assert.equal(meta.endsWith("…"), false)
 assert.ok(!og.includes("  "))
+
+const noSentence =
+	"Licensed plumbing and engineered septic service across Santa Cruz County homes and selected foothill addresses nearby"
+assert.equal(noSentence.includes("."), false)
+const ogWords = clampDescription(noSentence, OG_DESCRIPTION_MAX)
+assert.ok(ogWords.length <= OG_DESCRIPTION_MAX)
+assert.equal(ogWords.endsWith("…"), false)
+assert.ok(!ogWords.includes("  "))
+
+const giantToken =
+	"SupercalifragilisticexpialidociousPneumonoultramicroscopicsilicovolcanoconiosis"
+assert.ok(giantToken.length > 40)
+assert.ok(clampDescription(giantToken, 40).endsWith("…"))
 
 const short = "Clear pricing, no upselling."
 assert.equal(clampDescription(short, OG_DESCRIPTION_MAX), short)
@@ -135,18 +162,52 @@ assertUnique(
 )
 
 function collectFrontmatter(dir: string) {
-	return readdirSync(dir)
-		.filter((file) => file.endsWith(".md"))
-		.map((file) => {
-			const { data } = matter(readFileSync(`${dir}/${file}`, "utf8"))
-			return {
-				file: `${dir}/${file}`,
-				title: String(data.title ?? "").trim(),
-				description: String(data.description ?? "")
-					.replace(/\s+/g, " ")
-					.trim(),
-			}
+	const rows: Array<{ file: string; title: string; description: string }> = []
+	for (const entry of readdirSync(dir, { withFileTypes: true })) {
+		const full = path.join(dir, entry.name)
+		if (entry.isDirectory()) {
+			rows.push(...collectFrontmatter(full))
+			continue
+		}
+		if (!entry.name.endsWith(".md") || entry.name === "AGENTS.md") continue
+		const { data } = matter(readFileSync(full, "utf8"))
+		rows.push({
+			file: full,
+			title: String(data.title ?? "").trim(),
+			description: String(data.description ?? "")
+				.replace(/\s+/g, " ")
+				.trim(),
 		})
+	}
+	return rows
+}
+
+function assertMetaReady(label: string, description: string) {
+	assert.ok(description, `${label}: missing description`)
+	assert.ok(
+		description.length >= 120 && description.length <= META_DESCRIPTION_MAX,
+		`${label}: description is ${description.length} characters (want 120-${META_DESCRIPTION_MAX})`,
+	)
+	assert.equal(
+		description.endsWith("…") || description.endsWith("..."),
+		false,
+		`${label}: description must not end with an ellipsis`,
+	)
+	assert.equal(
+		clampDescription(description, META_DESCRIPTION_MAX),
+		description,
+		`${label}: meta description was clamped`,
+	)
+	const social = clampDescription(description, OG_DESCRIPTION_MAX)
+	assert.ok(
+		social.length <= OG_DESCRIPTION_MAX,
+		`${label}: og:description is ${social.length} characters`,
+	)
+	assert.equal(
+		social.endsWith("…") || social.endsWith("..."),
+		false,
+		`${label}: og:description ends with an ellipsis`,
+	)
 }
 
 function assertUnique(
@@ -237,6 +298,29 @@ for (const page of cityServicePages) {
 			.includes(page.serviceTitle.split(" ")[0]!.toLowerCase()),
 		title,
 	)
+}
+
+for (const item of collectFrontmatter("content")) {
+	assertMetaReady(item.file, item.description)
+}
+
+for (const page of cityServicePages) {
+	assertMetaReady(
+		`${page.citySlug}/${page.serviceSlug}`,
+		String(page.metaDescription ?? "").trim(),
+	)
+}
+
+for (const term of [...plumbingTerms, ...septicTerms]) {
+	assertMetaReady(`glossary:${term.slug}`, term.shortDefinition)
+}
+
+for (const [slug, description] of Object.entries(postCategoryDescriptions)) {
+	assertMetaReady(`category:${slug}`, description)
+}
+
+for (const [slug, category] of Object.entries(serviceCategories)) {
+	assertMetaReady(`service-category:${slug}`, category.description)
 }
 
 console.log("seo meta helpers ok")

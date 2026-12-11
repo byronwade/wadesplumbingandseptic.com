@@ -2,8 +2,7 @@
 title: Septic Tank Inspection in Santa Cruz County
 description: >-
   Septic tank inspection for Santa Cruz County homes, including sales. Wade's
-  inspects and works with your engineer. We do not pump tanks. Call
-  831.225.4344. Quotes are free.
+  inspects and works with your engineer. We do not pump tanks.
 category: Septic
 order: 2
 featured: true

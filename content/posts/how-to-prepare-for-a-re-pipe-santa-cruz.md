@@ -1,9 +1,8 @@
 ---
 title: How to Prepare Your Santa Cruz County Home for a Re-pipe
 description: >-
-  What a whole-house re-pipe involves for Santa Cruz County homeowners: signs
-  the supply lines are worn out, permits, access, water shutoff, and how to
-  get ready before work starts.
+  What a whole-house re-pipe involves for Santa Cruz County homeowners: worn
+  supply lines, permits, water shutoff, and how to get ready.
 category: Plumbing Tips
 date: "2026-11-24"
 updated: "2026-12-05"

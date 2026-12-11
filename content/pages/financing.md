@@ -2,7 +2,7 @@
 title: Financing Options
 description: >-
   Ask about current payment options when you request a free quote for plumbing
-  or septic work in Santa Cruz County.
+  or septic work in Santa Cruz County. Call 831.225.4344.
 order: 5
 eyebrow: Payment Options
 updated: "2026-11-27"

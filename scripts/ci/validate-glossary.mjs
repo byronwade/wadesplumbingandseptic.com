@@ -132,9 +132,9 @@ for (const file of files) {
 		if (slugs.has(slug)) fail(`${label}: duplicate slug ${slug}`)
 		slugs.add(slug)
 
-		if (shortDefinition.length < 120 || shortDefinition.length > 180) {
+		if (shortDefinition.length < 120 || shortDefinition.length > 155) {
 			fail(
-				`${label}:${slug} shortDefinition length ${shortDefinition.length} (want 120-180)`,
+				`${label}:${slug} shortDefinition length ${shortDefinition.length} (want 120-155)`,
 			)
 		}
 		if (!definition.includes("\n\n")) {

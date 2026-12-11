@@ -3,7 +3,7 @@ title: Commercial Drain Cleaning in Santa Cruz County
 heroTitle: Business Drain Cleaning in Santa Cruz County
 description: >-
   Commercial drain cleaning for restaurants, retail, and offices in Santa Cruz
-  County. Kitchen, restroom, and floor drains. Call 831.225.4344. Quotes are free.
+  County. Kitchen, restroom, and floor drains. Call for a free quote.
 category: Commercial
 order: 21
 featured: true

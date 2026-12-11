@@ -2,7 +2,7 @@
 title: Conventional & Engineered Septic Solutions
 description: >-
   Inspections, repairs, and conventional or engineered septic installs in Santa
-  Cruz County. Call 831.225.4344.
+  Cruz County. Call 831.225.4344. Quotes are free.
 eyebrow: Wade's Core Specialty
 image: /images/work/engineered-septic-hero.webp
 imageAlt: Three-tank engineered septic installation on a hillside

@@ -2,7 +2,7 @@
 title: Plumbing & Septic Service Areas
 description: >-
   Wade's serves Santa Cruz County, selected Los Gatos and Saratoga foothill
-  addresses, and selected Las Lomas addresses.
+  addresses, and selected Las Lomas addresses. Call 831.225.4344.
 eyebrow: Local Coverage
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: Coastal redwoods in the Santa Cruz County service area

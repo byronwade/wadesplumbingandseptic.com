@@ -2,8 +2,8 @@
 title: "Plumber in Las Lomas (selected addresses)"
 heroTitle: "Plumber in Las Lomas for selected Pajaro Valley addresses"
 description: >-
-  Selected Las Lomas addresses only. Plumbing repair and septic work.
-  Confirm the address. Call 831.225.4344.
+  Plumbing repair and septic work for selected Las Lomas addresses only. Confirm
+  the street first. Call 831.225.4344. Quotes are free.
 eyebrow: "Las Lomas, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
