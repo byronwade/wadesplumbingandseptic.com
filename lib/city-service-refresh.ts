@@ -209,6 +209,27 @@ const src = {
 		title: "Rules and Regulations",
 		href: "https://www.slvwd.com/DocumentCenter/View/1875/Rules-and-Regulations-PDF",
 	},
+	slvwdAbout: {
+		publisher: "San Lorenzo Valley Water District",
+		title: "About Us",
+		href: "https://www.slvwd.com/169/About-Us",
+	},
+	slvwdHistory: {
+		publisher: "San Lorenzo Valley Water District",
+		title: "History",
+		href: "https://www.slvwd.com/175/History",
+	},
+	csa07: {
+		publisher: "County of Santa Cruz Public Works",
+		title: "CSA 07 Boulder Creek Sanitation",
+		href: "https://cdi.santacruzcountyca.gov/PublicWorks/SewerWater/CSA07-BoulderCreekSanitation.aspx",
+	},
+	deirUtilities: {
+		publisher: "County of Santa Cruz",
+		title:
+			"Sustainability Update Draft EIR, 4.16 Utilities and Service Systems",
+		href: "https://cdi.santacruzcountyca.gov/Portals/35/CDI/UnifiedPermitCenter/Get%20Involved/CEQA/Sustainability%20Update%20Draft%20EIR/4.16_Utilities%20DEIR.pdf",
+	},
 	usa811: {
 		publisher: "USA North 811",
 		title: "Every Dig. Every Time.",
@@ -1171,6 +1192,8 @@ County Environmental Health lists pumps, valves, lids, risers, and electrical pa
 			src.enhanced,
 			src.countyPermit,
 			src.sccsd,
+			src.slvwdHistory,
+			src.csa07,
 		],
 		metaDescription:
 			"Septic inspection and filter care for Boulder Creek pump and alarm systems. We do not pump tanks. Quotes are free. Call 831.225.4344.",
@@ -1190,6 +1213,9 @@ County Environmental Health requires owners of enhanced treatment or alternative
 			src.enhanced,
 			src.owtsNew,
 			src.lamp,
+			src.slvwdAbout,
+			src.deirUtilities,
+			src.sccsd,
 		],
 		metaDescription:
 			"Septic inspection and filter care for Bonny Doon well-and-septic parcels. We do not pump tanks. Quotes are free. Call 831.225.4344.",
@@ -1214,6 +1240,9 @@ County Environmental Health treats an additional tank or system for an accessory
 			src.owtsRepair,
 			src.svBuilding,
 			src.owtsNew,
+			src.svwd,
+			src.slvwdRules,
+			src.sccsd,
 		],
 		metaDescription:
 			"Septic inspection and filter care for remaining Scotts Valley septic lots. We do not pump tanks. Quotes are free. Call 831.225.4344.",

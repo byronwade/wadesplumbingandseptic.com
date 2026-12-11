@@ -556,7 +556,7 @@ const cityServicePageRows: CityServicePage[] = [
 				question:
 					"What septic report is needed to sell a Scotts Valley home on septic?",
 				answer:
-					"County Environmental Health's Rural Real Estate Sales page covers remaining tanks at transfer. Homes on public sewer are exempt. If the report finds a failure, it must be repaired under a county permit, or buyer and seller file a Transfer of Responsibility so the buyer finishes the work within 90 days of closing. Wade's inspects remaining tanks. Wade's does not pump tanks.",
+					"County Environmental Health's Rural Real Estate Sales page covers remaining tanks at transfer. Homes on public sewer are exempt. If the report finds a failure, the seller repairs it under a county permit before sale, or buyer and seller file a Transfer of Responsibility. The buyer then applies for the repair permit within 30 days of close and finishes the work within 90 days of close. Wade's inspects remaining tanks. Wade's does not pump tanks.",
 			},
 		],
 	},
