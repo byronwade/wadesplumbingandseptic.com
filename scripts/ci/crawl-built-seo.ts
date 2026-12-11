@@ -5,6 +5,7 @@ import path from "node:path"
 import matter from "gray-matter"
 
 import { contactInfo } from "../../lib/contact"
+import { htmlIncludesGa4Tag } from "../../lib/ga"
 import {
 	RECENT_GUIDE_COUNT,
 	extractLlmsSitePaths,
@@ -796,6 +797,16 @@ async function main() {
 			issues.push(
 				`${pathname}: homepage <select> pulls a client island; symptom rows must stay plain links`,
 			)
+		}
+		if (!htmlIncludesGa4Tag(body)) {
+			issues.push(
+				`${pathname}: missing GA4 measurement ID G-0XZEMVRJF1 or gtag.js loader`,
+			)
+		}
+		for (const src of blockingScriptSrcs(body)) {
+			if (/googletagmanager\.com\/gtag\/js/i.test(src)) {
+				issues.push(`${pathname}: GA4 gtag loader is render-blocking (${src})`)
+			}
 		}
 		if (
 			(pathname === "/expert-tips" ||

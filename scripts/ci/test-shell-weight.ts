@@ -122,6 +122,10 @@ assert.ok(
 	"The root layout must mount the office-hours boot script so open/closed status works without a React island.",
 )
 assert.ok(
+	reached.includes("components/google-analytics.tsx"),
+	"The root layout must mount GoogleAnalytics so every page loads GA4.",
+)
+assert.ok(
 	reached.includes("components/problem-finder.tsx"),
 	"Homepage symptom links must be a server component in the first-load graph so they stay crawlable without a client island.",
 )

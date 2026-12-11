@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next"
 
 import { AppCommandShell } from "@/components/app-command-shell"
+import { GoogleAnalytics } from "@/components/google-analytics"
 import { JsonLd } from "@/components/json-ld"
 import { OfficeHoursScript } from "@/components/office-hours-script"
 import { ThemeScript } from "@/components/theme-script"
@@ -92,6 +93,7 @@ export default function RootLayout({
 				*/}
 				<JsonLd data={[websiteJsonLd(), localBusinessJsonLd()]} />
 				<OfficeHoursScript />
+				<GoogleAnalytics />
 				<AppCommandShell />
 			</body>
 		</html>

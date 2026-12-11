@@ -1,0 +1,180 @@
+import assert from "node:assert/strict"
+import { readFileSync } from "node:fs"
+import { join } from "node:path"
+import test from "node:test"
+import { createElement } from "react"
+import { renderToStaticMarkup } from "react-dom/server"
+
+import { GoogleAnalytics } from "../../components/google-analytics"
+import { contactInfo } from "../../lib/contact"
+import {
+	DEFAULT_GA_MEASUREMENT_ID,
+	gaLoaderSrc,
+	htmlIncludesGa4Tag,
+	resolveGaMeasurementId,
+} from "../../lib/ga"
+import {
+	leadEventFromAnchorHref,
+	leadEventFromFormAction,
+	leadEventFromFormSubmit,
+	sendGaLeadEvent,
+	type GaLeadEvent,
+} from "../../lib/ga-lead-events"
+import { siteConfig } from "../../lib/site"
+
+const root = join(__dirname, "../..")
+
+test("production measurement ID is hardcoded and env override is optional", () => {
+	assert.equal(DEFAULT_GA_MEASUREMENT_ID, "G-0XZEMVRJF1")
+	assert.equal(resolveGaMeasurementId(undefined), DEFAULT_GA_MEASUREMENT_ID)
+	assert.equal(resolveGaMeasurementId(""), DEFAULT_GA_MEASUREMENT_ID)
+	assert.equal(resolveGaMeasurementId("   "), DEFAULT_GA_MEASUREMENT_ID)
+	assert.equal(resolveGaMeasurementId("G-TESTONLY"), "G-TESTONLY")
+	assert.equal(
+		gaLoaderSrc(DEFAULT_GA_MEASUREMENT_ID),
+		`https://www.googletagmanager.com/gtag/js?id=${DEFAULT_GA_MEASUREMENT_ID}`,
+	)
+})
+
+test("root layout mounts GoogleAnalytics", () => {
+	const layout = readFileSync(join(root, "app/layout.tsx"), "utf8")
+	assert.match(layout, /from "@\/components\/google-analytics"/)
+	assert.match(layout, /<GoogleAnalytics\s*\/>/)
+})
+
+test("rendered GoogleAnalytics includes the async gtag loader and measurement ID", () => {
+	const html = renderToStaticMarkup(createElement(GoogleAnalytics))
+	assert.ok(
+		htmlIncludesGa4Tag(html),
+		`expected GA4 tag in rendered layout, got: ${html}`,
+	)
+	assert.ok(html.includes(gaLoaderSrc(DEFAULT_GA_MEASUREMENT_ID)), html)
+	assert.match(
+		html,
+		/<script async="" src="https:\/\/www\.googletagmanager\.com\/gtag\/js\?id=G-0XZEMVRJF1"/,
+	)
+	assert.doesNotMatch(html, /beforeInteractive/)
+	assert.match(html, /gtag\('config','G-0XZEMVRJF1'\)/)
+})
+
+test("htmlIncludesGa4Tag fails when the loader or ID is missing", () => {
+	assert.equal(htmlIncludesGa4Tag(""), false)
+	assert.equal(htmlIncludesGa4Tag("G-0XZEMVRJF1"), false)
+	assert.equal(
+		htmlIncludesGa4Tag("https://www.googletagmanager.com/gtag/js"),
+		false,
+	)
+	assert.equal(
+		htmlIncludesGa4Tag(
+			`<script src="https://www.googletagmanager.com/gtag/js?id=${DEFAULT_GA_MEASUREMENT_ID}" async></script>`,
+		),
+		true,
+	)
+})
+
+test("delegated lead events cover tel, mailto, /review, and the quote form", () => {
+	assert.deepEqual(leadEventFromAnchorHref(contactInfo.phoneHref), {
+		name: "phone_call_click",
+		params: undefined,
+	})
+	assert.deepEqual(leadEventFromAnchorHref("TEL:+18312254344"), {
+		name: "phone_call_click",
+		params: undefined,
+	})
+	assert.deepEqual(leadEventFromAnchorHref(contactInfo.emailHref), {
+		name: "email_click",
+		params: undefined,
+	})
+	assert.deepEqual(leadEventFromAnchorHref("/review"), {
+		name: "generate_lead",
+		params: { method: "review" },
+	})
+	assert.deepEqual(
+		leadEventFromAnchorHref(`${siteConfig.url}/review?source=footer`),
+		{ name: "generate_lead", params: { method: "review" } },
+	)
+	assert.deepEqual(leadEventFromFormAction("/api/quote"), {
+		name: "generate_lead",
+		params: { method: "form" },
+	})
+	assert.deepEqual(
+		leadEventFromFormAction("https://example.com/search", "Free quote request"),
+		{ name: "generate_lead", params: { method: "form" } },
+	)
+	assert.deepEqual(leadEventFromFormSubmit("/api/quote", null, false), {
+		name: "generate_lead",
+		params: { method: "form" },
+	})
+	assert.equal(leadEventFromFormSubmit("/api/quote", null, true), null)
+})
+
+test("lead events ignore unrelated links and never include PII params", () => {
+	assert.equal(leadEventFromAnchorHref("/contact"), null)
+	assert.equal(leadEventFromAnchorHref("/testimonials"), null)
+	assert.equal(leadEventFromAnchorHref(siteConfig.googleReviewUrl), null)
+	assert.equal(leadEventFromAnchorHref(siteConfig.googleBusinessUrl), null)
+	assert.equal(leadEventFromFormAction("/search"), null)
+	assert.equal(leadEventFromFormAction(null), null)
+	assert.equal(leadEventFromAnchorHref(" "), null)
+
+	const events: GaLeadEvent[] = [
+		leadEventFromAnchorHref(contactInfo.phoneHref)!,
+		leadEventFromAnchorHref(contactInfo.emailHref)!,
+		leadEventFromAnchorHref("/review")!,
+		leadEventFromFormAction("/api/quote")!,
+	]
+	for (const event of events) {
+		const encoded = JSON.stringify(event)
+		assert.doesNotMatch(encoded, /831\.225\.4344|\+18312254344/)
+		assert.doesNotMatch(encoded, /support@wadesinc\.io/)
+		assert.doesNotMatch(encoded, /mailto:/i)
+		assert.doesNotMatch(encoded, /tel:/i)
+	}
+})
+
+test("sendGaLeadEvent forwards names and method only", () => {
+	const calls: unknown[][] = []
+	const runtime = globalThis as unknown as {
+		window?: { gtag?: (...args: unknown[]) => void }
+	}
+	const previous = runtime.window
+	runtime.window = {
+		gtag: (...args: unknown[]) => {
+			calls.push(args)
+		},
+	}
+	try {
+		sendGaLeadEvent({ name: "phone_call_click", params: undefined })
+		sendGaLeadEvent({
+			name: "generate_lead",
+			params: { method: "form" },
+		})
+	} finally {
+		runtime.window = previous
+	}
+	assert.deepEqual(calls, [
+		["event", "phone_call_click"],
+		["event", "generate_lead", { method: "form" }],
+	])
+})
+
+test("quote form fires generate_lead only after a successful API response", () => {
+	const source = readFileSync(join(root, "components/quote-form.tsx"), "utf8")
+	assert.match(source, /from "@\/lib\/ga-lead-events"/)
+	assert.match(source, /sendGaLeadEvent\(QUOTE_FORM_LEAD_EVENT\)/)
+	const successIndex = source.indexOf('setStatus("success")')
+	const sendIndex = source.indexOf("sendGaLeadEvent(QUOTE_FORM_LEAD_EVENT)")
+	assert.ok(successIndex !== -1 && sendIndex > successIndex)
+})
+
+test("privacy policy states Google Analytics cookies measure traffic", () => {
+	const privacy = readFileSync(
+		join(root, "content/pages/privacy-policy.md"),
+		"utf8",
+	)
+	assert.match(privacy, /Google Analytics cookies to measure traffic/)
+	assert.doesNotMatch(
+		privacy,
+		/remarketing|advertising cookie|ad personalization/i,
+	)
+})
