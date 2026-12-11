@@ -113,6 +113,8 @@ export function ContentPage({
 		isFaq ||
 		document.slug === "contact" ||
 		document.slug === "about-us" ||
+		document.slug === "maintenance-guide" ||
+		document.slug === "septic-solutions" ||
 		document.slug.startsWith("compare/")
 	const answerPlace = isServiceArea
 		? cityNameFromServiceArea(document)

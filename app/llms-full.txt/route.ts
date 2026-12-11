@@ -9,8 +9,11 @@ import {
 	llmsFullFromMarkdownTwin,
 	llmsFullGlossaryTermSection,
 	llmsFullHomeownerGuidePathnames,
+	llmsFullBlogGuideSection,
+	llmsFullHomeownerGuideSection,
 	llmsFullPageSlugs,
 	llmsFullSection,
+	llmsFullServiceSection,
 	llmsFullTownGuideSection,
 	llmsLinkLine,
 	markdownPageUrl,
@@ -30,6 +33,16 @@ import { siteConfig } from "@/lib/site"
 async function sectionFromMarkdownTwin(pathname: string) {
 	const twin = await markdownForPathname(pathname)
 	return twin ? llmsFullFromMarkdownTwin(twin.body) : null
+}
+
+async function homeownerGuideSectionFromMarkdownTwin(pathname: string) {
+	const twin = await markdownForPathname(pathname)
+	return twin ? llmsFullHomeownerGuideSection(twin.body) : null
+}
+
+async function blogGuideSectionFromMarkdownTwin(pathname: string) {
+	const twin = await markdownForPathname(pathname)
+	return twin ? llmsFullBlogGuideSection(twin.body) : null
 }
 
 async function glossaryTermSectionFromMarkdownTwin(pathname: string) {
@@ -56,7 +69,7 @@ export async function GET() {
 	})
 
 	const serviceSections = services.map((service) =>
-		llmsFullSection(
+		llmsFullServiceSection(
 			service,
 			`${siteConfig.url}/service-offerings/${service.slug}`,
 		),
@@ -95,7 +108,9 @@ export async function GET() {
 	const aboutSections = presentSections(
 		await Promise.all(
 			llmsFullAboutPathnames.map((pathname) =>
-				sectionFromMarkdownTwin(pathname),
+				pathname === "/septic-solutions"
+					? homeownerGuideSectionFromMarkdownTwin(pathname)
+					: sectionFromMarkdownTwin(pathname),
 			),
 		),
 	)
@@ -109,7 +124,7 @@ export async function GET() {
 	const homeownerGuideSections = presentSections(
 		await Promise.all(
 			llmsFullHomeownerGuidePathnames.map((pathname) =>
-				sectionFromMarkdownTwin(pathname),
+				homeownerGuideSectionFromMarkdownTwin(pathname),
 			),
 		),
 	)
@@ -132,12 +147,16 @@ export async function GET() {
 
 	const recentGuideSections = presentSections(
 		await Promise.all(
-			recentGuides.map((guide) => sectionFromMarkdownTwin(`/${guide.slug}`)),
+			recentGuides.map((guide) =>
+				blogGuideSectionFromMarkdownTwin(`/${guide.slug}`),
+			),
 		),
 	)
 	const remainingGuideSections = presentSections(
 		await Promise.all(
-			remainingGuides.map((guide) => sectionFromMarkdownTwin(`/${guide.slug}`)),
+			remainingGuides.map((guide) =>
+				blogGuideSectionFromMarkdownTwin(`/${guide.slug}`),
+			),
 		),
 	)
 

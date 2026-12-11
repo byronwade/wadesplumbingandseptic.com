@@ -12,8 +12,10 @@ import {
 } from "../../lib/content-conversion"
 import {
 	articleJsonLd,
+	clampDescription,
 	extractFaqPairs,
 	faqPageJsonLd,
+	META_DESCRIPTION_MAX,
 	serviceJsonLd,
 } from "../../lib/seo"
 import { siteConfig } from "../../lib/site"
@@ -197,4 +199,74 @@ test("about-us FAQPage markdown includes the visible commercial questions", () =
 		pairs.some((pair) => /commercial work/i.test(pair.question)),
 		pairs.map((pair) => pair.question).join(" | "),
 	)
+})
+
+const bestGuidePages = [
+	"content/pages/compare/conventional-vs-engineered-septic.md",
+	"content/pages/compare/hydro-jetting-vs-snaking.md",
+	"content/pages/compare/repair-vs-replace-water-heater.md",
+	"content/pages/maintenance-guide.md",
+	"content/pages/septic-solutions.md",
+] as const
+
+test("Best guides pages have FAQPage-ready pairs, Sources, and complete meta", () => {
+	const seen = new Set<string>()
+	for (const file of bestGuidePages) {
+		const raw = fs.readFileSync(file, "utf8")
+		const { data, content } = matter(raw)
+		const slug = file.replace(/^content\/pages\//, "").replace(/\.md$/, "")
+		const body = faqMarkdownForPage(content, slug)
+		assert.ok(body, `${file}: missing FAQ heading`)
+		const pairs = extractFaqPairs(body)
+		assert.ok(
+			pairs.length >= 4 && pairs.length <= 8,
+			`${file}: expected 4 to 8 FAQs, got ${pairs.length}`,
+		)
+		for (const pair of pairs) {
+			assert.ok(pair.question.endsWith("?"), `${file}: ${pair.question}`)
+			assert.ok(
+				pair.answer.length > 20,
+				`${file}: thin answer ${pair.question}`,
+			)
+		}
+		assert.match(content, /^## Sources\s*$/m, `${file}: missing ## Sources`)
+		const sourceLines = content.match(/^- .+\(https?:\/\/.+\)$/gm) ?? []
+		assert.ok(
+			sourceLines.length >= 4,
+			`${file}: expected at least 4 Sources, got ${sourceLines.length}`,
+		)
+		const description = String(data.description ?? "")
+			.replace(/\s+/g, " ")
+			.trim()
+		assert.ok(description, `${file}: missing description`)
+		assert.ok(
+			description.length <= META_DESCRIPTION_MAX,
+			`${file}: description is ${description.length} characters`,
+		)
+		assert.equal(
+			description.endsWith("…") || description.endsWith("..."),
+			false,
+			`${file}: description must not end with an ellipsis`,
+		)
+		assert.equal(
+			clampDescription(description, META_DESCRIPTION_MAX),
+			description,
+			`${file}: description was clamped`,
+		)
+		const key = description.toLowerCase()
+		assert.equal(seen.has(key), false, `${file}: duplicate description`)
+		seen.add(key)
+		if (/septic tank/i.test(content)) {
+			assert.match(
+				content,
+				/Wade's does not pump tanks/i,
+				`${file}: must say Wade's does not pump tanks`,
+			)
+		}
+		assert.doesNotMatch(
+			content,
+			/Satisfaction guaranteed|Since 2005|Fast response/,
+		)
+		assert.doesNotMatch(content, /\b24\/7\b|after-hours|emergency service/i)
+	}
 })

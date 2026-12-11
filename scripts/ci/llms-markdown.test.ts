@@ -630,3 +630,132 @@ test("llms-full.txt copies unique city-service narrative for every page", async 
 		`llms-full.txt is ${Buffer.byteLength(body, "utf8")} bytes; stay under 1.6 MB`,
 	)
 })
+
+test("repeated boilerplate drop keeps FAQs and Sources", async () => {
+	const { repeatedBoilerplateNarrativeMarkdown } =
+		await import("../../lib/llms")
+	const narrative = repeatedBoilerplateNarrativeMarkdown(`Intro stays.
+
+## Frequently Asked Questions
+
+### When is snaking enough?
+
+When one fixture is slow.
+
+## Sources
+
+- County example source
+
+## Related services
+
+- Drain cleaning
+
+## Serving Santa Cruz County, CA
+
+Call for a free quote.
+
+## Ready for a free quote?
+
+Call.
+`)
+	assert.ok(narrative.includes("Intro stays."))
+	assert.ok(narrative.includes("## Frequently Asked Questions"))
+	assert.ok(narrative.includes("When is snaking enough?"))
+	assert.ok(narrative.includes("## Sources"))
+	assert.ok(narrative.includes("County example source"))
+	assert.equal(narrative.includes("Related services"), false)
+	assert.equal(narrative.includes("Serving Santa Cruz County"), false)
+	assert.equal(narrative.includes("Ready for a free quote"), false)
+})
+
+test("service narrative keeps FAQs and drops Sources", async () => {
+	const { serviceNarrativeMarkdown } = await import("../../lib/llms")
+	const narrative = serviceNarrativeMarkdown(`Hydro jetting scours the pipe.
+
+## Frequently Asked Questions
+
+### When is hydro jetting the right fix?
+
+When the pipe is intact.
+
+## Sources
+
+- County example source
+
+## Serving Santa Cruz County, CA
+
+Call.
+`)
+	assert.ok(narrative.includes("Hydro jetting scours the pipe."))
+	assert.ok(narrative.includes("When is hydro jetting the right fix?"))
+	assert.equal(narrative.includes("## Sources"), false)
+	assert.equal(narrative.includes("County example source"), false)
+	assert.equal(narrative.includes("Serving Santa Cruz County"), false)
+})
+
+test("llms-full.txt keeps Best guides FAQs and Sources without Related services", async () => {
+	const { GET } = await import("../../app/llms-full.txt/route")
+	const { llmsFullHomeownerGuidePathnames } = await import("../../lib/llms")
+	const { siteConfig } = await import("../../lib/site")
+	const response: Response = await GET()
+	const body = await response.text()
+	const compareStart = body.indexOf("# Compare and maintenance")
+	const compareEnd = body.indexOf("# Local service guides")
+	assert.ok(compareStart >= 0, "missing # Compare and maintenance")
+	assert.ok(compareEnd > compareStart, "missing # Local service guides")
+	const compareSection = body.slice(compareStart, compareEnd)
+	for (const pathname of llmsFullHomeownerGuidePathnames) {
+		assert.ok(
+			compareSection.includes(`Source: ${siteConfig.url}${pathname}`),
+			pathname,
+		)
+	}
+	assert.ok(compareSection.includes("Frequently Asked Questions"))
+	assert.ok(compareSection.includes("### Sources"))
+	assert.equal(compareSection.includes("Related services"), false)
+	assert.equal(compareSection.includes("Ready for a free quote"), false)
+	const aboutStart = body.indexOf("# About and policies")
+	const aboutEnd = body.indexOf("# Glossary")
+	assert.ok(aboutStart >= 0 && aboutEnd > aboutStart)
+	const aboutSection = body.slice(aboutStart, aboutEnd)
+	assert.ok(aboutSection.includes(`Source: ${siteConfig.url}/septic-solutions`))
+	assert.ok(aboutSection.includes("What septic work does Wade's do"))
+	assert.equal(
+		aboutSection.includes("## Related services") ||
+			aboutSection.includes("### Related services"),
+		false,
+		"septic-solutions Related services should be dropped",
+	)
+	const servicesStart = body.indexOf("\n# Services\n")
+	assert.ok(servicesStart >= 0, "missing # Services")
+	const servicesSection = body.slice(servicesStart)
+	assert.equal(
+		servicesSection.includes("Serving Santa Cruz County, CA"),
+		false,
+		"service Serving blocks should be dropped",
+	)
+	assert.equal(
+		servicesSection.includes("### Sources"),
+		false,
+		"repeated service Sources lists should be dropped",
+	)
+	const recentStart = body.indexOf("# Recent guides")
+	const remainingStart = body.indexOf("\n# Guides\n")
+	assert.ok(recentStart >= 0 && remainingStart > recentStart)
+	const recentSection = body.slice(recentStart, remainingStart)
+	const remainingSection = body.slice(remainingStart, compareStart)
+	assert.equal(
+		recentSection.includes("### Sources"),
+		false,
+		"repeated Expert Tips Sources lists should be dropped",
+	)
+	assert.equal(
+		remainingSection.includes("### Sources"),
+		false,
+		"repeated Expert Tips Sources lists should be dropped",
+	)
+	assert.ok(
+		Buffer.byteLength(body, "utf8") < 1_600_000,
+		`llms-full.txt is ${Buffer.byteLength(body, "utf8")} bytes; stay under 1.6 MB`,
+	)
+})
