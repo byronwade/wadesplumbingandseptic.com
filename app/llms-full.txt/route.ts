@@ -1,10 +1,12 @@
 import { cityServicePages, cityServicePath } from "@/lib/city-service-pages"
 import { getAllRoutes } from "@/lib/content"
+import { getAllGlossaryEntries, glossaryTermPath } from "@/lib/glossary"
 import {
 	llmsBusinessSummary,
 	llmsFullAboutPathnames,
 	llmsFullCategoryArchivePathnames,
 	llmsFullFromMarkdownTwin,
+	llmsFullGlossaryTermSection,
 	llmsFullHomeownerGuidePathnames,
 	llmsFullPageSlugs,
 	llmsFullSection,
@@ -27,6 +29,11 @@ import { siteConfig } from "@/lib/site"
 async function sectionFromMarkdownTwin(pathname: string) {
 	const twin = await markdownForPathname(pathname)
 	return twin ? llmsFullFromMarkdownTwin(twin.body) : null
+}
+
+async function glossaryTermSectionFromMarkdownTwin(pathname: string) {
+	const twin = await markdownForPathname(pathname)
+	return twin ? llmsFullGlossaryTermSection(twin.body) : null
 }
 
 function presentSections(sections: Array<string | null>) {
@@ -102,6 +109,14 @@ export async function GET() {
 	)
 
 	const glossarySection = await sectionFromMarkdownTwin("/glossary")
+	const glossaryEntries = await getAllGlossaryEntries()
+	const glossaryTermSections = presentSections(
+		await Promise.all(
+			glossaryEntries.map(({ topic, term }) =>
+				glossaryTermSectionFromMarkdownTwin(glossaryTermPath(topic, term.slug)),
+			),
+		),
+	)
 
 	const recentGuides = selectRecentGuides(posts)
 	const recentSlugs = new Set(recentGuides.map((guide) => guide.slug))
@@ -138,6 +153,8 @@ ${categoryArchiveSections.join("\n\n")}
 # Glossary
 
 ${glossarySection ?? ""}
+
+${glossaryTermSections.join("\n\n")}
 
 # Recent guides
 

@@ -647,6 +647,37 @@ async function main() {
 		llmsFull.body.includes("Seabright"),
 		"llms-full.txt should include Santa Cruz Seabright copy",
 	)
+	const glossaryTermSources = [
+		...llmsFull.body.matchAll(
+			/^Source: https:\/\/www\.wadesplumbingandseptic\.com\/glossary\/(?:plumbing|septic)\/[a-z0-9-]+$/gm,
+		),
+	]
+	assert.equal(
+		glossaryTermSources.length,
+		95,
+		"llms-full.txt should copy all 95 glossary term pages",
+	)
+	assert.equal(
+		[...llmsFull.body.matchAll(/^### Santa Cruz County$/gm)].length,
+		95,
+		"llms-full.txt should keep Santa Cruz County copy on every glossary term",
+	)
+	assert.ok(
+		llms.body.includes("## Plumbing glossary"),
+		"llms.txt should list plumbing glossary terms",
+	)
+	assert.ok(
+		llms.body.includes("## Septic glossary"),
+		"llms.txt should list septic glossary terms",
+	)
+	assert.ok(
+		llms.body.includes("/glossary/plumbing/abs-pipe.md"),
+		"llms.txt should list a plumbing glossary term markdown twin",
+	)
+	assert.ok(
+		llms.body.includes("/glossary/septic/advanced-treatment-unit.md"),
+		"llms.txt should list a septic glossary term markdown twin",
+	)
 	assert.ok(
 		llms.body.includes("Base URL: https://www.wadesplumbingandseptic.com/"),
 		"llms.txt should advertise the v2.1 Base URL",

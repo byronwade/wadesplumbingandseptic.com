@@ -233,6 +233,18 @@ test("llms.txt file lists point at markdown copies", async () => {
 	assert.ok(body.includes(markdownPageUrl("/service-category/commercial")))
 	assert.ok(body.includes(markdownPageUrl("/testimonials")))
 	assert.ok(body.includes(markdownPageUrl("/insurance-claims")))
+	assert.ok(body.includes("## Plumbing glossary"))
+	assert.ok(body.includes("## Septic glossary"))
+	const { getAllGlossaryEntries, glossaryTermPath } =
+		await import("../../lib/glossary")
+	const glossaryEntries = await getAllGlossaryEntries()
+	assert.equal(glossaryEntries.length, 95, "expected 95 glossary terms")
+	for (const { topic, term } of glossaryEntries) {
+		assert.ok(
+			body.includes(markdownPageUrl(glossaryTermPath(topic, term.slug))),
+			`llms.txt glossary term ${term.slug}`,
+		)
+	}
 	const { guideCategorySlugs } = await import("../../lib/guide-categories")
 	for (const slug of guideCategorySlugs) {
 		assert.ok(
@@ -250,6 +262,46 @@ test("llms.txt file lists point at markdown copies", async () => {
 	assert.equal(body.includes(markdownPageUrl("/terms-of-service")), false)
 })
 
+test("glossary term narrative keeps local copy and drops related lists", async () => {
+	const { glossaryTermNarrativeMarkdown } = await import("../../lib/llms")
+	const narrative = glossaryTermNarrativeMarkdown(`# ATU: Septic Glossary
+
+Source: https://www.wadesplumbingandseptic.com/glossary/septic/atu
+
+A secondary treatment unit.
+
+Also known as: ATU
+
+## Definition
+
+Treats wastewater beyond primary settling.
+
+## Santa Cruz County
+
+Coastal lots often need extra treatment.
+
+## Homeowner tip
+
+Keep the service contract current.
+
+## Related services
+
+- [Engineered Septic System Installation](https://www.wadesplumbingandseptic.com/service-offerings/engineered-septic-system-installation.md)
+
+## Related terms
+
+- [Effluent](https://www.wadesplumbingandseptic.com/glossary/septic/effluent.md)
+`)
+	assert.ok(narrative.includes("# ATU: Septic Glossary"))
+	assert.ok(narrative.includes("## Santa Cruz County"))
+	assert.ok(narrative.includes("Coastal lots often need extra treatment."))
+	assert.ok(narrative.includes("Keep the service contract current."))
+	assert.ok(narrative.includes("Also known as: ATU"))
+	assert.equal(narrative.includes("Related services"), false)
+	assert.equal(narrative.includes("Related terms"), false)
+	assert.equal(narrative.includes("Engineered Septic"), false)
+})
+
 test("llms-full.txt copies the glossary hub and every guide markdown twin", async () => {
 	const { GET } = await import("../../app/llms-full.txt/route")
 	const { getAllGlossaryEntries, glossaryTermPath } =
@@ -263,14 +315,61 @@ test("llms-full.txt copies the glossary hub and every guide markdown twin", asyn
 	assert.ok(body.includes("# Glossary"))
 	assert.ok(body.includes(`Source: ${siteConfig.url}/glossary`))
 	const glossaryEntries = await getAllGlossaryEntries()
-	assert.ok(glossaryEntries.length > 0, "expected glossary terms")
+	assert.equal(glossaryEntries.length, 95, "expected 95 glossary terms")
+	const glossaryStart = body.indexOf("# Glossary")
+	const glossaryEnd = body.indexOf("# Recent guides")
+	assert.ok(glossaryStart >= 0, "missing # Glossary")
+	assert.ok(
+		glossaryEnd > glossaryStart,
+		"missing # Recent guides after glossary",
+	)
+	const glossarySection = body.slice(glossaryStart, glossaryEnd)
 	for (const { topic, term } of glossaryEntries) {
 		assert.ok(body.includes(`[${term.term}](`), `glossary term ${term.slug}`)
 		assert.ok(
 			body.includes(markdownPageUrl(glossaryTermPath(topic, term.slug))),
 			`glossary term link ${term.slug}`,
 		)
+		assert.ok(
+			glossarySection.includes(
+				`Source: ${siteConfig.url}${glossaryTermPath(topic, term.slug)}`,
+			),
+			`glossary term body ${term.slug}`,
+		)
+		assert.ok(
+			glossarySection.includes(term.localContext),
+			`glossary term Santa Cruz County copy ${term.slug}`,
+		)
+		assert.ok(
+			glossarySection.includes(term.homeownerTip),
+			`glossary term homeowner tip ${term.slug}`,
+		)
 	}
+	assert.equal(
+		[...glossarySection.matchAll(/^### Santa Cruz County$/gm)].length,
+		95,
+		"each glossary term should keep its Santa Cruz County heading",
+	)
+	assert.equal(
+		[...glossarySection.matchAll(/^### Definition$/gm)].length,
+		95,
+		"each glossary term should keep its Definition heading",
+	)
+	assert.equal(
+		[...glossarySection.matchAll(/^### Homeowner tip$/gm)].length,
+		95,
+		"each glossary term should keep its Homeowner tip heading",
+	)
+	assert.equal(
+		glossarySection.includes("### Related services"),
+		false,
+		"glossary term related-service lists should be dropped",
+	)
+	assert.equal(
+		glossarySection.includes("### Related terms"),
+		false,
+		"glossary term related-term lists should be dropped",
+	)
 	const { posts } = await getAllRoutes()
 	const guides = selectIndexableGuides(posts)
 	assert.ok(guides.length > 0, "expected indexable guides")

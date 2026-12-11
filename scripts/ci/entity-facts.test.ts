@@ -339,6 +339,18 @@ test("llms-full.txt carries the summary, every service and the key pages", async
 		assert.ok(!lines.includes(`Source: ${siteConfig.url}/${slug}`), slug)
 	assert.ok(body.includes("# Glossary"))
 	assert.ok(body.includes(`Source: ${siteConfig.url}/glossary`))
+	const { getAllGlossaryEntries, glossaryTermPath } =
+		await import("../../lib/glossary")
+	const glossaryEntries = await getAllGlossaryEntries()
+	assert.equal(glossaryEntries.length, 95, "expected 95 glossary terms")
+	for (const { topic, term } of glossaryEntries) {
+		assert.ok(
+			body.includes(
+				`Source: ${siteConfig.url}${glossaryTermPath(topic, term.slug)}`,
+			),
+			`llms-full glossary term ${term.slug}`,
+		)
+	}
 	assert.ok(body.includes("# Recent guides"))
 	assert.ok(body.includes("# Guides"))
 	assert.ok(body.includes("# Service areas"))
