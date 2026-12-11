@@ -55,7 +55,7 @@ async function main() {
 		}
 
 		const banned =
-			/\u2014|\u2013|Effortless|Optimize Your|Top-Quality|Ensure Optimal|24\/7|emergency line|after-hours emergency/i
+			/\u2014|\u2013|Effortless|Optimize Your|Top-Quality|Ensure Optimal|24\/7|emergency line|after-hours emergency|unusually green patches|lush grass/i
 		const haystack = [
 			page.serviceTitle,
 			page.localAngle,
@@ -73,8 +73,19 @@ async function main() {
 		].join("\n")
 		if (banned.test(haystack)) {
 			errors.push(
-				`${key}: banned dash, spammy phrase, or 24/7/emergency-line claim`,
+				`${key}: banned dash, spammy phrase, lush-grass symptom, or 24/7/emergency-line claim`,
 			)
+		}
+
+		if (page.serviceSlug === "septic-tank-maintenance-and-care") {
+			const saleParagraph =
+				"Since July 1, 2023, Santa Cruz County requires a septic tank inspection report"
+			const saleCount = haystack.split(saleParagraph).length - 1
+			if (saleCount > 1) {
+				errors.push(
+					`${key}: county-sale paragraph appears ${saleCount} times; keep one instance`,
+				)
+			}
 		}
 
 		if (page.metaDescription) {
@@ -133,6 +144,11 @@ async function main() {
 		"bonny-doon/engineered-septic-system-installation",
 		"ben-lomond/engineered-septic-system-installation",
 		"santa-cruz/water-heater-installation",
+		"ben-lomond/septic-tank-maintenance-and-care",
+		"felton/septic-tank-maintenance-and-care",
+		"boulder-creek/septic-tank-maintenance-and-care",
+		"bonny-doon/septic-tank-maintenance-and-care",
+		"scotts-valley/septic-tank-maintenance-and-care",
 	]
 	for (const key of deepRefresh) {
 		const page = cityServicePages.find(

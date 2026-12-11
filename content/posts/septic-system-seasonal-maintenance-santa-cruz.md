@@ -47,7 +47,7 @@ Our [rainy season septic and drain prep guide](/rainy-season-septic-and-drain-pr
 
 ## Spring: check how the system came through the winter
 
-- **Walk the drainfield.** Look for soggy spots, odors or unusually green patches once the rain stops.
+- **Walk the drainfield.** Look for soggy ground, odor or surfacing water once the rain stops.
 - **Repair erosion and bare spots.** Reseed bare soil over the tank and drainfield with grass, which EPA recommends after flooding. Grass cover helps protect the drainfield.
 - **Schedule any repairs that waited for drier ground.** County rules call for bare soil from septic installation work done between October 15 and April 15 to be seeded and mulched or otherwise protected, and Environmental Health will not final a permit in that period until erosion control is in place.
 

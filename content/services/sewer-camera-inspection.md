@@ -24,7 +24,7 @@ Typical camera work includes:
 - Recurring clogs after snaking or [hydro jetting](/service-offerings/hydro-jetting)
 - Gurgling in more than one fixture
 - Odors at a floor drain or in the yard along the sewer path
-- Wet spots or unusually green patches over the buried line
+- Soggy ground, odor, or surfacing water over the buried line
 - A sale, remodel, or landscaping job that needs the line documented first
 - Deciding whether [pipe repair](/service-offerings/pipe-repair-and-replacement) or [trenchless replacement](/service-offerings/trenchless-sewer-line-replacement) is the honest next step
 
