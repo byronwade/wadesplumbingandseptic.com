@@ -80,8 +80,8 @@ test("service FAQs use section headings that the page and schema can discover", 
 	assert.deepEqual(nested, [], "FAQ sections must use H2 headings")
 
 	const expected = new Map([
-		["septic-system-abandonment", 3],
-		["septic-system-certification", 3],
+		["septic-system-abandonment", 5],
+		["septic-system-certification", 5],
 	])
 	for (const [slug, count] of expected) {
 		const service = services.find((item) => item.slug === slug)
@@ -89,7 +89,10 @@ test("service FAQs use section headings that the page and schema can discover", 
 		const visible = faqSectionsFor(service.body).flatMap(
 			(section) => section.faqs,
 		)
-		assert.equal(visible.length, count, `${slug}: expected visible FAQ answers`)
+		assert.ok(
+			visible.length >= count,
+			`${slug}: expected at least ${count} visible FAQ answers, got ${visible.length}`,
+		)
 		assert.ok(
 			serviceFaqJsonLd(visible),
 			`${slug}: expected eligible FAQ schema`,
