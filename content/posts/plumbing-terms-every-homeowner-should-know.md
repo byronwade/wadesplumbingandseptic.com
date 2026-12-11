@@ -1,9 +1,8 @@
 ---
 title: "Plumbing Terms Every Homeowner Should Know"
 description: >-
-  Plain English definitions of the plumbing and septic terms homeowners hear
-  most, from trap seal and cleanout to gallons per flush, hard water, greywater
-  and drainfield, with sources from EPA, USGS and the California Plumbing Code.
+  Plain English plumbing and septic terms Santa Cruz County homeowners hear
+  most, from trap seal and cleanout to drainfield and hard water.
 category: Plumbing Tips
 date: "2025-06-24"
 updated: "2026-12-05"

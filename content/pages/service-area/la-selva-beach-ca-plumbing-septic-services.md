@@ -2,8 +2,8 @@
 title: "Plumber in La Selva Beach: plumbing and septic"
 heroTitle: "Plumber in La Selva Beach for plumbing repair, sewer laterals, and septic work"
 description: >-
-  Beach plumbing, sewer laterals, and septic work in La Selva Beach.
-  Call 831.225.4344. Quotes are free.
+  Beach plumbing, sewer laterals, and septic work for La Selva Beach homes in
+  Santa Cruz County. Call 831.225.4344. Quotes are free.
 eyebrow: "La Selva Beach, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp

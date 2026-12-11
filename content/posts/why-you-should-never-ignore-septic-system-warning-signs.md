@@ -1,9 +1,8 @@
 ---
 title: "Septic Warning Signs and Sale Rules in Santa Cruz County"
 description: >-
-  What happens when septic warning signs are ignored: EPA on health, water and
-  property value risks, and the Santa Cruz County rule that sellers must have
-  septic systems pumped and inspected before a sale.
+  What happens when septic warning signs are ignored in Santa Cruz County,
+  including health, water, and property sale inspection rules.
 category: Septic Maintenance
 date: "2025-05-11"
 updated: "2026-12-05"

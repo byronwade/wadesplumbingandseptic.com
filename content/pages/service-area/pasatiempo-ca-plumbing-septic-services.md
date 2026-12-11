@@ -2,8 +2,8 @@
 title: "Plumber in Pasatiempo: plumbing and septic"
 heroTitle: "Plumber in Pasatiempo for plumbing repair, sewer laterals, and septic work"
 description: >-
-  Hillside plumbing, sewer laterals, and septic work in Pasatiempo. Call
-  831.225.4344. Quotes are free.
+  Hillside plumbing, sewer laterals, and septic work for Pasatiempo homes in
+  Santa Cruz County. Call 831.225.4344. Quotes are free.
 eyebrow: "Pasatiempo, CA"
 order: 50
 image: /images/locations/santa-cruz-plumber.webp

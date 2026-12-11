@@ -4,7 +4,7 @@ export type GlossaryTerm = {
 	slug: string
 	term: string
 	alsoKnownAs?: string[]
-	/** Card + meta description (about 140 to 160 characters). */
+	/** Card + meta description (120 to 155 characters). */
 	shortDefinition: string
 	/** Primary definition body (plain text paragraphs separated by blank lines). */
 	definition: string

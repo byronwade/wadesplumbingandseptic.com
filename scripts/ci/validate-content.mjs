@@ -166,9 +166,15 @@ for (const collection of COLLECTIONS) {
 				`${file}: description stops mid-sentence ("…${opening.slice(-30)}."); end on a complete sentence`,
 			)
 		}
-		if (description.trim().length > 0 && description.trim().length < 70) {
-			warnings.push(
-				`${file}: description is short (${description.trim().length} chars); aim for ~120-158`,
+		const descLen = description.replace(/\s+/g, " ").trim().length
+		if (descLen > 155) {
+			errors.push(
+				`${file}: description is ${descLen} characters (max 155); finish a complete sentence instead of relying on truncation`,
+			)
+		}
+		if (descLen > 0 && descLen < 120) {
+			errors.push(
+				`${file}: description is ${descLen} characters (min 120); write a complete 120-155 character sentence`,
 			)
 		}
 

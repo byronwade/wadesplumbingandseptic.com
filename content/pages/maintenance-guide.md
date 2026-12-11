@@ -2,7 +2,7 @@
 title: Plumbing & Septic Maintenance Guide
 description: >-
   Plumbing and septic maintenance for Santa Cruz County homes, with EPA and
-  county intervals. Call 831.225.4344.
+  county intervals. Call 831.225.4344. Quotes are free.
 eyebrow: Homeowner Resource
 order: 8
 updated: "2026-11-29"

@@ -1,9 +1,8 @@
 ---
 title: "5 Signs You Need to Call a Plumber, and What to Check First"
 description: >-
-  Five plumbing warning signs that point to a bigger problem, from low pressure
-  and several slow drains to hidden leaks and mold, with simple checks to do
-  before you call.
+  Five plumbing warning signs Santa Cruz County homes should not ignore, from
+  low pressure to hidden leaks. Call for a free quote.
 category: Plumbing Tips
 date: "2025-05-11"
 updated: "2026-12-05"

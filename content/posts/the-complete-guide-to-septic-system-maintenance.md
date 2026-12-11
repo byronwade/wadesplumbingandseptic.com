@@ -2,8 +2,7 @@
 title: Septic Care Guide for Santa Cruz County Homes
 description: >-
   Homeowner septic care in Santa Cruz County: EPA inspection intervals, water
-  use, and drainfield habits. Wade's does not pump tanks; we inspect, install
-  and repair.
+  use, and drainfield habits. Wade's does not pump tanks.
 category: Septic Maintenance
 date: "2025-05-11"
 updated: "2026-12-05"

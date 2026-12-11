@@ -2,7 +2,7 @@
 title: "Water Filtration for Santa Cruz County Homes"
 description: >-
   How to choose a home water filter in Santa Cruz County: start with your water
-  report or a well test, match the filter to the problem and keep it maintained.
+  report or well test, then match the filter to the problem.
 category: Plumbing Tips
 date: "2026-04-25"
 updated: "2026-12-05"

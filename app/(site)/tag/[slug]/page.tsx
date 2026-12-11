@@ -46,7 +46,7 @@ export async function generateMetadata({
 	return {
 		...buildPageMetadata({
 			title: `${label} Guides`,
-			description: `Wade's plumbing and septic articles about ${slug.replaceAll("-", " ")}.`,
+			description: `Santa Cruz County plumbing and septic articles about ${label}, written for local homeowners. Quotes are free.`,
 			pathname: `/tag/${slug}`,
 		}),
 		// Archives stay available for browsing without competing with the articles.

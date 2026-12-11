@@ -2,8 +2,7 @@
 title: Prevent Frozen Pipes This Winter in Santa Cruz County, CA
 description: >-
   Which pipes freeze first in Santa Cruz County homes, how to protect them on
-  cold nights, and how to safely thaw a frozen pipe, based on American Red
-  Cross guidance.
+  cold nights, and how to thaw a frozen pipe safely.
 category: Plumbing Tips
 date: "2025-05-11"
 updated: "2026-12-05"

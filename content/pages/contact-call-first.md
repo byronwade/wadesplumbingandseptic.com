@@ -1,8 +1,8 @@
 ---
 title: Talk to Wade's Plumbing & Septic
 description: >-
-  Call 831.225.4344 first to confirm service coverage, describe your issue,
-  and schedule plumbing or septic service.
+  Call 831.225.4344 first to confirm Santa Cruz County coverage, describe your
+  plumbing or septic issue, and schedule a visit. Quotes are free.
 eyebrow: Call-First Intake
 image: /images/team/wades-team.webp
 imageAlt: Wade's Plumbing and Septic team

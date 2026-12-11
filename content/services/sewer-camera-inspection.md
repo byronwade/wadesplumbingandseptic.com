@@ -2,8 +2,7 @@
 title: Sewer Camera Inspection in Santa Cruz County
 description: >-
   Sewer camera inspection for Santa Cruz County homes. Video of roots, offsets,
-  and collapses before cleaning or replacement. Call 831.225.4344. Quotes are
-  free.
+  and collapses before cleaning or replacement. Quotes are free.
 category: Plumbing
 order: 42
 featured: true

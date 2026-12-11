@@ -1,9 +1,8 @@
 ---
 title: "Sewer Line Repair for Santa Cruz County Homes"
 description: >-
-  Who owns the sewer line from your house to the street in Santa Cruz County,
-  when a video inspection is required, the warning signs of trouble, and how
-  sewer line repairs are done.
+  Who owns the sewer line from house to street in Santa Cruz County, when a
+  video inspection is required, and how repairs are done.
 category: Septic Issues in Santa Cruz County
 date: "2026-04-25"
 updated: "2026-12-05"

@@ -90,9 +90,9 @@ async function main() {
 
 		if (page.metaDescription) {
 			const meta = String(page.metaDescription).trim()
-			if (meta.length > 155) {
+			if (meta.length < 120 || meta.length > 155) {
 				errors.push(
-					`${key}: metaDescription is ${meta.length} characters (max 155)`,
+					`${key}: metaDescription is ${meta.length} characters (want 120-155)`,
 				)
 			}
 			if (/…|\.\.\.$/.test(meta)) {

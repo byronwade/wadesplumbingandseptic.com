@@ -1,8 +1,8 @@
 ---
 title: Septic System Abandonment in Santa Cruz County
 description: >-
-  Proper septic system abandonment and decommissioning when connecting to sewer
-  or replacing systems in Santa Cruz County. Call 831.225.4344. Quotes are free.
+  Septic system abandonment and decommissioning when connecting to sewer or
+  replacing a system in Santa Cruz County. Call for a free quote.
 category: Septic
 order: 3
 image: >-

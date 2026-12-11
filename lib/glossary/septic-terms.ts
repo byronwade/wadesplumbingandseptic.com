@@ -6,7 +6,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Advanced Treatment Unit",
 		alsoKnownAs: ["ATU", "Secondary Treatment Unit"],
 		shortDefinition:
-			"A septic component that treats wastewater beyond primary settling, producing cleaner effluent before it reaches soil dispersal or a treatment discharge point.",
+			"A septic component that treats wastewater beyond primary settling, producing cleaner effluent before it reaches soil dispersal.",
 		definition:
 			"An advanced treatment unit adds a secondary treatment stage after the septic tank. Aerobic bacteria, filters, or other processes reduce organic matter, pathogens, and sometimes nutrients in the effluent.\n\nThese units are common where standard drain fields cannot meet local water quality goals. They require regular maintenance, electrical power, and monitoring to stay in compliance.",
 		localContext:
@@ -30,7 +30,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Aerobic Treatment Unit",
 		alsoKnownAs: ["ATU"],
 		shortDefinition:
-			"A tank or chamber that uses oxygen-fed bacteria to break down wastewater after primary settling in the septic tank, producing clearer effluent for dispersal.",
+			"A tank or chamber that uses oxygen-fed bacteria to break down wastewater after septic tank settling, producing clearer effluent for dispersal.",
 		definition:
 			"An aerobic treatment unit pumps air into a treatment chamber so aerobic bacteria digest organic waste more thoroughly than in a standard anaerobic tank. The result is clearer effluent with fewer solids and pathogens.\n\nATUs include blowers, diffusers, and often an alarm when airflow or power fails. They are a type of advanced treatment used when site conditions limit a basic drain field.",
 		localContext:
@@ -742,7 +742,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Septic Certification",
 		alsoKnownAs: ["System certification", "Compliance certification"],
 		shortDefinition:
-			"Documented county or inspector verification that an onsite system meets local requirements, often required for real estate sales, remodels, or ADU approvals.",
+			"Documented county or inspector verification that an onsite system meets local requirements, often needed for sales, remodels, or ADU approvals.",
 		definition:
 			"Certification usually involves locating components, checking for obvious failure, verifying permit records, and sometimes dye testing or tank evaluation. Environmental Health or a qualified inspector issues the report the county accepts.\n\nFailed certification can delay escrow until repairs, upgrades, or permits are completed. Buyers use it to understand system type, age, and remaining capacity.",
 		localContext:
@@ -957,7 +957,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Trench Drain Field",
 		alsoKnownAs: ["Gravity trench field", "Pipe and gravel field"],
 		shortDefinition:
-			"Classic gravity leach lines built in excavated trenches with perforated pipe and gravel or approved aggregate to disperse septic effluent into undisturbed soil.",
+			"Classic gravity leach lines in excavated trenches with perforated pipe and gravel or approved aggregate, dispersing effluent into undisturbed soil.",
 		definition:
 			"Trench fields place perforated pipe on a bed of gravel within excavated trenches. Effluent seeps through pipe holes into gravel and then into soil for treatment.\n\nTrench count, length, and spacing come from soil tests and setback rules. Crushed or silted gravel, collapsed pipe, and biomat clogging are common failure modes on older systems.",
 		localContext:

@@ -1,9 +1,8 @@
 ---
 title: Understanding Septic System Components in Santa Cruz County
 description: >-
-  A walk through each part of a septic system, from the pipe leaving the house
-  to the tank, filter, pump chamber, distribution box and leach field, with what
-  each part does and the signs it needs attention.
+  A walk through septic system parts for Santa Cruz County homes: tank, filter,
+  pump chamber, distribution box, and leach field.
 category: Septic Issues in Santa Cruz County
 date: "2026-04-25"
 updated: "2026-12-05"

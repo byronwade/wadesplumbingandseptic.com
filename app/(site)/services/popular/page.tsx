@@ -21,7 +21,7 @@ const breadcrumbs = rankedArchiveBreadcrumbs("services", "popular")
 export const metadata: Metadata = buildPageMetadata({
 	title: "Most Popular Plumbing & Septic Services",
 	description:
-		"Services with the most unique page views from homeowners researching plumbing and septic work with Wade's.",
+		"Santa Cruz County plumbing and septic services with the most unique page views from homeowners researching Wade's. Quotes are free.",
 	pathname: "/services/popular",
 	image: "/images/work/commercial-plumbing-installation.webp",
 })

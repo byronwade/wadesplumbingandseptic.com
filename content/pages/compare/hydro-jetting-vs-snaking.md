@@ -1,8 +1,8 @@
 ---
 title: Hydro Jetting vs Snaking for Santa Cruz County Drains
 description: >-
-  When snaking is enough and when hydro jetting is the better Santa Cruz County
-  drain fix. Call 831.225.4344.
+  When snaking is enough and when hydro jetting is the better drain fix in Santa
+  Cruz County. Call 831.225.4344. Quotes are free.
 eyebrow: Compare
 order: 41
 image: /images/work/drain-cleaning-equipment.webp

@@ -2,8 +2,7 @@
 title: Toilet Repair in Santa Cruz County
 description: >-
   Toilet repair for running, leaking, and clogged toilets in Santa Cruz County
-  homes. Flapper, wax ring, or a new fixture. Call 831.225.4344. Quotes are
-  free.
+  homes. Flapper, wax ring, or a new fixture. Quotes are free.
 category: Plumbing
 order: 37
 featured: true

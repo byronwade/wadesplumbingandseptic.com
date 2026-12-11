@@ -1,8 +1,8 @@
 ---
 title: Repair vs Replace a Water Heater in Santa Cruz County
 description: >-
-  When to repair versus replace a tank or tankless water heater in Santa Cruz
-  County. Call 831.225.4344.
+  When to repair versus replace a tank or tankless water heater for Santa Cruz
+  County homes. Call 831.225.4344. Quotes are free.
 eyebrow: Compare
 order: 42
 image: /images/work/water-heater-installation.webp

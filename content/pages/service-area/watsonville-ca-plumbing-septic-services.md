@@ -2,8 +2,8 @@
 title: "Plumber in Watsonville: plumbing repair"
 heroTitle: "Plumber in Watsonville for plumbing repair, water heaters, and sewer laterals"
 description: >-
-  City plumbing, water heaters, and sewer laterals in Watsonville. Call
-  831.225.4344. Quotes are free.
+  City plumbing, water heaters, and sewer laterals for Watsonville homes in
+  Santa Cruz County. Call 831.225.4344. Quotes are free.
 eyebrow: "Watsonville, CA"
 order: 50
 image: /images/locations/santa-cruz-plumber.webp

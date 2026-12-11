@@ -1,9 +1,8 @@
 ---
 title: "Thanksgiving Kitchen and Septic Prep for Santa Cruz County"
 description: >-
-  Turkey grease, a busy disposal and a full house put more load on kitchen
-  drains and septic systems than almost any other day. How Santa Cruz County
-  homes can prep before Thanksgiving.
+  How Santa Cruz County homes can prep kitchen drains and septic systems before
+  Thanksgiving, when grease and extra guests add load.
 category: Septic Issues in Santa Cruz County
 date: "2026-10-25"
 updated: "2026-12-05"

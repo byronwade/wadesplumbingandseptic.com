@@ -2,7 +2,7 @@
 title: Backflow Prevention Installation in Santa Cruz County
 description: >-
   Licensed backflow preventer installation for Santa Cruz County homes and
-  businesses. Code-compliant protection for potable water. Call 831.225.4344. Quotes are free.
+  businesses. Code-compliant potable water protection. Call for a free quote.
 category: Plumbing
 order: 40
 image: >-

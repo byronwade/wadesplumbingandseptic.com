@@ -1,8 +1,8 @@
 ---
 title: Grease Trap Installation in Santa Cruz County
 description: >-
-  Grease trap installation for Santa Cruz County food-service businesses. Sized
-  and installed for local code requirements. Call 831.225.4344. Quotes are free.
+  Grease trap installation for Santa Cruz County food-service businesses, sized
+  for local code. Call 831.225.4344. Quotes are free.
 category: Commercial
 order: 23
 image: /images/services/commercial-plumbing.webp

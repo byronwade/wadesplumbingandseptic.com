@@ -1,10 +1,8 @@
 ---
 title: "5 Types of Toilets and How to Choose One for Your Home"
 description: >-
-  Compare single flush, dual flush, push button, pressure assisted and
-  touchless toilets, with California's 1.28 gallon flush limit, WaterSense
-  testing, seat height, bowl shape and the state's rule on replacing older
-  toilets.
+  Compare toilet types for Santa Cruz County homes, including California's 1.28
+  gallon flush limit and WaterSense labels. Call for a free quote.
 category: Plumbing Tips
 date: "2025-07-15"
 updated: "2026-12-05"

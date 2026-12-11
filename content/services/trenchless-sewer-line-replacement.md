@@ -2,8 +2,7 @@
 title: Trenchless Sewer Line Replacement in Santa Cruz County
 description: >-
   Trenchless sewer line replacement for Santa Cruz County homes. Camera first,
-  then bursting or lining when the pipe qualifies. Call 831.225.4344. Quotes
-  are free.
+  then bursting or lining when the pipe qualifies. Quotes are free.
 category: Plumbing
 order: 26
 featured: true

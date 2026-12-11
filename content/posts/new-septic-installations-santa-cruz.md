@@ -1,9 +1,8 @@
 ---
 title: New Septic System Installations in Santa Cruz County
 description: >-
-  How a new septic installation works in Santa Cruz County: raw land
-  challenges, repair versus upgrade standards, who designs and installs,
-  the sewage disposal permit and county inspections.
+  How a new septic installation works in Santa Cruz County: who designs and
+  installs, the sewage disposal permit, and county inspections.
 category: Septic Issues in Santa Cruz County
 date: "2026-04-13"
 updated: "2026-12-05"

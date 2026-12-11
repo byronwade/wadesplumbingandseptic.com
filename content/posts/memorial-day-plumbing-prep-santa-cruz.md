@@ -1,9 +1,8 @@
 ---
 title: "Memorial Day Plumbing Prep for Capitola Homes"
 description: >-
-  A practical plumbing and septic checklist before a holiday gathering in
-  Capitola and the rest of Santa Cruz County: drains, toilets, water heaters
-  and extra guests on septic.
+  A plumbing and septic checklist before a holiday gathering in Capitola and the
+  rest of Santa Cruz County. Call for a free quote.
 category: Septic Issues in Santa Cruz County
 date: "2026-05-25"
 updated: "2026-12-05"

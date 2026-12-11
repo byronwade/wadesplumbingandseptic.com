@@ -1,8 +1,8 @@
 ---
 title: "How to Replace a Bathroom Faucet: Steps and Lead Free Parts"
 description: >-
-  How to choose a bathroom faucet that fits your sink, replace it step by step,
-  check flow rate and lead free labels, fix common leaks, and know when to call.
+  How to choose and replace a bathroom faucet in a Santa Cruz County home, plus
+  when a leak or fit issue means calling a plumber.
 category: DIY Projects
 date: "2025-05-11"
 updated: "2026-12-05"

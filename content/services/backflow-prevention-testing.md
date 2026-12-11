@@ -1,8 +1,8 @@
 ---
 title: Backflow Prevention Testing in Santa Cruz County
 description: >-
-  Backflow prevention testing and reporting for Santa Cruz County
-  properties. Call 831.225.4344. Quotes are free.
+  Backflow prevention testing and reporting for Santa Cruz County homes and
+  businesses. Call 831.225.4344. Quotes are free.
 category: Plumbing
 order: 30
 featured: true

@@ -1,9 +1,8 @@
 ---
 title: Privacy Policy
 description: >-
-  How Wade's Plumbing & Septic collects, uses, and protects personal information
-  on wadesplumbingandseptic.com and when you request plumbing or septic service
-  in Santa Cruz County, California.
+  How Wade's Plumbing & Septic collects and protects personal information on
+  this Santa Cruz County plumbing and septic site.
 eyebrow: Legal
 order: 11
 updated: "2026-12-11"

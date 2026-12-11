@@ -1,8 +1,8 @@
 ---
 title: "How to Replace a Toilet Flange: Steps and When to Call"
 description: >-
-  How to tell a toilet flange is failing, repair rings versus full replacement,
-  step by step installation with manufacturer specs, and when to call a plumber.
+  How to tell a toilet flange is failing, when a repair ring is enough, and when
+  Santa Cruz County homes need a plumber for replacement.
 category: Plumbing Tips
 date: "2025-05-11"
 updated: "2026-12-05"

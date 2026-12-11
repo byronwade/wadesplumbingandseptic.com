@@ -1,9 +1,8 @@
 ---
 title: New Year Plumbing Reset for Santa Cruz County Homes
 description: >-
-  Start the year with a practical plumbing reset: shutoffs, washer hoses,
-  water heater checks, a leak test and a septic plan for Santa Cruz County
-  homes, based on EPA and Department of Energy guidance.
+  A New Year plumbing reset for Santa Cruz County homes: shutoffs, washer hoses,
+  water heater checks, a leak test, and a septic plan.
 category: Plumbing Tips
 date: "2026-11-27"
 updated: "2026-12-05"

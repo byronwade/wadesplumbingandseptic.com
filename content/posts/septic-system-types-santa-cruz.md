@@ -1,9 +1,8 @@
 ---
 title: "Septic System Types for Santa Cruz County Homes"
 description: >-
-  The main septic system types EPA describes, from conventional tank and
-  drainfield to sand filters, drip and aerobic units, and when Santa Cruz
-  County requires enhanced treatment for new or repaired systems.
+  Septic system types EPA describes, and when Santa Cruz County requires
+  enhanced treatment for a new or repaired system. Quotes are free.
 category: Plumbing Tips
 date: "2026-04-09"
 updated: "2026-12-05"

@@ -1,9 +1,8 @@
 ---
 title: Understand Engineered Septic Systems in Santa Cruz County
 description: >-
-  How engineered septic systems work in Santa Cruz County, which treatment
-  types the county uses on constrained sites, and the permit checklist for a
-  free installation quote.
+  How engineered septic systems work in Santa Cruz County, which treatment types
+  constrained sites use, and the permit checklist.
 category: Septic Maintenance
 date: "2025-05-11"
 updated: "2026-12-05"

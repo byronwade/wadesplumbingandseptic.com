@@ -1,8 +1,8 @@
 ---
 title: "Septic Leach Field Repairs in Santa Cruz County"
 description: >-
-  How a leach field works, the warning signs of trouble, common causes and fixes,
-  and how Santa Cruz County repair and upgrade rules affect a leach field repair.
+  How a leach field works, warning signs of trouble, and how Santa Cruz County
+  repair and upgrade rules affect a field repair.
 category: Septic Issues in Santa Cruz County
 date: "2026-04-25"
 updated: "2026-12-05"

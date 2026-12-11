@@ -5,7 +5,10 @@ import { notFound } from "next/navigation"
 import { ArticleArchive } from "@/components/article-archive"
 import { JsonLd } from "@/components/json-ld"
 import { getCollection, taxonomySlug } from "@/lib/content"
-import { postCategoryAliases } from "@/lib/post-categories"
+import {
+	postCategoryAliases,
+	postCategoryDescriptions,
+} from "@/lib/post-categories"
 import { getRelatedForTopic } from "@/lib/related-content"
 import {
 	breadcrumbJsonLd,
@@ -51,7 +54,9 @@ export async function generateMetadata({
 
 	return buildPageMetadata({
 		title: label,
-		description: `${label} from Wade's licensed plumbing and septic team.`,
+		description:
+			postCategoryDescriptions[slug] ??
+			`Santa Cruz County plumbing and septic articles in ${label}, written for local homeowners. Quotes are free.`,
 		pathname: `/category/${slug}`,
 	})
 }

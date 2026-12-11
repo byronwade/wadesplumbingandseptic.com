@@ -1,9 +1,8 @@
 ---
 title: Adding an ADU on a Santa Cruz County Septic
 description: >-
-  What Santa Cruz County requires when you add an ADU or bedroom on a septic
-  system: permit records, upgrade standards, design flow, and who designs and
-  installs the work.
+  What Santa Cruz County requires when you add an ADU or bedroom on septic,
+  including upgrade standards and design flow. Call for a free quote.
 category: Septic Issues in Santa Cruz County
 date: "2026-11-25"
 updated: "2026-12-05"

@@ -41,6 +41,18 @@ export function metaDescription(html: string) {
 	)
 }
 
+export function ogDescription(html: string) {
+	return (
+		html.match(
+			/<meta[^>]+property=["']og:description["'][^>]+content=["']([^"']*)["']/i,
+		)?.[1] ??
+		html.match(
+			/<meta[^>]+content=["']([^"']*)["'][^>]+property=["']og:description["']/i,
+		)?.[1] ??
+		""
+	)
+}
+
 export function canonicalHref(html: string) {
 	return (
 		html.match(

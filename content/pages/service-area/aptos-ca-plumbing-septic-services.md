@@ -2,8 +2,8 @@
 title: "Plumber in Aptos: plumbing and septic"
 heroTitle: "Plumber in Aptos for plumbing repair, sewer laterals, and septic work"
 description: >-
-  Plumbing repair, sewer laterals, and septic work in Aptos. Call
-  831.225.4344. Quotes are free.
+  Plumbing repair, sewer laterals, and septic work for Aptos homes in Santa Cruz
+  County. Call 831.225.4344. Quotes are free.
 eyebrow: "Aptos, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp

@@ -1,9 +1,8 @@
 ---
 title: "How to Make a Septic Tank Last: Parts, Habits and Myths"
 description: >-
-  What wears out in a septic tank, which habits protect it, why additives are
-  not needed, and the Santa Cruz County rules on risers, effluent filters and
-  softener discharge that help a system last.
+  Septic tank care for Santa Cruz County homes: habits that protect the system,
+  why additives are not needed, and county rules on risers and filters.
 category: Plumbing Tips
 date: "2025-08-12"
 updated: "2026-12-05"

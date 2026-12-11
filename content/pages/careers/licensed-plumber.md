@@ -1,8 +1,8 @@
 ---
 title: Licensed Plumber
-description:
-  Join our team as a licensed plumber performing residential and commercial
-  service work. Minimum 2 years experience required with competitive pay and benefits.
+description: >-
+  Licensed plumber opening at Wade's for residential and commercial work across
+  Santa Cruz County. Two years of experience required. Apply today.
 eyebrow: Careers
 image: /images/team/byron-working.webp
 imageAlt: Wade's Plumbing & Septic field team at work

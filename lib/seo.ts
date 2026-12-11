@@ -67,22 +67,33 @@ export function absoluteUrl(pathname: string) {
 }
 
 /**
- * Trim copy for meta/OG slots at a word boundary. Keeps previews readable
- * instead of cutting mid-word when content descriptions run long.
+ * Trim copy for meta/OG slots. Prefers a complete sentence, then a word
+ * boundary. An ellipsis is only added when a single token exceeds `max`.
  */
 export function clampDescription(text: string, max: number): string {
 	const normalized = text.replace(/\s+/g, " ").trim()
 	if (normalized.length <= max) return normalized
 
-	const budget = Math.max(1, max - 1)
-	const slice = normalized.slice(0, budget)
+	const slice = normalized.slice(0, max)
+	const sentenceEnd = Math.max(
+		slice.lastIndexOf(". "),
+		slice.lastIndexOf("! "),
+		slice.lastIndexOf("? "),
+	)
+	if (sentenceEnd >= Math.min(48, Math.floor(max * 0.45))) {
+		return slice.slice(0, sentenceEnd + 1).trim()
+	}
+
 	const boundary = Math.max(
 		slice.lastIndexOf(" "),
 		slice.lastIndexOf(","),
 		slice.lastIndexOf(";"),
 	)
-	const cut = boundary > budget * 0.55 ? slice.slice(0, boundary) : slice
-	return `${cut.replace(/[.,;:\s]+$/u, "")}…`
+	if (boundary > 0) {
+		return slice.slice(0, boundary).replace(/[.,;:\s]+$/u, "")
+	}
+
+	return `${normalized.slice(0, Math.max(1, max - 1)).replace(/[.,;:\s]+$/u, "")}…`
 }
 
 export function buildPageMetadata({

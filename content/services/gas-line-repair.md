@@ -2,8 +2,7 @@
 title: Gas Line Repair in Santa Cruz County
 description: >-
   House-side gas line repair for Santa Cruz County homes after the utility has
-  cleared the area. Permits and a free quote. Call 831.225.4344. Quotes are
-  free.
+  cleared the area. Permits and a free quote. Call 831.225.4344.
 category: Plumbing
 order: 35
 featured: true

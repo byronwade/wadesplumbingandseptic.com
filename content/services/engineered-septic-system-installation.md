@@ -3,8 +3,7 @@ title: Engineered Septic System Installation in Santa Cruz County
 heroTitle: Engineered Septic Installation in Santa Cruz County
 description: >-
   Engineered septic installation for Santa Cruz County lots that cannot use a
-  conventional gravity system. Installed with your engineer. Call 831.225.4344.
-  Quotes are free.
+  conventional gravity system. Installed with your engineer. Quotes are free.
 category: Septic
 order: 1
 image: /images/work/completed-multi-tank.webp

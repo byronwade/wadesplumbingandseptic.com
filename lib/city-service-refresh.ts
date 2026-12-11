@@ -336,7 +336,7 @@ County Public Works says owners in county sanitation service areas are responsib
 			src.pumper,
 		],
 		metaDescription:
-			"Hydro jetting for Aptos laterals when grease and roots return after snaking. Quotes are free. Call 831.225.4344.",
+			"Hydro jetting for Aptos laterals in Santa Cruz County when grease and roots return after snaking. Quotes are free. Call 831.225.4344.",
 		relatedGuides: drainGuides,
 	},
 	"rio-del-mar/drain-cleaning": {
@@ -502,7 +502,7 @@ Drinking water for much of Capitola is Soquel Creek Water District. The district
 			src.epaSso,
 		],
 		metaDescription:
-			"Drain cleaning for Capitola Village and 41st Avenue homes on county sewer. Quotes are free. Call 831.225.4344.",
+			"Drain cleaning for Capitola Village and 41st Avenue homes on county sewer in Santa Cruz County. Quotes are free. Call 831.225.4344.",
 		relatedGuides: drainGuides,
 	},
 	"aptos/water-heater-installation": {
@@ -671,7 +671,7 @@ Most addresses are Scotts Valley Water District customers. SVWD says it serves a
 			src.owtsNew,
 		],
 		metaDescription:
-			"Drain cleaning for Scotts Valley homes on city sewer or remaining hillside septic. Quotes are free. Call 831.225.4344.",
+			"Drain cleaning for Scotts Valley homes on city sewer or remaining hillside septic. Quotes are free. Call 831.225.4344 for service.",
 		relatedGuides: drainGuides,
 	},
 	"lompico/septic-tank-inspection-and-assessment": {
@@ -710,7 +710,7 @@ Since July 1, 2023, Santa Cruz County requires a septic tank inspection report a
 			src.countyPermit,
 		],
 		metaDescription:
-			"Septic tank inspection for Lompico canyon homes. We do not pump tanks. Quotes are free. Call 831.225.4344.",
+			"Septic tank inspection for Lompico canyon homes in Santa Cruz County. We do not pump tanks. Quotes are free. Call 831.225.4344.",
 		relatedGuides: septicInspectGuides,
 	},
 	"watsonville/drain-cleaning": {
@@ -832,7 +832,7 @@ Since July 1, 2023, Santa Cruz County requires a septic tank inspection report a
 			src.countyPermit,
 		],
 		metaDescription:
-			"Septic tank inspection for Zayante canyon homes. We do not pump tanks. Quotes are free. Call 831.225.4344.",
+			"Septic tank inspection for Zayante canyon homes in Santa Cruz County. We do not pump tanks. Quotes are free. Call 831.225.4344.",
 		relatedGuides: septicInspectGuides,
 	},
 	"soquel/trenchless-sewer-line-replacement": {
@@ -1002,7 +1002,7 @@ Since July 1, 2023, Santa Cruz County requires a septic tank inspection report a
 			src.countyPermit,
 		],
 		metaDescription:
-			"Septic tank inspection for Felton homes on the San Lorenzo. We do not pump tanks. Quotes are free. Call 831.225.4344.",
+			"Septic tank inspection for Felton homes on the San Lorenzo in Santa Cruz County. We do not pump tanks. Quotes are free. Call 831.225.4344.",
 		relatedGuides: septicInspectGuides,
 	},
 	"bonny-doon/engineered-septic-system-installation": {

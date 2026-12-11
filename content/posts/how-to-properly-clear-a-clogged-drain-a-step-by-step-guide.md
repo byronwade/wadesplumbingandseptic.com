@@ -1,9 +1,8 @@
 ---
 title: How to Clear a Clogged Drain Safely in Santa Cruz County
 description: >-
-  How to clear a clogged sink, tub or shower drain safely with a plunger, hot
-  water or a hand snake, why EPA advises against chemical drain openers, and the
-  signs that point to a main line or septic problem instead.
+  How to clear a clogged Santa Cruz County drain safely, why EPA advises against
+  chemical openers, and when the clog is a main line problem.
 category: DIY Projects
 date: "2025-05-11"
 updated: "2026-12-05"

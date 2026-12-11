@@ -2,8 +2,8 @@
 title: "Plumber in Lompico: septic inspection and plumbing repair"
 heroTitle: "Plumber in Lompico for septic inspection, installation, and plumbing repair"
 description: >-
-  Septic inspection, installation with engineers, and plumbing repair in
-  Lompico. Call 831.225.4344. Quotes are free.
+  Septic inspection, installation with engineers, and plumbing repair for
+  Lompico homes. Call 831.225.4344. Quotes are free.
 eyebrow: "Lompico, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp
