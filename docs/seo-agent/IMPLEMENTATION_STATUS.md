@@ -1,5 +1,11 @@
 # Eve SEO Agent Implementation Status
 
+## 2026-12-11: Align /septic-solutions signs with EPA trouble-signs copy
+
+- Scope: public `/septic-solutions` body only. Drop the unsourced "unusually green patches" bullet. Stop equating wet ground over the field with drainfield or leach-field repair. Map EPA signs to tank, pump, or field the same way `/septic-trouble-signs-santa-cruz` already does, including storm-saturated soil as a look-alike. Keep existing URL, dates, CTAs, FAQs, Sources, and meta. No new HTML URL. Quote form still hidden. Eve sidecar runtime was not changed. Google Business Profile was not edited.
+- Found after PR 381 merged (2026-12-11, Bugbot on the merged PR, `LIVE_VERIFIED` by production fetch): the hub listed unusually green patches and sent wet ground straight to repair pages. The trouble-signs guide had already dropped lush-grass copy and separated storm saturation from a failed field.
+- Next action: one follow-up PR to main, squash-merge on green local checks, then confirm production no longer has "green patches" or "Wet ground over the field is drainfield repair".
+
 ## 2026-12-11: Deep-refresh 5 thin Best guides pages
 
 - Scope: public Best guides pages listed in `/llms.txt` (`content/pages/compare/conventional-vs-engineered-septic.md`, `hydro-jetting-vs-snaking.md`, `repair-vs-replace-water-heater.md`, `content/pages/maintenance-guide.md`, `content/pages/septic-solutions.md`), their HTML and `.md` twins, FAQPage JSON-LD via `content-page.tsx`, and `/llms-full.txt`. Keep existing URLs, slugs, canonicals, and Call / Get a Free Quote CTAs. Do not add URLs or change dates for freshness. Phone, address, hours, and license values were not changed. No prices, ratings, emergency or 24/7 wording, pumping-as-a-service, Satisfaction guaranteed, Since 2005, or Fast response. No new HTML URL. Quote form still hidden. Eve sidecar runtime was not changed. Google Business Profile was not edited.

@@ -268,5 +268,15 @@ test("Best guides pages have FAQPage-ready pairs, Sources, and complete meta", (
 			/Satisfaction guaranteed|Since 2005|Fast response/,
 		)
 		assert.doesNotMatch(content, /\b24\/7\b|after-hours|emergency service/i)
+		assert.doesNotMatch(
+			content,
+			/unusually green patches|lush grass/i,
+			`${file}: do not list unsourced lush-grass as a septic symptom`,
+		)
+		assert.doesNotMatch(
+			content,
+			/Wet ground over the field is/,
+			`${file}: do not equate wet ground with field repair`,
+		)
 	}
 })
