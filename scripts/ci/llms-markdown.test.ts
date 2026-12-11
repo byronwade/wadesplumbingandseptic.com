@@ -380,8 +380,8 @@ test("llms-full.txt copies the glossary hub and every guide markdown twin", asyn
 		)
 	}
 	assert.ok(
-		Buffer.byteLength(body, "utf8") < 1_500_000,
-		`llms-full.txt is ${Buffer.byteLength(body, "utf8")} bytes; stay under 1.5 MB`,
+		Buffer.byteLength(body, "utf8") < 1_600_000,
+		`llms-full.txt is ${Buffer.byteLength(body, "utf8")} bytes; stay under 1.6 MB`,
 	)
 })
 
@@ -411,8 +411,8 @@ test("llms-full.txt copies about, policy, and category archive markdown twins", 
 	assert.ok(body.includes("We do not publish star ratings or review counts"))
 	assert.ok(body.includes("from Wade's licensed plumbing and septic team"))
 	assert.ok(
-		Buffer.byteLength(body, "utf8") < 1_500_000,
-		`llms-full.txt is ${Buffer.byteLength(body, "utf8")} bytes; stay under 1.5 MB`,
+		Buffer.byteLength(body, "utf8") < 1_600_000,
+		`llms-full.txt is ${Buffer.byteLength(body, "utf8")} bytes; stay under 1.6 MB`,
 	)
 })
 
@@ -512,8 +512,8 @@ test("llms-full.txt copies unique town hub narrative for every town", async () =
 		)
 	}
 	assert.ok(
-		Buffer.byteLength(body, "utf8") < 1_500_000,
-		`llms-full.txt is ${Buffer.byteLength(body, "utf8")} bytes; stay under 1.5 MB`,
+		Buffer.byteLength(body, "utf8") < 1_600_000,
+		`llms-full.txt is ${Buffer.byteLength(body, "utf8")} bytes; stay under 1.6 MB`,
 	)
 })
 

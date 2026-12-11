@@ -284,7 +284,7 @@ export function glossaryTermNarrativeMarkdown(markdown: string) {
 /**
  * One glossary term for llms-full.txt. Uses the markdown-twin body (title,
  * Source, lead, also-known-as, definition, local context, homeowner tip) and
- * drops Related services / Related terms so the 1.5 MB cap still holds.
+ * drops Related services / Related terms so the 1.6 MB cap still holds.
  */
 export function llmsFullGlossaryTermSection(twinBody: string) {
 	return llmsFullFromMarkdownTwin(glossaryTermNarrativeMarkdown(twinBody))
