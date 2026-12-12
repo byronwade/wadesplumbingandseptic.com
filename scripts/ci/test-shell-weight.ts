@@ -149,6 +149,19 @@ assert.match(
 	/rel="preload"[\s\S]*href="\/fonts\/inter-latin\.woff2"[\s\S]*as="font"|href="\/fonts\/inter-latin\.woff2"[\s\S]*as="font"[\s\S]*rel="preload"/,
 	"Root layout must preload Inter from /fonts so LCP type is not gated on the CSS file.",
 )
+assert.doesNotMatch(
+	readFileSync(join(root, "components/header-controls.tsx"), "utf8"),
+	/from ["']@\/components\/icons["']/,
+	"Header search and menu must import chrome-icons so the icon barrel stays out of the first-load client chunk.",
+)
+assert.ok(
+	reached.includes("components/chrome-icons.tsx"),
+	"First-load chrome must use the slim search/menu icon module.",
+)
+assert.ok(
+	reached.includes("components/chrome-icon-data.ts"),
+	"First-load chrome icons must read the two-icon data file, not the full icon barrel.",
+)
 assert.ok(
 	existsSync(join(root, "public/fonts/inter-latin.woff2")),
 	"public/fonts/inter-latin.woff2 is the preloaded face. Do not point the preload at a hashed /_next/static/media URL.",

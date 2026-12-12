@@ -11,6 +11,8 @@ import {
 	listedServicesJsonLd,
 	localBusinessJsonLd,
 	offerCatalogDriftIssues,
+	offerCatalogId,
+	offerCatalogJsonLd,
 	rankedArchiveBreadcrumbs,
 	serviceJsonLd,
 	servicePageBreadcrumbs,
@@ -26,6 +28,7 @@ import {
 	jsonLdQuoteFormIssues,
 	jsonLdRequiredFieldIssues,
 	parseJsonLdScripts,
+	resolveOfferCatalog,
 } from "./json-ld-validate"
 
 const document: ContentDocument = {
@@ -53,6 +56,27 @@ test("LocalBusiness areaServed and hasOfferCatalog match the live hub and servic
 		offerCatalogDriftIssues(undefined, listedServicePages()).includes(
 			"hasOfferCatalog missing",
 		),
+	)
+	const catalog = business.hasOfferCatalog
+	assert.ok(catalog && "itemListElement" in catalog)
+	assert.equal(catalog["@id"], offerCatalogId)
+	const firstOffer = catalog.itemListElement[0]?.itemOffered
+	assert.ok(firstOffer)
+	assert.equal("description" in firstOffer, false)
+})
+
+test("shared layout LocalBusiness points at the OfferCatalog @id", () => {
+	const layout = localBusinessJsonLd(undefined, { offerCatalog: "ref" })
+	assert.deepEqual(layout.hasOfferCatalog, { "@id": offerCatalogId })
+	assert.deepEqual(areaServedDriftIssues(layout.areaServed), [])
+	const catalog = offerCatalogJsonLd(listedServicePages())
+	assert.equal(catalog["@id"], offerCatalogId)
+	assert.deepEqual(
+		offerCatalogDriftIssues(
+			resolveOfferCatalog(layout, collectJsonLdNodes(catalog)),
+			listedServicePages(),
+		),
+		[],
 	)
 })
 

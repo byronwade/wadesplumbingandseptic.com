@@ -2,10 +2,10 @@ import type { Metadata, Viewport } from "next"
 
 import { AppCommandShell } from "@/components/app-command-shell"
 import { GoogleAnalytics } from "@/components/google-analytics"
-import { JsonLd } from "@/components/json-ld"
+import { SiteJsonLd } from "@/components/json-ld"
 import { OfficeHoursScript } from "@/components/office-hours-script"
 import { ThemeScript } from "@/components/theme-script"
-import { TITLE_SUFFIX, localBusinessJsonLd, websiteJsonLd } from "@/lib/seo"
+import { TITLE_SUFFIX } from "@/lib/seo"
 import { siteConfig } from "@/lib/site"
 
 export const metadata: Metadata = {
@@ -87,11 +87,12 @@ export default function RootLayout({
 				{/*
 				  NAP JSON-LD stays in the static HTML shell so AI crawlers that
 				  do not wait on streamed Suspense still see one LocalBusiness.
-				  hasOfferCatalog is the live service-page list (no #service ids),
-				  so it cannot drift from content/services. Service pages keep
-				  their own bookable Service nodes.
+				  hasOfferCatalog is an @id pointer. The full OfferCatalog node
+				  (live service-page list, no #service ids) is emitted on home
+				  and /services so it cannot drift from content/services.
+				  Service pages keep their own bookable Service nodes.
 				*/}
-				<JsonLd data={[websiteJsonLd(), localBusinessJsonLd()]} />
+				<SiteJsonLd />
 				<OfficeHoursScript />
 				<GoogleAnalytics />
 				<AppCommandShell />

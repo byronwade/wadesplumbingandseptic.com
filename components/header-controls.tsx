@@ -2,7 +2,7 @@
 
 import dynamic from "next/dynamic"
 import { useRef, useState } from "react"
-import { Menu, Search } from "@/components/icons"
+import { Menu, Search } from "@/components/chrome-icons"
 
 import { buttonVariants } from "@/components/ui/button-variants"
 import { prefetchSearchIndex } from "@/lib/search-client"

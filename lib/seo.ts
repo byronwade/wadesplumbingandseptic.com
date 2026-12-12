@@ -44,6 +44,8 @@ export function documentTitle(title: string): Metadata["title"] {
 /** Stable schema.org node IDs: every page references the same business entity. */
 export const businessId = `${siteConfig.url}/#business`
 export const websiteId = `${siteConfig.url}/#website`
+export const offerCatalogId = `${siteConfig.url}/#offer-catalog`
+export const santaCruzCountyId = `${siteConfig.url}/#santa-cruz-county`
 
 /**
  * Santa Cruz County is served countywide. Santa Clara and Monterey coverage
@@ -52,6 +54,7 @@ export const websiteId = `${siteConfig.url}/#website`
  */
 const santaCruzCountyJsonLd = {
 	"@type": "AdministrativeArea",
+	"@id": santaCruzCountyId,
 	name: countywideAreaName("Santa Cruz County"),
 } as const
 
@@ -191,6 +194,16 @@ export function listedServiceEntry(service: ListedService) {
 	}
 }
 
+/** OfferCatalog listings: name and URL only. Descriptions live on ItemList and Service pages. */
+export function listedServiceCatalogEntry(service: ListedService) {
+	return {
+		"@type": "Service",
+		name: service.title,
+		url: absoluteUrl(`/service-offerings/${service.slug}`),
+		provider: { "@id": businessId },
+	}
+}
+
 /**
  * Homepage catalog of live service pages. Nested Service nodes stay listings
  * (no #service @id) so they do not duplicate the bookable Service page graph
@@ -221,24 +234,50 @@ export function listedServicesJsonLd(services: ListedService[]) {
 	}
 }
 
-export function localBusinessJsonLd(
+/**
+ * Canonical OfferCatalog node. Homepage and /services emit this once.
+ * Other pages point at it with `{ "@id": offerCatalogId }` so the graph
+ * stays connected without repeating 48 service listings on every HTML
+ * document.
+ */
+export function offerCatalogJsonLd(
 	services: ListedService[] = orderedListedServices(),
 ) {
 	const catalogItems = orderedListedServices(services).slice(
 		0,
 		LISTED_SERVICE_CATALOG_LIMIT,
 	)
-	const offerCatalog =
-		catalogItems.length > 0
-			? {
-					"@type": "OfferCatalog",
-					name: "Plumbing and septic services",
-					itemListElement: catalogItems.map((service) => ({
-						"@type": "Offer",
-						itemOffered: listedServiceEntry(service),
-					})),
-				}
-			: undefined
+	return {
+		"@context": "https://schema.org",
+		"@type": "OfferCatalog",
+		"@id": offerCatalogId,
+		name: "Plumbing and septic services",
+		itemListElement: catalogItems.map((service) => ({
+			"@type": "Offer",
+			itemOffered: listedServiceCatalogEntry(service),
+		})),
+	}
+}
+
+export type LocalBusinessOfferCatalog = "full" | "ref" | "none"
+
+function offerCatalogNode(services: ListedService[]) {
+	const catalog = offerCatalogJsonLd(services)
+	return {
+		"@type": catalog["@type"],
+		"@id": catalog["@id"],
+		name: catalog.name,
+		itemListElement: catalog.itemListElement,
+	}
+}
+
+export function localBusinessJsonLd(
+	services?: ListedService[],
+	options: { offerCatalog?: LocalBusinessOfferCatalog } = {},
+) {
+	const offerCatalog = options.offerCatalog ?? "full"
+	const catalogServices =
+		offerCatalog === "full" ? (services ?? orderedListedServices()) : []
 
 	return {
 		"@context": "https://schema.org",
@@ -308,7 +347,25 @@ export function localBusinessJsonLd(
 			"Sewer line repair",
 			"Commercial plumbing",
 		],
-		...(offerCatalog ? { hasOfferCatalog: offerCatalog } : {}),
+		...offerCatalogProperty(offerCatalog, catalogServices),
+	}
+}
+
+function offerCatalogProperty(
+	mode: LocalBusinessOfferCatalog,
+	services: ListedService[],
+) {
+	switch (mode) {
+		case "full":
+			return { hasOfferCatalog: offerCatalogNode(services) }
+		case "ref":
+			return { hasOfferCatalog: { "@id": offerCatalogId } }
+		case "none":
+			return {}
+		default: {
+			const exhaustive: never = mode
+			return exhaustive
+		}
 	}
 }
 
@@ -588,10 +645,9 @@ export function serviceJsonLd(
 		url,
 		serviceType: options?.serviceType ?? service.category ?? "Service",
 		category: service.category,
-		// Same coverage as LocalBusiness: Santa Cruz County plus every town
-		// page already on the site, including selected Santa Clara foothill
-		// towns and selected Las Lomas.
-		areaServed: serviceAreasJsonLd(),
+		// Same coverage as LocalBusiness, by @id. Place expansions live on
+		// the sitewide Plumber node so service pages do not repeat them.
+		areaServed: serviceAreaRefsJsonLd(),
 		provider: { "@id": businessId },
 		brand: { "@type": "Brand", name: siteConfig.name },
 		hoursAvailable: hours,
@@ -672,6 +728,16 @@ export function serviceAreasJsonLd() {
 	return [
 		santaCruzCountyJsonLd,
 		...serviceAreaLocations.map(serviceAreaPlaceJsonLd),
+	]
+}
+
+/** @id pointers to the Place and county nodes already defined on LocalBusiness. */
+export function serviceAreaRefsJsonLd() {
+	return [
+		{ "@id": santaCruzCountyId },
+		...serviceAreaLocations.map((location) => ({
+			"@id": `${absoluteUrl(location.href)}#area`,
+		})),
 	]
 }
 

@@ -13,6 +13,7 @@ import {
 	breadcrumbJsonLd,
 	buildPageMetadata,
 	collectionPageJsonLd,
+	offerCatalogJsonLd,
 } from "@/lib/seo"
 import {
 	serviceCategories,
@@ -113,6 +114,7 @@ export default async function ServicesPage() {
 						{ name: "Home", path: "/" },
 						{ name: pageHeading, path: "/services" },
 					]),
+					offerCatalogJsonLd(),
 				]}
 			/>
 		</main>
