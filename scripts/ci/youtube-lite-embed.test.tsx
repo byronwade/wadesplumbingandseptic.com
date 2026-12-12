@@ -11,6 +11,7 @@ import {
 } from "../../lib/content-conversion"
 import { CONTENT_SECURITY_POLICY } from "../../lib/security-headers"
 import {
+	YOUTUBE_IFRAME_ALLOW,
 	youtubeEmbedUrl,
 	youtubeNocookieEmbedUrl,
 	youtubeThumbnailUrl,
@@ -48,16 +49,27 @@ test("transcript details stay collapsed and contain the spoken text", () => {
 	assert.match(html, /<details/)
 	assert.match(html, /<summary[^>]*>Read the transcript<\/summary>/)
 	assert.match(html, /The water needs to leave the sink/)
+	assert.match(html, /px-\[min\(1\.25rem,20px\)\]/)
 	assert.doesNotMatch(html, / open/)
 })
 
 test("CSP allows youtube-nocookie frames and i.ytimg.com images", () => {
 	assert.match(
 		CONTENT_SECURITY_POLICY,
-		/frame-src 'self' https:\/\/www\.youtube-nocookie\.com/,
+		/frame-src 'self' https:\/\/www\.youtube-nocookie\.com https:\/\/vercel\.live/,
 	)
 	assert.match(CONTENT_SECURITY_POLICY, /img-src[^;]*https:\/\/i\.ytimg\.com/)
+	assert.match(CONTENT_SECURITY_POLICY, /img-src[^;]*https:\/\/vercel\.live/)
+	assert.match(CONTENT_SECURITY_POLICY, /img-src[^;]*https:\/\/vercel\.com/)
 	assert.match(CONTENT_SECURITY_POLICY, /object-src 'none'/)
+})
+
+test("clicked embed delegates autoplay to the nocookie iframe", () => {
+	assert.match(YOUTUBE_IFRAME_ALLOW, /\bautoplay\b/)
+	assert.equal(
+		youtubeNocookieEmbedUrl(videoId, true),
+		"https://www.youtube-nocookie.com/embed/X7WK43rkMis?autoplay=1",
+	)
 })
 
 test("video helpers build watch, embed, nocookie, and thumbnail URLs", () => {
@@ -70,8 +82,8 @@ test("video helpers build watch, embed, nocookie, and thumbnail URLs", () => {
 		"https://www.youtube.com/embed/X7WK43rkMis",
 	)
 	assert.equal(
-		youtubeNocookieEmbedUrl(videoId, true),
-		"https://www.youtube-nocookie.com/embed/X7WK43rkMis?autoplay=1",
+		youtubeNocookieEmbedUrl(videoId),
+		"https://www.youtube-nocookie.com/embed/X7WK43rkMis",
 	)
 	assert.equal(
 		youtubeThumbnailUrl(videoId),
@@ -80,7 +92,7 @@ test("video helpers build watch, embed, nocookie, and thumbnail URLs", () => {
 })
 
 test("article transcript split keeps the walkthrough out of the body", () => {
-	const { body, transcript } = splitArticleTranscript(`Intro paragraph.
+	const { body, transcript, after } = splitArticleTranscript(`Intro paragraph.
 
 ## What a P-trap actually does
 
@@ -96,7 +108,10 @@ Call.
 `)
 	assert.match(body, /What a P-trap actually does/)
 	assert.doesNotMatch(body, /Full spoken walkthrough/)
+	assert.doesNotMatch(body, /Request a free quote/)
 	assert.equal(transcript, "Full spoken walkthrough.")
+	assert.match(after ?? "", /Request a free quote/)
+	assert.match(after ?? "", /Call\./)
 	const parts = splitIntroAndBody(body)
 	assert.equal(parts.intro, "Intro paragraph.")
 	assert.match(parts.body, /What a P-trap actually does/)

@@ -125,10 +125,17 @@ export function splitArticleTranscript(content: string) {
 	const transcript = sections.find((section) =>
 		TRANSCRIPT_HEADING.test(section.heading),
 	)
-	if (!transcript) return { body: content.trim(), transcript: undefined }
+	if (!transcript) {
+		return {
+			body: content.trim(),
+			transcript: undefined,
+			after: undefined,
+		}
+	}
 	return {
 		body: content.slice(0, transcript.start).trim(),
 		transcript: transcript.body.trim() || undefined,
+		after: content.slice(transcript.end).trim() || undefined,
 	}
 }
 

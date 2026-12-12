@@ -1,6 +1,8 @@
 export const YOUTUBE_NOCOOKIE_ORIGIN = "https://www.youtube-nocookie.com"
 export const YOUTUBE_IMG_ORIGIN = "https://i.ytimg.com"
 export const YOUTUBE_WATCH_ORIGIN = "https://www.youtube.com"
+export const YOUTUBE_IFRAME_ALLOW =
+	"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
 
 const YOUTUBE_VIDEO_ID = /^[\w-]{11}$/
 

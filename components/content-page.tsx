@@ -137,9 +137,13 @@ export function ContentPage({
 		isPost && document.image
 			? stripFeaturedMarkdownImage(document.content, document.image)
 			: document.content
-	const { body: articleWithoutTranscript, transcript } = isPost
+	const {
+		body: articleWithoutTranscript,
+		transcript,
+		after: articleAfterTranscript,
+	} = isPost
 		? splitArticleTranscript(articleBody)
-		: { body: articleBody, transcript: undefined }
+		: { body: articleBody, transcript: undefined, after: undefined }
 	const videoIntro = document.video
 		? splitIntroAndBody(articleWithoutTranscript)
 		: null
@@ -300,6 +304,13 @@ export function ContentPage({
 							/>
 						)}
 						{transcript ? <ArticleTranscript content={transcript} /> : null}
+						{articleAfterTranscript ? (
+							<MarkdownContent
+								anchorHeadings
+								content={articleAfterTranscript}
+								demoteH1
+							/>
+						) : null}
 						{related ? (
 							<GuideLocalLinks
 								services={related.services}
@@ -308,7 +319,11 @@ export function ContentPage({
 						) : null}
 					</article>
 					<ArticleAside
-						headings={extractSectionHeadings(articleWithoutTranscript)}
+						headings={extractSectionHeadings(
+							articleAfterTranscript
+								? `${articleWithoutTranscript}\n\n${articleAfterTranscript}`
+								: articleWithoutTranscript,
+						)}
 					/>
 				</div>
 			) : (

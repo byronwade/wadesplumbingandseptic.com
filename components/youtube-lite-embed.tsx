@@ -3,6 +3,7 @@
 import { useState } from "react"
 
 import {
+	YOUTUBE_IFRAME_ALLOW,
 	youtubeNocookieEmbedUrl,
 	youtubeThumbnailUrl,
 	youtubeWatchUrl,
@@ -30,7 +31,7 @@ export function YouTubeLiteEmbed({
 			<div className="relative aspect-video w-full overflow-hidden rounded-lg bg-black">
 				{playing ? (
 					<iframe
-						allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+						allow={YOUTUBE_IFRAME_ALLOW}
 						allowFullScreen
 						className="absolute inset-0 h-full w-full border-0"
 						referrerPolicy="strict-origin-when-cross-origin"
