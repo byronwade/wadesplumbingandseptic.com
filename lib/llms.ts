@@ -364,9 +364,9 @@ export function llmsFullGlossaryTermSection(twinBody: string) {
 }
 
 /**
- * H2s that repeat on compare, maintenance, septic-solutions, and service
- * pages: related-link lists and the closing Serving / quote CTA. Unique
- * narrative, FAQs, and Sources stay in llms-full.txt.
+ * H2s that repeat on compare, maintenance, septic-solutions, service,
+ * and Expert Tips pages: related-link lists and the closing Serving / quote
+ * CTA. Unique narrative, FAQs, and Sources stay in llms-full.txt.
  */
 export function isLlmsFullRepeatedBoilerplateHeading(heading: string) {
 	const title = heading.trim()
@@ -374,6 +374,7 @@ export function isLlmsFullRepeatedBoilerplateHeading(heading: string) {
 	if (title === "Related guides") return true
 	if (title === "Serving Santa Cruz County, CA") return true
 	if (title.startsWith("Ready for a free quote")) return true
+	if (title === "Request a free quote") return true
 	if (title.startsWith("Serving ")) return true
 	return false
 }
@@ -384,6 +385,16 @@ export function repeatedBoilerplateNarrativeMarkdown(markdown: string) {
 		markdown,
 		isLlmsFullRepeatedBoilerplateHeading,
 	).trim()
+}
+
+/**
+ * Drop standalone markdown images from llms-full copies. Assistants fetch the
+ * text file; HTML and `.md` twins keep the images.
+ */
+export function stripMarkdownImages(markdown: string) {
+	return markdown
+		.replace(/^!\[[^\]]*\]\([^)]+\)\s*$/gm, "")
+		.replace(/\n{3,}/g, "\n\n")
 }
 
 /**
@@ -417,10 +428,13 @@ export function llmsFullHomeownerGuideSection(twinBody: string) {
 
 /**
  * Expert Tips guide copy for llms-full.txt. Same unique narrative and FAQs
- * as the twin, without repeated Sources lists (those stay on HTML and .md).
+ * as the twin, without repeated Sources lists or images (those stay on HTML
+ * and `.md`).
  */
 export function llmsFullBlogGuideSection(twinBody: string) {
-	return llmsFullFromMarkdownTwin(serviceNarrativeMarkdown(twinBody))
+	return llmsFullFromMarkdownTwin(
+		stripMarkdownImages(serviceNarrativeMarkdown(twinBody)),
+	)
 }
 
 /**
