@@ -18,7 +18,27 @@ type JsonLdMemory = typeof globalThis & {
 	__wadesJsonLd?: Map<string, string>
 }
 
-const flushed = new Set<string>()
+/**
+ * Next.js calls getServerInsertedHTML more than once per document, and a
+ * second RSC pass of the same path can register the same graphs again.
+ * Remember keys only for a short window so one HTML response stays at one
+ * copy, while a later request or ISR rebuild can insert again.
+ */
+const flushedAt = new Map<string, number>()
+const FLUSH_WINDOW_MS = 30_000
+
+function alreadyFlushed(key: string) {
+	const now = Date.now()
+	const previous = flushedAt.get(key)
+	if (previous !== undefined && now - previous < FLUSH_WINDOW_MS) return true
+	flushedAt.set(key, now)
+	if (flushedAt.size > 2_000) {
+		for (const [entry, at] of flushedAt) {
+			if (now - at >= FLUSH_WINDOW_MS) flushedAt.delete(entry)
+		}
+	}
+	return false
+}
 
 function readStashedJsonLd(id: string): string {
 	const fromMemory = (globalThis as JsonLdMemory).__wadesJsonLd?.get(id)
@@ -49,8 +69,7 @@ export function JsonLdInsert({ id }: { id: string }) {
 	const key = `${pathname}:${id}`
 
 	useServerInsertedHTML(() => {
-		if (!html || flushed.has(key)) return null
-		flushed.add(key)
+		if (!html || alreadyFlushed(key)) return null
 		return (
 			<script
 				type="application/ld+json"

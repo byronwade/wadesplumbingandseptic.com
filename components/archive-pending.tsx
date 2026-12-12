@@ -1,7 +1,8 @@
 /**
  * PPR fallback for ranked archives. The completed archive HTML is streamed
- * into a hidden slot; a full-card fallback would duplicate ~28KB in the
- * document. GuideDirectory on the same page already lists every guide link.
+ * into a hidden slot; a full-card shell would duplicate that grid in the
+ * document and miss the HTML-weight budget. GuideDirectory on the same page
+ * already lists every guide link.
  */
 export function ArchivePending({
 	label,

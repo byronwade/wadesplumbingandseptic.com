@@ -176,6 +176,16 @@ assert.match(
 	"JSON-LD must insert via useServerInsertedHTML so crawlers see a script without a second React child.",
 )
 assert.match(
+	readFileSync(join(root, "components/json-ld-insert.tsx"), "utf8"),
+	/FLUSH_WINDOW_MS/,
+	"JSON-LD flush keys must expire so a later request or ISR rebuild of the same path can insert again.",
+)
+assert.match(
+	readFileSync(join(root, "lib/icon-sprite-id.ts"), "utf8"),
+	/ICON_SPRITE_HREF = "\/icons\.svg\?v=[a-f0-9]+"/,
+	"The sprite URL must carry a content hash so immutable cache on /icons.svg can expire when paths change.",
+)
+assert.match(
 	readFileSync(join(root, "components/json-ld.tsx"), "utf8"),
 	/stashJsonLd/,
 	"Server JsonLd must stash graphs so they are not copied into the RSC payload as client props.",

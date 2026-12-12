@@ -5,6 +5,7 @@ import { GoogleAnalytics } from "@/components/google-analytics"
 import { SiteJsonLd } from "@/components/site-json-ld"
 import { OfficeHoursScript } from "@/components/office-hours-script"
 import { ThemeScript } from "@/components/theme-script"
+import { ICON_SPRITE_HREF } from "@/lib/icon-sprite-id"
 import { TITLE_SUFFIX } from "@/lib/seo"
 import { siteConfig } from "@/lib/site"
 
@@ -73,7 +74,12 @@ export default function RootLayout({
 					type="font/woff2"
 					crossOrigin="anonymous"
 				/>
-				<link rel="preload" href="/icons.svg" as="image" type="image/svg+xml" />
+				<link
+					rel="preload"
+					href={ICON_SPRITE_HREF}
+					as="image"
+					type="image/svg+xml"
+				/>
 				<link rel="describedby" href={`${siteConfig.url}/llms.txt`} />
 				<ThemeScript />
 			</head>

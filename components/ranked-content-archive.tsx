@@ -91,7 +91,7 @@ export async function RankedContentArchive({
 
 	/* RequestArchive awaits searchParams so useSearchParams is not needed.
 	   The fallback is a heading only: a full-card shell would duplicate the
-	   streamed archive in the HTML. */
+	   streamed archive in the HTML. GuideDirectory still lists every link. */
 	return (
 		<Suspense
 			fallback={
