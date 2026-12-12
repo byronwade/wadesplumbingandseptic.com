@@ -15,8 +15,104 @@ import { siteConfig } from "@/lib/site"
 
 export const LLMS_FULL_PATH = "/llms-full.txt"
 export const LLMS_TXT_PATH = "/llms.txt"
-/** Assistants fetch one file; stay under this cap when adding a long post. */
+/**
+ * Assistants fetch one file at a time. Each llms-full file (the hub and every
+ * section file) must stay under this cap, with at least
+ * `LLMS_FULL_MIN_HEADROOM_BYTES` free, so a new blog post cannot silently drop
+ * or break the export.
+ */
 export const LLMS_FULL_MAX_BYTES = 1_600_000
+export const LLMS_FULL_MIN_HEADROOM_BYTES = 100_000
+
+export const LLMS_FULL_ABOUT_PATH = "/llms-full-about.txt"
+export const LLMS_FULL_GLOSSARY_PATH = "/llms-full-glossary.txt"
+export const LLMS_FULL_BLOG_PATH = "/llms-full-blog.txt"
+export const LLMS_FULL_TOWNS_PATH = "/llms-full-towns.txt"
+export const LLMS_FULL_GUIDES_PATH = "/llms-full-guides.txt"
+export const LLMS_FULL_SERVICES_PATH = "/llms-full-services.txt"
+
+/** Page-body files linked from llms.txt and the llms-full hub. */
+export const llmsFullSectionFiles = [
+	{
+		id: "about",
+		path: LLMS_FULL_ABOUT_PATH,
+		title: "About, policies, and key pages",
+		summary:
+			"Company story, service hubs, category archives, FAQ, contact, and service areas.",
+	},
+	{
+		id: "glossary",
+		path: LLMS_FULL_GLOSSARY_PATH,
+		title: "Glossary",
+		summary: "Plumbing and septic term pages for Santa Cruz County.",
+	},
+	{
+		id: "blog",
+		path: LLMS_FULL_BLOG_PATH,
+		title: "Expert Tips",
+		summary: "Recent and remaining Expert Tips guides.",
+	},
+	{
+		id: "towns",
+		path: LLMS_FULL_TOWNS_PATH,
+		title: "Town guides",
+		summary: "Santa Cruz County town hubs.",
+	},
+	{
+		id: "guides",
+		path: LLMS_FULL_GUIDES_PATH,
+		title: "Homeowner and local service guides",
+		summary: "Compare pages, the maintenance guide, and city service pages.",
+	},
+	{
+		id: "services",
+		path: LLMS_FULL_SERVICES_PATH,
+		title: "Services",
+		summary: "Every plumbing and septic service page.",
+	},
+] as const
+
+export type LlmsFullSectionId = (typeof llmsFullSectionFiles)[number]["id"]
+
+/** Hub plus every section file advertised in the sitemap. */
+export function llmsFullFilePaths() {
+	return [LLMS_FULL_PATH, ...llmsFullSectionFiles.map((file) => file.path)]
+}
+
+export function llmsFullSectionListingLines() {
+	return llmsFullSectionFiles.map((file) =>
+		llmsLinkLine(file.title, `${siteConfig.url}${file.path}`, file.summary),
+	)
+}
+
+export function llmsFullByteLength(body: string) {
+	return Buffer.byteLength(body, "utf8")
+}
+
+/** Fail when a file is over the cap or too close to it for a new post. */
+export function llmsFullByteIssues(path: string, body: string) {
+	const bytes = llmsFullByteLength(body)
+	const issues: string[] = []
+	if (bytes >= LLMS_FULL_MAX_BYTES) {
+		issues.push(`${path} is ${bytes} bytes; stay under ${LLMS_FULL_MAX_BYTES}`)
+	}
+	const headroom = LLMS_FULL_MAX_BYTES - bytes
+	if (headroom < LLMS_FULL_MIN_HEADROOM_BYTES) {
+		issues.push(
+			`${path} has ${headroom} bytes of headroom; need at least ${LLMS_FULL_MIN_HEADROOM_BYTES}`,
+		)
+	}
+	return issues
+}
+
+export function llmsTextResponse(body: string) {
+	return new Response(body, {
+		headers: {
+			"Content-Type": "text/plain; charset=utf-8",
+			"Cache-Control": "public, max-age=3600, s-maxage=86400",
+		},
+	})
+}
 
 const STATIC_HREF =
 	/\.(?:webp|png|jpe?g|gif|svg|pdf|txt|vcf|webmanifest|mp4|xml|css|js)$/i
@@ -26,7 +122,7 @@ export function isStaticSitePath(pathname: string) {
 	return STATIC_HREF.test(pathname)
 }
 
-/** Newest Expert Tips posts listed in llms.txt / llms-full.txt. */
+/** Newest Expert Tips posts listed in llms.txt and the blog section file. */
 export const RECENT_GUIDE_COUNT = 8
 
 function normalizeSitePath(pathname: string) {
@@ -437,10 +533,9 @@ function isLlmsFullBlogFaqHeading(heading: string) {
 }
 
 /**
- * Expert Tips guide copy for llms-full.txt. Unique narrative stays. Sources,
- * images, quote CTAs, and the spoken transcript are dropped (they stay on
- * HTML and `.md`). Remaining (non-recent) guides also drop FAQs so the 1.6 MB
- * cap still holds after a long walkthrough post.
+ * Expert Tips guide copy for llms-full section files. Unique narrative and
+ * FAQs stay. Sources, images, quote CTAs, and the spoken transcript are
+ * dropped (they stay on HTML and `.md`).
  */
 export function llmsFullBlogGuideSection(
 	twinBody: string,
@@ -506,7 +601,7 @@ export function agentPageLinks(markdown: string) {
 			if (
 				STATIC_HREF.test(pathPart) ||
 				pathPart === LLMS_TXT_PATH ||
-				pathPart === LLMS_FULL_PATH
+				llmsFullFilePaths().includes(pathPart)
 			) {
 				return `](${siteConfig.url}${href})`
 			}

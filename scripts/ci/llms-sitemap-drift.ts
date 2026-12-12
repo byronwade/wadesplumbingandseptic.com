@@ -47,9 +47,11 @@ async function main() {
 		isStaticSitePath,
 		llmsFullAboutPathnames,
 		llmsFullCategoryArchivePathnames,
+		llmsFullFilePaths,
 		llmsFullHomeownerGuidePathnames,
 		markdownPageUrl,
 	} = await import("../../lib/llms")
+	const { buildLlmsFullCorpus } = await import("../../lib/llms-full-body")
 	const { siteConfig } = await import("../../lib/site")
 	const extracted = extractLlmsSitePaths(
 		`Website: ${siteConfig.url}
@@ -71,7 +73,6 @@ Source: ${siteConfig.url}/service-offerings/drain-cleaning`,
 		await import("../../lib/glossary")
 	const { guideCategorySlugs } = await import("../../lib/guide-categories")
 	const { GET: llmsGet } = await import("../../app/llms.txt/route")
-	const { GET: llmsFullGet } = await import("../../app/llms-full.txt/route")
 	const { siteRedirects } = await import("../../config/redirects")
 
 	const { services, posts } = await getAllRoutes()
@@ -106,7 +107,8 @@ Source: ${siteConfig.url}/service-offerings/drain-cleaning`,
 	assert.ok(glossaryEntries.length > 0, "expected glossary terms")
 
 	const llms = await (await llmsGet()).text()
-	const llmsFull = await (await llmsFullGet()).text()
+	const corpus = await buildLlmsFullCorpus()
+	const llmsFull = `${corpus.hub}\n${corpus.union}`
 	const llmsPaths = extractLlmsSitePaths(llms)
 	const llmsFullPaths = extractLlmsSitePaths(llmsFull)
 	const llmsHtmlPaths = new Set([...llmsPaths].map(htmlPathnameFromMarkdown))
@@ -224,10 +226,8 @@ Source: ${siteConfig.url}/service-offerings/drain-cleaning`,
 				`llms-full.txt missing glossary term Santa Cruz County copy ${term.slug}`,
 			)
 	}
-	const glossaryStart = llmsFull.indexOf("# Glossary")
-	const glossaryEnd = llmsFull.indexOf("# Recent guides")
-	if (glossaryStart >= 0 && glossaryEnd > glossaryStart) {
-		const glossarySection = llmsFull.slice(glossaryStart, glossaryEnd)
+	const glossarySection = corpus.sections.glossary
+	if (glossarySection.includes("# Glossary")) {
 		const countyHeadings = [
 			...glossarySection.matchAll(/^### Santa Cruz County$/gm),
 		]
@@ -257,10 +257,8 @@ Source: ${siteConfig.url}/service-offerings/drain-cleaning`,
 		if (!llmsFull.includes(`Source: ${siteConfig.url}${path}`))
 			problems.push(`llms-full.txt missing homeowner guide body ${path}`)
 	}
-	const townStart = llmsFull.indexOf("# Town guides")
-	const townEnd = llmsFull.indexOf("# Compare and maintenance")
-	if (townStart >= 0 && townEnd > townStart) {
-		const townSection = llmsFull.slice(townStart, townEnd)
+	const townSection = corpus.sections.towns
+	if (townSection.includes("# Town guides")) {
 		const plumbingHeadings = [
 			...townSection.matchAll(/^### Plumbing Wade's does /gm),
 		]
@@ -322,7 +320,22 @@ Source: ${siteConfig.url}/service-offerings/drain-cleaning`,
 			problems.push(`llms.txt names redirected URL ${source}`)
 	}
 
-	const allowedLlmsOnly = new Set(["/llms.txt", "/llms-full.txt"])
+	for (const pathname of llmsFullFilePaths()) {
+		if (!sitemapPaths.has(pathname))
+			problems.push(`sitemap missing ${pathname}`)
+		if (
+			!llms.includes(`${siteConfig.url}${pathname}`) &&
+			pathname !== "/llms.txt"
+		)
+			problems.push(`llms.txt missing ${pathname}`)
+		if (
+			pathname !== "/llms-full.txt" &&
+			!corpus.hub.includes(`${siteConfig.url}${pathname}`)
+		)
+			problems.push(`llms-full hub missing ${pathname}`)
+	}
+
+	const allowedLlmsOnly = new Set(["/llms.txt", ...llmsFullFilePaths()])
 	for (const path of llmsPaths) {
 		const htmlPath = htmlPathnameFromMarkdown(path)
 		if (allowedLlmsOnly.has(htmlPath)) continue

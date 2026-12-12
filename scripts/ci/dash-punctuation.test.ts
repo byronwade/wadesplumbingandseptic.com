@@ -127,13 +127,15 @@ test("GeoJSON labels have no dash punctuation", () => {
 })
 
 test("generated llms.txt and llms-full.txt have no dash punctuation", async () => {
-	for (const route of [
-		"../../app/llms.txt/route",
-		"../../app/llms-full.txt/route",
-	]) {
-		const { GET } = await import(route)
-		const body = await (await GET()).text()
-		assert.ok(body.length > 1000, route)
+	const { GET } = await import("../../app/llms.txt/route")
+	const { buildLlmsFullCorpus } = await import("../../lib/llms-full-body")
+	const corpus = await buildLlmsFullCorpus()
+	const bodies: Array<[string, string]> = [
+		["llms.txt", await (await GET()).text()],
+		...corpus.files.map((file) => [file.path, file.body] as [string, string]),
+	]
+	for (const [route, body] of bodies) {
+		assert.ok(body.length > 200, route)
 		const problems = body
 			.split("\n")
 			.filter((line: string) => dashIssues(line).length > 0)

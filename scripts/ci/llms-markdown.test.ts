@@ -35,9 +35,27 @@ const load = (
 	return load(request, parent, isMain)
 }
 
-test("llms-full.txt stays under the 1.6 MB assistant fetch cap", async () => {
-	const { LLMS_FULL_MAX_BYTES } = await import("../../lib/llms")
+test("each llms-full file stays under the cap with 100 KB of headroom", async () => {
+	const {
+		LLMS_FULL_MAX_BYTES,
+		LLMS_FULL_MIN_HEADROOM_BYTES,
+		llmsFullByteIssues,
+		llmsFullFilePaths,
+		llmsFullSectionFiles,
+	} = await import("../../lib/llms")
+	const { buildLlmsFullCorpus } = await import("../../lib/llms-full-body")
 	assert.equal(LLMS_FULL_MAX_BYTES, 1_600_000)
+	assert.equal(LLMS_FULL_MIN_HEADROOM_BYTES, 100_000)
+	assert.equal(llmsFullSectionFiles.length, 6)
+	const corpus = await buildLlmsFullCorpus()
+	assert.deepEqual(
+		corpus.files.map((file) => file.path),
+		llmsFullFilePaths(),
+	)
+	assert.deepEqual(
+		corpus.files.flatMap((file) => llmsFullByteIssues(file.path, file.body)),
+		[],
+	)
 })
 
 test("llms listing helpers keep the first featured URL", async () => {
@@ -246,7 +264,8 @@ test("markdown copies exist for every sitemap HTML page", async () => {
 
 test("llms.txt file lists point at markdown copies", async () => {
 	const { GET } = await import("../../app/llms.txt/route")
-	const { markdownPageUrl } = await import("../../lib/llms")
+	const { LLMS_FULL_PATH, llmsFullSectionFiles, markdownPageUrl } =
+		await import("../../lib/llms")
 	const { siteConfig } = await import("../../lib/site")
 	const response: Response = await GET()
 	const body = await response.text()
@@ -256,12 +275,31 @@ test("llms.txt file lists point at markdown copies", async () => {
 	assert.ok(body.includes(markdownPageUrl("/")))
 	assert.ok(body.includes("[Home]("))
 	assert.ok(body.includes(markdownPageUrl("/expert-tips")))
-	assert.ok(
-		body.includes(
-			markdownPageUrl("/how-a-p-trap-can-fail-even-when-your-sink-drains"),
-		),
-		"P-trap walkthrough must appear in llms.txt",
-	)
+	for (const pathname of [
+		"/how-a-p-trap-can-fail-even-when-your-sink-drains",
+		"/santa-cruz-nitrate-concern-areas-septic",
+		"/santa-cruz-county-septic-records-lookup",
+		"/service-area/santa-cruz-ca-plumbing-septic-services",
+		"/service-area/scotts-valley-ca-plumbing-septic-services",
+		"/service-offerings/residential-plumbing",
+		"/service-offerings/new-construction-plumbing",
+		"/service-area/santa-cruz/drain-cleaning",
+		"/service-area/scotts-valley/drain-cleaning",
+		"/service-area/santa-cruz/water-heater-installation",
+		"/service-area/scotts-valley/water-heater-installation",
+	]) {
+		assert.ok(
+			body.includes(markdownPageUrl(pathname)),
+			`${pathname} must appear in llms.txt`,
+		)
+	}
+	assert.ok(body.includes(`${siteConfig.url}${LLMS_FULL_PATH}`))
+	for (const file of llmsFullSectionFiles) {
+		assert.ok(
+			body.includes(`${siteConfig.url}${file.path}`),
+			`llms.txt must link ${file.path}`,
+		)
+	}
 	assert.equal(
 		body.includes(`${siteConfig.url}/service-offerings/drain-cleaning)`),
 		false,
@@ -342,32 +380,29 @@ Keep the service contract current.
 	assert.equal(narrative.includes("Engineered Septic"), false)
 })
 
-test("llms-full.txt copies the glossary hub and every guide markdown twin", async () => {
-	const { GET } = await import("../../app/llms-full.txt/route")
+test("llms-full copies the glossary hub and every guide markdown twin", async () => {
+	const { buildLlmsFullCorpus } = await import("../../lib/llms-full-body")
 	const { getAllGlossaryEntries, glossaryTermPath } =
 		await import("../../lib/glossary")
 	const { getAllRoutes } = await import("../../lib/content")
-	const { LLMS_FULL_MAX_BYTES, markdownPageUrl, selectIndexableGuides } =
+	const { llmsFullByteIssues, markdownPageUrl, selectIndexableGuides } =
 		await import("../../lib/llms")
 	const { siteConfig } = await import("../../lib/site")
-	const response: Response = await GET()
-	const body = await response.text()
-	assert.ok(body.includes("# Glossary"))
-	assert.ok(body.includes(`Source: ${siteConfig.url}/glossary`))
+	const corpus = await buildLlmsFullCorpus()
+	const glossarySection = corpus.sections.glossary
+	assert.ok(glossarySection.includes("# Glossary"))
+	assert.ok(glossarySection.includes(`Source: ${siteConfig.url}/glossary`))
 	const glossaryEntries = await getAllGlossaryEntries()
 	assert.equal(glossaryEntries.length, 95, "expected 95 glossary terms")
-	const glossaryStart = body.indexOf("# Glossary")
-	const glossaryEnd = body.indexOf("# Recent guides")
-	assert.ok(glossaryStart >= 0, "missing # Glossary")
-	assert.ok(
-		glossaryEnd > glossaryStart,
-		"missing # Recent guides after glossary",
-	)
-	const glossarySection = body.slice(glossaryStart, glossaryEnd)
 	for (const { topic, term } of glossaryEntries) {
-		assert.ok(body.includes(`[${term.term}](`), `glossary term ${term.slug}`)
 		assert.ok(
-			body.includes(markdownPageUrl(glossaryTermPath(topic, term.slug))),
+			glossarySection.includes(`[${term.term}](`),
+			`glossary term ${term.slug}`,
+		)
+		assert.ok(
+			glossarySection.includes(
+				markdownPageUrl(glossaryTermPath(topic, term.slug)),
+			),
 			`glossary term link ${term.slug}`,
 		)
 		assert.ok(
@@ -415,26 +450,22 @@ test("llms-full.txt copies the glossary hub and every guide markdown twin", asyn
 	assert.ok(guides.length > 0, "expected indexable guides")
 	for (const guide of guides) {
 		assert.ok(
-			body.includes(`Source: ${siteConfig.url}/${guide.slug}`),
+			corpus.sections.blog.includes(`Source: ${siteConfig.url}/${guide.slug}`),
 			`guide body ${guide.slug}`,
 		)
 	}
-	assert.ok(
-		Buffer.byteLength(body, "utf8") < LLMS_FULL_MAX_BYTES,
-		`llms-full.txt is ${Buffer.byteLength(body, "utf8")} bytes; stay under 1.6 MB`,
+	assert.deepEqual(
+		corpus.files.flatMap((file) => llmsFullByteIssues(file.path, file.body)),
+		[],
 	)
 })
 
-test("llms-full.txt copies about, policy, and category archive markdown twins", async () => {
-	const { GET } = await import("../../app/llms-full.txt/route")
-	const {
-		LLMS_FULL_MAX_BYTES,
-		llmsFullAboutPathnames,
-		llmsFullCategoryArchivePathnames,
-	} = await import("../../lib/llms")
+test("llms-full copies about, policy, and category archive markdown twins", async () => {
+	const { buildLlmsFullCorpus } = await import("../../lib/llms-full-body")
+	const { llmsFullAboutPathnames, llmsFullCategoryArchivePathnames } =
+		await import("../../lib/llms")
 	const { siteConfig } = await import("../../lib/site")
-	const response: Response = await GET()
-	const body = await response.text()
+	const body = (await buildLlmsFullCorpus()).sections.about
 	assert.ok(body.includes("# About and policies"))
 	assert.ok(llmsFullAboutPathnames.length > 0, "expected about pages")
 	for (const pathname of llmsFullAboutPathnames) {
@@ -453,10 +484,6 @@ test("llms-full.txt copies about, policy, and category archive markdown twins", 
 	assert.ok(body.includes("family-owned plumbing and septic company"))
 	assert.ok(body.includes("We do not publish star ratings or review counts"))
 	assert.ok(body.includes("from Wade's licensed plumbing and septic team"))
-	assert.ok(
-		Buffer.byteLength(body, "utf8") < LLMS_FULL_MAX_BYTES,
-		`llms-full.txt is ${Buffer.byteLength(body, "utf8")} bytes; stay under 1.6 MB`,
-	)
 })
 
 test("town hub narrative keeps unique local copy and drops boilerplate", async () => {
@@ -504,22 +531,14 @@ Call for a free quote.
 	assert.equal(narrative.includes("Does Wade's serve Example Town?"), false)
 })
 
-test("llms-full.txt copies unique town hub narrative for every town", async () => {
-	const { GET } = await import("../../app/llms-full.txt/route")
+test("llms-full copies unique town hub narrative for every town", async () => {
+	const { buildLlmsFullCorpus } = await import("../../lib/llms-full-body")
 	const { serviceAreaLocations } = await import("../../lib/service-areas")
 	const { siteConfig } = await import("../../lib/site")
-	const response: Response = await GET()
-	const body = await response.text()
-	assert.ok(body.includes("# Town guides"))
+	const corpus = await buildLlmsFullCorpus()
+	const townSection = corpus.sections.towns
+	assert.ok(townSection.includes("# Town guides"))
 	assert.ok(serviceAreaLocations.length === 30, "expected 30 town hubs")
-	const townStart = body.indexOf("# Town guides")
-	const townEnd = body.indexOf("# Compare and maintenance")
-	assert.ok(townStart >= 0, "missing # Town guides")
-	assert.ok(
-		townEnd > townStart,
-		"missing # Compare and maintenance after towns",
-	)
-	const townSection = body.slice(townStart, townEnd)
 	for (const location of serviceAreaLocations) {
 		assert.ok(
 			townSection.includes(`Source: ${siteConfig.url}${location.href}`),
@@ -546,19 +565,14 @@ test("llms-full.txt copies unique town hub narrative for every town", async () =
 		false,
 		"town Sources blocks should be dropped",
 	)
-	assert.ok(body.includes("# Compare and maintenance"))
-	const { LLMS_FULL_MAX_BYTES, llmsFullHomeownerGuidePathnames } =
-		await import("../../lib/llms")
+	assert.ok(corpus.sections.guides.includes("# Compare and maintenance"))
+	const { llmsFullHomeownerGuidePathnames } = await import("../../lib/llms")
 	for (const pathname of llmsFullHomeownerGuidePathnames) {
 		assert.ok(
-			body.includes(`Source: ${siteConfig.url}${pathname}`),
+			corpus.sections.guides.includes(`Source: ${siteConfig.url}${pathname}`),
 			`homeowner guide ${pathname}`,
 		)
 	}
-	assert.ok(
-		Buffer.byteLength(body, "utf8") < LLMS_FULL_MAX_BYTES,
-		`llms-full.txt is ${Buffer.byteLength(body, "utf8")} bytes; stay under 1.6 MB`,
-	)
 })
 
 test("city-service narrative keeps unique local copy and drops boilerplate", async () => {
@@ -624,21 +638,17 @@ When the camera shows an intact pipe.
 	)
 })
 
-test("llms-full.txt copies unique city-service narrative for every page", async () => {
-	const { GET } = await import("../../app/llms-full.txt/route")
+test("llms-full copies unique city-service narrative for every page", async () => {
+	const { buildLlmsFullCorpus } = await import("../../lib/llms-full-body")
 	const { cityServicePages, cityServicePath } =
 		await import("../../lib/city-service-pages")
-	const { LLMS_FULL_MAX_BYTES } = await import("../../lib/llms")
 	const { siteConfig } = await import("../../lib/site")
-	const response: Response = await GET()
-	const body = await response.text()
+	const body = (await buildLlmsFullCorpus()).sections.guides
 	assert.ok(body.includes("# Local service guides"))
 	assert.ok(cityServicePages.length > 0, "expected city-service pages")
 	const start = body.indexOf("# Local service guides")
-	const end = body.indexOf("# Key pages")
 	assert.ok(start >= 0, "missing # Local service guides")
-	assert.ok(end > start, "missing # Key pages after local service guides")
-	const section = body.slice(start, end)
+	const section = body.slice(start)
 	for (const page of cityServicePages) {
 		const pathname = cityServicePath(page.citySlug, page.serviceSlug)
 		assert.ok(
@@ -670,10 +680,6 @@ test("llms-full.txt copies unique city-service narrative for every page", async 
 	assert.equal(section.includes("Nearby towns"), false)
 	assert.equal(section.includes("How do I get a free quote?"), false)
 	assert.equal(section.includes("Common issues"), false)
-	assert.ok(
-		Buffer.byteLength(body, "utf8") < LLMS_FULL_MAX_BYTES,
-		`llms-full.txt is ${Buffer.byteLength(body, "utf8")} bytes; stay under 1.6 MB`,
-	)
 })
 
 test("repeated boilerplate drop keeps FAQs and Sources", async () => {
@@ -815,18 +821,21 @@ Usually not.
 	assert.equal(copy.includes("Do coastal houses freeze"), false)
 })
 
-test("llms-full.txt keeps Best guides FAQs and Sources without Related services", async () => {
-	const { GET } = await import("../../app/llms-full.txt/route")
-	const { LLMS_FULL_MAX_BYTES, llmsFullHomeownerGuidePathnames } =
-		await import("../../lib/llms")
+test("llms-full keeps Best guides FAQs and Sources without Related services", async () => {
+	const { buildLlmsFullCorpus } = await import("../../lib/llms-full-body")
+	const {
+		llmsFullByteIssues,
+		llmsFullHomeownerGuidePathnames,
+		llmsFullSectionFiles,
+	} = await import("../../lib/llms")
 	const { siteConfig } = await import("../../lib/site")
-	const response: Response = await GET()
-	const body = await response.text()
-	const compareStart = body.indexOf("# Compare and maintenance")
-	const compareEnd = body.indexOf("# Local service guides")
+	const corpus = await buildLlmsFullCorpus()
+	const guidesBody = corpus.sections.guides
+	const compareStart = guidesBody.indexOf("# Compare and maintenance")
+	const compareEnd = guidesBody.indexOf("# Local service guides")
 	assert.ok(compareStart >= 0, "missing # Compare and maintenance")
 	assert.ok(compareEnd > compareStart, "missing # Local service guides")
-	const compareSection = body.slice(compareStart, compareEnd)
+	const compareSection = guidesBody.slice(compareStart, compareEnd)
 	for (const pathname of llmsFullHomeownerGuidePathnames) {
 		assert.ok(
 			compareSection.includes(`Source: ${siteConfig.url}${pathname}`),
@@ -837,10 +846,7 @@ test("llms-full.txt keeps Best guides FAQs and Sources without Related services"
 	assert.ok(compareSection.includes("### Sources"))
 	assert.equal(compareSection.includes("Related services"), false)
 	assert.equal(compareSection.includes("Ready for a free quote"), false)
-	const aboutStart = body.indexOf("# About and policies")
-	const aboutEnd = body.indexOf("# Glossary")
-	assert.ok(aboutStart >= 0 && aboutEnd > aboutStart)
-	const aboutSection = body.slice(aboutStart, aboutEnd)
+	const aboutSection = corpus.sections.about
 	assert.ok(aboutSection.includes(`Source: ${siteConfig.url}/septic-solutions`))
 	assert.ok(aboutSection.includes("What septic work does Wade's do"))
 	assert.equal(
@@ -849,9 +855,7 @@ test("llms-full.txt keeps Best guides FAQs and Sources without Related services"
 		false,
 		"septic-solutions Related services should be dropped",
 	)
-	const servicesStart = body.indexOf("\n# Services\n")
-	assert.ok(servicesStart >= 0, "missing # Services")
-	const servicesSection = body.slice(servicesStart)
+	const servicesSection = corpus.sections.services
 	assert.equal(
 		servicesSection.includes("Serving Santa Cruz County, CA"),
 		false,
@@ -862,11 +866,12 @@ test("llms-full.txt keeps Best guides FAQs and Sources without Related services"
 		false,
 		"repeated service Sources lists should be dropped",
 	)
-	const recentStart = body.indexOf("# Recent guides")
-	const remainingStart = body.indexOf("\n# Guides\n")
+	const blogBody = corpus.sections.blog
+	const recentStart = blogBody.indexOf("# Recent guides")
+	const remainingStart = blogBody.indexOf("\n# Guides\n")
 	assert.ok(recentStart >= 0 && remainingStart > recentStart)
-	const recentSection = body.slice(recentStart, remainingStart)
-	const remainingSection = body.slice(remainingStart, compareStart)
+	const recentSection = blogBody.slice(recentStart, remainingStart)
+	const remainingSection = blogBody.slice(remainingStart)
 	assert.equal(
 		recentSection.includes("### Sources"),
 		false,
@@ -900,8 +905,15 @@ test("llms-full.txt keeps Best guides FAQs and Sources without Related services"
 		false,
 		"P-trap video transcript should be dropped from llms-full",
 	)
-	assert.ok(
-		Buffer.byteLength(body, "utf8") < LLMS_FULL_MAX_BYTES,
-		`llms-full.txt is ${Buffer.byteLength(body, "utf8")} bytes; stay under 1.6 MB`,
+	assert.ok(corpus.hub.includes("# Full-text files"))
+	for (const file of llmsFullSectionFiles) {
+		assert.ok(
+			corpus.hub.includes(`${siteConfig.url}${file.path}`),
+			`hub must link ${file.path}`,
+		)
+	}
+	assert.deepEqual(
+		corpus.files.flatMap((file) => llmsFullByteIssues(file.path, file.body)),
+		[],
 	)
 })
