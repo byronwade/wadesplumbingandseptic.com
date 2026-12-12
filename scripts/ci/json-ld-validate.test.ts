@@ -2,10 +2,12 @@ import assert from "node:assert/strict"
 import { readFileSync } from "node:fs"
 import test from "node:test"
 
+import { faqs } from "../../lib/home-content"
 import {
 	areaServedDriftIssues,
 	articleJsonLd,
 	breadcrumbJsonLd,
+	businessId,
 	companyFactsJsonLd,
 	contentPageBreadcrumbs,
 	faqPageJsonLd,
@@ -15,17 +17,21 @@ import {
 	offerCatalogId,
 	offerCatalogJsonLd,
 	rankedArchiveBreadcrumbs,
+	santaCruzCountyId,
 	serviceJsonLd,
 	servicePageBreadcrumbs,
+	sitewideJsonLd,
 } from "../../lib/seo"
 import { listedServicePages } from "../../lib/service-listings"
 import type { ContentDocument } from "../../lib/content"
 import { normalizeConversion } from "../../lib/content-conversion"
 import {
+	HOMEPAGE_JSON_LD_BUDGET_BYTES,
 	breadcrumbJsonLdMatchIssues,
 	collectJsonLdNodes,
 	jsonLdIdConflictIssues,
 	jsonLdParseIssues,
+	jsonLdPayloadBytes,
 	jsonLdQuoteFormIssues,
 	jsonLdRequiredFieldIssues,
 	parseJsonLdScripts,
@@ -64,11 +70,17 @@ test("LocalBusiness areaServed and hasOfferCatalog match the live hub and servic
 	const firstOffer = catalog.itemListElement[0]?.itemOffered
 	assert.ok(firstOffer)
 	assert.equal("description" in firstOffer, false)
+	assert.equal("provider" in firstOffer, false)
 })
 
-test("shared layout LocalBusiness points at the OfferCatalog @id", () => {
-	const layout = localBusinessJsonLd(undefined, { offerCatalog: "ref" })
+test("shared layout LocalBusiness points at the OfferCatalog and town @ids", () => {
+	const layout = localBusinessJsonLd(undefined, {
+		offerCatalog: "ref",
+		areaServed: "ref",
+	})
 	assert.deepEqual(layout.hasOfferCatalog, { "@id": offerCatalogId })
+	assert.deepEqual(layout.areaServed[0], { "@id": santaCruzCountyId })
+	assert.equal("name" in layout.areaServed[1]!, false)
 	assert.deepEqual(areaServedDriftIssues(layout.areaServed), [])
 	const catalog = offerCatalogJsonLd(listedServicePages())
 	assert.equal(catalog["@id"], offerCatalogId)
@@ -367,4 +379,41 @@ test("JsonLd inserts graphs through useServerInsertedHTML and returns null", () 
 	assert.match(wrapper, /JsonLdInsert/)
 	assert.match(insert, /usePathname/)
 	assert.match(insert, /FLUSH_WINDOW_MS/)
+})
+
+test("homepage JSON-LD parses, names the canonical business, and stays under 15 KB", () => {
+	const layout = sitewideJsonLd()
+	const page = [
+		faqPageJsonLd(faqs),
+		breadcrumbJsonLd([{ name: "Home", path: "/" }]),
+	]
+	const bytes = jsonLdPayloadBytes(layout) + jsonLdPayloadBytes(page)
+	assert.ok(
+		bytes <= HOMEPAGE_JSON_LD_BUDGET_BYTES,
+		`homepage JSON-LD is ${bytes} bytes (budget ${HOMEPAGE_JSON_LD_BUDGET_BYTES})`,
+	)
+	assert.ok(faqs.length <= 20, `homepage FAQ has ${faqs.length} questions`)
+	assert.ok(
+		!faqs.some((faq) =>
+			/hydro jetting|leak detection|pipe repair/i.test(faq.question),
+		),
+		"homepage FAQ must not dump every service Q and A",
+	)
+
+	const html = [layout, page]
+		.map(
+			(graph) =>
+				`<script type="application/ld+json">${JSON.stringify(graph)}</script>`,
+		)
+		.join("")
+	const issues = jsonLdParseIssues(parseJsonLdScripts(html), "/")
+	assert.deepEqual(issues, [])
+
+	const nodes = [layout, page].flatMap((graph) => collectJsonLdNodes(graph))
+	const business = nodes.find(
+		(node) => typeof node["@id"] === "string" && node["@id"] === businessId,
+	)
+	assert.ok(business, "homepage graph must include /#business")
+	assert.equal(business?.name, "Wade's Plumbing & Septic")
+	assert.equal(business?.telephone, "+18312254344")
 })

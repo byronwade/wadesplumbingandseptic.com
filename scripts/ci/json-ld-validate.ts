@@ -1,3 +1,6 @@
+/** Uncompressed JSON-LD script contents on the homepage. Inner JSON only. */
+export const HOMEPAGE_JSON_LD_BUDGET_BYTES = 15 * 1024
+
 /** Schema.org types this site is allowed to emit. */
 export const allowedJsonLdTypes = new Set([
 	"AdministrativeArea",
@@ -71,6 +74,20 @@ export function jsonLdTypeIssues(data: unknown, source = "$"): string[] {
 		}
 	}
 	return issues
+}
+
+export function jsonLdScriptBytes(html: string): number {
+	let total = 0
+	const pattern =
+		/<script[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi
+	for (const match of html.matchAll(pattern)) {
+		total += Buffer.byteLength(match[1] ?? "", "utf8")
+	}
+	return total
+}
+
+export function jsonLdPayloadBytes(data: unknown): number {
+	return Buffer.byteLength(JSON.stringify(data), "utf8")
 }
 
 export function parseJsonLdScripts(html: string): unknown[] {

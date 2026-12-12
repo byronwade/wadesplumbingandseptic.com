@@ -13,6 +13,7 @@ import {
 import {
 	countywideAreaName,
 	serviceAreaLocations,
+	type ServiceAreaCounty,
 	type ServiceAreaLocation,
 } from "@/lib/service-areas"
 import {
@@ -209,7 +210,6 @@ export function listedServiceCatalogEntry(service: ListedService) {
 		...(alternateName ? { alternateName } : {}),
 		serviceType,
 		url: absoluteUrl(`/service-offerings/${service.slug}`),
-		provider: { "@id": businessId },
 	}
 }
 
@@ -244,10 +244,9 @@ export function listedServicesJsonLd(services: ListedService[]) {
 }
 
 /**
- * Canonical OfferCatalog node. Homepage and /services emit this once.
- * Other pages point at it with `{ "@id": offerCatalogId }` so the graph
- * stays connected without repeating 48 service listings on every HTML
- * document.
+ * Canonical OfferCatalog node. /services emits this once. Other pages
+ * point at it with `{ "@id": offerCatalogId }` so the graph stays
+ * connected without repeating 48 service listings on every HTML document.
  */
 export function offerCatalogJsonLd(
 	services: ListedService[] = orderedListedServices(),
@@ -269,6 +268,7 @@ export function offerCatalogJsonLd(
 }
 
 export type LocalBusinessOfferCatalog = "full" | "ref" | "none"
+export type LocalBusinessAreaServed = "full" | "ref"
 
 function offerCatalogNode(services: ListedService[]) {
 	const catalog = offerCatalogJsonLd(services)
@@ -280,11 +280,42 @@ function offerCatalogNode(services: ListedService[]) {
 	}
 }
 
+function areaServedNode(mode: LocalBusinessAreaServed) {
+	switch (mode) {
+		case "full":
+			return [
+				santaCruzCountyJsonLd,
+				...serviceAreaLocations.map(serviceAreaPlaceJsonLd),
+			]
+		case "ref":
+			return serviceAreaRefsJsonLd()
+		default: {
+			const exhaustive: never = mode
+			return exhaustive
+		}
+	}
+}
+
+/** NAP + hours on every HTML shell. Catalog and town Places are @id pointers. */
+export function sitewideJsonLd() {
+	return [
+		websiteJsonLd(),
+		localBusinessJsonLd(undefined, {
+			offerCatalog: "ref",
+			areaServed: "ref",
+		}),
+	]
+}
+
 export function localBusinessJsonLd(
 	services?: ListedService[],
-	options: { offerCatalog?: LocalBusinessOfferCatalog } = {},
+	options: {
+		offerCatalog?: LocalBusinessOfferCatalog
+		areaServed?: LocalBusinessAreaServed
+	} = {},
 ) {
 	const offerCatalog = options.offerCatalog ?? "full"
+	const areaServed = options.areaServed ?? "full"
 	const catalogServices =
 		offerCatalog === "full" ? (services ?? orderedListedServices()) : []
 
@@ -329,14 +360,9 @@ export function localBusinessJsonLd(
 				url: "https://www.cslb.ca.gov",
 			},
 		})),
-		// Every community is a full Place on this node. Santa Cruz County is
-		// also named countywide. Santa Clara and Monterey are not, because
-		// coverage there is only the listed towns (Los Gatos, Saratoga, Las
-		// Lomas).
-		areaServed: [
-			santaCruzCountyJsonLd,
-			...serviceAreaLocations.map(serviceAreaPlaceJsonLd),
-		],
+		// Layout emits `{ "@id" }` pointers. Homepage stays under the JSON-LD
+		// budget. /service-areas and town hubs expand the Place nodes.
+		areaServed: areaServedNode(areaServed),
 		openingHours: "Mo-Fr 09:00-17:00",
 		openingHoursSpecification: [openingHoursJsonLd()],
 		sameAs: [
@@ -397,23 +423,8 @@ export function articleJsonLd(document: ContentDocument) {
 		},
 		...(published ? { datePublished: published } : {}),
 		...(modified ? { dateModified: modified } : {}),
-		author: {
-			"@type": "Organization",
-			"@id": businessId,
-			name: siteConfig.name,
-			url: siteConfig.url,
-		},
-		publisher: {
-			"@type": "Organization",
-			"@id": businessId,
-			name: siteConfig.name,
-			logo: {
-				"@type": "ImageObject",
-				url: absoluteUrl("/images/brand/wades-mark.webp"),
-				width: 956,
-				height: 1024,
-			},
-		},
+		author: { "@id": businessId },
+		publisher: { "@id": businessId },
 		mainEntityOfPage: {
 			"@type": "WebPage",
 			"@id": url,
@@ -723,6 +734,21 @@ export function extractFaqPairs(markdown: string) {
 	return pairs
 }
 
+/**
+ * Santa Cruz County already has a sitewide AdministrativeArea @id. Towns in
+ * that county point at it. Los Gatos, Saratoga, and Las Lomas stay a named
+ * county without a sitewide @id so we never imply countywide coverage.
+ */
+export function containedInCountyJsonLd(county: ServiceAreaCounty) {
+	if (county === "Santa Cruz County") {
+		return { "@id": santaCruzCountyId }
+	}
+	return {
+		"@type": "AdministrativeArea",
+		name: countywideAreaName(county),
+	}
+}
+
 /** Reuse only the communities and counties already shown in the coverage map. */
 export function serviceAreaPlaceJsonLd(location: ServiceAreaLocation) {
 	return {
@@ -730,10 +756,7 @@ export function serviceAreaPlaceJsonLd(location: ServiceAreaLocation) {
 		"@id": `${absoluteUrl(location.href)}#area`,
 		name: location.name,
 		url: absoluteUrl(location.href),
-		containedInPlace: {
-			"@type": "AdministrativeArea",
-			name: countywideAreaName(location.county),
-		},
+		containedInPlace: containedInCountyJsonLd(location.county),
 	}
 }
 
@@ -744,7 +767,7 @@ export function serviceAreasJsonLd() {
 	]
 }
 
-/** @id pointers to the Place and county nodes already defined on LocalBusiness. */
+/** @id pointers to the Place and county nodes expanded on /service-areas. */
 export function serviceAreaRefsJsonLd() {
 	return [
 		{ "@id": santaCruzCountyId },
@@ -758,6 +781,24 @@ export function serviceAreaRefsJsonLd() {
  * areaServed must be Santa Cruz County plus every town hub, and must never
  * name Santa Clara County or Monterey County as countywide coverage.
  */
+export function expectedAreaServedIds() {
+	return [
+		santaCruzCountyId,
+		...serviceAreaLocations.map(
+			(location) => `${absoluteUrl(location.href)}#area`,
+		),
+	]
+}
+
+export function areaServedIds(areas: unknown): string[] {
+	if (!Array.isArray(areas)) return []
+	return areas.flatMap((area) => {
+		if (!area || typeof area !== "object" || !("@id" in area)) return []
+		const id = (area as { "@id"?: unknown })["@id"]
+		return typeof id === "string" ? [id] : []
+	})
+}
+
 export function areaServedDriftIssues(areas: unknown): string[] {
 	const issues: string[] = []
 	if (!Array.isArray(areas)) return ["areaServed is not a list"]
@@ -767,23 +808,40 @@ export function areaServedDriftIssues(areas: unknown): string[] {
 		const name = (area as { name?: unknown }).name
 		return typeof name === "string" ? [name] : []
 	})
+	const ids = areaServedIds(areas)
+	const expectedIds = expectedAreaServedIds()
 	const expectedCounty = countywideAreaName("Santa Cruz County")
-	if (!names.includes(expectedCounty))
-		issues.push(`areaServed missing ${expectedCounty}`)
+
+	if (ids.length) {
+		for (const id of expectedIds) {
+			if (!ids.includes(id)) issues.push(`areaServed missing ${id}`)
+		}
+		for (const id of ids) {
+			if (!expectedIds.includes(id)) issues.push(`areaServed extra ${id}`)
+		}
+	}
+
+	if (names.length) {
+		if (!names.includes(expectedCounty))
+			issues.push(`areaServed missing ${expectedCounty}`)
+		for (const location of serviceAreaLocations) {
+			if (!names.includes(location.name))
+				issues.push(`areaServed missing ${location.name}`)
+		}
+		const allowed = new Set([
+			expectedCounty,
+			...serviceAreaLocations.map((location) => location.name),
+		])
+		for (const name of names) {
+			if (!allowed.has(name)) issues.push(`areaServed extra ${name}`)
+		}
+	} else if (!ids.length) {
+		issues.push("areaServed missing ids and names")
+	}
+
 	for (const forbidden of forbiddenCountywideAreaNames) {
 		if (names.includes(forbidden))
 			issues.push(`areaServed names ${forbidden} countywide`)
-	}
-	for (const location of serviceAreaLocations) {
-		if (!names.includes(location.name))
-			issues.push(`areaServed missing ${location.name}`)
-	}
-	const allowed = new Set([
-		expectedCounty,
-		...serviceAreaLocations.map((location) => location.name),
-	])
-	for (const name of names) {
-		if (!allowed.has(name)) issues.push(`areaServed extra ${name}`)
 	}
 	return issues
 }

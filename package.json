@@ -21,6 +21,7 @@
 		"ci:business-facts": "tsx --test scripts/ci/business-facts.test.ts scripts/ci/ai-content-guard.test.ts && tsx scripts/ci/validate-business-facts.ts",
 		"ci:entity-facts": "tsx --test scripts/ci/entity-facts.test.ts scripts/ci/ai-discoverability.test.ts scripts/ci/redirect-chains.test.ts",
 		"ci:json-ld": "tsx --test scripts/ci/json-ld-validate.test.ts",
+		"ci:json-ld-audit": "tsx scripts/ci/audit-json-ld.ts",
 		"ci:html-crawl": "tsx --test scripts/ci/html-crawl.test.ts",
 		"ci:contact-links": "tsx --test scripts/ci/contact-links.test.tsx",
 		"ci:quote-form": "tsx --test scripts/ci/quote-request.test.ts scripts/ci/quote-form.test.tsx scripts/ci/quote-guard.test.ts scripts/ci/lead-actions.test.tsx",

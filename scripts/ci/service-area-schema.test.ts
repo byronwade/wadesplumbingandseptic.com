@@ -17,6 +17,7 @@ import {
 	forbiddenCountywideAreaNames,
 	localBusinessJsonLd,
 	openingHoursJsonLd,
+	santaCruzCountyId,
 	serviceAreaJsonLd,
 } from "../../lib/seo"
 import { siteConfig } from "../../lib/site"
@@ -82,10 +83,14 @@ test("community schema reuses its existing URL, name and county", () => {
 		assert.equal(area.name, location.name)
 		assert.equal(area.url, `${siteConfig.url}${location.href}`)
 		assert.equal(area["@id"], `${siteConfig.url}${location.href}#area`)
-		assert.deepEqual(area.containedInPlace, {
-			"@type": "AdministrativeArea",
-			name: `${location.county}, California`,
-		})
+		if (location.county === "Santa Cruz County") {
+			assert.deepEqual(area.containedInPlace, { "@id": santaCruzCountyId })
+		} else {
+			assert.deepEqual(area.containedInPlace, {
+				"@type": "AdministrativeArea",
+				name: `${location.county}, California`,
+			})
+		}
 		assert.equal(schema.provider["@id"], `${siteConfig.url}/#business`)
 	}
 })
@@ -143,7 +148,9 @@ test("coverage polygon includes every mapped town and names selected Las Lomas",
 	const mapSource = fs.readFileSync("components/service-areas-map.tsx", "utf8")
 	assert.match(mapSource, /selected Las Lomas/)
 	const home = fs.readFileSync("app/(home)/page.tsx", "utf8")
-	assert.match(home, /orderedListedServices\(\)/)
+	assert.match(home, /faqPageJsonLd/)
+	assert.equal(home.includes("listedServicesJsonLd"), false)
+	assert.equal(home.includes("offerCatalogJsonLd"), false)
 	assert.equal(home.includes("getCollection"), false)
 })
 

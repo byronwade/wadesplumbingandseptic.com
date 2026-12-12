@@ -88,7 +88,7 @@ test("areaServed matches the town hub list and never names Monterey or Santa Cla
 	assert.doesNotMatch(siteConfig.serviceArea, /Santa Clara County, CA/)
 })
 
-test("hasOfferCatalog and homepage ItemList match live service pages", () => {
+test("hasOfferCatalog and service ItemList match live service pages", () => {
 	const services = listedServicePages()
 	assert.ok(services.length > 20)
 	assert.ok(services.length <= LISTED_SERVICE_CATALOG_LIMIT)

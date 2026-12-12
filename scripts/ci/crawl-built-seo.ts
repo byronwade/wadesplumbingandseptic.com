@@ -52,12 +52,13 @@ import {
 	type HtmlImage,
 } from "./html-crawl"
 import {
+	HOMEPAGE_JSON_LD_BUDGET_BYTES,
 	breadcrumbJsonLdMatchIssues,
 	collectJsonLdNodes,
 	advertisedQuoteFormCopy,
 	jsonLdParseIssues,
+	jsonLdScriptBytes,
 	parseJsonLdScripts,
-	resolveJsonLdAreaNames,
 	resolveOfferCatalog,
 	type JsonLdNode,
 } from "./json-ld-validate"
@@ -107,11 +108,11 @@ const LEAD_JS_BUDGET_PATHS = new Set([
 const FIRST_LOAD_JS_BUDGET_BYTES = 700_000
 const BANNED_FIRST_LOAD_SCRIPT = /maplibre/i
 /**
- * Uncompressed HTML. Home stays large on purpose (FAQPage plus layout
- * JSON-LD). Fail if a refresh dumps more copy into the first document.
+ * Uncompressed HTML. Home dropped after the JSON-LD pass; fail if a
+ * refresh dumps more copy into the first document.
  */
 const HTML_BYTE_BUDGETS = new Map<string, number>([
-	["/", 720_000],
+	["/", 500_000],
 	["/contact", 400_000],
 	["/service-offerings/pipe-repair-and-replacement", 420_000],
 	["/service-offerings/septic-tank-repair-and-replacement", 420_000],
@@ -953,14 +954,8 @@ async function main() {
 					issues.push(
 						`${pathname}: Service provider ${String(jsonLdProviderId(service))} is not the Plumber @id`,
 					)
-				const names = resolveJsonLdAreaNames(service.areaServed, nodes)
-				for (const name of [
-					"Santa Cruz County, California",
-					...serviceAreaLocations.map((location) => location.name),
-				]) {
-					if (!names.includes(name))
-						issues.push(`${pathname}: Service areaServed missing ${name}`)
-				}
+				for (const issue of areaServedDriftIssues(service.areaServed))
+					issues.push(`${pathname}: ${issue}`)
 			}
 		}
 		const plumbers = nodes.filter((node) => nodeHasType(node, "Plumber"))
@@ -992,7 +987,7 @@ async function main() {
 				)
 			for (const issue of areaServedDriftIssues(business.areaServed))
 				issues.push(`${pathname}: ${issue}`)
-			if (pathname === "/" || pathname === "/services") {
+			if (pathname === "/services") {
 				for (const issue of offerCatalogDriftIssues(
 					resolveOfferCatalog(business, nodes),
 					listedServicePages(),
@@ -1005,9 +1000,7 @@ async function main() {
 						Array.isArray(node.itemListElement),
 				)
 			) {
-				issues.push(
-					`${pathname}: OfferCatalog listings belong on home and /services`,
-				)
+				issues.push(`${pathname}: OfferCatalog listings belong on /services`)
 			}
 		}
 		if (
@@ -1025,35 +1018,20 @@ async function main() {
 				issues.push(`${pathname}: missing BreadcrumbList`)
 		}
 		if (pathname === "/") {
-			const listed = nodes.filter((node) => nodeHasType(node, "Service"))
-			if (listed.length === 0)
-				issues.push(`${pathname}: missing Service entries`)
-			for (const service of listed) {
-				if (typeof service.name !== "string" || !service.name.trim())
-					issues.push(`${pathname}: Service missing name`)
-				const described =
-					typeof service.description === "string" &&
-					service.description.trim().length > 0
-				// OfferCatalog listings are name+url only. ItemList entries
-				// keep the description so the homepage graph still quotes it.
-				const catalogListing =
-					!described &&
-					typeof service.url === "string" &&
-					typeof service["@id"] !== "string"
-				if (!catalogListing && !described) {
-					issues.push(
-						`${pathname}: Service ${String(service.name)} missing description`,
-					)
-				}
+			const jsonLdBytes = jsonLdScriptBytes(body)
+			if (jsonLdBytes > HOMEPAGE_JSON_LD_BUDGET_BYTES) {
+				issues.push(
+					`${pathname}: JSON-LD is ${jsonLdBytes} bytes (budget ${HOMEPAGE_JSON_LD_BUDGET_BYTES})`,
+				)
 			}
 			if (
-				!listed.some(
-					(service) =>
-						typeof service.description === "string" &&
-						service.description.trim().length > 0,
+				!nodes.some(
+					(node) =>
+						typeof node["@id"] === "string" &&
+						node["@id"] === `${expectedUrl}/#business`,
 				)
 			) {
-				issues.push(`${pathname}: missing described Service entries`)
+				issues.push(`${pathname}: missing canonical business @id`)
 			}
 		}
 		if (isTownHub(pathname) || isCityServicePage(pathname)) {
