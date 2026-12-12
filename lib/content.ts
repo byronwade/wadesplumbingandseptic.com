@@ -11,6 +11,7 @@ import {
 	type ContentConversion,
 } from "@/lib/content-conversion"
 import { sanitizeArticleContent } from "@/lib/sanitize-content"
+import { parsePostVideo, type PostVideo } from "@/lib/video"
 
 export type Collection = "pages" | "services" | "posts"
 
@@ -48,6 +49,8 @@ export type ContentDocument = {
 	gallery?: ContentImage[]
 	tags?: string[]
 	noindex?: boolean
+	/** Optional YouTube walkthrough rendered as a lite embed plus VideoObject. */
+	video?: PostVideo
 }
 
 const CONTENT_ROOT = path.join(process.cwd(), "content")
@@ -143,6 +146,7 @@ function parseDocument(absolutePath: string, slug: string): ContentDocument {
 			? data.tags.map((tag) => String(tag))
 			: undefined,
 		noindex: Boolean(data.noindex),
+		video: parsePostVideo(data.video),
 	}
 }
 

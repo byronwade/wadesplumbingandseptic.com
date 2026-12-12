@@ -588,6 +588,13 @@ export const plumbingTerms: GlossaryTerm[] = [
 			"garbage-disposal",
 			"vent-stack",
 		],
+		relatedGuides: [
+			{
+				href: "/how-a-p-trap-can-fail-even-when-your-sink-drains",
+				title: "How a P-Trap Can Fail Even When Your Sink Drains Perfectly",
+				lead: "For a full walkthrough, watch",
+			},
+		],
 	},
 	{
 		slug: "pex-pipe",
@@ -671,6 +678,13 @@ export const plumbingTerms: GlossaryTerm[] = [
 			"Never remove a trap to fix a clog permanently; the water seal is what keeps sewer smell out of the room.",
 		relatedServiceSlugs: ["drain-cleaning", "fixture-installation"],
 		relatedTermSlugs: ["p-trap", "dwv-system", "vent-stack", "floor-drain"],
+		relatedGuides: [
+			{
+				href: "/how-a-p-trap-can-fail-even-when-your-sink-drains",
+				title: "How a P-Trap Can Fail Even When Your Sink Drains Perfectly",
+				lead: "For a full walkthrough of how a trap can lose its seal while a sink still drains, watch",
+			},
+		],
 	},
 	{
 		slug: "potable-water",

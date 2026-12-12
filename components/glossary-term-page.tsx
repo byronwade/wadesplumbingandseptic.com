@@ -82,6 +82,19 @@ export function GlossaryTermPage({
 							{paragraph}
 						</p>
 					))}
+					{term.relatedGuides?.map((guide) => (
+						<p className="type-body" key={guide.href}>
+							{guide.lead}{" "}
+							<Link
+								prefetch={false}
+								className="text-link"
+								href={guide.href as Route}
+							>
+								{guide.title}
+							</Link>
+							.
+						</p>
+					))}
 				</section>
 
 				<section aria-labelledby="local-heading" className="space-y-4">

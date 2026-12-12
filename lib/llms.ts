@@ -15,6 +15,8 @@ import { siteConfig } from "@/lib/site"
 
 export const LLMS_FULL_PATH = "/llms-full.txt"
 export const LLMS_TXT_PATH = "/llms.txt"
+/** Assistants fetch one file; stay under this cap when adding a long post. */
+export const LLMS_FULL_MAX_BYTES = 1_600_000
 
 const STATIC_HREF =
 	/\.(?:webp|png|jpe?g|gif|svg|pdf|txt|vcf|webmanifest|mp4|xml|css|js)$/i
@@ -405,7 +407,10 @@ export function stripMarkdownImages(markdown: string) {
  */
 export function isLlmsFullServiceBoilerplateHeading(heading: string) {
 	if (isLlmsFullRepeatedBoilerplateHeading(heading)) return true
-	return heading.trim() === "Sources"
+	const title = heading.trim()
+	if (title === "Sources") return true
+	if (title === "Read the transcript") return true
+	return false
 }
 
 /** Service copy for llms-full.txt: unique body and FAQs, no Serving or Sources. */
@@ -426,15 +431,29 @@ export function llmsFullHomeownerGuideSection(twinBody: string) {
 	)
 }
 
+function isLlmsFullBlogFaqHeading(heading: string) {
+	const title = heading.trim()
+	return title === "Frequently asked questions" || title === "FAQ"
+}
+
 /**
- * Expert Tips guide copy for llms-full.txt. Same unique narrative and FAQs
- * as the twin, without repeated Sources lists or images (those stay on HTML
- * and `.md`).
+ * Expert Tips guide copy for llms-full.txt. Unique narrative stays. Sources,
+ * images, quote CTAs, and the spoken transcript are dropped (they stay on
+ * HTML and `.md`). Remaining (non-recent) guides also drop FAQs so the 1.6 MB
+ * cap still holds after a long walkthrough post.
  */
-export function llmsFullBlogGuideSection(twinBody: string) {
-	return llmsFullFromMarkdownTwin(
-		stripMarkdownImages(serviceNarrativeMarkdown(twinBody)),
-	)
+export function llmsFullBlogGuideSection(
+	twinBody: string,
+	options?: { dropFaqs?: boolean },
+) {
+	let narrative = stripMarkdownImages(serviceNarrativeMarkdown(twinBody))
+	if (options?.dropFaqs) {
+		narrative = dropMarkdownH2Sections(
+			narrative,
+			isLlmsFullBlogFaqHeading,
+		).trim()
+	}
+	return llmsFullFromMarkdownTwin(narrative)
 }
 
 /**

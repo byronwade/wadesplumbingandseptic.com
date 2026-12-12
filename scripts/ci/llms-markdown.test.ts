@@ -35,6 +35,11 @@ const load = (
 	return load(request, parent, isMain)
 }
 
+test("llms-full.txt stays under the 1.6 MB assistant fetch cap", async () => {
+	const { LLMS_FULL_MAX_BYTES } = await import("../../lib/llms")
+	assert.equal(LLMS_FULL_MAX_BYTES, 1_600_000)
+})
+
 test("llms listing helpers keep the first featured URL", async () => {
 	const { duplicateLlmsListingHrefs, llmsListingHref, rememberLlmsListings } =
 		await import("../../lib/llms")
@@ -208,6 +213,35 @@ test("markdown copies exist for every sitemap HTML page", async () => {
 		glossaryTerm.body.includes("[engineered-septic-system-installation]("),
 		false,
 	)
+
+	const pTrap = await markdownForPathname("/glossary/plumbing/p-trap")
+	assert.ok(pTrap)
+	assert.ok(
+		pTrap.body.includes(
+			"[How a P-Trap Can Fail Even When Your Sink Drains Perfectly](",
+		),
+		pTrap.body,
+	)
+	const plumbingTrap = await markdownForPathname(
+		"/glossary/plumbing/plumbing-trap",
+	)
+	assert.ok(plumbingTrap)
+	assert.ok(
+		plumbingTrap.body.includes(
+			"[How a P-Trap Can Fail Even When Your Sink Drains Perfectly](",
+		),
+		plumbingTrap.body,
+	)
+
+	const pTrapPost = await markdownForPathname(
+		"/how-a-p-trap-can-fail-even-when-your-sink-drains",
+	)
+	assert.ok(pTrapPost)
+	assert.ok(
+		pTrapPost.body.includes("https://www.youtube.com/watch?v=X7WK43rkMis"),
+	)
+	assert.ok(pTrapPost.body.includes("[P-trap]("))
+	assert.ok(pTrapPost.body.includes("[plumbing trap]("))
 })
 
 test("llms.txt file lists point at markdown copies", async () => {
@@ -222,6 +256,12 @@ test("llms.txt file lists point at markdown copies", async () => {
 	assert.ok(body.includes(markdownPageUrl("/")))
 	assert.ok(body.includes("[Home]("))
 	assert.ok(body.includes(markdownPageUrl("/expert-tips")))
+	assert.ok(
+		body.includes(
+			markdownPageUrl("/how-a-p-trap-can-fail-even-when-your-sink-drains"),
+		),
+		"P-trap walkthrough must appear in llms.txt",
+	)
 	assert.equal(
 		body.includes(`${siteConfig.url}/service-offerings/drain-cleaning)`),
 		false,
@@ -307,7 +347,7 @@ test("llms-full.txt copies the glossary hub and every guide markdown twin", asyn
 	const { getAllGlossaryEntries, glossaryTermPath } =
 		await import("../../lib/glossary")
 	const { getAllRoutes } = await import("../../lib/content")
-	const { markdownPageUrl, selectIndexableGuides } =
+	const { LLMS_FULL_MAX_BYTES, markdownPageUrl, selectIndexableGuides } =
 		await import("../../lib/llms")
 	const { siteConfig } = await import("../../lib/site")
 	const response: Response = await GET()
@@ -380,15 +420,18 @@ test("llms-full.txt copies the glossary hub and every guide markdown twin", asyn
 		)
 	}
 	assert.ok(
-		Buffer.byteLength(body, "utf8") < 1_600_000,
+		Buffer.byteLength(body, "utf8") < LLMS_FULL_MAX_BYTES,
 		`llms-full.txt is ${Buffer.byteLength(body, "utf8")} bytes; stay under 1.6 MB`,
 	)
 })
 
 test("llms-full.txt copies about, policy, and category archive markdown twins", async () => {
 	const { GET } = await import("../../app/llms-full.txt/route")
-	const { llmsFullAboutPathnames, llmsFullCategoryArchivePathnames } =
-		await import("../../lib/llms")
+	const {
+		LLMS_FULL_MAX_BYTES,
+		llmsFullAboutPathnames,
+		llmsFullCategoryArchivePathnames,
+	} = await import("../../lib/llms")
 	const { siteConfig } = await import("../../lib/site")
 	const response: Response = await GET()
 	const body = await response.text()
@@ -411,7 +454,7 @@ test("llms-full.txt copies about, policy, and category archive markdown twins", 
 	assert.ok(body.includes("We do not publish star ratings or review counts"))
 	assert.ok(body.includes("from Wade's licensed plumbing and septic team"))
 	assert.ok(
-		Buffer.byteLength(body, "utf8") < 1_600_000,
+		Buffer.byteLength(body, "utf8") < LLMS_FULL_MAX_BYTES,
 		`llms-full.txt is ${Buffer.byteLength(body, "utf8")} bytes; stay under 1.6 MB`,
 	)
 })
@@ -504,7 +547,8 @@ test("llms-full.txt copies unique town hub narrative for every town", async () =
 		"town Sources blocks should be dropped",
 	)
 	assert.ok(body.includes("# Compare and maintenance"))
-	const { llmsFullHomeownerGuidePathnames } = await import("../../lib/llms")
+	const { LLMS_FULL_MAX_BYTES, llmsFullHomeownerGuidePathnames } =
+		await import("../../lib/llms")
 	for (const pathname of llmsFullHomeownerGuidePathnames) {
 		assert.ok(
 			body.includes(`Source: ${siteConfig.url}${pathname}`),
@@ -512,7 +556,7 @@ test("llms-full.txt copies unique town hub narrative for every town", async () =
 		)
 	}
 	assert.ok(
-		Buffer.byteLength(body, "utf8") < 1_600_000,
+		Buffer.byteLength(body, "utf8") < LLMS_FULL_MAX_BYTES,
 		`llms-full.txt is ${Buffer.byteLength(body, "utf8")} bytes; stay under 1.6 MB`,
 	)
 })
@@ -584,6 +628,7 @@ test("llms-full.txt copies unique city-service narrative for every page", async 
 	const { GET } = await import("../../app/llms-full.txt/route")
 	const { cityServicePages, cityServicePath } =
 		await import("../../lib/city-service-pages")
+	const { LLMS_FULL_MAX_BYTES } = await import("../../lib/llms")
 	const { siteConfig } = await import("../../lib/site")
 	const response: Response = await GET()
 	const body = await response.text()
@@ -626,7 +671,7 @@ test("llms-full.txt copies unique city-service narrative for every page", async 
 	assert.equal(section.includes("How do I get a free quote?"), false)
 	assert.equal(section.includes("Common issues"), false)
 	assert.ok(
-		Buffer.byteLength(body, "utf8") < 1_600_000,
+		Buffer.byteLength(body, "utf8") < LLMS_FULL_MAX_BYTES,
 		`llms-full.txt is ${Buffer.byteLength(body, "utf8")} bytes; stay under 1.6 MB`,
 	)
 })
@@ -725,9 +770,55 @@ Call for a free quote.
 	assert.equal(copy.includes("Request a free quote"), false)
 })
 
+test("blog guide llms-full copy drops the transcript", async () => {
+	const { llmsFullBlogGuideSection } = await import("../../lib/llms")
+	const copy =
+		llmsFullBlogGuideSection(`A sink can drain and still lose its seal.
+
+## Why the vent matters
+
+The vent gives air a route.
+
+## Read the transcript
+
+You know what I think is crazy about plumbing? The full spoken walkthrough continues for many paragraphs here.
+
+## Request a free quote
+
+Call for a free quote.
+`)
+	assert.ok(copy.includes("A sink can drain and still lose its seal."))
+	assert.ok(copy.includes("The vent gives air a route."))
+	assert.equal(copy.includes("Read the transcript"), false)
+	assert.equal(copy.includes("crazy about plumbing"), false)
+})
+
+test("remaining blog guides can drop FAQs in llms-full copies", async () => {
+	const { llmsFullBlogGuideSection } = await import("../../lib/llms")
+	const copy = llmsFullBlogGuideSection(
+		`A winter checklist for Santa Cruz County homes.
+
+## Frequently asked questions
+
+### Do coastal houses freeze?
+
+Usually not.
+
+## Sources
+
+- NOAA
+`,
+		{ dropFaqs: true },
+	)
+	assert.ok(copy.includes("A winter checklist for Santa Cruz County homes."))
+	assert.equal(copy.includes("Frequently asked questions"), false)
+	assert.equal(copy.includes("Do coastal houses freeze"), false)
+})
+
 test("llms-full.txt keeps Best guides FAQs and Sources without Related services", async () => {
 	const { GET } = await import("../../app/llms-full.txt/route")
-	const { llmsFullHomeownerGuidePathnames } = await import("../../lib/llms")
+	const { LLMS_FULL_MAX_BYTES, llmsFullHomeownerGuidePathnames } =
+		await import("../../lib/llms")
 	const { siteConfig } = await import("../../lib/site")
 	const response: Response = await GET()
 	const body = await response.text()
@@ -801,8 +892,16 @@ test("llms-full.txt keeps Best guides FAQs and Sources without Related services"
 		false,
 		"repeated Expert Tips images should be dropped",
 	)
+	assert.equal(
+		recentSection.includes("You know what I think is crazy about plumbing") ||
+			remainingSection.includes(
+				"You know what I think is crazy about plumbing",
+			),
+		false,
+		"P-trap video transcript should be dropped from llms-full",
+	)
 	assert.ok(
-		Buffer.byteLength(body, "utf8") < 1_600_000,
+		Buffer.byteLength(body, "utf8") < LLMS_FULL_MAX_BYTES,
 		`llms-full.txt is ${Buffer.byteLength(body, "utf8")} bytes; stay under 1.6 MB`,
 	)
 })

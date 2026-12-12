@@ -21,7 +21,9 @@ import {
 	serviceJsonLd,
 	servicePageBreadcrumbs,
 	sitewideJsonLd,
+	videoObjectJsonLd,
 } from "../../lib/seo"
+import { parsePostVideo } from "../../lib/video"
 import { listedServicePages } from "../../lib/service-listings"
 import type { ContentDocument } from "../../lib/content"
 import { normalizeConversion } from "../../lib/content-conversion"
@@ -34,6 +36,7 @@ import {
 	jsonLdPayloadBytes,
 	jsonLdQuoteFormIssues,
 	jsonLdRequiredFieldIssues,
+	jsonLdTypeIssues,
 	parseJsonLdScripts,
 	resolveOfferCatalog,
 } from "./json-ld-validate"
@@ -307,6 +310,58 @@ test("visible breadcrumbs and BreadcrumbList must use the same labels", () => {
 			["Services", "/services"],
 			["Trending Services", "/services/trending"],
 		],
+	)
+})
+
+test("VideoObject requires name, thumbnailUrl, and uploadDate", () => {
+	assert.ok(
+		jsonLdRequiredFieldIssues({
+			"@type": "VideoObject",
+			name: "A walkthrough",
+		}).some((issue) => issue.includes("thumbnailUrl")),
+	)
+	assert.deepEqual(
+		jsonLdRequiredFieldIssues({
+			"@type": "VideoObject",
+			name: "A walkthrough",
+			thumbnailUrl: ["https://i.ytimg.com/vi/X7WK43rkMis/maxresdefault.jpg"],
+			uploadDate: "2026-12-12T17:38:05+00:00",
+		}),
+		[],
+	)
+})
+
+test("P-trap walkthrough VideoObject uses PT24M37S and the shared business @id", () => {
+	const video = parsePostVideo({
+		id: "X7WK43rkMis",
+		name: "How a P-Trap Can Fail Even When Your Sink Drains Perfectly",
+		description:
+			"A P-trap holds water to keep sewer gas out. Your sink can drain perfectly and still lose that seal.",
+		uploadDate: "2026-12-12T17:38:05+00:00",
+		duration: "PT24M37S",
+		creator: "Byron Wade",
+		channelName: "Leaks & Logic",
+		channelUrl: "https://www.youtube.com/@LeaksAndLogic",
+		clips: [
+			{
+				name: "How an S-trap siphons",
+				startOffset: 377,
+				endOffset: 432,
+			},
+		],
+	})
+	assert.ok(video)
+	const jsonLd = videoObjectJsonLd(
+		{ slug: "how-a-p-trap-can-fail-even-when-your-sink-drains" },
+		video,
+	)
+	assert.equal(jsonLd.duration, "PT24M37S")
+	assert.equal(jsonLd.publisher["@id"], businessId)
+	assert.deepEqual(jsonLdRequiredFieldIssues(jsonLd), [])
+	assert.deepEqual(jsonLdTypeIssues(jsonLd), [])
+	assert.equal(
+		jsonLd.hasPart[0]?.url,
+		"https://www.youtube.com/watch?v=X7WK43rkMis&t=377s",
 	)
 })
 

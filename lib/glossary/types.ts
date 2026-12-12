@@ -15,6 +15,12 @@ export type GlossaryTerm = {
 	relatedServiceSlugs: string[]
 	/** Other term slugs in the same topic. */
 	relatedTermSlugs: string[]
+	/** Optional Expert Tips walkthrough linked from the term page. */
+	relatedGuides?: Array<{
+		href: string
+		title: string
+		lead: string
+	}>
 }
 
 export type GlossaryHub = {

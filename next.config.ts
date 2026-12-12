@@ -1,6 +1,7 @@
 import type { NextConfig } from "next"
 
 import { siteRedirects } from "./config/redirects"
+import { CONTENT_SECURITY_POLICY } from "./lib/security-headers"
 
 const nextConfig: NextConfig = {
 	cacheComponents: true,
@@ -147,6 +148,10 @@ const nextConfig: NextConfig = {
 					{
 						key: "Permissions-Policy",
 						value: "camera=(), microphone=(), geolocation=()",
+					},
+					{
+						key: "Content-Security-Policy",
+						value: CONTENT_SECURITY_POLICY,
 					},
 					{
 						key: "Link",
