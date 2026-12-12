@@ -33,7 +33,15 @@ export const metadata: Metadata = buildPageMetadata({
 	eyebrow: "What we do",
 })
 
-export default async function ServicesPage() {
+export default async function ServicesPage({
+	searchParams,
+}: {
+	searchParams: Promise<{
+		category?: string | string[]
+		page?: string | string[]
+		sort?: string | string[]
+	}>
+}) {
 	const items = await getCollection("services")
 
 	return (
@@ -92,6 +100,8 @@ export default async function ServicesPage() {
 				emptyLabel="No services in this category."
 				noun={{ singular: "service", plural: "services" }}
 				pageSize={13}
+				pathname="/services"
+				searchParams={searchParams}
 				variant="service"
 			/>
 

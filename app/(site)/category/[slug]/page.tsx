@@ -85,7 +85,17 @@ async function getCategoryArchiveData(slug: string) {
 	return { posts, label, related }
 }
 
-async function CategoryArchive({ slug }: { slug: string }) {
+async function CategoryArchive({
+	slug,
+	searchParams,
+}: {
+	slug: string
+	searchParams: Promise<{
+		category?: string | string[]
+		page?: string | string[]
+		sort?: string | string[]
+	}>
+}) {
 	const data = await getCategoryArchiveData(slug)
 	if (!data) return null
 
@@ -96,8 +106,10 @@ async function CategoryArchive({ slug }: { slug: string }) {
 		<>
 			<ArticleArchive
 				description={description}
+				pathname={pathname}
 				posts={data.posts}
 				related={data.related}
+				searchParams={searchParams}
 				title={data.label}
 			/>
 			<JsonLd
@@ -124,13 +136,19 @@ async function CategoryArchive({ slug }: { slug: string }) {
 
 export default async function CategoryPage({
 	params,
+	searchParams,
 }: {
 	params: Promise<{ slug: string }>
+	searchParams: Promise<{
+		category?: string | string[]
+		page?: string | string[]
+		sort?: string | string[]
+	}>
 }) {
 	const { slug } = await params
 	const posts = await postsForCategory(slug)
 
 	if (!posts.length) notFound()
 
-	return <CategoryArchive slug={slug} />
+	return <CategoryArchive searchParams={searchParams} slug={slug} />
 }

@@ -3,8 +3,7 @@ import Link from "next/link"
 
 import { featuredTownLinks } from "@/lib/town-page-links"
 
-const chipClass =
-	"surface-panel inline-flex max-w-full px-[min(1rem,16px)] py-[min(0.5rem,8px)] text-sm font-semibold [overflow-wrap:anywhere]"
+const chipClass = "town-chip surface-panel"
 
 export function ServiceTownLinks() {
 	const towns = featuredTownLinks()
@@ -21,7 +20,7 @@ export function ServiceTownLinks() {
 				</p>
 				<ul className="mt-6 flex flex-wrap gap-[min(0.75rem,12px)]">
 					{towns.map((town) => (
-						<li className="max-w-full min-w-0" key={town.slug}>
+						<li className="town-chip-wrap" key={town.slug}>
 							<Link
 								className={chipClass}
 								href={town.href as Route}
@@ -31,7 +30,7 @@ export function ServiceTownLinks() {
 							</Link>
 						</li>
 					))}
-					<li className="max-w-full min-w-0">
+					<li className="town-chip-wrap">
 						<Link
 							className={chipClass}
 							href={"/service-areas" as Route}

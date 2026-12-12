@@ -70,6 +70,7 @@ const outFile = fileURLToPath(new URL("components/icon-data.ts", root))
 const chromeOutFile = fileURLToPath(
 	new URL("components/chrome-icon-data.ts", root),
 )
+const spriteOutFile = fileURLToPath(new URL("public/icons.svg", root))
 const pkgDir = new URL("node_modules/@phosphor-icons/react/", root)
 const { version } = JSON.parse(
 	readFileSync(new URL("package.json", pkgDir), "utf8"),
@@ -144,6 +145,30 @@ ${chromeIconNames
 	.join("\n\n")}
 `
 
+function escapeXml(value) {
+	return String(value)
+		.replace(/&/g, "&amp;")
+		.replace(/"/g, "&quot;")
+		.replace(/</g, "&lt;")
+}
+
+function symbolSvg(name, shapes) {
+	const inner = JSON.parse(shapes)
+		.map(([tag, attrs]) => {
+			const pairs = Object.entries(attrs)
+				.map(([key, value]) => `${key}="${escapeXml(value)}"`)
+				.join(" ")
+			return `<${tag} ${pairs}/>`
+		})
+		.join("")
+	return `<symbol id="i-${name}" viewBox="0 0 256 256">${inner}</symbol>`
+}
+
+const spriteSvg = `<svg xmlns="http://www.w3.org/2000/svg">${keys
+	.map((name) => symbolSvg(name, shapeJson.get(name)))
+	.join("")}</svg>
+`
+
 const prettierOptions = await resolveConfig(outFile, { editorconfig: true })
 const formatted = await format(source, {
 	...prettierOptions,
@@ -157,25 +182,34 @@ const chromeFormatted = await format(chromeSource, {
 if (process.argv.includes("--check")) {
 	let current = ""
 	let chromeCurrent = ""
+	let spriteCurrent = ""
 	try {
 		current = readFileSync(outFile, "utf8")
 	} catch {}
 	try {
 		chromeCurrent = readFileSync(chromeOutFile, "utf8")
 	} catch {}
-	if (current !== formatted || chromeCurrent !== chromeFormatted) {
+	try {
+		spriteCurrent = readFileSync(spriteOutFile, "utf8")
+	} catch {}
+	if (
+		current !== formatted ||
+		chromeCurrent !== chromeFormatted ||
+		spriteCurrent !== spriteSvg
+	) {
 		console.error(
 			"icon data is out of date. Run: node scripts/generate-icon-data.mjs",
 		)
 		process.exit(1)
 	}
 	console.log(
-		`Icon data is current: ${icons.length} duotone icons, ${chromeIconNames.length} chrome icons.`,
+		`Icon data is current: ${icons.length} duotone icons, ${chromeIconNames.length} chrome icons, sprite ${spriteSvg.length} bytes.`,
 	)
 } else {
 	writeFileSync(outFile, formatted)
 	writeFileSync(chromeOutFile, chromeFormatted)
+	writeFileSync(spriteOutFile, spriteSvg)
 	console.log(
-		`Wrote ${icons.length} duotone icons and ${chromeIconNames.length} chrome icons.`,
+		`Wrote ${icons.length} duotone icons, ${chromeIconNames.length} chrome icons, and public/icons.svg.`,
 	)
 }

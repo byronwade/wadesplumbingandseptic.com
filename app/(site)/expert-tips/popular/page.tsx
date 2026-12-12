@@ -28,7 +28,15 @@ export const metadata: Metadata = buildPageMetadata({
 	image: "/images/team/byron-working.webp",
 })
 
-export default async function PopularTipsPage() {
+export default async function PopularTipsPage({
+	searchParams,
+}: {
+	searchParams: Promise<{
+		category?: string | string[]
+		page?: string | string[]
+		sort?: string | string[]
+	}>
+}) {
 	const guides = await getCollection("posts")
 
 	return (
@@ -70,7 +78,14 @@ export default async function PopularTipsPage() {
 				</div>
 			</section>
 
-			<GuideDirectory guides={guides} />
+			<GuideDirectory
+				guides={guides.map((guide) => ({
+					slug: guide.slug,
+					title: guide.title,
+					category: guide.category,
+					noindex: guide.noindex,
+				}))}
+			/>
 
 			<RankedContentArchive
 				allLabel="Most popular guides"
@@ -78,6 +93,8 @@ export default async function PopularTipsPage() {
 				lockedSort
 				noun={{ singular: "guide", plural: "guides" }}
 				pageSize={10}
+				pathname="/expert-tips/popular"
+				searchParams={searchParams}
 				sort="popular"
 				variant="tip"
 			/>

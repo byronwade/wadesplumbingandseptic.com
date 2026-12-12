@@ -198,7 +198,7 @@ export default async function CityServicePage({
 						<ul className="mt-[var(--space-block)] grid gap-[var(--space-grid)]">
 							{page.commonIssues.map((issue) => (
 								<li
-									className="surface-panel panel-inset flex items-start gap-[min(0.75rem,12px)] text-sm font-semibold"
+									className="inset-row surface-panel panel-inset text-sm font-semibold"
 									key={issue}
 								>
 									<span className="bg-accent text-accent-foreground mt-0.5 grid size-[min(2rem,32px)] shrink-0 place-items-center rounded-md">

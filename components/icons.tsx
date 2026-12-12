@@ -1,35 +1,24 @@
 import type { IconProps as PhosphorIconProps } from "@phosphor-icons/react"
-import { createElement, type ReactElement } from "react"
+import type { ReactElement } from "react"
 
-import { duotoneIcons, type DuotoneIconName } from "@/components/icon-data"
+import { ICON_SPRITE_HREF, ICON_SPRITE_PREFIX } from "@/lib/icon-sprite-id"
 
 /*
  * One icon vocabulary for the whole site: Phosphor, duotone.
  *
- * Drawn from components/icon-data.ts rather than imported from
- * @phosphor-icons/react. Every Phosphor icon module carries all six weights,
- * and because client components (header, call button) use these icons, all
- * six sets of paths for every icon shipped to every page: about 144 KB of
- * JavaScript, of which only the duotone paths were ever drawn. The data file
- * is generated from the installed package by scripts/generate-icon-data.mjs,
- * and CI fails if it falls out of date.
+ * Path data lives once in /icons.svg. Each instance is a <use> so HTML
+ * and the RSC payload do not repeat every path. The <svg> still matches
+ * Phosphor's attributes (viewBox, 1em size, currentColor fill).
  *
- * The <svg> matches what Phosphor renders (same attributes, same order), so
- * the markup is unchanged. The weight is fixed here rather than passed at
- * every call site, so there is no `weight` prop and no page can drift onto a
- * different one.
- *
- * Sizing still comes from Tailwind `size-*`: the <svg> carries
- * width/height="1em" as HTML attributes, and a CSS width/height always beats
- * an attribute.
+ * Do not import components/icon-data.ts from this barrel: client islands
+ * (call button, header) would ship every path again as JavaScript.
  */
+
 export type IconProps = Omit<PhosphorIconProps, "weight">
 export type IconComponent = (props: IconProps) => ReactElement
 
-function duotone(name: DuotoneIconName): IconComponent {
-	const shapes = duotoneIcons[name].map(([tag, attributes], index) =>
-		createElement(tag, { key: index, ...attributes }),
-	)
+function duotone(name: string): IconComponent {
+	const href = `${ICON_SPRITE_HREF}#${ICON_SPRITE_PREFIX}${name}`
 
 	function DuotoneIcon({
 		alt,
@@ -51,7 +40,7 @@ function duotone(name: DuotoneIconName): IconComponent {
 			>
 				{alt ? <title>{alt}</title> : null}
 				{children}
-				{shapes}
+				<use href={href} />
 			</svg>
 		)
 	}

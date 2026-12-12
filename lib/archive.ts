@@ -1,3 +1,49 @@
+export type ArchiveQueryInput = {
+	category?: string | null
+	page?: number | null
+	sort?: string | null
+}
+
+/** Build `?category=&sort=&page=` for archive filters. Page 1 and default sort are omitted. */
+export function archiveSearchHref(
+	pathname: string,
+	query: ArchiveQueryInput,
+): string {
+	const params = new URLSearchParams()
+	if (query.category && query.category !== "all") {
+		params.set("category", query.category)
+	}
+	if (query.sort && query.sort !== "default") {
+		params.set("sort", query.sort)
+	}
+	if (query.page && query.page > 1) {
+		params.set("page", String(query.page))
+	}
+	const qs = params.toString()
+	return qs ? `${pathname}?${qs}` : pathname
+}
+
+export function firstSearchValue(
+	value: string | string[] | undefined,
+): string | undefined {
+	if (Array.isArray(value)) return value[0]
+	return value
+}
+
+export function queryFromSearchParams(search: {
+	category?: string | string[]
+	page?: string | string[]
+	sort?: string | string[]
+}): ArchiveQueryInput {
+	const pageValue = firstSearchValue(search.page)
+	const page = pageValue ? Number(pageValue) : undefined
+	return {
+		category: firstSearchValue(search.category) ?? null,
+		page: Number.isFinite(page) ? page : null,
+		sort: firstSearchValue(search.sort) ?? null,
+	}
+}
+
 export type ArchiveItem = {
 	slug: string
 	title: string

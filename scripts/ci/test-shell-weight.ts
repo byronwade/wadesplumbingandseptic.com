@@ -159,8 +159,44 @@ assert.ok(
 	"First-load chrome must use the slim search/menu icon module.",
 )
 assert.ok(
-	reached.includes("components/chrome-icon-data.ts"),
-	"First-load chrome icons must read the two-icon data file, not the full icon barrel.",
+	reached.includes("lib/icon-sprite-id.ts"),
+	"First-load chrome icons must reference the shared /icons.svg sprite ids.",
+)
+assert.ok(
+	!reached.includes("components/icon-data.ts"),
+	"Full icon path data must not be in the first-load graph. Draw marks from /icons.svg.",
+)
+assert.ok(
+	!reached.includes("components/chrome-icon-data.ts"),
+	"Chrome icons must use /icons.svg, not inlined path data.",
+)
+assert.match(
+	readFileSync(join(root, "components/json-ld-insert.tsx"), "utf8"),
+	/useServerInsertedHTML/,
+	"JSON-LD must insert via useServerInsertedHTML so crawlers see a script without a second React child.",
+)
+assert.match(
+	readFileSync(join(root, "components/json-ld.tsx"), "utf8"),
+	/stashJsonLd/,
+	"Server JsonLd must stash graphs so they are not copied into the RSC payload as client props.",
+)
+assert.match(
+	readFileSync(join(root, "app/layout.tsx"), "utf8"),
+	/<SiteJsonLd\s*\/>/,
+	"Root layout must mount SiteJsonLd so every page has NAP structured data.",
+)
+assert.ok(
+	reached.includes("components/site-json-ld.tsx"),
+	"NAP JSON-LD must stay in the first-load graph.",
+)
+assert.doesNotMatch(
+	readFileSync(join(root, "components/filterable-archive.tsx"), "utf8"),
+	/^["']use client["']/,
+	"Archive cards must stay a server component so the item list is not serialized as client props.",
+)
+assert.ok(
+	existsSync(join(root, "public/icons.svg")),
+	"public/icons.svg is the icon sprite. Run scripts/generate-icon-data.mjs after adding icons.",
 )
 assert.ok(
 	existsSync(join(root, "public/fonts/inter-latin.woff2")),

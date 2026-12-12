@@ -61,11 +61,7 @@ export function CatalogNav({
 						<ul className="mt-4 space-y-1 text-sm">
 							{section.items.map((item) => (
 								<li key={item.key}>
-									<Link
-										prefetch={false}
-										className="hover:text-primary inline-flex min-h-6 items-center py-1 underline-offset-4 hover:underline"
-										href={item.href}
-									>
+									<Link prefetch={false} className="catalog-a" href={item.href}>
 										{item.title}
 									</Link>
 								</li>

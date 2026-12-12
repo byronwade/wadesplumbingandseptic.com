@@ -1174,6 +1174,7 @@ test("TSX and lib hrefs point at pages that exist", async () => {
 		"/robots.txt",
 		"/manifest.webmanifest",
 		"/icon.svg",
+		"/icons.svg",
 		"/contact.vcf",
 		"/review",
 		"/api/quote",

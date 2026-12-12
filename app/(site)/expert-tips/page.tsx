@@ -24,7 +24,15 @@ export const metadata: Metadata = buildPageMetadata({
 	eyebrow: "Homeowner guides",
 })
 
-export default async function ExpertTipsPage() {
+export default async function ExpertTipsPage({
+	searchParams,
+}: {
+	searchParams: Promise<{
+		category?: string | string[]
+		page?: string | string[]
+		sort?: string | string[]
+	}>
+}) {
 	const items = await getCollection("posts")
 
 	return (
@@ -41,13 +49,22 @@ export default async function ExpertTipsPage() {
 
 			<TipTopicLinks />
 
-			<GuideDirectory guides={items} />
+			<GuideDirectory
+				guides={items.map((item) => ({
+					slug: item.slug,
+					title: item.title,
+					category: item.category,
+					noindex: item.noindex,
+				}))}
+			/>
 
 			<RankedContentArchive
 				allLabel="All guides"
 				emptyLabel="No guides in this category."
 				noun={{ singular: "guide", plural: "guides" }}
 				pageSize={10}
+				pathname="/expert-tips"
+				searchParams={searchParams}
 				variant="tip"
 			/>
 

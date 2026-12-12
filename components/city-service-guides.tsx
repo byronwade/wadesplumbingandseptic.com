@@ -20,10 +20,10 @@ export function CityServiceGuides({ pathname }: { pathname: string }) {
 				<h2 className="type-title mt-3">Services in {cityName}</h2>
 				<ul className="mt-6 flex flex-wrap gap-[min(0.75rem,12px)]">
 					{links.map((link) => (
-						<li className="max-w-full min-w-0" key={link.href}>
+						<li className="town-chip-wrap" key={link.href}>
 							<Link
 								prefetch={false}
-								className="surface-panel inline-flex max-w-full px-[min(1rem,16px)] py-[min(0.5rem,8px)] text-sm font-semibold [overflow-wrap:anywhere]"
+								className="town-chip surface-panel"
 								href={link.href as Route}
 							>
 								{link.title} in {cityName}
@@ -48,10 +48,10 @@ export function ServiceCityLinks({ serviceSlug }: { serviceSlug: string }) {
 				<h2 className="type-title mt-3">{links[0]!.title} near you</h2>
 				<ul className="mt-6 flex flex-wrap gap-[min(0.75rem,12px)]">
 					{links.map((link) => (
-						<li className="max-w-full min-w-0" key={link.href}>
+						<li className="town-chip-wrap" key={link.href}>
 							<Link
 								prefetch={false}
-								className="surface-panel inline-flex max-w-full px-[min(1rem,16px)] py-[min(0.5rem,8px)] text-sm font-semibold [overflow-wrap:anywhere]"
+								className="town-chip surface-panel"
 								href={link.href as Route}
 							>
 								{link.title} in {link.cityName}

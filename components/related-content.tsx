@@ -6,8 +6,7 @@ import { ContentCard } from "@/components/content-card"
 import type { ArchiveItem } from "@/lib/archive"
 import type { RelatedContent } from "@/lib/related-content"
 
-const chipClass =
-	"surface-panel inline-flex max-w-full px-[min(1rem,16px)] py-[min(0.5rem,8px)] text-sm font-semibold [overflow-wrap:anywhere]"
+const chipClass = "town-chip surface-panel"
 
 function RelatedGroup({
 	title,
@@ -100,7 +99,7 @@ export function RelatedContentSections({
 						</div>
 						<ul className="flex flex-wrap gap-[min(0.75rem,12px)]">
 							{related.towns.map((item) => (
-								<li className="max-w-full min-w-0" key={item.href}>
+								<li className="town-chip-wrap" key={item.href}>
 									<Link
 										className={chipClass}
 										href={item.href as Route}
