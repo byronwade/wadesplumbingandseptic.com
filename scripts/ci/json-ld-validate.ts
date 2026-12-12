@@ -185,6 +185,7 @@ const jsonLdIdFamilies: Record<string, string> = {
 	FAQPage: "faq",
 	BreadcrumbList: "breadcrumb",
 	ItemList: "list",
+	OfferCatalog: "catalog",
 	DefinedTermSet: "terms",
 	DefinedTerm: "term",
 }
@@ -250,6 +251,56 @@ export function jsonLdIdConflictIssues(
 		}
 	}
 	return issues
+}
+
+/**
+ * Expand `{ "@id" }` areaServed pointers against Place / AdministrativeArea
+ * nodes already in the page graph (the sitewide Plumber node).
+ */
+export function resolveJsonLdAreaNames(
+	areas: unknown,
+	scope: JsonLdNode[],
+): string[] {
+	const byId = new Map<string, JsonLdNode>()
+	for (const node of scope) {
+		if (typeof node["@id"] === "string") byId.set(node["@id"], node)
+	}
+	if (!Array.isArray(areas)) return []
+	return areas.flatMap((area) => {
+		if (!area || typeof area !== "object") return []
+		const record = area as JsonLdNode
+		const resolved =
+			typeof record["@id"] === "string"
+				? { ...byId.get(record["@id"]), ...record }
+				: record
+		return typeof resolved.name === "string" ? [resolved.name] : []
+	})
+}
+
+/**
+ * LocalBusiness.hasOfferCatalog may be the full catalog or `{ "@id" }`
+ * pointing at a standalone OfferCatalog on the same page.
+ */
+export function resolveOfferCatalog(
+	business: JsonLdNode,
+	nodes: JsonLdNode[],
+): unknown {
+	const catalog = business.hasOfferCatalog
+	if (catalog && typeof catalog === "object" && !Array.isArray(catalog)) {
+		const record = catalog as JsonLdNode
+		if (Array.isArray(record.itemListElement)) return record
+		if (typeof record["@id"] === "string") {
+			const resolved = nodes.find(
+				(node) =>
+					schemaTypes(node["@type"]).includes("OfferCatalog") &&
+					node["@id"] === record["@id"],
+			)
+			if (resolved) return resolved
+		}
+	}
+	return nodes.find((node) =>
+		schemaTypes(node["@type"]).includes("OfferCatalog"),
+	)
 }
 
 function hasField(node: JsonLdNode, key: string) {

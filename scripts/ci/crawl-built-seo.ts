@@ -57,6 +57,8 @@ import {
 	advertisedQuoteFormCopy,
 	jsonLdParseIssues,
 	parseJsonLdScripts,
+	resolveJsonLdAreaNames,
+	resolveOfferCatalog,
 	type JsonLdNode,
 } from "./json-ld-validate"
 
@@ -109,13 +111,13 @@ const BANNED_FIRST_LOAD_SCRIPT = /maplibre/i
  * JSON-LD). Fail if a refresh dumps more copy into the first document.
  */
 const HTML_BYTE_BUDGETS = new Map<string, number>([
-	["/", 800_000],
+	["/", 720_000],
 	["/contact", 400_000],
-	["/service-offerings/pipe-repair-and-replacement", 500_000],
-	["/service-offerings/septic-tank-repair-and-replacement", 500_000],
-	["/service-offerings/engineered-septic-system-installation", 500_000],
-	["/service-offerings/septic-tank-inspection-and-assessment", 500_000],
-	["/service-offerings/septic-system-installation", 500_000],
+	["/service-offerings/pipe-repair-and-replacement", 420_000],
+	["/service-offerings/septic-tank-repair-and-replacement", 420_000],
+	["/service-offerings/engineered-septic-system-installation", 420_000],
+	["/service-offerings/septic-tank-inspection-and-assessment", 420_000],
+	["/service-offerings/septic-system-installation", 420_000],
 ])
 
 type PageRecord = {
@@ -951,17 +953,7 @@ async function main() {
 					issues.push(
 						`${pathname}: Service provider ${String(jsonLdProviderId(service))} is not the Plumber @id`,
 					)
-				const areas = Array.isArray(service.areaServed)
-					? service.areaServed
-					: []
-				const names = areas.flatMap((area) =>
-					area &&
-					typeof area === "object" &&
-					"name" in area &&
-					typeof (area as JsonLdNode).name === "string"
-						? [(area as JsonLdNode).name as string]
-						: [],
-				)
+				const names = resolveJsonLdAreaNames(service.areaServed, nodes)
 				for (const name of [
 					"Santa Cruz County, California",
 					...serviceAreaLocations.map((location) => location.name),
@@ -1000,12 +992,22 @@ async function main() {
 				)
 			for (const issue of areaServedDriftIssues(business.areaServed))
 				issues.push(`${pathname}: ${issue}`)
-			if (pathname === "/") {
+			if (pathname === "/" || pathname === "/services") {
 				for (const issue of offerCatalogDriftIssues(
-					business.hasOfferCatalog,
+					resolveOfferCatalog(business, nodes),
 					listedServicePages(),
 				))
 					issues.push(`${pathname}: ${issue}`)
+			} else if (
+				nodes.some(
+					(node) =>
+						nodeHasType(node, "OfferCatalog") &&
+						Array.isArray(node.itemListElement),
+				)
+			) {
+				issues.push(
+					`${pathname}: OfferCatalog listings belong on home and /services`,
+				)
 			}
 		}
 		if (
@@ -1029,14 +1031,29 @@ async function main() {
 			for (const service of listed) {
 				if (typeof service.name !== "string" || !service.name.trim())
 					issues.push(`${pathname}: Service missing name`)
-				if (
-					typeof service.description !== "string" ||
-					!service.description.trim()
-				) {
+				const described =
+					typeof service.description === "string" &&
+					service.description.trim().length > 0
+				// OfferCatalog listings are name+url only. ItemList entries
+				// keep the description so the homepage graph still quotes it.
+				const catalogListing =
+					!described &&
+					typeof service.url === "string" &&
+					typeof service["@id"] !== "string"
+				if (!catalogListing && !described) {
 					issues.push(
 						`${pathname}: Service ${String(service.name)} missing description`,
 					)
 				}
+			}
+			if (
+				!listed.some(
+					(service) =>
+						typeof service.description === "string" &&
+						service.description.trim().length > 0,
+				)
+			) {
+				issues.push(`${pathname}: missing described Service entries`)
 			}
 		}
 		if (isTownHub(pathname) || isCityServicePage(pathname)) {

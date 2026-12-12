@@ -194,6 +194,17 @@ export function scoreCandidate(
 	score += overlapScore(seed.tokens, bridges, 2)
 	score -= exclusiveTopicPenalty(seed, candidate, bridges)
 
+	// Title/slug match for exclusive heater pages so water-heater guides
+	// outrank generic plumbing-maintenance posts that share "plumbing" tokens.
+	if (
+		seed.topics.exclusiveHeater &&
+		/\bwater[\s-]?heater\b|\btankless\b/i.test(
+			`${candidate.slug.replaceAll("-", " ")} ${candidate.title}`,
+		)
+	) {
+		score += 10
+	}
+
 	return score
 }
 

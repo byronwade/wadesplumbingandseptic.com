@@ -9,6 +9,8 @@ import {
 	businessId,
 	heldFaqClaim,
 	localBusinessJsonLd,
+	santaCruzCountyId,
+	serviceAreaRefsJsonLd,
 	serviceFaqJsonLd,
 	serviceJsonLd,
 } from "../../lib/seo"
@@ -1895,29 +1897,41 @@ test("Service schema books through the business phone, hours and contact page", 
 
 test("Service schema names Santa Cruz County and every mapped town page", () => {
 	const schema = serviceJsonLd(documentFor("drain-cleaning"))
+	const business = localBusinessJsonLd()
 	const areas = schema.areaServed
-	assert.equal(areas.length, serviceAreaLocations.length + 1)
-	assert.equal(areas[0]?.name, "Santa Cruz County, California")
+	assert.deepEqual(areas, serviceAreaRefsJsonLd())
+	assert.equal(areas.length, business.areaServed.length)
+	assert.equal(areas[0]?.["@id"], santaCruzCountyId)
+	assert.equal(business.areaServed[0]?.name, "Santa Cruz County, California")
 	for (const location of serviceAreaLocations) {
-		const match = areas.find((area) => area.name === location.name)
-		assert.ok(match && "url" in match, location.name)
-		assert.equal(match.url, `${siteConfig.url}${location.href}`)
+		const place = business.areaServed.find(
+			(area) => "name" in area && area.name === location.name,
+		) as { "@id"?: string; url?: string } | undefined
+		assert.ok(place?.["@id"], location.name)
+		assert.equal(place.url, `${siteConfig.url}${location.href}`)
+		assert.ok(
+			areas.some((area) => area["@id"] === place["@id"]),
+			location.name,
+		)
 	}
 	assert.ok(
-		areas.some((area) => area.name === "Los Gatos"),
+		business.areaServed.some((area) => area.name === "Los Gatos"),
 		"Los Gatos stays listed as a selected Santa Clara town",
 	)
 	assert.ok(
-		!areas.some((area) => area.name === "Santa Clara County, California"),
+		!business.areaServed.some(
+			(area) => area.name === "Santa Clara County, California",
+		),
 		"Santa Clara is never named countywide",
 	)
 	assert.ok(
-		!areas.some((area) => area.name === "Monterey County, California"),
+		!business.areaServed.some(
+			(area) => area.name === "Monterey County, California",
+		),
 		"Monterey is never named countywide",
 	)
 	assert.ok(
-		areas.some((area) => area.name === "Las Lomas"),
+		business.areaServed.some((area) => area.name === "Las Lomas"),
 		"Las Lomas stays listed as a selected Monterey town",
 	)
-	assert.deepEqual(schema.areaServed, localBusinessJsonLd().areaServed)
 })

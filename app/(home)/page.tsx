@@ -33,6 +33,7 @@ import {
 	buildPageMetadata,
 	faqPageJsonLd,
 	listedServicesJsonLd,
+	offerCatalogJsonLd,
 } from "@/lib/seo"
 import { siteConfig } from "@/lib/site"
 
@@ -233,6 +234,7 @@ export default async function HomePage() {
 					faqPageJsonLd(faqs),
 					breadcrumbJsonLd([{ name: "Home", path: "/" }]),
 					listedServicesJsonLd(listedServices),
+					offerCatalogJsonLd(listedServices),
 				]}
 			/>
 		</main>
