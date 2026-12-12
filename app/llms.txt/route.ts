@@ -9,6 +9,7 @@ import type { GlossaryTopic } from "@/lib/glossary/types"
 import {
 	LLMS_FULL_PATH,
 	llmsBusinessSummary,
+	llmsFullSectionListingLines,
 	llmsLinkLine,
 	markdownPageUrl,
 	rememberLlmsListings,
@@ -166,7 +167,9 @@ export async function GET() {
 	).join("\n")
 
 	const body = `${llmsBusinessSummary()}
-Full text of every service, the glossary, Expert Tips guides, and key pages: ${siteConfig.url}${LLMS_FULL_PATH}
+Full-text hub: ${siteConfig.url}${LLMS_FULL_PATH}
+
+${llmsFullSectionListingLines().join("\n")}
 
 ## Services
 

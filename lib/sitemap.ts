@@ -7,6 +7,7 @@ import { cityServicePages, cityServicePath } from "@/lib/city-service-pages"
 import { getAllRoutes, taxonomySlug, type ContentDocument } from "@/lib/content"
 import { getAllGlossaryEntries, glossaryHubs } from "@/lib/glossary"
 import { postCategoryAliases } from "@/lib/post-categories"
+import { LLMS_FULL_PATH, llmsFullFilePaths } from "@/lib/llms"
 import { factsPagePath, factsUpdated } from "@/lib/public-facts"
 import { absoluteUrl } from "@/lib/seo"
 import {
@@ -253,12 +254,14 @@ export async function buildSitemapEntries(): Promise<MetadataRoute.Sitemap> {
 		changeFrequency: "weekly",
 		lastModified: newestContent,
 	})
-	upsertEntry(entries, {
-		pathname: "/llms-full.txt",
-		priority: 0.35,
-		changeFrequency: "weekly",
-		lastModified: newestContent,
-	})
+	for (const pathname of llmsFullFilePaths()) {
+		upsertEntry(entries, {
+			pathname,
+			priority: pathname === LLMS_FULL_PATH ? 0.35 : 0.34,
+			changeFrequency: "weekly",
+			lastModified: newestContent,
+		})
+	}
 
 	for (const page of indexablePages) {
 		upsertEntry(entries, {

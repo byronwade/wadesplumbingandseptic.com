@@ -10,6 +10,8 @@ import {
 	RECENT_GUIDE_COUNT,
 	extractLlmsSitePaths,
 	htmlPathnameFromMarkdown,
+	llmsFullFilePaths,
+	llmsFullSectionFiles,
 	markdownPathname,
 	selectIndexableGuides,
 	selectRecentGuides,
@@ -572,52 +574,84 @@ async function main() {
 	}
 
 	const llms = await fetchOnce("/llms.txt", "follow")
-	const llmsFull = await fetchOnce("/llms-full.txt", "follow")
 	assert.equal(llms.response.status, 200)
-	assert.equal(llmsFull.response.status, 200)
+	const llmsFullFiles: Array<{ path: string; body: string }> = []
+	for (const pathname of llmsFullFilePaths()) {
+		const file = await fetchOnce(pathname, "follow")
+		assert.equal(file.response.status, 200, pathname)
+		llmsFullFiles.push({ path: pathname, body: file.body })
+	}
+	const llmsFullHub =
+		llmsFullFiles.find((file) => file.path === "/llms-full.txt")?.body ?? ""
+	const llmsFullUnion = llmsFullFiles.map((file) => file.body).join("\n")
 	const {
 		recent: recentGuides,
 		all: allGuides,
 		bySlug: postsBySlug,
 	} = guidesFromDisk()
-	for (const [name, body] of [
-		["llms.txt", llms.body],
-		["llms-full.txt", llmsFull.body],
-	] as const) {
-		assert.ok(body.includes(expectedName), `${name} business name`)
-		assert.ok(body.includes("831.225.4344"), `${name} phone`)
-		assert.ok(body.includes(expectedStreet), `${name} address`)
+	assert.ok(llms.body.includes(expectedName), "llms.txt business name")
+	assert.ok(llms.body.includes("831.225.4344"), "llms.txt phone")
+	assert.ok(llms.body.includes(expectedStreet), "llms.txt address")
+	assert.ok(
+		llms.body.includes("Monday to Friday, 9:00 AM to 5:00 PM"),
+		"llms.txt hours",
+	)
+	assert.ok(llms.body.includes(expectedUrl), "llms.txt URL")
+	assert.ok(llms.body.includes("Recent guides"), "llms.txt recent guides")
+	assert.ok(llmsFullHub.includes(expectedName), "llms-full hub business name")
+	assert.ok(llmsFullHub.includes("831.225.4344"), "llms-full hub phone")
+	assert.ok(llmsFullHub.includes("# Full-text files"), "llms-full hub files")
+	for (const file of llmsFullSectionFiles) {
 		assert.ok(
-			body.includes("Monday to Friday, 9:00 AM to 5:00 PM"),
-			`${name} hours`,
+			llms.body.includes(file.path),
+			`llms.txt should link ${file.path}`,
 		)
-		assert.ok(body.includes(expectedUrl), `${name} URL`)
-		assert.ok(body.includes("Recent guides"), `${name} recent guides`)
-		for (const guide of recentGuides) {
-			assert.ok(
-				body.includes(`/${guide.slug}`),
-				`${name} recent guide /${guide.slug}`,
-			)
-		}
-		for (const guide of allGuides) {
-			assert.ok(body.includes(`/${guide.slug}`), `${name} guide /${guide.slug}`)
-		}
 		assert.ok(
-			body.includes("/service-area/santa-cruz-ca-plumbing-septic-services"),
-			`${name} Santa Cruz town page`,
+			llmsFullHub.includes(file.path),
+			`llms-full hub should link ${file.path}`,
+		)
+	}
+	for (const guide of recentGuides) {
+		assert.ok(
+			llms.body.includes(`/${guide.slug}`),
+			`llms.txt recent guide /${guide.slug}`,
+		)
+		assert.ok(
+			llmsFullUnion.includes(`/${guide.slug}`),
+			`llms-full recent guide /${guide.slug}`,
+		)
+	}
+	for (const guide of allGuides) {
+		assert.ok(
+			llms.body.includes(`/${guide.slug}`),
+			`llms.txt guide /${guide.slug}`,
+		)
+		assert.ok(
+			llmsFullUnion.includes(`/${guide.slug}`),
+			`llms-full guide /${guide.slug}`,
 		)
 	}
 	assert.ok(
-		llmsFull.body.includes("# About and policies"),
-		"llms-full.txt should include About and policies",
+		llms.body.includes("/service-area/santa-cruz-ca-plumbing-septic-services"),
+		"llms.txt Santa Cruz town page",
 	)
 	assert.ok(
-		llmsFull.body.includes("# Town guides"),
-		"llms-full.txt should include Town guides",
+		llmsFullUnion.includes(
+			"/service-area/santa-cruz-ca-plumbing-septic-services",
+		),
+		"llms-full Santa Cruz town page",
 	)
 	assert.ok(
-		llmsFull.body.includes("# Compare and maintenance"),
-		"llms-full.txt should include Compare and maintenance",
+		llmsFullUnion.includes("# About and policies"),
+		"llms-full should include About and policies",
+	)
+	assert.ok(
+		llmsFullUnion.includes("# Town guides"),
+		"llms-full should include Town guides",
+	)
+	assert.ok(
+		llmsFullUnion.includes("# Compare and maintenance"),
+		"llms-full should include Compare and maintenance",
 	)
 	for (const pathname of [
 		"/about-us",
@@ -635,38 +669,38 @@ async function main() {
 		"/maintenance-guide",
 	]) {
 		assert.ok(
-			llmsFull.body.includes(`Source: ${expectedUrl}${pathname}`),
-			`llms-full.txt about ${pathname}`,
+			llmsFullUnion.includes(`Source: ${expectedUrl}${pathname}`),
+			`llms-full about ${pathname}`,
 		)
 	}
 	for (const location of serviceAreaLocations) {
 		assert.ok(
-			llmsFull.body.includes(`Source: ${expectedUrl}${location.href}`),
-			`llms-full.txt town ${location.href}`,
+			llmsFullUnion.includes(`Source: ${expectedUrl}${location.href}`),
+			`llms-full town ${location.href}`,
 		)
 	}
 	assert.ok(
-		llmsFull.body.includes("Bear Creek Estates"),
-		"llms-full.txt should include Boulder Creek Bear Creek Estates copy",
+		llmsFullUnion.includes("Bear Creek Estates"),
+		"llms-full should include Boulder Creek Bear Creek Estates copy",
 	)
 	assert.ok(
-		llmsFull.body.includes("Seabright"),
-		"llms-full.txt should include Santa Cruz Seabright copy",
+		llmsFullUnion.includes("Seabright"),
+		"llms-full should include Santa Cruz Seabright copy",
 	)
 	const glossaryTermSources = [
-		...llmsFull.body.matchAll(
+		...llmsFullUnion.matchAll(
 			/^Source: https:\/\/www\.wadesplumbingandseptic\.com\/glossary\/(?:plumbing|septic)\/[a-z0-9-]+$/gm,
 		),
 	]
 	assert.equal(
 		glossaryTermSources.length,
 		95,
-		"llms-full.txt should copy all 95 glossary term pages",
+		"llms-full should copy all 95 glossary term pages",
 	)
 	assert.equal(
-		[...llmsFull.body.matchAll(/^### Santa Cruz County$/gm)].length,
+		[...llmsFullUnion.matchAll(/^### Santa Cruz County$/gm)].length,
 		95,
-		"llms-full.txt should keep Santa Cruz County copy on every glossary term",
+		"llms-full should keep Santa Cruz County copy on every glossary term",
 	)
 	assert.ok(
 		llms.body.includes("## Plumbing glossary"),
@@ -1257,7 +1291,7 @@ async function main() {
 
 	for (const listed of [
 		...extractLlmsSitePaths(llms.body),
-		...extractLlmsSitePaths(llmsFull.body),
+		...extractLlmsSitePaths(llmsFullUnion),
 	]) {
 		if (
 			listed.endsWith(".md") ||

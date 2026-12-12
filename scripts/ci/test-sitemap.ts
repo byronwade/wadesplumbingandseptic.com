@@ -72,7 +72,10 @@ async function main() {
 	assert.ok(pathSet.has("/facts"), "Company facts must be present")
 	assert.ok(pathSet.has("/glossary"), "Glossary hub must be present")
 	assert.ok(pathSet.has("/llms.txt"), "llms.txt must be present")
-	assert.ok(pathSet.has("/llms-full.txt"), "llms-full.txt must be present")
+	const { llmsFullFilePaths } = await import("../../lib/llms")
+	for (const pathname of llmsFullFilePaths()) {
+		assert.ok(pathSet.has(pathname), `${pathname} must be present`)
+	}
 	assert.ok(pathSet.has("/expert-tips/popular"), "popular tips archive")
 	assert.ok(pathSet.has("/expert-tips/trending"), "trending tips archive")
 	assert.ok(pathSet.has("/services/popular"), "popular services archive")

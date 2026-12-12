@@ -17,8 +17,10 @@ import {
 	isStaticSitePath,
 	llmsFullAboutPathnames,
 	llmsFullCategoryArchivePathnames,
+	llmsFullFilePaths,
 	llmsFullHomeownerGuidePathnames,
 	llmsFullPageSlugs,
+	llmsFullSectionFiles,
 	oneLineSummary,
 	selectIndexableGuides,
 	selectRecentGuides,
@@ -292,18 +294,35 @@ test("llms.txt opens with the business summary and links the full text", async (
 			`llms.txt summary: ${line}`,
 		)
 	assert.ok(body.includes(`${siteConfig.url}${LLMS_FULL_PATH}`))
+	for (const file of llmsFullSectionFiles)
+		assert.ok(
+			body.includes(`${siteConfig.url}${file.path}`),
+			`llms.txt section file: ${file.path}`,
+		)
 })
 
 test("llms-full.txt carries the summary, every service and the key pages", async () => {
-	const body = await routeText("../../app/llms-full.txt/route")
-	const lines = body.split("\n")
-	assert.equal(lines[0], `# ${siteConfig.name}`)
+	const { buildLlmsFullCorpus } = await import("../../lib/llms-full-body")
+	const corpus = await buildLlmsFullCorpus()
+	const hubLines = corpus.hub.split("\n")
+	assert.equal(hubLines[0], `# ${siteConfig.name}`)
 	for (const line of summaryLines)
 		assert.ok(
-			lines.slice(0, 25).includes(line),
+			hubLines.slice(0, 25).includes(line),
 			`llms-full.txt summary: ${line}`,
 		)
+	assert.ok(corpus.hub.includes(`Source: ${siteConfig.url}${factsPagePath}`))
+	assert.ok(corpus.hub.includes(`Business: ${siteConfig.name}`))
+	assert.ok(corpus.hub.includes(`License: ${siteConfig.licenses}`))
+	assert.ok(corpus.hub.includes("# Full-text files"))
+	for (const file of llmsFullSectionFiles)
+		assert.ok(
+			corpus.hub.includes(`${siteConfig.url}${file.path}`),
+			`hub section file: ${file.path}`,
+		)
 
+	const body = corpus.union
+	const lines = body.split("\n")
 	const { getAllRoutes } = await import("../../lib/content")
 	const { services, posts } = await getAllRoutes()
 	assert.ok(services.length > 0)
@@ -316,9 +335,6 @@ test("llms-full.txt carries the summary, every service and the key pages", async
 		)
 	for (const slug of llmsFullPageSlugs)
 		assert.ok(lines.includes(`Source: ${siteConfig.url}/${slug}`), slug)
-	assert.ok(lines.includes(`Source: ${siteConfig.url}${factsPagePath}`))
-	assert.ok(body.includes(`Business: ${siteConfig.name}`))
-	assert.ok(body.includes(`License: ${siteConfig.licenses}`))
 	assert.ok(body.includes("# About and policies"))
 	for (const pathname of llmsFullAboutPathnames)
 		assert.ok(
@@ -392,7 +408,9 @@ test("llms-full.txt carries the summary, every service and the key pages", async
 		)
 
 	assert.ok(!body.includes("](/"), "Root-relative links must be absolute")
+	assert.deepEqual(businessFactIssues(corpus.hub), [])
 	assert.deepEqual(businessFactIssues(body), [])
+	assert.doesNotMatch(corpus.hub, advertisedQuoteFormCopy)
 	assert.doesNotMatch(body, advertisedQuoteFormCopy)
 })
 
@@ -1062,15 +1080,25 @@ test("legacy expert-tip article redirects preserve destinations and query string
 
 test("llms.txt and llms-full.txt link only to live, indexable pages", async () => {
 	const { buildSitemapEntries } = await import("../../lib/sitemap")
+	const { buildLlmsFullCorpus } = await import("../../lib/llms-full-body")
 	const live = new Set(
 		(await buildSitemapEntries()).map((entry) => entry.url.replace(/\/$/, "")),
 	)
-	for (const file of ["llms.txt", LLMS_FULL_PATH.slice(1)])
+	for (const file of [
+		"llms.txt",
+		...llmsFullFilePaths().map((path) => path.slice(1)),
+	])
 		live.add(`${siteConfig.url}/${file}`)
 	const redirects = await redirectSources()
+	const corpus = await buildLlmsFullCorpus()
+	const bodies: Array<[string, string]> = [
+		["llms.txt", await routeText("../../app/llms.txt/route")],
+		...corpus.files.map(
+			(file) => [file.path.slice(1), file.body] as [string, string],
+		),
+	]
 
-	for (const route of ["llms.txt", "llms-full.txt"]) {
-		const body = await routeText(`../../app/${route}/route`)
+	for (const [route, body] of bodies) {
 		const links = new Set(
 			[
 				...body.matchAll(

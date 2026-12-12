@@ -122,7 +122,7 @@ test("llms.txt lists each URL once, keeping the featured copy", async () => {
 test("llms.txt, llms-full.txt, markdown twins, and JSON-LD have no banned claims", async () => {
 	const errors: string[] = []
 	const { GET: llmsGet } = await import("../../app/llms.txt/route")
-	const { GET: llmsFullGet } = await import("../../app/llms-full.txt/route")
+	const { buildLlmsFullCorpus } = await import("../../lib/llms-full-body")
 	const { markdownForPathname } = await import("../../lib/markdown-page")
 	const { htmlPathnameFromMarkdown } = await import("../../lib/llms")
 	const { buildSitemapEntries } = await import("../../lib/sitemap")
@@ -130,9 +130,10 @@ test("llms.txt, llms-full.txt, markdown twins, and JSON-LD have no banned claims
 	const { serviceAreaLocations } = await import("../../lib/service-areas")
 
 	const llms = await (await llmsGet()).text()
-	const llmsFull = await (await llmsFullGet()).text()
+	const corpus = await buildLlmsFullCorpus()
 	recordIssues(errors, "llms.txt", businessFactIssues(llms))
-	recordIssues(errors, "llms-full.txt", businessFactIssues(llmsFull))
+	for (const file of corpus.files)
+		recordIssues(errors, file.path, businessFactIssues(file.body))
 
 	for (const entry of await buildSitemapEntries()) {
 		const pathname = entry.url.slice(siteConfig.url.length) || "/"
