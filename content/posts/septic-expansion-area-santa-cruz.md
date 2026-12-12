@@ -5,7 +5,7 @@ description: >-
   build over it, the setbacks an engineer measures, and who installs.
 category: Septic Issues in Santa Cruz County
 date: "2026-12-07"
-updated: "2026-12-07"
+updated: "2026-12-12"
 tags:
   - santa cruz county
   - septic expansion area
@@ -34,7 +34,7 @@ The county's sewage disposal ordinance defines an expansion area as a designated
 
 That reserve is why a [perc test and site evaluation](/perc-test-site-evaluation-santa-cruz-septic) looks at more ground than the trenches you see after construction. The qualified professional has to show both the primary field and the expansion area meet slope, groundwater, soil, and setback rules. County [repair and upgrade](https://scceh.com/NewHome/Programs/LandUse/OWTSRepairUpgrades.aspx) pages also require a technical report when the field **or** the expansion area is proposed on slopes over 30 percent.
 
-Look up the existing permit in [Environmental Health Files](https://scceh.com/NewHome/EnvironmentalHealthDocuments.aspx) before you plan a garage, ADU, pool, or driveway. The plot plan shows where the field and the reserve sit. If the parcel has no permitted system, it has to meet current standards for [new septic installations](/new-septic-installations-santa-cruz).
+Look up the existing permit in [Environmental Health Files](https://scceh.com/NewHome/EnvironmentalHealthDocuments.aspx) before you plan a garage, ADU, pool, or driveway. The plot plan shows where the field and the reserve sit. [How to find Santa Cruz County septic records](/santa-cruz-county-septic-records-lookup) covers the APN search and what the permit lists. If the parcel has no permitted system, it has to meet current standards for [new septic installations](/new-septic-installations-santa-cruz).
 
 ## What you cannot put on the field or the reserve
 

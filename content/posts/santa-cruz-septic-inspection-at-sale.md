@@ -5,7 +5,7 @@ description: >-
   exemptions, and what the seller receives. Call 831.225.4344.
 category: Septic Issues in Santa Cruz County
 date: "2026-11-25"
-updated: "2026-12-05"
+updated: "2026-12-12"
 tags:
   - santa cruz county
   - septic inspection
@@ -39,7 +39,7 @@ Before close of escrow, the seller is responsible for:
 3. Submitting the inspection report and disclosure to Environmental Health, using the contact listed on the Rural Real Estate Sales page.
 4. Completing needed repairs, unless the buyer agrees in writing to take them on.
 
-The inspection form is supposed to cover system characteristics, permits, service agreements, performance history, and an assessment of the system and the site. It should say whether the system was installed under an approved permit, whether it meets current standards, or that those facts cannot be determined.
+The inspection form is supposed to cover system characteristics, permits, service agreements, performance history, and an assessment of the system and the site. It should say whether the system was installed under an approved permit, whether it meets current standards, or that those facts cannot be determined. Pull the public file first: [how to find Santa Cruz County septic records](/santa-cruz-county-septic-records-lookup) walks through the Environmental Health document search.
 
 That last box matters in the San Lorenzo Valley. Many older systems in [Ben Lomond](/service-area/ben-lomond-ca-plumbing-septic-services), [Boulder Creek](/service-area/boulder-creek-ca-plumbing-septic-services) and [Felton](/service-area/felton-ca-plumbing-septic-services) were built to earlier rules. A passing pumping report is not the same thing as a finding that the system would be approved today. See [new septic installations in Santa Cruz County](/new-septic-installations-santa-cruz) for how a replacement is designed and permitted.
 

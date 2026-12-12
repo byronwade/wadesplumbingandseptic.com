@@ -5,7 +5,7 @@ description: >-
   County, based on the county sewage disposal ordinance.
 category: Plumbing Tips
 date: "2026-04-11"
-updated: "2026-12-05"
+updated: "2026-12-12"
 tags:
   - santa cruz county
   - santa cruz septic
@@ -52,7 +52,7 @@ Soil that drains too slowly cannot take the water. Soil that drains too fast let
 
 ## Nitrate concern areas
 
-Some parts of the county have fast draining soils where septic effluent has raised nitrate levels in surface water or groundwater. The ordinance names the San Lorenzo River Watershed, the North Coast water supply watersheds, the Valencia Creek Watershed and the La Selva Beach area as nitrate concern areas. In those areas, conventional systems are not allowed in soils that percolate faster than 5 minutes per inch, and new, repaired and replacement systems in those soils need enhanced treatment with nitrogen reduction.
+Some parts of the county have fast draining soils where septic effluent has raised nitrate levels in surface water or groundwater. The ordinance names the San Lorenzo River Watershed, the North Coast water supply watersheds, the Valencia Creek Watershed and the La Selva Beach area as nitrate concern areas. In those areas, conventional systems are not allowed in soils that percolate faster than 5 minutes per inch, and new, repaired and replacement systems in those soils need enhanced treatment with nitrogen reduction. The homeowner walkthrough of those watersheds, the 50 percent nitrogen-reduction floor, and the county waiver is [nitrate concern areas for Santa Cruz County septic](/santa-cruz-nitrate-concern-areas-septic).
 
 ## Streams, drainage ways and water supplies
 

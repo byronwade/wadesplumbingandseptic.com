@@ -5,7 +5,7 @@ description: >-
   groundwater tests, slope rules, nitrogen treatment, and who installs.
 category: Septic Issues in Santa Cruz County
 date: "2026-12-06"
-updated: "2026-12-06"
+updated: "2026-12-12"
 tags:
   - santa cruz mountains
   - santa cruz county
@@ -28,7 +28,7 @@ Hillside homes in [Felton](/service-area/felton-ca-plumbing-septic-services), [B
 - A qualified professional you hire runs the site evaluation with Environmental Health staff present. That person designs the system. Wade's installs it. Wade's does not replace the engineer and does not pump tanks.
 - If Environmental Health requires winter water table observation, the window opens only after seasonal rainfall hits a county threshold. Missing that window postpones that winter-test path until the next winter. For repairs, and in dry winters, the county may waive the observation if a qualified professional can estimate the seasonal high groundwater.
 - New dispersal fields are not allowed on slopes over 30 percent. A replacement field on a 30 to 50 percent slope needs soil that is deep enough and an approved slope stability report.
-- Fast soils in nitrate concern areas (including the San Lorenzo River Watershed) need enhanced treatment with nitrogen reduction. After install, those systems need a county-approved service provider, not just a one-time construction permit.
+- Fast soils in nitrate concern areas (including the San Lorenzo River Watershed) need enhanced treatment with nitrogen reduction. After install, those systems need a county-approved service provider, not just a one-time construction permit. The watershed list, 50 percent reduction floor, and waiver are on [nitrate concern areas for Santa Cruz County septic](/santa-cruz-nitrate-concern-areas-septic).
 
 ## Why mountain lots so often need an engineered replacement
 
