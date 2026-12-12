@@ -8,7 +8,7 @@ eyebrow: "Santa Cruz, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: Redwood-lined hillside near Santa Cruz with residential plumbing service area
-updated: "2026-12-06"
+updated: "2026-12-12"
 ---
 
 Wade's Plumbing & Septic does plumbing repair, repiping, water heater work, and sewer lateral inspections in Santa Cruz. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
@@ -21,9 +21,10 @@ We are a family-owned Santa Cruz County contractor (CSLB #1087260) serving owner
 
 Santa Cruz plumbing runs the gamut: galvanized supply in pre-war Victorians, polybutylene in some 1980s remodels, copper and PEX in newer infill, and cast-iron drains that have spent decades handling tree roots from street plane trees.
 
+- **[Residential plumbing](/service-offerings/residential-plumbing)** for house-side leaks, fixtures, piping, drains, and toilets. New houses, ADUs, and open-wall additions are **[new construction plumbing](/service-offerings/new-construction-plumbing)**
 - **[Fixture installation](/service-offerings/fixture-installation)** and **[toilet repair](/service-offerings/toilet-repair)** in older downtown and Seabright homes where shutoff valves are seized or missing, plus **[shower repair](/service-offerings/shower-installation-and-repair)** and **[garbage disposal installation](/service-offerings/garbage-disposal-installation)**
-- **[Water heater installation](/service-offerings/water-heater-installation)** for tank and **[tankless](/service-offerings/tankless-water-heater-installation)** units, including seismic strapping and expansion tanks when the house needs them
-- **[Drain cleaning](/service-offerings/drain-cleaning)**, **[hydro jetting](/service-offerings/hydro-jetting)**, **[drain line inspection](/service-offerings/drain-line-inspection)**, and **[sewer camera inspection](/service-offerings/sewer-camera-inspection)** for kitchen and main lines affected by grease, roots, or settling on sloped lots
+- **[Water heater installation](/service-offerings/water-heater-installation)** for tank and **[tankless](/service-offerings/tankless-water-heater-installation)** units, including seismic strapping and expansion tanks when the house needs them. Santa Cruz-specific: [water heater installation in Santa Cruz](/service-area/santa-cruz/water-heater-installation)
+- **[Drain cleaning](/service-offerings/drain-cleaning)**, **[hydro jetting](/service-offerings/hydro-jetting)**, **[drain line inspection](/service-offerings/drain-line-inspection)**, and **[sewer camera inspection](/service-offerings/sewer-camera-inspection)** for kitchen and main lines affected by grease, roots, or settling on sloped lots. Santa Cruz-specific: [drain cleaning in Santa Cruz](/service-area/santa-cruz/drain-cleaning) and [hydro jetting in Santa Cruz](/service-area/santa-cruz/hydro-jetting)
 - **[Commercial drain cleaning](/service-offerings/commercial-drain-cleaning)** and **[grease trap cleaning](/service-offerings/grease-trap-cleaning)** for restaurant and mixed-use kitchens
 - **[Water filtration](/service-offerings/water-filtration-system-installation)** and **[backflow prevention testing](/service-offerings/backflow-prevention-testing)** when the water system or the house supply calls for it
 - **[Leak detection](/service-offerings/leak-detection)** under slabs and in crawlspaces common on the Westside and near Neary Lagoon

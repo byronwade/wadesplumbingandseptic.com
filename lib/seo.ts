@@ -1,6 +1,7 @@
 import type { Metadata } from "next"
 
 import type { ContentDocument } from "@/lib/content"
+import { gbpAlternateName, gbpServiceType } from "@/lib/gbp-services"
 import { markdownPathname } from "@/lib/llms"
 import { buildOgImagePath, defaultOgEyebrow } from "@/lib/og"
 import {
@@ -185,9 +186,13 @@ export function openingHoursJsonLd() {
 }
 
 export function listedServiceEntry(service: ListedService) {
+	const serviceType = gbpServiceType(service.slug, service.title)
+	const alternateName = gbpAlternateName(service.slug, service.title)
 	return {
 		"@type": "Service",
 		name: service.title,
+		...(alternateName ? { alternateName } : {}),
+		serviceType,
 		description: service.description,
 		url: absoluteUrl(`/service-offerings/${service.slug}`),
 		provider: { "@id": businessId },
@@ -196,9 +201,13 @@ export function listedServiceEntry(service: ListedService) {
 
 /** OfferCatalog listings: name and URL only. Descriptions live on ItemList and Service pages. */
 export function listedServiceCatalogEntry(service: ListedService) {
+	const serviceType = gbpServiceType(service.slug, service.title)
+	const alternateName = gbpAlternateName(service.slug, service.title)
 	return {
 		"@type": "Service",
 		name: service.title,
+		...(alternateName ? { alternateName } : {}),
+		serviceType,
 		url: absoluteUrl(`/service-offerings/${service.slug}`),
 		provider: { "@id": businessId },
 	}
@@ -208,9 +217,9 @@ export function listedServiceCatalogEntry(service: ListedService) {
  * Homepage catalog of live service pages. Nested Service nodes stay listings
  * (no #service @id) so they do not duplicate the bookable Service page graph
  * or repeat the full areaServed list. Cap is Google-practical, not a catalog
- * of only the eight core slugs.
+ * of only the eight core slugs. Limit tracks live service markdown files.
  */
-export const LISTED_SERVICE_CATALOG_LIMIT = 48
+export const LISTED_SERVICE_CATALOG_LIMIT = 50
 
 export function listedServicesJsonLd(services: ListedService[]) {
 	const items = orderedListedServices(services).slice(
@@ -636,14 +645,18 @@ export function serviceJsonLd(
 		options?.pathname ?? `/service-offerings/${service.slug}`,
 	)
 	const hours = openingHoursJsonLd()
+	const serviceType =
+		options?.serviceType ?? gbpServiceType(service.slug, service.title)
+	const alternateName = gbpAlternateName(service.slug, service.title)
 	return {
 		"@context": "https://schema.org",
 		"@type": "Service",
 		"@id": `${url}#service`,
 		name: service.title,
+		...(alternateName ? { alternateName } : {}),
 		description: service.description,
 		url,
-		serviceType: options?.serviceType ?? service.category ?? "Service",
+		serviceType,
 		category: service.category,
 		// Same coverage as LocalBusiness, by @id. Place expansions live on
 		// the sitewide Plumber node so service pages do not repeat them.

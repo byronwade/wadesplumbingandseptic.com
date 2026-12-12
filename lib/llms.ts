@@ -389,7 +389,7 @@ export function repeatedBoilerplateNarrativeMarkdown(markdown: string) {
 /**
  * Service H2s that repeat across the catalog. Unique narrative and FAQs stay.
  * Sources lists are dropped here because the same county and EPA URLs appear
- * on most of the 48 service pages and add tens of KB; HTML and .md twins keep
+ * on most of the live service pages and add tens of KB; HTML and .md twins keep
  * the lists.
  */
 export function isLlmsFullServiceBoilerplateHeading(heading: string) {

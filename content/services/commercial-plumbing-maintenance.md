@@ -1,6 +1,6 @@
 ---
 title: Commercial Plumbing Maintenance in Santa Cruz County
-heroTitle: Business Plumbing Care in Santa Cruz County
+heroTitle: Commercial Plumbing in Santa Cruz County
 description: >-
   Scheduled commercial plumbing maintenance for Santa Cruz County businesses, to
   keep systems code-ready. Call 831.225.4344. Quotes are free.
@@ -8,10 +8,10 @@ category: Commercial
 order: 20
 image: /images/work/commercial-plumbing-installation.webp
 imageAlt: Commercial plumbing installation
-updated: "2026-12-11"
+updated: "2026-12-12"
 ---
 
-Wade's Plumbing & Septic provides commercial plumbing maintenance for Santa Cruz County businesses, including [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services), [Capitola](/service-area/capitola-ca-plumbing-septic-services), [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services), [Watsonville](/service-area/watsonville-ca-plumbing-septic-services), and [Aptos](/service-area/aptos-ca-plumbing-septic-services), plus selected nearby foothill addresses. Coverage in [Los Gatos](/service-area/los-gatos-ca-plumbing-septic-services) and [Saratoga](/service-area/saratoga-ca-plumbing-septic-services) is address-specific (generally west of Highway 101). Call with the street address to confirm. We walk the property, inspect fixtures, drains, water heaters, and supply lines a shop or kitchen relies on, and quote a flat rate before any work begins. Quotes are free.
+Wade's Plumbing & Septic provides commercial plumbing for Santa Cruz County businesses, including [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services), [Capitola](/service-area/capitola-ca-plumbing-septic-services), [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services), [Watsonville](/service-area/watsonville-ca-plumbing-septic-services), and [Aptos](/service-area/aptos-ca-plumbing-septic-services), plus selected nearby foothill addresses. Coverage in [Los Gatos](/service-area/los-gatos-ca-plumbing-septic-services) and [Saratoga](/service-area/saratoga-ca-plumbing-septic-services) is address-specific (generally west of Highway 101). Call with the street address to confirm. We walk the property, inspect fixtures, drains, water heaters, and supply lines a shop or kitchen relies on, and quote a flat rate before any work begins. Quotes are free.
 
 ## About commercial plumbing visits
 
@@ -84,7 +84,7 @@ Call [831.225.4344](tel:+18312254344) Monday to Friday, 9:00 AM to 5:00 PM (clos
 
 ## Frequently Asked Questions
 
-### Who does commercial plumbing maintenance in Santa Cruz County?
+### Who does commercial plumbing in Santa Cruz County?
 
 Wade's Plumbing & Septic inspects and repairs commercial plumbing for Santa Cruz County businesses, including Santa Cruz, Capitola, Scotts Valley, Watsonville, and Aptos, plus selected nearby foothill addresses. Los Gatos and Saratoga coverage is address-specific. We hold CA CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System). Quotes are free. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM.
 

@@ -32,7 +32,7 @@
 		"ci:internal-links": "tsx --test scripts/ci/internal-links.test.ts",
 		"ci:url-hygiene": "tsx --test scripts/ci/content-url-hygiene.test.ts",
 		"ci:citations": "tsx --test scripts/ci/citation-links.test.ts && tsx scripts/ci/citation-links.ts",
-		"ci:service-schema": "tsx --test scripts/ci/service-schema.test.ts",
+		"ci:service-schema": "tsx --test scripts/ci/service-schema.test.ts scripts/ci/gbp-service-parity.test.ts",
 		"ci:glossary": "node scripts/ci/validate-glossary.mjs",
 		"ci:self-hosted-policy": "node scripts/ci/assert-self-hosted-only.mjs",
 		"ci:search": "tsx scripts/ci/test-search.ts && tsx scripts/ci/test-search-index.ts",

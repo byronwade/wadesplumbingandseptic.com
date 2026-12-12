@@ -1,21 +1,21 @@
 ---
-title: Septic Tank Inspection in Santa Cruz County
+title: Septic Tank Inspection and Assessment in Santa Cruz County
 description: >-
-  Septic tank inspection for Santa Cruz County homes, including sales. Wade's
-  inspects and works with your engineer. We do not pump tanks.
+  Septic tank inspection and assessment for Santa Cruz County homes, including
+  sales. Wade's inspects and works with your engineer. We do not pump tanks.
 category: Septic
 order: 2
 featured: true
 image: /images/work/engineered-septic-hero.webp
 imageAlt: Engineered septic system work in Santa Cruz County
-updated: "2026-12-05"
+updated: "2026-12-12"
 ---
 
 Wade's Plumbing & Septic inspects septic tanks and drainfields for Santa Cruz County homes, including [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services), [Capitola](/service-area/capitola-ca-plumbing-septic-services), [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services), [Watsonville](/service-area/watsonville-ca-plumbing-septic-services), and [Aptos](/service-area/aptos-ca-plumbing-septic-services), plus selected nearby foothill addresses. Coverage in [Los Gatos](/service-area/los-gatos-ca-plumbing-septic-services) and [Saratoga](/service-area/saratoga-ca-plumbing-septic-services) is address-specific (generally west of Highway 101). Call with the street address to confirm. We open what we can reach, write what we found, and tell you whether the next step is a hauler, a repair, or a new system with your engineer. Wade's does not pump tanks. Quotes are free.
 
-## About septic tank inspection
+## About septic tank inspection and assessment
 
-A septic inspection is a look at the tank, baffles, outlet, and drainfield signs we can reach, plus a written note in plain language. It is not tank pumping, and it is not the county's stamp. Wade's does not pump tanks. If the inspection points to a new or engineered system, we install it alongside your engineer.
+A septic tank inspection and assessment is a look at the tank, baffles, outlet, and drainfield signs we can reach, plus a written note in plain language. It is not tank pumping, and it is not the county's stamp. Wade's does not pump tanks. If the inspection points to a new or engineered system, we install it alongside your engineer.
 
 Typical inspection work includes:
 

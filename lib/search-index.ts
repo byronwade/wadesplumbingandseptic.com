@@ -241,8 +241,9 @@ export async function getSearchIndex(): Promise<SearchDocument[]> {
 		{
 			id: "category:plumbing",
 			type: "page",
-			title: "Plumbing Services",
-			description: "Browse residential and commercial plumbing services.",
+			title: "Residential Plumbing Services",
+			description:
+				"Browse residential plumbing services for Santa Cruz County homes.",
 			href: "/service-category/plumbing",
 			category: "Category",
 			keywords: keywordsFromText(

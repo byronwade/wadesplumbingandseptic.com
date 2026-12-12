@@ -80,7 +80,13 @@ test("service-area markdown lists every mapped town and no extras", () => {
 
 test("contact copy only names towns already on the service-area map", () => {
 	const contact = fs.readFileSync("content/pages/contact.md", "utf8")
-	for (const outsider of ["Salinas", "San Jose", "Carmel"]) {
+	for (const outsider of [
+		"Salinas",
+		"San Jose",
+		"Carmel",
+		"Campbell",
+		"Cupertino",
+	]) {
 		assert.equal(
 			contact.includes(outsider),
 			false,

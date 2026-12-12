@@ -23,7 +23,7 @@ gallery:
     width: 1280
     height: 720
     caption: Local plumbing and septic service
-updated: "2026-12-05"
+updated: "2026-12-12"
 ---
 
 ## Local knowledge matters
@@ -32,7 +32,7 @@ Mountain roads, coastal soils, older piping, steep lots, private water systems, 
 
 ## Santa Cruz County, California
 
-We provide residential plumbing, commercial plumbing, septic diagnostics, conventional septic work, and engineered septic services throughout Santa Cruz County.
+We provide [residential plumbing](/service-offerings/residential-plumbing), [commercial plumbing](/service-offerings/commercial-plumbing-maintenance), [new-construction plumbing](/service-offerings/new-construction-plumbing), septic diagnostics, conventional septic work, and engineered septic services throughout Santa Cruz County.
 
 - [Amesti](/service-area/amesti-ca-plumbing-septic-services)
 - [Aptos](/service-area/aptos-ca-plumbing-septic-services)
@@ -89,3 +89,5 @@ Las Lomas is a Monterey County community next to the Santa Cruz County line. Cov
 4. **Get clear options.** The property is evaluated and pricing is provided before authorized work begins.
 
 Regular hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday. Call 831.225.4344 to confirm coverage and schedule service.
+
+[Call 831.225.4344](tel:+18312254344) [Get a Free Quote](/contact#quote)

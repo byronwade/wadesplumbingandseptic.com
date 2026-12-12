@@ -4,14 +4,14 @@
  */
 export const serviceCategories = {
 	plumbing: {
-		label: "Plumbing",
+		label: "Residential Plumbing",
 		contentCategory: "Plumbing",
 		description:
 			"Residential plumbing repairs, drains, water heaters, fixtures, piping, and sewers for Santa Cruz County homes. Quotes are free.",
 		image: "/images/work/precision-valve-installation.webp",
 	},
 	commercial: {
-		label: "Commercial",
+		label: "Commercial Plumbing",
 		contentCategory: "Commercial",
 		description:
 			"Commercial plumbing repairs, drains, grease traps, backflow devices, and water heaters for Santa Cruz County businesses. Quotes are free.",

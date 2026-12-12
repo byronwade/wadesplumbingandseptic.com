@@ -24,6 +24,7 @@ import {
 import { weekdayHoursPhrase } from "@/lib/public-facts"
 import { quoteEmailConfigured } from "@/lib/quote-request"
 import { getDocument } from "@/lib/content"
+import { gbpServiceType } from "@/lib/gbp-services"
 import { getServiceImage } from "@/lib/service-images"
 import {
 	breadcrumbJsonLd,
@@ -99,7 +100,7 @@ export default async function CityServicePage({
 		name: `${page.serviceTitle} in ${location.name}`,
 		description: page.localAngle,
 		url: `${siteConfig.url}${pathname}`,
-		serviceType: page.serviceTitle,
+		serviceType: gbpServiceType(page.serviceSlug, page.serviceTitle),
 		areaServed: serviceAreaPlaceJsonLd(location),
 		provider: {
 			"@id": businessId,

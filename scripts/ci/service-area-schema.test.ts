@@ -61,6 +61,12 @@ test("business schema links every existing mapped community exactly once", () =>
 			`${forbidden} is selected communities only, never countywide`,
 		)
 	}
+	for (const outsider of ["Campbell", "Cupertino"]) {
+		assert.ok(
+			!areas.some((area) => (area as { name?: string }).name === outsider),
+			`${outsider} is not a served town`,
+		)
+	}
 })
 
 test("community schema reuses its existing URL, name and county", () => {

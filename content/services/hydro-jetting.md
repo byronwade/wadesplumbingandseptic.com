@@ -1,5 +1,6 @@
 ---
 title: Hydro Jetting in Santa Cruz County
+heroTitle: Hydro-Jetting in Santa Cruz County
 description: >-
   Hydro jetting for grease, scale, roots, and sewer laterals in Santa Cruz
   County. Camera first when the pipe is unknown. Call 831.225.4344. Quotes are
@@ -10,7 +11,7 @@ featured: true
 image: >-
   /images/wordpress/close-up-view-of-an-industrial-plumbing-system-featuring-a-pressure-gauge-and-steel-pipes-040c6c.webp
 imageAlt: Industrial plumbing with pressure gauge
-updated: "2026-12-04"
+updated: "2026-12-12"
 ---
 
 Wade's Plumbing & Septic hydro jets drain and sewer lines for Santa Cruz County homes, including [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services), [Capitola](/service-area/capitola-ca-plumbing-septic-services), [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services), [Watsonville](/service-area/watsonville-ca-plumbing-septic-services), and [Aptos](/service-area/aptos-ca-plumbing-septic-services), plus selected nearby foothill addresses. Coverage in [Los Gatos](/service-area/los-gatos-ca-plumbing-septic-services) and [Saratoga](/service-area/saratoga-ca-plumbing-septic-services) is address-specific (generally west of Highway 101). Call with the street address to confirm. We camera the line when the pipe history is unknown, jet grease, scale, and roots from an intact pipe, and quote a flat rate before work begins. Quotes are free.

@@ -1,6 +1,6 @@
 ---
 title: Commercial Septic Services in Santa Cruz County
-heroTitle: Business Septic Services in Santa Cruz County
+heroTitle: Commercial Septic Services in Santa Cruz County
 description: >-
   Commercial septic inspection, repair, and installation for Santa Cruz County
   businesses. Not pumping. Quotes are free. Call 831.225.4344.
@@ -9,7 +9,7 @@ order: 24
 image: >-
   /images/wordpress/close-up-view-of-an-industrial-plumbing-system-featuring-a-pressure-gauge-and-steel-pipes-040c6c.webp
 imageAlt: Industrial plumbing system
-updated: "2026-12-11"
+updated: "2026-12-12"
 ---
 
 Wade's Plumbing & Septic inspects, repairs, and installs commercial septic systems for Santa Cruz County businesses, including [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services), [Capitola](/service-area/capitola-ca-plumbing-septic-services), [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services), [Watsonville](/service-area/watsonville-ca-plumbing-septic-services), and [Aptos](/service-area/aptos-ca-plumbing-septic-services), plus selected nearby foothill addresses. Coverage in [Los Gatos](/service-area/los-gatos-ca-plumbing-septic-services) and [Saratoga](/service-area/saratoga-ca-plumbing-septic-services) is address-specific (generally west of Highway 101). Call with the street address to confirm. Restaurants, retail buildings, and multi-unit properties put more wastewater through a system than a single-family house. Wade's assesses the system, explains the options, and works with engineers when an engineered design is required. Wade's does not pump tanks. Quotes are free, and the price is a flat rate quoted on site.

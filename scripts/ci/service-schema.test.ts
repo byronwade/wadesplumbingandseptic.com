@@ -1934,4 +1934,12 @@ test("Service schema names Santa Cruz County and every mapped town page", () => 
 		business.areaServed.some((area) => area.name === "Las Lomas"),
 		"Las Lomas stays listed as a selected Monterey town",
 	)
+	assert.ok(
+		!business.areaServed.some((area) => area.name === "Campbell"),
+		"Campbell is not a served town",
+	)
+	assert.ok(
+		!business.areaServed.some((area) => area.name === "Cupertino"),
+		"Cupertino is not a served town",
+	)
 })

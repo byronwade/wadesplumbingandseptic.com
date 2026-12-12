@@ -7,14 +7,14 @@ category: Septic
 order: 16
 image: /images/work/new-construction-rough-in.webp
 imageAlt: New construction plumbing rough-in
-updated: "2026-12-11"
+updated: "2026-12-12"
 ---
 
-Wade's Plumbing & Septic provides septic inspection and filter care for Santa Cruz County homes, including [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services), [Capitola](/service-area/capitola-ca-plumbing-septic-services), [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services), [Watsonville](/service-area/watsonville-ca-plumbing-septic-services), and [Aptos](/service-area/aptos-ca-plumbing-septic-services), plus selected nearby foothill addresses. Coverage in [Los Gatos](/service-area/los-gatos-ca-plumbing-septic-services) and [Saratoga](/service-area/saratoga-ca-plumbing-septic-services) is address-specific (generally west of Highway 101). Selected [Las Lomas](/service-area/las-lomas-ca-plumbing-septic-services) addresses next to the Santa Cruz County line are also address-specific. Call with the street address to confirm. This page is the ongoing care visit: tank check and effluent filter service on the same trip. If the visit points to a failed field, the next step may be a new system with your engineer. Wade's does not pump tanks. For emptying, book a licensed liquid waste hauler. Quotes are free, and the price is a flat rate quoted on site.
+Wade's Plumbing & Septic provides septic inspection and filter care for Santa Cruz County homes, including [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services), [Capitola](/service-area/capitola-ca-plumbing-septic-services), [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services), [Watsonville](/service-area/watsonville-ca-plumbing-septic-services), and [Aptos](/service-area/aptos-ca-plumbing-septic-services), plus selected nearby foothill addresses. Coverage in [Los Gatos](/service-area/los-gatos-ca-plumbing-septic-services) and [Saratoga](/service-area/saratoga-ca-plumbing-septic-services) is address-specific (generally west of Highway 101). Selected [Las Lomas](/service-area/las-lomas-ca-plumbing-septic-services) addresses next to the Santa Cruz County line are also address-specific. Call with the street address to confirm. This page is septic tank maintenance and care: a tank check and effluent filter service on the same trip. If the visit points to a failed field, the next step may be a new system with your engineer. Wade's does not pump tanks. For routine pumping you will need a pumping company. Quotes are free, and the price is a flat rate quoted on site.
 
 ## About septic inspection and filter care
 
-Inspection and filter care is a scheduled look at the tank, baffles, lids, and effluent filter so solids stay out of the drainfield. It is not a sale certification, not a new system, and not tank pumping. Wade's does not pump tanks.
+Septic tank maintenance and care, as Wade's offers it, is a scheduled look at the tank, baffles, lids, and effluent filter so solids stay out of the drainfield. It is not a sale certification, not a new system, and not tank pumping. Wade's does not pump tanks.
 
 Typical care-visit work includes:
 
