@@ -8,7 +8,7 @@ eyebrow: "Scotts Valley, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: Redwood hillside near Scotts Valley residential neighborhoods
-updated: "2026-12-06"
+updated: "2026-12-12"
 ---
 
 Wade's Plumbing & Septic does plumbing repair, water heater work, and sewer inspections in Scotts Valley, plus septic work on remaining hillside lots. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
@@ -21,9 +21,10 @@ Wade's Plumbing & Septic is family-owned, Santa Cruz County-based, and licensed 
 
 Scotts Valley homes often have better-documented plumbing than coastal cottages, but that does not mean trouble-free. Municipal supply can enter at high pressure on uphill streets, which stresses fixtures if the pressure regulator has failed. Garage conversions and ADUs are common as families grow. We verify that existing lines and water heaters can handle added fixtures, or flag what needs upgrading before drywall closes.
 
+- **[Residential plumbing](/service-offerings/residential-plumbing)** for house-side leaks, fixtures, piping, drains, and toilets. New houses, ADUs, and open-wall additions are **[new construction plumbing](/service-offerings/new-construction-plumbing)**
 - **Water pressure regulation** when supply enters too high and hammers fixtures uphill
-- **[Water heater installation](/service-offerings/water-heater-installation)** and **[tankless installation](/service-offerings/tankless-water-heater-installation)** for standard tanks, power-vent units in garages, and tight closet installations
-- **[Drain cleaning](/service-offerings/drain-cleaning)**, **[hydro jetting](/service-offerings/hydro-jetting)**, **[drain line inspection](/service-offerings/drain-line-inspection)**, **[sewer camera inspection](/service-offerings/sewer-camera-inspection)**, and **[trenchless sewer line replacement](/service-offerings/trenchless-sewer-line-replacement)** along streets lined with mature trees rooting into clay tile
+- **[Water heater installation](/service-offerings/water-heater-installation)** and **[tankless installation](/service-offerings/tankless-water-heater-installation)** for standard tanks, power-vent units in garages, and tight closet installations. Scotts Valley-specific: [water heater installation in Scotts Valley](/service-area/scotts-valley/water-heater-installation)
+- **[Drain cleaning](/service-offerings/drain-cleaning)**, **[hydro jetting](/service-offerings/hydro-jetting)**, **[drain line inspection](/service-offerings/drain-line-inspection)**, **[sewer camera inspection](/service-offerings/sewer-camera-inspection)**, and **[trenchless sewer line replacement](/service-offerings/trenchless-sewer-line-replacement)** along streets lined with mature trees rooting into clay tile. Scotts Valley-specific: [drain cleaning in Scotts Valley](/service-area/scotts-valley/drain-cleaning)
 - **[Water filtration](/service-offerings/water-filtration-system-installation)** when the house needs a filter on the supply it already has
 - **[Septic system upgrades](/service-offerings/septic-tank-system-upgrades)** on remaining tank-and-field lots when an ADU or extra bedrooms change the permitted use; Wade's installs with your engineer and does not pump tanks
 - **[Leak detection](/service-offerings/leak-detection) and [pipe repair or replacement](/service-offerings/pipe-repair-and-replacement)** where copper pinholes or polybutylene failures appear during remodels

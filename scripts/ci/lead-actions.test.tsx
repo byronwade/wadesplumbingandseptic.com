@@ -26,15 +26,26 @@ function renderLead() {
 	return renderToStaticMarkup(createElement(LeadActions, { quoteArrow: true }))
 }
 
-test("facts and homepage construction CTAs deep-link to the quote form", () => {
+test("facts quote CTA deep-links to the quote form; construction points at the service page", () => {
 	assert.equal(
 		factLinks.find((item) => item.title === "Request a free quote")?.href,
 		freeQuoteHref,
 	)
 	assert.equal(
-		serviceGroups.find((group) => group.linkLabel === "Discuss your build")
+		serviceGroups.find(
+			(group) => group.linkLabel === "New construction plumbing",
+		)?.href,
+		"/service-offerings/new-construction-plumbing",
+	)
+	assert.equal(
+		serviceGroups.find((group) => group.linkLabel === "Residential plumbing")
 			?.href,
-		freeQuoteHref,
+		"/service-offerings/residential-plumbing",
+	)
+	assert.equal(
+		serviceGroups.find((group) => group.linkLabel === "Commercial services")
+			?.href,
+		"/service-category/commercial",
 	)
 })
 

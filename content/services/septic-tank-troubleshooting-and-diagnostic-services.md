@@ -1,5 +1,6 @@
 ---
 title: Septic Troubleshooting in Santa Cruz County
+heroTitle: Septic Tank Troubleshooting and Diagnostics in Santa Cruz County
 description: >-
   Septic troubleshooting and diagnostics for odors, backups, and alarms in Santa
   Cruz County. Call 831.225.4344. Quotes are free.
@@ -7,14 +8,14 @@ category: Septic
 order: 9
 image: /images/work/engineered-septic-hero.webp
 imageAlt: Engineered septic system installation
-updated: "2026-12-11"
+updated: "2026-12-12"
 ---
 
-Wade's Plumbing & Septic diagnoses septic problems for Santa Cruz County homes, including [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services), [Capitola](/service-area/capitola-ca-plumbing-septic-services), [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services), [Watsonville](/service-area/watsonville-ca-plumbing-septic-services), and [Aptos](/service-area/aptos-ca-plumbing-septic-services), plus selected nearby foothill addresses. Coverage in [Los Gatos](/service-area/los-gatos-ca-plumbing-septic-services) and [Saratoga](/service-area/saratoga-ca-plumbing-septic-services) is address-specific (generally west of Highway 101). Selected [Las Lomas](/service-area/las-lomas-ca-plumbing-septic-services) addresses next to the Santa Cruz County line are also address-specific. Call with the street address to confirm. This page is the diagnostic visit when you do not yet know whether the problem is a clogged filter, a broken pipe, a failed tank, or a field that no longer accepts effluent. We tell you whether the next step is a hauler, a repair, or a new system with your engineer. Wade's does not pump tanks. Quotes are free, and the price is a flat rate quoted on site.
+Wade's Plumbing & Septic diagnoses septic problems for Santa Cruz County homes, including [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services), [Capitola](/service-area/capitola-ca-plumbing-septic-services), [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services), [Watsonville](/service-area/watsonville-ca-plumbing-septic-services), and [Aptos](/service-area/aptos-ca-plumbing-septic-services), plus selected nearby foothill addresses. Coverage in [Los Gatos](/service-area/los-gatos-ca-plumbing-septic-services) and [Saratoga](/service-area/saratoga-ca-plumbing-septic-services) is address-specific (generally west of Highway 101). Selected [Las Lomas](/service-area/las-lomas-ca-plumbing-septic-services) addresses next to the Santa Cruz County line are also address-specific. Call with the street address to confirm. This page is septic tank troubleshooting and diagnostic services: the visit when you do not yet know whether the problem is a clogged filter, a broken pipe, a failed tank, or a field that no longer accepts effluent. We tell you whether the next step is a hauler, a repair, or a new system with your engineer. Wade's does not pump tanks. Quotes are free, and the price is a flat rate quoted on site.
 
-## About septic troubleshooting
+## About septic tank troubleshooting and diagnostic services
 
-Troubleshooting is isolating the failed piece before anyone quotes a repair. It is not a sale certification, not a full new-system design, and not tank pumping. Wade's does not pump tanks. If the inspection points to a new or engineered system, we install it alongside your engineer.
+Septic tank troubleshooting and diagnostic services isolate the failed piece before anyone quotes a repair. It is not a sale certification, not a full new-system design, and not tank pumping. Wade's does not pump tanks. If the inspection points to a new or engineered system, we install it alongside your engineer.
 
 Typical diagnostic work includes:
 

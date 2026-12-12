@@ -72,7 +72,7 @@ export const keyPages = [
 	{ href: "/", title: "Home" },
 	{ href: factsPagePath, title: "Company Facts" },
 	{ href: "/services", title: "All Services" },
-	{ href: "/service-category/plumbing", title: "Plumbing Services" },
+	{ href: "/service-category/plumbing", title: "Residential Plumbing" },
 	{ href: "/service-category/septic", title: "Septic Services" },
 	{ href: "/service-category/commercial", title: "Commercial Services" },
 	{ href: "/service-areas", title: "Service Areas" },

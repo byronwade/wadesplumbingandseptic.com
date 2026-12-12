@@ -4,7 +4,7 @@
  */
 export const serviceCategories = {
 	plumbing: {
-		label: "Plumbing",
+		label: "Residential Plumbing",
 		contentCategory: "Plumbing",
 		description:
 			"Residential plumbing repairs, drains, water heaters, fixtures, piping, and sewers for Santa Cruz County homes. Quotes are free.",

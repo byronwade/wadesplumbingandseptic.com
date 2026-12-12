@@ -1,6 +1,5 @@
 import {
 	assistantIntentFaqs,
-	freeQuoteHref,
 	drainCleaningFaq,
 	drainCleaningPermitFaq,
 	hydroJettingFaq,
@@ -59,8 +58,8 @@ import { siteConfig } from "@/lib/site"
 export const serviceGroups = [
 	{
 		title: "Residential Plumbing",
-		href: "/service-category/plumbing",
-		linkLabel: "Residential services",
+		href: "/service-offerings/residential-plumbing",
+		linkLabel: "Residential plumbing",
 		image: "/images/work/precision-valve-installation.webp",
 		description: "Repairs and installs done cleanly, honestly, and to code.",
 		items: [
@@ -86,9 +85,9 @@ export const serviceGroups = [
 		],
 	},
 	{
-		title: "New Construction",
-		href: freeQuoteHref,
-		linkLabel: "Discuss your build",
+		title: "New Construction Plumbing",
+		href: "/service-offerings/new-construction-plumbing",
+		linkLabel: "New construction plumbing",
 		image: "/images/work/new-construction-rough-in.webp",
 		description:
 			"Code-compliant plumbing planned from rough-in through final testing.",

@@ -50,7 +50,8 @@ export function cityServiceKey(citySlug: string, serviceSlug: string) {
 const serviceTitles: Record<string, string> = {
 	"drain-cleaning": "Drain Cleaning",
 	"hydro-jetting": "Hydro Jetting",
-	"septic-tank-inspection-and-assessment": "Septic Tank Inspection",
+	"septic-tank-inspection-and-assessment":
+		"Septic Tank Inspection and Assessment",
 	"engineered-septic-system-installation":
 		"Engineered Septic System Installation",
 	"water-heater-installation": "Water Heater Installation",
