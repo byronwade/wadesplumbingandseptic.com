@@ -23,7 +23,7 @@ Santa Cruz County names four nitrate concern areas where septic effluent in fast
 ## Quick answer
 
 - The ordinance names the San Lorenzo River Watershed, the North Coast water supply watersheds, the Valencia Creek Watershed, and the La Selva Beach area.
-- Sandy soils (Zayante or Baywood series, or any soil faster than 5 minutes per inch) need enhanced treatment that reduces nitrogen by at least 50 percent before effluent reaches the soil.
+- In those four areas, sandy soils (Zayante or Baywood series, or soils faster than 5 minutes per inch) need enhanced treatment that reduces nitrogen by at least 50 percent before effluent reaches the soil.
 - That is why many [Felton](/service-area/felton-ca-plumbing-septic-services), [Ben Lomond](/service-area/ben-lomond-ca-plumbing-septic-services), and [Boulder Creek](/service-area/boulder-creek-ca-plumbing-septic-services) lots use an engineered system.
 - Site evaluation and design come from a California registered civil engineer, professional geologist, or registered environmental health specialist. Wade's holds CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System) and [installs engineered systems](/service-offerings/engineered-septic-system-installation) to that plan.
 - After install, those systems need a county-approved Onsite System Service Provider. Wade's does not replace the OSSP and does not pump tanks.
@@ -34,7 +34,7 @@ The U.S. EPA notes that some nitrogen remains after a conventional septic system
 
 California's State Water Resources Control Board [OWTS Policy](https://www.waterboards.ca.gov/water_issues/programs/owts/owts_policy.html) is the statewide framework. Santa Cruz County implements it through Chapter 7.38 and the LAMP, adopted by the Central Coast Regional Water Quality Control Board on October 14, 2021 and by the Board of Supervisors on August 23, 2022. Chapter 7.38 was amended October 25, 2022.
 
-County Code section 7.38.183 requires enhanced treatment that reduces nitrogen before discharge for a system in sandy soils. Sandy soils are Zayante Series or Baywood Series in the 1980 USDA soil survey, or soils faster than 5 minutes per inch. The Health Officer sets the removal amount. It will not be less than 50 percent. Shallow pressure distribution or drip dispersal may also be required.
+County Code section 7.38.183, with LAMP Appendix C, requires enhanced treatment that reduces nitrogen before discharge for new, repaired, and replacement systems in sandy soils inside those four areas. Sandy soils are Zayante Series or Baywood Series in the 1980 USDA soil survey, or soils faster than 5 minutes per inch. The Health Officer sets the removal amount. It will not be less than 50 percent. Shallow pressure distribution or drip dispersal may also be required.
 
 The Health Officer may waive nitrogen reduction when a parcel is greater than 10 acres or sits outside those four areas, **and** the non-public well setback is more than 150 feet. That waiver is a county decision. Do not assume a large lot is exempt until Environmental Health says so.
 
@@ -46,7 +46,7 @@ County [qualified professional rules](https://scceh.com/NewHome/Programs/LandUse
 
 ### Does every Santa Cruz County septic need nitrogen reduction?
 
-No. Nitrogen reduction is required in sandy soils, and for new, repaired, and replacement systems in soils faster than 5 minutes per inch inside the four nitrate concern areas. Slower soils outside those areas can still use a conventional layout when they also meet slope, groundwater, and setback rules.
+No. Nitrogen reduction is required for new, repaired, and replacement systems in sandy soils inside the four nitrate concern areas, including soils faster than 5 minutes per inch. Slower soils outside those areas can still use a conventional layout when they also meet slope, groundwater, and setback rules.
 
 ### Is the San Lorenzo Valley a nitrate concern area?
 
