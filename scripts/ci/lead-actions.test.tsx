@@ -43,9 +43,9 @@ test("facts quote CTA deep-links to the quote form; construction points at the s
 		"/service-offerings/residential-plumbing",
 	)
 	assert.equal(
-		serviceGroups.find((group) => group.linkLabel === "Commercial plumbing")
+		serviceGroups.find((group) => group.linkLabel === "Commercial services")
 			?.href,
-		"/service-offerings/commercial-plumbing-maintenance",
+		"/service-category/commercial",
 	)
 })
 

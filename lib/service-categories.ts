@@ -11,7 +11,7 @@ export const serviceCategories = {
 		image: "/images/work/precision-valve-installation.webp",
 	},
 	commercial: {
-		label: "Commercial Plumbing",
+		label: "Commercial",
 		contentCategory: "Commercial",
 		description:
 			"Commercial plumbing repairs, drains, grease traps, backflow devices, and water heaters for Santa Cruz County businesses. Quotes are free.",

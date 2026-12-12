@@ -74,7 +74,7 @@ export const keyPages = [
 	{ href: "/services", title: "All Services" },
 	{ href: "/service-category/plumbing", title: "Residential Plumbing" },
 	{ href: "/service-category/septic", title: "Septic Services" },
-	{ href: "/service-category/commercial", title: "Commercial Plumbing" },
+	{ href: "/service-category/commercial", title: "Commercial Services" },
 	{ href: "/service-areas", title: "Service Areas" },
 	{ href: "/about-us", title: "About Us" },
 	{ href: "/faq", title: "FAQ" },

@@ -72,8 +72,8 @@ export const serviceGroups = [
 	},
 	{
 		title: "Commercial Plumbing",
-		href: "/service-offerings/commercial-plumbing-maintenance",
-		linkLabel: "Commercial plumbing",
+		href: "/service-category/commercial",
+		linkLabel: "Commercial services",
 		image: "/images/work/commercial-plumbing-installation.webp",
 		description:
 			"Commercial plumbing and septic work that keeps the building operating.",
