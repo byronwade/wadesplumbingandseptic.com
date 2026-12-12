@@ -117,6 +117,40 @@ export function faqMarkdownForPage(
 	return body || undefined
 }
 
+const TRANSCRIPT_HEADING = /^read the transcript$/i
+
+/** Pull a collapsed transcript section out of an Expert Tips post. */
+export function splitArticleTranscript(content: string) {
+	const sections = splitH2Sections(content)
+	const transcript = sections.find((section) =>
+		TRANSCRIPT_HEADING.test(section.heading),
+	)
+	if (!transcript) {
+		return {
+			body: content.trim(),
+			transcript: undefined,
+			after: undefined,
+		}
+	}
+	return {
+		body: content.slice(0, transcript.start).trim(),
+		transcript: transcript.body.trim() || undefined,
+		after: content.slice(transcript.end).trim() || undefined,
+	}
+}
+
+/** Intro copy before the first H2, and the remaining article including those H2s. */
+export function splitIntroAndBody(content: string) {
+	const match = content.match(/^## /m)
+	if (!match || match.index === undefined) {
+		return { intro: content.trim(), body: "" }
+	}
+	return {
+		intro: content.slice(0, match.index).trim(),
+		body: content.slice(match.index).trim(),
+	}
+}
+
 /** Intro copy before the first H2, plus each H2 section for banded layouts. */
 export function splitContentBands(content: string) {
 	const sections = splitH2Sections(content)

@@ -9,6 +9,7 @@ export const allowedJsonLdTypes = new Set([
 	"BlogPosting",
 	"Brand",
 	"BreadcrumbList",
+	"Clip",
 	"CollectionPage",
 	"ContactPoint",
 	"DefinedTerm",
@@ -26,6 +27,7 @@ export const allowedJsonLdTypes = new Set([
 	"OfferCatalog",
 	"OpeningHoursSpecification",
 	"Organization",
+	"Person",
 	"Place",
 	"Plumber",
 	"PostalAddress",
@@ -33,6 +35,7 @@ export const allowedJsonLdTypes = new Set([
 	"Question",
 	"Service",
 	"ServiceChannel",
+	"VideoObject",
 	"WebPage",
 	"WebSite",
 ])
@@ -205,6 +208,9 @@ const jsonLdIdFamilies: Record<string, string> = {
 	OfferCatalog: "catalog",
 	DefinedTermSet: "terms",
 	DefinedTerm: "term",
+	VideoObject: "video",
+	Clip: "clip",
+	Person: "person",
 }
 
 function jsonLdIdFamily(type: string) {
@@ -407,6 +413,12 @@ export function jsonLdRequiredFieldIssues(
 							`${here}.mainEntity[${index}]: missing acceptedAnswer.text`,
 						)
 				})
+			}
+		}
+
+		if (types.includes("VideoObject")) {
+			for (const field of ["name", "thumbnailUrl", "uploadDate"] as const) {
+				if (!hasField(node, field)) issues.push(`${here}: missing ${field}`)
 			}
 		}
 

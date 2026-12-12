@@ -40,9 +40,12 @@ async function homeownerGuideSectionFromMarkdownTwin(pathname: string) {
 	return twin ? llmsFullHomeownerGuideSection(twin.body) : null
 }
 
-async function blogGuideSectionFromMarkdownTwin(pathname: string) {
+async function blogGuideSectionFromMarkdownTwin(
+	pathname: string,
+	options?: { dropFaqs?: boolean },
+) {
 	const twin = await markdownForPathname(pathname)
-	return twin ? llmsFullBlogGuideSection(twin.body) : null
+	return twin ? llmsFullBlogGuideSection(twin.body, options) : null
 }
 
 async function glossaryTermSectionFromMarkdownTwin(pathname: string) {
@@ -155,7 +158,9 @@ export async function GET() {
 	const remainingGuideSections = presentSections(
 		await Promise.all(
 			remainingGuides.map((guide) =>
-				blogGuideSectionFromMarkdownTwin(`/${guide.slug}`),
+				blogGuideSectionFromMarkdownTwin(`/${guide.slug}`, {
+					dropFaqs: true,
+				}),
 			),
 		),
 	)

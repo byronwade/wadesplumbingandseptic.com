@@ -58,6 +58,7 @@ import {
 import { siteConfig } from "@/lib/site"
 import { SITEMAP_EXCLUDED_PATHS } from "@/lib/sitemap"
 import { nearbyTownsFor, townServiceLinks } from "@/lib/town-page-links"
+import { youtubeWatchUrl } from "@/lib/video"
 
 export type MarkdownPage = {
 	title: string
@@ -289,6 +290,12 @@ Office hours: ${siteConfig.hours}. Call ${siteConfig.phone}. Quotes are free.
 	return wrapPage(document.title, `/${document.slug}`, body)
 }
 
+function videoWatchLead(document: ContentDocument) {
+	if (!document.video) return ""
+	const watchUrl = youtubeWatchUrl(document.video.id)
+	return `Watch the full walkthrough on [${document.video.channelName}](${document.video.channelUrl}): [${document.video.name}](${watchUrl}).\n\n`
+}
+
 async function markdownForContentSlug(
 	slug: string,
 ): Promise<MarkdownPage | null> {
@@ -297,7 +304,11 @@ async function markdownForContentSlug(
 	if (locationFromTownHubSlug(document.slug)) {
 		return markdownForTownHub(document)
 	}
-	return wrapPage(document.title, `/${document.slug}`, document.content)
+	return wrapPage(
+		document.title,
+		`/${document.slug}`,
+		`${videoWatchLead(document)}${document.content}`,
+	)
 }
 
 function locationFromTownHubSlug(slug: string) {
@@ -542,11 +553,16 @@ async function markdownForGlossaryTerm(
 	)
 		.filter(Boolean)
 		.join("\n")
+	const relatedGuides = (term.relatedGuides ?? [])
+		.map((guide) => `${guide.lead} [${guide.title}](${guide.href}).`)
+		.join("\n\n")
 	const body = `${term.shortDefinition}${aka}
 
 ## Definition
 
 ${term.definition}
+
+${relatedGuides}
 
 ## Santa Cruz County
 

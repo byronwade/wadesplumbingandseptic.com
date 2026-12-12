@@ -1,6 +1,12 @@
 import type { Metadata } from "next"
 
 import type { ContentDocument } from "@/lib/content"
+import {
+	youtubeEmbedUrl,
+	youtubeThumbnailUrl,
+	youtubeWatchUrl,
+	type PostVideo,
+} from "@/lib/video"
 import { gbpAlternateName, gbpServiceType } from "@/lib/gbp-services"
 import { markdownPathname } from "@/lib/llms"
 import { buildOgImagePath, defaultOgEyebrow } from "@/lib/og"
@@ -436,6 +442,38 @@ export function articleJsonLd(document: ContentDocument) {
 			"@id": businessId,
 		},
 		inLanguage: "en-US",
+		...(document.video ? { video: { "@id": `${url}#video` } } : {}),
+	}
+}
+
+/** VideoObject for an Expert Tips YouTube walkthrough. Shares /#business. */
+export function videoObjectJsonLd(
+	document: Pick<ContentDocument, "slug">,
+	video: PostVideo,
+) {
+	const url = absoluteUrl(`/${document.slug}`)
+	return {
+		"@context": "https://schema.org",
+		"@type": "VideoObject",
+		"@id": `${url}#video`,
+		name: video.name,
+		description: video.description,
+		thumbnailUrl: [youtubeThumbnailUrl(video.id)],
+		uploadDate: video.uploadDate,
+		duration: video.duration,
+		embedUrl: youtubeEmbedUrl(video.id),
+		contentUrl: youtubeWatchUrl(video.id),
+		creator: { "@type": "Person", name: video.creator },
+		publisher: { "@id": businessId },
+		isPartOf: { "@id": `${url}#article` },
+		inLanguage: "en-US",
+		hasPart: video.clips.map((clip) => ({
+			"@type": "Clip",
+			name: clip.name,
+			startOffset: clip.startOffset,
+			endOffset: clip.endOffset,
+			url: youtubeWatchUrl(video.id, clip.startOffset),
+		})),
 	}
 }
 

@@ -1,6 +1,10 @@
 import { isSepticWork } from "@/lib/answer-first"
 import type { ContentDocument } from "@/lib/content"
-import { faqMarkdownForPage } from "@/lib/content-conversion"
+import {
+	faqMarkdownForPage,
+	splitArticleTranscript,
+	splitIntroAndBody,
+} from "@/lib/content-conversion"
 import { resolveContentLayout } from "@/lib/content-layout"
 import type { PageViewStats } from "@/lib/page-views"
 import { townAssistantFaqs } from "@/lib/public-facts"
@@ -14,6 +18,7 @@ import {
 	faqPageJsonLd,
 	serviceAreaJsonLd,
 	serviceJsonLd,
+	videoObjectJsonLd,
 	webPageJsonLd,
 } from "@/lib/seo"
 import {
@@ -27,6 +32,7 @@ import { stripFeaturedMarkdownImage } from "@/lib/sanitize-content"
 
 import { AnswerFirst } from "@/components/answer-first"
 import { ArticleAside } from "@/components/article-aside"
+import { ArticleTranscript } from "@/components/article-transcript"
 import { CompanyFacts } from "@/components/business-facts"
 import { GuideLocalLinks } from "@/components/guide-local-links"
 import { CityServiceGuides } from "@/components/city-service-guides"
@@ -39,6 +45,7 @@ import { GoogleReviewInvite } from "@/components/google-reviews"
 import { HomeFaq } from "@/components/home-faq"
 import { JsonLd } from "@/components/json-ld"
 import { MarkdownContent } from "@/components/markdown-content"
+import { YouTubeLiteEmbed } from "@/components/youtube-lite-embed"
 import { PageViewTracker } from "@/components/page-view-tracker"
 import { PageViewsStat } from "@/components/page-views-stat"
 import { RelatedContentSectionsWithStats } from "@/components/related-content-with-stats"
@@ -97,6 +104,9 @@ export function ContentPage({
 				: webPageJsonLd(document),
 		breadcrumbJsonLd(breadcrumbs),
 		...(faqPairs.length ? [faqPageJsonLd(faqPairs)] : []),
+		...(isPost && document.video
+			? [videoObjectJsonLd(document, document.video)]
+			: []),
 		...(document.slug === "santa-cruz-septic-inspection-at-sale"
 			? [
 					serviceJsonLd(document, {
@@ -127,6 +137,16 @@ export function ContentPage({
 		isPost && document.image
 			? stripFeaturedMarkdownImage(document.content, document.image)
 			: document.content
+	const {
+		body: articleWithoutTranscript,
+		transcript,
+		after: articleAfterTranscript,
+	} = isPost
+		? splitArticleTranscript(articleBody)
+		: { body: articleBody, transcript: undefined, after: undefined }
+	const videoIntro = document.video
+		? splitIntroAndBody(articleWithoutTranscript)
+		: null
 
 	const readingTime = isPost
 		? formatReadingTime(estimateReadingMinutes(articleBody))
@@ -252,7 +272,45 @@ export function ContentPage({
 						{document.gallery?.length ? (
 							<ContentGallery images={document.gallery} />
 						) : null}
-						<MarkdownContent anchorHeadings content={articleBody} demoteH1 />
+						{document.video ? (
+							<>
+								{videoIntro?.intro ? (
+									<MarkdownContent
+										anchorHeadings
+										content={videoIntro.intro}
+										demoteH1
+									/>
+								) : null}
+								<YouTubeLiteEmbed
+									caption="Watch the full 24 minute walkthrough on"
+									channelName={document.video.channelName}
+									channelUrl={document.video.channelUrl}
+									title={document.video.name}
+									videoId={document.video.id}
+								/>
+								{videoIntro?.body ? (
+									<MarkdownContent
+										anchorHeadings
+										content={videoIntro.body}
+										demoteH1
+									/>
+								) : null}
+							</>
+						) : (
+							<MarkdownContent
+								anchorHeadings
+								content={articleWithoutTranscript}
+								demoteH1
+							/>
+						)}
+						{transcript ? <ArticleTranscript content={transcript} /> : null}
+						{articleAfterTranscript ? (
+							<MarkdownContent
+								anchorHeadings
+								content={articleAfterTranscript}
+								demoteH1
+							/>
+						) : null}
 						{related ? (
 							<GuideLocalLinks
 								services={related.services}
@@ -260,7 +318,13 @@ export function ContentPage({
 							/>
 						) : null}
 					</article>
-					<ArticleAside headings={extractSectionHeadings(articleBody)} />
+					<ArticleAside
+						headings={extractSectionHeadings(
+							articleAfterTranscript
+								? `${articleWithoutTranscript}\n\n${articleAfterTranscript}`
+								: articleWithoutTranscript,
+						)}
+					/>
 				</div>
 			) : (
 				<article className="article-shell section-y">
