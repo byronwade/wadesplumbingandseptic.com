@@ -27,14 +27,7 @@ import {
 } from "@/lib/home-content"
 import { finderProblems, finderSpokes, finderTowns } from "@/lib/problem-finder"
 import { quoteEmailConfigured } from "@/lib/quote-request"
-import { orderedListedServices } from "@/lib/service-listings"
-import {
-	breadcrumbJsonLd,
-	buildPageMetadata,
-	faqPageJsonLd,
-	listedServicesJsonLd,
-	offerCatalogJsonLd,
-} from "@/lib/seo"
+import { breadcrumbJsonLd, buildPageMetadata, faqPageJsonLd } from "@/lib/seo"
 import { siteConfig } from "@/lib/site"
 
 export const metadata: Metadata = buildPageMetadata({
@@ -66,7 +59,6 @@ const proofIcons: Record<(typeof proofPoints)[number]["icon"], IconComponent> =
 
 export default async function HomePage() {
 	const quoteEmailReady = quoteEmailConfigured()
-	const listedServices = orderedListedServices()
 
 	return (
 		<main id="main-content">
@@ -233,8 +225,6 @@ export default async function HomePage() {
 				data={[
 					faqPageJsonLd(faqs),
 					breadcrumbJsonLd([{ name: "Home", path: "/" }]),
-					listedServicesJsonLd(listedServices),
-					offerCatalogJsonLd(listedServices),
 				]}
 			/>
 		</main>

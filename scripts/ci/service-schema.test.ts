@@ -1902,7 +1902,10 @@ test("Service schema names Santa Cruz County and every mapped town page", () => 
 	assert.deepEqual(areas, serviceAreaRefsJsonLd())
 	assert.equal(areas.length, business.areaServed.length)
 	assert.equal(areas[0]?.["@id"], santaCruzCountyId)
-	assert.equal(business.areaServed[0]?.name, "Santa Cruz County, California")
+	assert.equal(
+		"name" in business.areaServed[0]! ? business.areaServed[0].name : undefined,
+		"Santa Cruz County, California",
+	)
 	for (const location of serviceAreaLocations) {
 		const place = business.areaServed.find(
 			(area) => "name" in area && area.name === location.name,
@@ -1915,31 +1918,40 @@ test("Service schema names Santa Cruz County and every mapped town page", () => 
 		)
 	}
 	assert.ok(
-		business.areaServed.some((area) => area.name === "Los Gatos"),
+		business.areaServed.some(
+			(area) => "name" in area && area.name === "Los Gatos",
+		),
 		"Los Gatos stays listed as a selected Santa Clara town",
 	)
 	assert.ok(
 		!business.areaServed.some(
-			(area) => area.name === "Santa Clara County, California",
+			(area) =>
+				"name" in area && area.name === "Santa Clara County, California",
 		),
 		"Santa Clara is never named countywide",
 	)
 	assert.ok(
 		!business.areaServed.some(
-			(area) => area.name === "Monterey County, California",
+			(area) => "name" in area && area.name === "Monterey County, California",
 		),
 		"Monterey is never named countywide",
 	)
 	assert.ok(
-		business.areaServed.some((area) => area.name === "Las Lomas"),
+		business.areaServed.some(
+			(area) => "name" in area && area.name === "Las Lomas",
+		),
 		"Las Lomas stays listed as a selected Monterey town",
 	)
 	assert.ok(
-		!business.areaServed.some((area) => area.name === "Campbell"),
+		!business.areaServed.some(
+			(area) => "name" in area && area.name === "Campbell",
+		),
 		"Campbell is not a served town",
 	)
 	assert.ok(
-		!business.areaServed.some((area) => area.name === "Cupertino"),
+		!business.areaServed.some(
+			(area) => "name" in area && area.name === "Cupertino",
+		),
 		"Cupertino is not a served town",
 	)
 })

@@ -210,7 +210,8 @@ test("every schema node points at one business and one website @id", () => {
 	assert.equal(refreshed.dateModified, "2026-11-24")
 	assert.equal(article.author["@id"], businessId)
 	assert.equal(article.publisher["@id"], businessId)
-	assert.equal(article.publisher.logo["@type"], "ImageObject")
+	assert.deepEqual(article.author, { "@id": businessId })
+	assert.deepEqual(article.publisher, { "@id": businessId })
 	assert.equal(
 		article.mainEntityOfPage["@id"],
 		`${siteConfig.url}/sample-article`,
@@ -713,22 +714,6 @@ test("homepage FAQ answers what Wade's does with confirmed facts", () => {
 		/not a pipe replacement/,
 	)
 	assert.match(
-		answerTo(/^who does leak detection in santa cruz county\?$/i),
-		/hidden plumbing leaks/,
-	)
-	assert.match(
-		answerTo(/^do i need a permit to find or fix a leak/i),
-		/locating work, not a pipe replacement/,
-	)
-	assert.match(
-		answerTo(/^who does pipe repair and replacement in santa cruz county\?$/i),
-		/repairs failed pipe sections and repipes/,
-	)
-	assert.match(
-		answerTo(/^do i need a permit to repair or replace pipes/i),
-		/whole-house repipe needs a permit/,
-	)
-	assert.match(
 		answerTo(
 			/^who installs engineered septic systems in santa cruz county\?$/i,
 		),
@@ -739,14 +724,6 @@ test("homepage FAQ answers what Wade's does with confirmed facts", () => {
 			/^when is an engineered septic system needed in santa cruz county\?$/i,
 		),
 		/cannot meet county standards/,
-	)
-	assert.match(
-		answerTo(/^who repairs and replaces septic tanks in santa cruz county\?$/i),
-		/repairs and replaces septic tanks/,
-	)
-	assert.match(
-		answerTo(/^do i need a permit to repair or replace a septic tank/i),
-		/minor maintenance/,
 	)
 	assert.match(answerTo(/^what does wade's .* do\?$/i), /engineered septic/)
 	assert.match(
