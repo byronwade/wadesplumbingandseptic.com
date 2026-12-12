@@ -47,6 +47,8 @@ const newPostSlugs = [
 	"santa-cruz-sewer-lateral-inspection-at-sale",
 	"septic-expansion-area-santa-cruz",
 	"sewer-cleanout-santa-cruz-homes",
+	"santa-cruz-nitrate-concern-areas-septic",
+	"santa-cruz-county-septic-records-lookup",
 ]
 
 test("faqSectionBody reads FAQ and Frequently asked questions headings", () => {

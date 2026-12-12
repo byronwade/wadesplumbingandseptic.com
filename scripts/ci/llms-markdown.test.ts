@@ -657,6 +657,10 @@ Call for a free quote.
 ## Ready for a free quote?
 
 Call.
+
+## Request a free quote
+
+Call.
 `)
 	assert.ok(narrative.includes("Intro stays."))
 	assert.ok(narrative.includes("## Frequently Asked Questions"))
@@ -666,6 +670,7 @@ Call.
 	assert.equal(narrative.includes("Related services"), false)
 	assert.equal(narrative.includes("Serving Santa Cruz County"), false)
 	assert.equal(narrative.includes("Ready for a free quote"), false)
+	assert.equal(narrative.includes("Request a free quote"), false)
 })
 
 test("service narrative keeps FAQs and drops Sources", async () => {
@@ -691,6 +696,33 @@ Call.
 	assert.equal(narrative.includes("## Sources"), false)
 	assert.equal(narrative.includes("County example source"), false)
 	assert.equal(narrative.includes("Serving Santa Cruz County"), false)
+})
+
+test("blog guide llms-full copy drops images, Sources, and quote CTAs", async () => {
+	const { llmsFullBlogGuideSection } = await import("../../lib/llms")
+	const copy = llmsFullBlogGuideSection(`Nitrate rules apply in sandy soils.
+
+![Enhanced treatment septic control panel](/images/work/advanced-septic-control-panel.webp)
+
+## Frequently asked questions
+
+### Does every lot need nitrogen reduction?
+
+No.
+
+## Sources
+
+- County ordinance
+
+## Request a free quote
+
+Call for a free quote.
+`)
+	assert.ok(copy.includes("Nitrate rules apply in sandy soils."))
+	assert.ok(copy.includes("Does every lot need nitrogen reduction?"))
+	assert.equal(copy.includes("advanced-septic-control-panel"), false)
+	assert.equal(copy.includes("### Sources"), false)
+	assert.equal(copy.includes("Request a free quote"), false)
 })
 
 test("llms-full.txt keeps Best guides FAQs and Sources without Related services", async () => {
@@ -753,6 +785,21 @@ test("llms-full.txt keeps Best guides FAQs and Sources without Related services"
 		remainingSection.includes("### Sources"),
 		false,
 		"repeated Expert Tips Sources lists should be dropped",
+	)
+	assert.equal(
+		recentSection.includes("### Request a free quote"),
+		false,
+		"repeated Expert Tips quote CTAs should be dropped",
+	)
+	assert.equal(
+		remainingSection.includes("### Request a free quote"),
+		false,
+		"repeated Expert Tips quote CTAs should be dropped",
+	)
+	assert.equal(
+		recentSection.includes("![") || remainingSection.includes("!["),
+		false,
+		"repeated Expert Tips images should be dropped",
 	)
 	assert.ok(
 		Buffer.byteLength(body, "utf8") < 1_600_000,
