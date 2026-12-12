@@ -1,37 +1,12 @@
-import { localBusinessJsonLd, websiteJsonLd } from "@/lib/seo"
-
-function serializeJsonLd(data: unknown) {
-	// Escape characters that can break out of a <script> context.
-	return JSON.stringify(data)
-		.replace(/</g, "\\u003c")
-		.replace(/>/g, "\\u003e")
-		.replace(/&/g, "\\u0026")
-		.replace(/\u2028/g, "\\u2028")
-		.replace(/\u2029/g, "\\u2029")
-}
-
-export function JsonLd({ data }: { data: unknown }) {
-	return (
-		<script
-			type="application/ld+json"
-			dangerouslySetInnerHTML={{
-				__html: serializeJsonLd(data),
-			}}
-		/>
-	)
-}
+import { JsonLdInsert } from "@/components/json-ld-insert"
+import { serializeJsonLd, stashJsonLd } from "@/lib/json-ld-stash"
 
 /**
- * NAP + hours on every HTML shell. The 48-service OfferCatalog is a
- * `{ "@id" }` pointer; homepage and /services emit the full node.
+ * Server wrapper: stash the serialized graph, then let the client hook insert
+ * a single script tag. Passing `data` across the client boundary would copy
+ * the graph into the RSC payload.
  */
-export function SiteJsonLd() {
-	return (
-		<JsonLd
-			data={[
-				websiteJsonLd(),
-				localBusinessJsonLd(undefined, { offerCatalog: "ref" }),
-			]}
-		/>
-	)
+export function JsonLd({ data }: { data: unknown }) {
+	const id = stashJsonLd(serializeJsonLd(data))
+	return <JsonLdInsert id={id} />
 }

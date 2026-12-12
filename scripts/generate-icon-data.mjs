@@ -11,6 +11,7 @@
  *   node scripts/generate-icon-data.mjs
  * `--check` exits non-zero when the committed file is out of date (CI).
  */
+import { createHash } from "node:crypto"
 import { readFileSync, writeFileSync } from "node:fs"
 import { fileURLToPath, pathToFileURL } from "node:url"
 import { format, resolveConfig } from "prettier"
@@ -70,6 +71,8 @@ const outFile = fileURLToPath(new URL("components/icon-data.ts", root))
 const chromeOutFile = fileURLToPath(
 	new URL("components/chrome-icon-data.ts", root),
 )
+const spriteOutFile = fileURLToPath(new URL("public/icons.svg", root))
+const spriteIdFile = fileURLToPath(new URL("lib/icon-sprite-id.ts", root))
 const pkgDir = new URL("node_modules/@phosphor-icons/react/", root)
 const { version } = JSON.parse(
 	readFileSync(new URL("package.json", pkgDir), "utf8"),
@@ -144,6 +147,43 @@ ${chromeIconNames
 	.join("\n\n")}
 `
 
+function escapeXml(value) {
+	return String(value)
+		.replace(/&/g, "&amp;")
+		.replace(/"/g, "&quot;")
+		.replace(/</g, "&lt;")
+}
+
+function symbolSvg(name, shapes) {
+	const inner = JSON.parse(shapes)
+		.map(([tag, attrs]) => {
+			const pairs = Object.entries(attrs)
+				.map(([key, value]) => `${key}="${escapeXml(value)}"`)
+				.join(" ")
+			return `<${tag} ${pairs}/>`
+		})
+		.join("")
+	return `<symbol id="i-${name}" viewBox="0 0 256 256">${inner}</symbol>`
+}
+
+const spriteSvg = `<svg xmlns="http://www.w3.org/2000/svg">${keys
+	.map((name) => symbolSvg(name, shapeJson.get(name)))
+	.join("")}</svg>
+`
+const spriteHash = createHash("sha256")
+	.update(spriteSvg)
+	.digest("hex")
+	.slice(0, 12)
+const spriteIdSource = `/** Prefix for <symbol id> / <use href> pairs in /icons.svg. */
+export const ICON_SPRITE_PREFIX = "i-"
+
+/** Same-origin sprite so path data is not inlined in HTML or the RSC payload.
+ *  The query hash changes when the sprite bytes change, so the immutable
+ *  cache header on /icons.svg is safe.
+ */
+export const ICON_SPRITE_HREF = "/icons.svg?v=${spriteHash}"
+`
+
 const prettierOptions = await resolveConfig(outFile, { editorconfig: true })
 const formatted = await format(source, {
 	...prettierOptions,
@@ -153,29 +193,48 @@ const chromeFormatted = await format(chromeSource, {
 	...prettierOptions,
 	filepath: chromeOutFile,
 })
+const spriteIdFormatted = await format(spriteIdSource, {
+	...prettierOptions,
+	filepath: spriteIdFile,
+})
 
 if (process.argv.includes("--check")) {
 	let current = ""
 	let chromeCurrent = ""
+	let spriteCurrent = ""
+	let spriteIdCurrent = ""
 	try {
 		current = readFileSync(outFile, "utf8")
 	} catch {}
 	try {
 		chromeCurrent = readFileSync(chromeOutFile, "utf8")
 	} catch {}
-	if (current !== formatted || chromeCurrent !== chromeFormatted) {
+	try {
+		spriteCurrent = readFileSync(spriteOutFile, "utf8")
+	} catch {}
+	try {
+		spriteIdCurrent = readFileSync(spriteIdFile, "utf8")
+	} catch {}
+	if (
+		current !== formatted ||
+		chromeCurrent !== chromeFormatted ||
+		spriteCurrent !== spriteSvg ||
+		spriteIdCurrent !== spriteIdFormatted
+	) {
 		console.error(
 			"icon data is out of date. Run: node scripts/generate-icon-data.mjs",
 		)
 		process.exit(1)
 	}
 	console.log(
-		`Icon data is current: ${icons.length} duotone icons, ${chromeIconNames.length} chrome icons.`,
+		`Icon data is current: ${icons.length} duotone icons, ${chromeIconNames.length} chrome icons, sprite ${spriteSvg.length} bytes, v=${spriteHash}.`,
 	)
 } else {
 	writeFileSync(outFile, formatted)
 	writeFileSync(chromeOutFile, chromeFormatted)
+	writeFileSync(spriteOutFile, spriteSvg)
+	writeFileSync(spriteIdFile, spriteIdFormatted)
 	console.log(
-		`Wrote ${icons.length} duotone icons and ${chromeIconNames.length} chrome icons.`,
+		`Wrote ${icons.length} duotone icons, ${chromeIconNames.length} chrome icons, public/icons.svg, and sprite href v=${spriteHash}.`,
 	)
 }

@@ -1,25 +1,19 @@
 import type { IconProps as PhosphorIconProps } from "@phosphor-icons/react"
-import { createElement, type ReactElement } from "react"
+import type { ReactElement } from "react"
 
-import {
-	List,
-	MagnifyingGlass,
-	type IconShape,
-} from "@/components/chrome-icon-data"
+import { ICON_SPRITE_HREF, ICON_SPRITE_PREFIX } from "@/lib/icon-sprite-id"
 
 /*
  * First-load client chrome (search + hamburger) must not import
- * components/icons.tsx. That barrel evaluates every duotone path and
- * shipped about 53 KB of unused SVG to every page.
+ * components/icons.tsx. That barrel evaluates every icon component. These
+ * two marks still draw from /icons.svg (`#i-List`, `#i-MagnifyingGlass`).
  */
 export type IconProps = Omit<PhosphorIconProps, "weight">
 
-function duotone(
-	shapes: readonly IconShape[],
+function sprite(
+	name: "List" | "MagnifyingGlass",
 ): (props: IconProps) => ReactElement {
-	const paths = shapes.map(([tag, attributes], index) =>
-		createElement(tag, { key: index, ...attributes }),
-	)
+	const href = `${ICON_SPRITE_HREF}#${ICON_SPRITE_PREFIX}${name}`
 
 	function DuotoneIcon({
 		alt,
@@ -41,13 +35,13 @@ function duotone(
 			>
 				{alt ? <title>{alt}</title> : null}
 				{children}
-				{paths}
+				<use href={href} />
 			</svg>
 		)
 	}
-	DuotoneIcon.displayName = "DuotoneChrome"
+	DuotoneIcon.displayName = `DuotoneChrome(${name})`
 	return DuotoneIcon
 }
 
-export const Menu = duotone(List)
-export const Search = duotone(MagnifyingGlass)
+export const Menu = sprite("List")
+export const Search = sprite("MagnifyingGlass")

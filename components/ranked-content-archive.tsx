@@ -1,11 +1,12 @@
 import { Suspense } from "react"
 
+import { ArchivePending } from "@/components/archive-pending"
 import { DefaultFilterableArchive } from "@/components/filterable-archive"
 import { RequestArchive } from "@/components/request-archive"
 import { toArchiveItem, type ArchiveItem } from "@/lib/archive"
 import { getCollection } from "@/lib/content"
-import { sortArchiveItems, type ArchiveSort } from "@/lib/page-views/ranking"
 import { rankItemsWithLiveStats } from "@/lib/page-views/live"
+import { sortArchiveItems, type ArchiveSort } from "@/lib/page-views/ranking"
 
 async function serviceItems() {
 	const services = await getCollection("services")
@@ -38,8 +39,16 @@ async function archiveItems(variant: "service" | "tip") {
 	}
 }
 
+export type ArchiveSearchParams = Promise<{
+	category?: string | string[]
+	page?: string | string[]
+	sort?: string | string[]
+}>
+
 export async function RankedContentArchive({
 	variant,
+	pathname,
+	searchParams,
 	sort = "default",
 	pageSize,
 	allLabel,
@@ -49,6 +58,8 @@ export async function RankedContentArchive({
 	lockedSort = false,
 }: {
 	variant: "service" | "tip"
+	pathname: string
+	searchParams?: ArchiveSearchParams
 	sort?: ArchiveSort
 	pageSize: number
 	allLabel: string
@@ -68,17 +79,26 @@ export async function RankedContentArchive({
 		lockedSort,
 		noun,
 		pageSize,
+		pathname,
 		showFilters,
 		showSort: !lockedSort,
 		variant,
 	}
 
-	/* RequestArchive awaits io() so useSearchParams does not duplicate tags.
-	   Ranked cards are already known, so the static shell can show them
-	   instead of a loading placeholder. */
+	if (!searchParams) {
+		return <DefaultFilterableArchive {...archive} />
+	}
+
+	/* RequestArchive awaits searchParams so useSearchParams is not needed.
+	   The fallback is a heading only: a full-card shell would duplicate the
+	   streamed archive in the HTML. GuideDirectory still lists every link. */
 	return (
-		<Suspense fallback={<DefaultFilterableArchive {...archive} />}>
-			<RequestArchive {...archive} />
+		<Suspense
+			fallback={
+				<ArchivePending count={ranked.length} label={allLabel} noun={noun} />
+			}
+		>
+			<RequestArchive {...archive} searchParams={searchParams} />
 		</Suspense>
 	)
 }

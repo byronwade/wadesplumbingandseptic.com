@@ -77,15 +77,27 @@ async function getTagArchiveData(slug: string) {
 	return { matched, label, related }
 }
 
-async function TagArchive({ slug }: { slug: string }) {
+async function TagArchive({
+	slug,
+	searchParams,
+}: {
+	slug: string
+	searchParams: Promise<{
+		category?: string | string[]
+		page?: string | string[]
+		sort?: string | string[]
+	}>
+}) {
 	const data = await getTagArchiveData(slug)
 	if (!data) return null
 
 	return (
 		<ArticleArchive
 			description={`Helpful Wade's articles filed under ${data.label}.`}
+			pathname={`/tag/${slug}`}
 			posts={data.matched}
 			related={data.related}
+			searchParams={searchParams}
 			title={data.label}
 		/>
 	)
@@ -93,13 +105,19 @@ async function TagArchive({ slug }: { slug: string }) {
 
 export default async function TagPage({
 	params,
+	searchParams,
 }: {
 	params: Promise<{ slug: string }>
+	searchParams: Promise<{
+		category?: string | string[]
+		page?: string | string[]
+		sort?: string | string[]
+	}>
 }) {
 	const { slug } = await params
 	const matched = await postsForTag(slug)
 
 	if (!matched.length) notFound()
 
-	return <TagArchive slug={slug} />
+	return <TagArchive searchParams={searchParams} slug={slug} />
 }

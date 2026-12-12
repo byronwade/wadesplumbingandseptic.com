@@ -97,6 +97,18 @@ const nextConfig: NextConfig = {
 				],
 			},
 			{
+				/* Browsers cache by the full URL, including the ?v= hash from
+				   ICON_SPRITE_HREF. Immutable is safe because that query changes
+				   when scripts/generate-icon-data.mjs rewrites the sprite. */
+				source: "/icons.svg",
+				headers: [
+					{
+						key: "Cache-Control",
+						value: "public, max-age=31536000, immutable",
+					},
+				],
+			},
+			{
 				source: "/fonts/:path*",
 				headers: [
 					{

@@ -58,7 +58,7 @@ function BulletGrid({
 		<ul className="panel-grid grid gap-[var(--space-grid)]">
 			{items.map((item) => (
 				<li
-					className="surface-panel panel-inset flex items-start gap-[min(0.75rem,12px)] text-sm font-semibold"
+					className="inset-row surface-panel panel-inset text-sm font-semibold"
 					key={item.text}
 				>
 					<span
@@ -297,11 +297,8 @@ function TipsBand({
 			{section.bullets.length ? (
 				<ol className="panel-grid grid gap-[var(--space-grid)]">
 					{section.bullets.map((item, itemIndex) => (
-						<li
-							className="surface-panel panel-inset flex items-start gap-[min(0.75rem,12px)]"
-							key={item.text}
-						>
-							<span className="text-primary shrink-0 font-mono text-[0.75rem] font-semibold tracking-[0.12em]">
+						<li className="inset-row surface-panel panel-inset" key={item.text}>
+							<span className="step-idx">
 								{String(itemIndex + 1).padStart(2, "0")}
 							</span>
 							<BulletText className="text-sm font-semibold" item={item} />

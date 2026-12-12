@@ -1,4 +1,5 @@
 import assert from "node:assert/strict"
+import { readFileSync } from "node:fs"
 import test from "node:test"
 
 import {
@@ -354,4 +355,16 @@ test("JSON-LD @id reuse is a conflict only when types or scalars disagree", () =
 			"/conflict",
 		).some((issue) => issue.includes("conflicting name")),
 	)
+})
+
+test("JsonLd inserts graphs through useServerInsertedHTML and returns null", () => {
+	const insert = readFileSync("components/json-ld-insert.tsx", "utf8")
+	const wrapper = readFileSync("components/json-ld.tsx", "utf8")
+	assert.match(insert, /useServerInsertedHTML/)
+	assert.match(insert, /return null/)
+	assert.match(insert, /application\/ld\+json/)
+	assert.match(wrapper, /stashJsonLd/)
+	assert.match(wrapper, /JsonLdInsert/)
+	assert.match(insert, /usePathname/)
+	assert.match(insert, /FLUSH_WINDOW_MS/)
 })

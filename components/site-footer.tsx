@@ -212,7 +212,7 @@ function FooterColumn({
 					<li key={link.href}>
 						<Link
 							prefetch={false}
-							className="hover:text-primary-bright inline-flex min-h-6 items-center py-1 transition-colors"
+							className="footer-a"
 							href={link.href as Route}
 						>
 							{link.label}

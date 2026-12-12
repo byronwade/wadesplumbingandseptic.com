@@ -1450,6 +1450,408 @@
 		font-weight: 600;
 		white-space: nowrap;
 	}
+
+	/* FAQ details. Shared by homepage and service/content bands. */
+	.faq-list {
+		border: 1px solid var(--border);
+		border-radius: var(--radius-xl);
+	}
+
+	.faq-item {
+		padding-inline: min(1.25rem, 20px);
+		padding-block: 0.25rem;
+	}
+
+	.faq-item + .faq-item {
+		border-top: 1px solid var(--border);
+	}
+
+	.faq-summary {
+		min-height: 2.75rem;
+		cursor: pointer;
+		list-style: none;
+		padding-block: 0.875rem;
+		font-size: 0.9375rem;
+		font-weight: 600;
+		letter-spacing: -0.02em;
+	}
+
+	.faq-summary::-webkit-details-marker,
+	.faq-summary::marker {
+		content: none;
+		display: none;
+	}
+
+	.faq-summary:focus-visible {
+		outline: 2px solid var(--ring);
+		outline-offset: 2px;
+	}
+
+	.faq-q {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: min(1rem, 16px);
+		overflow-wrap: anywhere;
+	}
+
+	.faq-plus {
+		display: grid;
+		flex-shrink: 0;
+		width: 2rem;
+		height: 2rem;
+		place-items: center;
+		color: var(--muted-foreground);
+		font-size: 1.125rem;
+		line-height: 1;
+		transition: transform 120ms cubic-bezier(0.23, 1, 0.32, 1);
+	}
+
+	.faq-item[open] .faq-plus {
+		transform: rotate(45deg);
+	}
+
+	.faq-a {
+		padding-bottom: 1rem;
+		color: var(--muted-foreground);
+		font-size: 0.875rem;
+		line-height: 1.625;
+	}
+
+	/* Archive filter chips (desktop). */
+	.chip {
+		display: inline-flex;
+		flex-shrink: 0;
+		align-items: center;
+		gap: 0.5rem;
+		border-radius: var(--radius-md);
+		border: 1px solid var(--border-strong);
+		background: var(--card);
+		padding: 0.5rem 0.875rem;
+		font-size: 0.875rem;
+		font-weight: 600;
+		color: var(--foreground);
+		outline: none;
+		transition:
+			color 120ms cubic-bezier(0.23, 1, 0.32, 1),
+			background-color 120ms cubic-bezier(0.23, 1, 0.32, 1),
+			border-color 120ms cubic-bezier(0.23, 1, 0.32, 1);
+	}
+
+	.chip:hover {
+		border-color: color-mix(in oklab, var(--primary) 40%, transparent);
+		background: var(--muted);
+	}
+
+	.chip:focus-visible {
+		box-shadow:
+			0 0 0 2px var(--ring-offset),
+			0 0 0 4px var(--ring);
+	}
+
+	.chip-on {
+		border-color: var(--ink);
+		background: var(--ink);
+		color: var(--on-dark);
+	}
+
+	.chip-on:hover {
+		border-color: var(--ink);
+		background: var(--ink);
+	}
+
+	.chip-count {
+		font-family: var(--font-mono);
+		font-size: 0.6875rem;
+		font-variant-numeric: tabular-nums;
+		color: var(--muted-foreground);
+	}
+
+	.chip-on .chip-count {
+		color: color-mix(in oklab, var(--on-dark) 60%, transparent);
+	}
+
+	.sort-chip {
+		display: inline-flex;
+		align-items: center;
+		border-radius: var(--radius-md);
+		border: 1px solid var(--border-strong);
+		background: var(--card);
+		padding: 0.375rem 0.75rem;
+		font-size: 0.875rem;
+		font-weight: 600;
+		color: var(--foreground);
+		outline: none;
+		transition:
+			color 120ms cubic-bezier(0.23, 1, 0.32, 1),
+			background-color 120ms cubic-bezier(0.23, 1, 0.32, 1),
+			border-color 120ms cubic-bezier(0.23, 1, 0.32, 1);
+	}
+
+	.sort-chip:hover {
+		border-color: color-mix(in oklab, var(--primary) 40%, transparent);
+		background: var(--muted);
+	}
+
+	.sort-chip:focus-visible {
+		box-shadow:
+			0 0 0 2px var(--ring-offset),
+			0 0 0 4px var(--ring);
+	}
+
+	.sort-chip-on {
+		border-color: var(--primary);
+		background: var(--primary);
+		color: var(--primary-foreground);
+	}
+
+	.sort-chip-on:hover {
+		border-color: var(--primary);
+		background: var(--primary);
+	}
+
+	.archive-select {
+		display: block;
+		width: 100%;
+		min-height: 2.75rem;
+		appearance: none;
+		border: 1px solid var(--border-strong);
+		border-radius: var(--radius-md);
+		background: var(--card);
+		padding: 0.5rem 2.25rem 0.5rem 0.75rem;
+		font-size: 1rem;
+		font-weight: 600;
+		color: var(--foreground);
+		outline: none;
+	}
+
+	.archive-select:focus-visible {
+		box-shadow:
+			0 0 0 2px var(--ring-offset),
+			0 0 0 4px var(--ring);
+	}
+
+	.archive-select-caret {
+		pointer-events: none;
+		position: absolute;
+		top: 50%;
+		right: 0.75rem;
+		width: 0.5rem;
+		height: 0.5rem;
+		border-right: 2px solid var(--muted-foreground);
+		border-bottom: 2px solid var(--muted-foreground);
+		transform: translateY(-70%) rotate(45deg);
+	}
+
+	.catalog-a {
+		display: inline-flex;
+		min-height: 1.5rem;
+		align-items: center;
+		padding-block: 0.25rem;
+		text-underline-offset: 4px;
+	}
+
+	.town-chip-wrap {
+		max-width: 100%;
+		min-width: 0;
+	}
+
+	.town-chip {
+		display: inline-flex;
+		max-width: 100%;
+		padding: min(0.5rem, 8px) min(1rem, 16px);
+		font-size: 0.875rem;
+		font-weight: 600;
+		overflow-wrap: anywhere;
+	}
+
+	.catalog-a:hover {
+		color: var(--primary);
+		text-decoration-line: underline;
+	}
+
+	.footer-a {
+		display: inline-flex;
+		min-height: 1.5rem;
+		align-items: center;
+		padding-block: 0.25rem;
+		transition: color 120ms cubic-bezier(0.23, 1, 0.32, 1);
+	}
+
+	.footer-a:hover {
+		color: var(--primary-bright);
+	}
+
+	.inset-row {
+		display: flex;
+		align-items: flex-start;
+		gap: min(0.75rem, 12px);
+	}
+
+	.step-idx {
+		flex-shrink: 0;
+		color: var(--primary);
+		font-family: var(--font-mono), ui-monospace, monospace;
+		font-size: 0.75rem;
+		font-weight: 600;
+		letter-spacing: 0.12em;
+	}
+
+	/*
+	  Buttons. Long Tailwind strings used to repeat on every Call / Quote
+	  control; the look is authored here once.
+	*/
+	.btn {
+		display: inline-flex;
+		flex-shrink: 0;
+		align-items: center;
+		justify-content: center;
+		gap: 0.5rem;
+		border-radius: var(--radius-md);
+		border-width: 0;
+		box-shadow: none;
+		font-size: 0.875rem;
+		font-weight: 600;
+		letter-spacing: -0.005em;
+		white-space: nowrap;
+		transition-property:
+			color, background-color, border-color, transform, opacity;
+		transition-duration: 120ms;
+		transition-timing-function: cubic-bezier(0.23, 1, 0.32, 1);
+		outline: none;
+	}
+
+	.btn:focus-visible {
+		box-shadow:
+			0 0 0 2px var(--ring-offset),
+			0 0 0 4px var(--ring);
+	}
+
+	.btn:disabled,
+	.btn[aria-disabled="true"] {
+		pointer-events: none;
+		opacity: 0.45;
+	}
+
+	.btn:active {
+		transform: translateY(1px);
+	}
+
+	.btn svg {
+		pointer-events: none;
+		width: 1rem;
+		height: 1rem;
+		flex-shrink: 0;
+	}
+
+	.btn-md {
+		height: 2.75rem;
+		padding: 0.5rem 1rem;
+	}
+
+	.btn-sm {
+		height: 2.25rem;
+		border-radius: var(--radius-md);
+		padding-inline: 0.75rem;
+		font-size: 0.75rem;
+	}
+
+	.btn-lg {
+		height: 3rem;
+		padding-inline: 1.5rem;
+		font-size: 1rem;
+	}
+
+	.btn-xl {
+		height: 3.5rem;
+		padding-inline: 1.75rem;
+		font-size: 1rem;
+		letter-spacing: -0.01em;
+	}
+
+	.btn-icon {
+		width: 2.75rem;
+		height: 2.75rem;
+	}
+
+	.btn-primary {
+		background: var(--primary);
+		color: var(--primary-foreground);
+		box-shadow:
+			inset 0 0 0 1px color-mix(in oklab, black 14%, transparent),
+			0 1px 1px oklch(0 0 0 / 0.3);
+	}
+
+	.btn-primary:hover {
+		background: var(--primary-hover);
+	}
+
+	.btn-secondary {
+		background: var(--secondary);
+		color: var(--secondary-foreground);
+		box-shadow: inset 0 0 0 1px var(--border);
+	}
+
+	.btn-secondary:hover {
+		background: color-mix(in oklab, var(--secondary) 88%, var(--foreground));
+	}
+
+	.btn-outline {
+		border: 1px solid var(--border);
+		background: var(--card);
+		color: var(--foreground);
+	}
+
+	.btn-outline:hover {
+		border-color: color-mix(in oklab, var(--foreground) 28%, transparent);
+	}
+
+	.btn-ghost {
+		background: transparent;
+		color: var(--foreground);
+	}
+
+	.btn-ghost:hover {
+		background: transparent;
+		color: var(--primary);
+	}
+
+	.btn-link {
+		background: transparent;
+		color: var(--primary);
+		text-underline-offset: 4px;
+	}
+
+	.btn-link:hover {
+		text-decoration: underline;
+	}
+
+	.btn-inverse {
+		border: 1px solid color-mix(in oklab, white 18%, transparent);
+		background: transparent;
+		color: var(--on-dark);
+	}
+
+	.btn-inverse:hover {
+		border-color: color-mix(in oklab, white 34%, transparent);
+		color: var(--on-dark);
+	}
+
+	.btn-inverse:focus-visible {
+		box-shadow:
+			0 0 0 2px var(--ink),
+			0 0 0 4px var(--ring);
+	}
+
+	.btn-wrap {
+		height: auto;
+		min-width: 0;
+		max-width: 100%;
+		padding-block: 0.5rem;
+		text-align: center;
+		white-space: normal;
+		overflow-wrap: anywhere;
+	}
 }
 
 /* A link inside a sentence outside Markdown: same look as `.prose a`, so the

@@ -134,11 +134,22 @@ test("related town chips use capped overflow wrap", () => {
 			},
 		}),
 	)
-	assert.ok(html.includes("[overflow-wrap:anywhere]"), html)
-	assert.ok(html.includes("max-w-full"), html)
+	const css = fs.readFileSync("app/globals.css", "utf8")
+	assert.ok(html.includes("town-chip-wrap"), html)
+	assert.ok(html.includes("town-chip"), html)
 	assert.ok(
 		html.includes("Aptos Hills-Larkin Valley plumbing and septic"),
 		html,
+	)
+	assert.match(
+		css,
+		/\.town-chip-wrap\s*\{[^}]*max-width:\s*100%/,
+		"Town chip wrappers must cap width so long names wrap instead of overflow.",
+	)
+	assert.match(
+		css,
+		/\.town-chip\s*\{[^}]*overflow-wrap:\s*anywhere/,
+		"Town chips must wrap long names anywhere instead of overflowing.",
 	)
 })
 

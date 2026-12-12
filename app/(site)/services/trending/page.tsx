@@ -27,7 +27,15 @@ export const metadata: Metadata = buildPageMetadata({
 	image: "/images/work/commercial-plumbing-installation.webp",
 })
 
-export default async function TrendingServicesPage() {
+export default async function TrendingServicesPage({
+	searchParams,
+}: {
+	searchParams: Promise<{
+		category?: string | string[]
+		page?: string | string[]
+		sort?: string | string[]
+	}>
+}) {
 	return (
 		<main id="main-content">
 			<ContentHero
@@ -73,6 +81,8 @@ export default async function TrendingServicesPage() {
 				lockedSort
 				noun={{ singular: "service", plural: "services" }}
 				pageSize={13}
+				pathname="/services/trending"
+				searchParams={searchParams}
 				sort="trending"
 				variant="service"
 			/>

@@ -2,9 +2,10 @@ import type { Metadata, Viewport } from "next"
 
 import { AppCommandShell } from "@/components/app-command-shell"
 import { GoogleAnalytics } from "@/components/google-analytics"
-import { SiteJsonLd } from "@/components/json-ld"
+import { SiteJsonLd } from "@/components/site-json-ld"
 import { OfficeHoursScript } from "@/components/office-hours-script"
 import { ThemeScript } from "@/components/theme-script"
+import { ICON_SPRITE_HREF } from "@/lib/icon-sprite-id"
 import { TITLE_SUFFIX } from "@/lib/seo"
 import { siteConfig } from "@/lib/site"
 
@@ -72,6 +73,12 @@ export default function RootLayout({
 					as="font"
 					type="font/woff2"
 					crossOrigin="anonymous"
+				/>
+				<link
+					rel="preload"
+					href={ICON_SPRITE_HREF}
+					as="image"
+					type="image/svg+xml"
 				/>
 				<link rel="describedby" href={`${siteConfig.url}/llms.txt`} />
 				<ThemeScript />

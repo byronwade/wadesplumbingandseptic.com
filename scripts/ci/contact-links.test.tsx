@@ -146,7 +146,7 @@ test("call buttons wrap a long label instead of cutting off the number", () => {
 		html,
 	)
 	assert.ok(!html.includes("truncate"), html)
-	for (const cls of ["h-auto", "min-h-12", "whitespace-normal"]) {
+	for (const cls of ["btn-wrap", "min-h-12"]) {
 		assert.ok(classes.includes(cls), `${cls} missing: ${html}`)
 	}
 	for (const cls of ["h-12", "whitespace-nowrap"]) {
@@ -164,8 +164,8 @@ test("header call buttons can keep their fixed one-line size", () => {
 			}),
 		),
 	)
-	assert.ok(classes.includes("h-9"), classes.join(" "))
-	assert.ok(classes.includes("whitespace-nowrap"), classes.join(" "))
+	assert.ok(classes.includes("btn-sm"), classes.join(" "))
+	assert.ok(!classes.includes("btn-wrap"), classes.join(" "))
 	assert.ok(!classes.includes("min-h-9"), classes.join(" "))
 })
 
