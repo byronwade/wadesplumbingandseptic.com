@@ -50,6 +50,8 @@ const newPostSlugs = [
 	"santa-cruz-nitrate-concern-areas-septic",
 	"santa-cruz-county-septic-records-lookup",
 	"how-a-p-trap-can-fail-even-when-your-sink-drains",
+	"how-to-prepare-for-a-quote-visit-santa-cruz",
+	"septic-installation-day-santa-cruz",
 ]
 
 test("faqSectionBody reads FAQ and Frequently asked questions headings", () => {

@@ -5,7 +5,7 @@ description: >-
   supply lines, permits, water shutoff, and how to get ready.
 category: Plumbing Tips
 date: "2026-11-24"
-updated: "2026-12-05"
+updated: "2026-12-13"
 tags:
   - santa cruz county
   - re-pipe
@@ -65,7 +65,7 @@ A whole-house re-pipe replaces and rearranges piping, so it needs a permit in th
 4. If you have irrigation, a well, or a backflow preventer, point it out. Those systems are easy to miss on a first walkthrough. Annual testing of a backflow assembly is a separate requirement; see [backflow testing](/backflow-testing-santa-cruz-county-homes).
 5. Plan to be reachable during office hours, Monday to Friday, 9:00 AM to 5:00 PM, in case a fixture choice or shutoff location needs a decision.
 
-Homes in [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services) and older mountain houses in [Felton](/service-area/felton-ca-plumbing-septic-services) often have mixed materials from past repairs. That is normal. The quote should say what will be replaced and what will stay.
+Homes in [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services) and older mountain houses in [Felton](/service-area/felton-ca-plumbing-septic-services) often have mixed materials from past repairs. That is normal. The quote should say what will be replaced and what will stay. The same photos, access, and shutoff steps help any plumbing or septic visit. See [how to prepare for a quote visit](/how-to-prepare-for-a-quote-visit-santa-cruz).
 
 ## Frequently asked questions
 

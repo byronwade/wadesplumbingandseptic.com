@@ -5,7 +5,7 @@ description: >-
   installs, the sewage disposal permit, and county inspections.
 category: Septic Issues in Santa Cruz County
 date: "2026-04-13"
-updated: "2026-12-05"
+updated: "2026-12-13"
 tags:
   - santa cruz county
   - new septic installations
@@ -62,7 +62,7 @@ A sewage disposal permit for a structure stays valid as long as the building per
 
 ## After installation
 
-A new system needs regular checks from the start. Systems with enhanced treatment come with ongoing obligations such as a maintenance contract and periodic inspections, described in our guide to [septic system types](/septic-system-types-santa-cruz). For conventional systems, our [septic system maintenance guide](/the-complete-guide-to-septic-system-maintenance) covers inspection and emptying intervals. When a site needs an engineered design, our [engineered septic system guide](/what-you-need-to-know-about-engineered-septic-systems) covers planning steps. When the existing system has already failed, [replacing a failed septic system with an engineered design](/failed-septic-engineered-replacement-santa-cruz) walks through repair versus upgrade, the sewage disposal permit, and who installs.
+For what the crew does on the lot after the permit is issued, see [what happens during a septic installation](/septic-installation-day-santa-cruz). A new system needs regular checks from the start. Systems with enhanced treatment come with ongoing obligations such as a maintenance contract and periodic inspections, described in our guide to [septic system types](/septic-system-types-santa-cruz). For conventional systems, our [septic system maintenance guide](/the-complete-guide-to-septic-system-maintenance) covers inspection and emptying intervals. When a site needs an engineered design, our [engineered septic system guide](/what-you-need-to-know-about-engineered-septic-systems) covers planning steps. When the existing system has already failed, [replacing a failed septic system with an engineered design](/failed-septic-engineered-replacement-santa-cruz) walks through repair versus upgrade, the sewage disposal permit, and who installs.
 
 ## Frequently asked questions
 
