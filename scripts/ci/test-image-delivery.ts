@@ -58,8 +58,8 @@ assert.match(
 )
 assert.match(
 	img,
-	/decoding="sync"/,
-	`Hero <img> must decode synchronously so LCP is not held on async decode: ${img}`,
+	/decoding="async"/,
+	`Hero <img> must decode off the main thread so LCP paint is not held on a 4x CPU: ${img}`,
 )
 assert.match(
 	hero,
@@ -204,5 +204,5 @@ assert.doesNotMatch(
 assert.match(headerSource, /BrandMark/)
 
 console.log(
-	"Image delivery policy passes: local images bypass /_next/image; homepage and guide heroes load eagerly with sync decode, both sources, and a mobile preload.",
+	"Image delivery policy passes: local images bypass /_next/image; homepage and guide heroes load eagerly with async decode, both sources, and a mobile preload.",
 )

@@ -64,10 +64,11 @@ export function HomeHeroMedia() {
 					alt={HERO_ALT}
 					className="absolute inset-0 size-full object-cover object-[50%_62%]"
 					/*
-					  Sync decode: async decoding left the LCP image loaded but unpainted
-					  for ~2s under mobile Lighthouse (element render delay).
+					  Async decode: with gtag off the critical path, sync AVIF decode on a
+					  4x-throttled CPU was ~300ms of extra LCP render delay. The preload
+					  still starts the fetch from <head>.
 					*/
-					decoding="sync"
+					decoding="async"
 					fetchPriority="high"
 					height={853}
 					loading="eager"

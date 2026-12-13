@@ -9,8 +9,8 @@ const Analytics = dynamic(
 )
 
 /**
- * Defers Vercel Analytics until the browser is idle so it does not compete
- * with LCP / hydration on marketing pages.
+ * Defers Vercel Analytics until first input so it does not compete with
+ * LCP / hydration on marketing pages.
  *
  * Only mount on Vercel: `/_vercel/insights/script.js` 404s elsewhere and
  * fails Lighthouse Best Practices (console errors / MIME refusals).
@@ -22,23 +22,16 @@ export function ChromeExtras() {
 	useEffect(() => {
 		if (!onVercel) return
 
-		const idleWindow = window as Window & {
-			requestIdleCallback?: (
-				callback: IdleRequestCallback,
-				options?: IdleRequestOptions,
-			) => number
-			cancelIdleCallback?: (handle: number) => void
+		const load = () => setReady(true)
+		const events = ["pointerdown", "keydown", "scroll", "touchstart"] as const
+		for (const event of events) {
+			window.addEventListener(event, load, { once: true, passive: true })
 		}
-
-		if (idleWindow.requestIdleCallback) {
-			const id = idleWindow.requestIdleCallback(() => setReady(true), {
-				timeout: 2500,
-			})
-			return () => idleWindow.cancelIdleCallback?.(id)
+		return () => {
+			for (const event of events) {
+				window.removeEventListener(event, load)
+			}
 		}
-
-		const timer = globalThis.setTimeout(() => setReady(true), 400)
-		return () => globalThis.clearTimeout(timer)
 	}, [onVercel])
 
 	if (!onVercel || !ready) return null

@@ -44,7 +44,7 @@ function ContentHeroImage({
 			<LocalImage
 				alt={alt}
 				className="object-cover"
-				decoding={priority ? "sync" : "async"}
+				decoding="async"
 				fetchPriority={priority ? "high" : "low"}
 				fill
 				loading={priority ? "eager" : "lazy"}
