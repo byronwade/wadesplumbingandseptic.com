@@ -8,7 +8,8 @@ import { gaBootScript, resolveGaMeasurementId } from "@/lib/ga"
  * next/script afterInteractive injects after hydration and returns null
  * during SSR, so CI would not see the ID. An immediate async src also
  * competes with LCP (~200KB unused JS, legacy-js audit). This boot script
- * queues gtag() now and downloads the library on first input.
+ * queues gtag() now and downloads the library after window load plus idle,
+ * or on first input, whichever comes first.
  */
 export function GoogleAnalytics() {
 	const gaId = resolveGaMeasurementId()

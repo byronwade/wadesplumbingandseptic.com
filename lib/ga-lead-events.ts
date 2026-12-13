@@ -1,9 +1,15 @@
+import { freeQuoteHash, freeQuotePath } from "@/lib/public-facts"
 import { siteConfig } from "@/lib/site"
 
 export type GaLeadEvent =
 	| { name: "phone_call_click"; params: undefined }
 	| { name: "email_click"; params: undefined }
-	| { name: "generate_lead"; params: { method: "review" | "form" } }
+	| {
+			name: "generate_lead"
+			params: { method: "review" | "form" | "quote" }
+	  }
+
+const BEACON = { transport_type: "beacon" } as const
 
 type GtagFn = (...args: unknown[]) => void
 
@@ -40,6 +46,16 @@ export function leadEventFromAnchorHref(
 	const pathname = sitePathname(trimmed)
 	if (pathname === "/review") {
 		return { name: "generate_lead", params: { method: "review" } }
+	}
+	try {
+		const url = new URL(trimmed, siteConfig.url)
+		const path = url.pathname.replace(/\/+$/, "") || "/"
+		const hash = url.hash.replace(/^#/, "")
+		if (path === freeQuotePath && hash === freeQuoteHash) {
+			return { name: "generate_lead", params: { method: "quote" } }
+		}
+	} catch {
+		/* Invalid URLs are not lead events. */
 	}
 	return null
 }
@@ -84,10 +100,10 @@ export function sendGaLeadEvent(event: GaLeadEvent) {
 	switch (event.name) {
 		case "phone_call_click":
 		case "email_click":
-			gtag("event", event.name)
+			gtag("event", event.name, BEACON)
 			return
 		case "generate_lead":
-			gtag("event", event.name, event.params)
+			gtag("event", event.name, { ...event.params, ...BEACON })
 			return
 		default: {
 			const exhaustive: never = event
