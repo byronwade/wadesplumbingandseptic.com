@@ -22,12 +22,12 @@ export function MobileCallBar() {
 			<div className="container-shell flex flex-col gap-1.5">
 				<div className="grid grid-cols-1 gap-2 min-[22.5rem]:grid-cols-2">
 					<CallButton
-						className="w-full max-[22.5rem]:px-3"
+						className="w-full px-3 min-[22.5rem]:px-4"
 						desktopLabel={`Call ${contactInfo.phoneDisplay}`}
 						size="lg"
 					/>
 					<FreeQuoteButton
-						className="w-full max-[22.5rem]:px-3"
+						className="w-full px-3 text-[0.9375rem] leading-tight min-[22.5rem]:px-4"
 						size="lg"
 						variant="outline"
 					/>

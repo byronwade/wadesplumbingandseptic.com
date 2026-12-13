@@ -215,6 +215,18 @@ test("catalog and company heroes lead with Get a Free Quote", () => {
 			contactHero.indexOf(`href="${siteConfig.phoneHref}"`),
 		contactHero,
 	)
+
+	const contactQuoteHero = renderToStaticMarkup(
+		createElement(ContentHero, {
+			compact: true,
+			description: "Family-owned plumbing and septic in Santa Cruz County.",
+			showActions: false,
+			title: "Contact Us",
+			variant: "page",
+		}),
+	)
+	assert.equal(contactQuoteHero.includes(freeQuoteCtaLabel), false)
+	assert.ok(contactQuoteHero.includes("pt-7"), contactQuoteHero)
 })
 
 test("service and town heroes show Call and Free Quote without JavaScript", () => {

@@ -79,7 +79,7 @@ export function ProblemFinder({
 						<p className="text-sm">
 							<Link
 								prefetch={false}
-								className="font-semibold underline underline-offset-4"
+								className="inline-flex min-h-11 items-center font-semibold underline underline-offset-4"
 								href={"/service-areas" as Route}
 							>
 								See if we serve your town

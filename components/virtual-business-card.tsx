@@ -83,7 +83,7 @@ export function VirtualBusinessCard({
 							</p>
 							<ProtectedPhoneText
 								className={cn(
-									"mt-1 text-xl font-semibold tracking-[-0.02em] transition-colors sm:text-2xl",
+									"mt-1 inline-flex min-h-11 items-center text-xl font-semibold tracking-[-0.02em] transition-colors sm:text-2xl",
 									dark
 										? "hover:text-primary-bright text-on-dark"
 										: "text-foreground hover:text-primary",
@@ -159,7 +159,7 @@ export function VirtualBusinessCard({
 						</ProtectedContactLink>
 						<SaveContactButton
 							className={cn(
-								"w-full justify-center text-sm font-semibold underline-offset-2 hover:underline",
+								"min-h-11 w-full justify-center text-sm font-semibold underline-offset-2 hover:underline",
 								dark
 									? "text-on-dark-muted hover:text-on-dark"
 									: "text-muted-foreground hover:text-foreground",
@@ -208,7 +208,7 @@ export function VirtualBusinessCard({
 					</ProtectedContactLink>
 					<SaveContactButton
 						className={cn(
-							"w-full justify-center text-sm font-semibold underline-offset-2 hover:underline",
+							"min-h-11 w-full justify-center text-sm font-semibold underline-offset-2 hover:underline",
 							dark
 								? "text-on-dark-muted hover:text-on-dark"
 								: "text-muted-foreground hover:text-foreground",

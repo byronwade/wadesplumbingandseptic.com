@@ -7,6 +7,7 @@ export const QUOTE_MESSAGE_MAX = 1000
 export const QUOTE_EMAIL_MAX = 120
 export const QUOTE_PHONE_MAX = 32
 export const QUOTE_TOWN_MAX = 80
+export const QUOTE_ADDRESS_MAX = 120
 
 export type QuoteTownOption = {
 	name: string
@@ -17,6 +18,7 @@ export type QuoteRequest = {
 	name: string
 	phone: string
 	email: string
+	address: string
 	town: string
 	message: string
 }
@@ -77,6 +79,7 @@ export function parseQuoteRequest(
 	const name = readField(body, "name", QUOTE_NAME_MAX)
 	const phone = readField(body, "phone", QUOTE_PHONE_MAX)
 	const email = readField(body, "email", QUOTE_EMAIL_MAX).toLowerCase()
+	const address = readField(body, "address", QUOTE_ADDRESS_MAX)
 	const townSlug = readField(body, "town", QUOTE_TOWN_MAX)
 	const message = collapseSpace(asString(body.message)).slice(
 		0,
@@ -98,6 +101,13 @@ export function parseQuoteRequest(
 		errors.email = "Enter an email we can reply to, or leave it blank."
 	}
 
+	if (address && address.length < 5) {
+		errors.address = "Enter a street address, or leave it blank."
+	}
+	if (/https?:\/\//i.test(address)) {
+		errors.address = "Enter a street address, not a web address."
+	}
+
 	if (message.length < QUOTE_MESSAGE_MIN) {
 		errors.message = "Tell us a little about the plumbing or septic issue."
 	}
@@ -113,6 +123,7 @@ export function parseQuoteRequest(
 			name,
 			phone,
 			email,
+			address,
 			town,
 			message,
 		},
@@ -124,6 +135,7 @@ export function formatQuoteEmail(request: QuoteRequest) {
 		`Name: ${request.name}`,
 		`Phone: ${request.phone}`,
 		request.email ? `Email: ${request.email}` : "Email: (not provided)",
+		request.address ? `Address: ${request.address}` : "Address: (not provided)",
 		request.town ? `Town: ${request.town}` : "Town: (not provided)",
 		"",
 		request.message,

@@ -125,7 +125,7 @@ function BreadcrumbTrail({
 		<nav
 			aria-label="Breadcrumb"
 			className={cn(
-				"mb-5 text-[0.8125rem] leading-snug sm:mb-6",
+				"mb-4 text-[0.8125rem] leading-snug sm:mb-6",
 				light ? "text-muted-foreground" : "text-on-dark-subtle",
 			)}
 		>
@@ -145,7 +145,7 @@ function BreadcrumbTrail({
 							<Link
 								prefetch={false}
 								className={cn(
-									"transition-colors",
+									"inline-flex min-h-11 items-center transition-colors",
 									light ? "hover:text-foreground" : "hover:text-on-dark",
 								)}
 								href={item.href}
@@ -208,6 +208,7 @@ export function ContentHero({
 	indexKind,
 	meta,
 	showActions,
+	compact = false,
 }: {
 	title: string
 	description: string
@@ -223,6 +224,8 @@ export function ContentHero({
 	meta?: ReactNode
 	/** Override default CTA visibility for the variant. */
 	showActions?: boolean
+	/** Tighter first screen. Used on /contact so the quote form starts on the phone. */
+	compact?: boolean
 }) {
 	const kind = normalizeVariant(variant)
 	const trail = buildBreadcrumbs({ title, parent, breadcrumbs })
@@ -232,7 +235,7 @@ export function ContentHero({
 
 		return (
 			<header className="hero-article border-border border-b">
-				<div className="article-wide-shell pt-10 pb-[calc(2rem+var(--call-bar-h))] sm:pt-14 sm:pb-[calc(3rem+var(--call-bar-h))] lg:pb-12">
+				<div className="article-wide-shell pt-8 pb-[calc(1.5rem+var(--call-bar-h))] sm:pt-14 sm:pb-[calc(3rem+var(--call-bar-h))] lg:pb-12">
 					<BreadcrumbTrail items={trail} tone="light" />
 					<div className="section-head max-w-3xl">
 						{eyebrow ? (
@@ -285,7 +288,7 @@ export function ContentHero({
 		*/
 		return (
 			<header className="hero-service surface-hero overflow-hidden">
-				<div className="container-shell grid grid-cols-1 items-center gap-8 pt-8 pb-[calc(2.5rem+var(--call-bar-h))] sm:pt-10 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:gap-14 lg:py-14">
+				<div className="container-shell grid grid-cols-1 items-center gap-6 pt-7 pb-[calc(1.25rem+var(--call-bar-h))] sm:gap-8 sm:pt-10 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:gap-14 lg:py-14">
 					<div className="min-w-0">
 						<BreadcrumbTrail items={trail} tone="dark" />
 						<div className="section-head">
@@ -294,11 +297,11 @@ export function ContentHero({
 							<p className="type-lead text-on-dark-muted">{description}</p>
 						</div>
 						{actions ? (
-							<div className="mt-8 flex min-w-0 flex-col flex-wrap items-stretch gap-3 sm:flex-row sm:items-center">
-								<LeadActions />
+							<div className="mt-6 flex min-w-0 flex-col flex-wrap items-stretch gap-3 sm:mt-8 sm:flex-row sm:items-center">
+								<LeadActions size="lg" />
 							</div>
 						) : null}
-						<ul className="text-on-dark-muted mt-7 flex flex-wrap gap-x-5 gap-y-2 text-[0.8125rem] font-semibold">
+						<ul className="text-on-dark-muted mt-5 flex flex-wrap gap-x-5 gap-y-2 text-[0.8125rem] font-semibold sm:mt-7">
 							{serviceHeroFacts.map((fact) => (
 								<li className="flex items-center gap-2" key={fact}>
 									<BadgeCheck
@@ -312,7 +315,7 @@ export function ContentHero({
 					</div>
 
 					{image ? (
-						<div className="hero-service-media relative aspect-[16/10] overflow-hidden rounded-xl shadow-[var(--shadow-float)] lg:aspect-[4/3]">
+						<div className="hero-service-media relative aspect-[2/1] overflow-hidden rounded-xl shadow-[var(--shadow-float)] sm:aspect-[16/10] lg:aspect-[4/3]">
 							<ContentHeroImage
 								alt={imageAlt?.trim() || title}
 								priority
@@ -360,7 +363,7 @@ export function ContentHero({
 								<p className="text-on-dark-muted mt-4 text-sm">
 									<Link
 										prefetch={false}
-										className="text-on-dark underline decoration-current/40 underline-offset-4 hover:decoration-current"
+										className="text-on-dark inline-flex min-h-11 items-center underline decoration-current/40 underline-offset-4 hover:decoration-current"
 										href={"/service-areas" as Route}
 									>
 										See if we serve your town
@@ -411,7 +414,14 @@ export function ContentHero({
 				<span className="sr-only">{imageAlt?.trim() || title}</span>
 			) : null}
 
-			<div className="container-shell relative pt-10 pb-[calc(2.5rem+var(--call-bar-h))] sm:pt-14 lg:py-16">
+			<div
+				className={cn(
+					"container-shell relative",
+					compact
+						? "pt-7 pb-[calc(1rem+var(--call-bar-h))] sm:pt-10 lg:py-12"
+						: "pt-10 pb-[calc(2.5rem+var(--call-bar-h))] sm:pt-14 lg:py-16",
+				)}
+			>
 				<BreadcrumbTrail items={trail} tone="dark" />
 				<div className="section-head max-w-2xl">
 					{eyebrow ? <p className="spec-label">{eyebrow}</p> : null}
@@ -419,7 +429,7 @@ export function ContentHero({
 					<p className="type-lead text-on-dark-muted">{description}</p>
 				</div>
 				{actions ? (
-					<div className="mt-8 flex min-w-0 flex-col flex-wrap items-stretch gap-3 sm:flex-row sm:items-center">
+					<div className="mt-6 flex min-w-0 flex-col flex-wrap items-stretch gap-3 sm:mt-8 sm:flex-row sm:items-center">
 						<LeadActions size="lg" />
 					</div>
 				) : null}

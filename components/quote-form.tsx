@@ -73,6 +73,7 @@ export function QuoteForm({
 	const nameRef = useRef<HTMLInputElement>(null)
 	const phoneRef = useRef<HTMLInputElement>(null)
 	const emailRef = useRef<HTMLInputElement>(null)
+	const addressRef = useRef<HTMLInputElement>(null)
 	const messageRef = useRef<HTMLTextAreaElement>(null)
 	const [status, setStatus] = useState<FormStatus>(
 		initialReceived ? "success" : "idle",
@@ -83,13 +84,15 @@ export function QuoteForm({
 	const nameId = `${formId}-name`
 	const phoneId = `${formId}-phone`
 	const emailId = `${formId}-email`
+	const addressId = `${formId}-address`
 	const townId = `${formId}-town`
 	const messageId = `${formId}-message`
 	const honeyId = `${formId}-website`
 	const sending = status === "submitting"
 
-	function describedBy(id: string, field: QuoteField) {
-		return errors[field] ? `${id}-error` : undefined
+	function describedBy(id: string, field: QuoteField, hintId?: string) {
+		if (errors[field]) return `${id}-error`
+		return hintId
 	}
 
 	function clearFieldError(field: QuoteField) {
@@ -115,6 +118,7 @@ export function QuoteForm({
 			if (nextErrors.name) nameRef.current?.focus()
 			else if (nextErrors.phone) phoneRef.current?.focus()
 			else if (nextErrors.email) emailRef.current?.focus()
+			else if (nextErrors.address) addressRef.current?.focus()
 			else if (nextErrors.message) messageRef.current?.focus()
 			else alertRef.current?.focus()
 		})
@@ -188,15 +192,16 @@ export function QuoteForm({
 				className="border-border bg-card rounded-xl border p-5 shadow-[var(--shadow-panel)] sm:p-7"
 				role="status"
 			>
-				<p className="text-primary text-xs font-medium">Request received</p>
-				<h3 className="type-subtitle mt-2" ref={successRef} tabIndex={-1}>
+				<p className="text-primary flex items-center gap-2 text-xs font-medium">
+					<span className="bg-primary/15 text-primary grid size-8 place-items-center rounded-full">
+						<Check aria-hidden="true" className="size-4" />
+					</span>
+					Request received
+				</p>
+				<h3 className="type-subtitle mt-3" ref={successRef} tabIndex={-1}>
 					{quoteSuccessCopy.title}
 				</h3>
 				<p className="text-muted-foreground mt-3 text-[0.9375rem] leading-relaxed">
-					<Check
-						aria-hidden="true"
-						className="text-primary mr-2 inline size-4 align-text-bottom"
-					/>
 					{quoteSuccessCopy.body}
 				</p>
 				<div className="mt-6">
@@ -276,23 +281,28 @@ export function QuoteForm({
 					</label>
 					<input
 						autoComplete="name"
+						autoCapitalize="words"
+						autoCorrect="off"
 						aria-describedby={describedBy(nameId, "name")}
 						aria-invalid={errors.name ? true : undefined}
+						aria-required="true"
 						className={fieldClass}
 						disabled={sending}
+						enterKeyHint="next"
 						id={nameId}
 						maxLength={80}
 						name="name"
 						onChange={() => clearFieldError("name")}
 						ref={nameRef}
 						required
+						spellCheck={false}
 						type="text"
 					/>
 					{errors.name ? (
 						<p
 							className="text-destructive mt-1.5 text-sm"
 							id={`${nameId}-error`}
-							role="status"
+							role="alert"
 						>
 							{errors.name}
 						</p>
@@ -306,10 +316,16 @@ export function QuoteForm({
 						</label>
 						<input
 							autoComplete="tel"
-							aria-describedby={describedBy(phoneId, "phone")}
+							aria-describedby={describedBy(
+								phoneId,
+								"phone",
+								`${phoneId}-hint`,
+							)}
 							aria-invalid={errors.phone ? true : undefined}
+							aria-required="true"
 							className={fieldClass}
 							disabled={sending}
+							enterKeyHint="next"
 							id={phoneId}
 							inputMode="tel"
 							maxLength={32}
@@ -323,11 +339,18 @@ export function QuoteForm({
 							<p
 								className="text-destructive mt-1.5 text-sm"
 								id={`${phoneId}-error`}
-								role="status"
+								role="alert"
 							>
 								{errors.phone}
 							</p>
-						) : null}
+						) : (
+							<p
+								className="text-muted-foreground mt-1.5 text-sm"
+								id={`${phoneId}-hint`}
+							>
+								We call this number during office hours.
+							</p>
+						)}
 					</div>
 					<div>
 						<label className="text-sm font-semibold" htmlFor={emailId}>
@@ -342,23 +365,71 @@ export function QuoteForm({
 							aria-invalid={errors.email ? true : undefined}
 							className={fieldClass}
 							disabled={sending}
+							enterKeyHint="next"
 							id={emailId}
+							inputMode="email"
 							maxLength={120}
 							name="email"
 							onChange={() => clearFieldError("email")}
 							ref={emailRef}
+							spellCheck={false}
 							type="email"
 						/>
 						{errors.email ? (
 							<p
 								className="text-destructive mt-1.5 text-sm"
 								id={`${emailId}-error`}
-								role="status"
+								role="alert"
 							>
 								{errors.email}
 							</p>
 						) : null}
 					</div>
+				</div>
+
+				<div>
+					<label className="text-sm font-semibold" htmlFor={addressId}>
+						Street address{" "}
+						<span className="text-muted-foreground font-normal">
+							(optional)
+						</span>
+					</label>
+					<input
+						autoComplete="street-address"
+						autoCapitalize="words"
+						aria-describedby={describedBy(
+							addressId,
+							"address",
+							`${addressId}-hint`,
+						)}
+						aria-invalid={errors.address ? true : undefined}
+						className={fieldClass}
+						disabled={sending}
+						enterKeyHint="next"
+						id={addressId}
+						maxLength={120}
+						name="address"
+						onChange={() => clearFieldError("address")}
+						ref={addressRef}
+						spellCheck={false}
+						type="text"
+					/>
+					{errors.address ? (
+						<p
+							className="text-destructive mt-1.5 text-sm"
+							id={`${addressId}-error`}
+							role="alert"
+						>
+							{errors.address}
+						</p>
+					) : (
+						<p
+							className="text-muted-foreground mt-1.5 text-sm"
+							id={`${addressId}-hint`}
+						>
+							Helps us confirm we serve the property.
+						</p>
+					)}
 				</div>
 
 				<div>
@@ -390,12 +461,16 @@ export function QuoteForm({
 						What is going on?
 					</label>
 					<textarea
-						aria-describedby={
-							errors.message ? `${messageId}-error` : `${messageId}-hint`
-						}
+						aria-describedby={describedBy(
+							messageId,
+							"message",
+							`${messageId}-hint`,
+						)}
 						aria-invalid={errors.message ? true : undefined}
+						aria-required="true"
 						className={cn(fieldClass, "min-h-32 py-3")}
 						disabled={sending}
+						enterKeyHint="send"
 						id={messageId}
 						maxLength={1000}
 						name="message"
@@ -408,7 +483,7 @@ export function QuoteForm({
 						<p
 							className="text-destructive mt-1.5 text-sm"
 							id={`${messageId}-error`}
-							role="status"
+							role="alert"
 						>
 							{errors.message}
 						</p>
