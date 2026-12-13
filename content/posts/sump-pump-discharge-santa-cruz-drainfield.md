@@ -81,7 +81,7 @@ No. A sump keeps groundwater out of the house. It does not repair soil that no l
 
 ### How do I get a quote for the pump or the discharge line?
 
-Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM (closed Saturday and Sunday), or [Get a Free Quote](/contact#quote). Quotes are free. Flat-rate pricing, quoted on site before work begins.
+Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM (closed Saturday and Sunday), or email support@wadesinc.io. Quotes are free. Flat-rate pricing, quoted on site before work begins.
 
 ## Sources
 
