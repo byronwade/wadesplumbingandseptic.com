@@ -1,9 +1,8 @@
 ---
 title: FAQ
 description: >-
-  Plumbing and septic answers for Santa Cruz County and selected Los Gatos,
-  Saratoga, and Las Lomas addresses, including hours and what Wade's does not
-  do.
+  Plumbing and septic answers for Santa Cruz County homes. Covers selected
+  foothill addresses, hours, and what Wade's does not do.
 order: 4
 eyebrow: Helpful Answers
 updated: "2026-12-13"

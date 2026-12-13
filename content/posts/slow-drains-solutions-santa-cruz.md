@@ -1,8 +1,8 @@
 ---
 title: "Slow Drains: Causes, Fixes and When It Is the Main Line"
 description: >-
-  How to tell a single slow drain from a main line or septic problem, the usual
-  causes, simple fixes to try first, and how to keep drains flowing.
+  How to tell a single slow drain from a main line or septic problem.
+  Usual causes, simple fixes to try first, and how to keep drains flowing.
 category: Septic Issues in Santa Cruz County
 date: "2026-04-25"
 updated: "2026-12-05"

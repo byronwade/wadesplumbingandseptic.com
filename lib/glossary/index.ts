@@ -16,7 +16,7 @@ export const glossaryHubs: Record<GlossaryTopic, GlossaryHub> = {
 		title: "Plumbing Glossary",
 		eyebrow: "Homeowner Reference",
 		description:
-			"Plain-English plumbing definitions for drains, sewers, water heaters, fixtures, and water quality, written for Santa Cruz County homeowners.",
+			"Plain-English plumbing definitions for Santa Cruz County homeowners. Covers drains, sewers, water heaters, fixtures, and water quality.",
 		intro: [
 			"Plumbing jobs move faster when everyone shares the same vocabulary. This glossary explains the terms Wade's crews use on residential and commercial calls across Santa Cruz County and nearby foothill communities.",
 			"Use it before a repair visit, while reading an estimate, or when you want to understand why a drain, water heater, or sewer recommendation matters for an older coastal or hillside home.",

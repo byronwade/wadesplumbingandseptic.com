@@ -1,8 +1,9 @@
 ---
 title: Should You Repair or Replace Your Water Heater?
 description: >-
-  How to decide whether to repair or replace a Santa Cruz County water heater,
-  including earthquake strapping and when a permit is required.
+  How to decide whether to repair or replace a Santa Cruz County water
+  heater. Earthquake strapping and when a permit is required are in the
+  mix.
 category: Plumbing Tips
 date: "2025-06-17"
 updated: "2026-12-05"

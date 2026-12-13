@@ -52,6 +52,7 @@ const newPostSlugs = [
 	"how-a-p-trap-can-fail-even-when-your-sink-drains",
 	"how-to-prepare-for-a-quote-visit-santa-cruz",
 	"septic-installation-day-santa-cruz",
+	"sump-pump-discharge-santa-cruz-drainfield",
 ]
 
 test("faqSectionBody reads FAQ and Frequently asked questions headings", () => {
@@ -125,6 +126,18 @@ test("new homeowner guides have FAQPage-ready questions and article dates", () =
 			[],
 			`${slug} FAQ JSON-LD`,
 		)
+		assert.doesNotMatch(
+			body!,
+			/contact#quote|Get a Free Quote/,
+			`${slug}: FAQ answers must use Call plus email, not the contact form`,
+		)
+		const quote = pairs.find((pair) =>
+			/how do I get a quote/i.test(pair.question),
+		)
+		if (quote) {
+			assert.match(quote.answer, /831\.225\.4344/, `${slug} quote FAQ`)
+			assert.match(quote.answer, /support@wadesinc\.io/, `${slug} quote FAQ`)
+		}
 	}
 })
 

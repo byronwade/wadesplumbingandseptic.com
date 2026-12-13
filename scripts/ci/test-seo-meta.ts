@@ -8,8 +8,10 @@ import { cityServicePages, getCityLocation } from "../../lib/city-service-pages"
 import { plumbingTerms } from "../../lib/glossary/plumbing-terms"
 import { septicTerms } from "../../lib/glossary/septic-terms"
 import { postCategoryDescriptions } from "../../lib/post-categories"
+import { factsPageDescription } from "../../lib/public-facts"
 import { serviceAreaLocations } from "../../lib/service-areas"
 import { serviceCategories } from "../../lib/service-categories"
+import { siteConfig } from "../../lib/site"
 import {
 	OG_DESCRIPTION_MAX,
 	META_DESCRIPTION_MAX,
@@ -208,6 +210,18 @@ function assertMetaReady(label: string, description: string) {
 		false,
 		`${label}: og:description ends with an ellipsis`,
 	)
+	if (description.length > OG_DESCRIPTION_MAX) {
+		assert.match(
+			social,
+			/[.!?]$/,
+			`${label}: og:description must be a complete sentence, got "${social}"`,
+		)
+		const first = description.match(/^(.+?[.!?])(?:\s|$)/)?.[1] ?? description
+		assert.ok(
+			first.length >= 48 && first.length <= OG_DESCRIPTION_MAX,
+			`${label}: first sentence is ${first.length} characters (want 48-${OG_DESCRIPTION_MAX})`,
+		)
+	}
 }
 
 function assertUnique(
@@ -322,5 +336,8 @@ for (const [slug, description] of Object.entries(postCategoryDescriptions)) {
 for (const [slug, category] of Object.entries(serviceCategories)) {
 	assertMetaReady(`service-category:${slug}`, category.description)
 }
+
+assertMetaReady("siteConfig.description", siteConfig.description)
+assertMetaReady("factsPageDescription", factsPageDescription)
 
 console.log("seo meta helpers ok")

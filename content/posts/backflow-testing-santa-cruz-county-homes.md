@@ -1,8 +1,9 @@
 ---
 title: Annual Backflow Testing for Santa Cruz County Homes
 description: >-
-  Why Santa Cruz County homes with a backflow preventer need a certified annual
-  test, and how local water districts handle reporting.
+  Why Santa Cruz County homes with a backflow preventer need a certified
+  annual test. Local water districts also handle how those results get
+  reported.
 category: Plumbing Tips
 date: "2026-11-24"
 updated: "2026-12-05"

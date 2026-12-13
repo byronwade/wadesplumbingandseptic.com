@@ -1,8 +1,9 @@
 ---
 title: How to Find Santa Cruz County Septic Records
 description: >-
-  How to search Santa Cruz County Environmental Health septic files for
-  permits, plot plans, and reports before a sale or remodel. Quotes are free.
+  How to search Santa Cruz County Environmental Health septic files.
+  Permits, plot plans, and reports help before a sale or remodel. Quotes
+  are free.
 category: Septic Issues in Santa Cruz County
 date: "2026-12-12"
 updated: "2026-12-12"

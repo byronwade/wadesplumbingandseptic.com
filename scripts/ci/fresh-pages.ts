@@ -5,6 +5,7 @@
 export const freshPagePathnames = [
 	"/how-to-prepare-for-a-quote-visit-santa-cruz",
 	"/septic-installation-day-santa-cruz",
+	"/sump-pump-discharge-santa-cruz-drainfield",
 	"/how-a-p-trap-can-fail-even-when-your-sink-drains",
 	"/santa-cruz-nitrate-concern-areas-septic",
 	"/santa-cruz-county-septic-records-lookup",

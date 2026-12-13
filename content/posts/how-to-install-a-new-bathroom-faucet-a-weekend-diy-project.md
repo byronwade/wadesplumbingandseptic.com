@@ -1,8 +1,8 @@
 ---
 title: "How to Replace a Bathroom Faucet: Steps and Lead Free Parts"
 description: >-
-  How to choose and replace a bathroom faucet in a Santa Cruz County home, plus
-  when a leak or fit issue means calling a plumber.
+  How to choose and replace a bathroom faucet in a Santa Cruz County home.
+  A leak or fit issue is the point to call a plumber.
 category: DIY Projects
 date: "2025-05-11"
 updated: "2026-12-05"

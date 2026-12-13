@@ -1,8 +1,8 @@
 ---
 title: Tankless Water Heaters in Santa Cruz County Homes
 description: >-
-  What to know before switching a Santa Cruz County home to a tankless water
-  heater: sizing, hard water scale, gas supply, and permits.
+  What to know before switching a Santa Cruz County home to a tankless
+  water heater. Sizing, hard water scale, gas supply, and permits.
 category: Plumbing Tips
 date: "2026-11-25"
 updated: "2026-12-05"

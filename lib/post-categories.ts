@@ -19,9 +19,9 @@ export const postCategoryDescriptions: Record<string, string> = {
 	"septic-issues-in-santa-cruz-county":
 		"Septic guidance for Santa Cruz County homeowners: inspections, drainfields, and system care. Wade's does not pump tanks. Quotes are free.",
 	"diy-projects":
-		"DIY plumbing projects for Santa Cruz County homeowners, with clear steps and the point where a licensed plumber should take over. Quotes are free.",
+		"DIY plumbing projects for Santa Cruz County homeowners. We mark the point where a licensed plumber should take over. Quotes are free.",
 	"plumbing-tips":
 		"Plumbing tips for Santa Cruz County homes, from leaks and drains to water heaters and everyday maintenance. Call for a free quote.",
 	"septic-maintenance":
-		"Septic maintenance guidance for Santa Cruz County homes, including inspections, drainfield care, and what Wade's does not pump. Quotes are free.",
+		"Septic maintenance guidance for Santa Cruz County homes. Inspections, drainfield care, and what Wade's does not pump. Quotes are free.",
 }

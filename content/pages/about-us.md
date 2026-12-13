@@ -1,8 +1,8 @@
 ---
 title: About Us
 description: >-
-  Family-owned plumbing and septic company serving Santa Cruz County plus
-  selected Los Gatos, Saratoga, and Las Lomas addresses.
+  Family-owned plumbing and septic company serving Santa Cruz County.
+  Selected Los Gatos, Saratoga, and Las Lomas addresses are also served.
 order: 1
 image: /images/team/byron-working.webp
 imageAlt: Byron Wade working on a plumbing rough-in

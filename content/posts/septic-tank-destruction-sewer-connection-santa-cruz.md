@@ -1,8 +1,9 @@
 ---
 title: Abandoning a Santa Cruz Septic Tank for Sewer
 description: >-
-  How Santa Cruz County handles septic tank destruction when a home connects to
-  public sewer, including the permit and lateral inspection.
+  How Santa Cruz County handles septic tank destruction when a home
+  connects to public sewer. The permit and lateral inspection are part of
+  that process.
 category: Septic Issues in Santa Cruz County
 date: "2026-11-25"
 updated: "2026-12-05"

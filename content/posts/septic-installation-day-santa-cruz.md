@@ -1,8 +1,9 @@
 ---
 title: What Happens During a Septic Install in Santa Cruz County
 description: >-
-  After the design is permitted, what a Santa Cruz County septic installation
-  looks like on your lot, who inspects it, and how Wade's installs that plan.
+  After the design is permitted, what a Santa Cruz County septic
+  installation looks like. Who inspects it, and how Wade's installs that
+  plan.
 category: Septic Issues in Santa Cruz County
 date: "2026-12-13"
 updated: "2026-12-13"

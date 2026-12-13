@@ -1,8 +1,8 @@
 ---
 title: "Pipe Leak Repairs for Santa Cruz County Homes"
 description: >-
-  How leaks in supply lines and in the pipes to and from a septic tank affect
-  Santa Cruz County homes, how to spot them and how they are found and fixed.
+  How leaks in supply lines and septic piping affect Santa Cruz County
+  homes. How to spot them, and how they are found and fixed.
 category: Septic Issues in Santa Cruz County
 date: "2026-04-25"
 updated: "2026-12-05"

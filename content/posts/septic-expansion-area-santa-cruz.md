@@ -1,8 +1,9 @@
 ---
 title: Septic Expansion Areas in Santa Cruz County
 description: >-
-  Why Santa Cruz County reserves a second septic drainfield, what you cannot
-  build over it, the setbacks an engineer measures, and who installs.
+  Why Santa Cruz County reserves a second septic drainfield. What you
+  cannot build over it, the setbacks an engineer measures, and who
+  installs.
 category: Septic Issues in Santa Cruz County
 date: "2026-12-07"
 updated: "2026-12-12"

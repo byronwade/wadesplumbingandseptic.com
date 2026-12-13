@@ -1,8 +1,9 @@
 ---
 title: Santa Cruz County Nitrate Concern Areas
 description: >-
-  Where Santa Cruz County requires nitrogen-reducing septic systems, who
-  designs them, and how Wade's installs the permitted plan. Quotes are free.
+  Where Santa Cruz County requires nitrogen-reducing septic systems. Who
+  designs them, and how Wade's installs the permitted plan. Quotes are
+  free.
 category: Septic Issues in Santa Cruz County
 date: "2026-12-12"
 updated: "2026-12-12"

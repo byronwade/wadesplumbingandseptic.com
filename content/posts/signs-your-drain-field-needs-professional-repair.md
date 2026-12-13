@@ -1,8 +1,8 @@
 ---
 title: Signs Your Drain Field Needs Professional Repair
 description: >-
-  How a septic drain field works, the signs it is struggling, what causes
-  drain field trouble, and how to protect it, with EPA guidance.
+  How a septic drain field works, and the signs it is struggling. What
+  causes drain field trouble and how to protect it, with EPA guidance.
 category: Septic Maintenance
 date: "2025-07-08"
 updated: "2026-12-05"

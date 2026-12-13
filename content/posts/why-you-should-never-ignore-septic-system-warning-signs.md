@@ -1,8 +1,8 @@
 ---
 title: "Septic Warning Signs and Sale Rules in Santa Cruz County"
 description: >-
-  What happens when septic warning signs are ignored in Santa Cruz County,
-  including health, water, and property sale inspection rules.
+  What happens when septic warning signs are ignored in Santa Cruz County.
+  Health, water, and property sale inspection rules are part of that cost.
 category: Septic Maintenance
 date: "2025-05-11"
 updated: "2026-12-05"

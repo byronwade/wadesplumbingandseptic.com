@@ -1,6 +1,8 @@
 ---
 title: Plumbing Documentation for Insurance Claims
-description: Get professional plumbing diagnosis, repair documentation, photos, and clear scope information after covered water or sewer damage.
+description: >-
+  Get professional plumbing diagnosis after covered water or sewer damage.
+  Repair documentation, photos, and a clear scope come with the visit.
 eyebrow: Clear Claim Documentation
 image: /images/work/drain-cleaning-equipment.webp
 imageAlt: Exposed plumbing repair area at a property

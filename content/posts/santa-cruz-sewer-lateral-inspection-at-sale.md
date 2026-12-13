@@ -1,8 +1,9 @@
 ---
 title: Santa Cruz Sewer Lateral Inspection at Sale
 description: >-
-  City of Santa Cruz sewer lateral inspection at sale: exemptions, 90-day
-  repair transfer, and what a failed camera recording means for the owner.
+  City of Santa Cruz sewer lateral inspection at sale. Exemptions, the
+  90-day repair transfer, and what a failed camera recording means for the
+  owner.
 category: Plumbing Tips
 date: "2026-12-06"
 updated: "2026-12-06"

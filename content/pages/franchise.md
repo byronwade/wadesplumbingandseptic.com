@@ -1,8 +1,9 @@
 ---
 title: Wade's Franchise Information
 description: >-
-  Wade's Plumbing & Septic is focused on building a reliable, service-first
-  company around honest recommendations, clear pricing, and quality workmanship.
+  Wade's Plumbing & Septic is building a reliable, service-first company.
+  Honest recommendations, clear pricing, and quality workmanship come
+  first.
 eyebrow: Company
 image: /images/team/wades-team.webp
 imageAlt: The Wade's Plumbing & Septic team

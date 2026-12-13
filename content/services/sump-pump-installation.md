@@ -26,7 +26,7 @@ Typical sump work includes:
 - A check valve so water cannot run back into the pit
 - A backup pump (battery or water-powered) when the house already loses power in storms, if the pit and wiring support it
 
-Keep roof drains and sump discharge pointed away from any septic drainfield. The U.S. EPA's septic-care page says extra water from roof drains and sump pumps slows or stops treatment in the soil. County Environmental Health says the same: direct water from land and roof drains away from the leach field. See the [winter plumbing checklist](/winter-plumbing-checklist-santa-cruz-homes) and [saturated drainfield care](/saturated-drainfield-rainy-season-santa-cruz). If the wet area is from a plumbing leak instead of groundwater, start with [leak detection](/service-offerings/leak-detection) or [drain cleaning](/service-offerings/drain-cleaning).
+Keep roof drains and sump discharge pointed away from any septic drainfield. The U.S. EPA's septic-care page says extra water from roof drains and sump pumps slows or stops treatment in the soil. County Environmental Health says the same: direct water from land and roof drains away from the leach field. See [sump pump discharge and drainfields](/sump-pump-discharge-santa-cruz-drainfield), the [winter plumbing checklist](/winter-plumbing-checklist-santa-cruz-homes), and [saturated drainfield care](/saturated-drainfield-rainy-season-santa-cruz). If the wet area is from a plumbing leak instead of groundwater, start with [leak detection](/service-offerings/leak-detection) or [drain cleaning](/service-offerings/drain-cleaning).
 
 ## When a sump pump is the right tool, and when it is not
 

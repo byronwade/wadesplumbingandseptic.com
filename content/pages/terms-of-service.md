@@ -1,8 +1,8 @@
 ---
 title: Website Terms of Service
 description: >-
-  Terms for using wadesplumbingandseptic.com, including website information,
-  estimates, safety, and intellectual property for Wade's Plumbing & Septic.
+  Terms that apply when you use wadesplumbingandseptic.com. They cover
+  website information, estimates, safety, and intellectual property.
 eyebrow: Legal
 order: 12
 updated: "2026-12-05"

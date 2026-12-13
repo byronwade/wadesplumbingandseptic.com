@@ -1,7 +1,7 @@
 ---
 title: Hydro Jetting for Clogged Drains in Santa Cruz County
 description: >-
-  What hydro jetting is, when it beats snaking, and how camera inspection plus
+  What hydro jetting is, and when it beats snaking. Camera inspection plus
   drain habits keep Santa Cruz County lines clearer.
 category: Plumbing Tips
 date: "2025-05-11"

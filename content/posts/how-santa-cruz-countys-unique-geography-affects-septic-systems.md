@@ -1,8 +1,8 @@
 ---
 title: How Santa Cruz County Terrain Affects Septic Systems
 description: >-
-  How slopes, winter groundwater, and soils shape septic design in Santa Cruz
-  County, based on the county sewage disposal ordinance.
+  How slopes, winter groundwater, and soils shape septic design in Santa
+  Cruz County. Those rules come from the county sewage disposal ordinance.
 category: Plumbing Tips
 date: "2026-04-11"
 updated: "2026-12-12"

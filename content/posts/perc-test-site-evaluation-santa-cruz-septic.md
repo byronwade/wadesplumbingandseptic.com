@@ -1,8 +1,9 @@
 ---
 title: Perc Tests and Site Evaluation for Santa Cruz Septic
 description: >-
-  What a Santa Cruz County perc test and septic site evaluation include: who
-  runs them, soil pits, wet-weather groundwater checks, and what happens next.
+  What a Santa Cruz County perc test and septic site evaluation include.
+  Who runs them, soil pits, wet-weather groundwater checks, and what
+  happens next.
 category: Septic Issues in Santa Cruz County
 date: "2026-11-27"
 updated: "2026-12-05"

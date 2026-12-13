@@ -48,7 +48,7 @@ export const plumbingTerms: GlossaryTerm[] = [
 		term: "Backflow Preventer",
 		alsoKnownAs: ["Backflow Device", "BFP"],
 		shortDefinition:
-			"A valve assembly that stops contaminated water from flowing backward into the clean drinking water supply during pressure drops or cross-connections.",
+			"A valve assembly that stops contaminated water from flowing backward into drinking water. It closes during pressure drops or cross-connections.",
 		definition:
 			"A backflow preventer allows water to flow in one direction only. If downstream pressure exceeds supply pressure, the device closes to keep irrigation water, boiler fluid, or other non-potable sources out of your taps.\n\nResidential and commercial properties with irrigation systems, fire sprinklers, or boiler loops often require tested backflow assemblies under county and water district rules.",
 		localContext:
@@ -138,7 +138,7 @@ export const plumbingTerms: GlossaryTerm[] = [
 		slug: "cleanout",
 		term: "Cleanout",
 		shortDefinition:
-			"A capped access fitting on a drain or sewer line that lets plumbers snake, jet, or camera the pipe without cutting into walls, floors, or landscaping.",
+			"A capped access fitting on a drain or sewer line. It lets plumbers snake, jet, or camera the pipe without cutting into walls, floors, or landscaping.",
 		definition:
 			"A cleanout is a threaded or glued fitting with a removable cap, usually placed where the building drain meets the sewer lateral or at changes of direction. It is the primary access point for clearing clogs and inspecting pipe condition.\n\nMissing or buried cleanouts make drain work slower and more expensive. Code often requires cleanouts at the property line and at major bends in the system.",
 		localContext:
@@ -223,7 +223,7 @@ export const plumbingTerms: GlossaryTerm[] = [
 		term: "DWV System",
 		alsoKnownAs: ["Drain, Waste, and Vent"],
 		shortDefinition:
-			"The drain, waste, and vent piping that carries wastewater out of a building while balancing air pressure so traps stay sealed and fixtures drain well.",
+			"The drain, waste, and vent piping that carries wastewater out of a building. It also balances air pressure so traps stay sealed and fixtures drain well.",
 		definition:
 			"DWV stands for drain, waste, and vent. Drain lines move wastewater by gravity, waste lines carry toilet discharge, and vent pipes admit air so water flows smoothly and sewer gases escape through the roof.\n\nEvery fixture connects to a trap and joins a vented branch before reaching the building drain. Poor venting causes gurgling, slow drains, and siphoned traps that allow odors indoors.",
 		localContext:
@@ -263,7 +263,7 @@ export const plumbingTerms: GlossaryTerm[] = [
 		slug: "faucet-aerator",
 		term: "Faucet Aerator",
 		shortDefinition:
-			"A screened fitting on a faucet spout that mixes air into the stream to reduce splash, save water, and keep steady pressure at kitchen and bath sinks.",
+			"A screened fitting on a faucet spout that mixes air into the stream. That reduces splash, saves water, and keeps steady pressure at kitchen and bath sinks.",
 		definition:
 			"A faucet aerator screws onto the tip of a spout and passes water through a fine mesh. The mesh breaks the flow into many small streams, mixing in air for a steady feel at lower gallon-per-minute rates.\n\nMineral buildup from hard water clogs aerators and reduces flow. Unscrewing and soaking the aerator in vinegar often restores performance without replacing the faucet.",
 		localContext:
@@ -283,7 +283,7 @@ export const plumbingTerms: GlossaryTerm[] = [
 		term: "Fixture Shutoff Valve",
 		alsoKnownAs: ["Angle Stop", "Supply Stop"],
 		shortDefinition:
-			"The small valve under a sink or behind a toilet that shuts off water to one fixture without turning off the whole house, building, or irrigation line.",
+			"The small valve under a sink or behind a toilet that shuts off water to one fixture. The whole house, building, or irrigation line can stay on.",
 		definition:
 			"Fixture shutoff valves, often called angle stops, sit on the supply line between the branch and the fixture connector. Quarter-turn or multi-turn designs allow quick isolation during leaks, faucet swaps, or toilet repairs.\n\nOld compression valves on galvanized or copper stub-outs may leak when exercised after years idle. Replacing stops during fixture upgrades prevents shutoff problems.",
 		localContext:
@@ -390,7 +390,7 @@ export const plumbingTerms: GlossaryTerm[] = [
 		term: "Grease Trap",
 		alsoKnownAs: ["Grease Interceptor"],
 		shortDefinition:
-			"A tank that captures fats, oils, and grease from commercial kitchen drains before they clog sewer lines, back up floor drains, or trigger code violations.",
+			"A tank that captures fats, oils, and grease from commercial kitchen drains. That keeps them from clogging sewer lines or backing up floor drains.",
 		definition:
 			"Grease traps slow wastewater so grease floats and solids settle before effluent enters the sanitary sewer. Restaurants, cafes, and food prep businesses maintain traps on a regular pumping schedule.\n\nNeglected grease traps cause foul odors, slow floor drains, and costly main line blockages. Sizing depends on fixture count and local health department requirements.",
 		localContext:
@@ -437,7 +437,7 @@ export const plumbingTerms: GlossaryTerm[] = [
 		term: "Hard Water",
 		alsoKnownAs: ["Mineral-Rich Water"],
 		shortDefinition:
-			"Water with high dissolved calcium and magnesium that leaves scale on fixtures, showerheads, and heating elements while shortening appliance life.",
+			"Water with high dissolved calcium and magnesium that leaves scale on fixtures. It also coats showerheads and heating elements and shortens appliance life.",
 		definition:
 			"Hard water deposits white scale on faucets, showerheads, and heating elements. Over time, scale reduces efficiency in tank and tankless water heaters and clogs aerators.\n\nWater softeners exchange hardness ions for sodium or potassium. Filtration and softening combinations are common where well water serves whole-house supply.",
 		localContext:
@@ -508,7 +508,7 @@ export const plumbingTerms: GlossaryTerm[] = [
 		slug: "leak-detection",
 		term: "Leak Detection",
 		shortDefinition:
-			"Methods to locate hidden water leaks in walls, slabs, and underground lines using acoustic, thermal, or tracer tools before destructive digging.",
+			"Methods to locate hidden water leaks in walls, slabs, and underground lines. Acoustic, thermal, or tracer tools come before destructive digging.",
 		definition:
 			"Leak detection combines pressure testing, acoustic listening, infrared imaging, and moisture meters to pinpoint leaks without opening every surface. Slab leaks on copper or PEX under foundations are a common residential target.\n\nEarly detection limits mold, foundation damage, and high water bills. Once located, a plumber can plan a targeted repair or repipe section.",
 		localContext:
@@ -527,7 +527,7 @@ export const plumbingTerms: GlossaryTerm[] = [
 		term: "Main Sewer Line",
 		alsoKnownAs: ["Building Sewer", "Sewer Lateral"],
 		shortDefinition:
-			"The buried pipe that carries all building wastewater from the cleanout to the municipal sewer main, private septic tank, or approved disposal point.",
+			"The buried pipe that carries building wastewater from the cleanout. It runs to the sewer main, a septic tank, or an approved disposal point.",
 		definition:
 			"The main sewer line collects every branch drain and waste line and slopes toward the street or septic tank. Materials include clay, cast iron, ABS, and PVC depending on era and jurisdiction.\n\nBellies, offset joints, and root intrusion cause backups throughout the house. Trenchless methods can rehabilitate some lines without full yard excavation.",
 		localContext:
@@ -646,7 +646,7 @@ export const plumbingTerms: GlossaryTerm[] = [
 		term: "Pipe Lining",
 		alsoKnownAs: ["Cured-In-Place Pipe", "CIPP"],
 		shortDefinition:
-			"A trenchless repair that inserts a resin-coated liner into an existing pipe, then cures it to form a new smooth interior without full excavation.",
+			"A trenchless repair that inserts a resin-coated liner into an existing pipe. It then cures to form a new smooth interior without full excavation.",
 		definition:
 			"Pipe lining pulls or inverts a flexible tube saturated with epoxy into the damaged sewer. Heat or UV cures the resin, creating a structural liner inside the old pipe.\n\nLining reduces diameter slightly but seals cracks and root entry points. It suits pipes with moderate damage where bursting is unnecessary.",
 		localContext:
@@ -690,7 +690,7 @@ export const plumbingTerms: GlossaryTerm[] = [
 		slug: "potable-water",
 		term: "Potable Water",
 		shortDefinition:
-			"Water safe for drinking, cooking, and bathing. Supply lines and fixtures carrying potable water must meet health codes and backflow protection rules.",
+			"Water that is safe for drinking, cooking, and bathing. Supply lines and fixtures carrying it must meet health codes and backflow protection rules.",
 		definition:
 			"Potable water meets regulatory standards for human consumption. Municipal supply, tested wells, and treated rainwater systems can all be potable when properly filtered and isolated from contamination sources.\n\nOnly approved materials and fittings contact potable paths. Cross-connections and untested backflow devices are the main risks to potable quality inside a building.",
 		localContext:
@@ -755,7 +755,7 @@ export const plumbingTerms: GlossaryTerm[] = [
 		term: "Recirculation Pump",
 		alsoKnownAs: ["Hot Water Recirc Pump"],
 		shortDefinition:
-			"A small pump that keeps hot water moving through a loop so fixtures get hot water quickly without long waits, cold dumps, or wasted gallons.",
+			"A small pump that keeps hot water moving through a loop so fixtures get hot water quickly. That cuts long waits, cold dumps, and wasted gallons.",
 		definition:
 			"Recirculation pumps mount near the water heater or under remote fixtures and push hot water through a dedicated or crossover return line. Timers and aquastats run the pump only when needed to save energy.\n\nImproper installation can waste energy or affect cold water temperature at certain fixtures. Check valves prevent backflow through the loop.",
 		localContext:
@@ -778,7 +778,7 @@ export const plumbingTerms: GlossaryTerm[] = [
 		term: "Sewer Camera Inspection",
 		alsoKnownAs: ["Video Pipe Inspection", "CCTV Sewer Inspection"],
 		shortDefinition:
-			"A waterproof camera pushed through drains or sewers to record pipe condition, roots, bellies, and cracks before repair, jetting, or a home sale.",
+			"A waterproof camera pushed through drains or sewers to record pipe condition. It shows roots, bellies, and cracks before repair, jetting, or a home sale.",
 		definition:
 			"Sewer camera inspection feeds a lighted head and lens through a cleanout or drain to capture video of pipe interior. Locators mark depth and position for targeted dig or trenchless repair.\n\nInspections clarify whether snaking, jetting, lining, or replacement is appropriate. Real estate transactions and recurring backups are the most common reasons homeowners schedule them.",
 		localContext:
@@ -801,7 +801,7 @@ export const plumbingTerms: GlossaryTerm[] = [
 		slug: "sewer-line",
 		term: "Sewer Line",
 		shortDefinition:
-			"Any pipe carrying wastewater to treatment, including interior building drains and the underground lateral that reaches the street main or septic tank.",
+			"Any pipe carrying wastewater to treatment, including interior building drains. The underground lateral then reaches the street main or septic tank.",
 		definition:
 			"Sewer line is a broad term for piping in the sanitary system. Inside the home, smaller drains feed the building sewer; outside, the lateral connects to the municipal main or septic tank inlet.\n\nMaterial age drives maintenance needs: clay and cast iron are root prone, while PVC and ABS offer smoother interiors when intact.",
 		localContext:
@@ -847,7 +847,7 @@ export const plumbingTerms: GlossaryTerm[] = [
 		slug: "smoke-test",
 		term: "Smoke Test",
 		shortDefinition:
-			"A diagnostic test that blows non-toxic smoke into drain and vent systems to reveal illegal connections, open pipes, or hidden leaks in walls.",
+			"A diagnostic test that blows non-toxic smoke into drain and vent systems. Smoke escaping reveals illegal connections, open pipes, or hidden leaks in walls.",
 		definition:
 			"Smoke testing pressurizes the DWV system with visible smoke. Smoke escaping from roof vents, wall cracks, or yard soil shows where pipes are open, cracked, or illegally tied to storm drains.\n\nIt helps locate elusive sewer odors when camera and water tests fail. Occupants should be notified because smoke may enter through dry traps if they are not primed.",
 		localContext:
@@ -904,7 +904,7 @@ export const plumbingTerms: GlossaryTerm[] = [
 		slug: "supply-line",
 		term: "Supply Line",
 		shortDefinition:
-			"Piping that delivers pressurized potable water from the main to fixtures, water heaters, hose bibs, and appliances throughout the home or business.",
+			"Piping that delivers pressurized potable water from the main to fixtures. Water heaters, hose bibs, and appliances sit on those lines.",
 		definition:
 			"Supply lines branch from the main shutoff through the water meter or pressure reducer to individual fixtures. Materials include copper, PEX, and CPVC sized for fixture demand and peak flow.\n\nFlex supply connectors at toilets and faucets have finite life and should be replaced when corroded or bulging. Whole-house supply failures often trace to one aging segment under a slab.",
 		localContext:
@@ -988,7 +988,7 @@ export const plumbingTerms: GlossaryTerm[] = [
 		slug: "trenchless-sewer-repair",
 		term: "Trenchless Sewer Repair",
 		shortDefinition:
-			"Methods to fix or replace buried sewer pipe with minimal digging, including cured-in-place pipe lining and pipe bursting instead of open trenching.",
+			"Methods to fix or replace buried sewer pipe with minimal digging. Cured-in-place pipe lining and pipe bursting are used instead of open trenching.",
 		definition:
 			"Trenchless sewer repair restores function without tearing up entire yards, driveways, or hardscape. Techniques include cured-in-place lining and pipe bursting, chosen after camera inspection and depth review.\n\nNot every pipe qualifies: severe collapse, sharp offsets, or utility conflicts may still require spot excavation. Access pits at cleanouts or easements remain necessary.",
 		localContext:
@@ -1011,7 +1011,7 @@ export const plumbingTerms: GlossaryTerm[] = [
 		term: "Vent Stack",
 		alsoKnownAs: ["Plumbing Vent", "Stack Vent"],
 		shortDefinition:
-			"A vertical pipe that vents sewer gases through the roof and admits air so drains flow freely without siphoning traps on sinks, tubs, and floor drains.",
+			"A vertical pipe that vents sewer gases through the roof. It also admits air so drains flow freely without siphoning traps on sinks, tubs, and floor drains.",
 		definition:
 			"Vent stacks tie branch vents to a main stack that terminates above the roofline. Air entering the system prevents vacuum that would pull water from traps and allows wastewater to move by gravity.\n\nBlocked vents from debris, paint, or failed flashing cause gurgling and slow drains throughout the house. Roof access is required for inspection and clearing.",
 		localContext:
@@ -1029,7 +1029,7 @@ export const plumbingTerms: GlossaryTerm[] = [
 		slug: "water-filtration-system",
 		term: "Water Filtration System",
 		shortDefinition:
-			"Filters or treatment units that reduce sediment, chlorine, taste issues, or specific contaminants in drinking, cooking, and bathing water at the tap.",
+			"Filters or treatment units that reduce sediment, chlorine, taste issues, or specific contaminants. They treat drinking and bathing water at the tap.",
 		definition:
 			"Water filtration ranges from sediment cartridges at the main to carbon filters, UV disinfection, and reverse osmosis at the kitchen sink. Selection depends on lab test results and whether supply is municipal or well.\n\nFilters need scheduled cartridge changes; neglected media stops protecting fixtures and may harbor bacteria. Whole-house units install on the supply after the main shutoff.",
 		localContext:
@@ -1073,7 +1073,7 @@ export const plumbingTerms: GlossaryTerm[] = [
 		slug: "water-line",
 		term: "Water Line",
 		shortDefinition:
-			"Any pipe carrying potable or irrigation water, from the utility main connection at the street to individual fixture supplies inside the building.",
+			"Any pipe that carries potable or irrigation water. It runs from the utility main at the street to fixture supplies inside the building.",
 		definition:
 			"Water lines include the service lateral from the meter, interior distribution, and branches to fixtures. Leaks may appear as wet spots, low pressure, or sound of running water when everything is off.\n\nMaterial choice and depth affect repair method. Spot repairs, reroutes, and full repipes each suit different age and damage patterns.",
 		localContext:
@@ -1091,7 +1091,7 @@ export const plumbingTerms: GlossaryTerm[] = [
 		slug: "water-main",
 		term: "Water Main",
 		shortDefinition:
-			"The primary pressurized pipe bringing water into a property, often with a meter and main shutoff before interior supply branches split off indoors.",
+			"The primary pressurized pipe bringing water into a property. A meter and main shutoff usually sit before interior supply branches split off indoors.",
 		definition:
 			"The water main is the first owned segment after the utility tap, typically running from the street to the house or from the meter pit to the building. It feeds all interior supply lines and must handle peak demand.\n\nMain breaks show as flooding in yards, sudden pressure loss, or water meter spin with fixtures closed. Shutoff valves on either side of the meter isolate the building during repair.",
 		localContext:

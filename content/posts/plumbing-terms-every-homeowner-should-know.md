@@ -1,8 +1,9 @@
 ---
 title: "Plumbing Terms Every Homeowner Should Know"
 description: >-
-  Plain English plumbing and septic terms Santa Cruz County homeowners hear
-  most, from trap seal and cleanout to drainfield and hard water.
+  Plain English plumbing and septic terms Santa Cruz County homeowners
+  hear most. Trap seal, cleanout, drainfield, and hard water are in the
+  list.
 category: Plumbing Tips
 date: "2025-06-24"
 updated: "2026-12-13"

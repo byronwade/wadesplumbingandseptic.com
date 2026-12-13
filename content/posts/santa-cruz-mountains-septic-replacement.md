@@ -1,8 +1,9 @@
 ---
 title: Septic Replacement in the Santa Cruz Mountains
 description: >-
-  What replacing a failed septic in the Santa Cruz Mountains involves: winter
-  groundwater tests, slope rules, nitrogen treatment, and who installs.
+  What replacing a failed septic in the Santa Cruz Mountains involves.
+  Winter groundwater tests, slope rules, nitrogen treatment, and who
+  installs.
 category: Septic Issues in Santa Cruz County
 date: "2026-12-06"
 updated: "2026-12-12"

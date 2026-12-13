@@ -1,8 +1,8 @@
 ---
 title: "Plumber or DIY? How to Decide, Including Permits"
 description: >-
-  Which plumbing repairs Santa Cruz County homeowners can usually handle, which
-  need a plumber, and when a county permit is required.
+  Which plumbing repairs Santa Cruz County homeowners can usually handle.
+  Which need a plumber, and when a county permit is required.
 category: Plumbing Tips
 date: "2025-05-20"
 updated: "2026-12-05"
