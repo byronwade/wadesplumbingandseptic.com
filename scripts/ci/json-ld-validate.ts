@@ -1,5 +1,24 @@
+import { siteConfig } from "../../lib/site"
+
 /** Uncompressed JSON-LD script contents on the homepage. Inner JSON only. */
 export const HOMEPAGE_JSON_LD_BUDGET_BYTES = 15 * 1024
+
+/** Schema.org openingHours string that matches Monday to Friday, 9:00 AM to 5:00 PM. */
+export const EXPECTED_OPENING_HOURS = "Mo-Fr 09:00-17:00"
+
+export const canonicalBusinessId = `${siteConfig.url}/#business`
+export const canonicalWebsiteId = `${siteConfig.url}/#website`
+export const canonicalOfferCatalogId = `${siteConfig.url}/#offer-catalog`
+export const canonicalCountyId = `${siteConfig.url}/#santa-cruz-county`
+
+/** Sitewide @ids that every page may point at without repeating the full node. */
+export const knownGlobalJsonLdIds = new Set([
+	canonicalBusinessId,
+	canonicalWebsiteId,
+	canonicalOfferCatalogId,
+	canonicalCountyId,
+	`${siteConfig.url}/#services`,
+])
 
 /** Schema.org types this site is allowed to emit. */
 export const allowedJsonLdTypes = new Set([
@@ -175,13 +194,169 @@ export function jsonLdParseIssues(blocks: unknown[], source: string): string[] {
 			issues.push(...jsonLdQuoteFormIssues(block, `${source}[${index}]`))
 		}
 	}
-	issues.push(
-		...jsonLdIdConflictIssues(
-			parsed.flatMap((block) => collectJsonLdNodes(block)),
-			source,
-		),
-	)
+	const nodes = parsed.flatMap((block) => collectJsonLdNodes(block))
+	issues.push(...jsonLdIdConflictIssues(nodes, source))
+	issues.push(...jsonLdOpeningHoursIssues(nodes, source))
+	issues.push(...jsonLdArticleIdentityIssues(nodes, source))
+	issues.push(...jsonLdBrokenSamePageIdIssues(nodes, source))
 	return issues
+}
+
+function nodeId(node: JsonLdNode) {
+	return typeof node["@id"] === "string" ? node["@id"] : ""
+}
+
+function refId(value: unknown) {
+	if (typeof value === "string") return value
+	if (value && typeof value === "object" && !Array.isArray(value)) {
+		const id = (value as JsonLdNode)["@id"]
+		return typeof id === "string" ? id : ""
+	}
+	return ""
+}
+
+function isReferenceOnly(value: unknown) {
+	if (!value || typeof value !== "object" || Array.isArray(value)) return false
+	const record = value as JsonLdNode
+	return typeof record["@id"] === "string" && !record["@type"]
+}
+
+const weekendDays = new Set(["Saturday", "Sunday", "Sa", "Su"])
+
+function listedDays(value: unknown): string[] {
+	if (typeof value === "string") return [value]
+	if (Array.isArray(value))
+		return value.filter((entry): entry is string => typeof entry === "string")
+	return []
+}
+
+/**
+ * openingHours must be weekday 9 to 5 only. Weekend specs and extra windows
+ * are not published because Wade's is not a 24/7 or weekend shop.
+ */
+export function jsonLdOpeningHoursIssues(
+	nodes: JsonLdNode[],
+	source = "$",
+): string[] {
+	const issues: string[] = []
+	for (const node of nodes) {
+		if (typeof node.openingHours === "string") {
+			if (node.openingHours !== EXPECTED_OPENING_HOURS)
+				issues.push(
+					`${source}: openingHours ${node.openingHours} (expected ${EXPECTED_OPENING_HOURS})`,
+				)
+		} else if (Array.isArray(node.openingHours)) {
+			for (const entry of node.openingHours) {
+				if (entry !== EXPECTED_OPENING_HOURS)
+					issues.push(
+						`${source}: openingHours ${String(entry)} (expected ${EXPECTED_OPENING_HOURS})`,
+					)
+			}
+		}
+		const specs = [
+			...(Array.isArray(node.openingHoursSpecification)
+				? node.openingHoursSpecification
+				: node.openingHoursSpecification
+					? [node.openingHoursSpecification]
+					: []),
+			...(schemaTypes(node["@type"]).includes("OpeningHoursSpecification")
+				? [node]
+				: []),
+		]
+		for (const spec of specs) {
+			if (!spec || typeof spec !== "object") continue
+			const hours = spec as JsonLdNode
+			if (hours.opens && hours.opens !== "09:00")
+				issues.push(
+					`${source}: openingHoursSpecification.opens ${String(hours.opens)}`,
+				)
+			if (hours.closes && hours.closes !== "17:00")
+				issues.push(
+					`${source}: openingHoursSpecification.closes ${String(hours.closes)}`,
+				)
+			for (const day of listedDays(hours.dayOfWeek)) {
+				if (weekendDays.has(day))
+					issues.push(`${source}: openingHoursSpecification includes ${day}`)
+			}
+		}
+	}
+	return issues
+}
+
+/**
+ * BlogPosting / Article author and publisher must be the single Plumber
+ * LocalBusiness @id, not a second Organization node.
+ */
+export function jsonLdArticleIdentityIssues(
+	nodes: JsonLdNode[],
+	source = "$",
+): string[] {
+	const issues: string[] = []
+	for (const node of nodes) {
+		const types = schemaTypes(node["@type"])
+		if (!types.includes("BlogPosting") && !types.includes("Article")) continue
+		for (const field of ["author", "publisher"] as const) {
+			const id = refId(node[field])
+			if (id !== canonicalBusinessId)
+				issues.push(
+					`${source}: ${types.join("|")} ${field} ${id || "(missing)"} is not ${canonicalBusinessId}`,
+				)
+		}
+	}
+	return issues
+}
+
+function pageUrlFromSource(source: string) {
+	if (source.startsWith(siteConfig.url))
+		return source.replace(/\[.*$/, "").replace(/\/$/, "") || siteConfig.url
+	if (source.startsWith("/")) {
+		const pathname = source.replace(/\[.*$/, "")
+		return pathname === "/" ? siteConfig.url : `${siteConfig.url}${pathname}`
+	}
+	return null
+}
+
+/**
+ * `{ "@id" }` pointers to a fragment on this page must match a typed node.
+ * Sitewide IDs (/#business, /#website, catalog, county) may be referenced
+ * without repeating the full node. Cross-page Place pointers are allowed.
+ */
+export function jsonLdBrokenSamePageIdIssues(
+	nodes: JsonLdNode[],
+	source = "$",
+): string[] {
+	const pageUrl = pageUrlFromSource(source)
+	if (!pageUrl) return []
+
+	const defined = new Set(
+		nodes.flatMap((node) => {
+			const id = nodeId(node)
+			if (!id || schemaTypes(node["@type"]).length === 0) return []
+			return [id]
+		}),
+	)
+
+	const issues: string[] = []
+
+	function visit(value: unknown) {
+		if (Array.isArray(value)) {
+			value.forEach(visit)
+			return
+		}
+		if (!value || typeof value !== "object") return
+		const record = value as JsonLdNode
+		if (isReferenceOnly(record)) {
+			const id = record["@id"] as string
+			if (knownGlobalJsonLdIds.has(id)) return
+			if (!id.startsWith(`${pageUrl}#`)) return
+			if (!defined.has(id)) issues.push(`${source}: unresolved @id ${id}`)
+			return
+		}
+		for (const child of Object.values(record)) visit(child)
+	}
+
+	for (const node of nodes) visit(node)
+	return [...new Set(issues)]
 }
 
 /**
@@ -436,6 +611,7 @@ export function jsonLdRequiredFieldIssues(
 				"datePublished",
 				"dateModified",
 				"author",
+				"publisher",
 			] as const) {
 				if (!hasField(node, field)) issues.push(`${here}: missing ${field}`)
 			}

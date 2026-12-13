@@ -21,6 +21,7 @@ import {
 	llmsFullHomeownerGuidePathnames,
 	llmsFullPageSlugs,
 	llmsFullSectionFiles,
+	llmsBusinessSummary,
 	oneLineSummary,
 	selectIndexableGuides,
 	selectRecentGuides,
@@ -31,8 +32,10 @@ import {
 	coreServiceSlugs,
 	factsFaqs,
 	factsPagePath,
+	notOfferedSummary,
 	publicFactRows,
 	quoteBookingClause,
+	quotesSummary,
 } from "../../lib/public-facts"
 import { crawlerDisallow, welcomedCrawlers } from "../../lib/robots"
 import {
@@ -108,6 +111,66 @@ async function routeText(modulePath: string) {
 	)
 	return response.text()
 }
+
+test("llms.txt header, facts rows, about page, homepage, and LocalBusiness schema share one NAP", () => {
+	const summary = llmsBusinessSummary()
+	assert.ok(
+		summary.startsWith(`# ${siteConfig.name}\n`),
+		"llms header must open with the business name",
+	)
+	assert.ok(summary.includes(`Phone: ${siteConfig.phone}`), summary)
+	assert.ok(summary.includes(`Email: ${siteConfig.email}`), summary)
+	assert.ok(summary.includes(`Address: ${siteConfig.address.display}`), summary)
+	assert.ok(summary.includes(`Hours: ${siteConfig.hours}`), summary)
+	assert.ok(summary.includes(`License: ${siteConfig.licenses}`), summary)
+	assert.ok(summary.includes(`Pricing: ${siteConfig.pricing}`), summary)
+	assert.ok(summary.includes(`Quotes: ${quotesSummary}`), summary)
+	assert.ok(summary.includes(`Not offered: ${notOfferedSummary}`), summary)
+	assert.ok(summary.includes(siteConfig.description), summary)
+
+	const facts = Object.fromEntries(
+		publicFactRows().map((row) => [row.term, row.detail]),
+	)
+	assert.equal(facts.Business, siteConfig.name)
+	assert.equal(facts.Phone, siteConfig.phone)
+	assert.equal(facts.Email, siteConfig.email)
+	assert.equal(facts.Office, siteConfig.address.display)
+	assert.equal(facts.Hours, siteConfig.hours)
+	assert.equal(facts.License, siteConfig.licenses)
+	assert.equal(facts.Pricing, siteConfig.pricing)
+	assert.equal(facts["What we do"], siteConfig.description)
+
+	const about = fs.readFileSync("content/pages/about-us.md", "utf8")
+	assert.ok(about.includes(siteConfig.name), "about-us missing business name")
+	assert.ok(about.includes(siteConfig.phone), "about-us missing phone")
+	assert.ok(about.includes(siteConfig.email), "about-us missing email")
+	assert.ok(
+		about.includes("Monday to Friday, 9:00 AM to 5:00 PM"),
+		"about-us missing weekday hours",
+	)
+	assert.ok(
+		about.includes(siteConfig.licenses),
+		"about-us missing CSLB license",
+	)
+
+	const hoursFact = faqs.find(
+		(item) => item.question === "What are your hours?",
+	)
+	assert.ok(hoursFact)
+	assert.ok(hoursFact.answer.includes(siteConfig.hours), hoursFact.answer)
+	assert.ok(hoursFact.answer.includes(siteConfig.phone), hoursFact.answer)
+	assert.ok(hoursFact.answer.includes(siteConfig.email), hoursFact.answer)
+
+	const business = localBusinessJsonLd()
+	assert.equal(business.name, siteConfig.name)
+	assert.equal(business.telephone, siteConfig.phoneE164)
+	assert.equal(business.email, siteConfig.email)
+	assert.equal(business.openingHours, "Mo-Fr 09:00-17:00")
+	assert.equal(business.address.streetAddress, siteConfig.address.street)
+	assert.equal(business.address.addressLocality, siteConfig.address.city)
+	assert.equal(business.address.postalCode, siteConfig.address.postalCode)
+	assert.equal(business["@id"], `${siteConfig.url}/#business`)
+})
 
 test("phone number is one value in every machine-readable form", () => {
 	assert.equal(phoneDigits.length, 10)
@@ -1229,6 +1292,7 @@ test("robots.txt welcomes search and AI crawlers with the same private paths blo
 		"ChatGPT-User",
 		"ClaudeBot",
 		"Claude-SearchBot",
+		"Claude-User",
 		"PerplexityBot",
 		"Perplexity-User",
 		"Google-Extended",

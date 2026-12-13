@@ -8,7 +8,7 @@ order: 28
 featured: true
 image: /images/services/drain-clearing.webp
 imageAlt: Drain clearing service
-updated: "2026-12-03"
+updated: "2026-12-13"
 ---
 
 Wade's Plumbing & Septic clears slow sinks, tubs, toilets, and main lines for Santa Cruz County homes, including [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services), [Capitola](/service-area/capitola-ca-plumbing-septic-services), [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services), [Watsonville](/service-area/watsonville-ca-plumbing-septic-services), and [Aptos](/service-area/aptos-ca-plumbing-septic-services), plus selected nearby foothill addresses. Coverage in [Los Gatos](/service-area/los-gatos-ca-plumbing-septic-services) and [Saratoga](/service-area/saratoga-ca-plumbing-septic-services) is address-specific (generally west of Highway 101). Call with the street address to confirm. We find whether the clog is in one fixture or the main line, clear it with a cable or hydro jet, and camera the pipe when we need a clearer picture. Quotes are free, and the price is a flat rate quoted on site.
@@ -51,7 +51,7 @@ Which fixtures are slow, how long it has been going on, whether one fixture or s
 
 ### Find the clog
 
-We start at the fixture and, when needed, run a [drain line inspection](/service-offerings/drain-line-inspection) so we are not guessing. A single slow sink is often in the trap or the branch. Several fixtures, gurgling, or water backing into the lowest drain points farther down the line.
+We start at the fixture and, when needed, run a [drain line inspection](/service-offerings/drain-line-inspection) so we are not guessing. A single slow sink is often in the trap or the branch. If the sink still drains but sewer odor remains, the trap seal can be gone; see [how a P-trap can fail even when your sink drains](/how-a-p-trap-can-fail-even-when-your-sink-drains). Several fixtures, gurgling, or water backing into the lowest drain points farther down the line.
 
 ### Clear it
 

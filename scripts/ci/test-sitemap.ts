@@ -204,6 +204,48 @@ async function main() {
 		"Indexable sitemap URLs need a lastmod date",
 	)
 
+	const { freshPagePathnames } = await import("./fresh-pages")
+	const lastmodByPath = new Map(
+		entries.map((entry) => [
+			pathFromUrl(entry.url),
+			dateOnlyLastmod(entry.lastModified),
+		]),
+	)
+	const contentLastmod = new Map<string, string | undefined>()
+	for (const post of await getCollection("posts")) {
+		contentLastmod.set(
+			`/${post.slug}`,
+			dateOnlyLastmod(post.updated ?? post.date),
+		)
+	}
+	for (const service of await getCollection("services")) {
+		contentLastmod.set(
+			`/service-offerings/${service.slug}`,
+			dateOnlyLastmod(service.updated ?? service.date),
+		)
+	}
+	for (const page of await getCollection("pages")) {
+		contentLastmod.set(
+			`/${page.slug}`,
+			dateOnlyLastmod(page.updated ?? page.date),
+		)
+	}
+	for (const pathname of freshPagePathnames) {
+		assert.ok(
+			pathSet.has(pathname),
+			`fresh page missing from sitemap: ${pathname}`,
+		)
+		const lastmod = lastmodByPath.get(pathname)
+		assert.ok(lastmod, `${pathname} sitemap lastmod missing`)
+		const expected = contentLastmod.get(pathname)
+		if (expected)
+			assert.equal(
+				lastmod,
+				expected,
+				`${pathname} sitemap lastmod ${lastmod} != ${expected}`,
+			)
+	}
+
 	const clockLastmod = entries.filter((entry) => {
 		const value =
 			entry.lastModified instanceof Date

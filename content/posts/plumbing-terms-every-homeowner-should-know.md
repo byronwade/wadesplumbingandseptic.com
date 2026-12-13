@@ -5,7 +5,7 @@ description: >-
   most, from trap seal and cleanout to drainfield and hard water.
 category: Plumbing Tips
 date: "2025-06-24"
-updated: "2026-12-05"
+updated: "2026-12-13"
 tags:
   - santa cruz plumbing
   - plumbing terms
@@ -53,7 +53,7 @@ A device that treats hard water to reduce scale. Our comparison of [water soften
 
 ### Trap and trap seal
 
-The trap is the curved section of pipe under a drain. The trap seal is the water that stays in that curve and blocks sewer gas from coming up into the room. A drain that is rarely used can dry out and let odors through. Running water for a few seconds refills it.
+The trap is the curved section of pipe under a drain. The trap seal is the water that stays in that curve and blocks sewer gas from coming up into the room. A drain that is rarely used can dry out and let odors through. Running water for a few seconds refills it. A P-trap can lose that seal even when the sink still drains; [how a P-trap can fail even when your sink drains](/how-a-p-trap-can-fail-even-when-your-sink-drains) walks through the causes.
 
 ### Vent
 
