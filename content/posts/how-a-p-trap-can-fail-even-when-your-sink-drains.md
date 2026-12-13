@@ -2,10 +2,10 @@
 title: How a P-Trap Can Fail Even When Your Sink Drains Perfectly
 description: >-
   A sink can drain fine and still lose the water seal that keeps sewer gas out.
-  A master plumber explains vents, S-traps, dry traps and what to check.
+  Byron Wade explains vents, S-traps, dry traps and what to check.
 category: Plumbing Tips
 date: "2026-12-12"
-updated: "2026-12-12"
+updated: "2026-12-13"
 tags:
   - plumbing tips
   - p-trap

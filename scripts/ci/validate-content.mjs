@@ -298,6 +298,11 @@ for (const collection of COLLECTIONS) {
 		if (/\bFast response\b/i.test(source)) {
 			errors.push(`${file}: banned phrase "Fast response"`)
 		}
+		if (/\bmaster plumbers?\b/i.test(source)) {
+			errors.push(
+				`${file}: banned phrase "master plumber"; California CSLB does not use that title`,
+			)
+		}
 		if (/^#{1,3}\s+.*\bEffortless\b/im.test(prose)) {
 			errors.push(
 				`${file}: spammy "Effortless" heading; use the service noun and county name`,

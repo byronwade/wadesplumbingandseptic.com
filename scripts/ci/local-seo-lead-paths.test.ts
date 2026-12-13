@@ -383,6 +383,14 @@ test("FAQ page answers are direct and match FAQPage pairs", () => {
 	const pumping = pairs.find((pair) => /pump septic tanks/i.test(pair.question))
 	assert.ok(pumping, "FAQ should say whether Wade's pumps tanks")
 	assert.match(pumping.answer, /^No\./)
+	const interval = pairs.find((pair) =>
+		/how often should I pump/i.test(pair.question),
+	)
+	assert.ok(interval, "FAQ should attribute pumping intervals")
+	assert.match(interval.answer, /EPA/)
+	assert.match(interval.answer, /5 to 10 years/)
+	assert.match(interval.answer, /does not pump/)
+	assert.doesNotMatch(interval.answer, /^Most homes pump/)
 	const hours = pairs.find((pair) => /business hours/i.test(pair.question))
 	assert.ok(hours, "FAQ should state office hours")
 	assert.match(hours.answer, /Monday to Friday, 9:00 AM to 5:00 PM/)

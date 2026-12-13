@@ -313,12 +313,20 @@ test("visible breadcrumbs and BreadcrumbList must use the same labels", () => {
 	)
 })
 
-test("VideoObject requires name, thumbnailUrl, and uploadDate", () => {
+test("VideoObject requires name, thumbnailUrl, uploadDate, and duration", () => {
 	assert.ok(
 		jsonLdRequiredFieldIssues({
 			"@type": "VideoObject",
 			name: "A walkthrough",
 		}).some((issue) => issue.includes("thumbnailUrl")),
+	)
+	assert.ok(
+		jsonLdRequiredFieldIssues({
+			"@type": "VideoObject",
+			name: "A walkthrough",
+			thumbnailUrl: ["https://i.ytimg.com/vi/X7WK43rkMis/maxresdefault.jpg"],
+			uploadDate: "2026-12-12T17:38:05+00:00",
+		}).some((issue) => issue.includes("duration")),
 	)
 	assert.deepEqual(
 		jsonLdRequiredFieldIssues({
@@ -326,6 +334,7 @@ test("VideoObject requires name, thumbnailUrl, and uploadDate", () => {
 			name: "A walkthrough",
 			thumbnailUrl: ["https://i.ytimg.com/vi/X7WK43rkMis/maxresdefault.jpg"],
 			uploadDate: "2026-12-12T17:38:05+00:00",
+			duration: "PT24M37S",
 		}),
 		[],
 	)

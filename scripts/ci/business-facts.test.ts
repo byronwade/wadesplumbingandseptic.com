@@ -58,6 +58,10 @@ for (const text of [
 	"certified technicians",
 	"licensed and certified",
 	"decades of experience",
+	"A master plumber explains vents",
+	"Master plumbers with 20+ years experience",
+	"20+ years of experience",
+	"years in business",
 	"arrive on time",
 	"prompt service",
 	"our professional team will arrive promptly",
@@ -133,6 +137,12 @@ test("speed and design guards skip educational wording", () => {
 	assert.deepEqual(
 		businessFactIssues(
 			"Your engineer will design a system the county can permit. Wade's installs to that plan.",
+		),
+		[],
+	)
+	assert.deepEqual(
+		businessFactIssues(
+			"Minimum 2 years of experience in residential/commercial plumbing",
 		),
 		[],
 	)

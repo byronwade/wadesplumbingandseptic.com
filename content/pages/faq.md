@@ -6,7 +6,7 @@ description: >-
   do.
 order: 4
 eyebrow: Helpful Answers
-updated: "2026-12-05"
+updated: "2026-12-13"
 ---
 
 Short answers to common plumbing and septic questions. If yours is not here, [contact us](/contact) or call [831.225.4344](tel:+18312254344).
@@ -263,7 +263,7 @@ No. Wade's Plumbing & Septic does not pump septic tanks. We install and repair s
 
 ### How often should I pump my septic tank?
 
-Most homes pump every 3 to 5 years. Household size, water use, and system design change that interval. Wade's does not pump tanks. We can inspect the system and tell you what we see.
+EPA's typical household interval is every three to five years, based on household size and tank size. Santa Cruz County Environmental Health recommends pumping every 5 to 10 years, depending on occupancy, water use, presence of a garbage disposal, and lifestyle. Use the inspection, not a calendar slogan. Pumping must be done by a county registered liquid waste hauler. Wade's does not pump tanks.
 
 ### What are signs of septic system problems?
 
