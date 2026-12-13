@@ -1,0 +1,23 @@
+/**
+ * Pages added or substantially expanded in PRs 388 to 396. Future Expert Tips
+ * dated on or after 2026-12-01 are also held to the same inbound bar.
+ */
+export const freshPagePathnames = [
+	"/how-to-prepare-for-a-quote-visit-santa-cruz",
+	"/septic-installation-day-santa-cruz",
+	"/how-a-p-trap-can-fail-even-when-your-sink-drains",
+	"/santa-cruz-nitrate-concern-areas-septic",
+	"/santa-cruz-county-septic-records-lookup",
+	"/service-offerings/residential-plumbing",
+	"/service-offerings/new-construction-plumbing",
+	"/service-area/santa-cruz-ca-plumbing-septic-services",
+	"/service-area/scotts-valley-ca-plumbing-septic-services",
+	"/service-area/santa-cruz/drain-cleaning",
+	"/service-area/scotts-valley/drain-cleaning",
+	"/service-area/santa-cruz/water-heater-installation",
+	"/service-area/scotts-valley/water-heater-installation",
+] as const
+
+export const minFreshPageInbound = 2
+
+export const recentGuideCutoff = "2026-12-01"

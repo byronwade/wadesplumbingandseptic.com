@@ -275,19 +275,8 @@ test("llms.txt file lists point at markdown copies", async () => {
 	assert.ok(body.includes(markdownPageUrl("/")))
 	assert.ok(body.includes("[Home]("))
 	assert.ok(body.includes(markdownPageUrl("/expert-tips")))
-	for (const pathname of [
-		"/how-a-p-trap-can-fail-even-when-your-sink-drains",
-		"/santa-cruz-nitrate-concern-areas-septic",
-		"/santa-cruz-county-septic-records-lookup",
-		"/service-area/santa-cruz-ca-plumbing-septic-services",
-		"/service-area/scotts-valley-ca-plumbing-septic-services",
-		"/service-offerings/residential-plumbing",
-		"/service-offerings/new-construction-plumbing",
-		"/service-area/santa-cruz/drain-cleaning",
-		"/service-area/scotts-valley/drain-cleaning",
-		"/service-area/santa-cruz/water-heater-installation",
-		"/service-area/scotts-valley/water-heater-installation",
-	]) {
+	const { freshPagePathnames } = await import("./fresh-pages")
+	for (const pathname of freshPagePathnames) {
 		assert.ok(
 			body.includes(markdownPageUrl(pathname)),
 			`${pathname} must appear in llms.txt`,

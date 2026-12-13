@@ -51,6 +51,7 @@ test("robots.txt welcomes the named AI crawlers", () => {
 		"Perplexity-User",
 		"ClaudeBot",
 		"Claude-SearchBot",
+		"Claude-User",
 		"Google-Extended",
 		"Applebot-Extended",
 		"Bingbot",

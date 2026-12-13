@@ -31,7 +31,12 @@ import {
 	HOMEPAGE_JSON_LD_BUDGET_BYTES,
 	breadcrumbJsonLdMatchIssues,
 	collectJsonLdNodes,
+	canonicalBusinessId,
+	EXPECTED_OPENING_HOURS,
+	jsonLdArticleIdentityIssues,
+	jsonLdBrokenSamePageIdIssues,
 	jsonLdIdConflictIssues,
+	jsonLdOpeningHoursIssues,
 	jsonLdParseIssues,
 	jsonLdPayloadBytes,
 	jsonLdQuoteFormIssues,
@@ -164,6 +169,93 @@ test("required-field checks fail closed on empty FAQ, breadcrumb, and plumber no
 			datePublished: "2026-11-25",
 			author: { "@type": "Organization", name: "Wade's Plumbing & Septic" },
 		}).some((issue) => issue.includes("dateModified")),
+	)
+	assert.ok(
+		jsonLdRequiredFieldIssues({
+			"@type": "BlogPosting",
+			headline: "A guide",
+			image: "https://www.wadesplumbingandseptic.com/images/example.webp",
+			url: "https://www.wadesplumbingandseptic.com/a-guide",
+			datePublished: "2026-11-25",
+			dateModified: "2026-11-25",
+			author: { "@id": businessId },
+		}).some((issue) => issue.includes("publisher")),
+	)
+})
+
+test("BlogPosting author and publisher must be the Plumber @id", () => {
+	assert.deepEqual(
+		jsonLdArticleIdentityIssues(collectJsonLdNodes(articleJsonLd(document))),
+		[],
+	)
+	assert.ok(
+		jsonLdArticleIdentityIssues([
+			{
+				"@type": ["BlogPosting", "Article"],
+				author: { "@type": "Person", name: "Byron Wade" },
+				publisher: { "@id": businessId },
+			},
+		]).some((issue) => issue.includes("author")),
+	)
+	assert.equal(canonicalBusinessId, businessId)
+})
+
+test("openingHours is weekday 9 to 5 only", () => {
+	assert.deepEqual(
+		jsonLdOpeningHoursIssues(collectJsonLdNodes(localBusinessJsonLd())),
+		[],
+	)
+	assert.equal(EXPECTED_OPENING_HOURS, "Mo-Fr 09:00-17:00")
+	assert.ok(
+		jsonLdOpeningHoursIssues([
+			{ "@type": "Plumber", openingHours: "Mo-Su 00:00-24:00" },
+		]).some((issue) => issue.includes("Mo-Su")),
+	)
+	assert.ok(
+		jsonLdOpeningHoursIssues([
+			{
+				"@type": "OpeningHoursSpecification",
+				dayOfWeek: "Saturday",
+				opens: "09:00",
+				closes: "17:00",
+			},
+		]).some((issue) => issue.includes("Saturday")),
+	)
+})
+
+test("same-page JSON-LD @id pointers must resolve", () => {
+	const url = "https://www.wadesplumbingandseptic.com/a-guide"
+	assert.deepEqual(
+		jsonLdBrokenSamePageIdIssues(
+			[
+				{
+					"@type": ["BlogPosting", "Article"],
+					"@id": `${url}#article`,
+					author: { "@id": businessId },
+					publisher: { "@id": businessId },
+					video: { "@id": `${url}#video` },
+				},
+				{
+					"@type": "VideoObject",
+					"@id": `${url}#video`,
+					name: "Walkthrough",
+				},
+			],
+			"/a-guide",
+		),
+		[],
+	)
+	assert.ok(
+		jsonLdBrokenSamePageIdIssues(
+			[
+				{
+					"@type": ["BlogPosting", "Article"],
+					"@id": `${url}#article`,
+					video: { "@id": `${url}#video` },
+				},
+			],
+			"/a-guide",
+		).some((issue) => issue.includes("#video")),
 	)
 })
 

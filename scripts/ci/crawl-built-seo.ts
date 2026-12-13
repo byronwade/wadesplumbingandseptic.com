@@ -28,6 +28,7 @@ import {
 import { listedServicePages } from "../../lib/service-listings"
 import { serviceAreaLocations } from "../../lib/service-areas"
 import { jsonLdBusinessFactIssues } from "./business-facts"
+import { freshPagePathnames, minFreshPageInbound } from "./fresh-pages"
 import {
 	INTER_FONT_PATH,
 	blockingScriptSrcs,
@@ -78,6 +79,7 @@ const requiredBots = [
 	"Perplexity-User",
 	"ClaudeBot",
 	"Claude-SearchBot",
+	"Claude-User",
 	"Google-Extended",
 	"Applebot-Extended",
 	"Bingbot",
@@ -962,6 +964,22 @@ async function main() {
 			if (posting["@id"] !== `${expectedUrl}${pathname}#article`) {
 				issues.push(`${pathname}: BlogPosting @id ${String(posting["@id"])}`)
 			}
+			for (const field of ["author", "publisher"] as const) {
+				const value = posting[field]
+				const id =
+					typeof value === "string"
+						? value
+						: value &&
+							  typeof value === "object" &&
+							  !Array.isArray(value) &&
+							  typeof (value as JsonLdNode)["@id"] === "string"
+							? ((value as JsonLdNode)["@id"] as string)
+							: ""
+				if (id !== `${expectedUrl}/#business`)
+					issues.push(
+						`${pathname}: BlogPosting ${field} ${id || "(missing)"} is not ${expectedUrl}/#business`,
+					)
+			}
 		}
 		if (
 			!quoteEmailConfigured() &&
@@ -1465,6 +1483,13 @@ async function main() {
 		const sources = inbound.get(pathname)
 		if (!sources || sources.size === 0) {
 			issues.push(`${pathname}: no crawlable inbound <a href> from other pages`)
+		} else if (
+			(freshPagePathnames as readonly string[]).includes(pathname) &&
+			sources.size < minFreshPageInbound
+		) {
+			issues.push(
+				`${pathname}: ${sources.size} inbound pages (need ${minFreshPageInbound})`,
+			)
 		}
 	}
 

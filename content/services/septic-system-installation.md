@@ -111,6 +111,8 @@ The homeowner checklist for photos, access, and records is in [how to prepare fo
 - Your engineer's or designer's name, if you already have one
 - Photos of the tank area, drainfield, driveway, and equipment access
 
+For what the crew does on the lot after the permit is issued, see [what happens during a septic installation](/septic-installation-day-santa-cruz).
+
 Call [831.225.4344](tel:+18312254344) Monday to Friday, 9:00 AM to 5:00 PM (closed Saturday and Sunday), or [Get a Free Quote](/contact#quote).
 
 ## Frequently Asked Questions

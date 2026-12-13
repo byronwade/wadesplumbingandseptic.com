@@ -32,6 +32,7 @@ import {
 import { relatedTownsFor } from "../../lib/related-towns"
 import { serviceAreaLocations } from "../../lib/service-areas"
 import { townGuideLinks } from "../../lib/town-page-links"
+import { freshPagePathnames, minFreshPageInbound } from "./fresh-pages"
 
 const postsDir = path.join("content", "posts")
 const servicesDir = path.join("content", "services")
@@ -407,6 +408,33 @@ test("indexable money pages are not markdown orphans", () => {
 		(href) => (inbound.get(href) ?? []).length < 1,
 	)
 	assert.deepEqual(missing, [])
+})
+
+test("fresh local and Expert Tips pages have two unique inbound markdown links", () => {
+	const inbound = new Map<string, Set<string>>()
+	function add(href: string, from: string) {
+		const sources = inbound.get(href) ?? new Set()
+		sources.add(from)
+		inbound.set(href, sources)
+	}
+	for (const file of walkMarkdown("content")) {
+		for (const href of markdownHrefs(file)) add(href, file)
+	}
+
+	const thin = freshPagePathnames.filter((href) => {
+		const sources = inbound.get(href)
+		return !sources || sources.size < minFreshPageInbound
+	})
+	assert.deepEqual(
+		thin,
+		[],
+		thin
+			.map(
+				(href) =>
+					`${href} inbound ${inbound.get(href)?.size ?? 0} (need ${minFreshPageInbound})`,
+			)
+			.join("; "),
+	)
 })
 
 test("town hubs keep 2 to 4 homeowner guide links", () => {
