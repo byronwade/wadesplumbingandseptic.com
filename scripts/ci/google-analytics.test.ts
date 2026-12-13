@@ -9,6 +9,7 @@ import { GoogleAnalytics } from "../../components/google-analytics"
 import { contactInfo } from "../../lib/contact"
 import {
 	DEFAULT_GA_MEASUREMENT_ID,
+	gaBootScript,
 	gaLoaderSrc,
 	htmlIncludesGa4Tag,
 	resolveGaMeasurementId,
@@ -49,12 +50,26 @@ test("rendered GoogleAnalytics includes the async gtag loader and measurement ID
 		`expected GA4 tag in rendered layout, got: ${html}`,
 	)
 	assert.ok(html.includes(gaLoaderSrc(DEFAULT_GA_MEASUREMENT_ID)), html)
-	assert.match(
+	assert.doesNotMatch(
 		html,
-		/<script async="" src="https:\/\/www\.googletagmanager\.com\/gtag\/js\?id=G-0XZEMVRJF1"/,
+		/<script[^>]+src="https:\/\/www\.googletagmanager\.com\/gtag\/js\?id=G-0XZEMVRJF1"/,
 	)
 	assert.doesNotMatch(html, /beforeInteractive/)
 	assert.match(html, /gtag\('config','G-0XZEMVRJF1'\)/)
+	assert.match(html, /pointerdown/)
+	assert.match(html, /'click'/)
+	assert.doesNotMatch(html, /requestIdleCallback/)
+})
+
+test("gaBootScript queues config and defers the gtag.js download", () => {
+	const boot = gaBootScript(DEFAULT_GA_MEASUREMENT_ID)
+	assert.match(boot, /gtag\('config','G-0XZEMVRJF1'\)/)
+	assert.ok(boot.includes(gaLoaderSrc(DEFAULT_GA_MEASUREMENT_ID)))
+	assert.match(boot, /pointerdown/)
+	assert.match(boot, /'click'/)
+	assert.doesNotMatch(boot, /,'scroll'/)
+	assert.doesNotMatch(boot, /requestIdleCallback/)
+	assert.doesNotMatch(boot, /beforeInteractive/)
 })
 
 test("htmlIncludesGa4Tag fails when the loader or ID is missing", () => {
