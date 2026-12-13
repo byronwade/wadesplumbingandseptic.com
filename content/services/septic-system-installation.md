@@ -8,7 +8,7 @@ order: 18
 featured: true
 image: /images/work/engineered-septic-hero.webp
 imageAlt: New septic system installation
-updated: "2026-12-04"
+updated: "2026-12-13"
 ---
 
 Wade's Plumbing & Septic installs new and replacement septic systems for Santa Cruz County homes, including [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services), [Capitola](/service-area/capitola-ca-plumbing-septic-services), [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services), [Watsonville](/service-area/watsonville-ca-plumbing-septic-services), and [Aptos](/service-area/aptos-ca-plumbing-septic-services), plus selected nearby foothill addresses. Coverage in [Los Gatos](/service-area/los-gatos-ca-plumbing-septic-services) and [Saratoga](/service-area/saratoga-ca-plumbing-septic-services) is address-specific (generally west of Highway 101). Call with the street address to confirm. We install conventional systems where they fit and enhanced or engineered systems when slope, soil, or setbacks require them. Perc tests and the design come from your engineer or another qualified professional. Wade's installs to that permitted plan. Wade's does not pump tanks. Quotes are free, and the price is a flat rate quoted on site.
@@ -102,7 +102,7 @@ Wade's coordinates the installation work we do so it matches the permitted plan.
 
 Quotes are free. Flat-rate pricing, quoted on site before work begins. Scope depends on system type, site access, soils, and county review.
 
-Have as much of this as you can before you call:
+The homeowner checklist for photos, access, and records is in [how to prepare for a quote visit](/how-to-prepare-for-a-quote-visit-santa-cruz). Have as much of this as you can before you call:
 
 - Street address (needed to confirm service area, including selected Los Gatos and Saratoga addresses)
 - Whether this is a failed field, a new build, a rebuild, a sale, or an addition or ADU
