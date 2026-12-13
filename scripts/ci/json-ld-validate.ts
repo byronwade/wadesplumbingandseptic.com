@@ -417,7 +417,12 @@ export function jsonLdRequiredFieldIssues(
 		}
 
 		if (types.includes("VideoObject")) {
-			for (const field of ["name", "thumbnailUrl", "uploadDate"] as const) {
+			for (const field of [
+				"name",
+				"thumbnailUrl",
+				"uploadDate",
+				"duration",
+			] as const) {
 				if (!hasField(node, field)) issues.push(`${here}: missing ${field}`)
 			}
 		}

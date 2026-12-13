@@ -11,6 +11,7 @@ export const bannedPublicPhrases = [
 	"Fast response",
 	"Need Help Now",
 	"Act Now",
+	"master plumber",
 ] as const
 
 const bannedSchemaKeys =
@@ -116,7 +117,14 @@ export function businessFactIssues(source: string): string[] {
 	) {
 		issues.push("unverified certification")
 	}
-	if (/\bdecades of experience\b/i.test(text)) {
+	if (/\bmaster plumbers?\b/i.test(text)) {
+		issues.push("unverified credential")
+	}
+	if (
+		/\bdecades of experience\b|\b\d{2,}\+?\s+years(?:\s+of)?\s+experience\b|\byears in business\b/i.test(
+			text,
+		)
+	) {
 		issues.push("unverified years claim")
 	}
 	if (

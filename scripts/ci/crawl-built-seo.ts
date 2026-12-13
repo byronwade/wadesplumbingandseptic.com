@@ -16,7 +16,7 @@ import {
 	selectIndexableGuides,
 	selectRecentGuides,
 } from "../../lib/llms"
-import { weekdayHoursPhrase } from "../../lib/public-facts"
+import { freeQuoteHref, weekdayHoursPhrase } from "../../lib/public-facts"
 import { quoteEmailConfigured } from "../../lib/quote-request"
 import {
 	META_DESCRIPTION_MAX,
@@ -1181,7 +1181,18 @@ async function main() {
 				issues.push(`${pathname}: missing CSLB license in the top summary`)
 		}
 
-		for (const link of extractLinks(body)) {
+		const pageLinks = extractLinks(body)
+		const hrefs = pageLinks.map((link) => link.href)
+		if (!hrefs.some((href) => href === expectedTel))
+			issues.push(`${pathname}: missing Call CTA ${expectedTel}`)
+		if (
+			!hrefs.some(
+				(href) => href === freeQuoteHref || href.endsWith(freeQuoteHref),
+			)
+		)
+			issues.push(`${pathname}: missing Get a Free Quote CTA ${freeQuoteHref}`)
+
+		for (const link of pageLinks) {
 			const classified = classifyHref(link.href)
 			const looksLikeCall =
 				classified.kind === "tel" ||
