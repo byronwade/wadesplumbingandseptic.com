@@ -1,3 +1,4 @@
+import { trackLeadHref } from "@/lib/ga-lead-events"
 import { freeQuoteHash, freeQuoteHref, freeQuotePath } from "@/lib/public-facts"
 
 export function isModifiedClick(event: {
@@ -55,7 +56,16 @@ export function handleQuoteCtaClick(event: {
  * /contact, so scroll first and only push when that is not possible.
  */
 export function followQuoteHref(href: string, push: (href: string) => void) {
+	trackLeadHref(href)
 	if (href === freeQuoteHref && scrollToQuoteForm()) return
+	const colon = href.indexOf(":")
+	const protocol = colon === -1 ? "" : href.slice(0, colon).toLowerCase()
+	if (protocol === "tel" || protocol === "mailto") {
+		if (typeof window !== "undefined" && window.location) {
+			window.location.href = href
+		}
+		return
+	}
 	push(href)
 }
 
@@ -64,11 +74,12 @@ export function followQuoteHref(href: string, push: (href: string) => void) {
  * When search is already on /contact, wait for that close, then scroll.
  */
 export function beginQuoteOverlayNav(href: string) {
-	return (
+	const match =
 		href === freeQuoteHref &&
 		typeof window !== "undefined" &&
 		window.location.pathname === freeQuotePath
-	)
+	if (match) trackLeadHref(href)
+	return match
 }
 
 export function completeQuoteOverlayNav(event: { preventDefault: () => void }) {

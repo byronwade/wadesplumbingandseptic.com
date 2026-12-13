@@ -208,6 +208,18 @@ test("sendGaLeadEvent uses a beacon for quote CTA clicks", () => {
 	])
 })
 
+test("search and command menu quote actions go through followQuoteHref", () => {
+	const search = readFileSync(
+		join(root, "components/global-search.tsx"),
+		"utf8",
+	)
+	const menu = readFileSync(join(root, "components/command-menu.tsx"), "utf8")
+	const quoteNav = readFileSync(join(root, "lib/quote-nav.ts"), "utf8")
+	assert.match(search, /followQuoteHref/)
+	assert.match(menu, /followQuoteHref/)
+	assert.match(quoteNav, /trackLeadHref/)
+})
+
 test("quote form fires generate_lead only after a successful API response", () => {
 	const source = readFileSync(join(root, "components/quote-form.tsx"), "utf8")
 	assert.match(source, /from "@\/lib\/ga-lead-events"/)

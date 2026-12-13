@@ -112,9 +112,16 @@ export function sendGaLeadEvent(event: GaLeadEvent) {
 	}
 }
 
+/** Search, command menu, and other non-anchor navigations. */
+export function trackLeadHref(href: string) {
+	const lead = leadEventFromAnchorHref(href)
+	if (lead) sendGaLeadEvent(lead)
+}
+
 /**
- * One delegated listener for tel, mailto, /review, and quote form submits.
- * Returns a cleanup function.
+ * One delegated listener for tel, mailto, /review, quote CTAs, and quote
+ * form submits. Search quote actions also call trackLeadHref. Returns a
+ * cleanup function.
  */
 export function bindGaLeadEvents(root: ParentNode = document) {
 	function onClick(event: Event) {

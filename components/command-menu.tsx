@@ -82,10 +82,6 @@ export function CommandMenuDialog({
 	const go = React.useCallback(
 		(href: string) => {
 			handleOpenChange(false)
-			if (href.startsWith("tel:")) {
-				window.location.href = href
-				return
-			}
 			if (beginQuoteOverlayNav(href)) {
 				pendingQuote.current = true
 				return
