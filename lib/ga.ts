@@ -23,7 +23,7 @@ export function gaLoaderSrc(measurementId = resolveGaMeasurementId()) {
  */
 export function gaBootScript(measurementId = resolveGaMeasurementId()) {
 	const src = gaLoaderSrc(measurementId)
-	return `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${measurementId}');(function(src){function load(){if(window.__ga4loaded)return;window.__ga4loaded=1;var s=document.createElement('script');s.src=src;s.async=true;document.head.appendChild(s)}var ev=['pointerdown','keydown','scroll','touchstart'];for(var i=0;i<ev.length;i++)addEventListener(ev[i],load,{once:true,passive:true})})('${src}')`
+	return `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${measurementId}');(function(src){function load(){if(window.__ga4loaded)return;window.__ga4loaded=1;var s=document.createElement('script');s.src=src;s.async=true;document.head.appendChild(s)}var ev=['pointerdown','keydown','touchstart','click'];for(var i=0;i<ev.length;i++)addEventListener(ev[i],load,{once:true,passive:true})})('${src}')`
 }
 
 /** True when rendered HTML includes the GA4 measurement ID and gtag loader. */

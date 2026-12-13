@@ -57,6 +57,7 @@ test("rendered GoogleAnalytics includes the async gtag loader and measurement ID
 	assert.doesNotMatch(html, /beforeInteractive/)
 	assert.match(html, /gtag\('config','G-0XZEMVRJF1'\)/)
 	assert.match(html, /pointerdown/)
+	assert.match(html, /'click'/)
 	assert.doesNotMatch(html, /requestIdleCallback/)
 })
 
@@ -65,6 +66,8 @@ test("gaBootScript queues config and defers the gtag.js download", () => {
 	assert.match(boot, /gtag\('config','G-0XZEMVRJF1'\)/)
 	assert.ok(boot.includes(gaLoaderSrc(DEFAULT_GA_MEASUREMENT_ID)))
 	assert.match(boot, /pointerdown/)
+	assert.match(boot, /'click'/)
+	assert.doesNotMatch(boot, /,'scroll'/)
 	assert.doesNotMatch(boot, /requestIdleCallback/)
 	assert.doesNotMatch(boot, /beforeInteractive/)
 })

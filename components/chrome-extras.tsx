@@ -23,7 +23,11 @@ export function ChromeExtras() {
 		if (!onVercel) return
 
 		const load = () => setReady(true)
-		const events = ["pointerdown", "keydown", "scroll", "touchstart"] as const
+		if (navigator.userActivation?.hasBeenActive) {
+			load()
+			return
+		}
+		const events = ["pointerdown", "keydown", "touchstart", "click"] as const
 		for (const event of events) {
 			window.addEventListener(event, load, { once: true, passive: true })
 		}
