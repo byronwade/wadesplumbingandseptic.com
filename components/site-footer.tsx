@@ -114,7 +114,7 @@ export function SiteFooter() {
 							{socialLinks.map((item) => (
 								<a
 									aria-label={item.label}
-									className="focus-visible:ring-ring grid size-10 place-items-center rounded-md bg-white/8 opacity-80 transition-opacity outline-none hover:opacity-100 focus-visible:ring-2"
+									className="focus-visible:ring-ring grid size-11 place-items-center rounded-md bg-white/8 opacity-80 transition-opacity outline-none hover:opacity-100 focus-visible:ring-2"
 									href={item.href}
 									key={item.label}
 									rel="noopener noreferrer"
@@ -137,21 +137,21 @@ export function SiteFooter() {
 					<div className="flex flex-wrap gap-x-6 gap-y-2">
 						<Link
 							prefetch={false}
-							className="hover:text-on-dark transition-colors"
+							className="hover:text-on-dark inline-flex min-h-11 items-center transition-colors"
 							href="/privacy-policy"
 						>
 							Privacy Policy
 						</Link>
 						<Link
 							prefetch={false}
-							className="hover:text-on-dark transition-colors"
+							className="hover:text-on-dark inline-flex min-h-11 items-center transition-colors"
 							href="/terms-of-service"
 						>
 							Terms
 						</Link>
 						<Link
 							prefetch={false}
-							className="hover:text-on-dark transition-colors"
+							className="hover:text-on-dark inline-flex min-h-11 items-center transition-colors"
 							href="/sitemap.xml"
 						>
 							Sitemap
@@ -207,7 +207,7 @@ function FooterColumn({
 	return (
 		<div>
 			<h2 className="spec-label text-primary-bright">{title}</h2>
-			<ul className="text-on-dark-muted mt-5 space-y-1 text-sm">
+			<ul className="text-on-dark-muted mt-3 text-sm">
 				{links.map((link) => (
 					<li key={link.href}>
 						<Link

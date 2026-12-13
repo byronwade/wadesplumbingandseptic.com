@@ -14,7 +14,7 @@ export function SiteHeader() {
 					<OfficeHoursStatus />
 					<Link
 						prefetch={false}
-						className="hover:text-on-dark transition-colors"
+						className="hover:text-on-dark hidden max-w-md truncate transition-colors lg:inline"
 						href="/service-areas"
 					>
 						{siteConfig.serviceArea}

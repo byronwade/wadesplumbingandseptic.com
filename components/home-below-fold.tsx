@@ -147,7 +147,7 @@ export function HomeBelowFold() {
 								</span>
 								<Link
 									prefetch={false}
-									className="text-primary inline-flex shrink-0 items-center gap-1.5 text-[0.8125rem] font-semibold"
+									className="text-primary inline-flex min-h-11 shrink-0 items-center gap-1.5 text-[0.8125rem] font-semibold"
 									href="/service-category/septic"
 								>
 									Septic work
@@ -271,7 +271,7 @@ export function HomeBelowFold() {
 									</ul>
 									<Link
 										prefetch={false}
-										className="text-primary border-border mt-auto inline-flex items-center gap-1.5 border-t pt-4 text-sm font-semibold hover:underline"
+										className="text-primary border-border mt-auto inline-flex min-h-11 items-center gap-1.5 border-t pt-4 text-sm font-semibold hover:underline"
 										href={group.href as Route}
 									>
 										{group.linkLabel}

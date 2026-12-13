@@ -33,7 +33,7 @@ export function ContactLead({
 	return (
 		<section
 			aria-labelledby="quote-heading"
-			className="container-shell section-y-tight pb-[calc(var(--space-section-y-tight)+var(--call-bar-h))]"
+			className="container-shell pt-6 pb-[calc(var(--space-section-y-tight)+var(--call-bar-h))] sm:pt-8 lg:pt-[var(--space-section-y-tight)]"
 			id={freeQuoteHash}
 		>
 			<QuoteHashFocus />
@@ -48,7 +48,7 @@ export function ContactLead({
 							Name, phone, and a short note. We follow up during office hours.
 							Call{" "}
 							<ProtectedContactLink
-								className="text-foreground font-semibold whitespace-nowrap underline underline-offset-4"
+								className="text-foreground inline-flex min-h-11 items-center font-semibold whitespace-nowrap underline underline-offset-4"
 								kind="phone"
 							>
 								{contactInfo.phoneDisplay}
@@ -64,7 +64,7 @@ export function ContactLead({
 						<p className="type-lead">
 							Call{" "}
 							<ProtectedContactLink
-								className="text-foreground font-semibold whitespace-nowrap underline underline-offset-4"
+								className="text-foreground inline-flex min-h-11 items-center font-semibold whitespace-nowrap underline underline-offset-4"
 								kind="phone"
 							>
 								{contactInfo.phoneDisplay}

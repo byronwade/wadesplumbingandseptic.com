@@ -35,6 +35,7 @@ const valid = {
 	name: "Alex Rivera",
 	phone: "831.225.0000",
 	email: "alex@example.com",
+	address: "123 Pine Street",
 	town: "felton",
 	message: "Slow kitchen drain and a septic alarm light.",
 }
@@ -54,7 +55,9 @@ test("a complete request maps the town slug and keeps the note", () => {
 	assert.equal(parsed.spam, false)
 	assert.equal(parsed.value.town, "Felton")
 	assert.equal(parsed.value.email, "alex@example.com")
+	assert.equal(parsed.value.address, "123 Pine Street")
 	assert.match(formatQuoteEmail(parsed.value), /Slow kitchen drain/)
+	assert.match(formatQuoteEmail(parsed.value), /123 Pine Street/)
 })
 
 test("unknown towns are dropped instead of blocking the request", () => {
@@ -84,6 +87,34 @@ test("email is optional, and a bad address is rejected", () => {
 	assert.equal(bad.ok, false)
 	if (bad.ok) return
 	assert.ok(bad.errors.email)
+})
+
+test("street address is optional, and a URL is rejected", () => {
+	const blank = parseQuoteRequest({ ...valid, address: "" }, towns)
+	assert.equal(blank.ok, true)
+	if (blank.ok) assert.equal(blank.value.address, "")
+	const omitted = parseQuoteRequest(
+		{
+			name: valid.name,
+			phone: valid.phone,
+			email: valid.email,
+			town: valid.town,
+			message: valid.message,
+		},
+		towns,
+	)
+	assert.equal(omitted.ok, true)
+	if (omitted.ok) {
+		assert.equal(omitted.value.address, "")
+		assert.match(formatQuoteEmail(omitted.value), /Address: \(not provided\)/)
+	}
+	const bad = parseQuoteRequest(
+		{ ...valid, address: "https://spam.test" },
+		towns,
+	)
+	assert.equal(bad.ok, false)
+	if (bad.ok) return
+	assert.ok(bad.errors.address)
 })
 
 test("a filled honeypot is marked spam without failing validation", () => {

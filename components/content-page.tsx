@@ -198,11 +198,13 @@ export function ContentPage({
 			{isPost ? <PageViewTracker kind="tip" slug={document.slug} /> : null}
 			<ContentHero
 				breadcrumbs={heroCrumbsFromTrail(breadcrumbs)}
+				compact={document.slug === "contact"}
 				description={document.description}
 				eyebrow={document.eyebrow ?? document.category}
 				image={document.image}
 				imageAlt={document.imageAlt}
 				meta={articleMeta}
+				showActions={document.slug !== "contact"}
 				title={document.heroTitle ?? document.title}
 				variant={isPost ? "article" : "page"}
 			/>
