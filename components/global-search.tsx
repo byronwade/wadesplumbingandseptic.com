@@ -252,10 +252,6 @@ export function GlobalSearch({
 		setActiveIndex(0)
 		setError(null)
 		onOpenChange(false)
-		if (hit.href.startsWith("tel:")) {
-			window.location.href = hit.href
-			return
-		}
 		if (beginQuoteOverlayNav(hit.href)) {
 			pendingQuote.current = true
 			return

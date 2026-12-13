@@ -219,6 +219,60 @@ test("followQuoteHref pushes the quote hash when the form is not on this page", 
 	assert.deepEqual(pushed, ["/services"])
 })
 
+test("followQuoteHref records quote and call actions for search", () => {
+	const calls: unknown[][] = []
+	const runtime = globalThis as unknown as {
+		window?: {
+			gtag?: (...args: unknown[]) => void
+			location?: { pathname: string; hash: string }
+		}
+	}
+	const previous = runtime.window
+	runtime.window = {
+		gtag: (...args: unknown[]) => {
+			calls.push(args)
+		},
+		location: { pathname: "/", hash: "" },
+	}
+	try {
+		followQuoteHref(freeQuoteHref, () => {})
+		followQuoteHref(contactInfo.phoneHref, () => {})
+		followQuoteHref("/services", () => {})
+	} finally {
+		runtime.window = previous
+	}
+	assert.deepEqual(calls, [
+		["event", "generate_lead", { method: "quote", transport_type: "beacon" }],
+		["event", "phone_call_click", { transport_type: "beacon" }],
+	])
+})
+
+test("same-page search quote overlay still records generate_lead", () => {
+	const calls: unknown[][] = []
+	const runtime = globalThis as unknown as {
+		window?: {
+			gtag?: (...args: unknown[]) => void
+			location?: { pathname: string }
+		}
+	}
+	const previous = runtime.window
+	runtime.window = {
+		gtag: (...args: unknown[]) => {
+			calls.push(args)
+		},
+		location: { pathname: "/contact" },
+	}
+	try {
+		assert.equal(beginQuoteOverlayNav(freeQuoteHref), true)
+		assert.equal(beginQuoteOverlayNav("/services"), false)
+	} finally {
+		runtime.window = previous
+	}
+	assert.deepEqual(calls, [
+		["event", "generate_lead", { method: "quote", transport_type: "beacon" }],
+	])
+})
+
 test("quote overlay nav waits for the contact page window", () => {
 	assert.equal(beginQuoteOverlayNav(freeQuoteHref), false)
 	assert.equal(beginQuoteOverlayNav("/services"), false)

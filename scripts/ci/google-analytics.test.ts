@@ -21,6 +21,7 @@ import {
 	sendGaLeadEvent,
 	type GaLeadEvent,
 } from "../../lib/ga-lead-events"
+import { freeQuoteHref } from "../../lib/public-facts"
 import { siteConfig } from "../../lib/site"
 
 const root = join(__dirname, "../..")
@@ -56,19 +57,21 @@ test("rendered GoogleAnalytics includes the async gtag loader and measurement ID
 	)
 	assert.doesNotMatch(html, /beforeInteractive/)
 	assert.match(html, /gtag\('config','G-0XZEMVRJF1'\)/)
+	assert.match(html, /requestIdleCallback/)
+	assert.match(html, /addEventListener\('load'/)
 	assert.match(html, /pointerdown/)
 	assert.match(html, /'click'/)
-	assert.doesNotMatch(html, /requestIdleCallback/)
 })
 
-test("gaBootScript queues config and defers the gtag.js download", () => {
+test("gaBootScript queues config and loads gtag.js after idle or first input", () => {
 	const boot = gaBootScript(DEFAULT_GA_MEASUREMENT_ID)
 	assert.match(boot, /gtag\('config','G-0XZEMVRJF1'\)/)
 	assert.ok(boot.includes(gaLoaderSrc(DEFAULT_GA_MEASUREMENT_ID)))
+	assert.match(boot, /requestIdleCallback/)
+	assert.match(boot, /addEventListener\('load'/)
 	assert.match(boot, /pointerdown/)
 	assert.match(boot, /'click'/)
 	assert.doesNotMatch(boot, /,'scroll'/)
-	assert.doesNotMatch(boot, /requestIdleCallback/)
 	assert.doesNotMatch(boot, /beforeInteractive/)
 })
 
@@ -107,6 +110,14 @@ test("delegated lead events cover tel, mailto, /review, and the quote form", () 
 	assert.deepEqual(
 		leadEventFromAnchorHref(`${siteConfig.url}/review?source=footer`),
 		{ name: "generate_lead", params: { method: "review" } },
+	)
+	assert.deepEqual(leadEventFromAnchorHref(freeQuoteHref), {
+		name: "generate_lead",
+		params: { method: "quote" },
+	})
+	assert.deepEqual(
+		leadEventFromAnchorHref(`${siteConfig.url}${freeQuoteHref}`),
+		{ name: "generate_lead", params: { method: "quote" } },
 	)
 	assert.deepEqual(leadEventFromFormAction("/api/quote"), {
 		name: "generate_lead",
@@ -168,9 +179,45 @@ test("sendGaLeadEvent forwards names and method only", () => {
 		runtime.window = previous
 	}
 	assert.deepEqual(calls, [
-		["event", "phone_call_click"],
-		["event", "generate_lead", { method: "form" }],
+		["event", "phone_call_click", { transport_type: "beacon" }],
+		["event", "generate_lead", { method: "form", transport_type: "beacon" }],
 	])
+})
+
+test("sendGaLeadEvent uses a beacon for quote CTA clicks", () => {
+	const calls: unknown[][] = []
+	const runtime = globalThis as unknown as {
+		window?: { gtag?: (...args: unknown[]) => void }
+	}
+	const previous = runtime.window
+	runtime.window = {
+		gtag: (...args: unknown[]) => {
+			calls.push(args)
+		},
+	}
+	try {
+		sendGaLeadEvent({
+			name: "generate_lead",
+			params: { method: "quote" },
+		})
+	} finally {
+		runtime.window = previous
+	}
+	assert.deepEqual(calls, [
+		["event", "generate_lead", { method: "quote", transport_type: "beacon" }],
+	])
+})
+
+test("search and command menu quote actions go through followQuoteHref", () => {
+	const search = readFileSync(
+		join(root, "components/global-search.tsx"),
+		"utf8",
+	)
+	const menu = readFileSync(join(root, "components/command-menu.tsx"), "utf8")
+	const quoteNav = readFileSync(join(root, "lib/quote-nav.ts"), "utf8")
+	assert.match(search, /followQuoteHref/)
+	assert.match(menu, /followQuoteHref/)
+	assert.match(quoteNav, /trackLeadHref/)
 })
 
 test("quote form fires generate_lead only after a successful API response", () => {
