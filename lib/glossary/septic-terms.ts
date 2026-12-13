@@ -6,7 +6,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Advanced Treatment Unit",
 		alsoKnownAs: ["ATU", "Secondary Treatment Unit"],
 		shortDefinition:
-			"A septic component that treats wastewater beyond primary settling, producing cleaner effluent before it reaches soil dispersal.",
+			"A septic component that treats wastewater beyond primary settling. It produces cleaner effluent before that liquid reaches soil dispersal.",
 		definition:
 			"An advanced treatment unit adds a secondary treatment stage after the septic tank. Aerobic bacteria, filters, or other processes reduce organic matter, pathogens, and sometimes nutrients in the effluent.\n\nThese units are common where standard drain fields cannot meet local water quality goals. They require regular maintenance, electrical power, and monitoring to stay in compliance.",
 		localContext:
@@ -30,7 +30,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Aerobic Treatment Unit",
 		alsoKnownAs: ["ATU"],
 		shortDefinition:
-			"A tank or chamber that uses oxygen-fed bacteria to break down wastewater after septic tank settling, producing clearer effluent for dispersal.",
+			"A tank or chamber that uses oxygen-fed bacteria to break down wastewater after septic tank settling. It produces clearer effluent for dispersal.",
 		definition:
 			"An aerobic treatment unit pumps air into a treatment chamber so aerobic bacteria digest organic waste more thoroughly than in a standard anaerobic tank. The result is clearer effluent with fewer solids and pathogens.\n\nATUs include blowers, diffusers, and often an alarm when airflow or power fails. They are a type of advanced treatment used when site conditions limit a basic drain field.",
 		localContext:
@@ -54,7 +54,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Alarm Float Switch",
 		alsoKnownAs: ["High-water alarm float"],
 		shortDefinition:
-			"A float sensor installed in a pump tank or aerobic unit that triggers a visual or audible alarm when effluent rises above a safe operating level.",
+			"A float sensor installed in a pump tank or aerobic unit. It triggers a visual or audible alarm when effluent rises above a safe operating level.",
 		definition:
 			"An alarm float switch sits at a set height inside a pump chamber or treatment tank. When effluent rises too high, the float closes a circuit and activates a visual or audible alarm, often at the house or panel.\n\nHigh water usually means a failed pump, clogged line, saturated drain field, or electrical problem. The alarm is a warning to stop heavy water use and call for service before a backup occurs.",
 		localContext:
@@ -78,7 +78,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Alternative Septic System",
 		alsoKnownAs: ["Non-standard septic system"],
 		shortDefinition:
-			"Any county-approved onsite wastewater design beyond a basic tank and gravity drain field, including mounds, aerobic units, sand filters, and dosing.",
+			"Any county-approved onsite wastewater design beyond a basic tank and gravity drain field. Mounds, aerobic units, sand filters, and dosing qualify.",
 		definition:
 			"Alternative septic systems use engineered components to treat or disperse effluent where conventional trenches are not suitable. Examples include mound systems, pressure dosing, sand filters, and aerobic treatment units.\n\nThese designs follow stricter permitting, construction, and maintenance rules. They are chosen for tight lots, poor soils, high groundwater, or sensitive watersheds.",
 		localContext:
@@ -102,7 +102,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Baffle",
 		alsoKnownAs: ["Tank baffle", "Tees and baffles"],
 		shortDefinition:
-			"An internal wall or tee inside a septic tank that directs flow and keeps floating scum and settled sludge from passing through the outlet pipe.",
+			"An internal wall or tee inside a septic tank that directs flow. It keeps floating scum and settled sludge from passing through the outlet pipe.",
 		definition:
 			"Inlet and outlet baffles slow incoming wastewater and block floating scum and settled sludge from passing into the drain field. Concrete, plastic, or PVC tees perform the same job at the pipe connections.\n\nBroken or missing baffles let solids carry over into effluent lines, which clogs filters, distribution boxes, and soil absorption areas. Inspection during pumping is the best time to check baffle condition.",
 		localContext:
@@ -126,7 +126,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Biomat",
 		alsoKnownAs: ["Biological mat"],
 		shortDefinition:
-			"A thin biological layer that forms at the soil interface in a drain field and regulates how quickly and evenly septic effluent absorbs into the ground.",
+			"A thin biological layer that forms at the soil interface in a drain field. It regulates how quickly and evenly septic effluent absorbs into the ground.",
 		definition:
 			"Biomat is a gel-like layer of microorganisms and fine solids that builds at the bottom of trenches or chambers where effluent meets soil. A healthy biomat slows infiltration enough to treat pathogens and organics.\n\nIf too many solids reach the field, the biomat thickens and the soil stops accepting water. That leads to surfacing effluent, odors, and system failure.",
 		localContext:
@@ -150,7 +150,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Cesspool",
 		alsoKnownAs: ["Cess pit"],
 		shortDefinition:
-			"An older onsite pit that holds raw wastewater with little separation or treatment, unlike a modern septic tank paired with a dedicated drain field.",
+			"An older onsite pit that holds raw wastewater with little separation or treatment. A modern septic tank paired with a dedicated drain field is different.",
 		definition:
 			"A cesspool is a lined or unlined excavation that collects sewage directly in the ground. Liquids and solids often share the same space, with limited separation and no dedicated soil treatment area.\n\nCesspools are obsolete under modern codes and pose groundwater and surface water risks. Many must be upgraded, abandoned, or replaced with a permitted septic system when properties change use or fail inspection.",
 		localContext:
@@ -174,7 +174,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Chamber System",
 		alsoKnownAs: ["Leaching chamber", "Plastic chamber drain field"],
 		shortDefinition:
-			"A drain field built with open-bottom plastic chambers instead of traditional pipe-and-gravel trenches to store and disperse effluent into native soil.",
+			"A drain field built with open-bottom plastic chambers instead of pipe-and-gravel trenches. Chambers store and disperse effluent into native soil.",
 		definition:
 			"Chamber systems use arched plastic units buried in trenches to hold effluent against the soil bottom. They replace traditional perforated pipe and stone while providing storage and equal contact area.\n\nChambers can shorten installation time and work on some sites with limited aggregate. The soil beneath the chamber still must meet percolation and separation requirements.",
 		localContext:
@@ -198,7 +198,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Conventional Septic System",
 		alsoKnownAs: ["Standard septic system"],
 		shortDefinition:
-			"A septic tank paired with a gravity-fed drain field that treats household wastewater through settling in the tank and absorption in the soil.",
+			"A septic tank paired with a gravity-fed drain field. Household wastewater settles in the tank, then the soil absorbs the clarified liquid.",
 		definition:
 			"A conventional system sends wastewater to a septic tank where solids settle and scum floats. Clarified effluent flows by gravity to perforated pipes in a drain field, where soil completes treatment.\n\nThese systems work on sites with suitable soil depth, percolation rates, and setbacks from wells and waterways. They remain the baseline design where local codes and site tests allow.",
 		localContext:
@@ -222,7 +222,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Distribution Box",
 		alsoKnownAs: ["D-box", "Drop box"],
 		shortDefinition:
-			"A small buried vault between the septic tank and leach lines that splits effluent evenly among multiple drain field trenches in a gravity system.",
+			"A small buried vault between the septic tank and leach lines. It splits effluent evenly among multiple drain field trenches in a gravity system.",
 		definition:
 			"The distribution box sits between the outlet pipe and the leach lines. Internal partitions or outlets aim to send equal flow to each trench so one line does not take all the effluent.\n\nA tilted, cracked, or clogged box causes uneven loading, which saturates one trench while others dry out. Leveling and cleaning the box can extend field life when caught early.",
 		localContext:
@@ -246,7 +246,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Dosing System",
 		alsoKnownAs: ["Timed dose", "Demand dose"],
 		shortDefinition:
-			"A pump or siphon that sends effluent to the drain field in controlled batches rather than a continuous trickle, giving soil time to recover.",
+			"A pump or siphon that sends effluent to the drain field in controlled batches. That is better than a continuous trickle, because soil gets time to recover.",
 		definition:
 			"Dosing systems move a set volume of effluent to the field on a timer or after the tank reaches a level. Rest periods between doses let the soil drain and recover, which helps on slow or shallow soils.\n\nThey include a pump chamber, controls, and often an alarm. Proper dose volume and rest time are set during design and should not be changed without engineering review.",
 		localContext:
@@ -270,7 +270,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Drain Field",
 		alsoKnownAs: ["Leach field", "Soil absorption field"],
 		shortDefinition:
-			"The underground soil absorption area where clarified septic effluent is released for final biological treatment and safe dispersal below the surface.",
+			"The underground soil absorption area where clarified septic effluent is released. Final biological treatment and safe dispersal happen below the surface.",
 		definition:
 			"A drain field is a network of perforated pipes, chambers, or other dispersal media in approved soil. Effluent seeps through the biomat and unsaturated soil, where bacteria remove remaining contaminants.\n\nFields fail when soil becomes saturated, biomat clogs, roots invade lines, or hydraulic overload occurs. Symptoms include wet spots, odors, slow drains, and sewage backing up in the home.",
 		localContext:
@@ -294,7 +294,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Effluent",
 		alsoKnownAs: ["Septic effluent", "Tank effluent"],
 		shortDefinition:
-			"The clarified liquid layer that leaves the septic tank after solids settle, flowing onward to the drain field, pump chamber, or treatment unit.",
+			"The clarified liquid layer that leaves the septic tank after solids settle. It then flows onward to the drain field, pump chamber, or treatment unit.",
 		definition:
 			"Effluent is the clarified wastewater between the scum layer and sludge in the tank. It still contains dissolved organics, nutrients, and pathogens, so it must be further treated in soil or an advanced unit.\n\nCloudy or greasy effluent signals tank problems, missing baffles, or a full tank. Clean effluent protects downstream filters, pumps, and the drain field.",
 		localContext:
@@ -318,7 +318,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Effluent Filter",
 		alsoKnownAs: ["Outlet filter", "Tank filter"],
 		shortDefinition:
-			"A removable screen at the septic tank outlet that blocks suspended solids from entering the drain field, pump chamber, or advanced treatment unit.",
+			"A removable screen at the septic tank outlet that blocks suspended solids. Those solids stay out of the drain field or treatment unit.",
 		definition:
 			"An effluent filter fits in the outlet tee or chamber to trap particles that escape the tank. Filters reduce biomat clogging and extend drain field life when cleaned on schedule.\n\nNeglected filters clog and can back up the tank or restrict flow to the field. Many counties encourage or require filters on new installations and repairs.",
 		localContext:
@@ -336,7 +336,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Engineered Septic System",
 		alsoKnownAs: ["Designed onsite system"],
 		shortDefinition:
-			"A site-specific septic design stamped by a qualified engineer when standard prescriptive tank and trench layouts are not allowed on the property.",
+			"A site-specific septic design stamped by a qualified engineer. Used when standard tank and trench layouts are not allowed on the property.",
 		definition:
 			"Engineered systems include detailed plans for tank sizing, treatment units, pump stations, and dispersal areas based on soil tests and topography. A licensed engineer stamps drawings that Environmental Health reviews before permit issuance.\n\nThese systems are built when lot size, slope, soil, or environmental sensitivity exceeds what a conventional layout can handle.",
 		localContext:
@@ -360,7 +360,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Environmental Health Permit",
 		alsoKnownAs: ["Septic permit", "OWTS permit"],
 		shortDefinition:
-			"County Environmental Health authorization required to install, repair, or operate an onsite wastewater treatment system under local and state codes.",
+			"County Environmental Health authorization to install, repair, or operate an onsite wastewater system. Local and state codes set that review.",
 		definition:
 			"Before construction or major repair, the property owner submits plans, soil data, and fees to county Environmental Health. Inspectors verify site conditions, approve the design, and sign off at key construction stages.\n\nOperating without a permit can block sales, trigger fines, and require costly retrofits. Permits also document tank location, field layout, and system type for future owners.",
 		localContext:
@@ -384,7 +384,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Graywater Separation",
 		alsoKnownAs: ["Gray water routing"],
 		shortDefinition:
-			"Plumbing practice that routes lighter household wash water separately from toilet waste so each stream follows the appropriate treatment and permit path.",
+			"Plumbing that routes lighter household wash water separately from toilet waste. Each stream then follows its own treatment and permit path.",
 		definition:
 			"Graywater comes from sinks, showers, and laundry, while blackwater includes toilet flow. Some systems route graywater to separate disposal or irrigation with its own permit, while blackwater stays in the septic tank.\n\nMixing or misrouting flows can overload a tank sized only for partial waste streams. Any separation system must follow state and county rules for filtration, setbacks, and labeling.",
 		localContext:
@@ -408,7 +408,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Grease Interceptor",
 		alsoKnownAs: ["Grease trap", "GRU"],
 		shortDefinition:
-			"A tank or basin that captures fats, oils, and grease from kitchen drains before they enter a septic tank, protecting tanks and drain fields from clogging.",
+			"A tank or basin that captures fats, oils, and grease from kitchen drains. That keeps them out of a septic tank, protecting the drain field.",
 		definition:
 			"Grease interceptors slow wastewater so floating grease and food solids collect for removal. In septic applications they protect the tank and drain field from clogging and anaerobic upset caused by heavy kitchen waste.\n\nCommercial kitchens and some residential setups require interceptors sized for peak flow. Regular pumping of grease waste is required to keep the interceptor and downstream septic components working.",
 		localContext:
@@ -431,7 +431,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Hydraulic Overload",
 		alsoKnownAs: ["Water overload", "Excess hydraulic load"],
 		shortDefinition:
-			"A condition where more wastewater enters the septic system than the tank and drain field can temporarily store, treat, and absorb into the soil.",
+			"A condition where more wastewater enters the septic system than it can handle. Tank storage, treatment, and soil absorption all suffer.",
 		definition:
 			"Hydraulic overload happens from excessive water use, leaky fixtures, roof drains tied to the septic, or undersized components. The tank cannot settle solids properly and the field stays saturated.\n\nSigns include gurgling drains, surfacing effluent, and frequent pump alarms. Fixing leaks and spreading out laundry and bathing often helps until the soil can recover.",
 		localContext:
@@ -455,7 +455,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Leach Field",
 		alsoKnownAs: ["Drain field", "Absorption field"],
 		shortDefinition:
-			"A soil absorption network of perforated pipes or chambers that receives septic effluent for final treatment, serving the same role as a drain field.",
+			"A soil absorption network of perforated pipes or chambers that receives septic effluent for final treatment. It serves the same role as a drain field.",
 		definition:
 			"A leach field disperses effluent over a wide area so soil microbes treat remaining waste. Trenches are backfilled with gravel or chambers and must stay within approved depth and setback limits.\n\nRoots, compaction, and biomat clogging shorten field life. Locating the field on the site plan helps you avoid planting deep-rooted trees or building over it.",
 		localContext:
@@ -479,7 +479,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Lift Station",
 		alsoKnownAs: ["Septic pump station"],
 		shortDefinition:
-			"A packaged pump assembly that moves wastewater uphill through a force main when gravity flow to the septic tank or drain field is not possible.",
+			"A packaged pump assembly that moves wastewater uphill through a force main. Gravity flow to the tank or drain field is not possible then.",
 		definition:
 			"A lift station collects sewage in a wet well and pumps it to a higher point in the system. Residential septic lift stations serve basement plumbing, downslope tanks, or long force mains to a mound or treatment unit.\n\nThey depend on floats, pumps, and alarms. Power loss or pump failure can cause backups within hours if water use continues.",
 		localContext:
@@ -503,7 +503,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Mound System",
 		alsoKnownAs: ["Elevated sand mound", "Above-grade drain field"],
 		shortDefinition:
-			"An engineered bed of sand and fill built above natural grade to treat and disperse effluent when shallow soils or high groundwater prevent buried trenches.",
+			"An engineered bed of sand and fill built above natural grade. It treats effluent when shallow soils or high groundwater block buried trenches.",
 		definition:
 			"A mound system pumps effluent to a constructed sand fill above a prepared base. Treatment occurs as effluent moves through sand and native soil before reaching groundwater.\n\nMounds need pressure dosing, careful shaping, and vegetative cover. They cost more than conventional fields but allow building on sites with limiting conditions.",
 		localContext:
@@ -527,7 +527,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Nitrogen Reduction System",
 		alsoKnownAs: ["Denitrification unit", "TN reduction system"],
 		shortDefinition:
-			"Advanced onsite treatment designed to lower nitrogen compounds in septic effluent to protect groundwater, creeks, and sensitive coastal receiving waters.",
+			"Advanced onsite treatment designed to lower nitrogen compounds in septic effluent. That protects groundwater, creeks, and coastal waters.",
 		definition:
 			"Nitrogen reduction systems use specialized media, recirculation, or biological processes to convert nitrate and ammonia into nitrogen gas. They address nutrient pollution where standard septic tanks leave nitrogen in effluent.\n\nThese units require monitoring, periodic media replacement, and compliance with local nutrient management rules. They are often paired with other treatment or dispersal components.",
 		localContext:
@@ -551,7 +551,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Percolation Test",
 		alsoKnownAs: ["Perc test", "Soil percolation rate test"],
 		shortDefinition:
-			"A standardized field test that measures how quickly water moves through undisturbed native soil, used to size and approve a septic drain field.",
+			"A standardized field test that measures how quickly water moves through native soil. County staff use it to size and approve a drain field.",
 		definition:
 			"During a percolation test, an inspector soaks and measures water drop in test holes at the proposed field depth. The resulting rate helps determine trench length, system type, and whether an engineered design is needed.\n\nResults vary with season, moisture, and hole preparation. County rules define minimum tests, depths, and who may perform the work.",
 		localContext:
@@ -575,7 +575,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Pressure Distribution",
 		alsoKnownAs: ["Pressure dosed field", "Low-pressure pipe"],
 		shortDefinition:
-			"A dispersal method that uses a pump to push effluent through small orifices in drain field pipes so each section of the field receives similar doses.",
+			"A dispersal method that uses a pump to push effluent through small orifices in drain field pipes. Each section of the field then receives similar doses.",
 		definition:
 			"Pressure distribution sends effluent through a manifold and small-orifice pipes so each part of the field receives similar doses. It improves treatment on irregular sites and is common with mounds and ATU dispersal areas.\n\nThe system includes a pump chamber, supply lines, and often a return line or valve assembly. Clogged orifices or failed pumps cause uneven wetting and field stress.",
 		localContext:
@@ -599,7 +599,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Pump Chamber",
 		alsoKnownAs: ["Pump tank", "Dose tank"],
 		shortDefinition:
-			"A tank compartment or separate vault that temporarily stores effluent before a pump sends it to a mound, sand filter, or pressurized drain field network.",
+			"A tank compartment or separate vault that temporarily stores effluent. A pump then sends it to a mound, sand filter, or pressurized drain field network.",
 		definition:
 			"The pump chamber holds effluent until a float or control calls for a dose. Submersible or effluent pumps move waste uphill or through pressurized distribution networks.\n\nChambers include access risers, floats, and alarms. Solids entering the chamber from a missing filter can damage pumps and clog discharge lines.",
 		localContext:
@@ -623,7 +623,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Riser",
 		alsoKnownAs: ["Tank riser", "Access riser"],
 		shortDefinition:
-			"A watertight vertical extension that brings one or more septic tank access lids up to or near the ground surface for safer inspection and pumping.",
+			"A watertight vertical extension that brings one or more septic tank access lids up to or near the ground surface. That makes inspection and pumping safer.",
 		definition:
 			"Risers are watertight extensions sealed to tank openings with gaskets and screws. They reduce the need to dig up lids for every service visit and help inspectors verify liquid levels and baffles.\n\nProper risers include secure, child-safe covers rated for traffic where needed. Poor seals allow surface water into the tank, which adds hydraulic load.",
 		localContext:
@@ -647,7 +647,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Sand Filter System",
 		alsoKnownAs: ["Intermittent sand filter", "Recirculating sand filter"],
 		shortDefinition:
-			"An engineered bed of graded sand that biologically filters septic effluent before final soil dispersal when native soil alone cannot meet treatment goals.",
+			"An engineered bed of graded sand that biologically filters septic effluent. Final soil dispersal follows when native soil cannot treat enough.",
 		definition:
 			"Sand filter systems pump effluent across a bed of graded sand where biological treatment occurs. Some designs recirculate effluent through the filter to improve quality before it reaches a drain field or approved discharge point.\n\nFilters need periodic resting, monitoring, and media maintenance. They suit difficult sites but require more operator attention than gravity fields.",
 		localContext:
@@ -671,7 +671,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Scum Layer",
 		alsoKnownAs: ["Floating scum", "Top layer"],
 		shortDefinition:
-			"The floating layer of fats, oils, soap, and lightweight debris at the top of a septic tank that must stay below the outlet baffle during normal operation.",
+			"The floating layer of fats, oils, soap, and lightweight debris at the top of a septic tank. It must stay below the outlet baffle during normal operation.",
 		definition:
 			"The scum layer forms from grease, soap, and buoyant debris in household wastewater. Inlet baffles keep turbulence from breaking up scum, while outlet baffles and filters block it from leaving the tank.\n\nA thick scum layer reduces working volume and can push solids toward the outlet. Regular pumping removes scum before it causes carryover.",
 		localContext:
@@ -694,7 +694,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Septic Abandonment",
 		alsoKnownAs: ["Tank abandonment", "Decommissioning"],
 		shortDefinition:
-			"The permitted process of pumping, cleaning, decommissioning, and documenting closure of an old septic tank or cesspool that will no longer be used.",
+			"The permitted process of pumping, cleaning, decommissioning, and documenting closure of an old septic tank or cesspool. That tank will no longer be used.",
 		definition:
 			"Abandonment follows county steps: pump remaining waste, remove or crush the tank if required, fill with clean material, and document completion for Environmental Health. Connecting to sewer or installing a new system often triggers abandonment of the old tank.\n\nSkipping formal abandonment leaves hidden liabilities on title and can cause collapse or contamination if the tank is forgotten during later excavation.",
 		localContext:
@@ -718,7 +718,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Septic Alarm System",
 		alsoKnownAs: ["Pump alarm", "High-water alarm"],
 		shortDefinition:
-			"Audible, visual, or wireless warning devices that alert you when a pump tank, aerobic unit, or other treatment component needs immediate service.",
+			"Audible, visual, or wireless warning devices on a pump tank, aerobic unit, or other treatment component. They alert you when that part needs service.",
 		definition:
 			"Septic alarms include indoor panels, outdoor sirens, or wireless alerts tied to float switches and control boxes. They signal high water, air loss, or control faults before sewage backs up into the house.\n\nAlarms should stay silenced only after the cause is fixed. Resetting without service can mask a failing pump or saturated field.",
 		localContext:
@@ -742,7 +742,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Septic Certification",
 		alsoKnownAs: ["System certification", "Compliance certification"],
 		shortDefinition:
-			"Documented county or inspector verification that an onsite system meets local requirements, often needed for sales, remodels, or ADU approvals.",
+			"Documented county or inspector verification that an onsite system meets local requirements. Sales, remodels, or ADU approvals often need that paper.",
 		definition:
 			"Certification usually involves locating components, checking for obvious failure, verifying permit records, and sometimes dye testing or tank evaluation. Environmental Health or a qualified inspector issues the report the county accepts.\n\nFailed certification can delay escrow until repairs, upgrades, or permits are completed. Buyers use it to understand system type, age, and remaining capacity.",
 		localContext:
@@ -766,7 +766,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Septic Inspection",
 		alsoKnownAs: ["OWTS inspection", "Tank and field evaluation"],
 		shortDefinition:
-			"A structured evaluation of the tank, piping, pumps, and dispersal area to identify failures, maintenance needs, or compliance issues before backups occur.",
+			"A structured evaluation of the tank, piping, pumps, and dispersal area. It finds failures, maintenance needs, or compliance issues before backups occur.",
 		definition:
 			"Inspections may include opening lids, measuring sludge and scum, testing alarms and pumps, walking the drain field, and reviewing maintenance history. Dye tests can show if effluent surfaces or enters structures.\n\nRoutine inspection complements pumping; it is not a substitute for cleaning a full tank. Many problems are cheaper to fix when caught early.",
 		localContext:
@@ -790,7 +790,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Septic Permit",
 		alsoKnownAs: ["Construction permit", "OWTS approval"],
 		shortDefinition:
-			"Official county approval to install, alter, expand, or repair a septic system after plans, soil data, and site conditions pass Environmental Health review.",
+			"Official county approval to install, alter, expand, or repair a septic system. Plans, soil data, and site conditions must pass Environmental Health review.",
 		definition:
 			"A septic permit ties approved drawings to a specific parcel. Work must match the permitted layout, tank size, and setback distances. Inspections occur before backfill and at final sign-off.\n\nUnpermitted tanks or fields can complicate insurance claims, remodels, and resale. Permits also establish legal system capacity for bedrooms and fixtures.",
 		localContext:
@@ -814,7 +814,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Septic System Upgrade",
 		alsoKnownAs: ["System replacement", "OWTS upgrade"],
 		shortDefinition:
-			"Replacing or improving an onsite wastewater system to meet current codes, correct failure, eliminate a cesspool, or support added bedrooms and fixtures.",
+			"Replacing or improving an onsite wastewater system to meet current codes. That can correct failure, drop a cesspool, or support added bedrooms.",
 		definition:
 			"Upgrades range from new tanks and risers to full engineered fields, ATUs, or sewer connection. Triggers include failed inspections, remodels, cesspool elimination, or nutrient rules in sensitive areas.\n\nUpgrades require permits, soil evaluation, and often staged construction so the home stays sanitary during the project.",
 		localContext:
@@ -838,7 +838,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Septic Tank",
 		alsoKnownAs: ["Primary tank", "Settlement tank"],
 		shortDefinition:
-			"The buried primary tank that separates solids from household wastewater before clarified effluent flows to the drain field or an advanced treatment unit.",
+			"The buried primary tank that separates solids from household wastewater. Clarified effluent then flows to the drain field or an advanced treatment unit.",
 		definition:
 			"A septic tank provides primary treatment through settling and flotation. Heavy sludge collects on the bottom, scum floats on top, and effluent exits through an outlet baffle or filter.\n\nTanks are sized by bedroom count and code requirements. Concrete, fiberglass, and plastic tanks all need watertight integrity and regular pumping to prevent solids from leaving the tank.",
 		localContext:
@@ -862,7 +862,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Setback Requirements",
 		alsoKnownAs: ["Separation distances", "OWTS setbacks"],
 		shortDefinition:
-			"Minimum separation distances between septic tanks, pipes, mounds, and drain fields and wells, buildings, property lines, and waterways required by code.",
+			"Minimum separation distances between septic parts and wells, buildings, property lines, and waterways. Local code sets those distances.",
 		definition:
 			"Setbacks keep untreated or partially treated wastewater away from drinking water, buildings, and surface water. They apply to tanks, pipes, mounds, and repair areas measured from edges and invert elevations.\n\nReducing setbacks usually requires engineered justification or impossible on tight lots, which pushes designs toward smaller footprints or alternative treatment.",
 		localContext:
@@ -886,7 +886,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Sludge Layer",
 		alsoKnownAs: ["Bottom sludge", "Settled solids"],
 		shortDefinition:
-			"The dense layer of settled solids that accumulates on the bottom of a septic tank and must be removed by professional pumping on a regular schedule.",
+			"The dense layer of settled solids that accumulates on the bottom of a septic tank. A registered hauler removes it. Wade's does not pump tanks.",
 		definition:
 			"Sludge forms from toilet paper, organic matter, and debris that sinks in the tank. As sludge rises, effective volume shrinks and solids can escape toward the outlet.\n\nPumpers measure sludge depth during service. Waiting too long increases the risk of carryover, clogged filters, and drain field failure.",
 		localContext:
@@ -909,7 +909,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Soil Absorption Field",
 		alsoKnownAs: ["Dispersal field", "Subsurface absorption area"],
 		shortDefinition:
-			"The approved subsurface soil zone where treated septic effluent is released and remaining pathogens are removed before wastewater reaches groundwater.",
+			"The approved subsurface soil zone where treated septic effluent is released. Remaining pathogens are removed before wastewater reaches groundwater.",
 		definition:
 			"A soil absorption field is the final treatment step in most septic systems. Effluent moves through unsaturated soil, where microbes break down remaining waste and filter bacteria.\n\nField size depends on daily flow, soil loading rate, and percolation test results. Compaction, paving, or deep roots in this zone reduce treatment capacity.",
 		localContext:
@@ -933,7 +933,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Soil Loading Rate",
 		alsoKnownAs: ["Hydraulic loading rate", "Application rate"],
 		shortDefinition:
-			"The daily volume of effluent per square foot of drain field that soil can accept based on texture, percolation rate, and county sizing tables.",
+			"The daily volume of effluent per square foot of drain field that soil can accept. Texture, percolation rate, and county sizing tables set that number.",
 		definition:
 			"Designers use soil loading rates to calculate trench length and field area. Faster soils accept higher rates; clay and limiting layers require larger fields or alternative systems.\n\nExceeding the design loading rate through leaks or excess water use leads to surfacing and failure. Loading assumptions are tied to permitted bedroom and fixture counts.",
 		localContext:
@@ -957,7 +957,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Trench Drain Field",
 		alsoKnownAs: ["Gravity trench field", "Pipe and gravel field"],
 		shortDefinition:
-			"Classic gravity leach lines in excavated trenches with perforated pipe and gravel or approved aggregate, dispersing effluent into undisturbed soil.",
+			"Classic gravity leach lines in excavated trenches with perforated pipe and gravel or approved aggregate. They disperse effluent into undisturbed soil.",
 		definition:
 			"Trench fields place perforated pipe on a bed of gravel within excavated trenches. Effluent seeps through pipe holes into gravel and then into soil for treatment.\n\nTrench count, length, and spacing come from soil tests and setback rules. Crushed or silted gravel, collapsed pipe, and biomat clogging are common failure modes on older systems.",
 		localContext:
@@ -981,7 +981,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Two-Compartment Tank",
 		alsoKnownAs: ["Dual compartment septic tank"],
 		shortDefinition:
-			"A septic tank divided into two connected chambers so wastewater settles in stages, producing cleaner effluent before it reaches the outlet and drain field.",
+			"A septic tank divided into two connected chambers so wastewater settles in stages. Cleaner effluent then reaches the outlet and drain field.",
 		definition:
 			"Wastewater enters the first compartment where most settling occurs. Effluent passes through a baffle opening into a second compartment for additional clarification before the outlet.\n\nTwo-compartment tanks are required or preferred in many modern codes because they produce cleaner effluent than single-chamber tanks of similar size.",
 		localContext:
@@ -1005,7 +1005,7 @@ export const septicTerms: GlossaryTerm[] = [
 		term: "Watertightness Test",
 		alsoKnownAs: ["Tank water test", "Leak test"],
 		shortDefinition:
-			"A pre-backfill test that confirms a new or repaired septic tank holds water without leaks that would admit groundwater or release untreated effluent.",
+			"A pre-backfill test that confirms a new or repaired septic tank holds water without leaks. Leaks would admit groundwater or release untreated effluent.",
 		definition:
 			"Inspectors fill or seal the tank and monitor liquid levels for a set time to verify watertight construction. Failed tests require repair of cracks, joints, or pipe penetrations before approval.\n\nWatertight tanks protect groundwater and maintain proper hydraulic retention time for settling. Leaking tanks add storm water load and dilute treatment.",
 		localContext:

@@ -1,8 +1,8 @@
 ---
 title: "Home Plumbing Maintenance Checklist: Monthly and Yearly"
 description: >-
-  A plumbing maintenance schedule for Santa Cruz County homes, from leak checks
-  to water heater care, sewer laterals, and septic inspections.
+  A plumbing maintenance schedule for Santa Cruz County homes. Leak
+  checks, water heater care, sewer laterals, and septic inspections.
 category: Plumbing Tips
 date: "2025-05-13"
 updated: "2026-12-05"

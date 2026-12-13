@@ -1,8 +1,8 @@
 ---
 title: "Customer Reviews: Wade's Plumbing & Septic"
 description: >-
-  Read customer reviews for Wade's Plumbing & Septic on Google, or share your
-  experience with our plumbing and septic services.
+  Read Google reviews for Wade's Plumbing & Septic. Share your experience after
+  plumbing or septic work at your Santa Cruz County home.
 order: 3
 image: /images/team/wades-team.webp
 imageAlt: Wade's Plumbing and Septic team

@@ -2,8 +2,8 @@
 title: Enhanced Septic Operating Permits in Santa Cruz County
 description: >-
   What Santa Cruz County requires after an enhanced treatment septic is
-  installed: OSSP contract, deed notice, sampling, telemetry, and the tax-bill
-  fee.
+  installed. That includes the OSSP contract, deed notice, sampling, and
+  tax-bill fee.
 category: Septic Issues in Santa Cruz County
 date: "2026-11-27"
 updated: "2026-12-05"

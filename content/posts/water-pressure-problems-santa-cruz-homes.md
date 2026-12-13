@@ -2,7 +2,7 @@
 title: Water Pressure Problems in Santa Cruz County Homes
 description: >-
   How to tell a clogged fixture from whole-house water pressure trouble in
-  Santa Cruz County, and when a house-side regulator is the owner's job.
+  Santa Cruz County. A house-side regulator is often the owner's job.
 category: Plumbing Tips
 date: "2026-12-01"
 updated: "2026-12-05"

@@ -1,8 +1,9 @@
 ---
 title: Septic Systems After Wildfire in Santa Cruz County
 description: >-
-  What to check on a Santa Cruz County septic system after a wildfire: lids,
-  drainage, power, and when a repair or replacement needs a county permit.
+  What to check on a Santa Cruz County septic system after a wildfire.
+  Lids, drainage, power, and when a repair or replacement needs a county
+  permit.
 category: Plumbing Tips
 date: "2026-04-05"
 updated: "2026-12-05"

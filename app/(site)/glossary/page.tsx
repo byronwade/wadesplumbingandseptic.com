@@ -24,7 +24,7 @@ const pageHeading = "Plumbing & Septic Glossary"
 export const metadata: Metadata = buildPageMetadata({
 	title: pageHeading,
 	description:
-		"Two plain-English glossaries for Santa Cruz County homeowners: plumbing terms and septic system terms from Wade's licensed local team.",
+		"Two plain-English glossaries for Santa Cruz County homeowners. Plumbing terms and septic system terms from Wade's licensed local team.",
 	pathname: "/glossary",
 	image: "/images/work/precision-valve-installation.webp",
 })

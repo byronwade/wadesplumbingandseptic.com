@@ -1,7 +1,7 @@
 ---
 title: "Water Softeners vs Salt-Free Conditioners in Santa Cruz"
 description: >-
-  How salt-based softeners and salt-free conditioners differ, and why Santa Cruz
+  How salt-based softeners and salt-free conditioners differ. Santa Cruz
   County homes on septic face extra rules on softener discharge.
 category: Plumbing Tips
 date: "2025-05-11"

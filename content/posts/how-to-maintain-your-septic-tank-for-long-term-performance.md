@@ -1,8 +1,8 @@
 ---
 title: "How to Make a Septic Tank Last: Parts, Habits and Myths"
 description: >-
-  Septic tank care for Santa Cruz County homes: habits that protect the system,
-  why additives are not needed, and county rules on risers and filters.
+  Septic tank care for Santa Cruz County homes starts with daily habits.
+  Additives are not needed, and county rules cover risers and filters.
 category: Plumbing Tips
 date: "2025-08-12"
 updated: "2026-12-05"

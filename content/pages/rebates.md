@@ -1,6 +1,9 @@
 ---
 title: Plumbing Equipment Rebates
-description: Find potential manufacturer and utility rebates for efficient water heaters, recirculation, plumbing fixtures, and water-saving equipment.
+description: >-
+  Find potential manufacturer and utility rebates for efficient water
+  heaters. Recirculation, fixtures, and water-saving equipment may also
+  qualify.
 eyebrow: Efficiency Incentives
 image: /images/work/tankless-water-heater-installation.webp
 imageAlt: Exterior tankless water heater installation

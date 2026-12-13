@@ -1,8 +1,9 @@
 ---
 title: Seasonal Septic Maintenance in Santa Cruz County
 description: >-
-  A season by season septic care calendar for Santa Cruz County homes, built
-  on EPA maintenance guidance and county rainy season rules for septic work.
+  A season by season septic care calendar for Santa Cruz County homes. It
+  follows EPA maintenance guidance and county rainy season rules for
+  septic work.
 category: Plumbing Tips
 date: "2026-04-11"
 updated: "2026-12-05"

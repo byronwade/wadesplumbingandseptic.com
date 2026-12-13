@@ -1,8 +1,9 @@
 ---
 title: "Why Your Santa Cruz Toilet Keeps Running: Solutions & Tips"
 description: >-
-  Why a toilet keeps running, how to find the cause with EPA's dye test, simple
-  fixes for the flapper, chain and fill valve, and why it matters on septic.
+  Why a toilet keeps running, and how to find the cause with EPA's dye
+  test. Simple flapper, chain, and fill valve fixes, plus why it matters
+  on septic.
 category: Septic Issues in Santa Cruz County
 date: "2026-04-25"
 updated: "2026-12-05"

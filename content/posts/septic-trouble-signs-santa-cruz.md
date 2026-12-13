@@ -1,8 +1,8 @@
 ---
 title: "Septic Trouble Signs: Tank, Pump or Drainfield?"
 description: >-
-  How to read septic warning signs in Santa Cruz County, from one slow drain to
-  soggy ground or a sounding alarm, based on EPA guidance.
+  How to read septic warning signs in Santa Cruz County. One slow drain,
+  soggy ground, or a sounding alarm, based on EPA guidance.
 category: Septic Issues in Santa Cruz County
 date: "2026-04-25"
 updated: "2026-12-05"

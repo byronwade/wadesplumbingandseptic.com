@@ -1,8 +1,9 @@
 ---
 title: Replacing a Failed Septic System in Santa Cruz County
 description: >-
-  Failed Santa Cruz County septic replacement: repair versus upgrade, the
-  sewage disposal permit, engineered design, and who installs.
+  Failed Santa Cruz County septic replacement starts with repair versus
+  upgrade. The sewage disposal permit, engineered design, and installer
+  come next.
 category: Septic Issues in Santa Cruz County
 date: "2026-12-05"
 updated: "2026-12-05"

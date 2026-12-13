@@ -1,8 +1,9 @@
 ---
 title: "How to Choose a Plumber in Santa Cruz County"
 description: >-
-  A California hiring checklist for Santa Cruz County plumbing work: CSLB
-  license, insurance, written bids, and payments that match the work.
+  A California hiring checklist for Santa Cruz County plumbing work. Check
+  the CSLB license, insurance, written bids, and payments that match the
+  work.
 category: Plumbing Tips
 date: "2025-05-11"
 updated: "2026-12-05"

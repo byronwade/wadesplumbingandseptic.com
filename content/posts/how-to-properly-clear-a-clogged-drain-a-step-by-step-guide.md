@@ -1,8 +1,8 @@
 ---
 title: How to Clear a Clogged Drain Safely in Santa Cruz County
 description: >-
-  How to clear a clogged Santa Cruz County drain safely, why EPA advises against
-  chemical openers, and when the clog is a main line problem.
+  How to clear a clogged Santa Cruz County drain safely. EPA advises
+  against chemical openers, and a main line clog is a different job.
 category: DIY Projects
 date: "2025-05-11"
 updated: "2026-12-05"

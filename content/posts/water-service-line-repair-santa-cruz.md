@@ -1,8 +1,8 @@
 ---
 title: Who Owns the Water Line in Santa Cruz County
 description: >-
-  Owner versus utility responsibility for the water line after the meter in
-  Santa Cruz County, and when a plumbing permit is required to replace it.
+  Owner versus utility responsibility for the water line after the meter
+  in Santa Cruz County. When a plumbing permit is required to replace it.
 category: Plumbing Tips
 date: "2026-11-27"
 updated: "2026-12-05"

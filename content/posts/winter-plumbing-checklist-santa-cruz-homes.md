@@ -1,8 +1,8 @@
 ---
 title: Winter Plumbing Checklist for Santa Cruz County Homes
 description: >-
-  A winter plumbing checklist for Santa Cruz County homes on the coast and in
-  the mountains: shutoffs, hose bibs, water heaters, and exposed pipes.
+  A winter plumbing checklist for Santa Cruz County homes on the coast and
+  in the mountains. Shutoffs, hose bibs, water heaters, and exposed pipes.
 category: Plumbing Tips
 date: "2026-11-29"
 updated: "2026-12-05"
@@ -27,7 +27,7 @@ A Santa Cruz County winter plumbing checklist is a short list you can finish bef
 - Disconnect garden hoses. Close indoor valves that supply outdoor faucets, then open the outdoor faucet so the line can drain.
 - Insulate hose bibs, crawl-space pipes, garage lines, and well pump-house piping in the mountains.
 - Look over the water heater for leaks, rust, and the temperature setting.
-- Walk the house after a storm. Point downspouts and sump discharge away from the foundation and any drainfield.
+- Walk the house after a storm. Point downspouts and sump discharge away from the foundation and any drainfield. See [sump pump discharge and drainfields](/sump-pump-discharge-santa-cruz-drainfield).
 
 This is the season-wide list. The [frozen pipe guide](/how-to-prevent-frozen-pipes-this-winter) covers thawing and freeze nights in more detail. The [New Year plumbing reset](/new-year-plumbing-reset-santa-cruz-homes) is a January weekend version that adds washer hoses and a leak test.
 

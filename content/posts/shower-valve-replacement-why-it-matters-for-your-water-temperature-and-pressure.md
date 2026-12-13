@@ -1,8 +1,9 @@
 ---
 title: "Shower Valve Replacement: Fix Temperature and Pressure"
 description: >-
-  How a shower valve controls temperature, the signs it is failing, the valve
-  types that keep temperature steady, and why scald protection matters.
+  How a shower valve controls temperature, and the signs it is failing.
+  Valve types that keep temperature steady, and why scald protection
+  matters.
 category: Plumbing Tips
 date: "2025-08-05"
 updated: "2026-12-05"

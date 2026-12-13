@@ -30,7 +30,7 @@ import {
 import { siteConfig } from "@/lib/site"
 
 const description =
-	"Map of Wade's coverage across Santa Cruz County, selected Los Gatos and Saratoga foothill addresses, and selected Las Lomas addresses."
+	"Map of Wade's coverage across Santa Cruz County. Selected Los Gatos, Saratoga, and Las Lomas addresses are also on the map."
 const pageHeading = "Plumbing & septic service areas"
 
 export const metadata: Metadata = buildPageMetadata({

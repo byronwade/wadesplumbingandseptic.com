@@ -1,8 +1,9 @@
 ---
 title: Plumbing & Septic Service Warranties
 description: >-
-  How Wade's documents workmanship, manufacturer coverage, customer-supplied
-  equipment, and warranty service for Santa Cruz County jobs.
+  How Wade's documents workmanship for Santa Cruz County jobs.
+  Manufacturer coverage, customer-supplied equipment, and warranty service
+  are spelled out.
 eyebrow: Workmanship documentation
 image: /images/work/precision-valve-installation.webp
 imageAlt: Clean professional plumbing valve installation

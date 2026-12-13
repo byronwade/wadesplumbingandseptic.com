@@ -1,8 +1,9 @@
 ---
 title: Signs of a Slab Leak in Santa Cruz County Homes
 description: >-
-  How to tell a Santa Cruz County slab leak from a toilet or wall leak: warm or
-  wet floors, the water meter test, mold risk, and when a permit is required.
+  How to tell a Santa Cruz County slab leak from a toilet or wall leak.
+  Warm or wet floors, the water meter test, mold risk, and when a permit
+  is required.
 category: Plumbing Tips
 date: "2026-11-25"
 updated: "2026-12-05"

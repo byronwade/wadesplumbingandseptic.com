@@ -1,8 +1,9 @@
 ---
 title: Prepare for a Quote Visit in Santa Cruz County
 description: >-
-  What to gather before a plumber or septic installer visits a Santa Cruz County
-  home: photos, access, records, and how a free on-site quote works.
+  What to gather before a plumber or septic installer visits a Santa Cruz
+  County home. Photos, access, records, and how a free on-site quote
+  works.
 category: Plumbing Tips
 date: "2026-12-13"
 updated: "2026-12-13"

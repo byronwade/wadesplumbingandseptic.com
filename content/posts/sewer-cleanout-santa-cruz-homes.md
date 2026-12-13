@@ -1,7 +1,7 @@
 ---
 title: Sewer Cleanouts for Santa Cruz County Homes
 description: >-
-  Why Santa Cruz County homes need an accessible sewer cleanout: city and
+  Why Santa Cruz County homes need an accessible sewer cleanout. City and
   county rules, sale inspections, septic building sewers, and permits.
 category: Plumbing Tips
 date: "2026-12-07"

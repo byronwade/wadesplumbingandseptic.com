@@ -1,8 +1,8 @@
 ---
 title: "Understanding Hard Water: Impact on Santa Cruz County Homes"
 description: >-
-  What makes water hard, how hardness is measured, how hard local water is in
-  parts of Santa Cruz County, what it does to plumbing, and treatment options.
+  What makes water hard, and how hardness is measured. How hard local
+  water is in parts of Santa Cruz County, and what treatment can do.
 category: Plumbing Tips
 date: "2025-07-29"
 updated: "2026-12-05"
