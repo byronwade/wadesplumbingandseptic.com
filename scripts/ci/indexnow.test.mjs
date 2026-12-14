@@ -10,6 +10,13 @@ test("exactly one IndexNow key file whose contents match its name", () => {
 	assert.equal(fs.readFileSync(`public/${key}.txt`, "utf8").trim(), key)
 })
 
+test("Google Search Console HTML verification file is the Google token line", () => {
+	assert.equal(
+		fs.readFileSync("public/google9923d8f225157eab.html", "utf8"),
+		"google-site-verification: google9923d8f225157eab.html\n",
+	)
+})
+
 test("content files map to their public URLs", () => {
 	const site = "https://www.wadesplumbingandseptic.com"
 	assert.equal(

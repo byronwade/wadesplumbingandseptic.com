@@ -90,6 +90,10 @@ async function main() {
 	)
 	assert.ok((serviceAreas?.priority ?? 0) >= 0.9)
 
+	assert.ok(
+		SITEMAP_EXCLUDED_PATHS.has("/google9923d8f225157eab.html"),
+		"GSC HTML verification file must stay out of the sitemap",
+	)
 	for (const excluded of SITEMAP_EXCLUDED_PATHS) {
 		assert.ok(
 			!pathSet.has(excluded),

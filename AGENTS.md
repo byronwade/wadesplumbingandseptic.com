@@ -58,3 +58,7 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 - Merge, deploy, Cron invocation, and live audit/proposal proofs are in scope for Eve work. Draft blog PRs come from Cron research through Vercel Connect GitHub when Production is in propose mode with mutation enabled and the kill switch off. Restore observe-only controls when audit-only Cron is desired again.
 - Keep the public site and Eve service isolated. Root-site runtime code must not import sidecar code or agent environment values.
 - Run relevant deterministic checks and record commands, evidence truth states, failures, blockers, and next action in `IMPLEMENTATION_STATUS.md`. Never describe a fixture result as a live integration.
+
+## Google Search Console HTML verification
+
+Keep `public/google9923d8f225157eab.html` in the repo forever. Google Search Console HTML file verification for `https://wadesplumbingandseptic.com/` depends on that exact file. Never delete it, HTML-wrap it, noindex it, rewrite it, or add its URL to the sitemap or llms files. It must stay a static public file served as-is with HTTP 200.

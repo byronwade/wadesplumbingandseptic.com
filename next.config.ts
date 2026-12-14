@@ -52,6 +52,9 @@ const nextConfig: NextConfig = {
 		return siteRedirects
 	},
 	async rewrites() {
+		// public/google9923d8f225157eab.html is the Google Search Console HTML
+		// verification file. These rewrites match `.md` only so that file
+		// stays a static 200 with the Google token line as the body.
 		return {
 			beforeFiles: [
 				{ source: "/index.md", destination: "/api/markdown" },
