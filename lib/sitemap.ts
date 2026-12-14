@@ -35,6 +35,8 @@ export const SITEMAP_EXCLUDED_PATHS = new Set([
 	"/contact-call-first",
 	"/franchise",
 	"/api/search-index",
+	// Google Search Console HTML file. Keep public/; never list it for crawlers.
+	"/google9923d8f225157eab.html",
 ])
 
 /** Money and hub pages with explicit crawl weight. */

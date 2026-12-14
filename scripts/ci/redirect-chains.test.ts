@@ -96,6 +96,19 @@ test("WordPress /lp and /expert-tips prefixes land in one hop", async () => {
 	}
 })
 
+test("Google Search Console HTML verification file is not redirected", async () => {
+	const { default: nextConfig } = await import("../../next.config")
+	const response = await unstable_getResponseFromNextConfig({
+		url: "https://www.wadesplumbingandseptic.com/google9923d8f225157eab.html",
+		nextConfig,
+	})
+	assert.equal(response.headers.get("location"), null)
+	assert.ok(
+		response.status < 300 || response.status >= 400,
+		`GSC verification file must not redirect, got ${response.status}`,
+	)
+})
+
 test("exact redirect destinations are not themselves exact redirect sources", () => {
 	const chains = exactRedirects.flatMap((rule) => {
 		if (typeof rule.destination !== "string") return []

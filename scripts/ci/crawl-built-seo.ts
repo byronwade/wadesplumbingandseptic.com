@@ -240,7 +240,7 @@ function assertSitemapParser() {
 }
 
 function isHtmlPath(pathname: string) {
-	return !/\.(?:txt|xml|json|csv|vcf|webmanifest|svg|png|jpe?g|webp|gif|woff2?|css|js|map|ico|md)$/i.test(
+	return !/\.(?:txt|xml|json|csv|vcf|webmanifest|svg|png|jpe?g|webp|gif|woff2?|css|js|map|ico|md|html)$/i.test(
 		pathname,
 	)
 }
@@ -455,6 +455,35 @@ async function main() {
 		indexNow.body.trim(),
 		indexNowKey,
 		"IndexNow key file body must match its filename",
+	)
+
+	const gscFile = "google9923d8f225157eab.html"
+	const gscExpected = "google-site-verification: google9923d8f225157eab.html"
+	assert.equal(
+		fs.readFileSync(path.join("public", gscFile), "utf8").trim(),
+		gscExpected,
+		"GSC HTML verification file on disk must stay the Google token line",
+	)
+	const gsc = await fetchOnce(`/${gscFile}`, "manual")
+	assert.equal(
+		gsc.response.status,
+		200,
+		"GSC HTML verification file must be HTTP 200",
+	)
+	assert.equal(
+		gsc.location,
+		null,
+		"GSC HTML verification file must not redirect",
+	)
+	assert.equal(
+		gsc.body.trim(),
+		gscExpected,
+		"GSC HTML verification file must be served unwrapped",
+	)
+	assert.doesNotMatch(
+		gsc.body,
+		/<html/i,
+		"GSC HTML verification file must not be HTML-wrapped",
 	)
 
 	assertSitemapParser()

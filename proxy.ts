@@ -24,8 +24,9 @@ export const config = {
 		/*
 		 * `{path}.md` is not a Next.js segment, so the matcher cannot be a
 		 * `.md` glob. Run on public paths and rewrite only when the URL ends
-		 * with `.md`. Static Next assets stay excluded.
+		 * with `.md`. Static Next assets stay excluded. The Google Search
+		 * Console HTML file must pass through untouched.
 		 */
-		"/((?!_next/static|_next/image).*)",
+		"/((?!_next/static|_next/image|google9923d8f225157eab\\.html).*)",
 	],
 }
