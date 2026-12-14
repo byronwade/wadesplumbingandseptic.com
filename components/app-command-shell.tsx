@@ -33,17 +33,20 @@ export function AppCommandShell() {
 	const returnFocusRef = useRef<HTMLElement | null>(null)
 
 	useEffect(() => {
-		function scrollIfQuoted() {
-			if (
-				pathname === "/contact" &&
-				window.location.hash === `#${freeQuoteHash}`
-			) {
-				scrollToQuoteForm("auto")
-			}
+		if (pathname !== "/contact") return
+		let frame = 0
+		let tries = 0
+		function attempt() {
+			if (window.location.hash !== `#${freeQuoteHash}`) return
+			if (scrollToQuoteForm("auto")) return
+			if (tries++ < 90) frame = window.requestAnimationFrame(attempt)
 		}
-		scrollIfQuoted()
-		window.addEventListener("hashchange", scrollIfQuoted)
-		return () => window.removeEventListener("hashchange", scrollIfQuoted)
+		attempt()
+		window.addEventListener("hashchange", attempt)
+		return () => {
+			window.cancelAnimationFrame(frame)
+			window.removeEventListener("hashchange", attempt)
+		}
 	}, [pathname])
 
 	useEffect(() => {

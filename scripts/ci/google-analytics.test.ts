@@ -64,7 +64,8 @@ test("rendered GoogleAnalytics includes the async gtag loader and measurement ID
 	assert.match(html, /'click'/)
 	assert.match(html, /phone_call_click/)
 	assert.match(html, /transport_type:'beacon'/)
-	assert.match(html, /details\.header-mobile-nav/)
+	assert.match(html, /header-mobile-panel/)
+	assert.match(html, /hidePopover/)
 })
 
 test("gaBootScript queues config and loads gtag.js after idle or first input", () => {

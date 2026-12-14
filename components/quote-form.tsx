@@ -63,13 +63,17 @@ export function QuoteForm({
 	initialError = null,
 	initialReceived = false,
 	defaults,
+	autoSubmit = false,
 }: {
 	towns: QuoteTownOption[]
 	initialError?: string | null
 	initialReceived?: boolean
 	defaults?: Partial<Record<QuoteField | "website", string>>
+	autoSubmit?: boolean
 }) {
 	const formId = useId()
+	const formRef = useRef<HTMLFormElement>(null)
+	const didAutoSubmit = useRef(false)
 	const successRef = useRef<HTMLHeadingElement>(null)
 	const alertRef = useRef<HTMLDivElement>(null)
 	const nameRef = useRef<HTMLInputElement>(null)
@@ -114,6 +118,12 @@ export function QuoteForm({
 	useEffect(() => {
 		if (initialError) alertRef.current?.focus()
 	}, [initialError])
+
+	useEffect(() => {
+		if (!autoSubmit || didAutoSubmit.current) return
+		didAutoSubmit.current = true
+		formRef.current?.requestSubmit()
+	}, [autoSubmit])
 
 	function focusFirstError(nextErrors: Partial<Record<QuoteField, string>>) {
 		queueMicrotask(() => {
@@ -239,6 +249,7 @@ export function QuoteForm({
 			method="post"
 			noValidate
 			onSubmit={onSubmit}
+			ref={formRef}
 		>
 			<p aria-atomic="true" aria-live="polite" className="sr-only">
 				{sending ? "Sending your quote request." : ""}

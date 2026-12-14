@@ -55,28 +55,28 @@ const mobileCompanyLinks = companyNavLinks.filter(
 )
 
 /**
- * Server-rendered phone menu. A native details/summary drawer needs no React
- * island; the previous Radix sheet pulled dialog JS into every first load
- * once the hamburger was a client button.
+ * Server-rendered phone menu. Native popover is painted in the top layer, so
+ * the header container query cannot clip it. No React island.
  */
 export function SiteHeaderMobileNav() {
 	return (
-		<details className="header-mobile-nav @min-[64rem]/header:hidden">
-			<summary
+		<div className="header-mobile-nav @min-[64rem]/header:hidden">
+			<button
 				aria-label="Open main menu"
 				className={cn(
 					buttonVariants({ variant: "ghost", size: "icon" }),
 					"hover:text-primary-bright focus-visible:ring-offset-ink text-on-dark size-[44px] cursor-pointer hover:bg-transparent [&_svg]:size-[16px]",
 				)}
+				popoverTarget="header-mobile-panel"
+				type="button"
 			>
 				<Menu aria-hidden="true" className="size-5" />
-			</summary>
+			</button>
 			<div
-				aria-hidden="true"
-				className="header-mobile-scrim"
-				data-close-mobile-nav
-			></div>
-			<div className="header-mobile-panel bg-card">
+				className="header-mobile-panel bg-card"
+				id="header-mobile-panel"
+				popover="auto"
+			>
 				<div className="relative shrink-0 px-5 py-4 pr-14 shadow-[inset_0_-1px_0_0_var(--border)]">
 					<div className="flex items-center gap-3">
 						<BrandMark className="size-9 rounded-md" size={36} />
@@ -92,7 +92,8 @@ export function SiteHeaderMobileNav() {
 					<button
 						aria-label="Close main menu"
 						className="text-muted-foreground hover:bg-muted hover:text-foreground focus-visible:ring-ring absolute top-4 right-4 grid size-11 place-items-center rounded-md text-2xl leading-none transition-colors focus-visible:ring-2 focus-visible:outline-none"
-						data-close-mobile-nav
+						popoverTarget="header-mobile-panel"
+						popoverTargetAction="hide"
 						type="button"
 					>
 						<span aria-hidden="true">×</span>
@@ -168,6 +169,6 @@ export function SiteHeaderMobileNav() {
 					<FreeQuoteButton className="w-full" size="lg" variant="outline" />
 				</div>
 			</div>
-		</details>
+		</div>
 	)
 }

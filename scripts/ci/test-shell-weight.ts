@@ -161,7 +161,7 @@ assert.doesNotMatch(
 assert.doesNotMatch(
 	readFileSync(join(root, "components/site-header-mobile-nav.tsx"), "utf8"),
 	/^["']use client["']/,
-	"The phone menu must stay a server details drawer. Do not hydrate a dialog island for it.",
+	"The phone menu must stay a server popover. Do not hydrate a dialog island for it.",
 )
 assert.ok(
 	reached.includes("components/site-header-mobile-nav.tsx"),
