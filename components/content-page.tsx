@@ -1,3 +1,5 @@
+import dynamic from "next/dynamic"
+
 import { isSepticWork } from "@/lib/answer-first"
 import type { ContentDocument } from "@/lib/content"
 import {
@@ -45,11 +47,18 @@ import { GoogleReviewInvite } from "@/components/google-reviews"
 import { HomeFaq } from "@/components/home-faq"
 import { JsonLd } from "@/components/json-ld"
 import { MarkdownContent } from "@/components/markdown-content"
-import { YouTubeLiteEmbed } from "@/components/youtube-lite-embed"
-import { PageViewTracker } from "@/components/page-view-tracker"
 import { PageViewsStat } from "@/components/page-views-stat"
 import { RelatedContentSectionsWithStats } from "@/components/related-content-with-stats"
-import { ContactLeadSlot } from "@/components/contact-lead"
+
+const ContactLeadSlot = dynamic(() =>
+	import("@/components/contact-lead").then((mod) => mod.ContactLeadSlot),
+)
+const PageViewTracker = dynamic(() =>
+	import("@/components/page-view-tracker").then((mod) => mod.PageViewTracker),
+)
+const YouTubeLiteEmbed = dynamic(() =>
+	import("@/components/youtube-lite-embed").then((mod) => mod.YouTubeLiteEmbed),
+)
 
 function formatPostDate(date: string) {
 	return new Intl.DateTimeFormat("en-US", {

@@ -1499,6 +1499,51 @@
 		display: none;
 	}
 
+	/*
+	  Server-rendered phone menu. Native details so the first-load JS does not
+	  include a dialog island. The hamburger stays in the sticky header so it
+	  still toggles when JavaScript has not run.
+	*/
+	.header-mobile-nav > summary {
+		list-style: none;
+	}
+
+	.header-mobile-nav > summary::-webkit-details-marker,
+	.header-mobile-nav > summary::marker {
+		content: none;
+		display: none;
+	}
+
+	.header-mobile-scrim,
+	.header-mobile-panel {
+		display: none;
+	}
+
+	.header-mobile-nav[open] .header-mobile-scrim {
+		display: block;
+		position: fixed;
+		inset: var(--header-h) 0 0;
+		z-index: 60;
+		background: color-mix(in oklch, var(--ink) 70%, transparent);
+	}
+
+	.header-mobile-nav[open] .header-mobile-panel {
+		display: flex;
+		flex-direction: column;
+		position: fixed;
+		top: var(--header-h);
+		right: 0;
+		bottom: 0;
+		z-index: 61;
+		width: min(22rem, calc(100% - 2.5rem));
+		overflow: hidden;
+		box-shadow: var(--shadow-edge);
+	}
+
+	html:has(.header-mobile-nav[open]) {
+		overflow: hidden;
+	}
+
 	.faq-summary:focus-visible {
 		outline: 2px solid var(--ring);
 		outline-offset: 2px;

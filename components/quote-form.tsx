@@ -9,10 +9,10 @@ import {
 	EmailAddress,
 	ProtectedContactLink,
 } from "@/components/protected-contact"
-import { Button } from "@/components/ui/button"
 import { buttonVariants } from "@/components/ui/button-variants"
 import { contactInfo } from "@/lib/contact"
 import { QUOTE_FORM_LEAD_EVENT, sendGaLeadEvent } from "@/lib/ga-lead-events"
+import { freeQuoteCtaLabel } from "@/lib/public-facts"
 import {
 	parseQuoteRequest,
 	quoteSuccessCopy,
@@ -62,10 +62,12 @@ export function QuoteForm({
 	towns,
 	initialError = null,
 	initialReceived = false,
+	defaults,
 }: {
 	towns: QuoteTownOption[]
 	initialError?: string | null
 	initialReceived?: boolean
+	defaults?: Partial<Record<QuoteField | "website", string>>
 }) {
 	const formId = useId()
 	const successRef = useRef<HTMLHeadingElement>(null)
@@ -248,6 +250,7 @@ export function QuoteForm({
 				<label htmlFor={honeyId}>Company website</label>
 				<input
 					autoComplete="off"
+					defaultValue={defaults?.website}
 					id={honeyId}
 					name="website"
 					tabIndex={-1}
@@ -287,6 +290,7 @@ export function QuoteForm({
 						aria-invalid={errors.name ? true : undefined}
 						aria-required="true"
 						className={fieldClass}
+						defaultValue={defaults?.name}
 						disabled={sending}
 						enterKeyHint="next"
 						id={nameId}
@@ -324,6 +328,7 @@ export function QuoteForm({
 							aria-invalid={errors.phone ? true : undefined}
 							aria-required="true"
 							className={fieldClass}
+							defaultValue={defaults?.phone}
 							disabled={sending}
 							enterKeyHint="next"
 							id={phoneId}
@@ -364,6 +369,7 @@ export function QuoteForm({
 							aria-describedby={describedBy(emailId, "email")}
 							aria-invalid={errors.email ? true : undefined}
 							className={fieldClass}
+							defaultValue={defaults?.email}
 							disabled={sending}
 							enterKeyHint="next"
 							id={emailId}
@@ -404,6 +410,7 @@ export function QuoteForm({
 						)}
 						aria-invalid={errors.address ? true : undefined}
 						className={fieldClass}
+						defaultValue={defaults?.address}
 						disabled={sending}
 						enterKeyHint="next"
 						id={addressId}
@@ -442,7 +449,7 @@ export function QuoteForm({
 					<select
 						autoComplete="address-level2"
 						className={fieldClass}
-						defaultValue=""
+						defaultValue={defaults?.town ?? ""}
 						disabled={sending}
 						id={townId}
 						name="town"
@@ -469,6 +476,7 @@ export function QuoteForm({
 						aria-invalid={errors.message ? true : undefined}
 						aria-required="true"
 						className={cn(fieldClass, "min-h-32 py-3")}
+						defaultValue={defaults?.message}
 						disabled={sending}
 						enterKeyHint="send"
 						id={messageId}
@@ -500,12 +508,13 @@ export function QuoteForm({
 			</div>
 
 			<div className="mt-6 flex min-w-0 flex-col gap-3 sm:flex-row sm:items-center">
-				<Button
-					className="w-full sm:w-auto"
+				<button
+					className={cn(
+						buttonVariants({ size: "lg", wrap: true }),
+						"w-full sm:w-auto",
+					)}
 					disabled={sending}
-					size="lg"
 					type="submit"
-					wrap
 				>
 					{status === "submitting" ? (
 						<>
@@ -513,11 +522,11 @@ export function QuoteForm({
 							Sending
 						</>
 					) : (
-						"Get a Free Quote"
+						freeQuoteCtaLabel
 					)}
-				</Button>
+				</button>
 				<p className="text-muted-foreground text-sm leading-snug">
-					Quotes are free. Flat-rate pricing, quoted on site before work begins.
+					Quotes are free. {siteConfig.pricing}
 				</p>
 			</div>
 		</form>

@@ -188,7 +188,7 @@ test("the cinematic hero reserves space for the sticky mobile call bar", () => {
 		"prose headings must not stack a second header offset on top of scroll-padding",
 	)
 	assert.doesNotMatch(
-		fs.readFileSync("components/quote-hash-focus.tsx", "utf8"),
+		fs.readFileSync("components/app-command-shell.tsx", "utf8"),
 		/stopImmediatePropagation/,
 		"same-page quote clicks must not block the mobile menu from closing",
 	)
