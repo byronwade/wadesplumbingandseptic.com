@@ -124,10 +124,9 @@ test("contact lead swaps the form for call-or-email when quote email is down", (
 		"quote hash must include the heading so /contact#quote is not clipped by the header",
 	)
 	assert.ok(ready.includes("Tell us what you need"), ready)
-	/*
-	  QuoteForm loads through import() so this static render does not inline
-	  the form module. The form's no-JS markup is covered by quote-form tests.
-	*/
+	assert.ok(ready.includes('action="/api/quote"'), ready)
+	assert.ok(ready.includes('aria-label="Free quote request"'), ready)
+	assert.ok(ready.includes(freeQuoteCtaLabel), ready)
 
 	const paused = renderToStaticMarkup(
 		createElement(ContactLead, { quoteEmailReady: false }),

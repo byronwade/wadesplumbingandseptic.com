@@ -1,10 +1,13 @@
 "use client"
 
 import dynamic from "next/dynamic"
+import { usePathname } from "next/navigation"
 import { useCallback, useEffect, useRef, useState } from "react"
 
+import { freeQuoteHash, freeQuoteHref } from "@/lib/public-facts"
+import { isModifiedClick, scrollToQuoteForm } from "@/lib/quote-nav"
+import { loadSearchIndex, prefetchSearchIndex } from "@/lib/search-client"
 import { OPEN_GLOBAL_SEARCH_EVENT } from "@/lib/search-events"
-import { loadSearchIndex } from "@/lib/search-client"
 
 /*
   The dialog (cmdk, Radix Dialog and the search UI) is only fetched the first
@@ -25,8 +28,26 @@ const CommandMenuDialog = dynamic(
 export function AppCommandShell() {
 	const [open, setOpen] = useState(false)
 	const [requested, setRequested] = useState(false)
+	const pathname = usePathname()
 	// Whatever had focus when search opened (usually a header search button).
 	const returnFocusRef = useRef<HTMLElement | null>(null)
+
+	useEffect(() => {
+		if (pathname !== "/contact") return
+		let frame = 0
+		let tries = 0
+		function attempt() {
+			if (window.location.hash !== `#${freeQuoteHash}`) return
+			if (scrollToQuoteForm("auto")) return
+			if (tries++ < 90) frame = window.requestAnimationFrame(attempt)
+		}
+		attempt()
+		window.addEventListener("hashchange", attempt)
+		return () => {
+			window.cancelAnimationFrame(frame)
+			window.removeEventListener("hashchange", attempt)
+		}
+	}, [pathname])
 
 	useEffect(() => {
 		const rememberFocus = () => {
@@ -53,11 +74,42 @@ export function AppCommandShell() {
 			}
 		}
 
+		const onSearchClick = (event: Event) => {
+			const target = event.target
+			if (!(target instanceof Element)) return
+			if (!target.closest("[data-open-search]")) return
+			event.preventDefault()
+			openSearch()
+		}
+
+		const onSearchHover = (event: Event) => {
+			const target = event.target
+			if (!(target instanceof Element)) return
+			if (!target.closest("[data-open-search]")) return
+			void prefetchSearchIndex()
+		}
+
+		const onQuoteClick = (event: Event) => {
+			if (!(event instanceof MouseEvent) || isModifiedClick(event)) return
+			const target = event.target
+			if (!(target instanceof Element)) return
+			const link = target.closest("a")
+			if (!link || link.getAttribute("href") !== freeQuoteHref) return
+			if (!scrollToQuoteForm()) return
+			event.preventDefault()
+		}
+
 		window.addEventListener("keydown", onKeyDown)
 		window.addEventListener(OPEN_GLOBAL_SEARCH_EVENT, openSearch)
+		document.addEventListener("click", onSearchClick)
+		document.addEventListener("click", onQuoteClick, true)
+		document.addEventListener("pointerenter", onSearchHover, true)
 		return () => {
 			window.removeEventListener("keydown", onKeyDown)
 			window.removeEventListener(OPEN_GLOBAL_SEARCH_EVENT, openSearch)
+			document.removeEventListener("click", onSearchClick)
+			document.removeEventListener("click", onQuoteClick, true)
+			document.removeEventListener("pointerenter", onSearchHover, true)
 		}
 	}, [])
 

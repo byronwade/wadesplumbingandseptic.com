@@ -1,4 +1,3 @@
-import { GaLeadListener } from "@/components/ga-lead-listener"
 import { gaBootScript, resolveGaMeasurementId } from "@/lib/ga"
 
 /**
@@ -8,21 +7,19 @@ import { gaBootScript, resolveGaMeasurementId } from "@/lib/ga"
  * next/script afterInteractive injects after hydration and returns null
  * during SSR, so CI would not see the ID. An immediate async src also
  * competes with LCP (~200KB unused JS, legacy-js audit). This boot script
- * queues gtag() now and downloads the library after window load plus idle,
- * or on first input, whichever comes first.
+ * queues gtag() now, downloads the library after window load plus idle
+ * (or on first input), and binds Call/quote listeners without a React
+ * island.
  */
 export function GoogleAnalytics() {
 	const gaId = resolveGaMeasurementId()
 
 	return (
-		<>
-			<script
-				id="ga4-config"
-				dangerouslySetInnerHTML={{
-					__html: gaBootScript(gaId),
-				}}
-			/>
-			<GaLeadListener />
-		</>
+		<script
+			id="ga4-config"
+			dangerouslySetInnerHTML={{
+				__html: gaBootScript(gaId),
+			}}
+		/>
 	)
 }

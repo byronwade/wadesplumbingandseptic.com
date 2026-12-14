@@ -6,7 +6,6 @@ import {
 	ProtectedEmailText,
 	ProtectedPhoneText,
 } from "@/components/protected-contact"
-import { SaveContactButton } from "@/components/save-contact-button"
 import { buttonVariants } from "@/components/ui/button-variants"
 import { contactInfo } from "@/lib/contact"
 import { cn } from "@/lib/utils"
@@ -157,19 +156,18 @@ export function VirtualBusinessCard({
 							<Mail aria-hidden="true" />
 							Email us
 						</ProtectedContactLink>
-						<SaveContactButton
+						<ProtectedContactLink
 							className={cn(
+								buttonVariants({ size: "sm", variant: "ghost" }),
 								"min-h-11 w-full justify-center text-sm font-semibold underline-offset-2 hover:underline",
 								dark
 									? "text-on-dark-muted hover:text-on-dark"
 									: "text-muted-foreground hover:text-foreground",
 							)}
-							showIcon={false}
-							size="sm"
-							variant="ghost"
+							kind="vcard"
 						>
 							Save to contacts
-						</SaveContactButton>
+						</ProtectedContactLink>
 					</div>
 				</div>
 
@@ -206,19 +204,18 @@ export function VirtualBusinessCard({
 						<Mail aria-hidden="true" />
 						Email us
 					</ProtectedContactLink>
-					<SaveContactButton
+					<ProtectedContactLink
 						className={cn(
+							buttonVariants({ size: "sm", variant: "ghost" }),
 							"min-h-11 w-full justify-center text-sm font-semibold underline-offset-2 hover:underline",
 							dark
 								? "text-on-dark-muted hover:text-on-dark"
 								: "text-muted-foreground hover:text-foreground",
 						)}
-						showIcon={false}
-						size="sm"
-						variant="ghost"
+						kind="vcard"
 					>
 						Save to contacts
-					</SaveContactButton>
+					</ProtectedContactLink>
 				</div>
 			</div>
 		</section>

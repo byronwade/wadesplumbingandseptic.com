@@ -1,9 +1,9 @@
-import dynamic from "next/dynamic"
 import { Suspense } from "react"
 
 import { ProtectedContactLink } from "@/components/protected-contact"
 import { QuoteCallEmail } from "@/components/quote-call-email"
-import { QuoteHashFocus } from "@/components/quote-hash-focus"
+import { QuoteFormEnhance } from "@/components/quote-form-enhance"
+import { QuoteFormMarkup } from "@/components/quote-form-markup"
 import { VirtualBusinessCard } from "@/components/virtual-business-card"
 import { contactInfo } from "@/lib/contact"
 import { callForFreeQuoteLabel, freeQuoteHash } from "@/lib/public-facts"
@@ -13,10 +13,6 @@ import {
 	type QuoteTownOption,
 } from "@/lib/quote-request"
 import { serviceAreaLocations } from "@/lib/service-areas"
-
-const QuoteForm = dynamic(() =>
-	import("@/components/quote-form").then((mod) => mod.QuoteForm),
-)
 
 const towns: QuoteTownOption[] = serviceAreaLocations.map((location) => ({
 	name: location.name,
@@ -36,7 +32,6 @@ export function ContactLead({
 			className="container-shell pt-6 pb-[calc(var(--space-section-y-tight)+var(--call-bar-h))] sm:pt-8 lg:pt-[var(--space-section-y-tight)]"
 			id={freeQuoteHash}
 		>
-			<QuoteHashFocus />
 			<div className="section-head mb-6 max-w-2xl">
 				<p className="spec-label">Free quote</p>
 				{quoteEmailReady ? (
@@ -76,7 +71,9 @@ export function ContactLead({
 			</div>
 			<div className="grid grid-cols-1 items-start gap-6 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-10">
 				{quoteEmailReady ? (
-					<QuoteForm initialError={initialError} towns={towns} />
+					<QuoteFormEnhance initialError={initialError} towns={towns}>
+						<QuoteFormMarkup initialError={initialError} towns={towns} />
+					</QuoteFormEnhance>
 				) : (
 					<div>
 						{initialError ? (

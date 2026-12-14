@@ -18,6 +18,7 @@ const entries = [
 	"app/(home)/layout.tsx",
 	"app/(home)/page.tsx",
 	"app/(site)/layout.tsx",
+	"app/(site)/[...slug]/page.tsx",
 	"components/virtual-business-card.tsx",
 	"components/contact-lead.tsx",
 ]
@@ -34,9 +35,12 @@ const bannedModules = [
 	"components/ui/sheet.tsx",
 	"components/ui/button.tsx",
 	"components/save-contact-prompt.tsx",
+	"components/save-contact-button.tsx",
+	"components/quote-hash-focus.tsx",
 	"components/site-header-nav.tsx",
 	"components/site-header-mobile-menu.tsx",
 	"components/quote-form.tsx",
+	"components/youtube-lite-embed.tsx",
 ]
 
 const staticImport =
@@ -150,9 +154,18 @@ assert.match(
 	"Root layout must preload Inter from /fonts so LCP type is not gated on the CSS file.",
 )
 assert.doesNotMatch(
-	readFileSync(join(root, "components/header-controls.tsx"), "utf8"),
+	readFileSync(join(root, "components/header-toolbar.tsx"), "utf8"),
 	/from ["']@\/components\/icons["']/,
 	"Header search and menu must import chrome-icons so the icon barrel stays out of the first-load client chunk.",
+)
+assert.doesNotMatch(
+	readFileSync(join(root, "components/site-header-mobile-nav.tsx"), "utf8"),
+	/^["']use client["']/,
+	"The phone menu must stay a server popover. Do not hydrate a dialog island for it.",
+)
+assert.ok(
+	reached.includes("components/site-header-mobile-nav.tsx"),
+	"The header toolbar must mount the server phone menu on every page.",
 )
 assert.ok(
 	reached.includes("components/chrome-icons.tsx"),
