@@ -237,10 +237,7 @@ export function HomeBelowFold() {
 						tabIndex={0}
 					>
 						{serviceGroups.map((group) => (
-							<article
-								className="bg-card text-card-foreground border-border flex flex-col overflow-hidden rounded-xl border shadow-[var(--shadow-panel)]"
-								key={group.title}
-							>
+							<article className="service-group-card" key={group.title}>
 								<div className="bg-muted relative aspect-4/3 overflow-hidden">
 									<LocalImage
 										alt=""
@@ -250,9 +247,7 @@ export function HomeBelowFold() {
 										src={group.image}
 									/>
 									<div className="absolute inset-0 bg-black/50" />
-									<h3 className="font-display text-on-dark absolute inset-x-0 bottom-0 p-5 text-[1.375rem] leading-tight font-semibold tracking-[-0.02em]">
-										{group.title}
-									</h3>
+									<h3 className="service-group-card-title">{group.title}</h3>
 								</div>
 								<div className="flex flex-1 flex-col p-5 sm:p-6">
 									<p className="text-muted-foreground text-[0.9375rem] leading-relaxed">
@@ -271,7 +266,7 @@ export function HomeBelowFold() {
 									</ul>
 									<Link
 										prefetch={false}
-										className="text-primary border-border mt-auto inline-flex min-h-11 items-center gap-1.5 border-t pt-4 text-sm font-semibold hover:underline"
+										className="service-group-card-link"
 										href={group.href as Route}
 									>
 										{group.linkLabel}

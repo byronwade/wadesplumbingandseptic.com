@@ -25,15 +25,12 @@ function MobileNavLink({
 	return (
 		<Link
 			prefetch={false}
-			className={cn(
-				"hover:bg-muted focus-visible:ring-ring flex min-h-11 flex-col justify-center rounded-md px-3 transition-colors outline-none focus-visible:ring-2",
-				compact ? "py-2" : "py-2.5",
-			)}
+			className={cn("mobile-nav-link", compact && "mobile-nav-link-compact")}
 			href={href as Route}
 		>
 			<span
 				className={cn(
-					"text-foreground block font-semibold tracking-[-0.02em]",
+					"mobile-nav-title",
 					compact ? "text-[0.9375rem]" : "text-base",
 				)}
 			>

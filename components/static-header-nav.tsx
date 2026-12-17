@@ -3,8 +3,7 @@ import Link from "next/link"
 
 import { midNavLinks } from "@/lib/navigation"
 
-const linkClassName =
-	"hover:text-primary-bright focus:text-primary-bright focus-visible:ring-ring text-on-dark hover:bg-transparent focus:bg-transparent inline-flex h-10 w-max items-center justify-center rounded-md bg-transparent px-3.5 py-2 text-sm font-semibold transition-colors outline-none focus-visible:ring-2 @max-[80rem]/header:px-2.5"
+const linkClassName = "header-nav-link"
 
 /**
  * Server-rendered desktop links that match the mega-menu trigger row. Shown

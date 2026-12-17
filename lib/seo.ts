@@ -54,6 +54,17 @@ export const businessId = `${siteConfig.url}/#business`
 export const websiteId = `${siteConfig.url}/#website`
 export const offerCatalogId = `${siteConfig.url}/#offer-catalog`
 export const santaCruzCountyId = `${siteConfig.url}/#santa-cruz-county`
+/** One CSLB organization node. License credentials point here instead of repeating it. */
+export const cslbOrganizationId = "https://www.cslb.ca.gov/#organization"
+
+export function cslbOrganizationJsonLd() {
+	return {
+		"@type": "GovernmentOrganization",
+		"@id": cslbOrganizationId,
+		name: "Contractors State License Board",
+		url: "https://www.cslb.ca.gov",
+	} as const
+}
 
 /**
  * Santa Cruz County is served countywide. Santa Clara and Monterey coverage
@@ -310,6 +321,7 @@ export function sitewideJsonLd() {
 			offerCatalog: "ref",
 			areaServed: "ref",
 		}),
+		cslbOrganizationJsonLd(),
 	]
 }
 
@@ -360,11 +372,7 @@ export function localBusinessJsonLd(
 			credentialCategory: "license",
 			name: `California ${license.code} ${license.name} contractor license`,
 			identifier: siteConfig.licenseNumber,
-			recognizedBy: {
-				"@type": "GovernmentOrganization",
-				name: "Contractors State License Board",
-				url: "https://www.cslb.ca.gov",
-			},
+			recognizedBy: { "@id": cslbOrganizationId },
 		})),
 		// Layout emits `{ "@id" }` pointers. Homepage stays under the JSON-LD
 		// budget. /service-areas and town hubs expand the Place nodes.

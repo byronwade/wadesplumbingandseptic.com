@@ -21,7 +21,8 @@ export function ProblemFinder({
 }: {
 	problems: FinderProblem[]
 	towns: FinderTown[]
-	spokes: string[]
+	/** @deprecated Ignored. Town lookup lives on /service-areas. */
+	spokes?: string[]
 	/** @deprecated Ignored. Quote CTAs stay visible even when the form is hidden. */
 	quoteEmailReady?: boolean
 }) {
@@ -52,7 +53,7 @@ export function ProblemFinder({
 								<li key={item.id}>
 									<Link
 										prefetch={false}
-										className="surface-panel hover:border-border-strong focus-visible:ring-ring flex min-h-12 w-full items-center gap-3 px-4 py-3 text-left text-sm font-semibold [overflow-wrap:anywhere] transition-colors focus-visible:ring-2 focus-visible:outline-none"
+										className="surface-panel problem-link"
 										href={problemBestFitPath(item) as Route}
 									>
 										<span className="min-w-0">

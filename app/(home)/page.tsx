@@ -25,7 +25,7 @@ import {
 	heroStats,
 	proofPoints,
 } from "@/lib/home-content"
-import { finderProblems, finderSpokes, finderTowns } from "@/lib/problem-finder"
+import { finderProblems, finderTowns } from "@/lib/problem-finder"
 import { quoteEmailConfigured } from "@/lib/quote-request"
 import { breadcrumbJsonLd, buildPageMetadata, faqPageJsonLd } from "@/lib/seo"
 import { siteConfig } from "@/lib/site"
@@ -146,7 +146,7 @@ export default async function HomePage() {
 									</span>
 									<ArrowUpRight
 										aria-hidden="true"
-										className="text-on-dark-subtle group-hover:text-on-dark ml-auto hidden size-4 shrink-0 self-start transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 sm:block"
+										className="hero-pick-arrow"
 									/>
 								</Link>
 							)
@@ -214,11 +214,7 @@ export default async function HomePage() {
 				work="plumbing and septic service"
 			/>
 
-			<ProblemFinder
-				problems={finderProblems}
-				spokes={finderSpokes}
-				towns={finderTowns}
-			/>
+			<ProblemFinder problems={finderProblems} towns={finderTowns} />
 
 			<HomeBelowFold />
 			<JsonLd
