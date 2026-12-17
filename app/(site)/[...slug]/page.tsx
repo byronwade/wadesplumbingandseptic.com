@@ -83,7 +83,7 @@ export default async function MarkdownPage({
 	searchParams,
 }: {
 	params: Promise<{ slug: string[] }>
-	searchParams: Promise<{ quote?: string | string[] }>
+	searchParams: Promise<{ quote?: string | string[]; tips?: string | string[] }>
 }) {
 	const { slug: slugParts } = await params
 	const slug = slugParts.join("/")

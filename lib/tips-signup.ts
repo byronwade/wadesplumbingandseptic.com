@@ -1,5 +1,18 @@
+import {
+	LEAKS_AND_LOGIC_PATH,
+	leaksAndLogicEpisodes,
+} from "@/lib/leaks-and-logic"
+
 export const TIPS_SIGNUP_EMAIL_MAX = 120
 export const TIPS_SIGNUP_PATH = "/api/tips-signup"
+export const TIPS_SIGNUP_HASH = "tips-signup"
+
+export const tipsSignupAllowedReturnPaths = [
+	LEAKS_AND_LOGIC_PATH,
+	...leaksAndLogicEpisodes.map((episode) => `/${episode.slug}`),
+] as const
+
+export type TipsSignupQueryResult = "saved" | "error" | "invalid" | "wait"
 
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 
@@ -52,3 +65,50 @@ export const tipsSignupPrivacyNote =
 
 export const tipsSignupUnavailableCopy =
 	"Email signup is not available right now. Call 831.225.4344 or email support@wadesinc.io."
+
+export const tipsSignupSuccessCopy =
+	"Saved. We will not send mail until the weekly tip starts."
+
+export const tipsSignupWaitCopy =
+	"Please wait a few minutes before sending another signup."
+
+export const tipsSignupInvalidCopy = "Enter an email address we can use."
+
+/** Only the hub and the three article pages may receive a no-JS 303. */
+export function tipsSignupReturnPath(value: unknown) {
+	const raw = typeof value === "string" ? value.trim() : ""
+	const path = raw.replace(/\/+$/, "") || "/"
+	return (tipsSignupAllowedReturnPaths as readonly string[]).includes(path)
+		? path
+		: LEAKS_AND_LOGIC_PATH
+}
+
+export function tipsSignupReturnHref(
+	pathname: string,
+	result: TipsSignupQueryResult,
+) {
+	return `${tipsSignupReturnPath(pathname)}?tips=${result}#${TIPS_SIGNUP_HASH}`
+}
+
+export function tipsSignupResultFromQuery(
+	tips: string | string[] | undefined,
+): TipsSignupQueryResult | null {
+	const flag = Array.isArray(tips) ? tips[0] : tips
+	if (
+		flag === "saved" ||
+		flag === "error" ||
+		flag === "invalid" ||
+		flag === "wait"
+	) {
+		return flag
+	}
+	return null
+}
+
+export function tipsSignupMessage(result: TipsSignupQueryResult | null) {
+	if (result === "saved") return tipsSignupSuccessCopy
+	if (result === "error") return tipsSignupUnavailableCopy
+	if (result === "invalid") return tipsSignupInvalidCopy
+	if (result === "wait") return tipsSignupWaitCopy
+	return null
+}

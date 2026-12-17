@@ -4,8 +4,12 @@ import { isTrustedQuoteRequest, quoteClientIp } from "@/lib/quote-guard"
 import { storeTipsSignup } from "@/lib/tips-signup-store"
 import {
 	parseTipsSignup,
+	tipsSignupReturnHref,
+	tipsSignupReturnPath,
 	tipsSignupStorageReady,
 	tipsSignupUnavailableCopy,
+	tipsSignupWaitCopy,
+	type TipsSignupQueryResult,
 } from "@/lib/tips-signup"
 
 const RATE_WINDOW_MS = 10 * 60 * 1000
@@ -27,8 +31,13 @@ function rateLimited(ip: string) {
 	return false
 }
 
-async function readPayload(request: Request) {
-	const contentType = request.headers.get("content-type") ?? ""
+function wantsJson(request: Request, contentType: string) {
+	if (contentType.includes("application/json")) return true
+	const accept = request.headers.get("accept") ?? ""
+	return accept.includes("application/json")
+}
+
+async function readPayload(request: Request, contentType: string) {
 	if (contentType.includes("application/json")) {
 		return request.json() as Promise<unknown>
 	}
@@ -40,53 +49,95 @@ async function readPayload(request: Request) {
 	return payload
 }
 
+function returnPathFromPayload(payload: unknown) {
+	if (!payload || typeof payload !== "object") {
+		return tipsSignupReturnPath(undefined)
+	}
+	return tipsSignupReturnPath((payload as Record<string, unknown>).next)
+}
+
+function redirectTo(
+	request: Request,
+	pathname: string,
+	result: TipsSignupQueryResult,
+) {
+	return NextResponse.redirect(
+		new URL(tipsSignupReturnHref(pathname, result), request.url),
+		303,
+	)
+}
+
 export async function POST(request: Request) {
 	if (!isTrustedQuoteRequest(request.headers)) {
 		return NextResponse.json({ error: "Invalid origin" }, { status: 403 })
 	}
 
+	const contentType = request.headers.get("content-type") ?? ""
+	const json = wantsJson(request, contentType)
+
+	let payload: unknown
+	try {
+		payload = await readPayload(request, contentType)
+	} catch {
+		if (json) {
+			return NextResponse.json(
+				{ error: "Invalid request body" },
+				{ status: 400 },
+			)
+		}
+		return redirectTo(request, tipsSignupReturnPath(undefined), "error")
+	}
+
+	const nextPath = returnPathFromPayload(payload)
+
 	if (!tipsSignupStorageReady()) {
-		return NextResponse.json(
-			{ ok: false, error: tipsSignupUnavailableCopy },
-			{ status: 503 },
-		)
+		if (json) {
+			return NextResponse.json(
+				{ ok: false, error: tipsSignupUnavailableCopy },
+				{ status: 503 },
+			)
+		}
+		return redirectTo(request, nextPath, "error")
 	}
 
 	const ip = quoteClientIp(request.headers)
 	if (rateLimited(ip)) {
-		return NextResponse.json(
-			{
-				ok: false,
-				error: "Please wait a few minutes before sending another signup.",
-			},
-			{ status: 429 },
-		)
-	}
-
-	let payload: unknown
-	try {
-		payload = await readPayload(request)
-	} catch {
-		return NextResponse.json({ error: "Invalid request body" }, { status: 400 })
+		if (json) {
+			return NextResponse.json(
+				{ ok: false, error: tipsSignupWaitCopy },
+				{ status: 429 },
+			)
+		}
+		return redirectTo(request, nextPath, "wait")
 	}
 
 	const parsed = parseTipsSignup(payload)
 	if (!parsed.ok) {
-		return NextResponse.json(
-			{ ok: false, error: parsed.error },
-			{ status: 400 },
-		)
+		if (json) {
+			return NextResponse.json(
+				{ ok: false, error: parsed.error },
+				{ status: 400 },
+			)
+		}
+		return redirectTo(request, nextPath, "invalid")
 	}
 
-	if (parsed.spam) return NextResponse.json({ ok: true })
+	if (parsed.spam) {
+		if (json) return NextResponse.json({ ok: true })
+		return redirectTo(request, nextPath, "saved")
+	}
 
 	const stored = await storeTipsSignup(parsed.value)
 	if (!stored.ok) {
-		return NextResponse.json(
-			{ ok: false, error: tipsSignupUnavailableCopy },
-			{ status: 503 },
-		)
+		if (json) {
+			return NextResponse.json(
+				{ ok: false, error: tipsSignupUnavailableCopy },
+				{ status: 503 },
+			)
+		}
+		return redirectTo(request, nextPath, "error")
 	}
 
-	return NextResponse.json({ ok: true })
+	if (json) return NextResponse.json({ ok: true })
+	return redirectTo(request, nextPath, "saved")
 }

@@ -29,7 +29,11 @@ export const metadata: Metadata = buildPageMetadata({
 	eyebrow: leaksAndLogicHub.eyebrow,
 })
 
-export default function LeaksAndLogicPage() {
+export default function LeaksAndLogicPage({
+	searchParams,
+}: {
+	searchParams: Promise<{ tips?: string | string[] }>
+}) {
 	return (
 		<main id="main-content">
 			<ContentHero
@@ -134,7 +138,10 @@ export default function LeaksAndLogicPage() {
 				</ul>
 			</section>
 
-			<TipsSignupSlot />
+			<TipsSignupSlot
+				pathname={LEAKS_AND_LOGIC_PATH}
+				searchParams={searchParams}
+			/>
 			<ContactCta title="Have a plumbing or septic question?" />
 			<JsonLd
 				data={[

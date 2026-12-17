@@ -6,21 +6,39 @@ import { useId, useState, type FormEvent } from "react"
 import { buttonVariants } from "@/components/ui/button-variants"
 import {
 	TIPS_SIGNUP_EMAIL_MAX,
+	TIPS_SIGNUP_HASH,
 	TIPS_SIGNUP_PATH,
 	parseTipsSignup,
+	tipsSignupMessage,
 	tipsSignupPrivacyNote,
+	tipsSignupSuccessCopy,
 	tipsSignupUnavailableCopy,
+	type TipsSignupQueryResult,
 } from "@/lib/tips-signup"
 import { cn } from "@/lib/utils"
 
 type FormStatus = "idle" | "submitting" | "success" | "error"
 
-export function TipsSignupForm({ enabled }: { enabled: boolean }) {
+export function TipsSignupForm({
+	enabled,
+	pathname,
+	initialResult = null,
+}: {
+	enabled: boolean
+	pathname: string
+	initialResult?: TipsSignupQueryResult | null
+}) {
 	const formId = useId()
 	const honeyId = `${formId}-website`
 	const emailId = `${formId}-email`
-	const [status, setStatus] = useState<FormStatus>("idle")
-	const [error, setError] = useState("")
+	const [status, setStatus] = useState<FormStatus>(
+		initialResult === "saved" ? "success" : initialResult ? "error" : "idle",
+	)
+	const [error, setError] = useState(
+		initialResult && initialResult !== "saved"
+			? (tipsSignupMessage(initialResult) ?? "")
+			: "",
+	)
 
 	if (!enabled) return null
 
@@ -69,6 +87,7 @@ export function TipsSignupForm({ enabled }: { enabled: boolean }) {
 		<section
 			aria-labelledby={`${formId}-heading`}
 			className="border-border bg-card border-y"
+			id={TIPS_SIGNUP_HASH}
 		>
 			<div className="container-shell py-8 sm:py-10">
 				<h2 className="type-title" id={`${formId}-heading`}>
@@ -92,6 +111,7 @@ export function TipsSignupForm({ enabled }: { enabled: boolean }) {
 					noValidate
 					onSubmit={onSubmit}
 				>
+					<input name="next" type="hidden" value={pathname} />
 					<div
 						aria-hidden="true"
 						className="pointer-events-none absolute -left-[10000px] h-px w-px overflow-hidden"
@@ -134,7 +154,7 @@ export function TipsSignupForm({ enabled }: { enabled: boolean }) {
 					</div>
 					{status === "success" ? (
 						<p className="mt-3 text-sm font-semibold" role="status">
-							Saved. We will not send mail until the weekly tip starts.
+							{tipsSignupSuccessCopy}
 						</p>
 					) : null}
 					{status === "error" && error ? (

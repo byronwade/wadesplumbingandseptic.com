@@ -4,7 +4,16 @@ import { createElement } from "react"
 import { renderToStaticMarkup } from "react-dom/server"
 
 import { TipsSignupForm } from "../../components/tips-signup"
-import { parseTipsSignup, tipsSignupStorageReady } from "../../lib/tips-signup"
+import { LEAKS_AND_LOGIC_PATH } from "../../lib/leaks-and-logic"
+import {
+	parseTipsSignup,
+	tipsSignupResultFromQuery,
+	tipsSignupReturnHref,
+	tipsSignupReturnPath,
+	tipsSignupStorageReady,
+	tipsSignupSuccessCopy,
+	tipsSignupUnavailableCopy,
+} from "../../lib/tips-signup"
 
 test("email-only signup accepts a valid address", () => {
 	const parsed = parseTipsSignup({ email: "  Alex@Example.com  " })
@@ -36,15 +45,61 @@ test("the visible form stays hidden when storage is not ready", () => {
 		Boolean(process.env.BLOB_READ_WRITE_TOKEN?.trim()),
 	)
 	const hidden = renderToStaticMarkup(
-		createElement(TipsSignupForm, { enabled: false }),
+		createElement(TipsSignupForm, {
+			enabled: false,
+			pathname: LEAKS_AND_LOGIC_PATH,
+		}),
 	)
 	assert.equal(hidden, "")
 	const shown = renderToStaticMarkup(
-		createElement(TipsSignupForm, { enabled: true }),
+		createElement(TipsSignupForm, {
+			enabled: true,
+			pathname: LEAKS_AND_LOGIC_PATH,
+		}),
 	)
 	assert.match(shown, /One plumbing tip a week/)
 	assert.match(shown, /name="website"/)
 	assert.match(shown, /name="email"/)
+	assert.match(shown, /name="next"/)
+	assert.match(shown, /id="tips-signup"/)
 	assert.match(shown, /privacy-policy/)
 	assert.doesNotMatch(shown, /master plumber/i)
+})
+
+test("no-JS return paths stay on the hub or article pages", () => {
+	assert.equal(tipsSignupReturnPath("/leaks-and-logic"), "/leaks-and-logic")
+	assert.equal(
+		tipsSignupReturnPath("/why-does-my-sink-smell-like-sewer"),
+		"/why-does-my-sink-smell-like-sewer",
+	)
+	assert.equal(
+		tipsSignupReturnPath("https://evil.example/"),
+		"/leaks-and-logic",
+	)
+	assert.equal(tipsSignupReturnPath("/contact"), "/leaks-and-logic")
+	assert.equal(
+		tipsSignupReturnHref("/leaks-and-logic", "saved"),
+		"/leaks-and-logic?tips=saved#tips-signup",
+	)
+	assert.equal(tipsSignupResultFromQuery("saved"), "saved")
+	assert.equal(tipsSignupResultFromQuery("nope"), null)
+})
+
+test("a redirected signup result is visible in server HTML without JavaScript", () => {
+	const saved = renderToStaticMarkup(
+		createElement(TipsSignupForm, {
+			enabled: true,
+			initialResult: "saved",
+			pathname: LEAKS_AND_LOGIC_PATH,
+		}),
+	)
+	assert.ok(saved.includes(tipsSignupSuccessCopy), saved)
+	const failed = renderToStaticMarkup(
+		createElement(TipsSignupForm, {
+			enabled: true,
+			initialResult: "error",
+			pathname: LEAKS_AND_LOGIC_PATH,
+		}),
+	)
+	assert.ok(failed.includes(tipsSignupUnavailableCopy), failed)
 })

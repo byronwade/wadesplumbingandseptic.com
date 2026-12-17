@@ -83,7 +83,10 @@ export function ContentPage({
 	isPost?: boolean
 	related?: RelatedContent
 	viewStats?: PageViewStats
-	searchParams?: Promise<{ quote?: string | string[] }>
+	searchParams?: Promise<{
+		quote?: string | string[]
+		tips?: string | string[]
+	}>
 }) {
 	const isServiceArea = document.slug.startsWith("service-area/")
 	const isFaq = document.slug === "faq"
@@ -365,7 +368,10 @@ export function ContentPage({
 			leaksAndLogicEpisodes.some(
 				(episode) => episode.slug === document.slug,
 			) ? (
-				<TipsSignupSlot />
+				<TipsSignupSlot
+					pathname={`/${document.slug}`}
+					searchParams={searchParams}
+				/>
 			) : null}
 
 			{related ? <RelatedContentSectionsWithStats related={related} /> : null}
