@@ -12,12 +12,10 @@ const nextConfig: NextConfig = {
 		turbopackFileSystemCacheForBuild: true,
 		optimizePackageImports: [
 			"@phosphor-icons/react",
-			"@radix-ui/react-accordion",
 			"@radix-ui/react-dialog",
 			"@radix-ui/react-navigation-menu",
 			"@radix-ui/react-separator",
 			"@radix-ui/react-slot",
-			"@radix-ui/react-tooltip",
 		],
 	},
 	/*

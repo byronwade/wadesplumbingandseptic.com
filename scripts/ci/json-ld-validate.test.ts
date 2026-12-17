@@ -8,6 +8,7 @@ import {
 	articleJsonLd,
 	breadcrumbJsonLd,
 	businessId,
+	cslbOrganizationId,
 	companyFactsJsonLd,
 	contentPageBreadcrumbs,
 	faqPageJsonLd,
@@ -598,4 +599,18 @@ test("homepage JSON-LD parses, names the canonical business, and stays under 15 
 	assert.ok(business, "homepage graph must include /#business")
 	assert.equal(business?.name, "Wade's Plumbing & Septic")
 	assert.equal(business?.telephone, "+18312254344")
+
+	const cslb = nodes.find(
+		(node) =>
+			typeof node["@id"] === "string" && node["@id"] === cslbOrganizationId,
+	)
+	assert.ok(cslb, "homepage graph must include the CSLB organization node")
+	assert.equal(cslb?.name, "Contractors State License Board")
+	const credentials = business?.hasCredential
+	assert.ok(Array.isArray(credentials) && credentials.length >= 2)
+	for (const credential of credentials) {
+		assert.deepEqual((credential as { recognizedBy: unknown }).recognizedBy, {
+			"@id": cslbOrganizationId,
+		})
+	}
 })

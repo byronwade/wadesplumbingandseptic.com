@@ -5,8 +5,7 @@ import { dirname, join, relative, resolve } from "node:path"
 /*
  * Every page ships whatever the root and route-group layouts import
  * statically. Search (cmdk + Radix Dialog) must stay behind a dynamic
- * import() so it only loads when someone opens it, and the unused sonner
- * toaster must stay out of the shell. The contact card must also keep its
+ * import() so it only loads when someone opens it. The contact card must also keep its
  * optional follow-up sheet out of the initial bundle. Icons must come from the
  * generated duotone data, not @phosphor-icons/react, whose modules carry all
  * six weights of every icon. Walks the static import graph from each entry
@@ -24,7 +23,6 @@ const entries = [
 ]
 const bannedPackages = [
 	"cmdk",
-	"sonner",
 	"next-themes",
 	"@radix-ui/react-dialog",
 	"@radix-ui/react-slot",
@@ -198,6 +196,15 @@ assert.match(
 	/ICON_SPRITE_HREF = "\/icons\.svg\?v=[a-f0-9]+"/,
 	"The sprite URL must carry a content hash so immutable cache on /icons.svg can expire when paths change.",
 )
+assert.ok(
+	reached.includes("components/sprite-icon.tsx"),
+	"Chrome icons must share the compact sprite-icon helper.",
+)
+assert.doesNotMatch(
+	readFileSync(join(root, "components/sprite-icon.tsx"), "utf8"),
+	/xmlns=/,
+	"Sprite SVGs must not repeat the SVG namespace attribute on every instance.",
+)
 assert.match(
 	readFileSync(join(root, "components/json-ld.tsx"), "utf8"),
 	/stashJsonLd/,
@@ -236,5 +243,5 @@ assert.deepEqual(
 )
 
 console.log(
-	`Shell weight passes: ${reached.length} modules reachable from ${entries.length} entry points; search UI, quote form, contact prompt, toaster and unused icon weights stay out of the first load.`,
+	`Shell weight passes: ${reached.length} modules reachable from ${entries.length} entry points; search UI, quote form, contact prompt, and unused icon weights stay out of the first load.`,
 )

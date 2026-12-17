@@ -1,7 +1,10 @@
-import type { IconProps as PhosphorIconProps } from "@phosphor-icons/react"
-import type { ReactElement } from "react"
+import {
+	SpriteIcon,
+	type IconComponent,
+	type IconProps,
+} from "@/components/sprite-icon"
 
-import { ICON_SPRITE_HREF, ICON_SPRITE_PREFIX } from "@/lib/icon-sprite-id"
+export type { IconComponent, IconProps }
 
 /*
  * One icon vocabulary for the whole site: Phosphor, duotone.
@@ -14,35 +17,9 @@ import { ICON_SPRITE_HREF, ICON_SPRITE_PREFIX } from "@/lib/icon-sprite-id"
  * (call button, header) would ship every path again as JavaScript.
  */
 
-export type IconProps = Omit<PhosphorIconProps, "weight">
-export type IconComponent = (props: IconProps) => ReactElement
-
 function duotone(name: string): IconComponent {
-	const href = `${ICON_SPRITE_HREF}#${ICON_SPRITE_PREFIX}${name}`
-
-	function DuotoneIcon({
-		alt,
-		color = "currentColor",
-		size = "1em",
-		mirrored = false,
-		children,
-		...props
-	}: IconProps) {
-		return (
-			<svg
-				xmlns="http://www.w3.org/2000/svg"
-				width={size}
-				height={size}
-				fill={color}
-				viewBox="0 0 256 256"
-				transform={mirrored ? "scale(-1, 1)" : undefined}
-				{...props}
-			>
-				{alt ? <title>{alt}</title> : null}
-				{children}
-				<use href={href} />
-			</svg>
-		)
+	function DuotoneIcon(props: IconProps) {
+		return <SpriteIcon name={name} {...props} />
 	}
 	DuotoneIcon.displayName = `Duotone(${name})`
 	return DuotoneIcon
