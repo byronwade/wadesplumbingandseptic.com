@@ -20,7 +20,12 @@ const MARKETING_SLUGS = new Set([
 	...companyNavigation.map((item) => item.href.replace(/^\//, "")),
 	...resourceNavigation
 		.map((item) => item.href.replace(/^\//, ""))
-		.filter((slug) => slug !== "expert-tips" && !slug.startsWith("glossary")),
+		.filter(
+			(slug) =>
+				slug !== "expert-tips" &&
+				slug !== "leaks-and-logic" &&
+				!slug.startsWith("glossary"),
+		),
 	"septic-solutions",
 	"maintenance-guide",
 	"insurance-claims",

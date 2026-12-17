@@ -53,6 +53,9 @@ const newPostSlugs = [
 	"how-to-prepare-for-a-quote-visit-santa-cruz",
 	"septic-installation-day-santa-cruz",
 	"sump-pump-discharge-santa-cruz-drainfield",
+	"why-does-my-sink-smell-like-sewer",
+	"frozen-pipes-why-they-burst-where-theres-no-ice",
+	"pex-pinhole-leaks-why-a-second-leak-shows-up",
 ]
 
 test("faqSectionBody reads FAQ and Frequently asked questions headings", () => {

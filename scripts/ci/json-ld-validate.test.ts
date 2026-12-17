@@ -23,6 +23,7 @@ import {
 	sitewideJsonLd,
 	videoObjectJsonLd,
 } from "../../lib/seo"
+import { leaksAndLogicEpisodes } from "../../lib/leaks-and-logic"
 import { parsePostVideo } from "../../lib/video"
 import { listedServicePages } from "../../lib/service-listings"
 import type { ContentDocument } from "../../lib/content"
@@ -464,6 +465,31 @@ test("P-trap walkthrough VideoObject uses PT24M37S and the shared business @id",
 		jsonLd.hasPart[0]?.url,
 		"https://www.youtube.com/watch?v=X7WK43rkMis&t=377s",
 	)
+})
+
+test("Leaks & Logic VideoObjects share /#business and required video fields", () => {
+	assert.equal(leaksAndLogicEpisodes.length, 3)
+	for (const episode of leaksAndLogicEpisodes) {
+		const jsonLd = videoObjectJsonLd({ slug: episode.slug }, episode.video)
+		assert.equal(jsonLd["@type"], "VideoObject")
+		assert.equal(jsonLd.publisher["@id"], businessId)
+		assert.equal(
+			jsonLd.contentUrl,
+			`https://www.youtube.com/watch?v=${episode.video.id}`,
+		)
+		assert.equal(
+			jsonLd.embedUrl,
+			`https://www.youtube.com/embed/${episode.video.id}`,
+		)
+		assert.equal(
+			jsonLd.thumbnailUrl[0],
+			`https://i.ytimg.com/vi/${episode.video.id}/maxresdefault.jpg`,
+		)
+		assert.match(jsonLd.uploadDate, /^\d{4}-\d{2}-\d{2}/)
+		assert.deepEqual(jsonLdRequiredFieldIssues(jsonLd), [])
+		assert.deepEqual(jsonLdTypeIssues(jsonLd), [])
+		assert.doesNotMatch(jsonLd.name, /master plumber/i)
+	}
 })
 
 test("unparseable ld+json blocks are reported", () => {

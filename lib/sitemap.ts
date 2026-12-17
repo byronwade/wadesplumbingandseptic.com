@@ -7,7 +7,8 @@ import { cityServicePages, cityServicePath } from "@/lib/city-service-pages"
 import { getAllRoutes, taxonomySlug, type ContentDocument } from "@/lib/content"
 import { getAllGlossaryEntries, glossaryHubs } from "@/lib/glossary"
 import { postCategoryAliases } from "@/lib/post-categories"
-import { LLMS_FULL_PATH, llmsFullFilePaths } from "@/lib/llms"
+import { LEAKS_AND_LOGIC_PATH } from "@/lib/leaks-and-logic"
+import { LLMS_TXT_PATH, llmsFullFilePaths } from "@/lib/llms"
 import { factsPagePath, factsUpdated } from "@/lib/public-facts"
 import { absoluteUrl } from "@/lib/seo"
 import {
@@ -37,6 +38,9 @@ export const SITEMAP_EXCLUDED_PATHS = new Set([
 	"/api/search-index",
 	// Google Search Console HTML file. Keep public/; never list it for crawlers.
 	"/google9923d8f225157eab.html",
+	// llms files stay public and linked from HTML; they are not HTML pages.
+	LLMS_TXT_PATH,
+	...llmsFullFilePaths(),
 ])
 
 /** Money and hub pages with explicit crawl weight. */
@@ -45,6 +49,7 @@ const PATH_PRIORITY: Record<string, number> = {
 	"/services": 0.95,
 	"/service-areas": 0.95,
 	"/expert-tips": 0.9,
+	[LEAKS_AND_LOGIC_PATH]: 0.85,
 	"/contact": 0.9,
 	"/about-us": 0.8,
 	"/facts": 0.85,
@@ -65,6 +70,7 @@ const PATH_CHANGE_FREQUENCY: Record<string, ChangeFrequency> = {
 	"/services": "weekly",
 	"/service-areas": "weekly",
 	"/expert-tips": "weekly",
+	[LEAKS_AND_LOGIC_PATH]: "weekly",
 	"/contact": "monthly",
 }
 
@@ -221,6 +227,14 @@ export async function buildSitemapEntries(): Promise<MetadataRoute.Sitemap> {
 		images: absoluteImages("/images/team/byron-working.webp"),
 	})
 
+	upsertEntry(entries, {
+		pathname: LEAKS_AND_LOGIC_PATH,
+		priority: 0.85,
+		changeFrequency: "weekly",
+		lastModified: newestPost,
+		images: absoluteImages("/images/team/byron-working.webp"),
+	})
+
 	for (const pathname of ["/expert-tips/popular", "/expert-tips/trending"]) {
 		upsertEntry(entries, {
 			pathname,
@@ -249,21 +263,6 @@ export async function buildSitemapEntries(): Promise<MetadataRoute.Sitemap> {
 		changeFrequency: "monthly",
 		lastModified: factsUpdated,
 	})
-
-	upsertEntry(entries, {
-		pathname: "/llms.txt",
-		priority: 0.4,
-		changeFrequency: "weekly",
-		lastModified: newestContent,
-	})
-	for (const pathname of llmsFullFilePaths()) {
-		upsertEntry(entries, {
-			pathname,
-			priority: pathname === LLMS_FULL_PATH ? 0.35 : 0.34,
-			changeFrequency: "weekly",
-			lastModified: newestContent,
-		})
-	}
 
 	for (const page of indexablePages) {
 		upsertEntry(entries, {

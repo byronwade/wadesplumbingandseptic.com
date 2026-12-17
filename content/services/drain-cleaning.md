@@ -25,7 +25,7 @@ Typical drain cleaning work includes:
 - Several fixtures slowing at once, which often means the main line
 - A camera look when the clog returns or the pipe history is unknown
 
-Related work: [hydro jetting](/service-offerings/hydro-jetting) when grease, scale, or roots coat the pipe wall, [drain line inspection](/service-offerings/drain-line-inspection) or [sewer camera inspection](/service-offerings/sewer-camera-inspection) when we need footage before anyone digs, and [trenchless sewer line replacement](/service-offerings/trenchless-sewer-line-replacement) when the camera shows a line that cleaning will not fix. Side-by-side tool choice is in [hydro jetting versus snaking](/compare/hydro-jetting-vs-snaking). Homeowner steps for a single slow drain are in [slow drains](/slow-drains-solutions-santa-cruz).
+Related work: [hydro jetting](/service-offerings/hydro-jetting) when grease, scale, or roots coat the pipe wall, [drain line inspection](/service-offerings/drain-line-inspection) or [sewer camera inspection](/service-offerings/sewer-camera-inspection) when we need footage before anyone digs, and [trenchless sewer line replacement](/service-offerings/trenchless-sewer-line-replacement) when the camera shows a line that cleaning will not fix. Side-by-side tool choice is in [hydro jetting versus snaking](/compare/hydro-jetting-vs-snaking). Homeowner steps for a single slow drain are in [slow drains](/slow-drains-solutions-santa-cruz). A sink that drains but still smells like sewer is in [why does my sink smell like sewer](/why-does-my-sink-smell-like-sewer), part of [Leaks & Logic](/leaks-and-logic).
 
 ## When a drain needs professional cleaning
 

@@ -246,6 +246,10 @@ const drainGuides = [
 		title: "Slow drains in Santa Cruz County",
 		href: "/slow-drains-solutions-santa-cruz",
 	},
+	{
+		title: "Why does my sink smell like sewer?",
+		href: "/why-does-my-sink-smell-like-sewer",
+	},
 ]
 
 const heaterGuides = [

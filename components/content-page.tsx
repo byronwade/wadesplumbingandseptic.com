@@ -27,10 +27,12 @@ import {
 	coverageDependsOnAddress,
 	serviceAreaLocations,
 } from "@/lib/service-areas"
+import { leaksAndLogicEpisodes } from "@/lib/leaks-and-logic"
 import { siteConfig } from "@/lib/site"
 import { extractSectionHeadings } from "@/lib/heading-anchors"
 import { estimateReadingMinutes, formatReadingTime } from "@/lib/reading-time"
 import { stripFeaturedMarkdownImage } from "@/lib/sanitize-content"
+import { youtubeWalkthroughCaption } from "@/lib/video"
 
 import { AnswerFirst } from "@/components/answer-first"
 import { ArticleAside } from "@/components/article-aside"
@@ -49,6 +51,7 @@ import { JsonLd } from "@/components/json-ld"
 import { MarkdownContent } from "@/components/markdown-content"
 import { PageViewsStat } from "@/components/page-views-stat"
 import { RelatedContentSectionsWithStats } from "@/components/related-content-with-stats"
+import { TipsSignupSlot } from "@/components/tips-signup-slot"
 
 const ContactLeadSlot = dynamic(() =>
 	import("@/components/contact-lead").then((mod) => mod.ContactLeadSlot),
@@ -293,7 +296,7 @@ export function ContentPage({
 									/>
 								) : null}
 								<YouTubeLiteEmbed
-									caption="Watch the full 24 minute walkthrough on"
+									caption={youtubeWalkthroughCaption(document.video.duration)}
 									channelName={document.video.channelName}
 									channelUrl={document.video.channelUrl}
 									title={document.video.name}
@@ -356,6 +359,13 @@ export function ContentPage({
 					<CityServiceGuides pathname={`/${document.slug}`} />
 					<GoogleReviewInvite message="If we recently finished plumbing or septic work at your home, leave us a Google review." />
 				</>
+			) : null}
+
+			{isPost &&
+			leaksAndLogicEpisodes.some(
+				(episode) => episode.slug === document.slug,
+			) ? (
+				<TipsSignupSlot />
 			) : null}
 
 			{related ? <RelatedContentSectionsWithStats related={related} /> : null}

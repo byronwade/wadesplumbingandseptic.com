@@ -110,3 +110,23 @@ export function youtubeNocookieEmbedUrl(videoId: string, autoplay = false) {
 export function youtubeThumbnailUrl(videoId: string) {
 	return `${YOUTUBE_IMG_ORIGIN}/vi/${videoId}/maxresdefault.jpg`
 }
+
+const ISO_DURATION = /^PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?$/
+
+/** Whole minutes from an ISO 8601 duration such as PT24M37S. Seconds are dropped. */
+export function youtubeDurationMinutes(duration: string) {
+	const match = duration.trim().toUpperCase().match(ISO_DURATION)
+	if (!match) return undefined
+	const hours = match[1] ? Number(match[1]) : 0
+	const minutes = match[2] ? Number(match[2]) : 0
+	if (!Number.isFinite(hours) || !Number.isFinite(minutes)) return undefined
+	const total = hours * 60 + minutes
+	return total > 0 ? total : undefined
+}
+
+/** Caption used above the channel link on a lite YouTube embed. */
+export function youtubeWalkthroughCaption(duration: string) {
+	const minutes = youtubeDurationMinutes(duration)
+	if (!minutes) return "Watch the full walkthrough on"
+	return `Watch the full ${minutes} minute walkthrough on`
+}

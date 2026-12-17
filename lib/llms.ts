@@ -74,9 +74,14 @@ export const llmsFullSectionFiles = [
 
 export type LlmsFullSectionId = (typeof llmsFullSectionFiles)[number]["id"]
 
-/** Hub plus every section file advertised in the sitemap. */
+/** Hub plus every section file. Served publicly; not listed in sitemap.xml. */
 export function llmsFullFilePaths() {
 	return [LLMS_FULL_PATH, ...llmsFullSectionFiles.map((file) => file.path)]
+}
+
+/** All llms text files: the short index plus every full-text file. */
+export function llmsIndexFilePaths() {
+	return [LLMS_TXT_PATH, ...llmsFullFilePaths()]
 }
 
 export function llmsFullSectionListingLines() {
@@ -207,6 +212,7 @@ export const llmsFullAboutPathnames: readonly string[] = [
 	"/insurance-claims",
 	"/septic-solutions",
 	"/testimonials",
+	"/leaks-and-logic",
 ]
 
 /** Category archives copied as title-plus-links (guide bodies are already inlined). */

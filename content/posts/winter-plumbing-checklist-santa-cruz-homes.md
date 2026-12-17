@@ -29,7 +29,7 @@ A Santa Cruz County winter plumbing checklist is a short list you can finish bef
 - Look over the water heater for leaks, rust, and the temperature setting.
 - Walk the house after a storm. Point downspouts and sump discharge away from the foundation and any drainfield. See [sump pump discharge and drainfields](/sump-pump-discharge-santa-cruz-drainfield).
 
-This is the season-wide list. The [frozen pipe guide](/how-to-prevent-frozen-pipes-this-winter) covers thawing and freeze nights in more detail. The [New Year plumbing reset](/new-year-plumbing-reset-santa-cruz-homes) is a January weekend version that adds washer hoses and a leak test.
+This is the season-wide list. The [frozen pipe guide](/how-to-prevent-frozen-pipes-this-winter) covers thawing and freeze nights in more detail. [Frozen pipes: why they burst where there's no ice](/frozen-pipes-why-they-burst-where-theres-no-ice) is the Leaks & Logic walkthrough of why a split can wait for the thaw. The [New Year plumbing reset](/new-year-plumbing-reset-santa-cruz-homes) is a January weekend version that adds washer hoses and a leak test.
 
 ## Coast and mountain winters are not the same
 
