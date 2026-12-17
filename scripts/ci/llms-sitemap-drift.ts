@@ -48,6 +48,7 @@ async function main() {
 		llmsFullAboutPathnames,
 		llmsFullCategoryArchivePathnames,
 		llmsFullFilePaths,
+		llmsIndexFilePaths,
 		llmsFullHomeownerGuidePathnames,
 		markdownPageUrl,
 	} = await import("../../lib/llms")
@@ -320,9 +321,11 @@ Source: ${siteConfig.url}/service-offerings/drain-cleaning`,
 			problems.push(`llms.txt names redirected URL ${source}`)
 	}
 
+	for (const pathname of llmsIndexFilePaths()) {
+		if (sitemapPaths.has(pathname))
+			problems.push(`sitemap should not list ${pathname}`)
+	}
 	for (const pathname of llmsFullFilePaths()) {
-		if (!sitemapPaths.has(pathname))
-			problems.push(`sitemap missing ${pathname}`)
 		if (
 			!llms.includes(`${siteConfig.url}${pathname}`) &&
 			pathname !== "/llms.txt"

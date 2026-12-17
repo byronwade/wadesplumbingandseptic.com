@@ -128,7 +128,7 @@ A slow sink in [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services
 
 The water needs to leave the sink, and enough needs to remain in the trap to keep that seal. The plumbing around it has to make both happen.
 
-I'm Byron Wade, and this is [Leaks & Logic](https://www.youtube.com/@LeaksAndLogic). Watch [How a P-Trap Can Fail Even When Your Sink Drains Perfectly](https://www.youtube.com/watch?v=X7WK43rkMis).
+I'm Byron Wade, and this is [Leaks & Logic](/leaks-and-logic). Watch [How a P-Trap Can Fail Even When Your Sink Drains Perfectly](https://www.youtube.com/watch?v=X7WK43rkMis). If the question is the smell rather than the trap physics, start with [why does my sink smell like sewer](/why-does-my-sink-smell-like-sewer).
 
 ## Frequently asked questions
 

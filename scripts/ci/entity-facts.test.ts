@@ -1246,6 +1246,7 @@ test("TSX and lib hrefs point at pages that exist", async () => {
 		"/contact.vcf",
 		"/review",
 		"/api/quote",
+		"/api/tips-signup",
 		"/api/page-view",
 		"/api/search-index",
 		"/api/og",

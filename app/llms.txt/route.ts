@@ -82,6 +82,17 @@ export async function GET() {
 		listed,
 	).join("\n")
 
+	const leaksAndLogicLine = rememberLlmsListings(
+		[
+			llmsLinkLine(
+				"Leaks & Logic",
+				markdownPageUrl("/leaks-and-logic"),
+				"Plumber Byron Wade's YouTube plumbing education videos, with matching written guides.",
+			),
+		],
+		listed,
+	).join("\n")
+
 	const categoryLines = rememberLlmsListings(
 		guideCategorySlugs.map((slug) =>
 			llmsLinkLine(
@@ -182,6 +193,8 @@ ${allServicesLine}
 ${guideLines}
 
 ${expertTipsLine}
+
+${leaksAndLogicLine}
 
 ${categoryLines}
 

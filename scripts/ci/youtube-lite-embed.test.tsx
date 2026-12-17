@@ -15,6 +15,7 @@ import {
 	youtubeEmbedUrl,
 	youtubeNocookieEmbedUrl,
 	youtubeThumbnailUrl,
+	youtubeWalkthroughCaption,
 	youtubeWatchUrl,
 } from "../../lib/video"
 
@@ -88,6 +89,14 @@ test("video helpers build watch, embed, nocookie, and thumbnail URLs", () => {
 	assert.equal(
 		youtubeThumbnailUrl(videoId),
 		"https://i.ytimg.com/vi/X7WK43rkMis/maxresdefault.jpg",
+	)
+	assert.equal(
+		youtubeWalkthroughCaption("PT24M37S"),
+		"Watch the full 24 minute walkthrough on",
+	)
+	assert.equal(
+		youtubeWalkthroughCaption("PT15M47S"),
+		"Watch the full 15 minute walkthrough on",
 	)
 })
 

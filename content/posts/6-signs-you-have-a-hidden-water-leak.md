@@ -45,7 +45,7 @@ Yellow or brown stains on ceilings, paint that bubbles or peels, warped baseboar
 
 ## 5. Running or dripping sounds with everything off
 
-Hearing water moving in walls, under floors or in the ceiling when every fixture is off usually means a supply line leak. Check the toilets first, since they are a frequent source of silent water loss.
+Hearing water moving in walls, under floors or in the ceiling when every fixture is off usually means a supply line leak. Check the toilets first, since they are a frequent source of silent water loss. If the leak is PEX on the hot side and it is not the first one, [PEX pinhole leaks: why a second leak shows up](/pex-pinhole-leaks-why-a-second-leak-shows-up) covers what to keep on record.
 
 ## 6. A toilet that leaks into the bowl
 

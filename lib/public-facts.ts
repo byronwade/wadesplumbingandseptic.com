@@ -80,6 +80,7 @@ export const keyPages = [
 	{ href: "/faq", title: "FAQ" },
 	{ href: "/testimonials", title: "Customer Reviews" },
 	{ href: "/expert-tips", title: "Expert Tips" },
+	{ href: "/leaks-and-logic", title: "Leaks & Logic" },
 	{ href: "/glossary", title: "Plumbing & Septic Glossary" },
 	{ href: "/glossary/plumbing", title: "Plumbing Glossary" },
 	{ href: "/glossary/septic", title: "Septic Glossary" },

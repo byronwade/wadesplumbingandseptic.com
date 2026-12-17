@@ -58,6 +58,12 @@ import {
 import { siteConfig } from "@/lib/site"
 import { SITEMAP_EXCLUDED_PATHS } from "@/lib/sitemap"
 import { nearbyTownsFor, townServiceLinks } from "@/lib/town-page-links"
+import {
+	LEAKS_AND_LOGIC_PATH,
+	leaksAndLogicChannel,
+	leaksAndLogicEpisodes,
+	leaksAndLogicHub,
+} from "@/lib/leaks-and-logic"
 import { youtubeWatchUrl } from "@/lib/video"
 
 export type MarkdownPage = {
@@ -412,6 +418,24 @@ ${items}
 	return wrapPage("Expert Plumbing & Septic Tips", "/expert-tips", body)
 }
 
+function markdownForLeaksAndLogic(): MarkdownPage {
+	const items = leaksAndLogicEpisodes
+		.map((episode) =>
+			[
+				listedLink(episode.articleTitle, `/${episode.slug}`, episode.summary),
+				`- [${episode.video.name}](${youtubeWatchUrl(episode.video.id)})`,
+			].join("\n"),
+		)
+		.join("\n")
+	const body = `${leaksAndLogicHub.description}
+
+Channel: [${leaksAndLogicChannel.name}](${leaksAndLogicChannel.url})
+
+${items}
+`
+	return wrapPage(leaksAndLogicHub.title, LEAKS_AND_LOGIC_PATH, body)
+}
+
 async function markdownForServiceCategory(
 	slug: string,
 ): Promise<MarkdownPage | null> {
@@ -620,6 +644,7 @@ export async function markdownForPathname(
 		)
 	}
 	if (path === "/expert-tips") return markdownForExpertTips()
+	if (path === LEAKS_AND_LOGIC_PATH) return markdownForLeaksAndLogic()
 	if (path === "/expert-tips/popular") {
 		return rankedIndexMarkdown(
 			"Most Popular Expert Tips",

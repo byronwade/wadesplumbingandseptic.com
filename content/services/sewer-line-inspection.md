@@ -21,7 +21,7 @@ A sewer line inspection for Santa Cruz County homes is a camera and condition ch
 - A buyer, seller, or lender asking for the sewer's condition
 - Plans to add a patio, driveway, or trees over the buried line
 
-If the question is only "what is inside this drain," start with [drain line inspection](/service-offerings/drain-line-inspection). The camera tool itself is described on [sewer camera inspection](/service-offerings/sewer-camera-inspection).
+If the question is only "what is inside this drain," start with [drain line inspection](/service-offerings/drain-line-inspection). The camera tool itself is described on [sewer camera inspection](/service-offerings/sewer-camera-inspection). A fixture that drains but still smells like sewer is often a trap or vent question first: [why does my sink smell like sewer](/why-does-my-sink-smell-like-sewer).
 
 ## How a sewer line inspection works
 

@@ -1,4 +1,6 @@
 import type { Metadata } from "next"
+import type { Route } from "next"
+import Link from "next/link"
 
 import { ContactCta } from "@/components/contact-cta"
 import { ContentHero } from "@/components/content-hero"
@@ -48,6 +50,23 @@ export default async function ExpertTipsPage({
 			/>
 
 			<TipTopicLinks />
+
+			<nav
+				aria-label="Leaks and Logic videos"
+				className="container-shell pt-[var(--space-grid)]"
+			>
+				<p className="text-muted-foreground max-w-3xl text-sm leading-relaxed">
+					Plumber Byron Wade publishes a YouTube plumbing education series on{" "}
+					<Link
+						prefetch={false}
+						className="text-link font-semibold"
+						href={"/leaks-and-logic" as Route}
+					>
+						Leaks & Logic
+					</Link>
+					, with a matching written guide for each video.
+				</p>
+			</nav>
 
 			<GuideDirectory
 				guides={items.map((item) => ({

@@ -68,13 +68,19 @@ async function main() {
 	assert.ok(pathSet.has("/services"), "Services hub must be present")
 	assert.ok(pathSet.has("/service-areas"), "Service areas hub must be present")
 	assert.ok(pathSet.has("/expert-tips"), "Expert tips hub must be present")
+	assert.ok(
+		pathSet.has("/leaks-and-logic"),
+		"Leaks & Logic hub must be present",
+	)
 	assert.ok(pathSet.has("/contact"), "Contact must be present")
 	assert.ok(pathSet.has("/facts"), "Company facts must be present")
 	assert.ok(pathSet.has("/glossary"), "Glossary hub must be present")
-	assert.ok(pathSet.has("/llms.txt"), "llms.txt must be present")
-	const { llmsFullFilePaths } = await import("../../lib/llms")
-	for (const pathname of llmsFullFilePaths()) {
-		assert.ok(pathSet.has(pathname), `${pathname} must be present`)
+	const { llmsIndexFilePaths } = await import("../../lib/llms")
+	for (const pathname of llmsIndexFilePaths()) {
+		assert.ok(
+			!pathSet.has(pathname),
+			`${pathname} must stay out of the sitemap`,
+		)
 	}
 	assert.ok(pathSet.has("/expert-tips/popular"), "popular tips archive")
 	assert.ok(pathSet.has("/expert-tips/trending"), "trending tips archive")

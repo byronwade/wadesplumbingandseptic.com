@@ -590,9 +590,14 @@ export const plumbingTerms: GlossaryTerm[] = [
 		],
 		relatedGuides: [
 			{
+				href: "/why-does-my-sink-smell-like-sewer",
+				title: "Why Does My Sink Smell Like Sewer?",
+				lead: "If the room smells like a drain even though the sink empties, start with",
+			},
+			{
 				href: "/how-a-p-trap-can-fail-even-when-your-sink-drains",
 				title: "How a P-Trap Can Fail Even When Your Sink Drains Perfectly",
-				lead: "For a full walkthrough, watch",
+				lead: "For a full walkthrough of how a trap can lose its seal while a sink still drains, see",
 			},
 		],
 	},
@@ -608,6 +613,13 @@ export const plumbingTerms: GlossaryTerm[] = [
 			"Repipe projects across Santa Cruz, Scotts Valley, and Watsonville often switch aging galvanized or pinhole copper to PEX. Hillside crawls with tight access favor PEX loops to water heaters in garages.",
 		homeownerTip:
 			"Do not leave PEX unprotected in direct sunlight on exterior routes; use insulation and UV shielding.",
+		relatedGuides: [
+			{
+				href: "/pex-pinhole-leaks-why-a-second-leak-shows-up",
+				title: "PEX Pinhole Leaks: Why a Second Leak Shows Up",
+				lead: "If a second hot-water PEX leak shows up, the evidence to keep is in",
+			},
+		],
 		relatedServiceSlugs: [
 			"pipe-repair-and-replacement",
 			"water-line-repair-and-installation",
@@ -680,9 +692,14 @@ export const plumbingTerms: GlossaryTerm[] = [
 		relatedTermSlugs: ["p-trap", "dwv-system", "vent-stack", "floor-drain"],
 		relatedGuides: [
 			{
+				href: "/why-does-my-sink-smell-like-sewer",
+				title: "Why Does My Sink Smell Like Sewer?",
+				lead: "If the room smells like a drain even though the sink empties, start with",
+			},
+			{
 				href: "/how-a-p-trap-can-fail-even-when-your-sink-drains",
 				title: "How a P-Trap Can Fail Even When Your Sink Drains Perfectly",
-				lead: "For a full walkthrough of how a trap can lose its seal while a sink still drains, watch",
+				lead: "For a full walkthrough of how a trap can lose its seal while a sink still drains, see",
 			},
 		],
 	},
