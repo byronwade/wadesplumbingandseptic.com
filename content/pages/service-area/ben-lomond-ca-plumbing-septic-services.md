@@ -1,6 +1,6 @@
 ---
-title: "Plumber in Ben Lomond: septic inspection and plumbing repair"
-heroTitle: "Plumber in Ben Lomond for septic inspection, installation, and plumbing repair"
+title: "Plumber in Ben Lomond, CA: septic inspection, plumbing"
+heroTitle: "Plumber in Ben Lomond, CA for septic inspection, installation, and plumbing repair"
 description: >-
   Septic inspection, installation with engineers, and plumbing repair for Ben
   Lomond homes. Call 831.225.4344. Quotes are free.

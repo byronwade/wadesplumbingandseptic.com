@@ -1,6 +1,6 @@
 ---
-title: "Plumber in Live Oak: plumbing repair"
-heroTitle: "Plumber in Live Oak for plumbing repair, water heaters, and sewer laterals"
+title: "Plumber in Live Oak, CA: plumbing repair, heaters"
+heroTitle: "Plumber in Live Oak, CA for plumbing repair, water heaters, and sewer laterals"
 description: >-
   Unincorporated plumbing, water heaters, and sewer laterals for Live Oak homes
   in Santa Cruz County. Call 831.225.4344. Quotes are free.

@@ -1,6 +1,6 @@
 ---
-title: "Plumber in Day Valley: septic inspection and plumbing repair"
-heroTitle: "Plumber in Day Valley for septic inspection, installation, and plumbing repair"
+title: "Plumber in Day Valley, CA: septic and plumbing repair"
+heroTitle: "Plumber in Day Valley, CA for septic inspection, installation, and plumbing repair"
 description: >-
   Septic inspection, installation with engineers, and plumbing repair for Day
   Valley homes. Call 831.225.4344. Quotes are free.

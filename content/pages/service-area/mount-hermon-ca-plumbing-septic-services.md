@@ -1,6 +1,6 @@
 ---
-title: "Plumber in Mount Hermon: septic inspection and plumbing"
-heroTitle: "Plumber in Mount Hermon for septic inspection, installation, and plumbing repair"
+title: "Plumber in Mount Hermon, CA: septic, plumbing repair"
+heroTitle: "Plumber in Mount Hermon, CA for septic inspection, installation, and plumbing repair"
 description: >-
   Septic inspection, installation with engineers, and plumbing repair in
   Mount Hermon. Call 831.225.4344. Quotes are free.

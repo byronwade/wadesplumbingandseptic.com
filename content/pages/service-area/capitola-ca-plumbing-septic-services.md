@@ -1,6 +1,6 @@
 ---
-title: "Plumber in Capitola: plumbing repair"
-heroTitle: "Plumber in Capitola for plumbing repair, water heaters, and sewer laterals"
+title: "Plumber in Capitola, CA: plumbing repair, laterals"
+heroTitle: "Plumber in Capitola, CA for plumbing repair, water heaters, and sewer laterals"
 description: >-
   Village plumbing, water heaters, and sewer laterals for Capitola homes in
   Santa Cruz County. Call 831.225.4344. Quotes are free.

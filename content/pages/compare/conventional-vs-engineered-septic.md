@@ -7,12 +7,21 @@ eyebrow: Compare
 order: 40
 image: /images/work/engineered-septic-hero.webp
 imageAlt: Engineered septic installation on a Santa Cruz County hillside
-updated: "2026-12-04"
+updated: "2026-12-18"
 ---
 
 A conventional septic system is a tank plus a gravity drainfield in native soil. An engineered (enhanced or alternative) system adds treatment, pumps, controls, or a non-gravity field when that gravity layout cannot meet Santa Cruz County standards. The designer and County Environmental Health decide what the parcel can support. Wade's Plumbing & Septic installs both to the permitted plan. Wade's does not pump tanks. Quotes are free.
 
 Steep or tight lots in [Felton](/service-area/felton-ca-plumbing-septic-services), [Ben Lomond](/service-area/ben-lomond-ca-plumbing-septic-services), and [Bonny Doon](/service-area/bonny-doon-ca-plumbing-septic-services) are a common reason a gravity field will not fit. The install page for those jobs is [engineered septic system installation](/service-offerings/engineered-septic-system-installation). The overall permit path, including conventional installs, is [septic system installation](/service-offerings/septic-system-installation).
+
+## Quick reference
+
+When a conventional tank and gravity field is enough in Santa Cruz County, and when an engineered system is the path. Wade's installs to the permitted plan. Wade's does not pump tanks.
+
+- **When conventional fits:** A tank plus a gravity leach field in native soil, when perc, soil, slope, groundwater separation, and setbacks meet Santa Cruz County standards and the field size fits the parcel.
+- **When engineered fits:** When those standards cannot be met, or the county prohibits a conventional OWTS on the parcel. Steep or tight lots in Felton, Ben Lomond, Boulder Creek, and Bonny Doon are a common reason a gravity field will not fit. The designer and County Environmental Health decide what the parcel can support.
+- **What Wade's inspects first:** Start with a site assessment and soil or perc information, not a preference for one system type. Perc tests and the design come from your engineer. Wade's reviews the site with that engineer, flags access and plumbing constraints, and installs to the permitted plan. Wade's does not design the system and does not pump tanks.
+- **Free on-site quote:** Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM (closed Saturday and Sunday), or email support@wadesinc.io. Quotes are free. Flat-rate pricing, quoted on site before work begins. Have the street address, bedroom count, any soil report or county letter, and your engineer's name if you already have one.
 
 ## Side-by-side: conventional versus engineered
 

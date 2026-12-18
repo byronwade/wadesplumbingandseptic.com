@@ -7,12 +7,21 @@ eyebrow: Compare
 order: 42
 image: /images/work/water-heater-installation.webp
 imageAlt: Residential water heater installation
-updated: "2026-07-30"
+updated: "2026-12-18"
 ---
 
 Repair usually makes sense when the tank itself is sound and the failure is a part (thermostat, element, thermocouple, anode, or valve). Replacement usually makes sense when the tank is leaking, rust is staining the base, or the unit is at the end of the life the U.S. Department of Energy describes. Age is a guide, not a deadline. Condition and water quality matter more. Wade's Plumbing & Septic looks at the unit on site, explains permit, seismic strapping, and expansion tank needs, and quotes a flat rate before work begins. Quotes are free.
 
 Coastal garages in [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services) and [Aptos](/service-area/aptos-ca-plumbing-septic-services), and damp mountain crawlspaces in [Felton](/service-area/felton-ca-plumbing-septic-services), shorten tank life when sediment and moisture sit on the steel. The install page is [water heater installation](/service-offerings/water-heater-installation). Tankless conversions are [tankless water heater installation](/service-offerings/tankless-water-heater-installation).
+
+## Quick reference
+
+When to repair versus replace a tank or tankless water heater for Santa Cruz County homes. Age is a guide, not a deadline. Condition and water quality matter more.
+
+- **When repair fits:** The tank itself is not leaking and the failure is a replaceable part, such as a thermostat, heating element, thermocouple, igniter, anode, or valve. A leak at a fitting, valve, or the temperature and pressure relief discharge is not the same as a leak from the tank body.
+- **When replacement fits:** The tank body is leaking, rust is staining the base, or the unit is in the U.S. Department of Energy storage range of 10 to 15 years and keeps failing. The Energy Saver guide says most storage water heaters last 10 to 15 years, and tankless units can last more than 20. Age is only a guide.
+- **What Wade's inspects first:** Look at the unit on site and say whether the tank is sound. On a replacement, the quote includes the permit, seismic strapping on a tank, and an expansion tank when the house is on a closed system, rather than treating those as extras after the old tank is out.
+- **Free on-site quote:** Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM (closed Saturday and Sunday), or email support@wadesinc.io. Quotes are free. Flat-rate pricing, quoted on site before work begins. Have the street address, fuel type, and photos of the unit and the area around it if it is safe to take them.
 
 ## Side-by-side: repair versus replace
 

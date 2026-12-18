@@ -1,6 +1,6 @@
 ---
-title: "Plumber in Amesti: plumbing and septic"
-heroTitle: "Plumber in Amesti for plumbing repair, sewer laterals, and septic work"
+title: "Plumber in Amesti, CA: plumbing, laterals, septic"
+heroTitle: "Plumber in Amesti, CA for plumbing repair, sewer laterals, and septic work"
 description: >-
   Pinto Lake plumbing, sewer laterals, and septic work for Amesti homes in Santa
   Cruz County. Call 831.225.4344. Quotes are free.

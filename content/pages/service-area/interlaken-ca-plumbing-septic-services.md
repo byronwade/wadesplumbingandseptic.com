@@ -1,6 +1,6 @@
 ---
-title: "Plumber in Interlaken: plumbing and septic"
-heroTitle: "Plumber in Interlaken for plumbing repair, sewer laterals, and septic work"
+title: "Plumber in Interlaken, CA: plumbing, laterals, septic"
+heroTitle: "Plumber in Interlaken, CA for plumbing repair, sewer laterals, and septic work"
 description: >-
   Pajaro Valley plumbing, sewer laterals, and septic work for Interlaken homes
   in Santa Cruz County. Call 831.225.4344. Quotes are free.

@@ -1,6 +1,6 @@
 ---
-title: "Plumber in Brookdale: septic inspection and plumbing repair"
-heroTitle: "Plumber in Brookdale for septic inspection, installation, and plumbing repair"
+title: "Plumber in Brookdale, CA: septic and plumbing repair"
+heroTitle: "Plumber in Brookdale, CA for septic inspection, installation, and plumbing repair"
 description: >-
   Septic inspection, installation with engineers, and plumbing repair for
   Brookdale homes. Call 831.225.4344. Quotes are free.

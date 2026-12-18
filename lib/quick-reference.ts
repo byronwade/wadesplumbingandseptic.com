@@ -132,10 +132,103 @@ export const countySepticQuickFacts: QuickReferenceBlock = {
 	],
 }
 
+export const conventionalVsEngineeredQuickFacts: QuickReferenceBlock = {
+	id: "conventional-vs-engineered",
+	heading: "Quick reference",
+	intro:
+		"When a conventional tank and gravity field is enough in Santa Cruz County, and when an engineered system is the path. Wade's installs to the permitted plan. Wade's does not pump tanks.",
+	rows: [
+		{
+			term: "When conventional fits",
+			detail:
+				"A tank plus a gravity leach field in native soil, when perc, soil, slope, groundwater separation, and setbacks meet Santa Cruz County standards and the field size fits the parcel.",
+		},
+		{
+			term: "When engineered fits",
+			detail:
+				"When those standards cannot be met, or the county prohibits a conventional OWTS on the parcel. Steep or tight lots in Felton, Ben Lomond, Boulder Creek, and Bonny Doon are a common reason a gravity field will not fit. The designer and County Environmental Health decide what the parcel can support.",
+		},
+		{
+			term: "What Wade's inspects first",
+			detail:
+				"Start with a site assessment and soil or perc information, not a preference for one system type. Perc tests and the design come from your engineer. Wade's reviews the site with that engineer, flags access and plumbing constraints, and installs to the permitted plan. Wade's does not design the system and does not pump tanks.",
+		},
+		{
+			term: "Free on-site quote",
+			detail:
+				"Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM (closed Saturday and Sunday), or email support@wadesinc.io. Quotes are free. Flat-rate pricing, quoted on site before work begins. Have the street address, bedroom count, any soil report or county letter, and your engineer's name if you already have one.",
+		},
+	],
+}
+
+export const hydroJettingVsSnakingQuickFacts: QuickReferenceBlock = {
+	id: "hydro-jetting-vs-snaking",
+	heading: "Quick reference",
+	intro:
+		"When a cable snake is enough for a Santa Cruz County drain, and when hydro jetting is the better tool. A camera inspection shows which situation you have. Wade's does not pump tanks.",
+	rows: [
+		{
+			term: "When snaking fits",
+			detail:
+				"One fixture is slow, the clog is soft and close to the fixture, and the pipe history is known. A cable opens that blockage. It does not wash grease or scale off the wall.",
+		},
+		{
+			term: "When hydro jetting fits",
+			detail:
+				"The same drain clogs after a recent cable pass, several fixtures slow at once, or a camera shows grease, scale, or root hair in a pipe that is still intact. Jetting is the wrong job for a cracked, collapsed, or badly separated pipe.",
+		},
+		{
+			term: "What Wade's inspects first",
+			detail:
+				"Ask which fixtures are affected and how often the clog returns. Open the line safely if the home needs drains working today (snaking is often that first open-up). Camera when the story looks recurring or structural, or when the pipe is unknown. Then recommend jetting, targeted repair, or replacement based on that footage.",
+		},
+		{
+			term: "Free on-site quote",
+			detail:
+				"Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM (closed Saturday and Sunday), or email support@wadesinc.io. Quotes are free. Flat-rate pricing, quoted on site before work begins. Have the street address, which fixtures are slow, whether the house is on sewer or septic, and whether anyone poured a chemical opener.",
+		},
+	],
+}
+
+export const repairVsReplaceWaterHeaterQuickFacts: QuickReferenceBlock = {
+	id: "repair-vs-replace-water-heater",
+	heading: "Quick reference",
+	intro:
+		"When to repair versus replace a tank or tankless water heater for Santa Cruz County homes. Age is a guide, not a deadline. Condition and water quality matter more.",
+	rows: [
+		{
+			term: "When repair fits",
+			detail:
+				"The tank itself is not leaking and the failure is a replaceable part, such as a thermostat, heating element, thermocouple, igniter, anode, or valve. A leak at a fitting, valve, or the temperature and pressure relief discharge is not the same as a leak from the tank body.",
+		},
+		{
+			term: "When replacement fits",
+			detail:
+				"The tank body is leaking, rust is staining the base, or the unit is in the U.S. Department of Energy storage range of 10 to 15 years and keeps failing. The Energy Saver guide says most storage water heaters last 10 to 15 years, and tankless units can last more than 20. Age is only a guide.",
+		},
+		{
+			term: "What Wade's inspects first",
+			detail:
+				"Look at the unit on site and say whether the tank is sound. On a replacement, the quote includes the permit, seismic strapping on a tank, and an expansion tank when the house is on a closed system, rather than treating those as extras after the old tank is out.",
+		},
+		{
+			term: "Free on-site quote",
+			detail:
+				"Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM (closed Saturday and Sunday), or email support@wadesinc.io. Quotes are free. Flat-rate pricing, quoted on site before work begins. Have the street address, fuel type, and photos of the unit and the area around it if it is safe to take them.",
+		},
+	],
+}
+
 export const episodeQuickFacts: Record<string, QuickReferenceBlock> = {
 	"why-does-my-sink-smell-like-sewer": sinkSmellQuickFacts,
 	"frozen-pipes-why-they-burst-where-theres-no-ice": frozenPipesQuickFacts,
 	"pex-pinhole-leaks-why-a-second-leak-shows-up": pexLeakQuickFacts,
+}
+
+export const compareQuickFacts: Record<string, QuickReferenceBlock> = {
+	"conventional-vs-engineered-septic": conventionalVsEngineeredQuickFacts,
+	"hydro-jetting-vs-snaking": hydroJettingVsSnakingQuickFacts,
+	"repair-vs-replace-water-heater": repairVsReplaceWaterHeaterQuickFacts,
 }
 
 export const leaksAndLogicHubQuickFacts: readonly QuickReferenceBlock[] = [

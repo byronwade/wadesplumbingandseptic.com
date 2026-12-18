@@ -7,12 +7,21 @@ eyebrow: Compare
 order: 41
 image: /images/work/drain-cleaning-equipment.webp
 imageAlt: Drain cleaning equipment used for line clearing
-updated: "2026-12-04"
+updated: "2026-12-18"
 ---
 
 Snaking (a cable machine) punches through or retrieves a localized clog. Hydro jetting uses high-pressure water to scour the pipe wall and flush grease, scale, sludge, and fine roots. Choosing the wrong tool usually means the clog comes back in weeks. Jetting is not a repair for a cracked, collapsed, or badly separated pipe. A camera inspection shows which situation you have. Wade's Plumbing & Septic does both, plus camera inspection and pipe repair when the footage says the pipe itself failed. Wade's does not pump tanks. Quotes are free.
 
 Kitchen grease and roots show up often on [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services) and [Aptos](/service-area/aptos-ca-plumbing-septic-services) laterals. Start with [drain cleaning](/service-offerings/drain-cleaning) for a first-time fixture clog. The [hydro jetting](/service-offerings/hydro-jetting) service page covers the visit, named towns, and when jetting is the wrong tool.
+
+## Quick reference
+
+When a cable snake is enough for a Santa Cruz County drain, and when hydro jetting is the better tool. A camera inspection shows which situation you have. Wade's does not pump tanks.
+
+- **When snaking fits:** One fixture is slow, the clog is soft and close to the fixture, and the pipe history is known. A cable opens that blockage. It does not wash grease or scale off the wall.
+- **When hydro jetting fits:** The same drain clogs after a recent cable pass, several fixtures slow at once, or a camera shows grease, scale, or root hair in a pipe that is still intact. Jetting is the wrong job for a cracked, collapsed, or badly separated pipe.
+- **What Wade's inspects first:** Ask which fixtures are affected and how often the clog returns. Open the line safely if the home needs drains working today (snaking is often that first open-up). Camera when the story looks recurring or structural, or when the pipe is unknown. Then recommend jetting, targeted repair, or replacement based on that footage.
+- **Free on-site quote:** Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM (closed Saturday and Sunday), or email support@wadesinc.io. Quotes are free. Flat-rate pricing, quoted on site before work begins. Have the street address, which fixtures are slow, whether the house is on sewer or septic, and whether anyone poured a chemical opener.
 
 ## Side-by-side: snaking versus hydro jetting
 

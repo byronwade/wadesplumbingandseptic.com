@@ -6,6 +6,9 @@ import { faqs } from "../../lib/home-content"
 import {
 	knowsAboutNames,
 	plumbingTopicEntities,
+	serviceOfferingSameAs,
+	serviceOfferingTopic,
+	serviceOfferingTopicNameBySlug,
 	townEntities,
 	townPlaceSameAs,
 	wikidataUrl,
@@ -22,6 +25,7 @@ import {
 	faqPageJsonLd,
 	founderPersonId,
 	founderPersonJsonLd,
+	listedServiceEntry,
 	listedServicesJsonLd,
 	localBusinessJsonLd,
 	offerCatalogDriftIssues,
@@ -709,4 +713,56 @@ test("town Place nodes carry verified Wikidata and Wikipedia sameAs", () => {
 	for (const area of layout.areaServed) {
 		assert.equal("sameAs" in area, false, "homepage areaServed stays @id refs")
 	}
+})
+
+test("service-offering Service JSON-LD uses verified Wikidata sameAs only", () => {
+	const topicNames = new Set(plumbingTopicEntities.map((topic) => topic.name))
+	const listed = new Set(listedServicePages().map((service) => service.slug))
+	for (const [slug, name] of Object.entries(serviceOfferingTopicNameBySlug)) {
+		assert.ok(listed.has(slug), `${slug} is not a live service page`)
+		assert.ok(topicNames.has(name), `${slug} uses unverified topic ${name}`)
+		const topic = serviceOfferingTopic(slug)
+		assert.ok(topic, slug)
+		assert.equal(topic.name, name, slug)
+		assert.equal(serviceOfferingSameAs(slug), wikidataUrl(topic.wikidataId))
+	}
+
+	const drain = serviceJsonLd(document)
+	assert.equal(drain.sameAs, wikidataUrl("Q3951623"))
+	assert.equal(drain.serviceType, "Drain Cleaning")
+
+	const hydro = serviceJsonLd({
+		...document,
+		slug: "hydro-jetting",
+		title: "Hydro Jetting",
+	})
+	assert.equal("sameAs" in hydro, false, "hydro-jetting has no verified Q-ID")
+
+	const inspectionPost = serviceJsonLd(
+		{
+			...document,
+			slug: "santa-cruz-septic-inspection-at-sale",
+			title: "Santa Cruz septic inspection at sale",
+		},
+		{
+			pathname: "/santa-cruz-septic-inspection-at-sale",
+			serviceType: "Septic inspection",
+		},
+	)
+	assert.equal(
+		"sameAs" in inspectionPost,
+		false,
+		"non-offering Service pages do not guess a Q-ID",
+	)
+
+	const catalog = listedServiceEntry({
+		slug: "drain-cleaning",
+		title: "Drain Cleaning",
+		description: "Drain cleaning in Santa Cruz County.",
+	})
+	assert.equal(
+		"sameAs" in catalog,
+		false,
+		"homepage catalog listings stay compact",
+	)
 })

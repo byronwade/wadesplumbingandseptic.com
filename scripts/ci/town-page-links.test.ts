@@ -47,12 +47,23 @@ test("every town hub has a unique title and meta description", () => {
 		assert.ok(title, location.slug)
 		assert.ok(description, location.slug)
 		assert.ok(
-			title.length <= TITLE_MAX,
-			`${location.slug} title is ${title.length} characters (max ${TITLE_MAX}): ${title}`,
+			title.length >= 48 && title.length <= TITLE_MAX,
+			`${location.slug} title is ${title.length} characters (want 48 to ${TITLE_MAX}): ${title}`,
+		)
+		assert.match(
+			title,
+			/\bCA\b/,
+			`${location.slug} title should include CA: ${title}`,
 		)
 		assert.ok(
 			title.toLowerCase().includes(location.name.toLowerCase()),
 			location.slug,
+		)
+		const heroTitle = String(data.heroTitle ?? "")
+		assert.match(
+			heroTitle,
+			/, CA\b/,
+			`${location.slug} h1 should include CA: ${heroTitle}`,
 		)
 		assert.ok(description.includes("831.225.4344"), location.slug)
 		assert.ok(

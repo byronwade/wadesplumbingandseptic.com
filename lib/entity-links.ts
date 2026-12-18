@@ -210,6 +210,56 @@ export const santaCruzCountyEntity = {
 	wikipediaTitle: "Santa Cruz County, California",
 } as const satisfies TownEntity
 
+export type TopicName = (typeof plumbingTopicEntities)[number]["name"]
+
+/**
+ * /service-offerings/* slugs that map cleanly onto a verified topic.
+ * Hydro-jetting is omitted on purpose: it has no English Wikipedia article.
+ * Do not add a slug here unless the Wikidata Q-ID is already in
+ * plumbingTopicEntities.
+ */
+export const serviceOfferingTopicNameBySlug = {
+	"residential-plumbing": "Plumbing repair",
+	"new-construction-plumbing": "Plumbing repair",
+	"pipe-repair-and-replacement": "Plumbing repair",
+	"commercial-plumbing-maintenance": "Commercial plumbing",
+	"drain-cleaning": "Drain cleaning",
+	"commercial-drain-cleaning": "Drain cleaning",
+	"water-heater-installation": "Water heaters",
+	"tankless-water-heater-installation": "Water heaters",
+	"septic-system-installation": "Septic system installation",
+	"engineered-septic-system-installation": "Engineered septic systems",
+	"septic-tank-design-and-engineering": "Engineered septic systems",
+	"septic-tank-inspection-and-assessment": "Septic inspection",
+	"septic-system-certification": "Septic inspection",
+	"septic-tank-repair-and-replacement": "Septic systems",
+	"septic-tank-maintenance-and-care": "Septic systems",
+	"drainfield-repair-and-replacement": "Septic systems",
+	"septic-tank-leach-field-repair-and-replacement": "Septic systems",
+	"commercial-septic-services": "Septic systems",
+	"trenchless-sewer-line-replacement": "Sewer line repair",
+	"sewer-line-inspection": "Sewer line repair",
+} as const satisfies Record<string, TopicName>
+
+const topicEntityByName = new Map<TopicName, TopicEntity>(
+	plumbingTopicEntities.map((topic) => [topic.name, topic]),
+)
+
+export function serviceOfferingTopic(slug: string): TopicEntity | undefined {
+	if (!(slug in serviceOfferingTopicNameBySlug)) return undefined
+	const name =
+		serviceOfferingTopicNameBySlug[
+			slug as keyof typeof serviceOfferingTopicNameBySlug
+		]
+	return topicEntityByName.get(name)
+}
+
+/** Canonical Wikidata sameAs for a Service page, when the mapping is verified. */
+export function serviceOfferingSameAs(slug: string) {
+	const topic = serviceOfferingTopic(slug)
+	return topic ? wikidataUrl(topic.wikidataId) : undefined
+}
+
 export function knowsAboutJsonLd() {
 	return plumbingTopicEntities.map((topic) => ({
 		"@type": "Thing" as const,
