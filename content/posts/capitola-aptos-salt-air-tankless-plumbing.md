@@ -24,7 +24,7 @@ Coastal salt air and marine moisture along Capitola, Aptos, Rio Del Mar, and Liv
 
 - Outdoor tankless units, condensate drains, intake screens, and exterior valves sit in salt air. Corrosion shows as rust, pitting, seized fasteners, and brittle plastic covers before the unit stops heating.
 - A site look on the [water heater installation](/service-offerings/water-heater-installation) path comes before a replacement quote. Error codes, a unit that will not ignite, or a housing that is rusted through are reasons to look, not reasons to guess.
-- Hose bibs, hose bib vacuum breakers, and exposed valves on the ocean side of the house fail in the same air. A seized bib is a [pipe repair](/service-offerings/pipe-repair-and-replacement) job when the valve will not close.
+- Hose bibs, hose bib vacuum breakers, and exposed valves on the ocean side of the house fail in the same air. A seized bib is a [pipe repair](/service-offerings/pipe-repair-and-replacement) job when the valve will not close. A leaking irrigation backflow assembly is a [backflow prevention testing](/service-offerings/backflow-prevention-testing) visit.
 - Indoor tankless installs and enclosed mechanical rooms avoid some of that salt load. They still need combustion air, condensate handling, and a permit. See [tankless water heaters in Santa Cruz County homes](/tankless-water-heater-santa-cruz-homes).
 - Wade's does not pump tanks. Septic work on these coastal parcels is a separate inspection or install path.
 
@@ -46,7 +46,7 @@ The heater is not the only outdoor metal. Hose bibs, vacuum breakers, irrigation
 
 [Pipe repair and replacement](/service-offerings/pipe-repair-and-replacement) covers seized valves and failed bibs. [Leak detection](/service-offerings/leak-detection) is the next step when the leak is behind stucco or under a slab and you cannot see the source. Do not keep replacing a vacuum breaker on a bib whose threads are already gone.
 
-Irrigation backflow assemblies are often on the same side of the house as the tankless unit. They are a separate code item. If an assembly is leaking at a test cock or a relief, have it tested and repaired by someone who does that work. Wade's quotes plumbing that belongs on the potable side of the house.
+Irrigation backflow assemblies are often on the same side of the house as the tankless unit. They are a separate code item. If an assembly is leaking at a test cock or a relief, [backflow prevention testing](/service-offerings/backflow-prevention-testing) is the visit that records the result and quotes repair or replacement. Wade's tests irrigation assemblies. The water system named on the bill still decides whose results it accepts. This page does not claim a place on any county tester list.
 
 ## Inspection and replacement prep
 
@@ -89,4 +89,4 @@ Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM (closed Saturday and Sund
 
 ## Request a free quote
 
-Wade's Plumbing & Septic provides [tankless water heater installation](/service-offerings/tankless-water-heater-installation), [water heater installation](/service-offerings/water-heater-installation), and [pipe repair](/service-offerings/pipe-repair-and-replacement) for homes in [Capitola](/service-area/capitola-ca-plumbing-septic-services), [Aptos](/service-area/aptos-ca-plumbing-septic-services), [Rio Del Mar](/service-area/rio-del-mar-ca-plumbing-septic-services), and [Live Oak](/service-area/live-oak-ca-plumbing-septic-services), plus the rest of [Santa Cruz County](/service-areas) and selected Los Gatos, Saratoga, and Las Lomas addresses. Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.
+Wade's Plumbing & Septic provides [tankless water heater installation](/service-offerings/tankless-water-heater-installation), [water heater installation](/service-offerings/water-heater-installation), [pipe repair](/service-offerings/pipe-repair-and-replacement), and [backflow prevention testing](/service-offerings/backflow-prevention-testing) for homes in [Capitola](/service-area/capitola-ca-plumbing-septic-services), [Aptos](/service-area/aptos-ca-plumbing-septic-services), [Rio Del Mar](/service-area/rio-del-mar-ca-plumbing-septic-services), and [Live Oak](/service-area/live-oak-ca-plumbing-septic-services), plus the rest of [Santa Cruz County](/service-areas) and selected Los Gatos, Saratoga, and Las Lomas addresses. Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.

@@ -22,42 +22,40 @@ A long atmospheric river over Santa Cruz County can fill the soil over a leach f
 
 ## Quick answer
 
-- A drainfield treats wastewater by letting it soak into unsaturated soil. Weeks of winter rain can fill that soil from above while groundwater rises from below.
-- Soggy ground over the field during a storm is a reason to cut indoor water use and keep roof and yard water off the field. It is not, by itself, proof the field has failed.
+- NOAA describes an atmospheric river as a long, narrow corridor of moisture that can drop rain for days. Santa Cruz County winters already load drainfields. An atmospheric river stacks more rain on soil that may already be wet.
+- Soggy ground over the field during that storm is a reason to cut indoor water use. It is not, by itself, proof the field has failed. Inspect first. Rain can saturate the ground the same way a failing field does.
 - Moisture, odor, or surfacing water that remains after the rest of the yard has dried, or plumbing that backs up into the house, are reasons to have the system evaluated.
 - Do not have the tank pumped while the drainfield is flooded or saturated. EPA advises against that because the empty tank can shift. Wade's does not pump tanks.
-- The yard-walk checklist lives in [rainy season septic and drain prep](/rainy-season-septic-and-drain-prep-santa-cruz). Roof water, sump discharge, and permits are in [saturated drainfield care](/saturated-drainfield-rainy-season-santa-cruz).
+- Roof water, sump discharge, and replacement permits stay on [saturated drainfield care](/saturated-drainfield-rainy-season-santa-cruz). The yard-walk checklist lives in [rainy season septic and drain prep](/rainy-season-septic-and-drain-prep-santa-cruz). This page is the storm-event read.
 
 Homes in [Felton](/service-area/felton-ca-plumbing-septic-services), [Ben Lomond](/service-area/ben-lomond-ca-plumbing-septic-services), and [Aptos](/service-area/aptos-ca-plumbing-septic-services) see this pattern in different soils. Shaded canyon lots hold water longer. Clay valley lots drain slowly. Coastal terrace lots can sit on a high winter water table.
 
-## Why an atmospheric river loads the field
+## What an atmospheric river does that a typical wet week does not
 
-A conventional septic system has two main parts: a tank and a drainfield. Solids settle in the tank. Liquid, called effluent, then moves to perforated pipes or chambers in shallow soil. The U.S. EPA describes that soil as the treatment step: it accepts, treats, and disperses the wastewater as it percolates down.
+NOAA's atmospheric river explainer is the public definition used here: a long corridor of water vapor in the atmosphere that can produce heavy rain when it hits a coastline and rises over mountains. Santa Cruz County sits on that west-facing slope. A river that stalls can keep rain falling for days after the soil over a leach field is already full.
 
-That only works when the soil still has room for water. EPA's drainfield care page is direct: keep roof drains, sump pumps, and other rainwater drainage away from the drainfield, because excess water slows down or stops the wastewater treatment process. EPA's flood guidance adds the other direction. Whenever the water table is high, there is a risk that sewage will back up into the home. The only way to relieve that pressure is to use the system less.
+A drainfield treats wastewater by letting it soak into unsaturated soil. EPA's care page is the reason extra water matters: roof drains, sump pumps, and other rainwater drainage slow or stop treatment when they add to the field. EPA's flood guidance adds the other direction. Whenever the water table is high, sewage can back up into the home. The only way to relieve that pressure is to use the system less.
 
-An atmospheric river is a long corridor of moisture that can drop rain for days. Santa Cruz County winters already load both sides at once. Rain soaks the yard from above. Groundwater can rise from below. Household water still arrives from the house. On sloped, wooded lots, runoff also collects in low spots and along cuts. Our post on [how Santa Cruz County geography affects septic systems](/how-santa-cruz-countys-unique-geography-affects-septic-systems) covers why slope, soil, and winter groundwater checks matter here.
+An atmospheric river is not a different kind of septic failure. It is a longer pulse of the same water budget. Seasonal rainy-season care (downspouts, sump discharge, driveway runoff, and when a replacement needs an engineer and a county permit) stays on [saturated drainfield care](/saturated-drainfield-rainy-season-santa-cruz). Slope, soil, and winter groundwater checks are in [how Santa Cruz County geography affects septic systems](/how-santa-cruz-countys-unique-geography-affects-septic-systems).
 
-A wet field is not automatically a failed field. Many systems slow during a long storm and recover once the soil drains. The job of a homeowner in that stretch is to stop adding extra water, not to dig or empty the tank.
+A wet field during the river is not automatically a failed field. Many systems slow for the storm and recover once the soil drains. The job during that stretch is to stop adding extra water, not to dig or empty the tank.
 
-## Homeowner checks during a wet winter
+## What to do while the river is over the county
 
-These checks do not replace an inspection. They keep you from making the field worse while you wait for the ground to drain.
+These steps do not replace an inspection. They keep you from making the field worse while the ground is still full.
 
-- **Follow each downspout.** If it empties toward the tank or drainfield, extend it or add a splash block so the water leaves that area. Gutters that overflow next to the field are the same problem.
-- **Keep sump and yard drains off the field.** A groundwater sump pump is not a septic pump. Point it downhill and away from the field. [Sump pump discharge and drainfields](/sump-pump-discharge-santa-cruz-drainfield) walks that pipe.
-- **Spread laundry and showers.** EPA estimates a single leaky or running toilet can add as much as 200 gallons a day. Doing all the laundry in one day can flood a drainfield that is already wet.
+- **Cut indoor water.** Spread laundry and showers. Skip extra loads until the yard drains. EPA estimates a single leaky or running toilet can add as much as 200 gallons a day.
 - **Stay off the field.** EPA warns not to drive or operate equipment over a drainfield. Saturated soil compacts easily.
-- **Do not cover the field** with plastic, concrete, or a new patio. Impermeable materials cut evaporation and oxygen, which the soil bacteria need.
 - **Do not empty the tank while the field is flooded.** EPA says not to pump a tank while the drainfield is flooded or saturated. At worst the empty tank can try to float. If the tank is due, schedule emptying while the ground is dry. Wade's does not pump tanks.
+- **Do not judge the field on the rainiest day.** Wait until neighboring soil has dried. Then look for moisture, odor, or surfacing water that remains, or plumbing that backs up into the house.
 
-Watch for struggle signs that linger after the yard dries: slow drains throughout the house, gurgling, sewage odors, standing water, or wastewater backing up into a tub, shower, or floor drain. A septic alarm that sounds or stays lit is a reason to call during office hours. [Septic trouble signs](/septic-trouble-signs-santa-cruz) maps those symptoms to tank, pump, or field.
+If sewage is backing up into the house during the storm, cut water use as much as you can. A [septic inspection](/service-offerings/septic-tank-inspection-and-assessment) or [troubleshooting visit](/service-offerings/septic-tank-troubleshooting-and-diagnostic-services) after the ground is workable can separate a wet-weather slowdown from a field that needs [drainfield repair or replacement](/service-offerings/drainfield-repair-and-replacement). [Septic trouble signs](/septic-trouble-signs-santa-cruz) maps lingering symptoms to tank, pump, or field.
 
-If sewage is backing up into the house, cut water use as much as you can. A [septic inspection](/service-offerings/septic-tank-inspection-and-assessment) or [troubleshooting visit](/service-offerings/septic-tank-troubleshooting-and-diagnostic-services) can separate a wet-weather slowdown from a field that needs [drainfield repair or replacement](/service-offerings/drainfield-repair-and-replacement).
+Pointing downspouts, sump discharge, and yard drains away from the field is still the seasonal job. Do that work on the [saturated drainfield](/saturated-drainfield-rainy-season-santa-cruz) page, not as a mid-storm dig.
 
-## Inspect first, then talk about replacement
+## Inspect first after the ground drains
 
-Not every saturated yard is a replacement. A clogged [effluent filter](/service-offerings/septic-filter-cleaning-and-replacement), a failed distribution box, or a broken pipe can mimic a failing field. Minor maintenance such as replacing sanitary tees, effluent filters, or lids does not need an Environmental Health permit. A failed field, a replacement trench, or a new system is a major repair or an upgrade, and that path starts with a [site evaluation](/perc-test-site-evaluation-santa-cruz-septic) by a qualified professional.
+Not every saturated yard is a replacement. A clogged [effluent filter](/service-offerings/septic-filter-cleaning-and-replacement), a failed distribution box, or a broken pipe can mimic a failing field. Minor maintenance such as replacing sanitary tees, effluent filters, or lids does not need an Environmental Health permit. A failed field, a replacement trench, or a new system is a major repair or an upgrade. That path, including the site evaluation and sewage disposal permit, is on [saturated drainfield care](/saturated-drainfield-rainy-season-santa-cruz).
 
 Wade's holds CSLB #1087260 in C-36 Plumbing and C-42 Sanitation System and installs to that permitted plan. Wade's does not replace the designer and does not pump tanks.
 
