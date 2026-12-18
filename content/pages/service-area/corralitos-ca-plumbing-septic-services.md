@@ -8,7 +8,7 @@ eyebrow: "Corralitos, CA"
 order: 50
 image: /images/locations/santa-cruz-plumber.webp
 imageAlt: Corralitos orchard and hillside countryside in Santa Cruz County
-updated: "2026-12-06"
+updated: "2026-12-18"
 ---
 
 Wade's Plumbing & Septic does septic inspection, septic installation with your engineer, plumbing repair, and water heater work in Corralitos on orchard and hillside lots. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
@@ -16,6 +16,14 @@ Wade's Plumbing & Septic does septic inspection, septic installation with your e
 Corralitos is apple country, wine country, and quiet hillside living on one corridor. Corralitos Road winds past orchards, tasting rooms, horse properties, and homes on acreage tucked into oak and madrone woodland. Properties here are spread out, often on septic, frequently on wells, and built on slopes where seasonal creeks and setbacks shape what a replacement system can look like.
 
 Wade's Plumbing & Septic is a family-owned Santa Cruz County contractor (CSLB #1087260). We serve Corralitos homeowners who need a team comfortable with rural access roads, hillside setbacks, and septic systems sized for larger households or guest facilities. Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free. Wade's does not pump septic tanks.
+
+## Foothill orchards, seasonal creeks, and well setbacks
+
+Corralitos sits in the Pajaro Valley foothills above Watsonville: orchard land, seasonal creeks, and houses on large lots off Corralitos Road and Eureka Canyon. Septic is the default. Well setbacks and creek setbacks both constrain where a replacement field can sit, including setbacks from wells and seasonal creeks.
+
+County planning documents describe City of Watsonville unincorporated water service in the Pajaro Valley grouping as reaching from Corralitos on the north to Pajaro Dunes on the south. Rural lots also use private wells. Confirm the name on your bill. We do not pick a winner for every lot.
+
+The Santa Cruz County Sanitation District does not collect sewer here. Clay and winter groundwater in low pads can keep a drainfield wet after rain. Wet ground over a drainfield means inspect first.
 
 ## Plumbing Wade's does in Corralitos
 
@@ -31,9 +39,9 @@ County planning documents do not give Corralitos a single water-agency name the 
 
 ## County permits, mixed water bills, septic as the default
 
-Corralitos is unincorporated. Plumbing permits go through **Santa Cruz County Building Permits**, not City of Watsonville Building. County Building Permits says a plumbing permit is required when plumbing, gas or drainage piping, a fixture, or water heating or treatment equipment is installed, altered, repaired, or replaced, unless an exemption applies. A plumbing permit is required to replace a water heater. We pull the permit for the work we do.
+Corralitos is unincorporated. Plumbing permits go through **Santa Cruz County Building Permits**, not City of Watsonville Building. Corralitos plumbing work is a Santa Cruz County Building Permits job, not City of Watsonville Building. Wade's pulls that county permit for Corralitos piping and water-heater replacements on orchard and creek lots.
 
-The Santa Cruz County Sanitation District collects sewer for Live Oak, Capitola, and portions of Aptos and Soquel. Corralitos is not on that list. Orchard and hillside Corralitos parcels still use Santa Cruz County Environmental Health, including setbacks from wells and seasonal creeks. County Environmental Health requires a sewage disposal permit to install, construct, upgrade, enlarge, replace, repair, abandon, or destroy an onsite wastewater treatment system. Those local rules sit under the county Local Agency Management Program (LAMP) and the State Water Board OWTS Policy.
+The Santa Cruz County Sanitation District collects sewer for Live Oak, Capitola, and portions of Aptos and Soquel. Corralitos is not on that list. Orchard and hillside Corralitos parcels still use Santa Cruz County Environmental Health, including setbacks from wells and seasonal creeks. A sewage disposal permit is required for a new or replacement Corralitos system under the county LAMP and the State Water Board OWTS Policy.
 
 ## Septic on orchard benches and hillside pads
 
@@ -45,7 +53,7 @@ Septic is standard in Corralitos. Hillside lots may need engineered systems, pre
 - [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
 - [Septic system installation](/service-offerings/septic-system-installation) and [engineered septic installation](/service-offerings/engineered-septic-system-installation) when slope or setbacks block a conventional field
 
-Perc tests and the design come from your engineer or another qualified professional. Wade's installs to that permitted plan. We work with your engineer. We do not pump tanks. Bedroom and ADU changes are in [adding an ADU on a Santa Cruz County septic](/adding-adu-bedroom-septic-santa-cruz).
+On Corralitos orchard and creek lots, perc tests and the design come from your engineer. Wade's installs to that permitted Corralitos plan and does not pump tanks. Bedroom and ADU changes are in [adding an ADU on a Santa Cruz County septic](/adding-adu-bedroom-septic-santa-cruz).
 
 ## Orchard irrigation, oak roots, and nearby towns
 
@@ -63,7 +71,7 @@ Yes. Septic is standard in Corralitos. The Santa Cruz County Sanitation District
 
 ### Who issues plumbing permits in Corralitos?
 
-Santa Cruz County Building Permits. Corralitos is unincorporated, so this is not a City of Watsonville Building job. County Building Permits says a plumbing permit is required to replace a water heater and when piping, fixtures, or water-heating equipment is installed, altered, repaired, or replaced, unless an exemption applies. We pull the permit for the work we do.
+Santa Cruz County Building Permits. Corralitos is unincorporated, so this is not a City of Watsonville Building job. Wade's pulls the county permit for Corralitos water-heater and piping work.
 
 ### Who supplies drinking water in Corralitos?
 

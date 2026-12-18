@@ -13,7 +13,7 @@ tags:
   - memorial day plumbing
 image: >-
   /images/wordpress/a-metal-drainpipe-set-against-a-red-and-beige-striped-textured-wall-352284.webp
-imageAlt: Metal drain pipe on a residential plumbing wall
+imageAlt: Residential drain piping during Santa Cruz County holiday plumbing prep
 ---
 
 Holiday gatherings put extra load on toilets, kitchen drains, showers and, on septic, the tank and drainfield. A short check the week before, during office hours, is enough for most [Capitola](/service-area/capitola-ca-plumbing-septic-services) homes. Wade's Plumbing & Septic takes those calls Monday to Friday, 9:00 AM to 5:00 PM.

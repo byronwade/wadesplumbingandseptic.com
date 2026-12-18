@@ -8,7 +8,7 @@ order: 44
 featured: true
 image: >-
   /images/wordpress/close-up-of-a-storm-drain-covered-with-leaves-and-debris-during-rainfall-5ed9d8.webp
-imageAlt: Storm drain covered with debris
+imageAlt: Outdoor drain during a Santa Cruz County drain line inspection
 updated: "2026-12-05"
 ---
 

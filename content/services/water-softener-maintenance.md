@@ -6,7 +6,7 @@ description: >-
 category: Plumbing
 order: 39
 image: /images/work/tankless-water-heater-installation.webp
-imageAlt: Whole-home water equipment
+imageAlt: Water treatment equipment for a Santa Cruz County home
 updated: "2026-12-11"
 ---
 

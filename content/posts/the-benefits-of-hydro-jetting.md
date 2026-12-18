@@ -15,7 +15,7 @@ tags:
   - sewer line
   - grease
 image: /images/wordpress/close-up-view-of-an-industrial-plumbing-system-featuring-a-pressure-gauge-and-steel-pipes-040c6c.webp
-imageAlt: "Industrial plumbing with pressure gauge"
+imageAlt: Hydro jetting equipment used on Santa Cruz County drain lines
 ---
 
 ![Stacked concrete pipes for underground systems](/images/wordpress/stacked-concrete-pipes-in-an-outdoor-storage-area-surrounded-by-grass-ebc75f.webp)

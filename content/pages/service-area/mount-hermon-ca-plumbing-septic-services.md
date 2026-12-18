@@ -7,8 +7,8 @@ description: >-
 eyebrow: "Mount Hermon, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp
-imageAlt: Forested residential roads near Mount Hermon and Scotts Valley border
-updated: "2026-12-06"
+imageAlt: Forested residential roads in Mount Hermon, Santa Cruz County
+updated: "2026-12-18"
 ---
 
 Wade's Plumbing & Septic does septic inspection, septic installation with your engineer, plumbing repair, and water heater work in Mount Hermon off Graham Hill Road. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
@@ -16,6 +16,14 @@ Wade's Plumbing & Septic does septic inspection, septic installation with your e
 Mount Hermon is its own pocket of the Santa Cruz Mountains, tucked off Graham Hill Road between [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services) and the San Lorenzo Valley. Most outsiders know the conference grounds. Residents know quiet roads, dark nights, and infrastructure that does not behave like town. A system that works in July can struggle in a rainy February when the drainfield is saturated and the house has had guests for a week.
 
 Wade's Plumbing & Septic is a family-owned Santa Cruz County contractor (CSLB #1087260). We serve Mount Hermon homeowners who live here full-time and those who maintain a home that sits partially empty between seasons. Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free. Wade's does not pump septic tanks.
+
+## Conference grounds, Graham Hill Road, and Mount Hermon Association water
+
+Mount Hermon is its own pocket of the Santa Cruz Mountains, tucked off Graham Hill Road between Scotts Valley and the San Lorenzo Valley. Most outsiders know the conference grounds. Residents know quiet roads and infrastructure that does not behave like town. A system that works in July can struggle in a rainy February when the drainfield is saturated and the house has had guests for a week.
+
+County planning documents name Mount Hermon Association as a water purveyor in this basin. San Lorenzo Valley Water District's 2025 Urban Water Management Plan names Mount Hermon Association as one of the larger purveyors that rely on the Santa Margarita Groundwater Basin. SLVWD's About page does not list Mount Hermon. Confirm the name on your bill.
+
+The Santa Cruz County Sanitation District does not list Mount Hermon. Conference-ground and canyon lots stay on onsite wastewater. Nearby lots can be SLVWD, Scotts Valley Water District, or private wells.
 
 ## Plumbing Wade's does in Mount Hermon
 
@@ -31,11 +39,11 @@ The [winter plumbing checklist](/winter-plumbing-checklist-santa-cruz-homes) cov
 
 ## County permits, Mount Hermon Association water, septic as the default
 
-Mount Hermon is unincorporated. Plumbing permits go through **Santa Cruz County Building Permits**, not City of Scotts Valley Building. County Building Permits says a plumbing permit is required when plumbing, gas or drainage piping, a fixture, or water heating or treatment equipment is installed, altered, repaired, or replaced, unless an exemption applies. A plumbing permit is required to replace a water heater. We pull the permit for the work we do.
+Mount Hermon is unincorporated. Plumbing permits go through **Santa Cruz County Building Permits**, not City of Scotts Valley Building. Mount Hermon plumbing work is a Santa Cruz County Building Permits job, not City of Scotts Valley Building. Wade's pulls that county permit for conference-ground and canyon piping and water-heater replacements.
 
 County planning documents name **Mount Hermon Association** as a water purveyor in this basin. The County Sustainability Update Draft EIR lists Mount Hermon Association among water agencies serving unincorporated Santa Cruz County. San Lorenzo Valley Water District's 2025 Urban Water Management Plan names Mount Hermon Association as one of the larger purveyors that rely on the Santa Margarita Groundwater Basin, alongside Scotts Valley Water District and SLVWD. SLVWD's About page lists Boulder Creek, Brookdale, Ben Lomond, Lompico, Zayante, Scotts Valley, Manana Woods, and Felton. It does not list Mount Hermon. Confirm the name on your bill. Nearby lots can be SLVWD, Scotts Valley Water District, or private wells.
 
-The Santa Cruz County Sanitation District collects sewer for Live Oak, Capitola, and portions of Aptos and Soquel. Mount Hermon is not on that list. Mount Hermon conference-ground and canyon lots still use Santa Cruz County Environmental Health for septic permits. County Environmental Health requires a sewage disposal permit to install, construct, upgrade, enlarge, replace, repair, abandon, or destroy an onsite wastewater treatment system. Those local rules sit under the county Local Agency Management Program (LAMP) and the State Water Board OWTS Policy.
+The Santa Cruz County Sanitation District collects sewer for Live Oak, Capitola, and portions of Aptos and Soquel. Mount Hermon is not on that list. Mount Hermon conference-ground and canyon lots still use Santa Cruz County Environmental Health for septic permits. A sewage disposal permit is required for a new or replacement Mount Hermon system under the county LAMP and the State Water Board OWTS Policy.
 
 ## Septic among the trees
 
@@ -47,7 +55,7 @@ A Graham Hill Road address does not mean a sewer tap. Onsite wastewater is the n
 - [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems
 - [Engineered septic installation](/service-offerings/engineered-septic-system-installation) when slope, setbacks, or poor percolation limit standard trenches
 
-Perc tests and the design come from your engineer or another qualified professional. Wade's installs to that permitted plan. We work with your engineer. We do not pump tanks. Bedroom and ADU changes are in [adding an ADU on a Santa Cruz County septic](/adding-adu-bedroom-septic-santa-cruz).
+On Mount Hermon canyon lots, perc tests and the design come from your engineer. Wade's installs to that permitted Mount Hermon plan and does not pump tanks. Bedroom and ADU changes are in [adding an ADU on a Santa Cruz County septic](/adding-adu-bedroom-septic-santa-cruz).
 
 ## Seasonal use, roots, and nearby towns
 
@@ -65,7 +73,7 @@ Septic is the normal setup. The Santa Cruz County Sanitation District does not l
 
 ### Who issues plumbing permits in Mount Hermon?
 
-Santa Cruz County Building Permits. Mount Hermon is unincorporated, so this is not a City of Scotts Valley Building job. County Building Permits says a plumbing permit is required to replace a water heater and when piping, fixtures, or water-heating equipment is installed, altered, repaired, or replaced, unless an exemption applies. We pull the permit for the work we do.
+Santa Cruz County Building Permits. Mount Hermon is unincorporated, so this is not a City of Scotts Valley Building job. Wade's pulls the county permit for Mount Hermon water-heater and piping work.
 
 ### Who supplies drinking water in Mount Hermon?
 

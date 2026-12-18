@@ -14,6 +14,7 @@ import { isSepticWork, serviceWorkLabel } from "@/lib/answer-first"
 import type { ContentDocument } from "@/lib/content"
 import type { PageViewStats } from "@/lib/page-views"
 import type { RelatedContent } from "@/lib/related-content"
+import { serviceOfferingImageAlt } from "@/lib/page-image-alts"
 import { getServiceImage } from "@/lib/service-images"
 import { parseServiceSections } from "@/lib/service-sections"
 import {
@@ -49,7 +50,7 @@ export function ServiceLandingPage({
 				description={service.description}
 				eyebrow={category}
 				image={image}
-				imageAlt={service.imageAlt ?? service.title}
+				imageAlt={service.imageAlt ?? serviceOfferingImageAlt(service.title)}
 				title={service.heroTitle ?? service.title}
 				variant="service"
 			/>

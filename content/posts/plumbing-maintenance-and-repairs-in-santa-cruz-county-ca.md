@@ -8,7 +8,7 @@ category: Plumbing Tips
 date: 2025-05-11
 updated: "2026-12-05"
 image: /images/services/water-heater-service.webp
-imageAlt: "Water heater service"
+imageAlt: Water heater and home plumbing maintenance for Santa Cruz County
 tags:
   - Santa Cruz plumbing
   - plumbing maintenance

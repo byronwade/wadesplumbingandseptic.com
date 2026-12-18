@@ -7,7 +7,7 @@ category: Septic
 order: 4
 image: >-
   /images/wordpress/a-large-machine-is-in-the-background-behind-a-fence-6b3089.webp
-imageAlt: Septic installation equipment on site
+imageAlt: Septic installation equipment for riser work in Santa Cruz County
 updated: "2026-12-11"
 ---
 

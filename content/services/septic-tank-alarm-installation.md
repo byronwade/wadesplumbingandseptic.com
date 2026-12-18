@@ -6,7 +6,7 @@ description: >-
 category: Septic
 order: 12
 image: /images/wordpress/ai-engineered-septic-systems-santa-cruz-county-612317.webp
-imageAlt: Engineered septic systems in Santa Cruz County
+imageAlt: Engineered septic equipment with alarm components in Santa Cruz County
 updated: "2026-12-11"
 ---
 

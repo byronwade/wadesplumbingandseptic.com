@@ -9,7 +9,7 @@ order: 27
 featured: true
 image: >-
   /images/wordpress/close-up-of-water-flowing-from-a-faucet-into-a-bathroom-sink-8aeca7.webp
-imageAlt: Water flowing from a bathroom faucet
+imageAlt: Bathroom faucet during fixture installation in Santa Cruz County
 updated: "2026-12-12"
 ---
 

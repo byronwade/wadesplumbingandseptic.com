@@ -7,7 +7,7 @@ category: Plumbing
 order: 19
 featured: true
 image: /images/work/new-construction-rough-in.webp
-imageAlt: New construction plumbing rough-in
+imageAlt: New construction plumbing rough-in for a Santa Cruz County house
 updated: "2026-12-12"
 ---
 

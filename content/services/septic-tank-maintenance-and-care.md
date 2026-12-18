@@ -6,7 +6,7 @@ description: >-
 category: Septic
 order: 16
 image: /images/work/new-construction-rough-in.webp
-imageAlt: New construction plumbing rough-in
+imageAlt: Plumbing access piping during septic inspection and filter care
 updated: "2026-12-12"
 ---
 

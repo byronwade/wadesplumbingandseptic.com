@@ -21,6 +21,11 @@ import {
 	publicFactRows,
 } from "@/lib/public-facts"
 import {
+	countyPlaceSameAs,
+	knowsAboutJsonLd,
+	townPlaceSameAs,
+} from "@/lib/entity-links"
+import {
 	countywideAreaName,
 	serviceAreaLocations,
 	type ServiceAreaCounty,
@@ -81,6 +86,7 @@ const santaCruzCountyJsonLd = {
 	"@type": "AdministrativeArea",
 	"@id": santaCruzCountyId,
 	name: countywideAreaName("Santa Cruz County"),
+	sameAs: countyPlaceSameAs(),
 } as const
 
 /** Countywide AdministrativeArea names that must never appear in areaServed. */
@@ -391,17 +397,9 @@ export function localBusinessJsonLd(
 			siteConfig.social.instagram,
 			siteConfig.social.linkedin,
 		],
-		knowsAbout: [
-			"Plumbing repair",
-			"Septic systems",
-			"Septic inspection",
-			"Drain cleaning",
-			"Water heaters",
-			"Septic system installation",
-			"Engineered septic systems",
-			"Sewer line repair",
-			"Commercial plumbing",
-		],
+		// Compact Thing + Wikidata sameAs. Wikipedia URLs live on town Place
+		// nodes so the homepage stays under the 15 KB JSON-LD budget.
+		knowsAbout: knowsAboutJsonLd(),
 		...offerCatalogProperty(offerCatalog, catalogServices),
 	}
 }
@@ -869,12 +867,14 @@ export function containedInCountyJsonLd(county: ServiceAreaCounty) {
 
 /** Reuse only the communities and counties already shown in the coverage map. */
 export function serviceAreaPlaceJsonLd(location: ServiceAreaLocation) {
+	const sameAs = townPlaceSameAs(location.slug)
 	return {
 		"@type": "Place",
 		"@id": `${absoluteUrl(location.href)}#area`,
 		name: location.name,
 		url: absoluteUrl(location.href),
 		containedInPlace: containedInCountyJsonLd(location.county),
+		...(sameAs ? { sameAs } : {}),
 	}
 }
 

@@ -7,7 +7,7 @@ category: Septic
 order: 2
 featured: true
 image: /images/work/engineered-septic-hero.webp
-imageAlt: Engineered septic system work in Santa Cruz County
+imageAlt: Engineered septic system opened for a Santa Cruz County inspection
 updated: "2026-12-12"
 ---
 

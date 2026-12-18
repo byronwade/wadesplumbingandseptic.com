@@ -7,7 +7,7 @@ category: Plumbing
 order: 28
 featured: true
 image: /images/services/drain-clearing.webp
-imageAlt: Drain clearing service
+imageAlt: Drain clearing service for Santa Cruz County homes
 updated: "2026-12-13"
 ---
 

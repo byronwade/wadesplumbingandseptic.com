@@ -14,7 +14,7 @@ tags:
   - septic system components septic service
 image: >-
   /images/wordpress/water-pipe-system-in-a-park-with-surrounding-greenery-and-autumn-leaves-7552d7-1.webp
-imageAlt: Pipes and greenery outdoors
+imageAlt: Septic system components on a Santa Cruz County property
 ---
 
 ![Santa Cruz County engineered septic system](/images/wordpress/ai-engineered-septic-systems-santa-cruz-county-612d82.webp)

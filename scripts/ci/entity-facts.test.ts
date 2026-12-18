@@ -945,8 +945,11 @@ test("canonical origin is the www plumbing domain, never wadesinc.io", () => {
 
 test("schema and maintenance copy do not advertise tank pumping", () => {
 	const about = localBusinessJsonLd().knowsAbout
-	assert.ok(about.includes("Septic inspection"))
-	assert.ok(!about.some((item: string) => /pumping/i.test(item)))
+	const names = about.map((item) =>
+		typeof item === "string" ? item : item.name,
+	)
+	assert.ok(names.includes("Septic inspection"))
+	assert.ok(!names.some((name: string) => /pumping/i.test(name)))
 	const source = fs.readFileSync(
 		"content/services/septic-tank-maintenance-and-care.md",
 		"utf8",

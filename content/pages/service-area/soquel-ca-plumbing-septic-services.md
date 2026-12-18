@@ -8,7 +8,7 @@ eyebrow: "Soquel, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp
 imageAlt: Creek and redwood landscape typical of Soquel village and hillside lots
-updated: "2026-12-06"
+updated: "2026-12-18"
 ---
 
 Wade's Plumbing & Septic does plumbing repair, water heater work, sewer inspections, and septic installation with your engineer in Soquel. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
@@ -16,6 +16,12 @@ Wade's Plumbing & Septic does plumbing repair, water heater work, sewer inspecti
 Soquel Village can feel suburban from Soquel Drive, then turn into creek-side and mountain-edge lots within a few blocks. Porter Street and the old commercial strip sit close to Soquel Creek. Streets climbing toward [Day Valley](/service-area/day-valley-ca-plumbing-septic-services) and the redwoods mix 1920s cottages, mid-century ranches, and larger parcels that never connected to a sewer main. The village feel does not mean city jurisdiction.
 
 Wade's Plumbing & Septic is family-owned, Santa Cruz County-based, and licensed (CSLB #1087260). We serve Soquel homeowners who need a contractor that treats creek-side laterals and hillside septics as normal Soquel work, not as a Capitola Village job. Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free. Wade's does not pump septic tanks.
+
+## Village, Soquel Creek, and mountain-edge tanks
+
+Soquel is the unincorporated village along Soquel Drive and Soquel Creek, with streets that climb toward the Santa Cruz Mountains. Soquel Creek Water District is named for this place. The district's published service area includes Soquel. Confirm the name on your bill.
+
+The Santa Cruz County Sanitation District collects sewer for portions of Soquel. Creek-side and mountain-edge parcels, even when the village feels suburban, can still use onsite wastewater. Confirm what serves the parcel. Creek-adjacent lots see winter saturation. Wet ground over a drainfield means inspect first.
 
 ## Plumbing Wade's does in Soquel
 
@@ -49,7 +55,7 @@ A Soquel Drive address does not guarantee a sewer tap. Many parcels along the cr
 - [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems
 - [Engineered septic installation](/service-offerings/engineered-septic-system-installation) when slope, setbacks, or poor percolation limit standard trenches
 
-Perc tests and the design come from your engineer or another qualified professional. Wade's installs to that permitted plan. We work with your engineer. We do not pump tanks. Bedroom and ADU changes are in [adding an ADU on a Santa Cruz County septic](/adding-adu-bedroom-septic-santa-cruz).
+On remaining Soquel creek and mountain-edge lots, perc tests and the design come from your engineer. Wade's installs to that permitted Soquel plan and does not pump tanks. Bedroom and ADU changes are in [adding an ADU on a Santa Cruz County septic](/adding-adu-bedroom-septic-santa-cruz).
 
 ## Creek saturation, village cottages, and nearby towns
 

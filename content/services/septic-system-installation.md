@@ -7,7 +7,7 @@ category: Septic
 order: 18
 featured: true
 image: /images/work/engineered-septic-hero.webp
-imageAlt: New septic system installation
+imageAlt: New septic system installation on a Santa Cruz County lot
 updated: "2026-12-13"
 ---
 

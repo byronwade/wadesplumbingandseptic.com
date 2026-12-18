@@ -8,7 +8,7 @@ eyebrow: "Davenport, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: Coastal North Coast landscape near Davenport, California along Highway 1
-updated: "2026-12-06"
+updated: "2026-12-18"
 ---
 
 Wade's Plumbing & Septic does septic inspection, septic installation with your engineer, plumbing repair, and water heater work in Davenport, including village cottages and bluff lots on Highway 1. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
@@ -16,6 +16,14 @@ Wade's Plumbing & Septic does septic inspection, septic installation with your e
 Davenport sits on Highway 1 where the Santa Cruz Mountains meet the Pacific: fog, winter wind, and a scatter of homes from village cottages to hillside ranches looking down on the ocean. The village is not Felton with a salt-air discount. Metal corrodes faster. Marine clay shifts. Some lots connect to a county sanitation district that also treats drinking water. Others still run a tank and drainfield on the bluff or the dairy flats.
 
 Wade's Plumbing & Septic is a family-owned Santa Cruz County contractor (CSLB #1087260). We serve Davenport homeowners who need a local team that treats coastal access, salt air, and mixed sewer-versus-septic layouts as normal North Coast work. Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free. Wade's does not pump septic tanks.
+
+## Coastal bluff, dairy flats, and Davenport County Sanitation District
+
+Davenport is a north-coast town on Highway 1: bluff lots, former mill housing, and dairy-flat parcels inland of the highway. The Davenport County Sanitation District collects sewer for connected customers in the town core. Bluff and dairy-flat lots outside that district still use onsite wastewater.
+
+Plumbing permits still go through Santa Cruz County Building Permits. There is no city building department. Salt air, wind, and older galvanized supply on mill-era houses are the usual plumbing pattern. Confirm whether the parcel is inside the sanitation district before you budget a lateral or a tank replacement.
+
+We do not invent a water-district name for every Davenport lot. Confirm the name on your bill.
 
 ## Plumbing Wade's does in Davenport
 
@@ -31,13 +39,13 @@ County Public Works says Santa Cruz County provides treated drinking water and r
 
 ## County permits, DCSD water and sewer, septic outside the district
 
-Davenport is unincorporated. Plumbing permits go through **Santa Cruz County Building Permits**, not a city building department. County Building Permits says a plumbing permit is required when plumbing, gas or drainage piping, a fixture, or water heating or treatment equipment is installed, altered, repaired, or replaced, unless the California Plumbing Code or County ordinance exempts the work. A plumbing permit is required to replace a water heater. We pull the permit for the work we do.
+Davenport is unincorporated. Plumbing permits go through **Santa Cruz County Building Permits**, not a city building department. Davenport plumbing work is a Santa Cruz County Building Permits job. Bluff and dairy-flat lots do not use a city building department. Wade's pulls that county permit for Davenport piping and water-heater replacements.
 
 Inside the **Davenport County Sanitation District**, County Public Works provides treated drinking water and sewage collection, treatment, and disposal to the town of Davenport. The district page says it does not serve Santa Cruz, Watsonville, or Scotts Valley city limits, or unincorporated parcels outside its boundaries. Confirm the name on your bill. County Public Works also says drinking water and recycled water services are only provided for the Davenport area.
 
 The County Sustainability Update Draft EIR describes limited City of Santa Cruz Water connections along Highway 1 north of the city, from agreements with landowners along city pipelines. Rural lots also use private wells. We do not pick a winner for a parcel outside the sanitation district. Confirm the name on your bill.
 
-The Santa Cruz County Sanitation District collects sewer for Live Oak, Capitola, and portions of Aptos and Soquel. Davenport is not on that list. Bluff and dairy-flat lots outside the Davenport County Sanitation District still use Santa Cruz County Environmental Health for septic permits. County Environmental Health requires a sewage disposal permit to install, construct, upgrade, enlarge, replace, repair, abandon, or destroy an onsite wastewater treatment system. Those local rules sit under the county Local Agency Management Program (LAMP) and the State Water Board OWTS Policy.
+The Santa Cruz County Sanitation District collects sewer for Live Oak, Capitola, and portions of Aptos and Soquel. Davenport is not on that list. Bluff and dairy-flat lots outside the Davenport County Sanitation District still use Santa Cruz County Environmental Health for septic permits. A sewage disposal permit is required for a new or replacement Davenport bluff system under the county LAMP and the State Water Board OWTS Policy.
 
 ## Septic on the North Coast
 
@@ -49,7 +57,7 @@ A Highway 1 address does not mean a sewer tap. If you are outside the Davenport 
 - [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems
 - [Engineered septic installation](/service-offerings/engineered-septic-system-installation) when slope, setbacks, or coastal soils limit standard trenches
 
-Perc tests and the design come from your engineer or another qualified professional. Wade's installs to that permitted plan. We work with your engineer. We do not pump tanks. Bedroom and ADU changes are in [adding an ADU on a Santa Cruz County septic](/adding-adu-bedroom-septic-santa-cruz).
+On Davenport bluff and dairy-flat lots, perc tests and the design come from your engineer. Wade's installs to that permitted Davenport plan and does not pump tanks. Bedroom and ADU changes are in [adding an ADU on a Santa Cruz County septic](/adding-adu-bedroom-septic-santa-cruz).
 
 ## Salt air, wet winters, and nearby towns
 
@@ -67,7 +75,7 @@ Both. The Davenport County Sanitation District provides sewage collection, treat
 
 ### Who issues plumbing permits in Davenport?
 
-Santa Cruz County Building Permits. Davenport is unincorporated, so there is no city building department. County Building Permits says a plumbing permit is required to replace a water heater and when piping, fixtures, or water-heating equipment is installed, altered, repaired, or replaced, unless an exemption applies. We pull the permit for the work we do.
+Santa Cruz County Building Permits. Davenport is unincorporated, so there is no city building department. Wade's pulls the county permit for Davenport water-heater and piping work.
 
 ### Who supplies drinking water in Davenport?
 

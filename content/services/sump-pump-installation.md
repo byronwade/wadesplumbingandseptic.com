@@ -8,7 +8,7 @@ order: 38
 featured: true
 image: >-
   /images/wordpress/rusty-outdoor-plumbing-pipes-with-pressure-gauges-and-warning-signs-on-a-wall-70277e.webp
-imageAlt: Outdoor plumbing pipes with gauges
+imageAlt: Outdoor piping and gauges on a Santa Cruz County sump pump installation
 updated: "2026-12-05"
 ---
 

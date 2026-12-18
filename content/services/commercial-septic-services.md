@@ -8,7 +8,7 @@ category: Commercial
 order: 24
 image: >-
   /images/wordpress/close-up-view-of-an-industrial-plumbing-system-featuring-a-pressure-gauge-and-steel-pipes-040c6c.webp
-imageAlt: Industrial plumbing system
+imageAlt: Commercial septic piping and equipment in Santa Cruz County
 updated: "2026-12-12"
 ---
 

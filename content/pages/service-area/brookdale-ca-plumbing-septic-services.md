@@ -8,7 +8,7 @@ eyebrow: "Brookdale, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: Brookdale canyon community along Highway 9 in the Santa Cruz Mountains
-updated: "2026-12-06"
+updated: "2026-12-18"
 ---
 
 Wade's Plumbing & Septic does septic inspection, septic installation with your engineer, plumbing repair, and water heater work in Brookdale on Highway 9 lots that drain to hillside tanks. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
@@ -16,6 +16,14 @@ Wade's Plumbing & Septic does septic inspection, septic installation with your e
 Brookdale is easy to miss if you are not looking: a tight bend in Highway 9 between Boulder Creek and Ben Lomond, redwoods pressing close to the road, and lots that were never laid out for a municipal sewer grid. Housing mixes lodge-era cottages, mid-century mountain homes, and newer rebuilds with modern interior plumbing still draining to a hillside tank. Shared driveways and easements are common.
 
 Wade's Plumbing & Septic is a family-owned Santa Cruz County contractor (CSLB #1087260). We serve Brookdale homeowners who need a contractor that treats tight setbacks, creek-corridor limits, and undocumented older work as normal canyon work. Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free. Wade's does not pump septic tanks.
+
+## Tight San Lorenzo canyon lots between Felton and Boulder Creek
+
+Brookdale is a small Highway 9 pocket where the canyon walls sit close to the river. Lots are tight. Original drainfields were often squeezed between the house, the neighbor, and the creek corridor. Creek setbacks, neighbors uphill and downhill, and limited flat ground still shape every replacement.
+
+San Lorenzo Valley Water District lists Brookdale in its published service area. Confirm the name on your bill. The Santa Cruz County Sanitation District does not collect sewer here. Tight Brookdale canyon lots still use onsite wastewater.
+
+Winter storms raise the San Lorenzo and saturate river-adjacent pads. Wet ground over a drainfield means inspect first. Rain can saturate the ground the same way. Access can be a single-lane driveway with no turnaround.
 
 ## Plumbing Wade's does in Brookdale
 
@@ -31,11 +39,11 @@ San Lorenzo Valley Water District lists Brookdale in its published service area.
 
 ## County permits, SLVWD water, no SCCSD sewer
 
-Brookdale is unincorporated. Plumbing permits go through **Santa Cruz County Building Permits**, not a city building department. County Building Permits says a plumbing permit is required when plumbing, gas or drainage piping, a fixture, or water heating or treatment equipment is installed, altered, repaired, or replaced, unless an exemption applies. A plumbing permit is required to replace a water heater. We pull the permit for the work we do.
+Brookdale is unincorporated. Plumbing permits go through **Santa Cruz County Building Permits**, not a city building department. Brookdale plumbing work is a Santa Cruz County Building Permits job. Tight canyon lots do not use a city building department. Wade's pulls that county permit for Brookdale piping and water-heater replacements.
 
 Drinking water for published Brookdale addresses is **San Lorenzo Valley Water District**. SLVWD says the meter is the end of district ownership: leaks between the meter and the house are the owner's to repair. District rules also say no customer shall knowingly permit leaks or waste of water. That is a district rule, not a promise about our office hours.
 
-The Santa Cruz County Sanitation District collects sewer for Live Oak, Capitola, and portions of Aptos and Soquel. Brookdale is not on that list. Tight Brookdale canyon lots still use Santa Cruz County Environmental Health for septic permits. County Environmental Health requires a sewage disposal permit to install, construct, upgrade, enlarge, replace, repair, abandon, or destroy an onsite wastewater treatment system. Those local rules sit under the county Local Agency Management Program (LAMP) and the State Water Board OWTS Policy.
+The Santa Cruz County Sanitation District collects sewer for Live Oak, Capitola, and portions of Aptos and Soquel. Brookdale is not on that list. Tight Brookdale canyon lots still use Santa Cruz County Environmental Health for septic permits. A sewage disposal permit is required for a new or replacement Brookdale canyon system under the county LAMP and the State Water Board OWTS Policy.
 
 ## Septic on lots that do not forgive mistakes
 
@@ -47,7 +55,7 @@ Brookdale parcels are often compact. Setbacks to the creek corridor, neighbors u
 - [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems
 - [Engineered septic installation](/service-offerings/engineered-septic-system-installation) when soils or slopes will not support a conventional repair
 
-Perc tests and the design come from your engineer or another qualified professional. Wade's installs to that permitted plan. We work with your engineer. We do not pump tanks. Bedroom and ADU changes are in [adding an ADU on a Santa Cruz County septic](/adding-adu-bedroom-septic-santa-cruz).
+On tight Brookdale canyon lots, perc tests and the design come from your engineer. Wade's installs to that permitted Brookdale plan and does not pump tanks. Bedroom and ADU changes are in [adding an ADU on a Santa Cruz County septic](/adding-adu-bedroom-septic-santa-cruz).
 
 ## Winter saturation and nearby towns
 
@@ -65,7 +73,7 @@ The Santa Cruz County Sanitation District does not list Brookdale among its coll
 
 ### Who issues plumbing permits in Brookdale?
 
-Santa Cruz County Building Permits. Brookdale is unincorporated, so there is no city building department. County Building Permits says a plumbing permit is required to replace a water heater and when piping, fixtures, or water-heating equipment is installed, altered, repaired, or replaced, unless an exemption applies. We pull the permit for the work we do.
+Santa Cruz County Building Permits. Brookdale is unincorporated, so there is no city building department. Wade's pulls the county permit for Brookdale water-heater and piping work.
 
 ### Who supplies drinking water in Brookdale?
 

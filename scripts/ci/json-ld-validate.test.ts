@@ -4,6 +4,14 @@ import test from "node:test"
 
 import { faqs } from "../../lib/home-content"
 import {
+	knowsAboutNames,
+	plumbingTopicEntities,
+	townEntities,
+	townPlaceSameAs,
+	wikidataUrl,
+	wikipediaUrl,
+} from "../../lib/entity-links"
+import {
 	areaServedDriftIssues,
 	articleJsonLd,
 	breadcrumbJsonLd,
@@ -21,6 +29,7 @@ import {
 	offerCatalogJsonLd,
 	rankedArchiveBreadcrumbs,
 	santaCruzCountyId,
+	serviceAreaPlaceJsonLd,
 	serviceJsonLd,
 	servicePageBreadcrumbs,
 	sitewideJsonLd,
@@ -32,6 +41,7 @@ import {
 } from "../../lib/leaks-and-logic"
 import { parsePostVideo } from "../../lib/video"
 import { listedServicePages } from "../../lib/service-listings"
+import { serviceAreaLocations } from "../../lib/service-areas"
 import type { ContentDocument } from "../../lib/content"
 import { normalizeConversion } from "../../lib/content-conversion"
 import {
@@ -639,5 +649,64 @@ test("homepage JSON-LD parses, names the canonical business, and stays under 15 
 		assert.deepEqual((credential as { recognizedBy: unknown }).recognizedBy, {
 			"@id": cslbOrganizationId,
 		})
+	}
+})
+
+test("knowsAbout topics are Thing nodes with verified Wikidata sameAs", () => {
+	const about = localBusinessJsonLd().knowsAbout
+	assert.equal(about.length, plumbingTopicEntities.length)
+	assert.deepEqual(
+		about.map((item) => item.name),
+		knowsAboutNames(),
+	)
+	for (const [index, item] of about.entries()) {
+		const topic = plumbingTopicEntities[index]!
+		assert.equal(item["@type"], "Thing")
+		assert.equal(item.sameAs, wikidataUrl(topic.wikidataId))
+		assert.match(item.sameAs, /^https:\/\/www\.wikidata\.org\/wiki\/Q\d+$/)
+		assert.doesNotMatch(item.name, /pumping/i)
+	}
+	const homepage = sitewideJsonLd()
+	const homepageBusiness = homepage.find(
+		(node) =>
+			typeof node === "object" &&
+			node !== null &&
+			"knowsAbout" in node &&
+			Array.isArray((node as { knowsAbout?: unknown }).knowsAbout),
+	) as { knowsAbout: Array<{ sameAs: string }> } | undefined
+	assert.ok(homepageBusiness)
+	const homepageAbout = homepageBusiness.knowsAbout
+	assert.ok(
+		homepageAbout.every((item) => item.sameAs.includes("wikidata.org")),
+		"homepage knowsAbout must stay compact (Wikidata only)",
+	)
+	assert.ok(
+		homepageAbout.every((item) => !item.sameAs.includes("wikipedia.org")),
+	)
+})
+
+test("town Place nodes carry verified Wikidata and Wikipedia sameAs", () => {
+	assert.equal(
+		Object.keys(townEntities).length,
+		serviceAreaLocations.length,
+		"every mapped town needs a verified entity",
+	)
+	for (const location of serviceAreaLocations) {
+		const sameAs = townPlaceSameAs(location.slug)
+		assert.ok(sameAs, location.slug)
+		assert.equal(sameAs.length, 2, location.slug)
+		assert.match(sameAs[0]!, /^https:\/\/www\.wikidata\.org\/wiki\/Q\d+$/)
+		assert.match(sameAs[1]!, /^https:\/\/en\.wikipedia\.org\/wiki\//)
+		const entity = townEntities[location.slug as keyof typeof townEntities]
+		assert.equal(sameAs[1], wikipediaUrl(entity.wikipediaTitle))
+		const place = serviceAreaPlaceJsonLd(location)
+		assert.deepEqual(place.sameAs, sameAs)
+	}
+	const layout = localBusinessJsonLd(undefined, {
+		offerCatalog: "ref",
+		areaServed: "ref",
+	})
+	for (const area of layout.areaServed) {
+		assert.equal("sameAs" in area, false, "homepage areaServed stays @id refs")
 	}
 })

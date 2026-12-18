@@ -8,7 +8,7 @@ order: 45
 featured: true
 image: >-
   /images/wordpress/water-pipe-system-in-a-park-with-surrounding-greenery-and-autumn-leaves-7552d7.webp
-imageAlt: Outdoor plumbing pipe system
+imageAlt: Kitchen plumbing during garbage disposal installation
 updated: "2026-12-05"
 ---
 

@@ -8,7 +8,7 @@ order: 31
 featured: true
 image: >-
   /images/wordpress/a-detailed-view-of-a-leaking-water-pipe-in-a-lush-green-garden-setting-b8ce2d.webp
-imageAlt: Leaking water pipe outdoors
+imageAlt: Outdoor water pipe repair on a Santa Cruz County home
 updated: "2026-12-18"
 ---
 

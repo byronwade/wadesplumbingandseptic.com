@@ -8,7 +8,7 @@ order: 48
 featured: true
 image: >-
   /images/wordpress/four-beige-tanks-in-an-outdoor-water-treatment-setup-with-blue-piping-195954.webp
-imageAlt: Outdoor water treatment tanks
+imageAlt: Outdoor water piping during Santa Cruz County water line repair
 updated: "2026-12-05"
 ---
 

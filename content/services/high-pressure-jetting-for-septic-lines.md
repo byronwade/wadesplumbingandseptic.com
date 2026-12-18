@@ -7,7 +7,7 @@ category: Septic
 order: 11
 image: >-
   /images/wordpress/close-up-view-of-an-industrial-plumbing-system-featuring-a-pressure-gauge-and-steel-pipes-040c6c.webp
-imageAlt: Industrial plumbing with pressure gauge
+imageAlt: Pressure equipment used for high-pressure septic line jetting
 updated: "2026-12-11"
 ---
 

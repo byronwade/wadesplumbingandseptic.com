@@ -10,6 +10,7 @@ import {
 	CardTitle,
 } from "@/components/ui/card"
 import type { ArchiveItem } from "@/lib/archive"
+import { descriptiveCardImageAlt } from "@/lib/page-image-alts"
 import { cardImageSrc, pictureSources } from "@/lib/responsive-image"
 import { getServiceImage } from "@/lib/service-images"
 import { cn } from "@/lib/utils"
@@ -66,7 +67,7 @@ export function ContentCard({
 					/>
 				))}
 				<img
-					alt={item.imageAlt ?? `${item.title}, Wade's Plumbing & Septic`}
+					alt={descriptiveCardImageAlt(item.imageAlt, item.title)}
 					className="absolute inset-0 size-full object-cover"
 					decoding="async"
 					height={360}

@@ -6,7 +6,7 @@ description: >-
 category: Commercial
 order: 23
 image: /images/services/commercial-plumbing.webp
-imageAlt: Commercial plumbing service
+imageAlt: Commercial plumbing for a Santa Cruz County grease trap installation
 updated: "2026-12-11"
 ---
 
