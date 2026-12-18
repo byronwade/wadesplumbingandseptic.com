@@ -18,6 +18,7 @@ import {
 	contentPageBreadcrumbs,
 	extractFaqPairs,
 	faqPageJsonLd,
+	founderPersonJsonLd,
 	serviceAreaJsonLd,
 	serviceJsonLd,
 	videoObjectJsonLd,
@@ -120,7 +121,7 @@ export function ContentPage({
 		breadcrumbJsonLd(breadcrumbs),
 		...(faqPairs.length ? [faqPageJsonLd(faqPairs)] : []),
 		...(isPost && document.video
-			? [videoObjectJsonLd(document, document.video)]
+			? [founderPersonJsonLd(), videoObjectJsonLd(document, document.video)]
 			: []),
 		...(document.slug === "santa-cruz-septic-inspection-at-sale"
 			? [

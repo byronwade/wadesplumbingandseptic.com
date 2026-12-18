@@ -9,7 +9,7 @@ featured: true
 image: >-
   /images/wordpress/detailed-view-of-a-pressure-gauge-attached-to-a-red-industrial-pipe-measuring-psi-and-kpa-fab4a1.webp
 imageAlt: Pressure gauge on an industrial pipe
-updated: "2026-12-03"
+updated: "2026-12-18"
 ---
 
 Wade's Plumbing & Septic finds hidden plumbing leaks for Santa Cruz County homes, including [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services), [Capitola](/service-area/capitola-ca-plumbing-septic-services), [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services), [Watsonville](/service-area/watsonville-ca-plumbing-septic-services), and [Aptos](/service-area/aptos-ca-plumbing-septic-services), plus selected nearby foothill addresses. Coverage in [Los Gatos](/service-area/los-gatos-ca-plumbing-septic-services) and [Saratoga](/service-area/saratoga-ca-plumbing-septic-services) is address-specific (generally west of Highway 101). Call with the street address to confirm. We confirm whether water is still leaving the system, narrow the location without opening walls at random, and quote the repair as a flat rate before work begins. Quotes are free.
@@ -27,7 +27,7 @@ Typical leak detection work includes:
 - A meter that moves, or a well pump that cycles, when nothing in the house is using water
 - A toilet, faucet, or water heater that has already been checked and is not the source
 
-If you already see a broken pipe, go to [pipe repair and replacement](/service-offerings/pipe-repair-and-replacement). That page covers Santa Cruz County towns, repair versus a larger repipe, permits, and what to have ready for a free quote. Leaks between the meter or well and the house are [water line repair](/service-offerings/water-line-repair-and-installation). Running toilets are often [toilet repair](/service-offerings/toilet-repair). Homeowner checks are in [signs of a hidden water leak](/6-signs-you-have-a-hidden-water-leak). A second PEX leak, and what to record before a larger replacement, is in [PEX pinhole leaks: why a second leak shows up](/pex-pinhole-leaks-why-a-second-leak-shows-up). Warm or damp floors are in [signs of a slab leak](/slab-leak-signs-santa-cruz-homes). Tank and drainfield problems are [septic tank inspection](/service-offerings/septic-tank-inspection-and-assessment). Wade's does not pump tanks.
+If you already see a broken pipe, go to [pipe repair and replacement](/service-offerings/pipe-repair-and-replacement). That page covers Santa Cruz County towns, repair versus a larger repipe, permits, and what to have ready for a free quote. Leaks between the meter or well and the house are [water line repair](/service-offerings/water-line-repair-and-installation). Running toilets are often [toilet repair](/service-offerings/toilet-repair). Homeowner checks are in [signs of a hidden water leak](/6-signs-you-have-a-hidden-water-leak). A second PEX leak, and what to record before a larger replacement, is in the [Leaks & Logic](/leaks-and-logic) guide [PEX pinhole leaks: why a second leak shows up](/pex-pinhole-leaks-why-a-second-leak-shows-up). Warm or damp floors are in [signs of a slab leak](/slab-leak-signs-santa-cruz-homes). Tank and drainfield problems are [septic tank inspection](/service-offerings/septic-tank-inspection-and-assessment). Wade's does not pump tanks.
 
 ## When a leak needs professional locating
 

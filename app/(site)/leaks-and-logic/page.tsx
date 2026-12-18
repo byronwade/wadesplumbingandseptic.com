@@ -19,6 +19,7 @@ import {
 	breadcrumbJsonLd,
 	buildPageMetadata,
 	collectionPageJsonLd,
+	founderPersonJsonLd,
 } from "@/lib/seo"
 
 export const metadata: Metadata = buildPageMetadata({
@@ -158,6 +159,7 @@ export default function LeaksAndLogicPage({
 						{ name: "Home", path: "/" },
 						{ name: leaksAndLogicHub.title, path: LEAKS_AND_LOGIC_PATH },
 					]),
+					founderPersonJsonLd(),
 				]}
 			/>
 		</main>

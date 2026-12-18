@@ -12,6 +12,8 @@ import {
 	companyFactsJsonLd,
 	contentPageBreadcrumbs,
 	faqPageJsonLd,
+	founderPersonId,
+	founderPersonJsonLd,
 	listedServicesJsonLd,
 	localBusinessJsonLd,
 	offerCatalogDriftIssues,
@@ -24,7 +26,10 @@ import {
 	sitewideJsonLd,
 	videoObjectJsonLd,
 } from "../../lib/seo"
-import { leaksAndLogicEpisodes } from "../../lib/leaks-and-logic"
+import {
+	leaksAndLogicChannel,
+	leaksAndLogicEpisodes,
+} from "../../lib/leaks-and-logic"
 import { parsePostVideo } from "../../lib/video"
 import { listedServicePages } from "../../lib/service-listings"
 import type { ContentDocument } from "../../lib/content"
@@ -474,6 +479,10 @@ test("Leaks & Logic VideoObjects share /#business and required video fields", ()
 		const jsonLd = videoObjectJsonLd({ slug: episode.slug }, episode.video)
 		assert.equal(jsonLd["@type"], "VideoObject")
 		assert.equal(jsonLd.publisher["@id"], businessId)
+		assert.equal(jsonLd.creator["@id"], founderPersonId)
+		assert.equal(jsonLd.creator.name, "Byron Wade")
+		assert.ok(jsonLd.creator.sameAs.includes(leaksAndLogicChannel.url))
+		assert.ok(jsonLd.creator.sameAs.includes(episode.video.channelUrl))
 		assert.equal(
 			jsonLd.contentUrl,
 			`https://www.youtube.com/watch?v=${episode.video.id}`,
@@ -491,6 +500,24 @@ test("Leaks & Logic VideoObjects share /#business and required video fields", ()
 		assert.deepEqual(jsonLdTypeIssues(jsonLd), [])
 		assert.doesNotMatch(jsonLd.name, /master plumber/i)
 	}
+})
+
+test("founder Person schema attributes Leaks & Logic, not business profiles", () => {
+	const person = founderPersonJsonLd()
+	assert.equal(person["@id"], founderPersonId)
+	assert.equal(person.name, "Byron Wade")
+	assert.equal(person.jobTitle, "Founder")
+	assert.deepEqual(person.worksFor, { "@id": businessId })
+	assert.deepEqual(person.sameAs, [
+		leaksAndLogicChannel.url,
+		leaksAndLogicChannel.handleUrl,
+	])
+	assert.equal(
+		localBusinessJsonLd().sameAs.join(" ").includes("youtube.com"),
+		false,
+	)
+	assert.deepEqual(jsonLdRequiredFieldIssues(person), [])
+	assert.deepEqual(jsonLdTypeIssues(person), [])
 })
 
 test("unparseable ld+json blocks are reported", () => {

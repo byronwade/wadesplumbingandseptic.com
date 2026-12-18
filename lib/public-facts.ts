@@ -1,3 +1,7 @@
+import {
+	LEAKS_AND_LOGIC_PATH,
+	leaksAndLogicChannel,
+} from "@/lib/leaks-and-logic"
 import { quoteEmailConfigured } from "@/lib/quote-request"
 import {
 	coverageDependsOnAddress,
@@ -64,7 +68,7 @@ export const bestGuideHrefs = [
 export const factsPagePath = "/facts"
 export const factsPageTitle = "Wade's Plumbing & Septic Facts"
 export const factsPageEyebrow = "Confirmed facts"
-export const factsUpdated = "2026-12-05"
+export const factsUpdated = "2026-12-18"
 export const factsPageDescription =
 	"Confirmed company facts for Wade's Plumbing & Septic. Hours, phone, license, service area, septic installation with engineers, and free quotes."
 
@@ -87,6 +91,19 @@ export const keyPages = [
 	{ href: "/warranties", title: "Warranties" },
 	{ href: "/financing", title: "Financing" },
 	{ href: "/insurance-claims", title: "Insurance Claim Documentation" },
+	{ href: "/rebates", title: "Equipment Rebates" },
+	{ href: "/careers", title: "Careers" },
+	{ href: "/careers/licensed-plumber", title: "Licensed Plumber" },
+	{
+		href: "/careers/septic-system-installer",
+		title: "Septic System Installer",
+	},
+	{
+		href: "/careers/customer-service-representative",
+		title: "Customer Service Representative",
+	},
+	{ href: "/privacy-policy", title: "Privacy Policy" },
+	{ href: "/terms-of-service", title: "Terms of Service" },
 	{ href: "/contact", title: "Contact" },
 ] as const
 
@@ -181,6 +198,10 @@ export function publicFactRows(
 		{ term: "Email", detail: siteConfig.email },
 		{ term: "License", detail: siteConfig.licenses },
 		{ term: "Office", detail: siteConfig.address.display },
+		{
+			term: "Leaks & Logic",
+			detail: `Plumber Byron Wade's YouTube plumbing education channel: ${leaksAndLogicChannel.url}. Written guides: ${siteConfig.url}${LEAKS_AND_LOGIC_PATH}.`,
+		},
 	]
 }
 

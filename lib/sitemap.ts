@@ -10,7 +10,7 @@ import { postCategoryAliases } from "@/lib/post-categories"
 import { LEAKS_AND_LOGIC_PATH } from "@/lib/leaks-and-logic"
 import { LLMS_TXT_PATH, llmsFullFilePaths } from "@/lib/llms"
 import { factsPagePath, factsUpdated } from "@/lib/public-facts"
-import { absoluteUrl } from "@/lib/seo"
+import { RANKED_ARCHIVE_PATHNAMES, absoluteUrl } from "@/lib/seo"
 import {
 	serviceCategories,
 	serviceCategorySlugs,
@@ -131,9 +131,14 @@ function pagePriority(slug: string) {
 	return 0.7
 }
 
+const RANKED_ARCHIVE_PATH_SET: ReadonlySet<string> = new Set(
+	RANKED_ARCHIVE_PATHNAMES,
+)
+
 function upsertEntry(map: Map<string, SitemapEntry>, input: EntryInput) {
 	const pathname = normalizePathname(input.pathname)
 	if (SITEMAP_EXCLUDED_PATHS.has(pathname)) return
+	if (RANKED_ARCHIVE_PATH_SET.has(pathname)) return
 
 	const url = pathnameToUrl(pathname)
 	const next: SitemapEntry = {
@@ -235,27 +240,8 @@ export async function buildSitemapEntries(): Promise<MetadataRoute.Sitemap> {
 		images: absoluteImages("/images/team/byron-working.webp"),
 	})
 
-	for (const pathname of ["/expert-tips/popular", "/expert-tips/trending"]) {
-		upsertEntry(entries, {
-			pathname,
-			priority: 0.55,
-			changeFrequency: "weekly",
-			lastModified: newestPost,
-			images: absoluteImages("/images/team/byron-working.webp"),
-		})
-	}
-
-	for (const pathname of ["/services/popular", "/services/trending"]) {
-		upsertEntry(entries, {
-			pathname,
-			priority: 0.55,
-			changeFrequency: "weekly",
-			lastModified: newestService,
-			images: absoluteImages(
-				"/images/work/commercial-plumbing-installation.webp",
-			),
-		})
-	}
+	// Ranked popular/trending views are noindex browsing aids, like tag
+	// archives. RANKED_ARCHIVE_PATHNAMES stay off the sitemap.
 
 	upsertEntry(entries, {
 		pathname: factsPagePath,

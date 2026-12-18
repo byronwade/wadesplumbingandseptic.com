@@ -82,10 +82,24 @@ async function main() {
 			`${pathname} must stay out of the sitemap`,
 		)
 	}
-	assert.ok(pathSet.has("/expert-tips/popular"), "popular tips archive")
-	assert.ok(pathSet.has("/expert-tips/trending"), "trending tips archive")
-	assert.ok(pathSet.has("/services/popular"), "popular services archive")
-	assert.ok(pathSet.has("/services/trending"), "trending services archive")
+	const { RANKED_ARCHIVE_PATHNAMES, rankedArchiveMetadata } =
+		await import("../../lib/seo")
+	for (const pathname of RANKED_ARCHIVE_PATHNAMES) {
+		assert.ok(
+			!pathSet.has(pathname),
+			`Ranked archive should stay out of the sitemap: ${pathname}`,
+		)
+		assert.deepEqual(
+			rankedArchiveMetadata({
+				title: "Ranked archive",
+				description: "Unique-view ranking for browsing.",
+				pathname,
+				image: "/images/team/byron-working.webp",
+			}).robots,
+			{ index: false, follow: true },
+			`${pathname} should be noindex with followable links`,
+		)
+	}
 
 	const home = entries.find((entry) => pathFromUrl(entry.url) === "/")
 	assert.equal(home?.priority, 1)
@@ -117,13 +131,9 @@ async function main() {
 		)
 	}
 
-	const rankedServiceArchives = new Set([
-		"/services/popular",
-		"/services/trending",
-	])
 	for (const path of paths) {
 		assert.ok(
-			!path.startsWith("/services/") || rankedServiceArchives.has(path),
+			!path.startsWith("/services/"),
 			`Use canonical service URLs, not ${path}`,
 		)
 		assert.ok(!path.startsWith("/api/"), `API routes must not appear: ${path}`)

@@ -9,6 +9,7 @@ import {
 	servedTowns,
 	servicesSummary,
 } from "@/lib/public-facts"
+import { LEAKS_AND_LOGIC_PATH } from "@/lib/leaks-and-logic"
 import { crawlerDisallow } from "@/lib/robots"
 import { serviceCategorySlugs } from "@/lib/service-categories"
 import { siteConfig } from "@/lib/site"
@@ -192,8 +193,6 @@ export function selectRecentGuides<T extends RecentGuideSource>(
 /**
  * Existing pages copied in full into llms-full.txt under Key pages. Company
  * story, policy, and hub pages live under About and policies instead.
- * Rebates stay out of both files: that page describes possible programs, not
- * confirmed current offers.
  */
 export const llmsFullPageSlugs = ["faq", "contact", "service-areas"] as const
 
@@ -201,7 +200,10 @@ export const llmsFullPageSlugs = ["faq", "contact", "service-areas"] as const
  * Company story, service hubs, and policy pages copied from markdown twins
  * into llms-full.txt under "# About and policies". Testimonials is included
  * because the live page links Google and states it does not publish ratings
- * or review counts; it quotes no reviews. Promotions and rebates stay out.
+ * or review counts; it quotes no reviews. Careers and rebates are crawlable
+ * HTML; the rebates page describes possible programs, not confirmed current
+ * offers. Privacy, terms, and promotions stay out of the full-text copy.
+ * Privacy and terms remain listed in llms.txt.
  */
 export const llmsFullAboutPathnames: readonly string[] = [
 	"/about-us",
@@ -213,6 +215,11 @@ export const llmsFullAboutPathnames: readonly string[] = [
 	"/septic-solutions",
 	"/testimonials",
 	"/leaks-and-logic",
+	"/careers",
+	"/careers/licensed-plumber",
+	"/careers/septic-system-installer",
+	"/careers/customer-service-representative",
+	"/rebates",
 ]
 
 /** Category archives copied as title-plus-links (guide bodies are already inlined). */
@@ -319,6 +326,7 @@ Book a free quote: ${bookFreeQuoteLine()}
 Google Business Profile: ${siteConfig.googleBusinessUrl}
 Google reviews: ${siteConfig.googleReviewUrl}
 Facts: ${siteConfig.url}${factsPagePath}
+Leaks & Logic: ${siteConfig.url}${LEAKS_AND_LOGIC_PATH}
 Markdown copies: same URL with .md appended (home is /index.md)
 Base URL: ${siteConfig.url}/`
 }

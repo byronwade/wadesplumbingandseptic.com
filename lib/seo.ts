@@ -2,6 +2,10 @@ import type { Metadata } from "next"
 
 import type { ContentDocument } from "@/lib/content"
 import {
+	LEAKS_AND_LOGIC_PATH,
+	leaksAndLogicChannel,
+} from "@/lib/leaks-and-logic"
+import {
 	youtubeEmbedUrl,
 	youtubeThumbnailUrl,
 	youtubeWatchUrl,
@@ -54,6 +58,8 @@ export const businessId = `${siteConfig.url}/#business`
 export const websiteId = `${siteConfig.url}/#website`
 export const offerCatalogId = `${siteConfig.url}/#offer-catalog`
 export const santaCruzCountyId = `${siteConfig.url}/#santa-cruz-county`
+/** Byron Wade as founder. YouTube lives here, not on LocalBusiness sameAs. */
+export const founderPersonId = `${siteConfig.url}/#byron-wade`
 /** One CSLB organization node. License credentials point here instead of repeating it. */
 export const cslbOrganizationId = "https://www.cslb.ca.gov/#organization"
 
@@ -454,6 +460,31 @@ export function articleJsonLd(document: ContentDocument) {
 	}
 }
 
+function videoCreatorSameAs(video: PostVideo) {
+	const urls = [video.channelUrl]
+	if (video.channelName === leaksAndLogicChannel.name) {
+		urls.unshift(leaksAndLogicChannel.url)
+	}
+	return [...new Set(urls)]
+}
+
+/**
+ * Byron Wade as founder. sameAs is the Leaks & Logic YouTube channel, not
+ * Wade's business profiles (those stay on LocalBusiness).
+ */
+export function founderPersonJsonLd() {
+	return {
+		"@context": "https://schema.org",
+		"@type": "Person",
+		"@id": founderPersonId,
+		name: leaksAndLogicChannel.creator,
+		jobTitle: "Founder",
+		worksFor: { "@id": businessId },
+		url: absoluteUrl(LEAKS_AND_LOGIC_PATH),
+		sameAs: [leaksAndLogicChannel.url, leaksAndLogicChannel.handleUrl],
+	}
+}
+
 /** VideoObject for an Expert Tips YouTube walkthrough. Shares /#business. */
 export function videoObjectJsonLd(
 	document: Pick<ContentDocument, "slug">,
@@ -471,7 +502,14 @@ export function videoObjectJsonLd(
 		duration: video.duration,
 		embedUrl: youtubeEmbedUrl(video.id),
 		contentUrl: youtubeWatchUrl(video.id),
-		creator: { "@type": "Person", name: video.creator },
+		creator: {
+			"@type": "Person",
+			"@id": founderPersonId,
+			name: video.creator,
+			jobTitle: "Founder",
+			worksFor: { "@id": businessId },
+			sameAs: videoCreatorSameAs(video),
+		},
 		publisher: { "@id": businessId },
 		isPartOf: { "@id": `${url}#article` },
 		inLanguage: "en-US",
@@ -521,6 +559,40 @@ export function servicePageBreadcrumbs(
 
 export type RankedArchiveFamily = "tips" | "services"
 export type RankedArchiveSort = "popular" | "trending"
+
+/**
+ * Live unique-view ranking views. They stay as human browsing aids, like
+ * tag archives: noindex, followable, and omitted from sitemap.xml.
+ */
+export const RANKED_ARCHIVE_PATHNAMES = [
+	"/expert-tips/popular",
+	"/expert-tips/trending",
+	"/services/popular",
+	"/services/trending",
+] as const
+
+export function rankedArchiveMetadata({
+	title,
+	description,
+	pathname,
+	image,
+}: {
+	title: string
+	description: string
+	pathname: (typeof RANKED_ARCHIVE_PATHNAMES)[number]
+	image: string
+}): Metadata {
+	return {
+		...buildPageMetadata({
+			title,
+			description,
+			pathname,
+			image,
+			noindex: true,
+		}),
+		robots: { index: false, follow: true },
+	}
+}
 
 function rankedArchiveParent(family: RankedArchiveFamily) {
 	switch (family) {

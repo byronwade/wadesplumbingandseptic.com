@@ -12,8 +12,8 @@ import { getCollection } from "@/lib/content"
 import { PAGE_VIEW_TREND_DAYS } from "@/lib/page-views/types"
 import {
 	breadcrumbJsonLd,
-	buildPageMetadata,
 	rankedArchiveBreadcrumbs,
+	rankedArchiveMetadata,
 	rankedArchiveTitle,
 } from "@/lib/seo"
 import { cn } from "@/lib/utils"
@@ -21,7 +21,7 @@ import { cn } from "@/lib/utils"
 const archiveTitle = rankedArchiveTitle("tips", "trending")
 const breadcrumbs = rankedArchiveBreadcrumbs("tips", "trending")
 
-export const metadata: Metadata = buildPageMetadata({
+export const metadata: Metadata = rankedArchiveMetadata({
 	title: "Trending Expert Tips",
 	description:
 		"Santa Cruz County plumbing and septic guides homeowners are reading most this week, ranked by unique views. Quotes are free.",

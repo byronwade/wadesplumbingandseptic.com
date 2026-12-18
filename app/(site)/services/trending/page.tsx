@@ -10,8 +10,8 @@ import { buttonVariants } from "@/components/ui/button-variants"
 import { PAGE_VIEW_TREND_DAYS } from "@/lib/page-views/types"
 import {
 	breadcrumbJsonLd,
-	buildPageMetadata,
 	rankedArchiveBreadcrumbs,
+	rankedArchiveMetadata,
 	rankedArchiveTitle,
 } from "@/lib/seo"
 import { cn } from "@/lib/utils"
@@ -19,7 +19,7 @@ import { cn } from "@/lib/utils"
 const archiveTitle = rankedArchiveTitle("services", "trending")
 const breadcrumbs = rankedArchiveBreadcrumbs("services", "trending")
 
-export const metadata: Metadata = buildPageMetadata({
+export const metadata: Metadata = rankedArchiveMetadata({
 	title: "Trending Plumbing & Septic Services",
 	description:
 		"Santa Cruz County plumbing and septic services gaining the most unique interest this week from local homeowners. Quotes are free.",
