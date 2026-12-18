@@ -25,7 +25,7 @@ Typical drainfield assessment includes:
 - Explaining whether localized laterals can still be repaired, or whether the soil has failed
 - Handing construction details to the [leach field repair](/service-offerings/septic-tank-leach-field-repair-and-replacement) page when replacement is the path
 
-Start with a [septic tank inspection](/service-offerings/septic-tank-inspection-and-assessment). During the rainy season, [saturated drainfield care](/saturated-drainfield-rainy-season-santa-cruz) covers roof water and when a replacement needs a county permit. Filter work is [septic filter cleaning](/service-offerings/septic-filter-cleaning-and-replacement).
+Start with a [septic tank inspection](/service-offerings/septic-tank-inspection-and-assessment). During the rainy season, [saturated drainfield care](/saturated-drainfield-rainy-season-santa-cruz) covers roof water and when a replacement needs a county permit. Long atmospheric river rain that saturates a field is in [atmospheric river drainfield saturation](/atmospheric-river-drainfield-saturation-santa-cruz). Filter work is [septic filter cleaning](/service-offerings/septic-filter-cleaning-and-replacement).
 
 ## When the drainfield needs attention
 

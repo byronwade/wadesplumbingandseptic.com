@@ -5,7 +5,7 @@ description: >-
   Byron Wade follows the freeze from the first ice to the shutoff.
 category: Plumbing Tips
 date: "2026-12-17"
-updated: "2026-12-17"
+updated: "2026-12-18"
 tags:
   - plumbing tips
   - frozen pipes
@@ -43,6 +43,15 @@ Say you call because water is coming through the kitchen ceiling. It was twelve 
 This page follows plumber Byron Wade's [Leaks & Logic](/leaks-and-logic) walkthrough of one water line through a hard freeze. The narration on the video is an AI clone of Byron's own voice. General information only. Follow your local water utility's guidance. If you cannot find or reach a frozen section, call a licensed plumber.
 
 Santa Cruz County coastal nights are often mild. The same freeze mechanics still matter in the mountains, on shaded canyons, and anywhere a supply line sits in an unheated space. Local freeze-night steps are in [prevent frozen pipes this winter](/how-to-prevent-frozen-pipes-this-winter) and the [winter plumbing checklist](/winter-plumbing-checklist-santa-cruz-homes).
+
+## Quick reference
+
+From plumber Byron Wade's Leaks & Logic walkthrough of one water line through a hard freeze. Follow your local water utility's guidance.
+
+- **The leak can wait:** A pipe can split where the water is still liquid. Ice can shut off the supply while pressure builds. When the ice lets go, the leak shows up on the warmer day.
+- **Ice on the split:** Ice sitting on a split does not prove that ice broke the pipe. In the copper tubing experiment described in the video, plugs grew, the copper split, and escaped water then froze.
+- **Volume change:** Water takes up about nine percent more room as ice. In a closed stretch of pipe, that extra room shows up as pressure on the wall.
+- **If a pipe bursts:** Shut off the water if you can reach the valve safely. Stay clear of water near electricity. Never use an open flame to thaw a pipe. Leave a drip on the faucet that actually feeds the cold stretch.
 
 ## Why the leak shows up on the warmer day
 

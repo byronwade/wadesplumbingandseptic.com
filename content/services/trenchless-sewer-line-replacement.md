@@ -26,7 +26,7 @@ Typical trenchless work includes:
 - A sale inspection that found a lateral that will not pass. Start with [sewer line inspection](/service-offerings/sewer-line-inspection) so the camera, not a guess, sets the repair
 - The house-to-tank run on a septic property when that pipe, not the tank, has failed
 
-A short cracked section that we can reach with an open repair is still [pipe repair and replacement](/service-offerings/pipe-repair-and-replacement). Intact pipes that are only clogged stay on drain cleaning or hydro jetting. The camera tool itself is [sewer camera inspection](/service-offerings/sewer-camera-inspection). Tank and drainfield problems are [septic tank inspection](/service-offerings/septic-tank-inspection-and-assessment). Wade's does not pump tanks.
+A short cracked section that we can reach with an open repair is still [pipe repair and replacement](/service-offerings/pipe-repair-and-replacement). Intact pipes that are only clogged stay on drain cleaning or hydro jetting. The camera tool itself is [sewer camera inspection](/service-offerings/sewer-camera-inspection). Tank and drainfield problems are [septic tank inspection](/service-offerings/septic-tank-inspection-and-assessment). Wade's does not pump tanks. Spot repair versus trenchless on Pajaro Valley clay laterals is in [Watsonville and Pajaro Valley clay soil and older sewer lines](/watsonville-pajaro-valley-clay-sewer-lines).
 
 ## When trenchless is the right fix, and when it is not
 

@@ -5,7 +5,7 @@ description: >-
   explains dry traps, vents, gurgling, and what homeowners can check.
 category: Plumbing Tips
 date: "2026-12-17"
-updated: "2026-12-17"
+updated: "2026-12-18"
 tags:
   - plumbing tips
   - p-trap
@@ -42,6 +42,15 @@ video:
 The call usually sounds the same. The sink drains. Nothing is leaking. Nothing is slow. The room still smells like a drain. Watching the bowl empty only answers one question: the water left. It does not tell you whether enough water stayed in the bend under the cabinet to close the air passage, or whether that seal still holds when something else in the building drains.
 
 This page is the smell-first version of plumber Byron Wade's [Leaks & Logic](/leaks-and-logic) walkthrough. The longer technical companion is [how a P-trap can fail even when your sink drains](/how-a-p-trap-can-fail-even-when-your-sink-drains). General information only. This is not a diagnosis of your house. Plumbing rules vary by location.
+
+## Quick reference
+
+From plumber Byron Wade's Leaks & Logic walkthrough on traps and sewer air. General information only, not a diagnosis of your house.
+
+- **Draining is not a seal:** A sink can drain and still let sewer air into the room. Draining only shows that the water left the bowl. It does not show whether enough water stayed in the P-trap to close the air passage.
+- **Seal depth:** The 2024 International Plumbing Code generally calls for a liquid seal between two and four inches, with an allowance for deeper seals in certain accessible fixture designs. Codes differ by location.
+- **Unused fixtures:** Water in a trap can evaporate during long disuse, or a leak can remove it. Refilling restores the barrier for the moment. If the smell returns, find out why the water disappeared.
+- **Safety:** Your nose is not a reliable way to decide whether a sewer or tank space is safe. If you think a smell could be natural gas, leave and call your gas utility.
 
 ## What that smell is actually asking
 

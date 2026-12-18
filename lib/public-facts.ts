@@ -2,6 +2,7 @@ import {
 	LEAKS_AND_LOGIC_PATH,
 	leaksAndLogicChannel,
 } from "@/lib/leaks-and-logic"
+import { factsPageQuickFacts, quickFactsPlainText } from "@/lib/quick-reference"
 import { quoteEmailConfigured } from "@/lib/quote-request"
 import {
 	coverageDependsOnAddress,
@@ -207,9 +208,10 @@ export function publicFactRows(
 
 /** Plain-text facts block for /llms-full.txt and assistants that skip HTML. */
 export function factsPlainText() {
-	return publicFactRows()
+	const company = publicFactRows()
 		.map((row) => `${row.term}: ${row.detail}`)
 		.join("\n")
+	return `${company}\n\n${quickFactsPlainText(factsPageQuickFacts)}`
 }
 
 /**

@@ -61,7 +61,7 @@ On College Road and East Lake Avenue lots, perc tests and the design come from y
 
 ## Highway 152 corridor and nearby towns
 
-East Lake Avenue is Highway 152. Confirm whether the lot sits inside the 0.6-square-mile Salsipuedes boundary before you assume a main. Nearby hubs: [Watsonville](/service-area/watsonville-ca-plumbing-septic-services), [Amesti](/service-area/amesti-ca-plumbing-septic-services), [Freedom](/service-area/freedom-ca-plumbing-septic-services), and [Las Lomas](/service-area/las-lomas-ca-plumbing-septic-services).
+East Lake Avenue is Highway 152. Confirm whether the lot sits inside the 0.6-square-mile Salsipuedes boundary before you assume a main. Older laterals in Interlaken clay along East Lake Avenue are in [Watsonville and Pajaro Valley clay soil and older sewer lines](/watsonville-pajaro-valley-clay-sewer-lines). Nearby hubs: [Watsonville](/service-area/watsonville-ca-plumbing-septic-services), [Amesti](/service-area/amesti-ca-plumbing-septic-services), [Freedom](/service-area/freedom-ca-plumbing-septic-services), and [Las Lomas](/service-area/las-lomas-ca-plumbing-septic-services).
 
 ## Frequently Asked Questions
 

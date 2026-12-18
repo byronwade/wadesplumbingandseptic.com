@@ -67,7 +67,7 @@ On remaining Capitola edge lots, perc tests and the design come from your engine
 
 Shared laterals and stacked plumbing mean a backup in one kitchen can be a building problem, not a single-unit clog. We camera lines when the pattern does not match a simple fixture stoppage. Condos near 41st Avenue and the Village often need board or property-manager notice before work in common areas.
 
-Winter king-tide and storm-drain surcharge can push water toward low-lying laterals near Soquel Creek and the lagoon. That is a drainage and collection issue. Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday. Nearby hubs: [Live Oak](/service-area/live-oak-ca-plumbing-septic-services), [Soquel](/service-area/soquel-ca-plumbing-septic-services), and [Twin Lakes](/service-area/twin-lakes-ca-plumbing-septic-services).
+Winter king-tide and storm-drain surcharge can push water toward low-lying laterals near Soquel Creek and the lagoon. That is a drainage and collection issue. Outdoor tankless cabinets and salt-air hose bibs in Capitola Village are in [Capitola and Aptos salt air on outdoor tankless heaters](/capitola-aptos-salt-air-tankless-plumbing). Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday. Nearby hubs: [Live Oak](/service-area/live-oak-ca-plumbing-septic-services), [Soquel](/service-area/soquel-ca-plumbing-septic-services), and [Twin Lakes](/service-area/twin-lakes-ca-plumbing-septic-services).
 
 ## Frequently Asked Questions
 

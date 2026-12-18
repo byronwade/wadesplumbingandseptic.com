@@ -63,7 +63,7 @@ On remaining Live Oak tanks, perc tests and the design come from your engineer. 
 
 ## Small lots, ADUs, and shared laterals
 
-Live Oak lots are often smaller than Aptos hillside parcels and less regulated by a city HOA than Capitola condos. That leaves owners stacking living space onto plumbing that was sized for a 1950s cottage. Shared laterals show up on some blocks. A backup that repeats after a simple snaking is a camera job, not another drain cleaning.
+Live Oak lots are often smaller than Aptos hillside parcels and less regulated by a city HOA than Capitola condos. That leaves owners stacking living space onto plumbing that was sized for a 1950s cottage. Shared laterals show up on some blocks. A backup that repeats after a simple snaking is a camera job, not another drain cleaning. Marine moisture on Live Oak outdoor tankless housings and exterior valves is in [Capitola and Aptos salt air on outdoor tankless heaters](/capitola-aptos-salt-air-tankless-plumbing).
 
 Nearby hubs: [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services), [Capitola](/service-area/capitola-ca-plumbing-septic-services), [Soquel](/service-area/soquel-ca-plumbing-septic-services), and [Twin Lakes](/service-area/twin-lakes-ca-plumbing-septic-services). Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday.
 

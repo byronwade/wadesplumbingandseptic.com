@@ -82,7 +82,7 @@ Rain, not ice, is the main winter plumbing load for most Santa Cruz County homes
 - Gutters and downspouts should send water away from the foundation, not into a crawl space or against siding.
 - If you have a groundwater [sump pump](/service-offerings/sump-pump-installation), confirm the pump starts, the discharge line is clear, and the water leaves the house. Point that discharge away from any septic drainfield. A sump is not a septic tank pump.
 - Standing water next to the house after the rain stops is a drainage problem, not a plumbing leak, until you rule the other out. A blocked [storm drain](/service-offerings/storm-drain-cleaning) can be the cause.
-- On septic, roof and sump water on the drainfield is the same issue covered in our [saturated drainfield guide](/saturated-drainfield-rainy-season-santa-cruz). EPA's care page says excess water slows or stops treatment.
+- On septic, roof and sump water on the drainfield is the same issue covered in our [saturated drainfield guide](/saturated-drainfield-rainy-season-santa-cruz). EPA's care page says excess water slows or stops treatment. A long atmospheric river that saturates the field is in [atmospheric river drainfield saturation](/atmospheric-river-drainfield-saturation-santa-cruz).
 
 If the wet area is from a plumbing leak rather than groundwater, see [leak detection](/service-offerings/leak-detection).
 

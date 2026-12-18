@@ -31,7 +31,7 @@ Rio Del Mar homes near the ocean often share traits with Capitola and Aptos flat
 - **[Drain cleaning](/service-offerings/drain-cleaning)**, **[hydro jetting](/service-offerings/hydro-jetting)**, and video inspection when roots or buildup restrict flow
 - **[Water heater installation](/service-offerings/water-heater-installation)** including exterior closets battered by coastal weather
 - **[Leak detection](/service-offerings/leak-detection)** under slabs where copper has pinholed, including [slab leaks](/slab-leak-signs-santa-cruz-homes)
-- **Hose bib and exterior supply replacement** when salt corrosion causes sudden yard floods
+- **Hose bib and exterior supply replacement** when salt corrosion causes sudden yard floods. Beach-flat outdoor heaters and salt-air hose bibs in Rio Del Mar are in [Capitola and Aptos salt air on outdoor tankless heaters](/capitola-aptos-salt-air-tankless-plumbing).
 
 Soquel Creek Water District classifies its groundwater as hard to very hard. In the Aptos and Rio Del Mar band (about State Park Drive to Mar Monte Avenue) the district's published hardness range is about 150 to 200 ppm. Hard water scale shows up on heaters and aerators. That is a water-quality fact, not a treatment sales pitch.
 

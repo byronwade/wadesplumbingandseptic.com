@@ -40,7 +40,7 @@ These signs do not prove the pipe is broken. They do mean guessing from the fixt
 - Plans to add a patio, driveway, or trees over the buried run
 - A septic property where the house-to-tank pipe, not the tank, may be the clog
 
-Hydro jetting cleans an intact pipe. A camera shows whether the pipe is intact. We do not jet a line we have reason to think is broken. If wet ground or odors sit at the tank or field, start with a [septic tank inspection](/service-offerings/septic-tank-inspection-and-assessment). Wade's does not pump tanks.
+Hydro jetting cleans an intact pipe. A camera shows whether the pipe is intact. We do not jet a line we have reason to think is broken. If wet ground or odors sit at the tank or field, start with a [septic tank inspection](/service-offerings/septic-tank-inspection-and-assessment). Wade's does not pump tanks. Redwood roots on San Lorenzo Valley laterals are in [San Lorenzo Valley redwood roots and hillside septic lines](/san-lorenzo-valley-redwood-roots-septic-sewer). Pajaro Valley clay that opens older laterals is in [Watsonville and Pajaro Valley clay soil and older sewer lines](/watsonville-pajaro-valley-clay-sewer-lines).
 
 ## How a sewer camera inspection works
 

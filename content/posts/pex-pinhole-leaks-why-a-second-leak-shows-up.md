@@ -5,7 +5,7 @@ description: >-
   Plumber Byron Wade covers hot-water PEX and what to record before a repipe.
 category: Plumbing Tips
 date: "2026-12-17"
-updated: "2026-12-17"
+updated: "2026-12-18"
 tags:
   - plumbing tips
   - pex
@@ -44,6 +44,15 @@ The first leak is a repair. The second leak changes the conversation.
 This page is the written version of plumber Byron Wade's [Leaks & Logic](/leaks-and-logic) investigation of hot-water [PEX](/glossary/plumbing/pex-pipe) leaks. The narration on the video is an AI clone of Byron's own voice. Some of what follows involves lawsuits and complaints. Those are described as allegations. The companies involved dispute them. Nothing here diagnoses any specific home. It is general information, not legal or engineering advice for your house.
 
 In Byron Wade's field work, including homes in Georgia, PEX leaks are most often noticed on the hot-water supply. That is field experience, not a statewide failure survey, and it is not a claim about Wade's Santa Cruz County service area. Service calls do not give the number of comparable installations needed to calculate a failure rate. A pattern does not have to be a finished statistical study before it deserves careful investigation.
+
+## Quick reference
+
+From plumber Byron Wade's Leaks & Logic investigation of hot-water PEX leaks. Lawsuit claims are allegations. The companies involved dispute them.
+
+- **First leak versus second:** The first leak is a repair. A second leak is a reason to record the product, where it sat, whether circulation was present, and whether the failure was a tube crack or a connection leak before anyone talks about replacing more than the section that failed.
+- **Hot versus cold:** Hot and cold PEX of the same apparent age can have different exposure histories. In the 2021 Rauma study cited in the guide, a basement hot-water sample retained about 18 percent of its measured antioxidant after five years, and the matching cold sample retained 75 percent. That is not remaining life, and it is not a claim about a brand.
+- **Counting leaks:** Ten leaks in one house are ten repair events. They are not ten separate houses.
+- **Litigation:** Complaints against Uponor include contested allegations about antioxidant protection and manufacturing damage. Uponor disputes them and, in reporting by Atlanta News First, has said its piping met recognized standards and has pointed to installation and operating conditions. This site does not decide who is right.
 
 ## What a PEX leak is, and what it is not
 
