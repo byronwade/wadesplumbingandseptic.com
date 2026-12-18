@@ -1,6 +1,6 @@
 ---
-title: "Plumber in Zayante: septic inspection and plumbing repair"
-heroTitle: "Plumber in Zayante for septic inspection, installation, and plumbing repair"
+title: "Plumber in Zayante, CA: septic and plumbing repair"
+heroTitle: "Plumber in Zayante, CA for septic inspection, installation, and plumbing repair"
 description: >-
   Septic inspection, installation with engineers, and plumbing repair for
   Zayante homes. Call 831.225.4344. Quotes are free.

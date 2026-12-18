@@ -1,6 +1,6 @@
 ---
-title: "Plumber in Los Gatos (selected addresses)"
-heroTitle: "Plumber in Los Gatos for selected foothill addresses"
+title: "Plumber in Los Gatos, CA: selected foothill plumbing"
+heroTitle: "Plumber in Los Gatos, CA for selected foothill addresses"
 description: >-
   Plumbing repair and septic work for selected Los Gatos foothill addresses
   only. Confirm the street first. Call 831.225.4344.

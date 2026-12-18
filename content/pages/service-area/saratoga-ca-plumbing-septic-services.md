@@ -1,6 +1,6 @@
 ---
-title: "Plumber in Saratoga (selected addresses)"
-heroTitle: "Plumber in Saratoga for selected foothill addresses"
+title: "Plumber in Saratoga, CA: selected foothill plumbing"
+heroTitle: "Plumber in Saratoga, CA for selected foothill addresses"
 description: >-
   Plumbing repair and septic work for selected Saratoga foothill addresses only.
   Confirm the street first. Call 831.225.4344.

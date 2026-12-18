@@ -1,6 +1,6 @@
 ---
-title: "Plumber in Freedom: plumbing and septic"
-heroTitle: "Plumber in Freedom for plumbing repair, sewer laterals, and septic work"
+title: "Plumber in Freedom, CA: plumbing, laterals, septic"
+heroTitle: "Plumber in Freedom, CA for plumbing repair, sewer laterals, and septic work"
 description: >-
   Pajaro Valley plumbing, sewer laterals, and septic work for Freedom homes in
   Santa Cruz County. Call 831.225.4344. Quotes are free.

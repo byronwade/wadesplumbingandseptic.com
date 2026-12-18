@@ -1,6 +1,6 @@
 ---
-title: "Plumber in Lompico: septic inspection and plumbing repair"
-heroTitle: "Plumber in Lompico for septic inspection, installation, and plumbing repair"
+title: "Plumber in Lompico, CA: septic and plumbing repair"
+heroTitle: "Plumber in Lompico, CA for septic inspection, installation, and plumbing repair"
 description: >-
   Septic inspection, installation with engineers, and plumbing repair for
   Lompico homes. Call 831.225.4344. Quotes are free.

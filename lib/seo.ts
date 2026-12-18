@@ -23,6 +23,7 @@ import {
 import {
 	countyPlaceSameAs,
 	knowsAboutJsonLd,
+	serviceOfferingSameAs,
 	townPlaceSameAs,
 } from "@/lib/entity-links"
 import {
@@ -775,6 +776,7 @@ export function serviceJsonLd(
 	const serviceType =
 		options?.serviceType ?? gbpServiceType(service.slug, service.title)
 	const alternateName = gbpAlternateName(service.slug, service.title)
+	const sameAs = serviceOfferingSameAs(service.slug)
 	return {
 		"@context": "https://schema.org",
 		"@type": "Service",
@@ -784,6 +786,7 @@ export function serviceJsonLd(
 		description: service.description,
 		url,
 		serviceType,
+		...(sameAs ? { sameAs } : {}),
 		category: service.category,
 		// Same coverage as LocalBusiness, by @id. Place expansions live on
 		// the sitewide Plumber node so service pages do not repeat them.

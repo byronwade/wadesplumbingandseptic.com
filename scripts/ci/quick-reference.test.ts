@@ -6,6 +6,7 @@ import test from "node:test"
 import matter from "gray-matter"
 
 import {
+	compareQuickFacts,
 	countySepticQuickFacts,
 	episodeQuickFacts,
 	factsPageQuickFacts,
@@ -57,4 +58,30 @@ test("Quick Reference copy stays inside verified claims", () => {
 	assert.match(text, /less than 12 months/)
 	assert.match(text, /250 gallons/)
 	assert.match(text, /within 30 days of close/)
+})
+
+test("every compare page has a Quick Reference block in markdown", () => {
+	const pagesDir = path.join("content", "pages", "compare")
+	const banned =
+		/master plumber|satisfaction guaranteed|since 2005|20\+ years|fast response|HomeAdvisor|same-day|same-week|0% financing|24\/7|emergency service|green patches|lush grass/i
+	for (const [slug, block] of Object.entries(compareQuickFacts)) {
+		const file = path.join(pagesDir, `${slug}.md`)
+		assert.ok(fs.existsSync(file), file)
+		const { content } = matter(fs.readFileSync(file, "utf8"))
+		assert.match(content, /^## Quick reference\s*$/m, `${slug} heading`)
+		assert.ok(content.includes(block.intro), `${slug} intro`)
+		for (const row of block.rows) {
+			assert.ok(content.includes(row.term), `${slug} missing ${row.term}`)
+			assert.ok(
+				content.includes(row.detail),
+				`${slug} missing ${row.term} detail`,
+			)
+		}
+		assert.match(content, /831\.225\.4344/, slug)
+		assert.match(content, /support@wadesinc\.io/, slug)
+		assert.match(content, /Monday to Friday, 9:00 AM to 5:00 PM/, slug)
+		assert.match(content, /Quotes are free/, slug)
+		assert.doesNotMatch(content, banned, slug)
+		assert.match(quickFactsMarkdown(block), /^## Quick reference\s*$/m)
+	}
 })
