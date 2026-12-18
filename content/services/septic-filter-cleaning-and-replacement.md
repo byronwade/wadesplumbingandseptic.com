@@ -6,7 +6,7 @@ description: >-
 category: Septic
 order: 10
 image: /images/work/completed-multi-tank.webp
-imageAlt: Completed septic tanks after installation
+imageAlt: Septic tanks after installation, showing filter access points
 updated: "2026-12-11"
 ---
 

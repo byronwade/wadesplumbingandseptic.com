@@ -7,7 +7,7 @@ category: Plumbing
 order: 18
 featured: true
 image: /images/work/precision-valve-installation.webp
-imageAlt: Residential plumbing valve and supply piping
+imageAlt: Residential plumbing valve and supply piping in a Santa Cruz County home
 updated: "2026-12-12"
 ---
 

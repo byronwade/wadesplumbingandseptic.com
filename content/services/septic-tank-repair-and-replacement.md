@@ -8,7 +8,7 @@ order: 7
 featured: true
 image: >-
   /images/wordpress/stacked-concrete-pipes-in-an-outdoor-storage-area-surrounded-by-grass-ebc75f.webp
-imageAlt: Stacked concrete pipes for underground systems
+imageAlt: Underground piping staged for Santa Cruz County septic tank repair
 updated: "2026-12-04"
 ---
 

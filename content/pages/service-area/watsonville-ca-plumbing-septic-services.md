@@ -8,7 +8,7 @@ eyebrow: "Watsonville, CA"
 order: 50
 image: /images/locations/santa-cruz-plumber.webp
 imageAlt: Watsonville Pajaro Valley area homes served by Wade's Plumbing and Septic
-updated: "2026-12-06"
+updated: "2026-12-18"
 ---
 
 Wade's Plumbing & Septic does plumbing repair, water heater work, and sewer inspections in Watsonville, plus septic work on remaining Pajaro Valley lots. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
@@ -16,6 +16,12 @@ Wade's Plumbing & Septic does plumbing repair, water heater work, and sewer insp
 Watsonville sits at the broad end of the Pajaro Valley, where agriculture, established neighborhoods, and newer subdivisions share the same groundwater basin. Downtown Victorians near Main Street, post-war homes south of Lake Watsonville, and rural parcels toward [Freedom](/service-area/freedom-ca-plumbing-septic-services) and [Corralitos](/service-area/corralitos-ca-plumbing-septic-services) each carry different pipe materials, foundation types, and wastewater rules.
 
 Wade's Plumbing & Septic is family-owned and licensed (CSLB #1087260). We work across Santa Cruz County, including Watsonville properties that need a contractor comfortable with older municipal laterals, agricultural-adjacent septics, and households coordinating repairs for extended family. Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free. Wade's does not pump septic tanks.
+
+## Pajaro Valley city sewer, City water, remaining ag-adjacent tanks
+
+Watsonville is the incorporated Pajaro Valley city. Inside city limits, plumbing work is a City of Watsonville Building Division job. City of Watsonville Water and the city's sewer system are the usual utilities. Rural and ag-adjacent parcels outside city sewer use the Santa Cruz County Environmental Health septic program.
+
+Pajaro Valley clay, agricultural water lines, and older ranch houses at the city edge are the usual Watsonville plumbing pattern. Confirm whether the parcel is inside city sewer before you budget a tank or a lateral. This page does not claim countywide coverage outside the city and the named unincorporated pockets Wade's already lists.
 
 ## Plumbing Wade's does in Watsonville
 
@@ -51,7 +57,7 @@ Some older valley homes sit on systems undersized for modern household use. If t
 - [Engineered septic installation](/service-offerings/engineered-septic-system-installation) for challenging soils or tight setbacks on agricultural parcels
 - [Septic inspection at sale](/santa-cruz-septic-inspection-at-sale) when you are selling a remaining tank
 
-Perc tests and the design come from your engineer or another qualified professional. Wade's installs to that permitted plan. Santa Cruz County Environmental Health requires a sewage disposal permit to install, construct, upgrade, enlarge, replace, repair, abandon, or destroy an onsite wastewater treatment system. We do not pump tanks. If you are selling a remaining tank, see [septic inspection at sale](/santa-cruz-septic-inspection-at-sale).
+Perc tests and the design come from your engineer or another qualified professional. Wade's installs to that permitted plan. Santa Cruz A sewage disposal permit is required for a new or replacement Watsonville-edge system. We do not pump tanks. If you are selling a remaining tank, see [septic inspection at sale](/santa-cruz-septic-inspection-at-sale).
 
 ## Flooding, clay soils, and seasonal strain
 

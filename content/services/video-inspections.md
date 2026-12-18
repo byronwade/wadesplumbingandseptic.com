@@ -6,7 +6,7 @@ description: >-
 category: Septic
 order: 1
 image: /images/work/drain-cleaning-equipment.webp
-imageAlt: Sewer and drain service equipment
+imageAlt: Drain inspection camera equipment for Santa Cruz County sewer video
 updated: "2026-12-11"
 ---
 

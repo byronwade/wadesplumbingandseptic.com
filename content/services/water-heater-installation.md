@@ -7,7 +7,7 @@ category: Plumbing
 order: 25
 featured: true
 image: /images/work/water-heater-installation.webp
-imageAlt: Water heater installation on a residential job
+imageAlt: Water heater installation on a Santa Cruz County residential job
 updated: "2026-12-03"
 ---
 

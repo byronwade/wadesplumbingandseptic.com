@@ -8,7 +8,7 @@ eyebrow: "Saratoga, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: Santa Cruz Mountains foothills near Saratoga, California
-updated: "2026-12-06"
+updated: "2026-12-18"
 ---
 
 Wade's Plumbing & Septic does plumbing repair, water heater work, and septic installation with your engineer on selected Saratoga foothill addresses. Confirm the address first, then call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
@@ -17,39 +17,38 @@ Saratoga is a Santa Clara County city on the east slope of the Santa Cruz Mounta
 
 Wade's is a family-owned Santa Cruz County contractor (CSLB #1087260). When a selected Saratoga address is in range, we handle plumbing and septic work under City of Saratoga building permits and, where the lot is still onsite, Santa Clara County Environmental Health. Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free. Wade's does not pump septic tanks.
 
+## Congress Springs, Highway 9, and two sewer districts
+
+Selected coverage here is the western hillside: Congress Springs, Highway 9 toward the Santa Cruz Mountains, vineyard and orchard lots, and streets that sit near the county line. Wade's does not serve Cupertino or Campbell. Downtown Saratoga and valley-floor tract housing are outside this listing.
+
+San Jose Water's 2025 Urban Water Management Plan says the company provides water service to the entire City of Saratoga. Hillside lots also use private wells. Confirm the name on your bill. Sewer collection in Saratoga is not a single district. The City's outside-agency list names **West Valley Sanitation District** and **Cupertino Sanitary District**. Confirm which district serves the parcel before you budget a lateral. Naming Cupertino Sanitary District as a collector for some Saratoga parcels is not a claim that Wade's works in Cupertino.
+
+Saratoga western hillside lots still on septic use Santa Clara County Environmental Health for septic permits. City of Saratoga Building Division issues the plumbing permit. The City's building FAQ says plumbing or gas-line modifications typically require a permit. The City's water-heater handout says a permit is required for all water-heater installations, including replacement units.
+
 ## Plumbing Wade's does on selected Saratoga lots
 
-Foothill housing here ranges from older hillside homes to later infill. Supply piping, laterals, and water heaters still need City of Saratoga plumbing permits even when the crew is coming from Santa Cruz County.
+City of Saratoga Building Division, not Santa Cruz County Building Permits, is the plumbing desk. Wade's pulls the City permit for the work we do.
 
-- **[Pipe repair and replacement](/service-offerings/pipe-repair-and-replacement)** on aging copper, galvanized, or mixed piping
-- **[Drain cleaning](/service-offerings/drain-cleaning)** and **[hydro jetting](/service-offerings/hydro-jetting)** for kitchen, bath, and floor drains
+- **[Pipe repair and replacement](/service-offerings/pipe-repair-and-replacement)** on mixed-era supply in hillside houses and accessory structures
+- **[Drain cleaning](/service-offerings/drain-cleaning)** on kitchen lines after harvest-season cooking in older farmhouses
+- **[Hydro jetting](/service-offerings/hydro-jetting)** when orchard or vineyard irrigation roots find an owner lateral
 - **[Water heater installation](/service-offerings/water-heater-installation)** under a City of Saratoga plumbing permit
-- **[Leak detection](/service-offerings/leak-detection)** on supply lines in crawlspaces and on hillside laterals
-- **Camera inspection** of laterals compromised by roots or soil movement
+- **[Leak detection](/service-offerings/leak-detection)** on long private lines from a well house or a San Jose Water meter
 
-San Jose Water's 2025 Urban Water Management Plan says the company provides water service to the entire City of Saratoga. Confirm the name on your bill. Hillside lots also use private wells.
+A Cupertino Sanitary District bill and a West Valley bill are different utilities. Bring the bill when you call so the visit matches the collector.
 
-## City of Saratoga permits, San Jose Water, mixed sewer districts
+## Remaining western hillside tanks
 
-Plumbing permits go through the **City of Saratoga Building Division**, not Santa Cruz County Building Permits. The City's building FAQ says plumbing or gas-line modifications typically require a permit, and that water-heater or HVAC replacements typically require a permit. The City's water-heater handout says a permit is required for all water-heater installations, including replacement units. We pull the City permit for the work we do.
+A Saratoga address does not mean a sewer tap. Remaining western hillside lots stay onsite through Santa Clara County Department of Environmental Health. That office publishes the Santa Clara County Local Agency Management Program (LAMP). Santa Clara County's LAMP sits under the State Water Board OWTS Policy for remaining western hillside lots.
 
-Drinking water for the City of Saratoga is **San Jose Water**. The 2025 Urban Water Management Plan states that SJW provides water service to the entire City of Saratoga. Confirm the name on your bill.
+Pierce Road, Mt Eden, and Congress Springs are the usual western-hillside landmarks. Big Basin Way downtown is outside this listing. A vineyard irrigation clock is not a house plumbing clock. Bring the sewer bill so the visit matches West Valley Sanitation District or Cupertino Sanitary District.
 
-Sewer collection in Saratoga is not a single district. The City's outside-agency list names **West Valley Sanitation District** and **Cupertino Sanitary District**. Confirm which district serves the parcel before you budget a lateral or sewer-connection job. Remaining western hillside lots still on septic use Santa Clara County Department of Environmental Health, not Santa Cruz County Environmental Health.
+- [Septic tank inspection](/service-offerings/septic-tank-inspection-and-assessment) before buying a Congress Springs hillside lot
+- [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a western-hillside tank has failed
+- [Septic system installation](/service-offerings/septic-system-installation) when neither sewer district reached the vineyard pad
+- [Engineered septic installation](/service-offerings/engineered-septic-system-installation) when Pierce Road slope or orchard setbacks limit gravity trenches
 
-Saratoga western hillside lots still on septic use Santa Clara County Environmental Health for septic permits. Santa Clara County Department of Environmental Health oversees onsite wastewater treatment systems and publishes the Santa Clara County Local Agency Management Program (LAMP). Those local rules sit under the State Water Board OWTS Policy.
-
-## Septic on remaining western hillside lots
-
-A Saratoga address does not mean a sewer tap. Confirm connection type before you budget a remodel.
-
-- [Septic tank inspection](/service-offerings/septic-tank-inspection-and-assessment) when buying a hillside property or adding a bedroom that increases design flow
-- Drainfield troubleshooting for surfacing effluent, slow drains throughout the house, or alarms on newer systems
-- [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
-- [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems
-- [Engineered septic installation](/service-offerings/engineered-septic-system-installation) when slope, rock, or setbacks limit standard trenches
-
-Perc tests and the design come from your engineer or another qualified professional. Wade's installs to that permitted plan. We work with your engineer. We do not pump tanks. Santa Clara County Environmental Health, not Santa Cruz County Environmental Health, is the OWTS authority here.
+On remaining Saratoga western hillside lots, perc tests and the design come from your engineer. Wade's installs to that permitted Saratoga plan under Santa Clara County Environmental Health and does not pump tanks.
 
 ## Selected coverage and nearby towns
 
@@ -59,27 +58,27 @@ This listing is selected foothill coverage near the Santa Cruz County line. Conf
 
 ### Does Wade's Plumbing & Septic serve Saratoga?
 
-Selected coverage. Saratoga is a Santa Clara County city. Wade's Plumbing & Septic (CSLB #1087260) serves selected foothill addresses near the Santa Cruz County line. This page does not claim citywide Saratoga coverage. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM to confirm the address. Quotes are free.
+Selected coverage only. Saratoga is a Santa Clara County city. Wade's Plumbing & Septic (CSLB #1087260) lists foothill addresses near the Santa Cruz County line. This page does not claim citywide Saratoga coverage and does not add Cupertino or Campbell. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM to confirm the street. Quotes are free.
 
-### Are Saratoga properties on sewer or septic?
+### How do I tell which sewer district serves a Saratoga parcel?
 
-Both. West Valley Sanitation District and Cupertino Sanitary District both appear on the City's outside-agency list. Remaining western hillside lots stay on septic through Santa Clara County Environmental Health. Confirm what serves the parcel.
+Look at the bill. The City's outside-agency list names West Valley Sanitation District and Cupertino Sanitary District. Remaining western hillside lots stay on septic through Santa Clara County Environmental Health. Confirm the collector before you budget a lateral.
 
-### Who issues plumbing permits in Saratoga?
+### Who issues plumbing permits on a selected Saratoga lot?
 
-City of Saratoga Building Division. This is not a Santa Cruz County Building job. The City's building FAQ says plumbing modifications and water-heater replacements typically require a permit. The water-heater handout says a permit is required for all water-heater installations, including replacements. We pull the permit for the work we do.
+City of Saratoga Building Division. This is not a Santa Cruz County Building job. The City's building FAQ says plumbing modifications and water-heater replacements typically require a permit. The water-heater handout says a permit is required for all water-heater installations, including replacements. Wade's pulls the City permit.
 
-### Who supplies drinking water in Saratoga?
+### Is San Jose Water the utility on selected Saratoga foothill lots?
 
 San Jose Water. The company's 2025 Urban Water Management Plan says it provides water service to the entire City of Saratoga. Hillside lots also use private wells. Confirm the name on your bill.
 
-### Why do remaining Saratoga hillside leach fields struggle after winter rains?
+### Why do remaining Saratoga western hillside drainfields wet out after storms?
 
-Slope, rock, and winter rains on remaining western hillside lots can shorten leach field life or cause surfacing effluent after heavy storms. Seasonal groundwater rise can also stress remaining onsite systems that performed in summer.
+Congress Springs slope and winter rain can keep a field wet after storms. Wet ground over a drainfield means inspect first. Rain can saturate the ground the same way.
 
-### Should I get a septic inspection when buying a hillside home in Saratoga?
+### Do I need a tank inspection when buying a western hillside Saratoga house?
 
-A septic inspection before closing can prevent surprises when buying or selling a remaining western hillside lot. Wade's documents what it finds. Wade's does not pump tanks. Santa Clara County Environmental Health is the OWTS authority.
+A tank inspection before closing documents what is on the lot. Wade's documents what it finds. Wade's does not pump tanks. Santa Clara County Environmental Health is the OWTS authority.
 
 ### Does Wade's pump septic tanks in Saratoga?
 

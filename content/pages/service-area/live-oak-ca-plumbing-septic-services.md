@@ -8,7 +8,7 @@ eyebrow: "Live Oak, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: Mid-county residential streets typical of Live Oak neighborhoods
-updated: "2026-12-06"
+updated: "2026-12-18"
 ---
 
 Wade's Plumbing & Septic does plumbing repair, water heater work, and sewer inspections in unincorporated Live Oak, including remaining septic lots. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
@@ -16,6 +16,14 @@ Wade's Plumbing & Septic does plumbing repair, water heater work, and sewer insp
 Live Oak sits between Santa Cruz and Capitola without being either city. It is unincorporated Santa Cruz County: county building permits, county sanitation on many streets, and remaining septic parcels that never connected when the sewer main went in a block over. 17th Avenue, Portola, and the grid toward [Twin Lakes](/service-area/twin-lakes-ca-plumbing-septic-services) mix postwar cottages, 1970s infill, and ADUs squeezed onto lots that were never designed for a second kitchen.
 
 Wade's Plumbing & Septic is family-owned, Santa Cruz County-based, and licensed (CSLB #1087260). We serve Live Oak homeowners who need a contractor that treats unincorporated mid-county as its own jurisdiction, not as a Santa Cruz city job. Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free. Wade's does not pump septic tanks.
+
+## Mid-county grid, 17th Avenue, and mixed city-edge laterals
+
+Live Oak is the unincorporated mid-county grid between Santa Cruz and Capitola: 17th Avenue, Portola Drive, and neighborhood streets that look city-served but sit outside city limits. The Santa Cruz County Sanitation District provides collection for Live Oak and sends that flow to the City of Santa Cruz plant at Neary Lagoon. Unincorporated Live Oak parcels that stayed on septic keep using onsite wastewater until the owner connects.
+
+Plumbing permits go through Santa Cruz County Building Permits, not City of Santa Cruz Building & Safety and not City of Capitola Building. County General Plan Appendix L and Soquel Creek Water District maps both show Live Oak in the mid-county water mix. Confirm the name on your bill.
+
+County Public Works says owners in county sanitation service areas are responsible for the lateral from the building to the public main, and that a video inspection is required at escrow or sale.
 
 ## Plumbing Wade's does in Live Oak
 
@@ -51,7 +59,7 @@ A sewered neighbor does not mean your lot is sewered. Live Oak still has tanks o
 - [Septic system installation](/service-offerings/septic-system-installation) and [engineered septic installation](/service-offerings/engineered-septic-system-installation) when a remaining parcel needs a new or replacement system
 - Coordination with your engineer and Santa Cruz County Environmental Health for the sewage disposal permit
 
-Perc tests and the design come from your engineer or another qualified professional. Wade's installs to that permitted plan. We do not pump tanks. Bedroom and ADU changes are in [adding an ADU on a Santa Cruz County septic](/adding-adu-bedroom-septic-santa-cruz).
+On remaining Live Oak tanks, perc tests and the design come from your engineer. Wade's installs to that permitted Live Oak plan and does not pump tanks. Bedroom and ADU changes are in [adding an ADU on a Santa Cruz County septic](/adding-adu-bedroom-septic-santa-cruz).
 
 ## Small lots, ADUs, and shared laterals
 

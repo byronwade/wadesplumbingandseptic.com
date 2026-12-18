@@ -8,7 +8,7 @@ eyebrow: "Bonny Doon, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: Bonny Doon ridge roads, vineyards, and redwood forest in the Santa Cruz Mountains
-updated: "2026-12-06"
+updated: "2026-12-18"
 ---
 
 Wade's Plumbing & Septic does septic inspection, septic installation with your engineer, plumbing repair, and water heater work on Bonny Doon ridge lots off Pine Flat Road, Bonny Doon Road, and Empire Grade. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
@@ -16,6 +16,14 @@ Wade's Plumbing & Septic does septic inspection, septic installation with your e
 Bonny Doon is ridge country. Pine Flat Road, Bonny Doon Road, and Empire Grade mean switchbacks, ocean glimpses through fog, and properties where the driveway is the first logistics problem. Housing mixes homesteads, vineyard and orchard parcels, and post-CZU rebuilds with new interior plumbing still tied to older site utilities. Flat leach fields are rare.
 
 Wade's Plumbing & Septic is a family-owned Santa Cruz County contractor (CSLB #1087260). We serve Bonny Doon homeowners who need a contractor that treats gate codes, long private lines, and engineered septic layouts as normal ridge work, not as a Felton village job. Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free. Wade's does not pump septic tanks.
+
+## Empire Grade ridge, Pine Flat, and well-and-tank lots
+
+Bonny Doon sits on the coastal-side Santa Cruz Mountains ridge, reached by Empire Grade, Pine Flat Road, and Ice Cream Grade. Parcels are large, windy, and often pair a private well with a tank and drainfield on the same lot. San Lorenzo Valley Water District's published town list does not include Bonny Doon. Some lots use City of Santa Cruz Water. Confirm the name on your bill.
+
+The Santa Cruz County Sanitation District does not collect sewer on the ridge. Setbacks matter twice: the well and the drainfield share one parcel. Limestone and shallow soils on some Bonny Doon pads limit standard trenches, so replacements often need an engineered design. Power outages stop well pumps. Uninsulated lines in outbuildings freeze on clear winter nights.
+
+Wade's does not invent a water-district name for a ridge lot. If the bill is unclear, bring it when you call.
 
 ## Plumbing Wade's does in Bonny Doon
 
@@ -31,9 +39,9 @@ San Lorenzo Valley Water District's published town list (Boulder Creek, Brookdal
 
 ## County permits, mixed water bills, septic on the ridge
 
-Bonny Doon is unincorporated. Plumbing permits go through **Santa Cruz County Building Permits**, not a city building department. County Building Permits says a plumbing permit is required when plumbing, gas or drainage piping, a fixture, or water heating or treatment equipment is installed, altered, repaired, or replaced, unless an exemption applies. A plumbing permit is required to replace a water heater. We pull the permit for the work we do.
+Bonny Doon is unincorporated. Plumbing permits go through **Santa Cruz County Building Permits**, not a city building department. Bonny Doon plumbing work is a Santa Cruz County Building Permits job. Ridge parcels on Empire Grade do not use a city building department. Wade's pulls that county permit for Bonny Doon piping and water-heater replacements.
 
-The Santa Cruz County Sanitation District collects sewer for Live Oak, Capitola, and portions of Aptos and Soquel. Bonny Doon is not on that list. Ridge parcels on Empire Grade and Pine Flat still use Santa Cruz County Environmental Health for septic permits. County Environmental Health requires a sewage disposal permit to install, construct, upgrade, enlarge, replace, repair, abandon, or destroy an onsite wastewater treatment system. Those local rules sit under the county Local Agency Management Program (LAMP) and the State Water Board OWTS Policy.
+The Santa Cruz County Sanitation District collects sewer for Live Oak, Capitola, and portions of Aptos and Soquel. Bonny Doon is not on that list. Ridge parcels on Empire Grade and Pine Flat still use Santa Cruz County Environmental Health for septic permits. A sewage disposal permit is required for a new or replacement Bonny Doon ridge system under the county LAMP and the State Water Board OWTS Policy.
 
 ## Septic on slopes that reject easy answers
 
@@ -45,7 +53,7 @@ Percolation can vary within a single parcel. Vineyards and orchard land add setb
 - [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
 - [Septic system installation](/service-offerings/septic-system-installation) and [engineered septic installation](/service-offerings/engineered-septic-system-installation) when gravity layouts will not work
 
-Perc tests and the design come from your engineer or another qualified professional. Wade's installs to that permitted plan. We work with your engineer. We do not pump tanks. Bedroom and ADU changes are in [adding an ADU on a Santa Cruz County septic](/adding-adu-bedroom-septic-santa-cruz).
+On Empire Grade ridge lots, perc tests and the design come from your engineer. Wade's installs to that permitted Bonny Doon plan and does not pump tanks. Bedroom and ADU changes are in [adding an ADU on a Santa Cruz County septic](/adding-adu-bedroom-septic-santa-cruz).
 
 ## Access, fire rebuilds, and nearby towns
 
@@ -63,7 +71,7 @@ Septic is the normal setup. The Santa Cruz County Sanitation District does not l
 
 ### Who issues plumbing permits in Bonny Doon?
 
-Santa Cruz County Building Permits. Bonny Doon is unincorporated, so there is no city building department. County Building Permits says a plumbing permit is required to replace a water heater and when piping, fixtures, or water-heating equipment is installed, altered, repaired, or replaced, unless an exemption applies. We pull the permit for the work we do.
+Santa Cruz County Building Permits. Bonny Doon is unincorporated, so there is no city building department. Wade's pulls the county permit for Bonny Doon water-heater and piping work.
 
 ### Who supplies drinking water in Bonny Doon?
 

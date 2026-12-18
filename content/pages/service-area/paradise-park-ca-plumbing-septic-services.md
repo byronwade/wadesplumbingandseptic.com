@@ -8,7 +8,7 @@ eyebrow: "Paradise Park, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp
 imageAlt: San Lorenzo River corridor cabins near Paradise Park, Santa Cruz County
-updated: "2026-12-06"
+updated: "2026-12-18"
 ---
 
 Wade's Plumbing & Septic does septic inspection, septic installation with your engineer, plumbing repair, and water heater work in Paradise Park, a private San Lorenzo River community off Highway 9. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
@@ -16,6 +16,12 @@ Wade's Plumbing & Septic does septic inspection, septic installation with your e
 Paradise Park is a private river-corridor community off Highway 9, just north of [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services) and south of [Felton](/service-area/felton-ca-plumbing-septic-services). Cabins sit close together among redwoods along the San Lorenzo River. Access is through a private entrance. Plumbing and septic work has to account for tight lots, older cabin piping, and onsite wastewater.
 
 Wade's Plumbing & Septic is a family-owned Santa Cruz County contractor (CSLB #1087260). We serve Paradise Park homeowners and cabin owners when access and permits allow. Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free. Wade's does not pump septic tanks.
+
+## San Lorenzo cabin lots and river-corridor access
+
+Paradise Park is a river-corridor community of cabin lots along the San Lorenzo, not a suburban subdivision. Private roads, small footprints, and tanks sited when the cabins were seasonal still shape every plumbing and septic visit. The Santa Cruz County Sanitation District does not collect sewer here. Paradise Park river-corridor cabin lots still use onsite wastewater.
+
+San Lorenzo Valley Water District's About page is the usual published water source for this basin. Confirm the name on your bill. Winter river rise saturates low pads. Wet ground over a drainfield means inspect first. Rain can saturate the ground the same way. Access can be a private road with no truck turnaround.
 
 ## Plumbing Wade's does in Paradise Park
 
@@ -31,9 +37,9 @@ The County Sustainability Update Draft EIR describes City of Santa Cruz Water un
 
 ## County permits, billed water, septic as the default
 
-Paradise Park is unincorporated. Plumbing permits go through **Santa Cruz County Building Permits**, not City of Santa Cruz Building. County Building Permits says a plumbing permit is required when plumbing, gas or drainage piping, a fixture, or water heating or treatment equipment is installed, altered, repaired, or replaced, unless an exemption applies. A plumbing permit is required to replace a water heater. We pull the permit for the work we do.
+Paradise Park is unincorporated. Plumbing permits go through **Santa Cruz County Building Permits**, not City of Santa Cruz Building. Paradise Park plumbing work is a Santa Cruz County Building Permits job. River-corridor cabin lots do not use a city building department. Wade's pulls that county permit for Paradise Park piping and water-heater replacements.
 
-The Santa Cruz County Sanitation District collects sewer for Live Oak, Capitola, and portions of Aptos and Soquel. Paradise Park is not on that list. Paradise Park river-corridor cabin lots still use Santa Cruz County Environmental Health for septic permits. County Environmental Health requires a sewage disposal permit to install, construct, upgrade, enlarge, replace, repair, abandon, or destroy an onsite wastewater treatment system. Those local rules sit under the county Local Agency Management Program (LAMP) and the State Water Board OWTS Policy.
+The Santa Cruz County Sanitation District collects sewer for Live Oak, Capitola, and portions of Aptos and Soquel. Paradise Park is not on that list. Paradise Park river-corridor cabin lots still use Santa Cruz County Environmental Health for septic permits. A sewage disposal permit is required for a new or replacement Paradise Park cabin system under the county LAMP and the State Water Board OWTS Policy.
 
 ## Septic on river-corridor cabin lots
 
@@ -45,7 +51,7 @@ Septic is the default here. Tight lots, redwood roots, and river setbacks can li
 - [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems
 - [Engineered septic installation](/service-offerings/engineered-septic-system-installation) when lot size, roots, or setbacks limit standard trenches
 
-Perc tests and the design come from your engineer or another qualified professional. Wade's installs to that permitted plan. We work with your engineer. We do not pump tanks. Bedroom and ADU changes are in [adding an ADU on a Santa Cruz County septic](/adding-adu-bedroom-septic-santa-cruz). The county split between conventional, engineered, and tank-only work is on [septic solutions](/septic-solutions).
+On Paradise Park cabin lots, perc tests and the design come from your engineer. Wade's installs to that permitted Paradise Park plan and does not pump tanks. Bedroom and ADU changes are in [adding an ADU on a Santa Cruz County septic](/adding-adu-bedroom-septic-santa-cruz). The county split between conventional, engineered, and tank-only work is on [septic solutions](/septic-solutions).
 
 ## Access, roots, and nearby towns
 
@@ -63,7 +69,7 @@ Yes. Septic is the default. The Santa Cruz County Sanitation District does not l
 
 ### Who issues plumbing permits in Paradise Park?
 
-Santa Cruz County Building Permits. Paradise Park is unincorporated, so this is not a City of Santa Cruz Building job. County Building Permits says a plumbing permit is required to replace a water heater and when piping, fixtures, or water-heating equipment is installed, altered, repaired, or replaced, unless an exemption applies. We pull the permit for the work we do.
+Santa Cruz County Building Permits. Paradise Park is unincorporated, so this is not a City of Santa Cruz Building job. Santa Cruz County Building Permits. Paradise Park is unincorporated, so there is no city building department. Wade's pulls the county permit for Paradise Park water-heater and piping work.
 
 ### Who supplies drinking water in Paradise Park?
 

@@ -17,7 +17,7 @@ tags:
   - prevent pipe freezing
   - plumbing tips santa cruz
 image: /images/work/new-construction-rough-in.webp
-imageAlt: "New construction plumbing rough-in"
+imageAlt: Exposed supply piping during winter plumbing work in Santa Cruz County
 ---
 
 ## Quick answer

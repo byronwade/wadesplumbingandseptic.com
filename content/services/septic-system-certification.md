@@ -6,7 +6,7 @@ description: >-
 category: Septic
 order: 5
 image: /images/wordpress/ai-engineered-septic-systems-santa-cruz-county-e7ee4c.webp
-imageAlt: Advanced septic system design
+imageAlt: Engineered septic system prepared for Santa Cruz County certification
 updated: "2026-12-11"
 ---
 

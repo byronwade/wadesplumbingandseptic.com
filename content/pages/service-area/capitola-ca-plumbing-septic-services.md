@@ -8,7 +8,7 @@ eyebrow: "Capitola, CA"
 order: 50
 image: /images/locations/santa-cruz-plumber.webp
 imageAlt: Capitola coastal neighborhood served by Wade's Plumbing and Septic
-updated: "2026-12-06"
+updated: "2026-12-18"
 ---
 
 Wade's Plumbing & Septic does plumbing repair, water heater work, and sewer inspections in Capitola Village and near 41st Avenue. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
@@ -16,6 +16,14 @@ Wade's Plumbing & Septic does plumbing repair, water heater work, and sewer insp
 Capitola Village is dense, walkable, and older than most of the county's postwar subdivisions. Short lots, shared walls, and buildings stacked toward the lagoon and Esplanade make plumbing access a different problem than a hillside ranch in Aptos. Condos and small apartments above shops add HOA rules, shared laterals, and tight mechanical closets. A few remaining parcels on the city edge still use septic.
 
 Wade's Plumbing & Septic is family-owned, Santa Cruz County-based, and licensed (CSLB #1087260). We serve Capitola Village, the flats toward [Soquel](/service-area/soquel-ca-plumbing-septic-services), and neighborhoods near 41st Avenue. Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free. Wade's does not pump septic tanks.
+
+## Village streets, Soquel Creek Water, and SCCSD collection
+
+Capitola is an incorporated village on the marine terrace between Santa Cruz and Aptos. Most streets connect to Santa Cruz County Sanitation District collection, which sends flow to the City of Santa Cruz plant at Neary Lagoon. A few remaining parcels on the city edge still use onsite wastewater. Confirm what serves the parcel before you budget a remodel.
+
+Inside city limits, plumbing work is a City of Capitola building permit. The city's building page says Capitola uses a one-permit system: the building permit includes building, mechanical, plumbing, and site drainage. Wade's pulls that city permit for the work we do.
+
+Soquel Creek Water District lists Capitola among its published service-area communities. Salt air, tight village lots, and older laterals under narrow streets are the usual Capitola plumbing pattern. This is not a mountain septic town.
 
 ## Plumbing Wade's does in Capitola
 
@@ -53,7 +61,7 @@ Capitola is not a septic-first town the way Aptos Hills is. Remaining tanks show
 - [Septic system installation](/service-offerings/septic-system-installation) and [engineered septic installation](/service-offerings/engineered-septic-system-installation) when a remaining parcel needs a new or replacement system
 - Coordination with your engineer and Santa Cruz County Environmental Health for the sewage disposal permit
 
-Perc tests and the design come from your engineer or another qualified professional. Wade's installs to that permitted plan. We do not pump tanks. If you are selling a remaining tank, see [septic inspection at sale](/santa-cruz-septic-inspection-at-sale).
+On remaining Capitola edge lots, perc tests and the design come from your engineer. Wade's installs to that permitted Capitola plan and does not pump tanks. If you are selling a remaining tank, see [septic inspection at sale](/santa-cruz-septic-inspection-at-sale).
 
 ## Village density, HOAs, and salt air
 

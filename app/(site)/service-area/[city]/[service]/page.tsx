@@ -25,6 +25,7 @@ import { weekdayHoursPhrase } from "@/lib/public-facts"
 import { quoteEmailConfigured } from "@/lib/quote-request"
 import { getDocument } from "@/lib/content"
 import { gbpServiceType } from "@/lib/gbp-services"
+import { cityServiceImageAlt } from "@/lib/page-image-alts"
 import { getServiceImage } from "@/lib/service-images"
 import {
 	breadcrumbJsonLd,
@@ -150,7 +151,7 @@ export default async function CityServicePage({
 				description={`${page.serviceTitle} for ${location.name}, ${location.county}. Quotes are free. Call ${siteConfig.phone} ${weekdayHoursPhrase()}.`}
 				eyebrow={`${location.name}, CA`}
 				image={image}
-				imageAlt={`${page.serviceTitle} in ${location.name}`}
+				imageAlt={cityServiceImageAlt(page.serviceTitle, location.name)}
 				title={`${page.serviceTitle} in ${location.name}`}
 				variant="service"
 			/>

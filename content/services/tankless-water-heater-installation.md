@@ -6,7 +6,7 @@ description: >-
 category: Plumbing
 order: 46
 image: /images/work/tankless-water-heater-installation.webp
-imageAlt: Tankless water heater installation
+imageAlt: Tankless water heater installation on a residential plumbing wall
 featured: true
 updated: "2026-12-05"
 ---

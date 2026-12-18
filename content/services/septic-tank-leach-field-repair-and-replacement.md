@@ -8,7 +8,7 @@ order: 6
 featured: true
 image: >-
   /images/wordpress/ai-engineered-septic-systems-santa-cruz-county-612d82.webp
-imageAlt: Santa Cruz County engineered septic system
+imageAlt: Septic drainfield repair on a Santa Cruz County property
 updated: "2026-12-05"
 ---
 

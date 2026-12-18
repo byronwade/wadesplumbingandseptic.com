@@ -8,7 +8,7 @@ eyebrow: "Felton, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp
 imageAlt: San Lorenzo River corridor and redwood canopy near Felton, California
-updated: "2026-12-06"
+updated: "2026-12-18"
 ---
 
 Wade's Plumbing & Septic does septic inspection, septic installation with your engineer, plumbing repair, and water heater work in Felton, from village cottages near Roaring Camp to Graham Hill Road hillside lots. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
@@ -16,6 +16,14 @@ Wade's Plumbing & Septic does septic inspection, septic installation with your e
 Felton sits where Highway 9 meets the San Lorenzo River, close enough to Scotts Valley for a grocery run and far enough into the redwoods that most lots still treat their own wastewater. Housing runs from village cottages near Roaring Camp and Henry Cowell to hillside places off Graham Hill Road, Felton Empire Grade, Felton Grove, and El Solyo Heights. Two houses in the same ZIP can have completely different supply and septic layouts.
 
 Wade's Plumbing & Septic is a family-owned Santa Cruz County contractor (CSLB #1087260). We serve Felton homeowners, multi-generational family properties, and owners of second homes who need a local team that treats steep access and tanks you cannot see from the street as normal Felton work. Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free. Wade's does not pump septic tanks.
+
+## San Lorenzo river corridor and Graham Hill Road
+
+Felton sits where Highway 9 meets Graham Hill Road and the San Lorenzo River. River-flat lots stay wet through winter. Hillside lots up Zayante, Lompico, and Felton Empire roads hide tanks under redwood duff, with roots in lids, joints, and laterals. County Environmental Health says not to drive over, build over, or dig into the leach field, and to plant grass or shallow rooted plants instead of trees.
+
+San Lorenzo Valley Water District lists Felton in its published service area. Confirm the name on your bill. The Santa Cruz County Sanitation District does not collect sewer here. Felton river-corridor and Graham Hill Road lots stay on onsite wastewater.
+
+Roof and driveway runoff on a river-flat leach field is the usual winter overload. Direct land and roof drains away from the field.
 
 ## Plumbing Wade's does in Felton
 
@@ -34,11 +42,11 @@ San Lorenzo Valley Water District's Felton system (the former Cal-Am Felton area
 
 ## County permits, SLVWD-Felton water, septic as the default
 
-Felton is unincorporated. Plumbing permits go through **Santa Cruz County Building Permits**, not a city building department. County Building Permits says a plumbing permit is required when plumbing, gas or drainage piping, a fixture, or water heating or treatment equipment is installed, altered, repaired, or replaced, unless the California Plumbing Code or County ordinance exempts the work. A plumbing permit is required to replace a water heater. We pull the permit for the work we do.
+Felton is unincorporated. Plumbing permits go through **Santa Cruz County Building Permits**, not a city building department. Felton plumbing work is a Santa Cruz County Building Permits job. River-corridor and Graham Hill Road lots do not use a city building department. Wade's pulls that county permit for Felton piping and water-heater replacements.
 
 Drinking water for published Felton addresses is **San Lorenzo Valley Water District** (the SLVWD-Felton system). SLVWD's About page lists Felton with Boulder Creek, Brookdale, Ben Lomond, Lompico, Zayante, Scotts Valley, and Manana Woods. Confirm the name on your bill. SLVWD says the meter is the end of district ownership: leaks between the meter and the house are the owner's to repair. District rules also say no customer shall knowingly permit leaks or waste of water. That is a district rule, not a promise about our office hours.
 
-The Santa Cruz County Sanitation District collects sewer for Live Oak, Capitola, and portions of Aptos and Soquel. Felton is not on that list. Onsite wastewater is the normal setup here. Felton river-corridor and Graham Hill Road lots still use Santa Cruz County Environmental Health for septic permits. County Environmental Health requires a sewage disposal permit to install, construct, upgrade, enlarge, replace, repair, abandon, or destroy an onsite wastewater treatment system. Those local rules sit under the county Local Agency Management Program (LAMP) and the State Water Board OWTS Policy.
+The Santa Cruz County Sanitation District collects sewer for Live Oak, Capitola, and portions of Aptos and Soquel. Felton is not on that list. Onsite wastewater is the normal setup here. Felton river-corridor and Graham Hill Road lots still use Santa Cruz County Environmental Health for septic permits. A sewage disposal permit is required for a new or replacement Felton river-corridor system under the county LAMP and the State Water Board OWTS Policy.
 
 ## Septic is part of Felton life
 
@@ -50,7 +58,7 @@ A Highway 9 address does not mean a sewer tap. Most Felton parcels will stay on 
 - [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems
 - [Engineered septic installation](/service-offerings/engineered-septic-system-installation) when slope, setbacks, or poor percolation limit standard trenches
 
-Perc tests and the design come from your engineer or another qualified professional. Wade's installs to that permitted plan. We work with your engineer. We do not pump tanks. Bedroom and ADU changes are in [adding an ADU on a Santa Cruz County septic](/adding-adu-bedroom-septic-santa-cruz).
+On Felton river-corridor lots, perc tests and the design come from your engineer. Wade's installs to that permitted Felton plan and does not pump tanks. Bedroom and ADU changes are in [adding an ADU on a Santa Cruz County septic](/adding-adu-bedroom-septic-santa-cruz).
 
 ## Roots, canyon shade, and nearby towns
 
@@ -68,7 +76,7 @@ Septic is the normal setup. The Santa Cruz County Sanitation District does not l
 
 ### Who issues plumbing permits in Felton?
 
-Santa Cruz County Building Permits. Felton is unincorporated, so there is no city building department. County Building Permits says a plumbing permit is required to replace a water heater and when piping, fixtures, or water-heating equipment is installed, altered, repaired, or replaced, unless an exemption applies. We pull the permit for the work we do.
+Santa Cruz County Building Permits. Felton is unincorporated, so there is no city building department. Wade's pulls the county permit for Felton water-heater and piping work.
 
 ### Who supplies drinking water in Felton?
 

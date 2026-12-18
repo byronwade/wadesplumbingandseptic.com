@@ -6,7 +6,7 @@ description: >-
 category: Plumbing
 order: 36
 image: /images/work/advanced-septic-control-panel.webp
-imageAlt: Advanced septic control panel
+imageAlt: Septic control panel on a Santa Cruz County cleanout installation
 updated: "2026-12-11"
 ---
 

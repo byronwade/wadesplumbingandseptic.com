@@ -8,7 +8,7 @@ eyebrow: "Ben Lomond, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: Redwood forest and mountain homes in Ben Lomond, California
-updated: "2026-12-06"
+updated: "2026-12-18"
 ---
 
 Wade's Plumbing & Septic does septic inspection, septic installation with your engineer, plumbing repair, and water heater work in Ben Lomond along Highway 9 and the San Lorenzo Valley. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
@@ -16,6 +16,14 @@ Wade's Plumbing & Septic does septic inspection, septic installation with your e
 Ben Lomond does not announce itself as a suburb. Past Felton on Highway 9 the road narrows, the canopy closes in, and driveways point uphill at angles that change where a tank and drainfield can sit. Housing mixes full-time canyon homes, older cabins, and lots climbing toward Alba Road and the ridges. Two neighboring parcels can perk completely differently.
 
 Wade's Plumbing & Septic is a family-owned Santa Cruz County contractor (CSLB #1087260). We serve Ben Lomond homeowners who need a contractor that treats steep access, well leftover plumbing, and onsite wastewater as normal canyon work, not as a coastal infill job. Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free. Wade's does not pump septic tanks.
+
+## Highway 9 canyon, Quail Hollow, and the shop town
+
+Ben Lomond is the San Lorenzo Valley town where Wade's keeps its shop at 7737 Highway 9. Past Felton the road narrows, the redwood canopy closes in, and driveways point uphill at angles that change where a tank and drainfield can sit. Housing mixes full-time canyon homes, older cabins, and lots climbing toward Alba Road. Two neighboring parcels can perk differently.
+
+San Lorenzo Valley Water District lists Ben Lomond in its published service area. SLVWD's 2025 Consumer Confidence Report places the Quail Hollow wellfield in the Ben Lomond area and describes those wells as producing water that is soft and similar to the district's granite-formation surface sources. Confirm the name on your bill, including if you still have a private well.
+
+The Santa Cruz County Sanitation District does not collect sewer here. Shaded canyon lots above Highway 9 stay on onsite wastewater. Inland canyons see colder overnight lows than the coast, so exposed hose bibs and uninsulated crawlspace lines freeze more often than they do on the marine terrace.
 
 ## Plumbing Wade's does in Ben Lomond
 
@@ -31,11 +39,11 @@ San Lorenzo Valley Water District lists Ben Lomond in its published service area
 
 ## County permits, SLVWD water, septic as the default
 
-Ben Lomond is unincorporated. Plumbing permits go through **Santa Cruz County Building Permits**, not a city building department. County Building Permits says a plumbing permit is required when plumbing, gas or drainage piping, a fixture, or water heating or treatment equipment is installed, altered, repaired, or replaced, unless an exemption applies. A plumbing permit is required to replace a water heater. We pull the permit for the work we do.
+Ben Lomond is unincorporated. Plumbing permits go through **Santa Cruz County Building Permits**, not a city building department. Ben Lomond plumbing work is a Santa Cruz County Building Permits job. There is no city counter on Highway 9. Wade's pulls that county permit for canyon piping and water-heater replacements, including jobs near the shop at 7737 Highway 9.
 
 Drinking water for published Ben Lomond addresses is **San Lorenzo Valley Water District**. SLVWD's About page names Ben Lomond with Boulder Creek, Brookdale, Lompico, Zayante, Scotts Valley, Manana Woods, and Felton. SLVWD says the meter is the end of district ownership: leaks between the meter and the house are the owner's to repair. District rules also say no customer shall knowingly permit leaks or waste of water. That clock belongs to the district, not to Wade's office hours.
 
-The Santa Cruz County Sanitation District collects sewer for Live Oak, Capitola, and portions of Aptos and Soquel. Ben Lomond is not on that list. Shaded canyon lots above Highway 9 still use Santa Cruz County Environmental Health for septic permits. County Environmental Health requires a sewage disposal permit to install, construct, upgrade, enlarge, replace, repair, abandon, or destroy an onsite wastewater treatment system. Those local rules sit under the county Local Agency Management Program (LAMP) and the State Water Board OWTS Policy.
+The Santa Cruz County Sanitation District collects sewer for Live Oak, Capitola, and portions of Aptos and Soquel. Ben Lomond is not on that list. Shaded canyon lots above Highway 9 still use Santa Cruz County Environmental Health for septic permits. A sewage disposal permit is required for a new or replacement Ben Lomond canyon system under the county LAMP and the State Water Board OWTS Policy.
 
 ## Septic on hillside canyon lots
 
@@ -47,7 +55,7 @@ Nearly every Ben Lomond parcel relies on onsite wastewater. Percolation changes 
 - [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems
 - [Engineered septic installation](/service-offerings/engineered-septic-system-installation) when slope, setbacks, or poor percolation limit standard trenches
 
-Perc tests and the design come from your engineer or another qualified professional. Wade's installs to that permitted plan. We work with your engineer. We do not pump tanks. Bedroom and ADU changes are in [adding an ADU on a Santa Cruz County septic](/adding-adu-bedroom-septic-santa-cruz). Saturated winter fields are in [saturated drainfield care](/saturated-drainfield-rainy-season-santa-cruz).
+On Highway 9 canyon lots, perc tests and the design come from your engineer. Wade's installs to that permitted Ben Lomond plan and does not pump tanks. Bedroom and ADU changes are in [adding an ADU on a Santa Cruz County septic](/adding-adu-bedroom-septic-santa-cruz). Saturated winter fields are in [saturated drainfield care](/saturated-drainfield-rainy-season-santa-cruz).
 
 ## Access, freeze, and nearby towns
 
@@ -65,7 +73,7 @@ Septic is the normal setup. The Santa Cruz County Sanitation District does not l
 
 ### Who issues plumbing permits in Ben Lomond?
 
-Santa Cruz County Building Permits. Ben Lomond is unincorporated, so there is no city building department. County Building Permits says a plumbing permit is required to replace a water heater and when piping, fixtures, or water-heating equipment is installed, altered, repaired, or replaced, unless an exemption applies. We pull the permit for the work we do.
+Santa Cruz County Building Permits. Ben Lomond is unincorporated, so there is no city building department. Wade's pulls the county permit for Ben Lomond water-heater and piping work.
 
 ### Who supplies drinking water in Ben Lomond?
 

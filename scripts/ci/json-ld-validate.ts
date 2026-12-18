@@ -54,6 +54,7 @@ export const allowedJsonLdTypes = new Set([
 	"Question",
 	"Service",
 	"ServiceChannel",
+	"Thing",
 	"VideoObject",
 	"WebPage",
 	"WebSite",

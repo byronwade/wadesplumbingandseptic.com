@@ -8,7 +8,7 @@ order: 26
 featured: true
 image: >-
   /images/wordpress/stacked-concrete-pipes-in-an-outdoor-storage-area-surrounded-by-grass-ebc75f-1.webp
-imageAlt: Stacked concrete pipes ready for installation
+imageAlt: Underground piping staged for trenchless sewer replacement
 updated: "2026-12-05"
 ---
 

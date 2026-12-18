@@ -8,7 +8,7 @@ eyebrow: "Zayante, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: Remote redwood roads and rural homes in the Zayante area of Santa Cruz County
-updated: "2026-12-06"
+updated: "2026-12-18"
 ---
 
 Wade's Plumbing & Septic does septic inspection, septic installation with your engineer, plumbing repair, and water heater work in Zayante on East Zayante Road canyon lots. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
@@ -16,6 +16,12 @@ Wade's Plumbing & Septic does septic inspection, septic installation with your e
 Zayante does not show up the same way on every map. The name covers homes off East Zayante Road, Old Felton Road, and side lanes that branch into forest, places where GPS confidence drops and the tank lid sits under duff and fir needles. Housing mixes full-time canyon homes, guest cabins, and workshops added over time to systems that were never designed for extra fixtures.
 
 Wade's Plumbing & Septic is a family-owned Santa Cruz County contractor (CSLB #1087260). We serve Zayante homeowners who need a contractor that treats rural San Lorenzo Valley fringe, district well water, and onsite wastewater as the default, not as a suburb with a tank in back. Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free. Wade's does not pump septic tanks.
+
+## Zayante canyon, Hihn Road, and the Olympia wellfield basin
+
+Zayante is a San Lorenzo Valley canyon off Graham Hill Road: Hihn Road, Zayante Road, and forested lots that sit above the Olympia wellfield basin. San Lorenzo Valley Water District's 2025 Consumer Confidence Report discusses the Olympia wellfield in this basin. Confirm the name on your bill.
+
+The Santa Cruz County Sanitation District does not collect sewer here. Zayante canyon and Hihn Road parcels still use onsite wastewater. Redwood roots, steep access, and missing tank records are normal canyon work. Winter storms knock out power and stop well pumps on lots that still have a private well alongside a district meter.
 
 ## Plumbing Wade's does in Zayante
 
@@ -31,11 +37,11 @@ San Lorenzo Valley Water District lists Zayante in its published service area. S
 
 ## County permits, SLVWD water, septic in the canyon
 
-Zayante is unincorporated. Plumbing permits go through **Santa Cruz County Building Permits**, not a city building department. County Building Permits says a plumbing permit is required when plumbing, gas or drainage piping, a fixture, or water heating or treatment equipment is installed, altered, repaired, or replaced, unless an exemption applies. A plumbing permit is required to replace a water heater. We pull the permit for the work we do.
+Zayante is unincorporated. Plumbing permits go through **Santa Cruz County Building Permits**, not a city building department. Zayante plumbing work is a Santa Cruz County Building Permits job. Canyon and Hihn Road lots do not use a city building department. Wade's pulls that county permit for Zayante piping and water-heater replacements.
 
 Drinking water for published Zayante addresses is **San Lorenzo Valley Water District**. SLVWD says the meter is the end of district ownership: leaks between the meter and the house are the owner's to repair. District rules also say no customer shall knowingly permit leaks or waste of water.
 
-The Santa Cruz County Sanitation District collects sewer for Live Oak, Capitola, and portions of Aptos and Soquel. Zayante is not on that list. Zayante canyon and Hihn Road parcels still use Santa Cruz County Environmental Health for septic permits. County Environmental Health requires a sewage disposal permit to install, construct, upgrade, enlarge, replace, repair, abandon, or destroy an onsite wastewater treatment system. Those local rules sit under the county Local Agency Management Program (LAMP) and the State Water Board OWTS Policy.
+The Santa Cruz County Sanitation District collects sewer for Live Oak, Capitola, and portions of Aptos and Soquel. Zayante is not on that list. Zayante canyon and Hihn Road parcels still use Santa Cruz County Environmental Health for septic permits. A sewage disposal permit is required for a new or replacement Zayante canyon system under the county LAMP and the State Water Board OWTS Policy.
 
 ## Septic where "out of sight" becomes expensive
 
@@ -47,7 +53,7 @@ Zayante parcels are heavily wooded. Tanks get buried on slopes with limited leac
 - [Septic tank repair and replacement](/service-offerings/septic-tank-repair-and-replacement) when a baffle, lid, or the tank itself has failed
 - [Septic system installation](/service-offerings/septic-system-installation) and [engineered septic installation](/service-offerings/engineered-septic-system-installation) when slopes and tree preservation limits rule out a standard layout
 
-Perc tests and the design come from your engineer or another qualified professional. Wade's installs to that permitted plan. We work with your engineer. We do not pump tanks. Bedroom and ADU changes are in [adding an ADU on a Santa Cruz County septic](/adding-adu-bedroom-septic-santa-cruz).
+On Zayante canyon lots, perc tests and the design come from your engineer. Wade's installs to that permitted Zayante plan and does not pump tanks. Bedroom and ADU changes are in [adding an ADU on a Santa Cruz County septic](/adding-adu-bedroom-septic-santa-cruz).
 
 ## Documentation, freeze, and nearby towns
 
@@ -65,7 +71,7 @@ Septic is the normal setup. The Santa Cruz County Sanitation District does not l
 
 ### Who issues plumbing permits in Zayante?
 
-Santa Cruz County Building Permits. Zayante is unincorporated, so there is no city building department. County Building Permits says a plumbing permit is required to replace a water heater and when piping, fixtures, or water-heating equipment is installed, altered, repaired, or replaced, unless an exemption applies. We pull the permit for the work we do.
+Santa Cruz County Building Permits. Zayante is unincorporated, so there is no city building department. Wade's pulls the county permit for Zayante water-heater and piping work.
 
 ### Who supplies drinking water in Zayante?
 

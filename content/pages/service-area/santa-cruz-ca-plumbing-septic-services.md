@@ -8,7 +8,7 @@ eyebrow: "Santa Cruz, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: Redwood-lined hillside near Santa Cruz with residential plumbing service area
-updated: "2026-12-12"
+updated: "2026-12-18"
 ---
 
 Wade's Plumbing & Septic does plumbing repair, repiping, water heater work, and sewer lateral inspections in Santa Cruz. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
@@ -16,6 +16,12 @@ Wade's Plumbing & Septic does plumbing repair, repiping, water heater work, and 
 From the Westside flats along Mission Street to the redwood pockets above UC Santa Cruz, city homes sit in a tight band between ocean fog and canyon runoff. Wade's Plumbing & Septic works this mix of housing stock: a Seabright bungalow from the 1920s and a Harvey West condo built in the 2000s rarely fail for the same reason, and that matters when a kitchen drain backs up or a hall floor is wet.
 
 We are a family-owned Santa Cruz County contractor (CSLB #1087260) serving owner-occupied homes, rentals near the boardwalk, and properties tucked into the hills around [Pasatiempo](/service-area/pasatiempo-ca-plumbing-septic-services) and the upper Westside. Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free. Wade's does not pump septic tanks.
+
+## City sewer to Neary Lagoon, city water, remaining edge tanks
+
+Santa Cruz is the incorporated city: beach flats, the west side, and hillside streets that climb toward Pasatiempo and UCSC. Inside city limits, plumbing work is a City of Santa Cruz Building & Safety job. City of Santa Cruz Water is the usual bill. The city's sanitary sewer system sends flow to the plant at Neary Lagoon.
+
+Remaining septic parcels inside and around the city still use Santa Cruz County Environmental Health. A sewered neighbor does not mean your lot is sewered. Confirm what serves the parcel before you budget a remodel. This page is city plumbing and remaining-edge septic, not a mountain-town septic hub.
 
 ## Plumbing Wade's does in Santa Cruz
 
@@ -56,7 +62,7 @@ Where a Santa Cruz parcel is still on a tank and drainfield, Wade's installs and
 - [Leach field repair](/service-offerings/septic-tank-leach-field-repair-and-replacement) when wet ground or odors sit over the drainfield
 - [Septic inspection at sale](/santa-cruz-septic-inspection-at-sale) when you are selling a remaining tank
 
-Santa Cruz County Environmental Health requires a sewage disposal permit to install, construct, upgrade, enlarge, replace, repair, abandon, or destroy an onsite wastewater treatment system. We do not replace the engineer, and we do not pump tanks. If you are selling a remaining septic parcel, see [septic inspection at sale](/santa-cruz-septic-inspection-at-sale). If you are buying or remodeling, knowing whether you are on sewer or septic changes budget and timeline. We can help clarify what is on your parcel before you commit to a major project. Side-by-side context is in [conventional versus engineered septic](/compare/conventional-vs-engineered-septic).
+Santa Cruz A sewage disposal permit is required for a new or replacement Santa Cruz edge system. We do not replace the engineer, and we do not pump tanks. If you are selling a remaining septic parcel, see [septic inspection at sale](/santa-cruz-septic-inspection-at-sale). If you are buying or remodeling, knowing whether you are on sewer or septic changes budget and timeline. We can help clarify what is on your parcel before you commit to a major project. Side-by-side context is in [conventional versus engineered septic](/compare/conventional-vs-engineered-septic).
 
 ## Coastal weather, roots, and rental wear
 

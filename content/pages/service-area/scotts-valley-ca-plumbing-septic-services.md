@@ -8,7 +8,7 @@ eyebrow: "Scotts Valley, CA"
 order: 50
 image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: Redwood hillside near Scotts Valley residential neighborhoods
-updated: "2026-12-12"
+updated: "2026-12-18"
 ---
 
 Wade's Plumbing & Septic does plumbing repair, water heater work, and sewer inspections in Scotts Valley, plus septic work on remaining hillside lots. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
@@ -16,6 +16,14 @@ Wade's Plumbing & Septic does plumbing repair, water heater work, and sewer insp
 Scotts Valley reads suburban on a map but behaves like a mountain town once you leave the Highway 17 corridor. Granite Creek, Skypark, and the neighborhoods threading toward [Mount Hermon](/service-area/mount-hermon-ca-plumbing-septic-services) and [Felton](/service-area/felton-ca-plumbing-septic-services) mix 1970s tract homes, 1990s builds, and wooded lots where the sewer main ends and septic responsibility begins. Elevation and pine-redwood root systems shape plumbing problems as much as pipe age.
 
 Wade's Plumbing & Septic is family-owned, Santa Cruz County-based, and licensed (CSLB #1087260). We serve Scotts Valley homeowners who want a clear explanation when a pressure issue might be a PRV, a partially closed valve, or a line compromised by roots. Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free. Wade's does not pump septic tanks.
+
+## Santa Margarita basin, Skypark, and mixed SLVWD pockets
+
+Scotts Valley reads suburban on a map but behaves like a mountain town once you leave the Highway 17 corridor. Granite Creek, Skypark, and the neighborhoods threading toward Mount Hermon mix 1970s tract homes, 1990s builds, and wooded lots where the sewer main ends. Elevation and pine-redwood root systems shape plumbing problems as much as pipe age.
+
+Most addresses are Scotts Valley Water District customers. Notable exceptions inside city limits, mainly south of Mount Hermon Road (Pasatiempo Pines, Manana Woods, Vista Del Lago, and Spring Lakes Mobile Home Parks), are San Lorenzo Valley Water District accounts. Confirm the name on your bill.
+
+Much of the core connects to city sewer. Treated wastewater from the City of Scotts Valley shares the ocean outfall used by the City of Santa Cruz plant at Neary Lagoon. Hillside lots on the city edge that stay on septic are permitted through the Santa Cruz County Environmental Health septic program. Inland Scotts Valley sees colder overnight lows than the coast.
 
 ## Plumbing Wade's does in Scotts Valley
 
@@ -52,7 +60,7 @@ Knowing your connection type before a kitchen expansion saves rework. We help ow
 - [Septic system installation](/service-offerings/septic-system-installation) when a new or replacement system is the right path
 - [Engineered septic installation](/service-offerings/engineered-septic-system-installation) for steep or rocky sites common on hillside lots
 
-Perc tests and the design come from your engineer or another qualified professional. Wade's installs to that permitted plan. Santa Cruz County Environmental Health requires a sewage disposal permit to install, construct, upgrade, enlarge, replace, repair, abandon, or destroy an onsite wastewater treatment system. We do not pump tanks. If you are selling a remaining tank, see [septic inspection at sale](/santa-cruz-septic-inspection-at-sale).
+Perc tests and the design come from your engineer or another qualified professional. Wade's installs to that permitted plan. Santa Cruz A sewage disposal permit is required for a new or replacement Scotts Valley hillside system. We do not pump tanks. If you are selling a remaining tank, see [septic inspection at sale](/santa-cruz-septic-inspection-at-sale).
 
 ## Freeze risk, storm debris, and commuter wear
 

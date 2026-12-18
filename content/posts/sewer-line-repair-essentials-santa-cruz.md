@@ -15,7 +15,7 @@ tags:
   - sewer lateral
 image: >-
   /images/wordpress/stacked-concrete-pipes-in-an-outdoor-storage-area-surrounded-by-grass-ebc75f-1.webp
-imageAlt: Stacked concrete pipes ready for installation
+imageAlt: Sewer lateral repair and camera inspection for Santa Cruz County homes
 ---
 
 ![Sewer and drain service equipment](/images/work/drain-cleaning-equipment.webp)

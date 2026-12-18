@@ -7,8 +7,8 @@ description: >-
 eyebrow: "Rio Del Mar, CA"
 order: 50
 image: /images/locations/santa-cruz-plumber.webp
-imageAlt: Rio Del Mar beach neighborhood near Aptos with coastal residential homes
-updated: "2026-12-06"
+imageAlt: Rio Del Mar beach neighborhood with coastal residential homes
+updated: "2026-12-18"
 ---
 
 Wade's Plumbing & Septic does plumbing repair, water heater work, sewer inspections, and septic installation with your engineer in Rio Del Mar. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
@@ -16,6 +16,12 @@ Wade's Plumbing & Septic does plumbing repair, water heater work, sewer inspecti
 Rio Del Mar is a beach town in practice if not on every map label. The flat grid near Rio Del Mar Beach and the Esplanade holds mid-century homes, weekend retreats, and full-time families who chose the walk to sand over hillside views. Climb toward the bluff or inland toward [Aptos](/service-area/aptos-ca-plumbing-septic-services) and lots widen, septic tanks replace sewer mains, and plumbing access gets more interesting.
 
 Wade's Plumbing & Septic is a family-owned Santa Cruz County contractor (CSLB #1087260). We serve Rio Del Mar homeowners who need a local team that understands the difference between a slab ranch three blocks from the beach and a hillside property where the cleanout is halfway down the driveway. Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free. Wade's does not pump septic tanks.
+
+## Beach flats, Esplanade, and remaining inland tanks
+
+Rio Del Mar is the Aptos-area beach community: Esplanade, Clubhouse Drive, and bluff streets above the terrace. Soquel Creek Water District's published service area includes Rio Del Mar. In the Aptos and Rio Del Mar band (about State Park Drive to Mar Monte Avenue) the district's published hardness range is about 150 to 200 ppm.
+
+Many beach-flat streets connect to Santa Cruz County Sanitation District collection. Inland and bluff Rio Del Mar lots that missed the coastal sewer main still use onsite wastewater. Confirm what serves the parcel. Salt air, sand in outdoor showers, and older laterals under small lots are the usual beach-flat plumbing pattern.
 
 ## Plumbing Wade's does in Rio Del Mar
 
@@ -31,11 +37,11 @@ Soquel Creek Water District classifies its groundwater as hard to very hard. In 
 
 ## County permits, Soquel Creek water, sewer and septic
 
-Rio Del Mar is unincorporated. Plumbing permits go through **Santa Cruz County Building Permits**, not a city building department. County Building Permits says a plumbing permit is required when plumbing, gas or drainage piping, a fixture, or water heating or treatment equipment is installed, altered, repaired, or replaced, unless an exemption applies. A plumbing permit is required to replace a water heater. We pull the permit for the work we do. See [sewer line inspection](/service-offerings/sewer-line-inspection) for a camera of the owner lateral before a sale or after a backup.
+Rio Del Mar is unincorporated. Plumbing permits go through **Santa Cruz County Building Permits**, not a city building department. Rio Del Mar plumbing work is a Santa Cruz County Building Permits job. Beach-flat and bluff lots do not use a city building department. Wade's pulls that county permit for Rio Del Mar piping and water-heater replacements. See [sewer line inspection](/service-offerings/sewer-line-inspection) for a camera of the owner lateral before a sale or after a backup.
 
 Drinking water for published Rio Del Mar addresses is **Soquel Creek Water District**. The district's Facts, Figures & Maps page lists Aptos, La Selva Beach, Opal Cliffs, Rio Del Mar, Seascape, Soquel, and portions of Capitola. Confirm the name on your bill. Soquel Creek tells its customers to repair irrigation and plumbing leaks within 72 hours. That is a district water-waste rule, not a promise about our office hours.
 
-Sewer exists along parts of the coastal corridor. The **Santa Cruz County Sanitation District** provides collection for portions of Aptos (and for Live Oak, Capitola, and portions of Soquel) and sends that flow to the City of Santa Cruz plant at Neary Lagoon. Inland and bluff Rio Del Mar lots that missed the coastal sewer main still use Santa Cruz County Environmental Health for septic permits. County Environmental Health requires a sewage disposal permit to install, construct, upgrade, enlarge, replace, repair, abandon, or destroy an onsite wastewater treatment system. Those local rules sit under the county Local Agency Management Program (LAMP) and the State Water Board OWTS Policy.
+Sewer exists along parts of the coastal corridor. The **Santa Cruz County Sanitation District** provides collection for portions of Aptos (and for Live Oak, Capitola, and portions of Soquel) and sends that flow to the City of Santa Cruz plant at Neary Lagoon. Inland and bluff Rio Del Mar lots that missed the coastal sewer main still use Santa Cruz County Environmental Health for septic permits. A sewage disposal permit is required for a new or replacement Rio Del Mar system under the county LAMP and the State Water Board OWTS Policy.
 
 ## Septic up the slope
 
@@ -47,7 +53,7 @@ A beach-flat neighbor on sewer does not mean your lot is sewered. Confirm wastew
 - [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems
 - [Engineered septic installation](/service-offerings/engineered-septic-system-installation) when bluff setbacks or poor percolation limit standard trenches
 
-Perc tests and the design come from your engineer or another qualified professional. Wade's installs to that permitted plan. We work with your engineer. We do not pump tanks. Bedroom and ADU changes are in [adding an ADU on a Santa Cruz County septic](/adding-adu-bedroom-septic-santa-cruz).
+On remaining Rio Del Mar tanks, perc tests and the design come from your engineer. Wade's installs to that permitted Rio Del Mar plan and does not pump tanks. Bedroom and ADU changes are in [adding an ADU on a Santa Cruz County septic](/adding-adu-bedroom-septic-santa-cruz).
 
 ## Seasonal occupancy, salt, and nearby towns
 
@@ -65,7 +71,7 @@ Both. The Santa Cruz County Sanitation District collects sewer from portions of 
 
 ### Who issues plumbing permits in Rio Del Mar?
 
-Santa Cruz County Building Permits. Rio Del Mar is unincorporated, so there is no city building department. County Building Permits says a plumbing permit is required to replace a water heater and when piping, fixtures, or water-heating equipment is installed, altered, repaired, or replaced, unless an exemption applies. We pull the permit for the work we do.
+Santa Cruz County Building Permits. Rio Del Mar is unincorporated, so there is no city building department. Wade's pulls the county permit for Rio Del Mar water-heater and piping work.
 
 ### Who supplies drinking water in Rio Del Mar?
 

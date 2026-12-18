@@ -8,7 +8,7 @@ eyebrow: "Aptos, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp
 imageAlt: Redwood and creek landscape typical of Aptos hillside properties
-updated: "2026-12-06"
+updated: "2026-12-18"
 ---
 
 Wade's Plumbing & Septic does plumbing repair, water heater work, sewer inspections, and septic installation with your engineer in Aptos. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
@@ -16,6 +16,14 @@ Wade's Plumbing & Septic does plumbing repair, water heater work, sewer inspecti
 Aptos stretches from the Seascape bluffs and retail corridor along Aptos Creek Road up into redwood country toward the Forest of Nisene Marks and the hills above Valencia School. That range (flat coastal subdivisions, 1970s ranch neighborhoods, and wooded parcels on steep grades) means two houses on the same ZIP code can have completely different plumbing and wastewater setups.
 
 Wade's Plumbing & Septic is a family-owned Santa Cruz County contractor (CSLB #1087260). We serve Aptos homeowners, multi-generational family properties, and owners of second homes who need a local team that understands hillside access and septic layouts you cannot see from the street. Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free. Wade's does not pump septic tanks.
+
+## Seascape terrace, Aptos Creek, and the Valencia hills
+
+Aptos is a coastal terrace that climbs into redwood canyon. Seascape and the flatter streets toward Cabrillo College often sit on public sewer collected by the Santa Cruz County Sanitation District. Wooded lots toward the Forest of Nisene Marks, Valencia School, and Larkin Valley more often keep a tank and drainfield. Two houses on the same ZIP code can have different wastewater setups.
+
+Soquel Creek Water District is the usual bill on Aptos, La Selva Beach, Rio Del Mar, and Seascape streets. County planning documents also list Central Water District for a portion of the Aptos foothills. Confirm the name on your bill. Soquel Creek classifies its groundwater as hard to very hard, which shows up as scale on heaters and aerators.
+
+Salt air is milder than Capitola Village but still wears exterior hose bibs on bluff-adjacent streets. Oak and redwood roots find clay and Orangeburg laterals on hillside lots. County Public Works says owners in county sanitation service areas are responsible for the lateral from the building to the public main.
 
 ## Plumbing Wade's does in Aptos
 
@@ -33,7 +41,7 @@ Soquel Creek Water District classifies its groundwater as hard to very hard. In 
 
 ## County permits, two water districts, sewer and septic
 
-Aptos is unincorporated. Plumbing permits go through **Santa Cruz County Building Permits**, not a city building department. County Building Permits says a plumbing permit is required when plumbing, gas or drainage piping, a fixture, or water heating or treatment equipment is installed, altered, repaired, or replaced, unless the California Plumbing Code or County ordinance exempts the work. We pull the permit for the work we do in the unincorporated county.
+Aptos is unincorporated. Plumbing permits go through **Santa Cruz County Building Permits**, not a city building department. Unincorporated Aptos plumbing work is a Santa Cruz County Building Permits job. There is no city building department. Wade's pulls that county permit for Aptos piping and water-heater replacements.
 
 Most Aptos addresses are **Soquel Creek Water District** customers. The district's published service area includes Aptos, La Selva Beach, Opal Cliffs, Rio Del Mar, Seascape, Soquel, and portions of Capitola. County planning documents also list **Central Water District** for a portion of the Aptos area. Confirm the name on your bill. Soquel Creek tells its customers to repair irrigation and plumbing leaks within 72 hours. That is a district water-waste rule, not a promise about our office hours.
 
@@ -50,7 +58,7 @@ Unlike Santa Cruz's urban core, many Aptos parcels will never connect to a main.
 - [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems
 - [Engineered septic installation](/service-offerings/engineered-septic-system-installation) when slope, setbacks, or poor percolation limit standard trenches
 
-Perc tests and the design come from your engineer or another qualified professional. Wade's installs to that permitted plan. We work with your engineer. We do not pump tanks. If you are selling a remaining tank, see [septic inspection at sale](/santa-cruz-septic-inspection-at-sale). Bedroom and ADU changes are in [adding an ADU on a Santa Cruz County septic](/adding-adu-bedroom-septic-santa-cruz).
+On Aptos hillside and terrace lots, perc tests and the design come from your engineer. Wade's installs to that permitted Aptos plan and does not pump tanks. If you are selling a remaining tank, see [septic inspection at sale](/santa-cruz-septic-inspection-at-sale). Bedroom and ADU changes are in [adding an ADU on a Santa Cruz County septic](/adding-adu-bedroom-septic-santa-cruz).
 
 ## Roots, slopes, and winter runoff
 
@@ -70,7 +78,7 @@ Both. The Santa Cruz County Sanitation District collects sewer from portions of 
 
 ### Who issues plumbing permits in Aptos?
 
-Santa Cruz County Building Permits. Aptos is unincorporated, so there is no city building department. County Building Permits says a plumbing permit is required to replace a water heater and when piping, fixtures, or water-heating equipment is installed, altered, repaired, or replaced, unless an exemption applies. We pull the permit for the work we do.
+Santa Cruz County Building Permits. Aptos is unincorporated, so there is no city building department. Wade's pulls the county permit for Aptos water-heater and piping work.
 
 ### Who supplies drinking water in Aptos?
 

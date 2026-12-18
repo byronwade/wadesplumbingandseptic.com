@@ -7,8 +7,8 @@ description: >-
 eyebrow: "Boulder Creek, CA"
 order: 50
 image: /images/locations/river-and-redwoods.webp
-imageAlt: Boulder Creek redwood canyon and San Lorenzo River upstream of Felton
-updated: "2026-12-06"
+imageAlt: Boulder Creek redwood canyon along the San Lorenzo River
+updated: "2026-12-18"
 ---
 
 Wade's Plumbing & Septic does septic inspection, septic installation with your engineer, plumbing repair, and water heater work in Boulder Creek, including Highway 9 village lots and canyon homes. Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free.
@@ -16,6 +16,14 @@ Wade's Plumbing & Septic does septic inspection, septic installation with your e
 Highway 9 keeps climbing past Ben Lomond, and Boulder Creek is where the San Lorenzo Valley turns genuinely rural. Mailboxes sit farther apart. Driveways switchback. Housing mixes village lots near the highway, canyon homes toward Brookdale, and ridge parcels that burned in the CZU Lightning Complex and came back under current plumbing and septic rules. Two acres on the same road can have completely different soils.
 
 Wade's Plumbing & Septic is a family-owned Santa Cruz County contractor (CSLB #1087260). We serve Boulder Creek homeowners who need a contractor that treats remote access, district water, and onsite wastewater as normal upstream work. Office hours are Monday to Friday, 9:00 AM to 5:00 PM. Quotes are free. Wade's does not pump septic tanks.
+
+## North Highway 9, Bear Creek Estates, and CSA 07
+
+Boulder Creek is the north end of the San Lorenzo Valley: Highway 9, Bear Creek Road, and forested lots that climb toward Big Basin country. Most parcels stay on a tank and drainfield. Two documented exceptions sit on small community systems. San Lorenzo Valley Water District's Bear Creek Estates wastewater system serves about 56 homes. County Public Works CSA 07 is the other named pocket. Lots outside those pockets stay onsite.
+
+SLVWD lists Boulder Creek in its published service area. Confirm the name on your bill. Rural lots also use private wells. The Santa Cruz County Sanitation District collects sewer for Live Oak, Capitola, and portions of Aptos and Soquel, not Boulder Creek.
+
+Redwood roots, steep access, and pump-and-alarm systems that lift effluent uphill are normal here. A neighbor on Bear Creek Estates sewer does not mean your lot is sewered.
 
 ## Plumbing Wade's does in Boulder Creek
 
@@ -31,11 +39,11 @@ San Lorenzo Valley Water District lists Boulder Creek in its published service a
 
 ## County permits, SLVWD water, septic with documented sewer exceptions
 
-Boulder Creek is unincorporated. Plumbing permits go through **Santa Cruz County Building Permits**, not a city building department. County Building Permits says a plumbing permit is required when plumbing, gas or drainage piping, a fixture, or water heating or treatment equipment is installed, altered, repaired, or replaced, unless an exemption applies. A plumbing permit is required to replace a water heater. We pull the permit for the work we do.
+Boulder Creek is unincorporated. Plumbing permits go through **Santa Cruz County Building Permits**, not a city building department. Boulder Creek plumbing work is a Santa Cruz County Building Permits job. There is no city counter at the north end of Highway 9. Wade's pulls that county permit for Boulder Creek piping and water-heater replacements.
 
 Drinking water for published Boulder Creek addresses is **San Lorenzo Valley Water District**. Confirm the name on your bill. SLVWD says the meter is the end of district ownership: leaks between the meter and the house are the owner's to repair. SLVWD's Meters and Service page also notes that CZU rebuild properties keep a path to restore a prior meter. District rules say no customer shall knowingly permit leaks or waste of water.
 
-The Santa Cruz County Sanitation District collects sewer for Live Oak, Capitola, and portions of Aptos and Soquel. Boulder Creek is not on that list. Two documented exceptions exist. SLVWD's History page says the district owns a wastewater system in Boulder Creek's Bear Creek Estates that serves approximately 56 homes. County Public Works CSA 07 (Boulder Creek Sanitation) operates its own sewage treatment facility and collects sewage for a portion of the community in Boulder Creek; connected parcels pay an annual sewer charge on the county property tax bill. General Plan Appendix L still lists that CSA as a package sewer for Boulder Creek Golf and Country Club. A related CSA 07 zone serves the Fallen Leaf neighborhood and the Cal Fire station on Jamison Creek Road. Lots outside Bear Creek Estates still use Santa Cruz County Environmental Health for septic permits unless CSA 07 collects that parcel. County Environmental Health requires a sewage disposal permit to install, construct, upgrade, enlarge, replace, repair, abandon, or destroy an onsite wastewater treatment system. Those local rules sit under the county Local Agency Management Program (LAMP) and the State Water Board OWTS Policy.
+The Santa Cruz County Sanitation District collects sewer for Live Oak, Capitola, and portions of Aptos and Soquel. Boulder Creek is not on that list. Two documented exceptions exist. SLVWD's History page says the district owns a wastewater system in Boulder Creek's Bear Creek Estates that serves approximately 56 homes. County Public Works CSA 07 (Boulder Creek Sanitation) operates its own sewage treatment facility and collects sewage for a portion of the community in Boulder Creek; connected parcels pay an annual sewer charge on the county property tax bill. General Plan Appendix L still lists that CSA as a package sewer for Boulder Creek Golf and Country Club. A related CSA 07 zone serves the Fallen Leaf neighborhood and the Cal Fire station on Jamison Creek Road. Lots outside Bear Creek Estates still use Santa Cruz County Environmental Health for septic permits unless CSA 07 collects that parcel. A sewage disposal permit is required for a new or replacement Boulder Creek system under the county LAMP and the State Water Board OWTS Policy.
 
 ## Septic on steep, rocky, and clay lots
 
@@ -47,7 +55,7 @@ If you are not in Bear Creek Estates or the CSA 07 collection area, you are on a
 - [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems
 - [Engineered septic installation](/service-offerings/engineered-septic-system-installation) when slope, setbacks, or poor percolation limit standard trenches
 
-Perc tests and the design come from your engineer or another qualified professional. Wade's installs to that permitted plan. We work with your engineer. We do not pump tanks. Bedroom and ADU changes are in [adding an ADU on a Santa Cruz County septic](/adding-adu-bedroom-septic-santa-cruz).
+On Boulder Creek hillside lots, perc tests and the design come from your engineer. Wade's installs to that permitted Boulder Creek plan and does not pump tanks. Bedroom and ADU changes are in [adding an ADU on a Santa Cruz County septic](/adding-adu-bedroom-septic-santa-cruz).
 
 ## Freeze, access, and nearby towns
 
@@ -65,7 +73,7 @@ Most parcels are on septic. The Santa Cruz County Sanitation District does not l
 
 ### Who issues plumbing permits in Boulder Creek?
 
-Santa Cruz County Building Permits. Boulder Creek is unincorporated, so there is no city building department. County Building Permits says a plumbing permit is required to replace a water heater and when piping, fixtures, or water-heating equipment is installed, altered, repaired, or replaced, unless an exemption applies. We pull the permit for the work we do.
+Santa Cruz County Building Permits. Boulder Creek is unincorporated, so there is no city building department. Wade's pulls the county permit for Boulder Creek water-heater and piping work.
 
 ### Who supplies drinking water in Boulder Creek?
 

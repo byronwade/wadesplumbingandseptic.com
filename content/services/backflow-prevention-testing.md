@@ -8,7 +8,7 @@ order: 30
 featured: true
 image: >-
   /images/wordpress/industrial-building-facade-with-large-machinery-components-and-pipes-visible-314393.webp
-imageAlt: Industrial building with machinery and pipes
+imageAlt: Commercial piping assembled for a Santa Cruz County backflow test
 updated: "2026-12-05"
 ---
 

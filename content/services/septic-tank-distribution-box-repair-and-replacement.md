@@ -6,7 +6,7 @@ description: >-
 category: Septic
 order: 13
 image: /images/work/engineered-septic-hero.webp
-imageAlt: Septic distribution box and drain field work
+imageAlt: Septic distribution box and drainfield work in Santa Cruz County
 updated: "2026-12-11"
 ---
 

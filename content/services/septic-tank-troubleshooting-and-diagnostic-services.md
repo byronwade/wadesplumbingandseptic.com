@@ -7,7 +7,7 @@ description: >-
 category: Septic
 order: 9
 image: /images/work/engineered-septic-hero.webp
-imageAlt: Engineered septic system installation
+imageAlt: Engineered septic system during Santa Cruz County diagnostic work
 updated: "2026-12-12"
 ---
 

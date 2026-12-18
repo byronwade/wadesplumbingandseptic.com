@@ -8,7 +8,7 @@ category: Commercial
 order: 21
 featured: true
 image: /images/work/commercial-plumbing-installation.webp
-imageAlt: Commercial plumbing installation
+imageAlt: Commercial plumbing installation during Santa Cruz County drain cleaning
 updated: "2026-12-05"
 ---
 

@@ -6,7 +6,7 @@ description: >-
 category: Septic
 order: 14
 image: /images/work/completed-multi-tank.webp
-imageAlt: Completed multi-tank septic system
+imageAlt: Completed multi-tank septic system on a permitted Santa Cruz County job
 updated: "2026-12-11"
 ---
 

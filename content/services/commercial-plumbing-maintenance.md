@@ -7,7 +7,7 @@ description: >-
 category: Commercial
 order: 20
 image: /images/work/commercial-plumbing-installation.webp
-imageAlt: Commercial plumbing installation
+imageAlt: Commercial plumbing installation during Santa Cruz County maintenance
 updated: "2026-12-12"
 ---
 
