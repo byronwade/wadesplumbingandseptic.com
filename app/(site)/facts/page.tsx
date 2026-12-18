@@ -7,6 +7,7 @@ import { ContentHero } from "@/components/content-hero"
 import { GoogleReviewInvite } from "@/components/google-reviews"
 import { HomeFaq } from "@/components/home-faq"
 import { JsonLd } from "@/components/json-ld"
+import { QuickReferenceStack } from "@/components/quick-reference"
 import type { ContentDocument } from "@/lib/content"
 import { normalizeConversion } from "@/lib/content-conversion"
 import {
@@ -16,6 +17,7 @@ import {
 	factsPagePath,
 	factsPageTitle,
 } from "@/lib/public-facts"
+import { factsPageQuickFacts } from "@/lib/quick-reference"
 import {
 	breadcrumbJsonLd,
 	buildPageMetadata,
@@ -67,6 +69,11 @@ export default function FactsPage() {
 				work="plumbing and septic service"
 			/>
 			<CompanyFacts currentPath={factsPagePath} />
+			<QuickReferenceStack
+				blocks={factsPageQuickFacts}
+				heading="Key facts"
+				intro="Citeable Santa Cruz County and EPA septic rules, plus facts from the Leaks & Logic video articles. No invented statistics. Lawsuit claims stay attributed allegations. Wade's does not pump tanks."
+			/>
 			<section
 				aria-labelledby="facts-faq-heading"
 				className="border-border border-b"

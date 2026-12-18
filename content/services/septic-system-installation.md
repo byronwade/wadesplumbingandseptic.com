@@ -39,7 +39,7 @@ These signs do not prove the tank is full. They can mean the field, tank, or pip
 - A new home, rebuild, or vacant parcel that needs its first permitted system
 - A sale, bedroom addition, or ADU that requires an upgrade under county review
 
-A rainy-season wet field is covered in [saturated drainfield care](/saturated-drainfield-rainy-season-santa-cruz). Sale inspections, pumping by a registered hauler, and repair-or-replace paths at transfer are in [septic inspection at sale](/santa-cruz-septic-inspection-at-sale). Bedroom and ADU changes are in [adding an ADU on a Santa Cruz County septic](/adding-adu-bedroom-septic-santa-cruz). Wade's does not pump tanks.
+A rainy-season wet field is covered in [saturated drainfield care](/saturated-drainfield-rainy-season-santa-cruz). Long atmospheric river rain that can look like a failed field is in [atmospheric river drainfield saturation](/atmospheric-river-drainfield-saturation-santa-cruz). Sale inspections, pumping by a registered hauler, and repair-or-replace paths at transfer are in [septic inspection at sale](/santa-cruz-septic-inspection-at-sale). Bedroom and ADU changes are in [adding an ADU on a Santa Cruz County septic](/adding-adu-bedroom-septic-santa-cruz). Hillside redwood-root laterals are in [San Lorenzo Valley redwood roots and hillside septic lines](/san-lorenzo-valley-redwood-roots-septic-sewer). Wade's does not pump tanks.
 
 ## How installation works
 

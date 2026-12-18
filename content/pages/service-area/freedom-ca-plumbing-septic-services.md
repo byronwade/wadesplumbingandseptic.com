@@ -59,7 +59,7 @@ On Freedom Boulevard farm lots, perc tests and the design come from your enginee
 
 ## Farm laterals and nearby towns
 
-Windbreak and orchard roots find laterals on larger Freedom Boulevard parcels. Mention outbuildings when you call. Nearby hubs: [Watsonville](/service-area/watsonville-ca-plumbing-septic-services), [Amesti](/service-area/amesti-ca-plumbing-septic-services), [Corralitos](/service-area/corralitos-ca-plumbing-septic-services), and [Interlaken](/service-area/interlaken-ca-plumbing-septic-services).
+Windbreak and orchard roots find laterals on larger Freedom Boulevard parcels. Mention outbuildings when you call. Clay laterals on Freedom Boulevard farm lots are in [Watsonville and Pajaro Valley clay soil and older sewer lines](/watsonville-pajaro-valley-clay-sewer-lines). Nearby hubs: [Watsonville](/service-area/watsonville-ca-plumbing-septic-services), [Amesti](/service-area/amesti-ca-plumbing-septic-services), [Corralitos](/service-area/corralitos-ca-plumbing-septic-services), and [Interlaken](/service-area/interlaken-ca-plumbing-septic-services).
 
 ## Frequently Asked Questions
 

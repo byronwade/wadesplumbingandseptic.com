@@ -41,6 +41,11 @@ import {
 	publicFactRows,
 	townAssistantFaqs,
 } from "@/lib/public-facts"
+import {
+	factsPageQuickFacts,
+	leaksAndLogicHubQuickFacts,
+	quickFactsMarkdown,
+} from "@/lib/quick-reference"
 import { quoteEmailConfigured } from "@/lib/quote-request"
 import { crawlerDisallow } from "@/lib/robots"
 import {
@@ -167,9 +172,14 @@ function markdownForFacts(): MarkdownPage {
 	const rows = publicFactRows()
 		.map((row) => `- **${row.term}:** ${row.detail}`)
 		.join("\n")
+	const keyFacts = factsPageQuickFacts
+		.map((block) => quickFactsMarkdown(block))
+		.join("\n\n")
 	const body = `${factsPageDescription}
 
 ${rows}
+
+${keyFacts}
 
 ${faqMarkdown(factsFaqs())}
 `
@@ -427,11 +437,16 @@ function markdownForLeaksAndLogic(): MarkdownPage {
 			].join("\n"),
 		)
 		.join("\n")
+	const keyFacts = leaksAndLogicHubQuickFacts
+		.map((block) => quickFactsMarkdown(block))
+		.join("\n\n")
 	const body = `${leaksAndLogicHub.description}
 
 Channel: [${leaksAndLogicChannel.name}](${leaksAndLogicChannel.url})
 
 ${items}
+
+${keyFacts}
 `
 	return wrapPage(leaksAndLogicHub.title, LEAKS_AND_LOGIC_PATH, body)
 }

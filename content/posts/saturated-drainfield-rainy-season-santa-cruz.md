@@ -32,7 +32,7 @@ A drainfield (also called a leach field) treats wastewater by letting it soak in
 - Do not have the tank pumped while the drainfield is flooded or saturated.
 - Surfacing wastewater, whole-house slow drains, or odors that remain after the rain stops are reasons to have the system evaluated.
 
-The yard-walk checklist lives in our [rainy season septic and drain prep guide](/rainy-season-septic-and-drain-prep-santa-cruz). This post covers why saturation happens, how to tell a wet field from a failing one, and when a new or replacement system needs an engineer and a county permit.
+The yard-walk checklist lives in our [rainy season septic and drain prep guide](/rainy-season-septic-and-drain-prep-santa-cruz). This post covers why saturation happens, how to tell a wet field from a failing one, and when a new or replacement system needs an engineer and a county permit. A long atmospheric river that loads the field from above while groundwater rises is in [atmospheric river drainfield saturation](/atmospheric-river-drainfield-saturation-santa-cruz).
 
 ## Why a wet drainfield struggles
 

@@ -56,6 +56,10 @@ const newPostSlugs = [
 	"why-does-my-sink-smell-like-sewer",
 	"frozen-pipes-why-they-burst-where-theres-no-ice",
 	"pex-pinhole-leaks-why-a-second-leak-shows-up",
+	"san-lorenzo-valley-redwood-roots-septic-sewer",
+	"atmospheric-river-drainfield-saturation-santa-cruz",
+	"capitola-aptos-salt-air-tankless-plumbing",
+	"watsonville-pajaro-valley-clay-sewer-lines",
 ]
 
 test("faqSectionBody reads FAQ and Frequently asked questions headings", () => {

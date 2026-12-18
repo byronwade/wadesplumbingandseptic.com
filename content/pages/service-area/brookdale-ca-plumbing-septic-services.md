@@ -59,7 +59,7 @@ On tight Brookdale canyon lots, perc tests and the design come from your enginee
 
 ## Winter saturation and nearby towns
 
-Winter storms test Brookdale hard. Saturated slopes can expose drainage weaknesses that look like plumbing failures. We help separate groundwater intrusion from a failed sewer lateral or a full tank. Nearby hubs: [Boulder Creek](/service-area/boulder-creek-ca-plumbing-septic-services) and [Ben Lomond](/service-area/ben-lomond-ca-plumbing-septic-services).
+Winter storms test Brookdale hard. Saturated slopes can expose drainage weaknesses that look like plumbing failures. We help separate groundwater intrusion from a failed sewer lateral or a full tank. Compact Brookdale canyon laterals under redwoods are in [San Lorenzo Valley redwood roots and hillside septic lines](/san-lorenzo-valley-redwood-roots-septic-sewer). Long atmospheric river rain that saturates a tight Brookdale field is in [atmospheric river drainfield saturation](/atmospheric-river-drainfield-saturation-santa-cruz). Nearby hubs: [Boulder Creek](/service-area/boulder-creek-ca-plumbing-septic-services) and [Ben Lomond](/service-area/ben-lomond-ca-plumbing-septic-services).
 
 ## Frequently Asked Questions
 

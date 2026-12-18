@@ -59,7 +59,7 @@ On Amesti Road and Pinto Lake lots, perc tests and the design come from your eng
 
 ## Pinto Lake neighbors and nearby towns
 
-The Central Coast Water Board Pinto Lake flyer is the local note for remaining tanks on the lake shore, not a countywide rule. Nearby hubs: [Watsonville](/service-area/watsonville-ca-plumbing-septic-services), [Freedom](/service-area/freedom-ca-plumbing-septic-services), [Las Lomas](/service-area/las-lomas-ca-plumbing-septic-services), and [Interlaken](/service-area/interlaken-ca-plumbing-septic-services).
+The Central Coast Water Board Pinto Lake flyer is the local note for remaining tanks on the lake shore, not a countywide rule. Clay and perched groundwater around Pinto Lake laterals are in [Watsonville and Pajaro Valley clay soil and older sewer lines](/watsonville-pajaro-valley-clay-sewer-lines). Nearby hubs: [Watsonville](/service-area/watsonville-ca-plumbing-septic-services), [Freedom](/service-area/freedom-ca-plumbing-septic-services), [Las Lomas](/service-area/las-lomas-ca-plumbing-septic-services), and [Interlaken](/service-area/interlaken-ca-plumbing-septic-services).
 
 ## Frequently Asked Questions
 

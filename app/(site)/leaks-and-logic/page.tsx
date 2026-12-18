@@ -5,6 +5,7 @@ import Link from "next/link"
 import { ContactCta } from "@/components/contact-cta"
 import { ContentHero } from "@/components/content-hero"
 import { JsonLd } from "@/components/json-ld"
+import { QuickReferenceStack } from "@/components/quick-reference"
 import { TipsSignupSlot } from "@/components/tips-signup-slot"
 import {
 	LEAKS_AND_LOGIC_PATH,
@@ -15,6 +16,7 @@ import {
 	leaksAndLogicThumbnailUrl,
 	leaksAndLogicWatchUrl,
 } from "@/lib/leaks-and-logic"
+import { leaksAndLogicHubQuickFacts } from "@/lib/quick-reference"
 import {
 	breadcrumbJsonLd,
 	buildPageMetadata,
@@ -138,6 +140,12 @@ export default function LeaksAndLogicPage({
 					})}
 				</ul>
 			</section>
+
+			<QuickReferenceStack
+				blocks={leaksAndLogicHubQuickFacts}
+				heading="Quick reference"
+				intro="Citeable facts from the three Leaks & Logic video articles. General information only. Lawsuit claims stay attributed allegations."
+			/>
 
 			<TipsSignupSlot
 				pathname={LEAKS_AND_LOGIC_PATH}

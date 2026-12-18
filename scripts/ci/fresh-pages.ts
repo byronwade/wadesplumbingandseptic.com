@@ -17,6 +17,10 @@ export const freshPagePathnames = [
 	"/service-area/scotts-valley/drain-cleaning",
 	"/service-area/santa-cruz/water-heater-installation",
 	"/service-area/scotts-valley/water-heater-installation",
+	"/san-lorenzo-valley-redwood-roots-septic-sewer",
+	"/atmospheric-river-drainfield-saturation-santa-cruz",
+	"/capitola-aptos-salt-air-tankless-plumbing",
+	"/watsonville-pajaro-valley-clay-sewer-lines",
 ] as const
 
 export const minFreshPageInbound = 2

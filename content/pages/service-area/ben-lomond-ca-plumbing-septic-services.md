@@ -55,7 +55,7 @@ Nearly every Ben Lomond parcel relies on onsite wastewater. Percolation changes 
 - [Septic system installation](/service-offerings/septic-system-installation) for new or replacement systems
 - [Engineered septic installation](/service-offerings/engineered-septic-system-installation) when slope, setbacks, or poor percolation limit standard trenches
 
-On Highway 9 canyon lots, perc tests and the design come from your engineer. Wade's installs to that permitted Ben Lomond plan and does not pump tanks. Bedroom and ADU changes are in [adding an ADU on a Santa Cruz County septic](/adding-adu-bedroom-septic-santa-cruz). Saturated winter fields are in [saturated drainfield care](/saturated-drainfield-rainy-season-santa-cruz).
+On Highway 9 canyon lots, perc tests and the design come from your engineer. Wade's installs to that permitted Ben Lomond plan and does not pump tanks. Bedroom and ADU changes are in [adding an ADU on a Santa Cruz County septic](/adding-adu-bedroom-septic-santa-cruz). Saturated winter fields are in [saturated drainfield care](/saturated-drainfield-rainy-season-santa-cruz). Redwood roots and hillside laterals near the shop are in [San Lorenzo Valley redwood roots and hillside septic lines](/san-lorenzo-valley-redwood-roots-septic-sewer). Highway 9 winter saturation that can look like a failed Ben Lomond field is in [atmospheric river drainfield saturation](/atmospheric-river-drainfield-saturation-santa-cruz).
 
 ## Access, freeze, and nearby towns
 

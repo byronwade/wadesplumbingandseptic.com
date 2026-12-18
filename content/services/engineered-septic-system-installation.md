@@ -46,7 +46,8 @@ Call when you are dealing with:
 
 - A failed or noncompliant conventional system that cannot be replaced in kind
 - A vacant lot or rebuild that will not perk for a standard leach field. See [perc tests and site evaluation](/perc-test-site-evaluation-santa-cruz-septic).
-- Surfacing effluent, odors after laundry, or backups tied to a stressed drainfield. See [saturated drainfield care](/saturated-drainfield-rainy-season-santa-cruz).
+- Surfacing effluent, odors after laundry, or backups tied to a stressed drainfield. See [saturated drainfield care](/saturated-drainfield-rainy-season-santa-cruz) and [atmospheric river drainfield saturation](/atmospheric-river-drainfield-saturation-santa-cruz).
+- Redwood roots and steep San Lorenzo Valley lots. See [San Lorenzo Valley redwood roots and hillside septic lines](/san-lorenzo-valley-redwood-roots-septic-sewer).
 - An ADU, bedroom addition, or higher occupancy that outgrows the old system. See [adding an ADU on a Santa Cruz County septic](/adding-adu-bedroom-septic-santa-cruz).
 - Steep San Lorenzo Valley or foothill parcels with limited usable area
 - A sale that requires a path to a permitted system

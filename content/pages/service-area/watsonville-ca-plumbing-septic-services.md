@@ -63,7 +63,7 @@ Perc tests and the design come from your engineer or another qualified professio
 
 The Pajaro River basin and local aquifer mean high groundwater in wet winters. Yards that drain poorly stress septic drainfields and can push hydrostatic pressure against slab plumbing. A wet basement or crawl space is a [sump pump](/service-offerings/sump-pump-installation) look. Sump discharge belongs off the leach field. Summer irrigation season flips the stress: heavy outdoor use exposes weak hose bibs and aging sprinkler tie-ins. Agricultural dust and debris find their way into outdoor cleanouts on properties bordering fields.
 
-For rental and multi-family housing near downtown, high tenant turnover accelerates wear on water heaters and kitchen drains. We prioritize durable repairs where it makes sense. Rainy-season field care is in [saturated drainfield care](/saturated-drainfield-rainy-season-santa-cruz).
+For rental and multi-family housing near downtown, high tenant turnover accelerates wear on water heaters and kitchen drains. We prioritize durable repairs where it makes sense. Rainy-season field care is in [saturated drainfield care](/saturated-drainfield-rainy-season-santa-cruz). Pajaro Valley clay that shifts older Watsonville laterals is in [Watsonville and Pajaro Valley clay soil and older sewer lines](/watsonville-pajaro-valley-clay-sewer-lines).
 
 ## Frequently Asked Questions
 

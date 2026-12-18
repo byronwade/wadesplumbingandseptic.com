@@ -24,7 +24,7 @@ Typical tankless work includes:
 - Checking the gas line size, vent path, and cold-water supply before the old heater comes out
 - Permit, seismic, and expansion-tank items that still apply to the house, even when the new unit hangs on the wall
 
-Tank and tankless both sit on the parent [water heater installation](/service-offerings/water-heater-installation) page for strapping, expansion tanks, and the visit order. Homeowner sizing, hardness, and gas-line detail is in [tankless water heaters in Santa Cruz County](/tankless-water-heater-santa-cruz-homes). If you are deciding whether the tank can still be repaired, start with [repair versus replace a water heater](/compare/repair-vs-replace-water-heater). House-side gas piping is [gas line repair](/service-offerings/gas-line-repair).
+Tank and tankless both sit on the parent [water heater installation](/service-offerings/water-heater-installation) page for strapping, expansion tanks, and the visit order. Homeowner sizing, hardness, and gas-line detail is in [tankless water heaters in Santa Cruz County](/tankless-water-heater-santa-cruz-homes). Coastal salt air on outdoor cabinets, vents, and hose bibs is in [Capitola and Aptos salt air on outdoor tankless heaters](/capitola-aptos-salt-air-tankless-plumbing). If you are deciding whether the tank can still be repaired, start with [repair versus replace a water heater](/compare/repair-vs-replace-water-heater). House-side gas piping is [gas line repair](/service-offerings/gas-line-repair).
 
 ## When tankless is the right fix, and when it is not
 
