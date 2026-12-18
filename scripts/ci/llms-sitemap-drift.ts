@@ -282,15 +282,28 @@ Source: ${siteConfig.url}/service-offerings/drain-cleaning`,
 			)
 	}
 
-	const omittedFromLlms = [
+	const listedCompanyPages = [
 		"/rebates",
 		"/careers",
+		"/careers/licensed-plumber",
+		"/careers/septic-system-installer",
+		"/careers/customer-service-representative",
 		"/privacy-policy",
 		"/terms-of-service",
 	]
-	for (const path of omittedFromLlms) {
+	problems.push(
+		...missingFrom(
+			"llms.txt missing company page",
+			listedCompanyPages,
+			llmsHtmlPaths,
+		),
+	)
+	const { RANKED_ARCHIVE_PATHNAMES } = await import("../../lib/seo")
+	for (const path of RANKED_ARCHIVE_PATHNAMES) {
+		if (sitemapPaths.has(path))
+			problems.push(`sitemap includes thin ranking view ${path}`)
 		if (llmsHtmlPaths.has(path) || llmsPaths.has(path))
-			problems.push(`llms.txt names omitted URL ${path}`)
+			problems.push(`llms.txt names thin ranking view ${path}`)
 	}
 
 	const pumpingPaths = [
@@ -345,11 +358,7 @@ Source: ${siteConfig.url}/service-offerings/drain-cleaning`,
 		if (isStaticSitePath(htmlPath) || isStaticSitePath(path)) continue
 		if (!sitemapPaths.has(htmlPath))
 			problems.push(`llms.txt names a URL that is not in the sitemap: ${path}`)
-		if (
-			htmlPath.startsWith("/services/") &&
-			htmlPath !== "/services/popular" &&
-			htmlPath !== "/services/trending"
-		)
+		if (htmlPath.startsWith("/services/"))
 			problems.push(
 				`llms.txt names a /services alias instead of the canonical URL: ${path}`,
 			)

@@ -8,7 +8,7 @@ order: 34
 image: >-
   /images/wordpress/a-detailed-view-of-a-leaking-water-pipe-in-a-lush-green-garden-setting-b8ce2d.webp
 imageAlt: Leaking water pipe outdoors
-updated: "2026-12-11"
+updated: "2026-12-18"
 ---
 
 Wade's Plumbing & Septic smoke-tests drain and sewer lines for Santa Cruz County homes, including [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services), [Capitola](/service-area/capitola-ca-plumbing-septic-services), [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services), [Watsonville](/service-area/watsonville-ca-plumbing-septic-services), and [Aptos](/service-area/aptos-ca-plumbing-septic-services), plus selected nearby foothill addresses. Coverage in [Los Gatos](/service-area/los-gatos-ca-plumbing-septic-services) and [Saratoga](/service-area/saratoga-ca-plumbing-septic-services) is address-specific (generally west of Highway 101). Call with the street address to confirm. We use the test when odors or infiltration cannot be seen from a cleanout or camera pass alone. Quotes are free, and the price is a flat rate quoted on site.
@@ -25,7 +25,7 @@ Typical smoke-test work includes:
 - Pairing the test with a camera when the opening still needs a look inside the pipe
 - Writing what we found so the repair is a known opening, not a guess after [drain cleaning](/service-offerings/drain-cleaning)
 
-A camera still belongs on the visit when we need to see inside the pipe. See [sewer camera inspection](/service-offerings/sewer-camera-inspection) and [video inspections](/service-offerings/video-inspections). Smoke finds openings. A camera shows what is inside the pipe. Many odor jobs use both.
+A camera still belongs on the visit when we need to see inside the pipe. See [sewer camera inspection](/service-offerings/sewer-camera-inspection) and [video inspections](/service-offerings/video-inspections). Smoke finds openings. A camera shows what is inside the pipe. Many odor jobs use both. A sink that drains but still smells like sewer is in [why does my sink smell like sewer](/why-does-my-sink-smell-like-sewer), part of [Leaks & Logic](/leaks-and-logic).
 
 Santa Cruz County Public Works says owners are responsible for fixing inflow or infiltration of extraneous water on the private lateral. County stormwater pages remind residents that sewers and storm drains are two systems: sanitary sewage goes to treatment, stormwater goes untreated to creeks and the bay. Connecting the two is a defect we will flag.
 

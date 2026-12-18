@@ -139,6 +139,18 @@ test("llms.txt header, facts rows, about page, homepage, and LocalBusiness schem
 	assert.equal(facts.License, siteConfig.licenses)
 	assert.equal(facts.Pricing, siteConfig.pricing)
 	assert.equal(facts["What we do"], siteConfig.description)
+	assert.ok(
+		String(facts["Leaks & Logic"]).includes(
+			"https://www.youtube.com/channel/UCF9VyM1_XVkYiZ0eK-QRd5Q",
+		),
+		"facts must name the Leaks & Logic YouTube channel",
+	)
+	assert.ok(
+		String(facts["Leaks & Logic"]).includes(
+			`${siteConfig.url}/leaks-and-logic`,
+		),
+		"facts must name the Leaks & Logic guides URL",
+	)
 
 	const about = fs.readFileSync("content/pages/about-us.md", "utf8")
 	assert.ok(about.includes(siteConfig.name), "about-us missing business name")
@@ -214,6 +226,13 @@ test("schema hours are derived from the same hours shown on the site", () => {
 			siteConfig.social.linkedin,
 		],
 		"LocalBusiness sameAs must list only confirmed profiles",
+	)
+	assert.equal(
+		localBusinessJsonLd().sameAs.some((url: string) =>
+			url.includes("youtube.com"),
+		),
+		false,
+		"LocalBusiness sameAs must not include the Leaks & Logic YouTube channel",
 	)
 })
 
@@ -340,6 +359,7 @@ const summaryLines = [
 	`Google Business Profile: ${siteConfig.googleBusinessUrl}`,
 	`Google reviews: ${siteConfig.googleReviewUrl}`,
 	`Facts: ${siteConfig.url}${factsPagePath}`,
+	`Leaks & Logic: ${siteConfig.url}/leaks-and-logic`,
 	`License: ${siteConfig.licenses}`,
 	"Markdown copies: same URL with .md appended (home is /index.md)",
 	`Base URL: ${siteConfig.url}/`,
@@ -371,10 +391,19 @@ test("llms-full.txt carries the summary, every service and the key pages", async
 	assert.equal(hubLines[0], `# ${siteConfig.name}`)
 	for (const line of summaryLines)
 		assert.ok(
-			hubLines.slice(0, 25).includes(line),
+			hubLines.slice(0, 30).includes(line),
 			`llms-full.txt summary: ${line}`,
 		)
 	assert.ok(corpus.hub.includes(`Source: ${siteConfig.url}${factsPagePath}`))
+	assert.ok(
+		corpus.hub.includes(`Leaks & Logic: ${siteConfig.url}/leaks-and-logic`),
+	)
+	assert.ok(
+		corpus.hub.includes(
+			"https://www.youtube.com/channel/UCF9VyM1_XVkYiZ0eK-QRd5Q",
+		),
+		"llms-full hub must name the Leaks & Logic YouTube channel",
+	)
 	assert.ok(corpus.hub.includes(`Business: ${siteConfig.name}`))
 	assert.ok(corpus.hub.includes(`License: ${siteConfig.licenses}`))
 	assert.ok(corpus.hub.includes("# Full-text files"))
@@ -409,14 +438,19 @@ test("llms-full.txt carries the summary, every service and the key pages", async
 			body.includes(`Source: ${siteConfig.url}${pathname}`),
 			`llms-full category archive: ${pathname}`,
 		)
-	for (const slug of [
-		"promotions",
-		"rebates",
-		"careers",
-		"privacy-policy",
-		"terms-of-service",
-	])
+	for (const slug of ["promotions", "privacy-policy", "terms-of-service"])
 		assert.ok(!lines.includes(`Source: ${siteConfig.url}/${slug}`), slug)
+	for (const pathname of [
+		"/rebates",
+		"/careers",
+		"/careers/licensed-plumber",
+		"/careers/septic-system-installer",
+		"/careers/customer-service-representative",
+	])
+		assert.ok(
+			body.includes(`Source: ${siteConfig.url}${pathname}`),
+			`llms-full about: ${pathname}`,
+		)
 	assert.ok(body.includes("# Glossary"))
 	assert.ok(body.includes(`Source: ${siteConfig.url}/glossary`))
 	const { getAllGlossaryEntries, glossaryTermPath } =
@@ -852,7 +886,7 @@ test("sitemap and static App Router pages are not shadowed by redirects", async 
 	const paths = new Set(
 		(await buildSitemapEntries()).map((entry) => new URL(entry.url).pathname),
 	)
-	// Ranked archives are real pages even though the sitemap omits them.
+	// Ranked archives are real browsing pages. Sitemap omits them as noindex.
 	for (const file of sourceFiles(["app"], /^page\.[jt]sx?$/)) {
 		const segments = path
 			.relative("app", path.dirname(file))

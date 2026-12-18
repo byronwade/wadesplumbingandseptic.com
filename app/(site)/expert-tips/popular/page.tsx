@@ -11,8 +11,8 @@ import { buttonVariants } from "@/components/ui/button-variants"
 import { getCollection } from "@/lib/content"
 import {
 	breadcrumbJsonLd,
-	buildPageMetadata,
 	rankedArchiveBreadcrumbs,
+	rankedArchiveMetadata,
 	rankedArchiveTitle,
 } from "@/lib/seo"
 import { cn } from "@/lib/utils"
@@ -20,7 +20,7 @@ import { cn } from "@/lib/utils"
 const archiveTitle = rankedArchiveTitle("tips", "popular")
 const breadcrumbs = rankedArchiveBreadcrumbs("tips", "popular")
 
-export const metadata: Metadata = buildPageMetadata({
+export const metadata: Metadata = rankedArchiveMetadata({
 	title: "Most Popular Expert Tips",
 	description:
 		"Santa Cruz County homeowner guides with the most unique readers from Wade's plumbing and septic library. Quotes are free.",

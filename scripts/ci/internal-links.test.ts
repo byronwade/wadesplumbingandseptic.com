@@ -599,3 +599,27 @@ test("live town hub titles stay mixed plumbing and septic for related rails", ()
 		)
 	}
 })
+
+test("matching service pages link to Leaks & Logic video guides", () => {
+	const cases: Array<[file: string, href: string]> = [
+		["smoke-tests.md", "/why-does-my-sink-smell-like-sewer"],
+		["drain-cleaning.md", "/why-does-my-sink-smell-like-sewer"],
+		["leak-detection.md", "/pex-pinhole-leaks-why-a-second-leak-shows-up"],
+		[
+			"pipe-repair-and-replacement.md",
+			"/pex-pinhole-leaks-why-a-second-leak-shows-up",
+		],
+		[
+			"pipe-repair-and-replacement.md",
+			"/frozen-pipes-why-they-burst-where-theres-no-ice",
+		],
+	]
+	for (const [file, href] of cases) {
+		const body = markdownBody(path.join(servicesDir, file))
+		assert.ok(body.includes(`](${href})`), `${file} missing ${href}`)
+		assert.ok(
+			body.includes("](/leaks-and-logic)"),
+			`${file} missing Leaks & Logic hub link`,
+		)
+	}
+})

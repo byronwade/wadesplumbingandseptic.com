@@ -319,14 +319,34 @@ test("llms.txt file lists point at markdown copies", async () => {
 			`/category/${slug}.md`,
 		)
 	}
-	assert.equal(
+	assert.ok(
 		body.includes(markdownPageUrl("/rebates")),
-		false,
-		"rebates stay out of llms.txt until current programs are confirmed",
+		"rebates should be listed in llms.txt",
 	)
-	assert.equal(body.includes(markdownPageUrl("/careers")), false)
-	assert.equal(body.includes(markdownPageUrl("/privacy-policy")), false)
-	assert.equal(body.includes(markdownPageUrl("/terms-of-service")), false)
+	assert.ok(
+		body.includes(markdownPageUrl("/careers")),
+		"careers should be listed in llms.txt",
+	)
+	assert.ok(
+		body.includes(markdownPageUrl("/careers/licensed-plumber")),
+		"licensed plumber job should be listed in llms.txt",
+	)
+	assert.ok(
+		body.includes(markdownPageUrl("/privacy-policy")),
+		"privacy policy should be listed in llms.txt",
+	)
+	assert.ok(
+		body.includes(markdownPageUrl("/terms-of-service")),
+		"terms of service should be listed in llms.txt",
+	)
+	const { RANKED_ARCHIVE_PATHNAMES } = await import("../../lib/seo")
+	for (const pathname of RANKED_ARCHIVE_PATHNAMES) {
+		assert.equal(
+			body.includes(markdownPageUrl(pathname)),
+			false,
+			`${pathname} is a thin ranking view and stays out of llms.txt`,
+		)
+	}
 })
 
 test("glossary term narrative keeps local copy and drops related lists", async () => {

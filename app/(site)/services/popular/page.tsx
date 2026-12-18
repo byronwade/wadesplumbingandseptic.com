@@ -9,8 +9,8 @@ import { RankedContentArchive } from "@/components/ranked-content-archive"
 import { buttonVariants } from "@/components/ui/button-variants"
 import {
 	breadcrumbJsonLd,
-	buildPageMetadata,
 	rankedArchiveBreadcrumbs,
+	rankedArchiveMetadata,
 	rankedArchiveTitle,
 } from "@/lib/seo"
 import { cn } from "@/lib/utils"
@@ -18,7 +18,7 @@ import { cn } from "@/lib/utils"
 const archiveTitle = rankedArchiveTitle("services", "popular")
 const breadcrumbs = rankedArchiveBreadcrumbs("services", "popular")
 
-export const metadata: Metadata = buildPageMetadata({
+export const metadata: Metadata = rankedArchiveMetadata({
 	title: "Most Popular Plumbing & Septic Services",
 	description:
 		"Santa Cruz County plumbing and septic services with the most unique page views from homeowners researching Wade's. Quotes are free.",

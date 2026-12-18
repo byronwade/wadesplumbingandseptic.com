@@ -21,6 +21,7 @@ import {
 	buildPageMetadata,
 	companyFactsJsonLd,
 	faqPageJsonLd,
+	founderPersonJsonLd,
 	webPageJsonLd,
 } from "@/lib/seo"
 import { siteConfig } from "@/lib/site"
@@ -96,6 +97,7 @@ export default function FactsPage() {
 						{ name: "Company Facts", path: factsPagePath },
 					]),
 					companyFactsJsonLd(),
+					founderPersonJsonLd(),
 					faqPageJsonLd(faqs),
 				]}
 			/>
