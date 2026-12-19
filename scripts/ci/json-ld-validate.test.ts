@@ -2,6 +2,8 @@ import assert from "node:assert/strict"
 import { readFileSync } from "node:fs"
 import test from "node:test"
 
+import matter from "gray-matter"
+
 import { faqs } from "../../lib/home-content"
 import {
 	knowsAboutNames,
@@ -487,6 +489,34 @@ test("P-trap walkthrough VideoObject uses PT24M37S and the shared business @id",
 	)
 })
 
+test("Frozen pipes v2 VideoObject uses PT14M10S and the shared business @id", () => {
+	const frozen = leaksAndLogicEpisodes.find(
+		(episode) =>
+			episode.slug === "frozen-pipes-why-they-burst-where-theres-no-ice",
+	)
+	assert.ok(frozen)
+	const jsonLd = videoObjectJsonLd({ slug: frozen.slug }, frozen.video)
+	assert.equal(jsonLd.duration, "PT14M10S")
+	assert.equal(jsonLd.uploadDate, "2026-12-19T12:47:24+00:00")
+	assert.equal(jsonLd.contentUrl, "https://www.youtube.com/watch?v=6vpSebms0B0")
+	assert.equal(jsonLd.embedUrl, "https://www.youtube.com/embed/6vpSebms0B0")
+	assert.equal(
+		jsonLd.thumbnailUrl[0],
+		"https://i.ytimg.com/vi/6vpSebms0B0/maxresdefault.jpg",
+	)
+	assert.equal(jsonLd.publisher["@id"], businessId)
+	assert.deepEqual(jsonLdRequiredFieldIssues(jsonLd), [])
+	assert.deepEqual(jsonLdTypeIssues(jsonLd), [])
+	assert.equal(
+		jsonLd.hasPart[1]?.url,
+		"https://www.youtube.com/watch?v=6vpSebms0B0&t=361s",
+	)
+	assert.equal(
+		jsonLd.hasPart[2]?.url,
+		"https://www.youtube.com/watch?v=6vpSebms0B0&t=726s",
+	)
+})
+
 test("Leaks & Logic VideoObjects share /#business and required video fields", () => {
 	assert.equal(leaksAndLogicEpisodes.length, 3)
 	for (const episode of leaksAndLogicEpisodes) {
@@ -513,6 +543,53 @@ test("Leaks & Logic VideoObjects share /#business and required video fields", ()
 		assert.deepEqual(jsonLdRequiredFieldIssues(jsonLd), [])
 		assert.deepEqual(jsonLdTypeIssues(jsonLd), [])
 		assert.doesNotMatch(jsonLd.name, /master plumber/i)
+	}
+
+	const bySlug = Object.fromEntries(
+		leaksAndLogicEpisodes.map((episode) => [episode.slug, episode.video]),
+	)
+	assert.equal(bySlug["why-does-my-sink-smell-like-sewer"]?.id, "X7WK43rkMis")
+	assert.equal(
+		bySlug["why-does-my-sink-smell-like-sewer"]?.duration,
+		"PT24M37S",
+	)
+	assert.equal(
+		bySlug["frozen-pipes-why-they-burst-where-theres-no-ice"]?.id,
+		"6vpSebms0B0",
+	)
+	assert.equal(
+		bySlug["frozen-pipes-why-they-burst-where-theres-no-ice"]?.duration,
+		"PT14M10S",
+	)
+	assert.equal(
+		bySlug["frozen-pipes-why-they-burst-where-theres-no-ice"]?.uploadDate,
+		"2026-12-19T12:47:24+00:00",
+	)
+	assert.equal(
+		bySlug["pex-pinhole-leaks-why-a-second-leak-shows-up"]?.id,
+		"UlqhvQU4y0o",
+	)
+	assert.equal(
+		bySlug["pex-pinhole-leaks-why-a-second-leak-shows-up"]?.duration,
+		"PT28M50S",
+	)
+})
+
+test("Leaks & Logic episode catalog matches post video frontmatter", () => {
+	for (const episode of leaksAndLogicEpisodes) {
+		const raw = readFileSync(`content/posts/${episode.slug}.md`, "utf8")
+		const { data } = matter(raw)
+		const video = parsePostVideo(data.video)
+		assert.ok(video, episode.slug)
+		assert.equal(video.id, episode.video.id)
+		assert.equal(video.duration, episode.video.duration)
+		assert.equal(video.uploadDate, episode.video.uploadDate)
+		assert.deepEqual(video.clips, episode.video.clips)
+		assert.ok(
+			raw.includes(`https://www.youtube.com/watch?v=${episode.video.id}`),
+			`${episode.slug} missing matching YouTube watch URL`,
+		)
+		assert.doesNotMatch(raw, /QiTK1oCUnjQ/)
 	}
 })
 

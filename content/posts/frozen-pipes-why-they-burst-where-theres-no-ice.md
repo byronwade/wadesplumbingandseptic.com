@@ -5,7 +5,7 @@ description: >-
   Byron Wade follows the freeze from the first ice to the shutoff.
 category: Plumbing Tips
 date: "2026-12-17"
-updated: "2026-12-18"
+updated: "2026-12-19"
 tags:
   - plumbing tips
   - frozen pipes
@@ -15,27 +15,27 @@ tags:
 image: /images/work/new-construction-rough-in.webp
 imageAlt: Exposed residential supply piping during a plumbing project
 video:
-  id: QiTK1oCUnjQ
+  id: 6vpSebms0B0
   name: "Frozen Pipes: Why They Burst Where There's No Ice, and Leak After the Thaw"
   description: >-
     A leak can show up on a warmer day after a hard freeze. Plumber Byron Wade
     follows one water line: what the first ice does, why a split often runs the
     long way, and why the water waits for the thaw.
-  uploadDate: "2026-12-16"
-  duration: PT15M47S
+  uploadDate: "2026-12-19T12:47:24+00:00"
+  duration: PT14M10S
   creator: Byron Wade
   channelName: Leaks & Logic
   channelUrl: https://www.youtube.com/@LeaksAndLogic
   clips:
     - name: Why did it leak on the warmer day?
       startOffset: 0
-      endOffset: 68
+      endOffset: 62
     - name: Which faucet would you open?
-      startOffset: 403
-      endOffset: 493
+      startOffset: 361
+      endOffset: 442
     - name: The leak waits for the thaw
-      startOffset: 818
-      endOffset: 947
+      startOffset: 726
+      endOffset: 850
 ---
 
 Say you call because water is coming through the kitchen ceiling. It was twelve degrees yesterday morning and the house was fine. Today it is warming up and now you have a leak. When did the pipe actually break?
@@ -113,7 +113,7 @@ Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM (closed Saturday and Sund
 
 ## Sources
 
-- Byron Wade, [Frozen Pipes: Why They Burst Where There's No Ice, and Leak After the Thaw](https://www.youtube.com/watch?v=QiTK1oCUnjQ), Leaks & Logic
+- Byron Wade, [Frozen Pipes: Why They Burst Where There's No Ice, and Leak After the Thaw](https://www.youtube.com/watch?v=6vpSebms0B0), Leaks & Logic
 
 ## Request a free quote
 

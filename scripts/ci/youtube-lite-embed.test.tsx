@@ -98,6 +98,10 @@ test("video helpers build watch, embed, nocookie, and thumbnail URLs", () => {
 		youtubeWalkthroughCaption("PT15M47S"),
 		"Watch the full 15 minute walkthrough on",
 	)
+	assert.equal(
+		youtubeWalkthroughCaption("PT14M10S"),
+		"Watch the full 14 minute walkthrough on",
+	)
 })
 
 test("article transcript split keeps the walkthrough out of the body", () => {

@@ -260,6 +260,17 @@ test("markdown copies exist for every sitemap HTML page", async () => {
 	)
 	assert.ok(pTrapPost.body.includes("[P-trap]("))
 	assert.ok(pTrapPost.body.includes("[plumbing trap]("))
+
+	const frozenPipesPost = await markdownForPathname(
+		"/frozen-pipes-why-they-burst-where-theres-no-ice",
+	)
+	assert.ok(frozenPipesPost)
+	assert.ok(
+		frozenPipesPost.body.includes(
+			"https://www.youtube.com/watch?v=6vpSebms0B0",
+		),
+	)
+	assert.doesNotMatch(frozenPipesPost.body, /QiTK1oCUnjQ/)
 })
 
 test("llms.txt file lists point at markdown copies", async () => {

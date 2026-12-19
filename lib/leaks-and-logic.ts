@@ -46,9 +46,8 @@ function clips(
 
 /**
  * Public Leaks & Logic walkthroughs hosted on this site. VideoObject
- * `uploadDate` values come from the live YouTube watch pages. Frozen pipes
- * and PEX dates are calendar days only; the watch HTML did not expose a
- * reliable clock time.
+ * `uploadDate` values come from the live YouTube watch pages. PEX is a
+ * calendar day only; the watch HTML did not expose a reliable clock time.
  */
 export const leaksAndLogicEpisodes: readonly LeaksAndLogicEpisode[] = [
 	{
@@ -77,17 +76,17 @@ export const leaksAndLogicEpisodes: readonly LeaksAndLogicEpisode[] = [
 		summary:
 			"A pipe can split where the water is still liquid, then leak after the thaw. Follow one line from the first ice to the shutoff.",
 		video: {
-			id: "QiTK1oCUnjQ",
+			id: "6vpSebms0B0",
 			name: "Frozen Pipes: Why They Burst Where There's No Ice, and Leak After the Thaw",
 			description:
 				"A leak can show up on a warmer day after a hard freeze. Plumber Byron Wade follows one water line: what the first ice does, why a split often runs the long way, and why the water waits for the thaw.",
-			uploadDate: "2026-12-16",
-			duration: "PT15M47S",
+			uploadDate: "2026-12-19T12:47:24+00:00",
+			duration: "PT14M10S",
 			...channelFields,
 			clips: clips([
-				["Why did it leak on the warmer day?", 0, 68],
-				["Which faucet would you open?", 403, 493],
-				["The leak waits for the thaw", 818, 947],
+				["Why did it leak on the warmer day?", 0, 62],
+				["Which faucet would you open?", 361, 442],
+				["The leak waits for the thaw", 726, 850],
 			]),
 		},
 	},
