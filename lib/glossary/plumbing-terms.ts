@@ -248,6 +248,13 @@ export const plumbingTerms: GlossaryTerm[] = [
 			"Many Santa Cruz County water districts use pressure reducing stations, creating closed systems on hillside streets in Scotts Valley and the Westside. Water heater replacements in garages and interior closets should include expansion tank evaluation.",
 		homeownerTip:
 			"If your T and P valve drips only when the heater runs, ask about expansion tank condition before replacing the valve.",
+		relatedGuides: [
+			{
+				href: "/how-a-pressure-reducing-valve-works",
+				title: "How a Pressure-Reducing Valve Works",
+				lead: "A pressure-reducing valve can turn the house into a sealed container. The walkthrough of that problem, and the overnight test, is in",
+			},
+		],
 		relatedServiceSlugs: [
 			"water-heater-installation",
 			"water-line-repair-and-installation",
@@ -738,6 +745,13 @@ export const plumbingTerms: GlossaryTerm[] = [
 			"Hillside neighborhoods in Scotts Valley and the Santa Cruz Mountains see higher main pressure than low-lying coastal zones. PRVs in garage supply lines protect tankless heaters sensitive to inlet pressure swings.",
 		homeownerTip:
 			"If banging pipes or dripping relief valves appear after the city upgrades mains, have your PRV checked.",
+		relatedGuides: [
+			{
+				href: "/how-a-pressure-reducing-valve-works",
+				title: "How a Pressure-Reducing Valve Works",
+				lead: "For how the valve works, why code lets it fail open, and the overnight gauge test, see",
+			},
+		],
 		relatedServiceSlugs: [
 			"water-line-repair-and-installation",
 			"water-heater-installation",
@@ -952,6 +966,13 @@ export const plumbingTerms: GlossaryTerm[] = [
 			"Garage and closet water heaters common in Santa Cruz County must have properly routed T and P discharge to avoid scalding hazards near stored goods. Missing expansion tanks on closed systems cause nuisance dripping during heating cycles.",
 		homeownerTip:
 			"Never cap or plug the pipe from the T and P valve; call a plumber if it drips more than occasionally.",
+		relatedGuides: [
+			{
+				href: "/how-a-pressure-reducing-valve-works",
+				title: "How a Pressure-Reducing Valve Works",
+				lead: "A dripping relief valve is often doing its job when a pressure-reducing valve has sealed the house. That sequence is in",
+			},
+		],
 		relatedServiceSlugs: [
 			"water-heater-installation",
 			"water-line-repair-and-installation",

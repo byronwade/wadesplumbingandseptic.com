@@ -18,7 +18,7 @@ export const leaksAndLogicHub = {
 	title: "Leaks & Logic",
 	eyebrow: "YouTube education",
 	description:
-		"Leaks & Logic is plumber Byron Wade's YouTube series on traps, frozen pipes, and PEX leaks. Watch each video, then read the matching guide.",
+		"Leaks & Logic is plumber Byron Wade's YouTube series on traps, frozen pipes, PEX leaks, and water pressure. Watch each video, then read the matching guide.",
 } as const
 
 export type LeaksAndLogicEpisode = {
@@ -107,6 +107,33 @@ export const leaksAndLogicEpisodes: readonly LeaksAndLogicEpisode[] = [
 				["How a pipe wall changes", 108, 296],
 				["What justifies a repipe?", 1413, 1730],
 				["Ten leaks in one house are not ten houses", 1509, 1548],
+			]),
+		},
+	},
+	{
+		slug: "how-a-pressure-reducing-valve-works",
+		articleTitle: "How a Pressure-Reducing Valve Works",
+		summary:
+			"The water main can run at 150 psi. The house should see 80 or less. One valve stands in between, and it has no way to tell you when it quits.",
+		video: {
+			id: "LNaVrshPBxU",
+			name: "The Valve Between 150 PSI and Your House | How a Pressure-Reducing Valve Works",
+			description:
+				"The water main under your street can run at 150 PSI. Nothing in your house is supposed to see more than 80. Plumber Byron Wade explains how a pressure-reducing valve works, why the code lets it fail open, and the overnight test that tells you if yours is still doing its job.",
+			uploadDate: "2026-12-19T14:00:33+00:00",
+			duration: "PT14M8S",
+			...channelFields,
+			clips: clips([
+				["What's standing in between", 0, 30],
+				["Why the street runs so high", 30, 126],
+				["The two-thousand-year-old fix", 126, 211],
+				["A weight becomes a spring", 211, 298],
+				["Inside the valve", 298, 390],
+				["How it holds fifty", 390, 511],
+				["What the code says", 511, 611],
+				["The problem it creates", 611, 733],
+				["How they wear out", 733, 789],
+				["The one honest test", 789, 848],
 			]),
 		},
 	},

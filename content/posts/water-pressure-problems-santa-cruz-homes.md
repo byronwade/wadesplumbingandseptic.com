@@ -5,7 +5,7 @@ description: >-
   Santa Cruz County. A house-side regulator is often the owner's job.
 category: Plumbing Tips
 date: "2026-12-01"
-updated: "2026-12-05"
+updated: "2026-12-19"
 tags:
   - santa cruz county
   - water pressure
@@ -16,7 +16,7 @@ image: /images/work/precision-valve-installation.webp
 imageAlt: Pressure-reducing valve and copper piping on a residential plumbing wall
 ---
 
-If every faucet, shower, and toilet fill is weak, or the whole house feels too strong, that is a water pressure problem, not a single fixture. EPA WaterSense says water-using fixtures work best when incoming pressure is between 45 and 60 pounds per square inch (psi). You can check it with a gauge on a hose bib after every other fixture is off. Pressure much below 45 psi can mean a leak. Pressure much above that range is a reason to have a pressure-regulating valve (PRV) adjusted or installed. On Soquel Creek Water District and San Lorenzo Valley Water District accounts, that valve sits on the customer's side of the meter. Wade's Plumbing & Septic diagnoses house-side pressure problems, repairs piping, and installs or replaces regulators. Quotes are free.
+If every faucet, shower, and toilet fill is weak, or the whole house feels too strong, that is a water pressure problem, not a single fixture. EPA WaterSense says water-using fixtures work best when incoming pressure is between 45 and 60 pounds per square inch (psi). You can check it with a gauge on a hose bib after every other fixture is off. Pressure much below 45 psi can mean a leak. Pressure much above that range is a reason to have a pressure-regulating valve (PRV) adjusted or installed. On Soquel Creek Water District and San Lorenzo Valley Water District accounts, that valve sits on the customer's side of the meter. Wade's Plumbing & Septic diagnoses house-side pressure problems, repairs piping, and installs or replaces regulators. Quotes are free. For how the valve itself works, why code lets it fail open, and the overnight gauge test, see the [Leaks & Logic](/leaks-and-logic) guide [how a pressure-reducing valve works](/how-a-pressure-reducing-valve-works).
 
 ![Pressure-reducing valve on a residential water line](/images/work/precision-valve-installation.webp)
 

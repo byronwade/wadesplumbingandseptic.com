@@ -74,6 +74,35 @@ export const frozenPipesQuickFacts: QuickReferenceBlock = {
 	],
 }
 
+export const prvQuickFacts: QuickReferenceBlock = {
+	id: "prv",
+	heading: "Pressure-reducing valve: key facts",
+	intro:
+		"From plumber Byron Wade's Leaks & Logic walkthrough of a pressure-reducing valve. General information only, not a diagnosis of your house.",
+	rows: [
+		{
+			term: "Street versus house",
+			detail:
+				"The water main under the street can run at 150 psi, enough to push water 340 ft straight up. Nothing in the house is supposed to see more than 80.",
+		},
+		{
+			term: "80 is the ceiling, not the target",
+			detail:
+				"Where static pressure (nothing flowing, every faucet shut) tops 80 psi, the International Plumbing Code section 604.8 and the Uniform Plumbing Code section 608.2 require an approved pressure-reducing valve with a strainer. EPA's WaterSense program caps a new home at 60. Your city can amend the book.",
+		},
+		{
+			term: "Fail open",
+			detail:
+				"The international code says the valve has to be designed so that if it fails, it stays open. Water keeps coming. Nothing in that rule says the pressure behind it stays safe. A dead valve does not look dead.",
+		},
+		{
+			term: "The overnight test",
+			detail:
+				"DIY is a hose-bib pressure gauge with a red max needle on a connection the valve feeds, left overnight. Over 80 in the morning is a clue, not a diagnosis. Call a licensed plumber to clean, rebuild, reset, or replace the valve, or to add an expansion tank. That work is on the main water line.",
+		},
+	],
+}
+
 export const pexLeakQuickFacts: QuickReferenceBlock = {
 	id: "pex-leaks",
 	heading: "PEX leaks: key facts",
@@ -223,6 +252,7 @@ export const episodeQuickFacts: Record<string, QuickReferenceBlock> = {
 	"why-does-my-sink-smell-like-sewer": sinkSmellQuickFacts,
 	"frozen-pipes-why-they-burst-where-theres-no-ice": frozenPipesQuickFacts,
 	"pex-pinhole-leaks-why-a-second-leak-shows-up": pexLeakQuickFacts,
+	"how-a-pressure-reducing-valve-works": prvQuickFacts,
 }
 
 export const compareQuickFacts: Record<string, QuickReferenceBlock> = {
@@ -235,6 +265,7 @@ export const leaksAndLogicHubQuickFacts: readonly QuickReferenceBlock[] = [
 	sinkSmellQuickFacts,
 	frozenPipesQuickFacts,
 	pexLeakQuickFacts,
+	prvQuickFacts,
 ]
 
 export const factsPageQuickFacts: readonly QuickReferenceBlock[] = [
@@ -242,6 +273,7 @@ export const factsPageQuickFacts: readonly QuickReferenceBlock[] = [
 	sinkSmellQuickFacts,
 	frozenPipesQuickFacts,
 	pexLeakQuickFacts,
+	prvQuickFacts,
 ]
 
 export function quickFactsMarkdown(block: QuickReferenceBlock) {
