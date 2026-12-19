@@ -144,7 +144,7 @@ export default function LeaksAndLogicPage({
 			<QuickReferenceStack
 				blocks={leaksAndLogicHubQuickFacts}
 				heading="Quick reference"
-				intro="Citeable facts from the three Leaks & Logic video articles. General information only. Lawsuit claims stay attributed allegations."
+				intro="Citeable facts from the four Leaks & Logic video articles. General information only. Lawsuit claims stay attributed allegations."
 			/>
 
 			<TipsSignupSlot

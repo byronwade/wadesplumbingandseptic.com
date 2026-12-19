@@ -517,8 +517,38 @@ test("Frozen pipes v2 VideoObject uses PT14M10S and the shared business @id", ()
 	)
 })
 
+test("PRV VideoObject uses PT14M8S, exact uploadDate, and ten chapter Clips", () => {
+	const prv = leaksAndLogicEpisodes.find(
+		(episode) => episode.slug === "how-a-pressure-reducing-valve-works",
+	)
+	assert.ok(prv)
+	const jsonLd = videoObjectJsonLd({ slug: prv.slug }, prv.video)
+	assert.equal(jsonLd.duration, "PT14M8S")
+	assert.equal(jsonLd.uploadDate, "2026-12-19T14:00:33+00:00")
+	assert.equal(jsonLd.contentUrl, "https://www.youtube.com/watch?v=LNaVrshPBxU")
+	assert.equal(jsonLd.embedUrl, "https://www.youtube.com/embed/LNaVrshPBxU")
+	assert.equal(
+		jsonLd.thumbnailUrl[0],
+		"https://i.ytimg.com/vi/LNaVrshPBxU/maxresdefault.jpg",
+	)
+	assert.equal(jsonLd.publisher["@id"], businessId)
+	assert.deepEqual(jsonLdRequiredFieldIssues(jsonLd), [])
+	assert.deepEqual(jsonLdTypeIssues(jsonLd), [])
+	assert.equal(jsonLd.hasPart.length, 10)
+	assert.equal(jsonLd.hasPart[0]?.name, "What's standing in between")
+	assert.equal(jsonLd.hasPart[0]?.startOffset, 0)
+	assert.equal(jsonLd.hasPart[0]?.endOffset, 30)
+	assert.equal(jsonLd.hasPart[9]?.name, "The one honest test")
+	assert.equal(jsonLd.hasPart[9]?.startOffset, 789)
+	assert.equal(jsonLd.hasPart[9]?.endOffset, 848)
+	assert.equal(
+		jsonLd.hasPart[9]?.url,
+		"https://www.youtube.com/watch?v=LNaVrshPBxU&t=789s",
+	)
+})
+
 test("Leaks & Logic VideoObjects share /#business and required video fields", () => {
-	assert.equal(leaksAndLogicEpisodes.length, 3)
+	assert.equal(leaksAndLogicEpisodes.length, 4)
 	for (const episode of leaksAndLogicEpisodes) {
 		const jsonLd = videoObjectJsonLd({ slug: episode.slug }, episode.video)
 		assert.equal(jsonLd["@type"], "VideoObject")
@@ -573,6 +603,16 @@ test("Leaks & Logic VideoObjects share /#business and required video fields", ()
 		bySlug["pex-pinhole-leaks-why-a-second-leak-shows-up"]?.duration,
 		"PT28M50S",
 	)
+	assert.equal(bySlug["how-a-pressure-reducing-valve-works"]?.id, "LNaVrshPBxU")
+	assert.equal(
+		bySlug["how-a-pressure-reducing-valve-works"]?.duration,
+		"PT14M8S",
+	)
+	assert.equal(
+		bySlug["how-a-pressure-reducing-valve-works"]?.uploadDate,
+		"2026-12-19T14:00:33+00:00",
+	)
+	assert.equal(bySlug["how-a-pressure-reducing-valve-works"]?.clips.length, 10)
 })
 
 test("Leaks & Logic episode catalog matches post video frontmatter", () => {

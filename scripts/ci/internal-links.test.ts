@@ -613,6 +613,12 @@ test("matching service pages link to Leaks & Logic video guides", () => {
 			"pipe-repair-and-replacement.md",
 			"/frozen-pipes-why-they-burst-where-theres-no-ice",
 		],
+		["pipe-repair-and-replacement.md", "/how-a-pressure-reducing-valve-works"],
+		[
+			"water-line-repair-and-installation.md",
+			"/how-a-pressure-reducing-valve-works",
+		],
+		["water-heater-installation.md", "/how-a-pressure-reducing-valve-works"],
 	]
 	for (const [file, href] of cases) {
 		const body = markdownBody(path.join(servicesDir, file))

@@ -23,7 +23,7 @@ export const glossaryHubs: Record<GlossaryTopic, GlossaryHub> = {
 		],
 		image: "/images/work/precision-valve-installation.webp",
 		imageAlt: "Precision plumbing valve installation",
-		updated: "2026-12-12",
+		updated: "2026-12-19",
 	},
 	septic: {
 		topic: "septic",

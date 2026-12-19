@@ -271,6 +271,22 @@ test("markdown copies exist for every sitemap HTML page", async () => {
 		),
 	)
 	assert.doesNotMatch(frozenPipesPost.body, /QiTK1oCUnjQ/)
+
+	const prvPost = await markdownForPathname(
+		"/how-a-pressure-reducing-valve-works",
+	)
+	assert.ok(prvPost)
+	assert.ok(
+		prvPost.body.includes("https://www.youtube.com/watch?v=LNaVrshPBxU"),
+	)
+	assert.ok(prvPost.body.includes("[pressure-reducing valve]("))
+
+	const prvTerm = await markdownForPathname("/glossary/plumbing/prv")
+	assert.ok(prvTerm)
+	assert.ok(
+		prvTerm.body.includes("[How a Pressure-Reducing Valve Works]("),
+		prvTerm.body,
+	)
 })
 
 test("llms.txt file lists point at markdown copies", async () => {

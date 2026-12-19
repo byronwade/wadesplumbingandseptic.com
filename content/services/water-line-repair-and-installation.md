@@ -9,7 +9,7 @@ featured: true
 image: >-
   /images/wordpress/four-beige-tanks-in-an-outdoor-water-treatment-setup-with-blue-piping-195954.webp
 imageAlt: Outdoor water piping during Santa Cruz County water line repair
-updated: "2026-12-05"
+updated: "2026-12-19"
 ---
 
 Wade's Plumbing & Septic repairs and replaces water service lines for Santa Cruz County homes, including [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services), [Capitola](/service-area/capitola-ca-plumbing-septic-services), [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services), [Watsonville](/service-area/watsonville-ca-plumbing-septic-services), and [Aptos](/service-area/aptos-ca-plumbing-septic-services), plus selected nearby foothill addresses. Coverage in [Los Gatos](/service-area/los-gatos-ca-plumbing-septic-services) and [Saratoga](/service-area/saratoga-ca-plumbing-septic-services) is address-specific (generally west of Highway 101). Call with the street address to confirm. We locate the leak between the meter or well and the house, explain a spot repair versus a new run, and quote a flat rate before digging. Quotes are free.
@@ -26,7 +26,7 @@ Typical water line work includes:
 - Repeated breaks on the same buried run
 - A new service when you are adding a dwelling or moving the meter connection
 
-For the utility versus owner split, see [who owns the water line](/water-service-line-repair-santa-cruz). Hidden indoor leaks are [leak detection](/service-offerings/leak-detection). That page covers Santa Cruz County towns, the meter test, and what to have ready for a free quote. Inside the house, failed branches and whole-house repipes are [pipe repair and replacement](/service-offerings/pipe-repair-and-replacement). Warm or damp floors are in the [slab leak guide](/slab-leak-signs-santa-cruz-homes). Pressure at every fixture is in [water pressure problems](/water-pressure-problems-santa-cruz-homes).
+For the utility versus owner split, see [who owns the water line](/water-service-line-repair-santa-cruz). Hidden indoor leaks are [leak detection](/service-offerings/leak-detection). That page covers Santa Cruz County towns, the meter test, and what to have ready for a free quote. Inside the house, failed branches and whole-house repipes are [pipe repair and replacement](/service-offerings/pipe-repair-and-replacement). Warm or damp floors are in the [slab leak guide](/slab-leak-signs-santa-cruz-homes). Pressure at every fixture is in [water pressure problems](/water-pressure-problems-santa-cruz-homes). How a pressure-reducing valve works, and the overnight gauge test, is in the [Leaks & Logic](/leaks-and-logic) guide [how a pressure-reducing valve works](/how-a-pressure-reducing-valve-works).
 
 ## When the buried line is the problem
 

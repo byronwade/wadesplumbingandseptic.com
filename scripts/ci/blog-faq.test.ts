@@ -56,6 +56,7 @@ const newPostSlugs = [
 	"why-does-my-sink-smell-like-sewer",
 	"frozen-pipes-why-they-burst-where-theres-no-ice",
 	"pex-pinhole-leaks-why-a-second-leak-shows-up",
+	"how-a-pressure-reducing-valve-works",
 	"san-lorenzo-valley-redwood-roots-septic-sewer",
 	"atmospheric-river-drainfield-saturation-santa-cruz",
 	"capitola-aptos-salt-air-tankless-plumbing",
