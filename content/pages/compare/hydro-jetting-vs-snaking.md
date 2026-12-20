@@ -7,7 +7,7 @@ eyebrow: Compare
 order: 41
 image: /images/work/drain-cleaning-equipment.webp
 imageAlt: Drain cleaning equipment used for line clearing
-updated: "2026-12-18"
+updated: "2026-12-20"
 ---
 
 Snaking (a cable machine) punches through or retrieves a localized clog. Hydro jetting uses high-pressure water to scour the pipe wall and flush grease, scale, sludge, and fine roots. Choosing the wrong tool usually means the clog comes back in weeks. Jetting is not a repair for a cracked, collapsed, or badly separated pipe. A camera inspection shows which situation you have. Wade's Plumbing & Septic does both, plus camera inspection and pipe repair when the footage says the pipe itself failed. Wade's does not pump tanks. Quotes are free.
@@ -63,7 +63,7 @@ Jetting is not a cure for collapsed, bellied, or broken pipe. That is a repair o
 
 ## When neither tool is the fix
 
-A cracked, offset, collapsed, or badly separated line needs [pipe repair and replacement](/service-offerings/pipe-repair-and-replacement) or [trenchless sewer line replacement](/service-offerings/trenchless-sewer-line-replacement), not more water pressure. A sag (belly) will collect solids again after jetting because the low spot is still there. Heavy roots grew in through an opening; jetting can cut and flush the hair, but the opening remains until that section is sealed or replaced.
+A cracked, offset, collapsed, or badly separated line needs [pipe repair and replacement](/service-offerings/pipe-repair-and-replacement) or [trenchless sewer line replacement](/service-offerings/trenchless-sewer-line-replacement), not more water pressure. Trenchless versus open trench after the camera is [trenchless versus open-trench sewer replacement](/compare/trenchless-vs-open-trench-sewer-replacement). A sag (belly) will collect solids again after jetting because the low spot is still there. Heavy roots grew in through an opening; jetting can cut and flush the hair, but the opening remains until that section is sealed or replaced.
 
 County Public Works says owners in county sanitation service areas are responsible for the lateral from the building to the public main. The City of Santa Cruz says the same for the private building sewer, including the portion under the street, and its Sewer Lateral Ordinance page requires a time-of-sale inspection by an authorized inspector. See [sewer lateral inspection at sale](/santa-cruz-sewer-lateral-inspection-at-sale).
 

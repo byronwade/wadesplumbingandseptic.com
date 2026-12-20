@@ -600,8 +600,7 @@ test("non-proposal jobs cannot enter the draft publication workflow", async () =
 test("proposal soft-fails Search Console topic wiring when adapter is absent", async () => {
 	const descriptor = createRunDescriptor({
 		job: "proposal",
-		scheduledAt: "2026-08-03T12:00:00.000Z",
-		runId: "proposal-gsc-soft-fail",
+		now: new Date("2026-08-03T12:00:00.000Z"),
 	});
 	const settings = loadRuntimeSettings(env);
 	const result = await executeDraftProposal({
@@ -656,8 +655,7 @@ test("proposal soft-fails Search Console topic wiring when adapter is absent", a
 test("proposal soft-fails PageSpeed QA wiring when adapter is absent", async () => {
 	const descriptor = createRunDescriptor({
 		job: "proposal",
-		scheduledAt: "2026-08-03T12:00:00.000Z",
-		runId: "proposal-pagespeed-qa-soft-fail",
+		now: new Date("2026-08-03T12:00:00.000Z"),
 	});
 	const settings = loadRuntimeSettings(env);
 	const calls = [];

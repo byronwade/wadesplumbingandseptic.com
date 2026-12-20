@@ -1112,6 +1112,16 @@ async function main() {
 			if (!nodes.some((node) => nodeHasType(node, "BreadcrumbList")))
 				issues.push(`${pathname}: missing BreadcrumbList`)
 		}
+		if (pathname === "/contact") {
+			if (!nodes.some((node) => nodeHasType(node, "ContactPage")))
+				issues.push(`${pathname}: missing ContactPage`)
+			const contactPage = nodes.find((node) => nodeHasType(node, "ContactPage"))
+			if (
+				contactPage &&
+				jsonLdRefId(contactPage.mainEntity) !== `${expectedUrl}/#business`
+			)
+				issues.push(`${pathname}: ContactPage mainEntity is not LocalBusiness`)
+		}
 		if (pathname === "/about-us") {
 			if (!nodes.some((node) => nodeHasType(node, "AboutPage")))
 				issues.push(`${pathname}: missing AboutPage`)

@@ -248,6 +248,93 @@ export const repairVsReplaceWaterHeaterQuickFacts: QuickReferenceBlock = {
 	],
 }
 
+export const tankVsTanklessWaterHeaterQuickFacts: QuickReferenceBlock = {
+	id: "tank-vs-tankless-water-heater",
+	heading: "Quick reference",
+	intro:
+		"When a storage tank is enough for a Santa Cruz County home, and when a tankless conversion is the path. Condition, fuel supply, and water quality matter more than the label on the old unit.",
+	rows: [
+		{
+			term: "When a tank fits",
+			detail:
+				"Like-for-like storage is the cleanest path when the existing gas, vent, electrical, and space already support a tank, and when one household's hot-water use does not overlap at every fixture. Tank units still need seismic strapping and, on a closed system, an expansion tank.",
+		},
+		{
+			term: "When tankless fits",
+			detail:
+				"Simultaneous showers or a tight closet make demand heating worth a look, and the house can feed the unit. DOE's Building America guideline notes that in most cases the in-house gas line serving a tankless unit will need to be 3/4 inch. Hard water and coastal salt air are ownership items, not reasons to skip the site look.",
+		},
+		{
+			term: "What Wade's inspects first",
+			detail:
+				"Fuel type, vent path, gas meter and pipe size or electrical panel, cold-water supply, where the unit will sit, and whether the house is on a closed water system. We say whether a tank swap or a tankless conversion is honest for that layout before the old heater comes out.",
+		},
+		{
+			term: "Free on-site quote",
+			detail:
+				"Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM (closed Saturday and Sunday), or email support@wadesinc.io. Quotes are free. Flat-rate pricing, quoted on site before work begins. Have the street address, fuel type, and photos of the unit and the area around it if it is safe to take them.",
+		},
+	],
+}
+
+export const copperVsPexRepipingQuickFacts: QuickReferenceBlock = {
+	id: "copper-vs-pex-repiping",
+	heading: "Quick reference",
+	intro:
+		"When copper is a sound choice for a Santa Cruz County supply repipe, and when PEX is the better route. The installer uses a listed product and the matching fittings. This page does not rank brands.",
+	rows: [
+		{
+			term: "When copper fits",
+			detail:
+				"Exposed runs, UV-prone locations, and sections that stay copper because they are still sound. Copper resists UV and high temperature better than many plastics when it is exposed. Pinhole leaks can develop in aggressive water or where pipes touch dissimilar metals.",
+		},
+		{
+			term: "When PEX fits",
+			detail:
+				"Tight crawlspaces, attics, and homerun layouts where fewer joints and flexible routing matter. PEX resists freeze damage better than rigid copper in some installations. UV exposure degrades PEX, so outdoor use needs sleeving. A second hot-water PEX leak is a record-keeping conversation, not an automatic whole-house verdict.",
+		},
+		{
+			term: "What Wade's inspects first",
+			detail:
+				"Pipe material you have now, which rooms leak or lose pressure, crawlspace and attic access, whether the failure is a tube crack or a connection leak, and whether one section or the whole house is involved. We explain the option for your layout rather than picking a material from an ad.",
+		},
+		{
+			term: "Free on-site quote",
+			detail:
+				"Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM (closed Saturday and Sunday), or email support@wadesinc.io. Quotes are free. Flat-rate pricing, quoted on site before work begins. Have the street address, whether the problem is supply or drain, and photos of exposed pipe if you have them.",
+		},
+	],
+}
+
+export const trenchlessVsOpenTrenchSewerQuickFacts: QuickReferenceBlock = {
+	id: "trenchless-vs-open-trench-sewer-replacement",
+	heading: "Quick reference",
+	intro:
+		"When trenchless bursting or lining can replace a Santa Cruz County building sewer, and when an open trench is the honest path. A camera inspection shows which situation you have. Wade's does not pump tanks.",
+	rows: [
+		{
+			term: "When trenchless fits",
+			detail:
+				"The camera shows a long failed run that is still round enough to burst or line, and the line sits under a driveway, patio, hillside landscaping, or mature trees you want to keep. Pipe bursting pulls a new pipe through the old one. Lining installs a cured-in-place liner inside a pipe that can still host it.",
+		},
+		{
+			term: "When open trench fits",
+			detail:
+				"The camera shows a collapse, a sharp belly that holds water, an offset the liner cannot bridge, a missing section, or a line with the wrong pitch. A sag that we cannot regrade will collect solids again after lining because the low spot is still there. Hillside lots and tight driveways still need room for the trench when trenchless will not hold.",
+		},
+		{
+			term: "What Wade's inspects first",
+			detail:
+				"A camera of the owner lateral, then locate the run at grade and look at where access pits or an open trench can sit. Intact pipes that are only clogged stay on drain cleaning or hydro jetting. Then recommend trenchless, open replacement, or a short section repair based on that footage.",
+		},
+		{
+			term: "Free on-site quote",
+			detail:
+				"Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM (closed Saturday and Sunday), or email support@wadesinc.io. Quotes are free. Flat-rate pricing, quoted on site before work begins. Have the street address, whether the house is on sewer or septic, and any camera footage if you have it.",
+		},
+	],
+}
+
 export const episodeQuickFacts: Record<string, QuickReferenceBlock> = {
 	"why-does-my-sink-smell-like-sewer": sinkSmellQuickFacts,
 	"frozen-pipes-why-they-burst-where-theres-no-ice": frozenPipesQuickFacts,
@@ -259,6 +346,10 @@ export const compareQuickFacts: Record<string, QuickReferenceBlock> = {
 	"conventional-vs-engineered-septic": conventionalVsEngineeredQuickFacts,
 	"hydro-jetting-vs-snaking": hydroJettingVsSnakingQuickFacts,
 	"repair-vs-replace-water-heater": repairVsReplaceWaterHeaterQuickFacts,
+	"tank-vs-tankless-water-heater": tankVsTanklessWaterHeaterQuickFacts,
+	"copper-vs-pex-repiping": copperVsPexRepipingQuickFacts,
+	"trenchless-vs-open-trench-sewer-replacement":
+		trenchlessVsOpenTrenchSewerQuickFacts,
 }
 
 export const leaksAndLogicHubQuickFacts: readonly QuickReferenceBlock[] = [

@@ -14,6 +14,7 @@ import type { RelatedContent } from "@/lib/related-content"
 import {
 	aboutPageJsonLd,
 	articleJsonLd,
+	contactPageJsonLd,
 	breadcrumbJsonLd,
 	cityNameFromServiceArea,
 	contentPageBreadcrumbs,
@@ -127,7 +128,9 @@ export function ContentPage({
 				? serviceAreaJsonLd(document, cityNameFromServiceArea(document))
 				: document.slug === "about-us"
 					? aboutPageJsonLd(document)
-					: webPageJsonLd(document),
+					: document.slug === "contact"
+						? contactPageJsonLd(document)
+						: webPageJsonLd(document),
 		breadcrumbJsonLd(breadcrumbs),
 		...(faqPairs.length ? [faqPageJsonLd(faqPairs)] : []),
 		...(document.slug === "about-us" ? [founderPersonJsonLd()] : []),

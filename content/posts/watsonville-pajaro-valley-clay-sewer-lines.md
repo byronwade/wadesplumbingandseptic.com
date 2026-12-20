@@ -5,7 +5,7 @@ description: >-
   laterals. Camera first. Spot repair versus trenchless. Local permits.
 category: Plumbing Tips
 date: "2026-12-18"
-updated: "2026-12-18"
+updated: "2026-12-20"
 tags:
   - watsonville
   - pajaro valley
@@ -45,7 +45,7 @@ On a septic parcel, the house-to-tank pipe is still a building sewer. A clog the
 The camera decides the menu. Typical branches:
 
 - **A short, reachable crack or offset** with good pipe on both sides: open-cut repair, replace that section, and compact the bedding. This is still [pipe repair](/service-offerings/pipe-repair-and-replacement).
-- **A long run of cracked clay or scaled iron** under a driveway, a patio, or trees you want to keep: trenchless lining or pipe bursting if the host pipe is a candidate. That is [trenchless sewer line replacement](/service-offerings/trenchless-sewer-line-replacement). Not every pipe qualifies. A collapsed run, a sharp belly, or an offset the liner cannot bridge still needs open cut.
+- **A long run of cracked clay or scaled iron** under a driveway, a patio, or trees you want to keep: trenchless lining or pipe bursting if the host pipe is a candidate. That is [trenchless sewer line replacement](/service-offerings/trenchless-sewer-line-replacement). Not every pipe qualifies. A collapsed run, a sharp belly, or an offset the liner cannot bridge still needs open cut. The side-by-side is [trenchless versus open-trench sewer replacement](/compare/trenchless-vs-open-trench-sewer-replacement).
 - **A building sewer that is undersized or has the wrong pitch**: replacement to current code, often open cut, because a liner does not fix pitch.
 
 Open-cut [pipe repair and replacement](/service-offerings/pipe-repair-and-replacement) is the whole-run path when trenchless will not work. The quote names which path the camera supports. Guessing from a single clog is how people pay twice.

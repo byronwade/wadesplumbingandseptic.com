@@ -8,6 +8,7 @@ import { faqs as homeFaqs } from "../../lib/home-content"
 import { factsFaqs, townAssistantFaqs } from "../../lib/public-facts"
 import {
 	aboutPageJsonLd,
+	contactPageJsonLd,
 	articleJsonLd,
 	companyFactsJsonLd,
 	extractFaqPairs,
@@ -175,6 +176,14 @@ test("llms.txt, llms-full.txt, markdown twins, and JSON-LD have no banned claims
 			errors,
 			"AboutPage JSON-LD",
 			jsonLdBusinessFactIssues(aboutPageJsonLd(aboutUs)),
+		)
+	const contact = pages.find((page) => page.slug === "contact")
+	if (!contact) errors.push("contact page missing")
+	else
+		recordIssues(
+			errors,
+			"ContactPage JSON-LD",
+			jsonLdBusinessFactIssues(contactPageJsonLd(contact)),
 		)
 	recordIssues(
 		errors,

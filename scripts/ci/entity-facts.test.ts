@@ -40,6 +40,7 @@ import {
 import { crawlerDisallow, welcomedCrawlers } from "../../lib/robots"
 import {
 	aboutPageJsonLd,
+	contactPageJsonLd,
 	absoluteUrl,
 	articleJsonLd,
 	businessId,
@@ -719,6 +720,11 @@ test("JSON-LD for the business, articles, services and homepage FAQ matches conf
 			...document,
 			slug: "about-us",
 			title: "About Us",
+		}),
+		contactPageJsonLd({
+			...document,
+			slug: "contact",
+			title: "Contact Us",
 		}),
 	]
 	for (const node of schema) {

@@ -146,6 +146,7 @@ test("generated llms.txt and llms-full.txt have no dash punctuation", async () =
 test("business and site JSON-LD have no dash punctuation", async () => {
 	const {
 		aboutPageJsonLd,
+		contactPageJsonLd,
 		founderPersonJsonLd,
 		listedServicesJsonLd,
 		localBusinessJsonLd,
@@ -170,6 +171,7 @@ test("business and site JSON-LD have no dash punctuation", async () => {
 		websiteJsonLd: websiteJsonLd(),
 		founderPersonJsonLd: founderPersonJsonLd(),
 		aboutPageJsonLd: aboutPageJsonLd(town),
+		contactPageJsonLd: contactPageJsonLd(town),
 	}))
 		assert.deepEqual(jsonDashIssues(value), [], name)
 })

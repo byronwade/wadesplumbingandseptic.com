@@ -26,6 +26,7 @@ export const knownGlobalJsonLdIds = new Set([
 export const allowedJsonLdTypes = new Set([
 	"AboutPage",
 	"AdministrativeArea",
+	"ContactPage",
 	"Answer",
 	"Article",
 	"BlogPosting",
@@ -382,6 +383,7 @@ const jsonLdIdFamilies: Record<string, string> = {
 	WebSite: "website",
 	WebPage: "webpage",
 	AboutPage: "webpage",
+	ContactPage: "webpage",
 	FAQPage: "faq",
 	BreadcrumbList: "breadcrumb",
 	ItemList: "list",
@@ -577,6 +579,31 @@ export function jsonLdRequiredFieldIssues(
 				"mentions",
 			] as const) {
 				if (!hasField(node, field)) issues.push(`${here}: missing ${field}`)
+			}
+		}
+
+		if (types.includes("ContactPage")) {
+			for (const field of [
+				"name",
+				"url",
+				"about",
+				"mainEntity",
+				"contactPoint",
+			] as const) {
+				if (!hasField(node, field)) issues.push(`${here}: missing ${field}`)
+			}
+			const point = node.contactPoint
+			if (point && typeof point === "object" && !Array.isArray(point)) {
+				const contact = point as JsonLdNode
+				for (const field of [
+					"telephone",
+					"email",
+					"contactType",
+					"hoursAvailable",
+				] as const) {
+					if (!hasField(contact, field))
+						issues.push(`${here}: missing contactPoint.${field}`)
+				}
 			}
 		}
 

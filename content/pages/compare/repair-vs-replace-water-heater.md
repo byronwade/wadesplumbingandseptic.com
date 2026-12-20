@@ -7,7 +7,7 @@ eyebrow: Compare
 order: 42
 image: /images/work/water-heater-installation.webp
 imageAlt: Residential water heater installation
-updated: "2026-12-18"
+updated: "2026-12-20"
 ---
 
 Repair usually makes sense when the tank itself is sound and the failure is a part (thermostat, element, thermocouple, anode, or valve). Replacement usually makes sense when the tank is leaking, rust is staining the base, or the unit is at the end of the life the U.S. Department of Energy describes. Age is a guide, not a deadline. Condition and water quality matter more. Wade's Plumbing & Septic looks at the unit on site, explains permit, seismic strapping, and expansion tank needs, and quotes a flat rate before work begins. Quotes are free.
@@ -56,7 +56,7 @@ Coastal garages and damp mountain crawlspaces shorten tank life. Well water with
 
 ## Tank vs tankless is a separate choice
 
-Replacing a failed tank with another tank is often the cleanest path. Tankless can be excellent when the home has the right fuel supply and venting, and when simultaneous hot-water demand is the real pain point. It is a poor upsell when the gas line or electrical service cannot support it.
+Replacing a failed tank with another tank is often the cleanest path. Tankless can be excellent when the home has the right fuel supply and venting, and when simultaneous hot-water demand is the real pain point. It is a poor upsell when the gas line or electrical service cannot support it. The side-by-side for that choice is [tank versus tankless](/compare/tank-vs-tankless-water-heater).
 
 DOE's Building America tankless guideline notes that in most cases the in-house gas line serving a tankless unit will need to be 3/4 inch. Gas water heaters that are not direct-vent must sit as close as practical to the chimney or gas vent (2025 California Plumbing Code section 504.2). If you smell gas, leave the building on foot and call 911 from a safe distance, then the gas utility. Do not turn switches or use a phone until you are away.
 
@@ -115,6 +115,7 @@ Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM (closed Saturday and Sund
 - [Leak detection](/service-offerings/leak-detection)
 - [Water heater installation in Santa Cruz](/service-area/santa-cruz/water-heater-installation)
 - [Should you repair or replace your water heater?](/should-you-repair-or-replace-your-water-heater)
+- [Tank versus tankless water heater](/compare/tank-vs-tankless-water-heater)
 - [Maintenance guide](/maintenance-guide)
 
 Call [831.225.4344](tel:+18312254344) Monday to Friday, 9:00 AM to 5:00 PM, or [Get a Free Quote](/contact#quote).

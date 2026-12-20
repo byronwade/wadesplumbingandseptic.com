@@ -6,7 +6,7 @@ description: >-
   ready.
 category: Plumbing Tips
 date: "2026-11-24"
-updated: "2026-12-13"
+updated: "2026-12-20"
 tags:
   - santa cruz county
   - re-pipe
@@ -54,7 +54,7 @@ A whole-house re-pipe replaces and rearranges piping, so it needs a permit in th
 
 - **Access.** Can someone reach the crawl space, attic, garage walls and fixture boxes? Boxes stored in those spaces slow the job.
 - **Fixtures that stay.** A re-pipe often stops at the shutoff under a sink or behind a toilet. If you also want new faucets, toilets or a water heater, say so up front so the quote covers it. See [fixture installation](/service-offerings/fixture-installation) and [repair or replace a water heater](/should-you-repair-or-replace-your-water-heater).
-- **Pipe material.** Copper and PEX are both used for residential supply lines. The right choice depends on the house, local code, water quality and how the lines are routed. Ask the plumber to explain the option for your layout rather than picking a material from an ad.
+- **Pipe material.** Copper and PEX are both used for residential supply lines. The right choice depends on the house, local code, water quality and how the lines are routed. Ask the plumber to explain the option for your layout rather than picking a material from an ad. Side-by-side context is [copper versus PEX repiping](/compare/copper-vs-pex-repiping).
 - **Water-off window.** A re-pipe is not a one-hour repair. Ask for the planned shutoff window when you get the quote, and plan cooking, showers and pets around it.
 - **Main shutoff.** Everyone in the house should know where it is before the work starts.
 

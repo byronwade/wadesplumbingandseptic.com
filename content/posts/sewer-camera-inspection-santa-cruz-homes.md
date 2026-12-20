@@ -5,7 +5,7 @@ description: >-
   recording can show, and when homeowners need one.
 category: Plumbing Tips
 date: "2026-11-24"
-updated: "2026-12-05"
+updated: "2026-12-20"
 tags:
   - santa cruz county
   - sewer camera
@@ -26,7 +26,7 @@ A sewer camera inspection is a recording of the inside of a drain or sewer line.
 - The recording is only as good as the access. A main-line cleanout makes the inspection and later cleaning much easier.
 - In the Santa Cruz County Sanitation District, the property owner owns the sewer lateral, including the part under the street.
 - Camera first, then clean or repair. Jetting a broken pipe can make a bad spot worse.
-- Redwood roots on San Lorenzo Valley laterals: [San Lorenzo Valley redwood roots and hillside septic lines](/san-lorenzo-valley-redwood-roots-septic-sewer). Pajaro Valley clay laterals: [Watsonville and Pajaro Valley clay soil and older sewer lines](/watsonville-pajaro-valley-clay-sewer-lines).
+- Redwood roots on San Lorenzo Valley laterals: [San Lorenzo Valley redwood roots and hillside septic lines](/san-lorenzo-valley-redwood-roots-septic-sewer). Pajaro Valley clay laterals: [Watsonville and Pajaro Valley clay soil and older sewer lines](/watsonville-pajaro-valley-clay-sewer-lines). After the camera, trenchless versus open trench is [trenchless versus open-trench sewer replacement](/compare/trenchless-vs-open-trench-sewer-replacement).
 
 ## What the camera can show
 

@@ -9,7 +9,7 @@ featured: true
 image: >-
   /images/wordpress/a-detailed-view-of-a-leaking-water-pipe-in-a-lush-green-garden-setting-b8ce2d.webp
 imageAlt: Outdoor water pipe repair on a Santa Cruz County home
-updated: "2026-12-19"
+updated: "2026-12-20"
 ---
 
 Wade's Plumbing & Septic repairs failed pipe sections and repipes Santa Cruz County homes, including [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services), [Capitola](/service-area/capitola-ca-plumbing-septic-services), [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services), [Watsonville](/service-area/watsonville-ca-plumbing-septic-services), and [Aptos](/service-area/aptos-ca-plumbing-septic-services), plus selected nearby foothill addresses. Coverage in [Los Gatos](/service-area/los-gatos-ca-plumbing-septic-services) and [Saratoga](/service-area/saratoga-ca-plumbing-septic-services) is address-specific (generally west of Highway 101). Call with the street address to confirm. We look at the pipe on site, explain whether a section repair or a larger repipe is the honest option, and quote a flat rate before work begins. Quotes are free.
@@ -55,7 +55,7 @@ What we actually see on Santa Cruz County jobs, without inventing a local study:
 - [Aptos](/service-area/aptos-ca-plumbing-septic-services), [Live Oak](/service-area/live-oak-ca-plumbing-septic-services), and Watsonville slab houses sometimes run supply in or under the concrete. The [slab leak guide](/slab-leak-signs-santa-cruz-homes) covers spot repair versus a reroute
 - Additions stitched on over decades leave copper, galvanized, and PEX in the same house. The quote should say what will be replaced and what will stay
 
-Copper and PEX are both used for residential supply lines. The right choice depends on the house, local code, water quality, and how the lines are routed. We explain the option for your layout rather than picking a material from an ad.
+Copper and PEX are both used for residential supply lines. The right choice depends on the house, local code, water quality, and how the lines are routed. We explain the option for your layout rather than picking a material from an ad. Side-by-side context is [copper versus PEX repiping](/compare/copper-vs-pex-repiping).
 
 ## How pipe repair and replacement works
 

@@ -18,6 +18,7 @@ import {
 } from "../../lib/entity-links"
 import {
 	aboutPageJsonLd,
+	contactPageJsonLd,
 	areaServedDriftIssues,
 	articleJsonLd,
 	breadcrumbJsonLd,
@@ -155,6 +156,11 @@ test("site JSON-LD generators include the required fields", () => {
 			...document,
 			slug: "about-us",
 			title: "About Us",
+		}),
+		contactPageJsonLd({
+			...document,
+			slug: "contact",
+			title: "Contact Us",
 		}),
 		founderPersonJsonLd(),
 	]
@@ -698,6 +704,47 @@ test("/about-us emits AboutPage connected to LocalBusiness and the founder Perso
 				...collectJsonLdNodes(founderPersonJsonLd()),
 			],
 			"/about-us",
+		),
+		[],
+	)
+})
+
+test("/contact emits ContactPage connected to LocalBusiness with matching ContactPoint", () => {
+	const contact = contactPageJsonLd({
+		...document,
+		slug: "contact",
+		title: "Contact Us",
+		description:
+			"Call 831.225.4344 or email support@wadesinc.io during weekday hours.",
+	})
+	const business = localBusinessJsonLd()
+	assert.equal(contact["@type"], "ContactPage")
+	assert.equal(contact["@id"], `${contact.url}#webpage`)
+	assert.equal(contact.url, "https://www.wadesplumbingandseptic.com/contact")
+	assert.deepEqual(contact.about, { "@id": businessId })
+	assert.deepEqual(contact.mainEntity, { "@id": businessId })
+	assert.deepEqual(contact.isPartOf, { "@id": websiteId })
+	assert.equal(contact.contactPoint.telephone, business.telephone)
+	assert.equal(contact.contactPoint.email, business.email)
+	assert.equal(contact.contactPoint.contactType, "customer service")
+	assert.deepEqual(
+		contact.contactPoint.hoursAvailable,
+		business.openingHoursSpecification[0],
+	)
+	assert.equal("@id" in contact.contactPoint, false)
+	assert.deepEqual(jsonLdRequiredFieldIssues(contact), [])
+	assert.deepEqual(jsonLdTypeIssues(contact), [])
+	assert.deepEqual(
+		jsonLdBrokenSamePageIdIssues(
+			[...collectJsonLdNodes(contact), ...collectJsonLdNodes(business)],
+			"/contact",
+		),
+		[],
+	)
+	assert.deepEqual(
+		jsonLdIdConflictIssues(
+			[...collectJsonLdNodes(contact), ...collectJsonLdNodes(business)],
+			"/contact",
 		),
 		[],
 	)

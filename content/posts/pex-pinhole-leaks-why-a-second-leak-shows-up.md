@@ -5,7 +5,7 @@ description: >-
   Plumber Byron Wade covers hot-water PEX and what to record before a repipe.
 category: Plumbing Tips
 date: "2026-12-17"
-updated: "2026-12-18"
+updated: "2026-12-20"
 tags:
   - plumbing tips
   - pex
@@ -127,4 +127,4 @@ Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM (closed Saturday and Sund
 
 ## Request a free quote
 
-Wade's Plumbing & Septic provides [leak detection](/service-offerings/leak-detection) and [pipe repair and replacement](/service-offerings/pipe-repair-and-replacement) across [Santa Cruz County](/service-areas), plus selected Los Gatos, Saratoga, and Las Lomas addresses. Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.
+Copper versus PEX on a whole-house supply replacement is [copper versus PEX repiping](/compare/copper-vs-pex-repiping). Wade's Plumbing & Septic provides [leak detection](/service-offerings/leak-detection) and [pipe repair and replacement](/service-offerings/pipe-repair-and-replacement) across [Santa Cruz County](/service-areas), plus selected Los Gatos, Saratoga, and Las Lomas addresses. Quotes are free and pricing is flat rate, quoted on site before work begins. [Get a Free Quote](/contact#quote) or call [831.225.4344](tel:+18312254344) during office hours, Monday to Friday, 9:00 AM to 5:00 PM.

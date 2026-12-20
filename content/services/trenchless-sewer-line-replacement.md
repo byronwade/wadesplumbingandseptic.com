@@ -9,7 +9,7 @@ featured: true
 image: >-
   /images/wordpress/stacked-concrete-pipes-in-an-outdoor-storage-area-surrounded-by-grass-ebc75f-1.webp
 imageAlt: Underground piping staged for trenchless sewer replacement
-updated: "2026-12-05"
+updated: "2026-12-20"
 ---
 
 Wade's Plumbing & Septic replaces failed building sewers for Santa Cruz County homes, including [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services), [Capitola](/service-area/capitola-ca-plumbing-septic-services), [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services), [Watsonville](/service-area/watsonville-ca-plumbing-septic-services), and [Aptos](/service-area/aptos-ca-plumbing-septic-services), plus selected nearby foothill addresses. Coverage in [Los Gatos](/service-area/los-gatos-ca-plumbing-septic-services) and [Saratoga](/service-area/saratoga-ca-plumbing-septic-services) is address-specific (generally west of Highway 101). Call with the street address to confirm. We camera the line first, explain whether pipe bursting or lining can replace the run without opening the whole yard, and quote a flat rate before work begins. Quotes are free.
@@ -26,7 +26,7 @@ Typical trenchless work includes:
 - A sale inspection that found a lateral that will not pass. Start with [sewer line inspection](/service-offerings/sewer-line-inspection) so the camera, not a guess, sets the repair
 - The house-to-tank run on a septic property when that pipe, not the tank, has failed
 
-A short cracked section that we can reach with an open repair is still [pipe repair and replacement](/service-offerings/pipe-repair-and-replacement). Intact pipes that are only clogged stay on drain cleaning or hydro jetting. The camera tool itself is [sewer camera inspection](/service-offerings/sewer-camera-inspection). Tank and drainfield problems are [septic tank inspection](/service-offerings/septic-tank-inspection-and-assessment). Wade's does not pump tanks. Spot repair versus trenchless on Pajaro Valley clay laterals is in [Watsonville and Pajaro Valley clay soil and older sewer lines](/watsonville-pajaro-valley-clay-sewer-lines).
+A short cracked section that we can reach with an open repair is still [pipe repair and replacement](/service-offerings/pipe-repair-and-replacement). Intact pipes that are only clogged stay on drain cleaning or hydro jetting. The camera tool itself is [sewer camera inspection](/service-offerings/sewer-camera-inspection). Tank and drainfield problems are [septic tank inspection](/service-offerings/septic-tank-inspection-and-assessment). Wade's does not pump tanks. Spot repair versus trenchless on Pajaro Valley clay laterals is in [Watsonville and Pajaro Valley clay soil and older sewer lines](/watsonville-pajaro-valley-clay-sewer-lines). When the camera shows a belly or collapse, the side-by-side is [trenchless versus open-trench sewer replacement](/compare/trenchless-vs-open-trench-sewer-replacement).
 
 ## When trenchless is the right fix, and when it is not
 

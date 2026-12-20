@@ -5,7 +5,7 @@ description: >-
   and hillside leach fields. Camera first. Wade's does not pump tanks.
 category: Septic Issues in Santa Cruz County
 date: "2026-12-18"
-updated: "2026-12-18"
+updated: "2026-12-20"
 tags:
   - san lorenzo valley
   - redwood roots
@@ -33,7 +33,7 @@ This is the valley-root and hillside-lateral version of the job. For the county 
 
 Highway 9 canyon lots in Ben Lomond, Felton, Boulder Creek, and Brookdale sit under a canopy that wants water. Older building sewers (the owner lateral from the house toward a tank or, on a rare collection parcel, toward a main) were often clay, concrete, or Orangeburg. Roots enter at joints and cracks. Once they are in, they thicken. A snake can punch a hole. The roots come back until the opening is repaired.
 
-A camera records the inside of that run: root hair versus a broken bell, a sag that holds water, or a collapse that no amount of cleaning will open. [Sewer camera inspection](/service-offerings/sewer-camera-inspection) is that recording. [Sewer line inspection](/service-offerings/sewer-line-inspection) is the condition report used before a sale or a repair decision. Intact pipes that are only clogged stay on [drain cleaning](/service-offerings/drain-cleaning) or [hydro jetting](/service-offerings/hydro-jetting). A short reachable crack is still [pipe repair](/service-offerings/pipe-repair-and-replacement). A long failed run under a driveway or mature trees may be a [trenchless](/service-offerings/trenchless-sewer-line-replacement) candidate if the camera says the pipe qualifies.
+A camera records the inside of that run: root hair versus a broken bell, a sag that holds water, or a collapse that no amount of cleaning will open. [Sewer camera inspection](/service-offerings/sewer-camera-inspection) is that recording. [Sewer line inspection](/service-offerings/sewer-line-inspection) is the condition report used before a sale or a repair decision. Intact pipes that are only clogged stay on [drain cleaning](/service-offerings/drain-cleaning) or [hydro jetting](/service-offerings/hydro-jetting). A short reachable crack is still [pipe repair](/service-offerings/pipe-repair-and-replacement). A long failed run under a driveway or mature trees may be a [trenchless](/service-offerings/trenchless-sewer-line-replacement) candidate if the camera says the pipe qualifies. A collapse or a sharp belly still needs an open trench. See [trenchless versus open-trench sewer replacement](/compare/trenchless-vs-open-trench-sewer-replacement).
 
 Do not jet a line you have reason to think is broken. Roots got in through an opening. Cleaning the hair is not the same as closing that opening.
 
