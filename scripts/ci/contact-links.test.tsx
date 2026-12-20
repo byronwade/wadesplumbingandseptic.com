@@ -7,6 +7,7 @@ import { renderToStaticMarkup } from "react-dom/server"
 
 import { CallButton } from "../../components/call-button"
 import { CallLabel } from "../../components/call-label"
+import { EmailButton } from "../../components/email-button"
 import { buttonVariants } from "../../components/ui/button-variants"
 import { MobileCallBar } from "../../components/mobile-call-bar"
 import {
@@ -177,6 +178,11 @@ test("the cinematic hero reserves space for the sticky mobile call bar", () => {
 		/scroll-padding-top:\s*calc\(var\(--header-h\) \+ 0\.75rem\)/,
 		"hash links must clear the sticky header",
 	)
+	assert.match(
+		css,
+		/html:has\(\.on-this-page\)\s*\{[^}]*scroll-padding-top:\s*calc\(var\(--header-h\) \+ var\(--page-jump-h\) \+ 0\.75rem\)/,
+		"pages with jump nav must also clear the sticky On this page bar",
+	)
 	assert.doesNotMatch(
 		css,
 		/:target\s*\{[^}]*--header-offset/,
@@ -236,6 +242,13 @@ test("wrapping call buttons shed side padding only for enlarged text", () => {
 
 // Hand-written "Call {phone}" text beside a flex icon breaks mid-number at
 // enlarged text sizes; CallLabel does not.
+test("email CTA is a mailto button with an accessible name", () => {
+	const html = renderToStaticMarkup(createElement(EmailButton))
+	assert.ok(html.includes(`href="${contactInfo.emailHref}"`), html)
+	assert.ok(html.includes(`aria-label="Email ${contactInfo.email}"`), html)
+	assert.ok(html.includes("Email us"), html)
+})
+
 test("call labels in app and components use CallLabel", () => {
 	const offenders: string[] = []
 	for (const dir of ["app", "components"]) {

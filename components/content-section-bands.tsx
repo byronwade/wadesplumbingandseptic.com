@@ -3,6 +3,7 @@ import { Check } from "@/components/icons"
 import { HomeFaq } from "@/components/home-faq"
 import { MarkdownContent, MarkdownInline } from "@/components/markdown-content"
 import { splitContentBands } from "@/lib/content-conversion"
+import { headingAnchor } from "@/lib/heading-anchors"
 import { extractFaqPairs } from "@/lib/seo"
 import { cn } from "@/lib/utils"
 
@@ -88,7 +89,7 @@ function SectionBand({
 	const surface = bandSurface(index)
 
 	return (
-		<section className={cn("section-y", surface)}>
+		<section className={cn("section-y", surface)} id={headingAnchor(heading)}>
 			<div className="container-shell band-split">
 				<div className="band-split-head section-head reveal">
 					<p aria-hidden="true" className="spec-label">
@@ -176,6 +177,7 @@ function PanelBand({
 					{sections.map((section) => (
 						<article
 							className="surface-panel panel-inset rounded-lg"
+							id={headingAnchor(section.heading)}
 							key={section.heading}
 						>
 							<h2 className="type-title text-[length:var(--type-card)] sm:text-2xl">

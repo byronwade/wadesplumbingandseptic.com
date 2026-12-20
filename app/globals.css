@@ -134,6 +134,8 @@
 	--prose-quote: oklch(0.36 0.012 72);
 	--prose-quote-bg: oklch(0.945 0.01 84.6);
 	--prose-code-bg: oklch(0.932 0.012 84.6);
+	/* Inline links stay ink, not copper. Copper is reserved for primary CTAs. */
+	--inline-link: var(--foreground);
 
 	/* --- Type scale ---
 	   display  → home hero only
@@ -187,6 +189,8 @@
 	   tablets reserve this so first-screen heroes and focused fields sit above
 	   the bar instead of under it. */
 	--call-bar-h: 0px;
+	/* Sticky On this page bar. 0 until html:has(.on-this-page) sets it. */
+	--page-jump-h: 0px;
 
 	/* Motion: 120ms ease-out, transform and opacity only. */
 	--motion-fast: 120ms;
@@ -264,6 +268,7 @@
 	--prose-quote: oklch(0.9 0.008 259.8);
 	--prose-quote-bg: oklch(0.19 0 0);
 	--prose-code-bg: oklch(0.225 0 0);
+	--inline-link: var(--foreground);
 }
 
 /*
@@ -383,6 +388,11 @@
 		-webkit-text-size-adjust: 100%;
 	}
 
+	html:has(.on-this-page) {
+		--page-jump-h: 60px;
+		scroll-padding-top: calc(var(--header-h) + var(--page-jump-h) + 0.75rem);
+	}
+
 	/* Keep keyboard-focused content above the mobile call bar. */
 	@media (width < 64rem) {
 		html:has(.mobile-call-bar) {
@@ -458,9 +468,83 @@
 		scroll-margin-top: 0.75rem;
 	}
 
-	#quote {
+	#quote,
+	#contact-business-card,
+	#get-a-quote {
 		scroll-margin-top: 0.5rem;
 		scroll-margin-bottom: calc(var(--call-bar-h) + 1.75rem);
+	}
+
+	.page-jump-pill {
+		display: inline-flex;
+		align-items: center;
+		min-height: min(2rem, 32px);
+		padding: min(0.3rem, 5px) min(0.8rem, 13px);
+		border: 1px solid var(--border);
+		border-radius: 999px;
+		background: var(--card);
+		color: var(--foreground);
+		font-size: 0.8125rem;
+		font-weight: 600;
+		letter-spacing: -0.01em;
+		white-space: nowrap;
+		text-decoration: none;
+		transition:
+			border-color var(--motion-fast) var(--ease-out),
+			background-color var(--motion-fast) var(--ease-out);
+	}
+
+	.related-link-card {
+		display: block;
+		min-width: 0;
+		padding: min(0.75rem, 12px) min(0.875rem, 14px);
+		border: 1px solid var(--border);
+		border-radius: var(--radius-lg);
+		background: var(--background);
+		font-size: 0.875rem;
+		font-weight: 600;
+		overflow-wrap: anywhere;
+		transition: border-color var(--motion-fast) var(--ease-out);
+	}
+
+	.related-link-card:hover {
+		border-color: var(--border-strong);
+	}
+
+	.quick-answer-chip {
+		display: inline-flex;
+		align-items: center;
+		min-height: 2.75rem;
+		padding: 0 min(0.625rem, 10px);
+		border: 1px solid var(--border);
+		border-radius: 999px;
+		background: var(--background);
+		font-size: 0.75rem;
+		font-weight: 600;
+		letter-spacing: -0.01em;
+	}
+
+	.page-jump-pill:hover {
+		border-color: var(--border-strong);
+		background: var(--muted);
+	}
+
+	.page-jump-pill:focus-visible {
+		outline: none;
+		box-shadow:
+			0 0 0 2px var(--ring-offset),
+			0 0 0 4px var(--ring);
+	}
+
+	.brand-logo-tile {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		min-height: 4.5rem;
+		padding: 0.85rem 1rem;
+		border-radius: var(--radius-md);
+		background: oklch(0.97 0.008 84.6);
+		box-shadow: inset 0 0 0 1px oklch(0.224 0.014 72 / 0.1);
 	}
 
 	/*
@@ -731,7 +815,7 @@
 
 		.band-split-head {
 			position: sticky;
-			top: calc(var(--header-h) + 2rem);
+			top: calc(var(--header-h) + var(--page-jump-h) + 2rem);
 		}
 	}
 
@@ -1146,9 +1230,20 @@
 	  .prose links get in the same place.
 	*/
 	.inline-links a {
-		color: var(--inline-link, var(--primary));
+		color: var(--inline-link, var(--foreground));
 		text-decoration-line: underline;
+		text-decoration-thickness: 1px;
 		text-underline-offset: 4px;
+		text-decoration-color: color-mix(
+			in oklab,
+			var(--inline-link, var(--foreground)) 32%,
+			transparent
+		);
+	}
+
+	.inline-links a:hover {
+		color: var(--primary);
+		text-decoration-color: var(--primary);
 	}
 
 	/* A card resting on a floating panel. */
@@ -1359,15 +1454,22 @@
 	}
 
 	.prose a {
-		color: var(--inline-link, var(--primary));
+		color: var(--inline-link, var(--foreground));
 		font-weight: 500;
 		text-decoration: underline;
 		text-underline-offset: 3px;
-		text-decoration-thickness: 1.5px;
+		text-decoration-thickness: 1px;
+		text-decoration-color: color-mix(
+			in oklab,
+			var(--inline-link, var(--foreground)) 32%,
+			transparent
+		);
 	}
 
 	.prose a:hover {
-		text-decoration-thickness: 2.5px;
+		color: var(--primary);
+		text-decoration-color: var(--primary);
+		text-decoration-thickness: 1.5px;
 	}
 
 	/* With enlarged text the indent shrinks toward 1em, still room for the marker. */

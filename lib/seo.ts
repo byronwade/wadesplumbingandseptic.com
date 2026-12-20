@@ -397,7 +397,6 @@ export function localBusinessJsonLd(
 			siteConfig.googleBusinessUrl,
 			siteConfig.social.facebook,
 			siteConfig.social.instagram,
-			siteConfig.social.linkedin,
 		],
 		// Compact Thing + Wikidata sameAs. Wikipedia URLs live on town Place
 		// nodes so the homepage stays under the 15 KB JSON-LD budget.

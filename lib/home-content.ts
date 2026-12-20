@@ -80,11 +80,36 @@ export const workGallery = [
 ] as const
 
 export const trustedBrands = [
-	{ src: "/images/partners/bradfordwhite.webp", alt: "Bradford White" },
-	{ src: "/images/partners/navien.webp", alt: "Navien" },
-	{ src: "/images/partners/kohler.webp", alt: "Kohler" },
-	{ src: "/images/partners/grohe.webp", alt: "Grohe" },
-	{ src: "/images/partners/grundfos.webp", alt: "Grundfos" },
+	{
+		src: "/images/partners/bradfordwhite.webp",
+		alt: "Bradford White",
+		width: 300,
+		height: 116,
+	},
+	{
+		src: "/images/partners/navien.webp",
+		alt: "Navien",
+		width: 900,
+		height: 180,
+	},
+	{
+		src: "/images/partners/kohler.webp",
+		alt: "Kohler",
+		width: 900,
+		height: 195,
+	},
+	{
+		src: "/images/partners/grohe.webp",
+		alt: "Grohe",
+		width: 480,
+		height: 300,
+	},
+	{
+		src: "/images/partners/grundfos.webp",
+		alt: "Grundfos",
+		width: 900,
+		height: 130,
+	},
 ] as const
 
 export const heroStats = [

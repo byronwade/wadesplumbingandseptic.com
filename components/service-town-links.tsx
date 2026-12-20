@@ -9,7 +9,7 @@ export function ServiceTownLinks() {
 	const towns = featuredTownLinks()
 
 	return (
-		<section className="container-shell section-y">
+		<section className="container-shell section-y" id="towns-we-serve">
 			<div className="mx-auto max-w-3xl">
 				<p className="spec-label">Service area</p>
 				<h2 className="type-title mt-3">Towns we serve</h2>

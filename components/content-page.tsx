@@ -31,7 +31,9 @@ import {
 } from "@/lib/service-areas"
 import { leaksAndLogicEpisodes } from "@/lib/leaks-and-logic"
 import { siteConfig } from "@/lib/site"
+import { splitContentBands } from "@/lib/content-conversion"
 import { extractSectionHeadings } from "@/lib/heading-anchors"
+import { jumpsFromHeadings } from "@/lib/page-jumps"
 import { estimateReadingMinutes, formatReadingTime } from "@/lib/reading-time"
 import { stripFeaturedMarkdownImage } from "@/lib/sanitize-content"
 import { youtubeWalkthroughCaption } from "@/lib/video"
@@ -45,13 +47,18 @@ import { CityServiceGuides } from "@/components/city-service-guides"
 import { TownPageLinks } from "@/components/town-page-links"
 import { ContentConversionCta } from "@/components/content-conversion-cta"
 import { ContentGallery } from "@/components/content-gallery"
-import { ContentHero, heroCrumbsFromTrail } from "@/components/content-hero"
+import {
+	ContactHeroActions,
+	ContentHero,
+	HeroContactLead,
+	heroCrumbsFromTrail,
+} from "@/components/content-hero"
 import { ContentSectionBands } from "@/components/content-section-bands"
 import { GoogleReviewInvite } from "@/components/google-reviews"
 import { HomeFaq } from "@/components/home-faq"
 import { JsonLd } from "@/components/json-ld"
 import { MarkdownContent } from "@/components/markdown-content"
-import { PageViewsStat } from "@/components/page-views-stat"
+import { OnThisPage } from "@/components/on-this-page"
 import { RelatedContentSectionsWithStats } from "@/components/related-content-with-stats"
 import { TipsSignupSlot } from "@/components/tips-signup-slot"
 
@@ -78,12 +85,12 @@ export function ContentPage({
 	document,
 	isPost = false,
 	related,
-	viewStats,
 	searchParams,
 }: {
 	document: ContentDocument
 	isPost?: boolean
 	related?: RelatedContent
+	/** Kept on the public API; view counts are no longer shown on the page. */
 	viewStats?: PageViewStats
 	searchParams?: Promise<{
 		quote?: string | string[]
@@ -172,6 +179,20 @@ export function ContentPage({
 		? formatReadingTime(estimateReadingMinutes(articleBody))
 		: null
 
+	const articleHeadings = extractSectionHeadings(
+		articleAfterTranscript
+			? `${articleWithoutTranscript}\n\n${articleAfterTranscript}`
+			: articleWithoutTranscript,
+	)
+	const pageJumps = jumpsFromHeadings([
+		...(isPost
+			? articleHeadings
+			: splitContentBands(articleBody).sections.map((section) => ({
+					text: section.heading,
+				}))),
+		{ id: "get-a-quote", text: "Quote" },
+	])
+
 	const articleMeta = isPost ? (
 		<div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
 			<p className="type-meta text-muted-foreground flex flex-wrap items-center gap-x-2 gap-y-1 font-semibold">
@@ -203,13 +224,6 @@ export function ContentPage({
 					</>
 				) : null}
 			</p>
-			{viewStats && (viewStats.unique > 0 || viewStats.views > 0) ? (
-				<PageViewsStat
-					totalViews={viewStats.views}
-					trendingScore={viewStats.trending}
-					uniqueViews={viewStats.unique}
-				/>
-			) : null}
 		</div>
 	) : null
 
@@ -217,9 +231,18 @@ export function ContentPage({
 		<main id="main-content">
 			{isPost ? <PageViewTracker kind="tip" slug={document.slug} /> : null}
 			<ContentHero
+				actions={
+					document.slug === "contact" ? <ContactHeroActions /> : undefined
+				}
 				breadcrumbs={heroCrumbsFromTrail(breadcrumbs)}
 				compact={document.slug === "contact"}
-				description={document.description}
+				description={
+					document.slug === "contact" ? (
+						<HeroContactLead />
+					) : (
+						document.description
+					)
+				}
 				eyebrow={document.eyebrow ?? document.category}
 				image={document.image}
 				imageAlt={document.imageAlt}
@@ -228,6 +251,8 @@ export function ContentPage({
 				title={document.heroTitle ?? document.title}
 				variant={isPost ? "article" : "page"}
 			/>
+
+			{document.slug !== "contact" ? <OnThisPage items={pageJumps} /> : null}
 
 			{document.slug === "contact" && searchParams ? (
 				<ContactLeadSlot searchParams={searchParams} />
@@ -340,20 +365,14 @@ export function ContentPage({
 							/>
 						) : null}
 					</article>
-					<ArticleAside
-						headings={extractSectionHeadings(
-							articleAfterTranscript
-								? `${articleWithoutTranscript}\n\n${articleAfterTranscript}`
-								: articleWithoutTranscript,
-						)}
-					/>
+					<ArticleAside headings={articleHeadings} />
 				</div>
 			) : (
 				<article className="article-shell section-y">
 					{document.gallery?.length ? (
 						<ContentGallery images={document.gallery} />
 					) : null}
-					<MarkdownContent content={articleBody} demoteH1 />
+					<MarkdownContent anchorHeadings content={articleBody} demoteH1 />
 				</article>
 			)}
 

@@ -4,6 +4,7 @@ import { Check, Siren } from "@/components/icons"
 
 import { HomeFaq } from "@/components/home-faq"
 import { MarkdownContent, MarkdownInline } from "@/components/markdown-content"
+import { headingAnchor } from "@/lib/heading-anchors"
 import {
 	parseServiceSections,
 	type ServiceSection,
@@ -117,7 +118,10 @@ function IntroBand({
 	asideBody: string
 }) {
 	return (
-		<section className="section-y">
+		<section
+			className="section-y"
+			id={headingAnchor(section.heading) || undefined}
+		>
 			<div className="container-shell">
 				<div className="reveal grid grid-cols-1 items-start gap-[var(--space-block)] lg:grid-cols-[minmax(0,1.2fr)_minmax(16rem,0.8fr)]">
 					<div className="max-w-2xl">
@@ -161,7 +165,10 @@ function SplitBand({
 	const leadInBody = lead && !leadInHead
 
 	return (
-		<section className={cn("section-y", surfaceFor(index))}>
+		<section
+			className={cn("section-y", surfaceFor(index))}
+			id={section.heading ? headingAnchor(section.heading) : undefined}
+		>
 			<div className="container-shell band-split">
 				<div className="band-split-head section-head reveal">
 					<p className="spec-label">{section.eyebrow}</p>
@@ -242,7 +249,10 @@ function TimelineBand({
 	index: number
 }) {
 	return (
-		<section className={cn("section-y", surfaceFor(index))}>
+		<section
+			className={cn("section-y", surfaceFor(index))}
+			id={headingAnchor(section.heading)}
+		>
 			<div className="container-shell">
 				<div className="reveal grid grid-cols-1 gap-[var(--space-block)] [overflow-wrap:anywhere] lg:grid-cols-[minmax(14rem,0.85fr)_minmax(0,1.15fr)] lg:items-start">
 					<div className="section-head max-w-md">

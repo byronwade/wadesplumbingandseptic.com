@@ -6,13 +6,15 @@ import { ContentConversionCta } from "@/components/content-conversion-cta"
 import { ContentHero, heroCrumbsFromTrail } from "@/components/content-hero"
 import { GoogleReviewInvite } from "@/components/google-reviews"
 import { JsonLd } from "@/components/json-ld"
+import { OnThisPage } from "@/components/on-this-page"
 import { PageViewTracker } from "@/components/page-view-tracker"
-import { PageViewsStat } from "@/components/page-views-stat"
 import { RelatedContentSectionsWithStats } from "@/components/related-content-with-stats"
 import { ServiceContentSections } from "@/components/service-content-sections"
 import { isSepticWork, serviceWorkLabel } from "@/lib/answer-first"
 import type { ContentDocument } from "@/lib/content"
 import type { PageViewStats } from "@/lib/page-views"
+import { getCityServiceLinksForService } from "@/lib/city-service-pages"
+import { uniqueJumps, jumpsFromServiceSections } from "@/lib/page-jumps"
 import type { RelatedContent } from "@/lib/related-content"
 import { serviceOfferingImageAlt } from "@/lib/page-image-alts"
 import { getServiceImage } from "@/lib/service-images"
@@ -28,15 +30,22 @@ import { siteConfig } from "@/lib/site"
 export function ServiceLandingPage({
 	service,
 	related,
-	viewStats,
 }: {
 	service: ContentDocument
 	related?: RelatedContent
+	/** Kept on the public API; view counts are no longer shown on the page. */
 	viewStats?: PageViewStats
 }) {
 	const image = getServiceImage(service.category, service.image)
 	const category = service.category ?? "Service"
 	const { sections } = parseServiceSections(service.content)
+	const localPages = getCityServiceLinksForService(service.slug)
+	const pageJumps = uniqueJumps([
+		...jumpsFromServiceSections(sections),
+		localPages.length ? { id: "local-pages", label: "Local details" } : null,
+		{ id: "towns-we-serve", label: "Towns" },
+		{ id: "get-a-quote", label: "Quote" },
+	])
 	const breadcrumbs = servicePageBreadcrumbs(service)
 	const faqSchema = serviceFaqJsonLd(
 		sections.filter((section) => section.kind === "faq").flatMap((s) => s.faqs),
@@ -55,6 +64,8 @@ export function ServiceLandingPage({
 				variant="service"
 			/>
 
+			<OnThisPage items={pageJumps} />
+
 			<AnswerFirst
 				includeSepticNote={isSepticWork(service.title)}
 				place={siteConfig.serviceArea}
@@ -67,25 +78,6 @@ export function ServiceLandingPage({
 			>
 				<CompactBusinessFacts />
 			</section>
-
-			{viewStats ? (
-				<div className="container-shell pt-[var(--space-section-y-tight)]">
-					<div className="border-border flex flex-wrap items-center justify-between gap-x-4 gap-y-2 border-b pb-4">
-						<p className="spec-label">Page interest</p>
-						{viewStats.unique > 0 || viewStats.views > 0 ? (
-							<PageViewsStat
-								totalViews={viewStats.views}
-								trendingScore={viewStats.trending}
-								uniqueViews={viewStats.unique}
-							/>
-						) : (
-							<p className="text-muted-foreground text-xs">
-								New on the site · your visit counts
-							</p>
-						)}
-					</div>
-				</div>
-			) : null}
 
 			<ServiceContentSections
 				asideBody={

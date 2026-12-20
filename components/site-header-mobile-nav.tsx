@@ -10,7 +10,7 @@ import { contactInfo } from "@/lib/contact"
 import {
 	companyNavLinks,
 	midNavLinks,
-	serviceMegaHighlights,
+	mobilePopularServices,
 	serviceNavLinks,
 	type NavLink,
 } from "@/lib/navigation"
@@ -114,7 +114,7 @@ export function SiteHeaderMobileNav() {
 					<section className="pt-4">
 						<p className="spec-tag px-3 pb-1.5">Popular services</p>
 						<ul>
-							{serviceMegaHighlights.map((item) => (
+							{mobilePopularServices.map((item) => (
 								<li key={item.href}>
 									<MobileNavLink compact href={item.href} label={item.label} />
 								</li>

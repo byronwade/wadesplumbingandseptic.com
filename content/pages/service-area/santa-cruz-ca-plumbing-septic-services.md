@@ -1,6 +1,6 @@
 ---
 title: "Plumber in Santa Cruz, CA: plumbing repair, heaters"
-heroTitle: "Plumber in Santa Cruz, CA for plumbing repair, water heaters, and sewer laterals"
+heroTitle: "Plumber in Santa Cruz, CA"
 description: >-
   Plumbing repair, water heaters, and sewer laterals for Santa Cruz homes in
   Santa Cruz County. Call 831.225.4344. Quotes are free.

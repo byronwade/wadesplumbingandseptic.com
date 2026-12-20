@@ -2,7 +2,6 @@ import type { Route } from "next"
 import Link from "next/link"
 import { ArrowRight, CalendarDays } from "@/components/icons"
 
-import { PageViewsStat, hasPageViews } from "@/components/page-views-stat"
 import {
 	Card,
 	CardDescription,
@@ -27,11 +26,11 @@ function formatCardDate(date: string) {
 export function ContentCard({
 	item,
 	variant,
-	preferTrending = false,
 	featured = false,
 }: {
 	item: ArchiveItem
 	variant: "service" | "tip"
+	/** @deprecated View counts stay off public cards. */
 	preferTrending?: boolean
 	/** Lead card of an archive page: spans the row, photo beside the copy when wide. */
 	featured?: boolean
@@ -41,7 +40,6 @@ export function ContentCard({
 			? getServiceImage(item.category, item.image)
 			: (item.image ?? "/images/work/precision-valve-installation.webp")
 
-	const showViews = hasPageViews(item)
 	const showDate = variant === "tip" && Boolean(item.date)
 
 	const media = (
@@ -107,30 +105,15 @@ export function ContentCard({
 				</Link>
 			</CardHeader>
 
-			{showViews || showDate ? (
+			{showDate && item.date ? (
 				<div className="card-foot border-border text-muted-foreground border-t">
-					<div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
-						{showViews ? (
-							<PageViewsStat
-								className="text-inherit"
-								preferTrending={preferTrending}
-								totalViews={item.totalViews}
-								trendingScore={item.trendingScore}
-								uniqueViews={item.uniqueViews}
-							/>
-						) : (
-							<span />
-						)}
-						{showDate && item.date ? (
-							<p className="type-meta inline-flex items-center gap-2 font-semibold text-inherit">
-								<CalendarDays
-									aria-hidden="true"
-									className="text-primary size-3.5 shrink-0"
-								/>
-								<time dateTime={item.date}>{formatCardDate(item.date)}</time>
-							</p>
-						) : null}
-					</div>
+					<p className="type-meta inline-flex items-center gap-2 font-semibold text-inherit">
+						<CalendarDays
+							aria-hidden="true"
+							className="text-primary size-3.5 shrink-0"
+						/>
+						<time dateTime={item.date}>{formatCardDate(item.date)}</time>
+					</p>
 				</div>
 			) : null}
 		</>

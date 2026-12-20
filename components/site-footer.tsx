@@ -48,7 +48,6 @@ const areaLinks = [
 
 const socialLinks = [
 	{ href: siteConfig.social.facebook, label: "Facebook", logo: "facebook" },
-	{ href: siteConfig.social.linkedin, label: "LinkedIn", logo: "linkedin" },
 	{ href: siteConfig.social.instagram, label: "Instagram", logo: "instagram" },
 ] as const
 
@@ -120,7 +119,11 @@ export function SiteFooter() {
 									rel="noopener noreferrer"
 									target="_blank"
 								>
-									<CompanyLogo className="size-5" name={item.logo} />
+									<CompanyLogo
+										alt={item.label}
+										className="size-5"
+										name={item.logo}
+									/>
 								</a>
 							))}
 						</div>

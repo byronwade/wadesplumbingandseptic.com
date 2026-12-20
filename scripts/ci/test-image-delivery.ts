@@ -7,6 +7,7 @@ import { renderToStaticMarkup } from "react-dom/server"
 import { ContentHero } from "../../components/content-hero"
 import { HomeHeroMedia } from "../../components/home-hero-media"
 import { LocalImage } from "../../components/local-image"
+import { trustedBrands } from "../../lib/home-content"
 import {
 	avifFor,
 	lcpPreload,
@@ -202,6 +203,17 @@ assert.doesNotMatch(
 	"Header mark must stay a native img so next/image is not in the first-load JS",
 )
 assert.match(headerSource, /BrandMark/)
+
+const foldSource = readFileSync(
+	join(__dirname, "../../components/home-below-fold.tsx"),
+	"utf8",
+)
+assert.match(foldSource, /width=\{brand\.width\}/)
+assert.match(foldSource, /height=\{brand\.height\}/)
+for (const brand of trustedBrands) {
+	assert.ok(brand.width > 0 && brand.height > 0, brand.src)
+	assert.ok(existsSync(publicFile(brand.src)), `missing ${brand.src}`)
+}
 
 console.log(
 	"Image delivery policy passes: local images bypass /_next/image; homepage and guide heroes load eagerly with async decode, both sources, and a mobile preload.",

@@ -673,7 +673,7 @@ export async function markdownForPathname(
 		return rankedIndexMarkdown(
 			"Trending Expert Tips",
 			path,
-			"Guides homeowners are reading most right now, ranked by unique views over the last week.",
+			"Guides homeowners are reading most right now, ranked by recent reader interest over the last week.",
 			"/expert-tips",
 			"All expert tips",
 		)

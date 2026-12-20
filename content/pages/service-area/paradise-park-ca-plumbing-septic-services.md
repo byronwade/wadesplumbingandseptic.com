@@ -1,6 +1,6 @@
 ---
 title: "Plumber in Paradise Park, CA: septic, plumbing repair"
-heroTitle: "Plumber in Paradise Park, CA for septic inspection, installation, and plumbing repair"
+heroTitle: "Plumber in Paradise Park, CA"
 description: >-
   Septic inspection, installation with engineers, and plumbing repair in
   Paradise Park. Call 831.225.4344. Quotes are free.

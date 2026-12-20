@@ -1,6 +1,6 @@
 ---
 title: "Plumber in Felton, CA: septic inspection, plumbing"
-heroTitle: "Plumber in Felton, CA for septic inspection, installation, and plumbing repair"
+heroTitle: "Plumber in Felton, CA"
 description: >-
   Septic inspection, installation with engineers, and plumbing repair for Felton
   homes. Call 831.225.4344. Quotes are free.

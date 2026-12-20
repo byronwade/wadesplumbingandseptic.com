@@ -3,7 +3,7 @@ import Link from "next/link"
 
 import type { ArchiveItem } from "@/lib/archive"
 
-const linkClass = "text-primary underline-offset-4 hover:underline"
+const linkClass = "related-link-card"
 
 /**
  * In-article service and town links with descriptive anchors. Related rails
@@ -31,7 +31,7 @@ export function GuideLocalLinks({
 				County. Start with the matching service page, then the town page for
 				your address.
 			</p>
-			<ul className="mt-4 flex flex-col gap-2 text-sm font-semibold">
+			<ul className="mt-4 grid grid-cols-1 gap-[min(0.5rem,8px)] sm:grid-cols-2">
 				{serviceLinks.map((item) => (
 					<li key={item.href}>
 						<Link

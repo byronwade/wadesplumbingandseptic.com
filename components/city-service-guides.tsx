@@ -42,7 +42,7 @@ export function ServiceCityLinks({ serviceSlug }: { serviceSlug: string }) {
 	if (!links.length) return null
 
 	return (
-		<section className="container-shell section-y">
+		<section className="container-shell section-y" id="local-pages">
 			<div className="mx-auto max-w-3xl">
 				<p className="spec-label">Local pages</p>
 				<h2 className="type-title mt-3">{links[0]!.title} near you</h2>

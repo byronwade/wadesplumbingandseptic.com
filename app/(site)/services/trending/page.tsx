@@ -22,7 +22,7 @@ const breadcrumbs = rankedArchiveBreadcrumbs("services", "trending")
 export const metadata: Metadata = rankedArchiveMetadata({
 	title: "Trending Plumbing & Septic Services",
 	description:
-		"Santa Cruz County plumbing and septic services gaining the most unique interest this week from local homeowners. Quotes are free.",
+		"Santa Cruz County plumbing and septic services homeowners are looking up most this week. Quotes are free.",
 	pathname: "/services/trending",
 	image: "/images/work/commercial-plumbing-installation.webp",
 })
@@ -39,7 +39,7 @@ export default async function TrendingServicesPage({
 	return (
 		<main id="main-content">
 			<ContentHero
-				description={`Ranked by unique viewers in the last ${PAGE_VIEW_TREND_DAYS} days. Useful when seasonal issues start stacking up.`}
+				description={`Ranked by recent reader interest over the last ${PAGE_VIEW_TREND_DAYS} days. Useful when seasonal issues start stacking up.`}
 				eyebrow="Trending now"
 				image="/images/work/drain-cleaning-equipment.webp"
 				imageAlt="Drain cleaning equipment on a job site"

@@ -1,6 +1,6 @@
 ---
 title: "Plumber in Rio Del Mar, CA: plumbing, laterals, septic"
-heroTitle: "Plumber in Rio Del Mar, CA for plumbing repair, sewer laterals, and septic work"
+heroTitle: "Plumber in Rio Del Mar, CA"
 description: >-
   Coastal plumbing, sewer laterals, and septic work for Rio Del Mar homes in
   Santa Cruz County. Call 831.225.4344. Quotes are free.

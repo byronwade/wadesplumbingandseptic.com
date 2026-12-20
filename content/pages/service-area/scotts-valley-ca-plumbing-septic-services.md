@@ -1,6 +1,6 @@
 ---
 title: "Plumber in Scotts Valley, CA: plumbing repair, heaters"
-heroTitle: "Plumber in Scotts Valley, CA for plumbing repair, water heaters, and sewer laterals"
+heroTitle: "Plumber in Scotts Valley, CA"
 description: >-
   Hillside plumbing, water heaters, and sewer laterals for Scotts Valley homes
   in Santa Cruz County. Call 831.225.4344. Quotes are free.

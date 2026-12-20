@@ -115,6 +115,9 @@ test("the visible answer-first block matches the plain sentence", () => {
 	)
 	assert.ok(html.includes("request a free quote"), html)
 	assert.ok(html.includes(weekdayHoursPhrase()), html)
+	assert.match(html, /request a free quote<\/a>\./)
+	assert.match(html, /whitespace-nowrap/)
+	assert.doesNotMatch(html, /<\/a>\s+\./)
 })
 
 test("answer-first keeps the quote link and names email when the form is hidden", () => {
@@ -133,6 +136,11 @@ test("answer-first keeps the quote link and names email when the form is hidden"
 	assert.ok(html.includes(`mailto:${siteConfig.email}`), html)
 	assert.ok(html.includes(siteConfig.licenses), html)
 	assert.ok(html.includes(weekdayHoursPhrase()), html)
+	assert.match(
+		html,
+		new RegExp(`${siteConfig.email.replace(".", "\\.")}</a>\\.`),
+	)
+	assert.doesNotMatch(html, /<\/a>\s+\./)
 })
 
 test("city-service FAQs name email instead of the contact form when quote email cannot send", () => {
