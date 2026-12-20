@@ -349,8 +349,10 @@ export function HomeBelowFold() {
 									alt={brand.alt}
 									className="max-h-8 w-auto max-w-[7.5rem] object-contain object-center"
 									decoding="async"
+									height={brand.height}
 									loading="lazy"
 									src={brand.src}
+									width={brand.width}
 								/>
 							</div>
 						))}
