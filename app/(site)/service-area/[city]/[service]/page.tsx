@@ -9,6 +9,7 @@ import { CallButton } from "@/components/call-button"
 import { ContactCta } from "@/components/contact-cta"
 import { FreeQuoteButton } from "@/components/free-quote-button"
 import { ContentHero } from "@/components/content-hero"
+import { OnThisPage } from "@/components/on-this-page"
 import { GoogleReviewInvite } from "@/components/google-reviews"
 import { JsonLd } from "@/components/json-ld"
 import { MarkdownContent } from "@/components/markdown-content"
@@ -156,6 +157,16 @@ export default async function CityServicePage({
 				variant="service"
 			/>
 
+			<OnThisPage
+				items={[
+					{ id: "local-context", label: "Local details" },
+					{ id: "local-issues", label: "Issues" },
+					{ id: "service-details", label: "What we do" },
+					{ id: "faq", label: "FAQ" },
+					{ id: "get-a-quote", label: "Quote" },
+				]}
+			/>
+
 			<AnswerFirst
 				confirmAddress={coverageDependsOnAddress(location)}
 				includeSepticNote={isSepticWork(page.serviceTitle)}
@@ -163,7 +174,7 @@ export default async function CityServicePage({
 				work={page.serviceTitle.toLowerCase()}
 			/>
 
-			<section className="container-shell section-y">
+			<section className="container-shell section-y" id="local-context">
 				<div className="mx-auto max-w-3xl">
 					<p className="spec-label">Local context</p>
 					<h2 className="type-title mt-3">
@@ -190,7 +201,10 @@ export default async function CityServicePage({
 				</div>
 			</section>
 
-			<section className="surface-sunken border-border border-y">
+			<section
+				className="surface-sunken border-border border-y"
+				id="local-issues"
+			>
 				<div className="container-shell section-y">
 					<div className="mx-auto max-w-3xl">
 						<p className="spec-label">Common local issues</p>
@@ -222,7 +236,7 @@ export default async function CityServicePage({
 				</div>
 			</section>
 
-			<section className="container-shell section-y">
+			<section className="container-shell section-y" id="service-details">
 				<div className="mx-auto max-w-3xl">
 					<p className="spec-label">Service details</p>
 					<h2 className="type-title mt-3">What the job includes</h2>
@@ -233,11 +247,11 @@ export default async function CityServicePage({
 						context across plumbing and septic, start at the {location.name}{" "}
 						hub.
 					</p>
-					<ul className="mt-8 flex flex-col gap-3 text-sm font-semibold sm:flex-row sm:flex-wrap">
+					<ul className="mt-8 grid grid-cols-1 gap-2 sm:grid-cols-2">
 						<li>
 							<Link
 								prefetch={false}
-								className="text-primary underline-offset-4 hover:underline"
+								className="border-border bg-background hover:border-border-strong block rounded-lg border px-3.5 py-3 text-sm font-semibold transition-colors"
 								href={serviceHref}
 							>
 								{page.serviceTitle} (county overview)
@@ -246,7 +260,7 @@ export default async function CityServicePage({
 						<li>
 							<Link
 								prefetch={false}
-								className="text-primary underline-offset-4 hover:underline"
+								className="border-border bg-background hover:border-border-strong block rounded-lg border px-3.5 py-3 text-sm font-semibold transition-colors"
 								href={cityHubHref}
 							>
 								All {location.name} plumbing and septic
@@ -256,7 +270,7 @@ export default async function CityServicePage({
 							<li key={guide.href}>
 								<Link
 									prefetch={false}
-									className="text-primary underline-offset-4 hover:underline"
+									className="border-border bg-background hover:border-border-strong block rounded-lg border px-3.5 py-3 text-sm font-semibold transition-colors"
 									href={guide.href as Route}
 								>
 									{guide.title}
@@ -268,7 +282,7 @@ export default async function CityServicePage({
 			</section>
 
 			{faqs.length ? (
-				<section className="surface-sunken border-border border-y">
+				<section className="surface-sunken border-border border-y" id="faq">
 					<div className="container-shell section-y">
 						<div className="mx-auto max-w-3xl">
 							<p className="spec-label">FAQ</p>
@@ -298,7 +312,7 @@ export default async function CityServicePage({
 								<li key={source.href}>
 									{source.publisher},{" "}
 									<a
-										className="text-primary font-semibold underline-offset-4 hover:underline"
+										className="text-foreground font-semibold underline decoration-current/25 underline-offset-4 hover:decoration-current"
 										href={source.href}
 										rel="noreferrer"
 										target="_blank"
@@ -335,7 +349,9 @@ export default async function CityServicePage({
 			) : null}
 
 			<GoogleReviewInvite message="If we recently finished this work at your home, leave us a Google review." />
-			<ContactCta />
+			<div id="get-a-quote">
+				<ContactCta />
+			</div>
 			<JsonLd data={jsonLd} />
 		</main>
 	)

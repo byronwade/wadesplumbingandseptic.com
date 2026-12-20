@@ -1,6 +1,6 @@
 ---
 title: "Plumber in Soquel, CA: plumbing, laterals, septic"
-heroTitle: "Plumber in Soquel, CA for plumbing repair, sewer laterals, and septic work"
+heroTitle: "Plumber in Soquel, CA"
 description: >-
   Village plumbing, sewer laterals, and septic work for Soquel homes in Santa
   Cruz County. Call 831.225.4344. Quotes are free.

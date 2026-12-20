@@ -7,14 +7,20 @@ import { freeQuoteHref, weekdayHoursPhrase } from "@/lib/public-facts"
 import { quoteEmailConfigured } from "@/lib/quote-request"
 import { siteConfig } from "@/lib/site"
 
-/** Inline Quick-answer links stay 44px tall so a phone number is tappable. */
+/** Summary links stay in the line. 44px tap targets live on the chips above. */
 const tapLinkClass =
-	"text-primary inline-flex min-h-11 items-center underline decoration-current/40 underline-offset-4 hover:decoration-current"
+	"text-foreground underline decoration-current/25 underline-offset-4 hover:decoration-current"
+
+const chipClass =
+	"border-border bg-background inline-flex min-h-11 items-center rounded-full border px-2.5 text-[0.75rem] font-semibold tracking-[-0.01em]"
 
 /**
  * First-body paragraph assistants can quote: what Wade's does, where, how to
  * get a free quote, and weekday hours. Phone stays a real link. The quote
  * form link is omitted when production cannot send email.
+ *
+ * Visible layout is a compact chip row plus a short summary so the full
+ * sentence is still in the HTML for SEO tests, without a lone wrapped period.
  */
 export function AnswerFirst({
 	work,
@@ -36,31 +42,66 @@ export function AnswerFirst({
 			aria-label="Quick answer"
 			className="border-border bg-card border-b"
 		>
-			<div className="container-shell py-5 sm:py-6">
+			<div className="container-shell py-4 sm:py-5">
 				<p className="spec-label">Quick answer</p>
-				<p className="mt-3 max-w-3xl text-sm leading-relaxed font-semibold sm:text-base">
+				<ul className="mt-3 flex flex-wrap gap-1.5">
+					<li>
+						<span className={chipClass}>CSLB #{siteConfig.licenseNumber}</span>
+					</li>
+					<li>
+						<span className={chipClass}>Quotes are free</span>
+					</li>
+					<li>
+						<span className={chipClass}>{weekdayHoursPhrase()}</span>
+					</li>
+					<li>
+						<a className={chipClass} href={siteConfig.phoneHref}>
+							{siteConfig.phone}
+						</a>
+					</li>
+					{quoteEmailReady ? null : (
+						<li>
+							<a className={chipClass} href={contactInfo.emailHref}>
+								{siteConfig.email}
+							</a>
+						</li>
+					)}
+				</ul>
+				<p className="text-muted-foreground mt-3 max-w-3xl text-sm leading-relaxed text-pretty">
 					{lead} Quotes are free. Licensed {siteConfig.licenses}. Call{" "}
 					<a className={tapLinkClass} href={siteConfig.phoneHref}>
 						{siteConfig.phone}
 					</a>{" "}
 					{weekdayHoursPhrase()} (closed Saturday and Sunday), or{" "}
-					<Link
-						className={tapLinkClass}
-						href={freeQuoteHref as Route}
-						prefetch={false}
-					>
-						request a free quote
-					</Link>
-					{quoteEmailReady ? null : (
+					{quoteEmailReady ? (
 						<>
-							{" "}
+							<Link
+								className={tapLinkClass}
+								href={freeQuoteHref as Route}
+								prefetch={false}
+							>
+								request a free quote
+							</Link>
+							{"."}
+						</>
+					) : (
+						<>
+							<Link
+								className={tapLinkClass}
+								href={freeQuoteHref as Route}
+								prefetch={false}
+							>
+								request a free quote
+							</Link>{" "}
 							or email{" "}
-							<a className={tapLinkClass} href={contactInfo.emailHref}>
-								{siteConfig.email}
-							</a>
+							<span className="whitespace-nowrap">
+								<a className={tapLinkClass} href={contactInfo.emailHref}>
+									{siteConfig.email}
+								</a>
+								{"."}
+							</span>
 						</>
 					)}
-					.
 				</p>
 			</div>
 		</section>

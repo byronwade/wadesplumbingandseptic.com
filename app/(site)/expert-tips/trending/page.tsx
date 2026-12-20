@@ -24,7 +24,7 @@ const breadcrumbs = rankedArchiveBreadcrumbs("tips", "trending")
 export const metadata: Metadata = rankedArchiveMetadata({
 	title: "Trending Expert Tips",
 	description:
-		"Santa Cruz County plumbing and septic guides homeowners are reading most this week, ranked by unique views. Quotes are free.",
+		"Santa Cruz County plumbing and septic guides homeowners are reading most this week. Quotes are free.",
 	pathname: "/expert-tips/trending",
 	image: "/images/team/byron-working.webp",
 })

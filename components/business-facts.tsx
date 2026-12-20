@@ -3,6 +3,10 @@ import Link from "next/link"
 
 import { contactInfo } from "@/lib/contact"
 import {
+	LEAKS_AND_LOGIC_PATH,
+	leaksAndLogicChannel,
+} from "@/lib/leaks-and-logic"
+import {
 	compactFactRows,
 	factLinks,
 	freeQuoteHref,
@@ -12,10 +16,10 @@ import { quoteEmailConfigured } from "@/lib/quote-request"
 import { siteConfig } from "@/lib/site"
 
 const linkClass =
-	"text-primary underline decoration-current/40 underline-offset-4 hover:decoration-current"
+	"text-foreground underline decoration-current/25 underline-offset-4 hover:decoration-current"
 /** Phone and quote links in the glance strip match the 44px Quick-answer target. */
 const tapLinkClass =
-	"text-primary inline-flex min-h-11 items-center underline decoration-current/40 underline-offset-4 hover:decoration-current"
+	"text-foreground inline-flex min-h-11 items-center underline decoration-current/25 underline-offset-4 hover:decoration-current"
 
 function FactRows({
 	rows,
@@ -37,7 +41,32 @@ function FactRows({
 					<dt className="text-muted-foreground text-xs font-semibold">
 						{row.term}
 					</dt>
-					<dd className="mt-1 text-sm font-semibold">{row.detail}</dd>
+					<dd className="mt-1 text-sm font-semibold">
+						{row.term === "Leaks & Logic" ? (
+							<>
+								Plumber Byron Wade&apos;s YouTube plumbing education channel:{" "}
+								<a
+									className={linkClass}
+									href={leaksAndLogicChannel.url}
+									rel="noopener noreferrer"
+									target="_blank"
+								>
+									Leaks &amp; Logic on YouTube
+								</a>
+								. Written guides:{" "}
+								<Link
+									className={linkClass}
+									href={LEAKS_AND_LOGIC_PATH as Route}
+									prefetch={false}
+								>
+									Leaks &amp; Logic
+								</Link>
+								.
+							</>
+						) : (
+							row.detail
+						)}
+					</dd>
 				</div>
 			))}
 		</dl>

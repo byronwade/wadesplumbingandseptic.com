@@ -1,6 +1,6 @@
 ---
 title: "Plumber in Boulder Creek, CA: septic, plumbing repair"
-heroTitle: "Plumber in Boulder Creek, CA for septic inspection, installation, and plumbing repair"
+heroTitle: "Plumber in Boulder Creek, CA"
 description: >-
   Septic inspection, installation with engineers, and plumbing repair in
   Boulder Creek. Call 831.225.4344. Quotes are free.

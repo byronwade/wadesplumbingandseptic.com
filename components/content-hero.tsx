@@ -3,11 +3,56 @@ import Link from "next/link"
 import type { ReactNode } from "react"
 import { BadgeCheck, ChevronRight } from "@/components/icons"
 
+import { CallButton } from "@/components/call-button"
+import { EmailButton } from "@/components/email-button"
 import { LeadActions } from "@/components/lead-actions"
 import { LocalImage } from "@/components/local-image"
+import { contactInfo } from "@/lib/contact"
 import { lcpPreloads } from "@/lib/responsive-image"
 import { siteConfig } from "@/lib/site"
 import { cn } from "@/lib/utils"
+
+const heroInlineLinkClass =
+	"text-on-dark underline decoration-white/35 underline-offset-4 hover:decoration-white"
+
+/** Clickable phone and email inside a dark hero dek. */
+export function HeroContactLead({
+	children,
+}: {
+	children?: ReactNode
+} = {}) {
+	return (
+		<>
+			Call{" "}
+			<a className={heroInlineLinkClass} href={siteConfig.phoneHref}>
+				{siteConfig.phone}
+			</a>{" "}
+			or email{" "}
+			<a className={heroInlineLinkClass} href={contactInfo.emailHref}>
+				{siteConfig.email}
+			</a>
+			{children ??
+				" during weekday hours. Family-owned plumbing and septic for Santa Cruz County. Quotes are free."}
+		</>
+	)
+}
+
+export function ContactHeroActions({
+	size = "lg",
+}: {
+	size?: "lg" | "xl"
+} = {}) {
+	return (
+		<>
+			<CallButton
+				className="w-full sm:w-auto"
+				desktopLabel={`Call ${contactInfo.phoneDisplay}`}
+				size={size}
+			/>
+			<EmailButton className="w-full sm:w-auto" size={size} variant="inverse" />
+		</>
+	)
+}
 
 /*
   next/image fill + unoptimized dropped fetchPriority on interior heroes, so
@@ -113,11 +158,6 @@ function BreadcrumbTrail({
 	tone?: "dark" | "light"
 }) {
 	const light = tone === "light"
-	/*
-	  Mobile: ancestors only. The current page title is the H1 directly below,
-	  so repeating a truncated all-caps crumb looked broken on narrow screens.
-	  From sm up, include the current crumb and let it wrap instead of ellipsis.
-	*/
 	const ancestors = items.slice(0, -1)
 	const current = items[items.length - 1]
 
@@ -158,7 +198,7 @@ function BreadcrumbTrail({
 					</li>
 				))}
 				{current ? (
-					<li className="hidden min-w-0 items-center gap-1.5 sm:flex">
+					<li className="flex min-w-0 items-center gap-1.5">
 						{ancestors.length > 0 ? (
 							<ChevronRight
 								aria-hidden="true"
@@ -209,9 +249,10 @@ export function ContentHero({
 	meta,
 	showActions,
 	compact = false,
+	actions,
 }: {
 	title: string
-	description: string
+	description: ReactNode
 	eyebrow?: string
 	image?: string
 	imageAlt?: string
@@ -226,16 +267,19 @@ export function ContentHero({
 	showActions?: boolean
 	/** Tighter first screen. Used on /contact so the quote form starts on the phone. */
 	compact?: boolean
+	/** Replace the default Quote + Call pair (contact uses Call + Email). */
+	actions?: ReactNode
 }) {
 	const kind = normalizeVariant(variant)
 	const trail = buildBreadcrumbs({ title, parent, breadcrumbs })
+	const defaultActions = showActions ?? true
+	const actionRow =
+		actions ?? (defaultActions ? <LeadActions size="lg" /> : null)
 
 	if (kind === "article") {
-		const actions = showActions ?? true
-
 		return (
 			<header className="hero-article border-border border-b">
-				<div className="article-wide-shell pt-8 pb-[calc(1.5rem+var(--call-bar-h))] sm:pt-14 sm:pb-[calc(3rem+var(--call-bar-h))] lg:pb-12">
+				<div className="article-wide-shell pt-8 pb-8 sm:pt-14 sm:pb-12">
 					<BreadcrumbTrail items={trail} tone="light" />
 					<div className="section-head max-w-3xl">
 						{eyebrow ? (
@@ -248,9 +292,11 @@ export function ContentHero({
 						<h1 className="type-headline text-foreground">{title}</h1>
 						<p className="type-lead text-muted-foreground">{description}</p>
 					</div>
-					{actions ? (
+					{actionRow ? (
 						<div className="mt-8 flex min-w-0 flex-col flex-wrap items-stretch gap-3 sm:flex-row sm:items-center">
-							<LeadActions callVariantWhenQuotePrimary="outline" size="lg" />
+							{actions ?? (
+								<LeadActions callVariantWhenQuotePrimary="outline" size="lg" />
+							)}
 						</div>
 					) : null}
 					{meta ? (
@@ -279,8 +325,6 @@ export function ContentHero({
 	}
 
 	if (kind === "service") {
-		const actions = showActions ?? true
-
 		/*
 		  Split hero on a dark band, matching the home hero. Title, actions and
 		  the quick facts share the first screen with the work photo, instead of
@@ -288,7 +332,7 @@ export function ContentHero({
 		*/
 		return (
 			<header className="hero-service surface-hero overflow-hidden">
-				<div className="container-shell grid grid-cols-1 items-center gap-6 pt-7 pb-[calc(1.25rem+var(--call-bar-h))] sm:gap-8 sm:pt-10 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:gap-14 lg:py-14">
+				<div className="container-shell grid grid-cols-1 items-center gap-6 pt-7 pb-8 sm:gap-8 sm:pt-10 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:gap-14 lg:py-14">
 					<div className="min-w-0">
 						<BreadcrumbTrail items={trail} tone="dark" />
 						<div className="section-head">
@@ -296,9 +340,9 @@ export function ContentHero({
 							<h1 className="type-headline text-on-dark">{title}</h1>
 							<p className="type-lead text-on-dark-muted">{description}</p>
 						</div>
-						{actions ? (
+						{actionRow ? (
 							<div className="mt-6 flex min-w-0 flex-col flex-wrap items-stretch gap-3 sm:mt-8 sm:flex-row sm:items-center">
-								<LeadActions size="lg" />
+								{actions ?? <LeadActions size="lg" />}
 							</div>
 						) : null}
 						<ul className="text-on-dark-muted mt-5 flex flex-wrap gap-x-5 gap-y-2 text-[0.8125rem] font-semibold sm:mt-7">
@@ -338,7 +382,7 @@ export function ContentHero({
 		*/
 		return (
 			<header className="hero-index surface-hero relative overflow-hidden">
-				<div className="container-shell relative pt-10 pb-[calc(2.5rem+var(--call-bar-h))] sm:pt-14 lg:py-16">
+				<div className="container-shell relative pt-10 pb-10 sm:pt-14 lg:py-16">
 					<BreadcrumbTrail items={trail} tone="dark" />
 					<div
 						className={cn(
@@ -396,8 +440,6 @@ export function ContentHero({
 	  the mobile LCP. Leave it lazy: a high-priority preload still downloads
 	  on phones and races the first-screen type.
 	*/
-	const actions = showActions ?? true
-
 	return (
 		<header className="hero-page surface-hero relative overflow-hidden">
 			{image ? (
@@ -418,8 +460,8 @@ export function ContentHero({
 				className={cn(
 					"container-shell relative",
 					compact
-						? "pt-7 pb-[calc(1rem+var(--call-bar-h))] sm:pt-10 lg:py-12"
-						: "pt-10 pb-[calc(2.5rem+var(--call-bar-h))] sm:pt-14 lg:py-16",
+						? "pt-7 pb-8 sm:pt-10 lg:py-12"
+						: "pt-10 pb-10 sm:pt-14 lg:py-16",
 				)}
 			>
 				<BreadcrumbTrail items={trail} tone="dark" />
@@ -428,12 +470,12 @@ export function ContentHero({
 					<h1 className="type-headline text-on-dark">{title}</h1>
 					<p className="type-lead text-on-dark-muted">{description}</p>
 				</div>
-				{actions ? (
+				{actionRow ? (
 					<div className="mt-6 flex min-w-0 flex-col flex-wrap items-stretch gap-3 sm:mt-8 sm:flex-row sm:items-center">
-						<LeadActions size="lg" />
+						{actions ?? <LeadActions size="lg" />}
 					</div>
 				) : null}
-				{actions ? (
+				{defaultActions && !compact && !actions ? (
 					<ul className="text-on-dark-muted mt-7 flex flex-wrap gap-x-5 gap-y-2 text-[0.8125rem] font-semibold">
 						{serviceHeroFacts.map((fact) => (
 							<li className="flex items-center gap-2" key={fact}>

@@ -67,6 +67,21 @@ export const serviceMegaHighlights = [
 	},
 ] as const
 
+/** Everyday plumbing first, then septic, for the phone menu shortlist. */
+export const mobilePopularServices = [
+	{
+		href: "/service-offerings/drain-cleaning",
+		label: "Drain Cleaning",
+		description: "Clogs, slow drains, and main line clearing.",
+	},
+	{
+		href: "/service-offerings/water-heater-installation",
+		label: "Water Heaters",
+		description: "Tank and tankless water heater installation.",
+	},
+	...serviceMegaHighlights,
+] as const
+
 export const companyNavLinks: MegaNavItem[] = [
 	{
 		href: "/about-us",

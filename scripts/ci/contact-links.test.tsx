@@ -7,6 +7,7 @@ import { renderToStaticMarkup } from "react-dom/server"
 
 import { CallButton } from "../../components/call-button"
 import { CallLabel } from "../../components/call-label"
+import { EmailButton } from "../../components/email-button"
 import { buttonVariants } from "../../components/ui/button-variants"
 import { MobileCallBar } from "../../components/mobile-call-bar"
 import {
@@ -236,6 +237,13 @@ test("wrapping call buttons shed side padding only for enlarged text", () => {
 
 // Hand-written "Call {phone}" text beside a flex icon breaks mid-number at
 // enlarged text sizes; CallLabel does not.
+test("email CTA is a mailto button with an accessible name", () => {
+	const html = renderToStaticMarkup(createElement(EmailButton))
+	assert.ok(html.includes(`href="${contactInfo.emailHref}"`), html)
+	assert.ok(html.includes(`aria-label="Email ${contactInfo.email}"`), html)
+	assert.ok(html.includes("Email us"), html)
+})
+
 test("call labels in app and components use CallLabel", () => {
 	const offenders: string[] = []
 	for (const dir of ["app", "components"]) {

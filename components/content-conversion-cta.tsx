@@ -29,7 +29,7 @@ export function ContentConversionCta({
 	)
 
 	return (
-		<section className="surface-hero overflow-hidden">
+		<section className="surface-hero overflow-hidden" id="get-a-quote">
 			<div className="container-shell section-y relative">
 				<div className="mx-auto max-w-3xl text-center">
 					<div className="section-head reveal items-center text-center">

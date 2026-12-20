@@ -340,17 +340,14 @@ export function HomeBelowFold() {
 					<p className="spec-label spec-label-center">
 						Experienced with leading equipment brands
 					</p>
-					<div className="mt-10 grid grid-cols-2 items-center gap-x-10 gap-y-8 sm:grid-cols-3 lg:grid-cols-5">
+					<div className="mt-10 grid grid-cols-2 items-center gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-5">
 						{trustedBrands.map((brand) => (
-							<div
-								className="relative mx-auto h-12 w-full max-w-36 opacity-70 grayscale transition duration-200 hover:opacity-100 hover:grayscale-0"
-								key={brand.src}
-							>
+							<div className="brand-logo-tile" key={brand.src}>
 								{/* Brand wordmarks are already small SVGs/PNGs. */}
 								{/* eslint-disable-next-line @next/next/no-img-element */}
 								<img
 									alt={brand.alt}
-									className="absolute inset-0 size-full object-contain"
+									className="max-h-8 w-auto max-w-[7.5rem] object-contain object-center"
 									decoding="async"
 									loading="lazy"
 									src={brand.src}

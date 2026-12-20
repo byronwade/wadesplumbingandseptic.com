@@ -207,14 +207,14 @@ export default async function HomePage() {
 				</ul>
 			</section>
 
+			<ProblemFinder problems={finderProblems} towns={finderTowns} />
+
 			<AnswerFirst
 				includeSepticNote
 				place={siteConfig.serviceArea}
 				quoteEmailReady={quoteEmailReady}
 				work="plumbing and septic service"
 			/>
-
-			<ProblemFinder problems={finderProblems} towns={finderTowns} />
 
 			<HomeBelowFold />
 			<JsonLd

@@ -237,7 +237,6 @@ test("schema hours are derived from the same hours shown on the site", () => {
 			siteConfig.googleBusinessUrl,
 			siteConfig.social.facebook,
 			siteConfig.social.instagram,
-			siteConfig.social.linkedin,
 		],
 		"LocalBusiness sameAs must list only confirmed profiles",
 	)

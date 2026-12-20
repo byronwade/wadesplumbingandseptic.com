@@ -1,6 +1,6 @@
 ---
 title: "Plumber in Corralitos, CA: septic and plumbing repair"
-heroTitle: "Plumber in Corralitos, CA for septic inspection, installation, and plumbing repair"
+heroTitle: "Plumber in Corralitos, CA"
 description: >-
   Septic inspection, installation with engineers, and plumbing repair for
   Corralitos homes. Call 831.225.4344. Quotes are free.

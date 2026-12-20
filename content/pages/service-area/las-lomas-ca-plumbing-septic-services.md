@@ -1,6 +1,6 @@
 ---
 title: "Plumber in Las Lomas, CA: selected Pajaro plumbing"
-heroTitle: "Plumber in Las Lomas, CA for selected Pajaro Valley addresses"
+heroTitle: "Plumber in Las Lomas, CA"
 description: >-
   Plumbing repair and septic work for selected Las Lomas addresses only. Confirm
   the street first. Call 831.225.4344. Quotes are free.

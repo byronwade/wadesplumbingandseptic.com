@@ -50,7 +50,6 @@ export const siteConfig = {
 	social: {
 		facebook: "https://www.facebook.com/wadesplumbingandseptic/",
 		instagram: "https://www.instagram.com/wadesplumbing/",
-		linkedin: "https://www.linkedin.com/company/wades-plumbing-septic",
 	},
 } as const
 

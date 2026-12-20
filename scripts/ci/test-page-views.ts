@@ -1,4 +1,5 @@
 import assert from "node:assert/strict"
+import fs from "node:fs"
 
 import { pageViewCookieToken, pageViewKey } from "../../lib/page-views/keys"
 import {
@@ -104,5 +105,19 @@ assert.deepEqual(
 	sortArchiveItems(items, "newest").map((item) => item.slug),
 	["b", "a", "c"],
 )
+
+for (const file of [
+	"components/content-card.tsx",
+	"components/content-page.tsx",
+	"components/service-landing-page.tsx",
+	"components/related-content.tsx",
+]) {
+	const source = fs.readFileSync(file, "utf8")
+	assert.doesNotMatch(
+		source,
+		/PageViewsStat|Page interest|unique views/,
+		`${file} must not show public unique-view counters`,
+	)
+}
 
 console.log("page view helpers ok")
