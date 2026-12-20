@@ -5,7 +5,7 @@ description: >-
   water heater. Sizing, hard water scale, gas supply, and permits.
 category: Plumbing Tips
 date: "2026-11-25"
-updated: "2026-12-05"
+updated: "2026-12-20"
 tags:
   - santa cruz county
   - tankless water heater
@@ -33,7 +33,7 @@ A tankless (demand) water heater warms water as it flows instead of keeping a ta
 
 DOE's Building America [Measure Guideline: Transitioning to a Tankless Water Heater](https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/measure_guide_tanklesswh.pdf) describes the sequence: cold water enters, a sensor sees flow, the burner or element fires, and water leaves at a set temperature. When flow stops, heat stops. A storage tank keeps a reservoir hot all day, which is the standby loss tankless units avoid.
 
-ENERGY STAR certifies gas-fired instantaneous water heaters that meet a Uniform Energy Factor of at least 0.95, deliver at least 2.8 gallons per minute over a 67°F rise, and carry at least a 6-year heat-exchanger warranty and a 5-year parts warranty. Those numbers are the label threshold, not a promise about your utility bill. If you are choosing between repairing a tank and replacing it, start with [repair or replace a water heater](/should-you-repair-or-replace-your-water-heater).
+ENERGY STAR certifies gas-fired instantaneous water heaters that meet a Uniform Energy Factor of at least 0.95, deliver at least 2.8 gallons per minute over a 67°F rise, and carry at least a 6-year heat-exchanger warranty and a 5-year parts warranty. Those numbers are the label threshold, not a promise about your utility bill. If you are choosing between repairing a tank and replacing it, start with [repair or replace a water heater](/should-you-repair-or-replace-your-water-heater). Tank versus tankless, including gas, venting, and hard water, is [tank versus tankless water heater](/compare/tank-vs-tankless-water-heater).
 
 Tankless is not "unlimited hot water" in the sense of running every fixture at once. Capacity is a flow rate. If two showers and a dishwasher exceed the unit's gallons per minute at the temperature rise you need, the water at the tap cools. DOE says to size for the maximum hot-water flow demanded and for incoming water temperature, which is lower in winter.
 

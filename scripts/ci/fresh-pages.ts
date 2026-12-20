@@ -21,6 +21,9 @@ export const freshPagePathnames = [
 	"/atmospheric-river-drainfield-saturation-santa-cruz",
 	"/capitola-aptos-salt-air-tankless-plumbing",
 	"/watsonville-pajaro-valley-clay-sewer-lines",
+	"/compare/tank-vs-tankless-water-heater",
+	"/compare/copper-vs-pex-repiping",
+	"/compare/trenchless-vs-open-trench-sewer-replacement",
 ] as const
 
 export const minFreshPageInbound = 2

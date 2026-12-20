@@ -91,6 +91,18 @@ export const resourceNavigation = [
 		href: "/compare/repair-vs-replace-water-heater",
 		label: "Water Heater: Repair or Replace",
 	},
+	{
+		href: "/compare/tank-vs-tankless-water-heater",
+		label: "Tank vs Tankless Water Heater",
+	},
+	{
+		href: "/compare/copper-vs-pex-repiping",
+		label: "Copper vs PEX Repiping",
+	},
+	{
+		href: "/compare/trenchless-vs-open-trench-sewer-replacement",
+		label: "Trenchless vs Open-Trench Sewer",
+	},
 	{ href: "/septic-solutions", label: "Septic Solutions" },
 	{
 		href: "/how-to-locate-trustworthy-plumbing-services-nearby",

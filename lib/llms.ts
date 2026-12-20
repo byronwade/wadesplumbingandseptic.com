@@ -238,6 +238,9 @@ export const llmsFullHomeownerGuidePathnames = [
 	"/compare/conventional-vs-engineered-septic",
 	"/compare/hydro-jetting-vs-snaking",
 	"/compare/repair-vs-replace-water-heater",
+	"/compare/tank-vs-tankless-water-heater",
+	"/compare/copper-vs-pex-repiping",
+	"/compare/trenchless-vs-open-trench-sewer-replacement",
 	"/maintenance-guide",
 ] as const
 

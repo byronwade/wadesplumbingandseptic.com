@@ -6,7 +6,7 @@ description: >-
   mix.
 category: Plumbing Tips
 date: "2025-06-17"
-updated: "2026-12-05"
+updated: "2026-12-20"
 tags:
   - santa cruz county
   - plumbing services
@@ -22,7 +22,7 @@ imageAlt: Water heater in a home
 
 ## Quick answer
 
-Repair usually makes sense when the tank itself is sound and the problem is a part, such as a thermostat, heating element, igniter, gas valve or relief valve. Replacement usually makes sense when the tank is leaking, the unit is old and failing more often, or a repair would cost a large share of a new heater. If you replace it, it is worth looking at a more efficient model, and in California every water heater must be strapped against earthquakes. The shorter [repair versus replace](/compare/repair-vs-replace-water-heater) page is the same decision in one place.
+Repair usually makes sense when the tank itself is sound and the problem is a part, such as a thermostat, heating element, igniter, gas valve or relief valve. Replacement usually makes sense when the tank is leaking, the unit is old and failing more often, or a repair would cost a large share of a new heater. If you replace it, it is worth looking at a more efficient model, and in California every water heater must be strapped against earthquakes. The shorter [repair versus replace](/compare/repair-vs-replace-water-heater) page is the same decision in one place. Choosing tank versus tankless on a replacement is [tank versus tankless water heater](/compare/tank-vs-tankless-water-heater).
 
 - **Repair:** a failed part on a tank that is not leaking.
 - **Replace:** water leaking from the tank itself, rust in the tank, or repeated breakdowns on an older unit.

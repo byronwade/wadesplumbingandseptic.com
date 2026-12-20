@@ -8,7 +8,7 @@ order: 46
 image: /images/work/tankless-water-heater-installation.webp
 imageAlt: Tankless water heater installation on a residential plumbing wall
 featured: true
-updated: "2026-12-05"
+updated: "2026-12-20"
 ---
 
 Wade's Plumbing & Septic installs tankless (on-demand) water heaters for Santa Cruz County homes, including [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services), [Capitola](/service-area/capitola-ca-plumbing-septic-services), [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services), [Watsonville](/service-area/watsonville-ca-plumbing-septic-services), and [Aptos](/service-area/aptos-ca-plumbing-septic-services), plus selected nearby foothill addresses. Coverage in [Los Gatos](/service-area/los-gatos-ca-plumbing-septic-services) and [Saratoga](/service-area/saratoga-ca-plumbing-septic-services) is address-specific (generally west of Highway 101). Selected [Las Lomas](/service-area/las-lomas-ca-plumbing-septic-services) addresses next to the Santa Cruz County line are also address-specific. Call with the street address to confirm. We look at gas or electric supply, venting, and hard-water scale, then install to current code. A like-for-like tank swap is on [water heater installation](/service-offerings/water-heater-installation). Quotes are free, and the price is a flat rate quoted on site.
@@ -24,7 +24,7 @@ Typical tankless work includes:
 - Checking the gas line size, vent path, and cold-water supply before the old heater comes out
 - Permit, seismic, and expansion-tank items that still apply to the house, even when the new unit hangs on the wall
 
-Tank and tankless both sit on the parent [water heater installation](/service-offerings/water-heater-installation) page for strapping, expansion tanks, and the visit order. Homeowner sizing, hardness, and gas-line detail is in [tankless water heaters in Santa Cruz County](/tankless-water-heater-santa-cruz-homes). Coastal salt air on outdoor cabinets, vents, and hose bibs is in [Capitola and Aptos salt air on outdoor tankless heaters](/capitola-aptos-salt-air-tankless-plumbing). If you are deciding whether the tank can still be repaired, start with [repair versus replace a water heater](/compare/repair-vs-replace-water-heater). House-side gas piping is [gas line repair](/service-offerings/gas-line-repair).
+Tank and tankless both sit on the parent [water heater installation](/service-offerings/water-heater-installation) page for strapping, expansion tanks, and the visit order. Homeowner sizing, hardness, and gas-line detail is in [tankless water heaters in Santa Cruz County](/tankless-water-heater-santa-cruz-homes). Coastal salt air on outdoor cabinets, vents, and hose bibs is in [Capitola and Aptos salt air on outdoor tankless heaters](/capitola-aptos-salt-air-tankless-plumbing). If you are deciding whether the tank can still be repaired, start with [repair versus replace a water heater](/compare/repair-vs-replace-water-heater). Tank versus tankless, including hard water and coastal salt air, is [tank versus tankless water heater](/compare/tank-vs-tankless-water-heater). House-side gas piping is [gas line repair](/service-offerings/gas-line-repair).
 
 ## When tankless is the right fix, and when it is not
 

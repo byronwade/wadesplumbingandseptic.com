@@ -100,9 +100,33 @@
 			"classification": "MOCK_VERIFIED"
 		},
 		{
+			"url": "/atmospheric-river-drainfield-saturation-santa-cruz",
+			"source_path": "content/posts/atmospheric-river-drainfield-saturation-santa-cruz.md",
+			"canonical_url": "https://www.wadesplumbingandseptic.com/atmospheric-river-drainfield-saturation-santa-cruz",
+			"type": "markdown_content",
+			"lifecycle": "CONTENT_MANAGED",
+			"owner": null,
+			"metadata_declared": true,
+			"canonical_declared": false,
+			"json_ld_blocks": 0,
+			"classification": "MOCK_VERIFIED"
+		},
+		{
 			"url": "/backflow-testing-santa-cruz-county-homes",
 			"source_path": "content/posts/backflow-testing-santa-cruz-county-homes.md",
 			"canonical_url": "https://www.wadesplumbingandseptic.com/backflow-testing-santa-cruz-county-homes",
+			"type": "markdown_content",
+			"lifecycle": "CONTENT_MANAGED",
+			"owner": null,
+			"metadata_declared": true,
+			"canonical_declared": false,
+			"json_ld_blocks": 0,
+			"classification": "MOCK_VERIFIED"
+		},
+		{
+			"url": "/capitola-aptos-salt-air-tankless-plumbing",
+			"source_path": "content/posts/capitola-aptos-salt-air-tankless-plumbing.md",
+			"canonical_url": "https://www.wadesplumbingandseptic.com/capitola-aptos-salt-air-tankless-plumbing",
 			"type": "markdown_content",
 			"lifecycle": "CONTENT_MANAGED",
 			"owner": null,
@@ -184,6 +208,18 @@
 			"classification": "MOCK_VERIFIED"
 		},
 		{
+			"url": "/compare/copper-vs-pex-repiping",
+			"source_path": "content/pages/compare/copper-vs-pex-repiping.md",
+			"canonical_url": "https://www.wadesplumbingandseptic.com/compare/copper-vs-pex-repiping",
+			"type": "markdown_content",
+			"lifecycle": "CONTENT_MANAGED",
+			"owner": null,
+			"metadata_declared": true,
+			"canonical_declared": false,
+			"json_ld_blocks": 0,
+			"classification": "MOCK_VERIFIED"
+		},
+		{
 			"url": "/compare/hydro-jetting-vs-snaking",
 			"source_path": "content/pages/compare/hydro-jetting-vs-snaking.md",
 			"canonical_url": "https://www.wadesplumbingandseptic.com/compare/hydro-jetting-vs-snaking",
@@ -199,6 +235,30 @@
 			"url": "/compare/repair-vs-replace-water-heater",
 			"source_path": "content/pages/compare/repair-vs-replace-water-heater.md",
 			"canonical_url": "https://www.wadesplumbingandseptic.com/compare/repair-vs-replace-water-heater",
+			"type": "markdown_content",
+			"lifecycle": "CONTENT_MANAGED",
+			"owner": null,
+			"metadata_declared": true,
+			"canonical_declared": false,
+			"json_ld_blocks": 0,
+			"classification": "MOCK_VERIFIED"
+		},
+		{
+			"url": "/compare/tank-vs-tankless-water-heater",
+			"source_path": "content/pages/compare/tank-vs-tankless-water-heater.md",
+			"canonical_url": "https://www.wadesplumbingandseptic.com/compare/tank-vs-tankless-water-heater",
+			"type": "markdown_content",
+			"lifecycle": "CONTENT_MANAGED",
+			"owner": null,
+			"metadata_declared": true,
+			"canonical_declared": false,
+			"json_ld_blocks": 0,
+			"classification": "MOCK_VERIFIED"
+		},
+		{
+			"url": "/compare/trenchless-vs-open-trench-sewer-replacement",
+			"source_path": "content/pages/compare/trenchless-vs-open-trench-sewer-replacement.md",
+			"canonical_url": "https://www.wadesplumbingandseptic.com/compare/trenchless-vs-open-trench-sewer-replacement",
 			"type": "markdown_content",
 			"lifecycle": "CONTENT_MANAGED",
 			"owner": null,
@@ -244,18 +304,6 @@
 			"classification": "MOCK_VERIFIED"
 		},
 		{
-			"url": "/engineered-septic-systems-santa-cruz-county",
-			"source_path": "content/pages/engineered-septic-systems-santa-cruz-county.md",
-			"canonical_url": "https://www.wadesplumbingandseptic.com/engineered-septic-systems-santa-cruz-county",
-			"type": "markdown_content",
-			"lifecycle": "CONTENT_MANAGED",
-			"owner": null,
-			"metadata_declared": true,
-			"canonical_declared": false,
-			"json_ld_blocks": 0,
-			"classification": "MOCK_VERIFIED"
-		},
-		{
 			"url": "/enhanced-septic-operating-permit-santa-cruz",
 			"source_path": "content/posts/enhanced-septic-operating-permit-santa-cruz.md",
 			"canonical_url": "https://www.wadesplumbingandseptic.com/enhanced-septic-operating-permit-santa-cruz",
@@ -282,7 +330,7 @@
 		{
 			"metadata_declared": true,
 			"canonical_declared": false,
-			"json_ld_blocks": 0,
+			"json_ld_blocks": 1,
 			"url": "/expert-tips/popular",
 			"source_path": "app/(site)/expert-tips/popular/page.tsx",
 			"canonical_url": "https://www.wadesplumbingandseptic.com/expert-tips/popular",
@@ -294,7 +342,7 @@
 		{
 			"metadata_declared": true,
 			"canonical_declared": false,
-			"json_ld_blocks": 0,
+			"json_ld_blocks": 1,
 			"url": "/expert-tips/trending",
 			"source_path": "app/(site)/expert-tips/trending/page.tsx",
 			"canonical_url": "https://www.wadesplumbingandseptic.com/expert-tips/trending",
@@ -316,9 +364,9 @@
 			"classification": "MOCK_VERIFIED"
 		},
 		{
-			"url": "/failed-septic-repair-replacement-santa-cruz-county",
-			"source_path": "content/pages/failed-septic-repair-replacement-santa-cruz-county.md",
-			"canonical_url": "https://www.wadesplumbingandseptic.com/failed-septic-repair-replacement-santa-cruz-county",
+			"url": "/failed-septic-engineered-replacement-santa-cruz",
+			"source_path": "content/posts/failed-septic-engineered-replacement-santa-cruz.md",
+			"canonical_url": "https://www.wadesplumbingandseptic.com/failed-septic-engineered-replacement-santa-cruz",
 			"type": "markdown_content",
 			"lifecycle": "CONTENT_MANAGED",
 			"owner": null,
@@ -355,6 +403,18 @@
 			"url": "/franchise",
 			"source_path": "content/pages/franchise.md",
 			"canonical_url": "https://www.wadesplumbingandseptic.com/franchise",
+			"type": "markdown_content",
+			"lifecycle": "CONTENT_MANAGED",
+			"owner": null,
+			"metadata_declared": true,
+			"canonical_declared": false,
+			"json_ld_blocks": 0,
+			"classification": "MOCK_VERIFIED"
+		},
+		{
+			"url": "/frozen-pipes-why-they-burst-where-theres-no-ice",
+			"source_path": "content/posts/frozen-pipes-why-they-burst-where-theres-no-ice.md",
+			"canonical_url": "https://www.wadesplumbingandseptic.com/frozen-pipes-why-they-burst-where-theres-no-ice",
 			"type": "markdown_content",
 			"lifecycle": "CONTENT_MANAGED",
 			"owner": null,
@@ -421,6 +481,30 @@
 			"type": "application_route",
 			"lifecycle": "EXISTING_UNMIGRATED",
 			"owner": null,
+			"classification": "MOCK_VERIFIED"
+		},
+		{
+			"url": "/how-a-p-trap-can-fail-even-when-your-sink-drains",
+			"source_path": "content/posts/how-a-p-trap-can-fail-even-when-your-sink-drains.md",
+			"canonical_url": "https://www.wadesplumbingandseptic.com/how-a-p-trap-can-fail-even-when-your-sink-drains",
+			"type": "markdown_content",
+			"lifecycle": "CONTENT_MANAGED",
+			"owner": null,
+			"metadata_declared": true,
+			"canonical_declared": false,
+			"json_ld_blocks": 0,
+			"classification": "MOCK_VERIFIED"
+		},
+		{
+			"url": "/how-a-pressure-reducing-valve-works",
+			"source_path": "content/posts/how-a-pressure-reducing-valve-works.md",
+			"canonical_url": "https://www.wadesplumbingandseptic.com/how-a-pressure-reducing-valve-works",
+			"type": "markdown_content",
+			"lifecycle": "CONTENT_MANAGED",
+			"owner": null,
+			"metadata_declared": true,
+			"canonical_declared": false,
+			"json_ld_blocks": 0,
 			"classification": "MOCK_VERIFIED"
 		},
 		{
@@ -496,6 +580,18 @@
 			"classification": "MOCK_VERIFIED"
 		},
 		{
+			"url": "/how-to-prepare-for-a-quote-visit-santa-cruz",
+			"source_path": "content/posts/how-to-prepare-for-a-quote-visit-santa-cruz.md",
+			"canonical_url": "https://www.wadesplumbingandseptic.com/how-to-prepare-for-a-quote-visit-santa-cruz",
+			"type": "markdown_content",
+			"lifecycle": "CONTENT_MANAGED",
+			"owner": null,
+			"metadata_declared": true,
+			"canonical_declared": false,
+			"json_ld_blocks": 0,
+			"classification": "MOCK_VERIFIED"
+		},
+		{
 			"url": "/how-to-prepare-for-a-re-pipe-santa-cruz",
 			"source_path": "content/posts/how-to-prepare-for-a-re-pipe-santa-cruz.md",
 			"canonical_url": "https://www.wadesplumbingandseptic.com/how-to-prepare-for-a-re-pipe-santa-cruz",
@@ -541,6 +637,18 @@
 			"metadata_declared": true,
 			"canonical_declared": false,
 			"json_ld_blocks": 0,
+			"classification": "MOCK_VERIFIED"
+		},
+		{
+			"metadata_declared": true,
+			"canonical_declared": false,
+			"json_ld_blocks": 1,
+			"url": "/leaks-and-logic",
+			"source_path": "app/(site)/leaks-and-logic/page.tsx",
+			"canonical_url": "https://www.wadesplumbingandseptic.com/leaks-and-logic",
+			"type": "application_route",
+			"lifecycle": "EXISTING_UNMIGRATED",
+			"owner": null,
 			"classification": "MOCK_VERIFIED"
 		},
 		{
@@ -604,6 +712,18 @@
 			"classification": "MOCK_VERIFIED"
 		},
 		{
+			"url": "/pex-pinhole-leaks-why-a-second-leak-shows-up",
+			"source_path": "content/posts/pex-pinhole-leaks-why-a-second-leak-shows-up.md",
+			"canonical_url": "https://www.wadesplumbingandseptic.com/pex-pinhole-leaks-why-a-second-leak-shows-up",
+			"type": "markdown_content",
+			"lifecycle": "CONTENT_MANAGED",
+			"owner": null,
+			"metadata_declared": true,
+			"canonical_declared": false,
+			"json_ld_blocks": 0,
+			"classification": "MOCK_VERIFIED"
+		},
+		{
 			"url": "/pipe-leak-solutions-santa-cruz-septic",
 			"source_path": "content/posts/pipe-leak-solutions-santa-cruz-septic.md",
 			"canonical_url": "https://www.wadesplumbingandseptic.com/pipe-leak-solutions-santa-cruz-septic",
@@ -619,18 +739,6 @@
 			"url": "/plumbing-maintenance-and-repairs-in-santa-cruz-county-ca",
 			"source_path": "content/posts/plumbing-maintenance-and-repairs-in-santa-cruz-county-ca.md",
 			"canonical_url": "https://www.wadesplumbingandseptic.com/plumbing-maintenance-and-repairs-in-santa-cruz-county-ca",
-			"type": "markdown_content",
-			"lifecycle": "CONTENT_MANAGED",
-			"owner": null,
-			"metadata_declared": true,
-			"canonical_declared": false,
-			"json_ld_blocks": 0,
-			"classification": "MOCK_VERIFIED"
-		},
-		{
-			"url": "/plumbing-repair-services-santa-cruz-county",
-			"source_path": "content/pages/plumbing-repair-services-santa-cruz-county.md",
-			"canonical_url": "https://www.wadesplumbingandseptic.com/plumbing-repair-services-santa-cruz-county",
 			"type": "markdown_content",
 			"lifecycle": "CONTENT_MANAGED",
 			"owner": null,
@@ -712,9 +820,69 @@
 			"classification": "MOCK_VERIFIED"
 		},
 		{
+			"url": "/san-lorenzo-valley-redwood-roots-septic-sewer",
+			"source_path": "content/posts/san-lorenzo-valley-redwood-roots-septic-sewer.md",
+			"canonical_url": "https://www.wadesplumbingandseptic.com/san-lorenzo-valley-redwood-roots-septic-sewer",
+			"type": "markdown_content",
+			"lifecycle": "CONTENT_MANAGED",
+			"owner": null,
+			"metadata_declared": true,
+			"canonical_declared": false,
+			"json_ld_blocks": 0,
+			"classification": "MOCK_VERIFIED"
+		},
+		{
+			"url": "/santa-cruz-county-septic-records-lookup",
+			"source_path": "content/posts/santa-cruz-county-septic-records-lookup.md",
+			"canonical_url": "https://www.wadesplumbingandseptic.com/santa-cruz-county-septic-records-lookup",
+			"type": "markdown_content",
+			"lifecycle": "CONTENT_MANAGED",
+			"owner": null,
+			"metadata_declared": true,
+			"canonical_declared": false,
+			"json_ld_blocks": 0,
+			"classification": "MOCK_VERIFIED"
+		},
+		{
+			"url": "/santa-cruz-mountains-septic-replacement",
+			"source_path": "content/posts/santa-cruz-mountains-septic-replacement.md",
+			"canonical_url": "https://www.wadesplumbingandseptic.com/santa-cruz-mountains-septic-replacement",
+			"type": "markdown_content",
+			"lifecycle": "CONTENT_MANAGED",
+			"owner": null,
+			"metadata_declared": true,
+			"canonical_declared": false,
+			"json_ld_blocks": 0,
+			"classification": "MOCK_VERIFIED"
+		},
+		{
+			"url": "/santa-cruz-nitrate-concern-areas-septic",
+			"source_path": "content/posts/santa-cruz-nitrate-concern-areas-septic.md",
+			"canonical_url": "https://www.wadesplumbingandseptic.com/santa-cruz-nitrate-concern-areas-septic",
+			"type": "markdown_content",
+			"lifecycle": "CONTENT_MANAGED",
+			"owner": null,
+			"metadata_declared": true,
+			"canonical_declared": false,
+			"json_ld_blocks": 0,
+			"classification": "MOCK_VERIFIED"
+		},
+		{
 			"url": "/santa-cruz-septic-inspection-at-sale",
 			"source_path": "content/posts/santa-cruz-septic-inspection-at-sale.md",
 			"canonical_url": "https://www.wadesplumbingandseptic.com/santa-cruz-septic-inspection-at-sale",
+			"type": "markdown_content",
+			"lifecycle": "CONTENT_MANAGED",
+			"owner": null,
+			"metadata_declared": true,
+			"canonical_declared": false,
+			"json_ld_blocks": 0,
+			"classification": "MOCK_VERIFIED"
+		},
+		{
+			"url": "/santa-cruz-sewer-lateral-inspection-at-sale",
+			"source_path": "content/posts/santa-cruz-sewer-lateral-inspection-at-sale.md",
+			"canonical_url": "https://www.wadesplumbingandseptic.com/santa-cruz-sewer-lateral-inspection-at-sale",
 			"type": "markdown_content",
 			"lifecycle": "CONTENT_MANAGED",
 			"owner": null,
@@ -736,9 +904,9 @@
 			"classification": "MOCK_VERIFIED"
 		},
 		{
-			"url": "/septic-leach-field-repairs-santa-cruz",
-			"source_path": "content/posts/septic-leach-field-repairs-santa-cruz.md",
-			"canonical_url": "https://www.wadesplumbingandseptic.com/septic-leach-field-repairs-santa-cruz",
+			"url": "/saturated-drainfield-rainy-season-santa-cruz",
+			"source_path": "content/posts/saturated-drainfield-rainy-season-santa-cruz.md",
+			"canonical_url": "https://www.wadesplumbingandseptic.com/saturated-drainfield-rainy-season-santa-cruz",
 			"type": "markdown_content",
 			"lifecycle": "CONTENT_MANAGED",
 			"owner": null,
@@ -748,9 +916,33 @@
 			"classification": "MOCK_VERIFIED"
 		},
 		{
-			"url": "/septic-replacement-santa-cruz",
-			"source_path": "content/pages/septic-replacement-santa-cruz.md",
-			"canonical_url": "https://www.wadesplumbingandseptic.com/septic-replacement-santa-cruz",
+			"url": "/septic-expansion-area-santa-cruz",
+			"source_path": "content/posts/septic-expansion-area-santa-cruz.md",
+			"canonical_url": "https://www.wadesplumbingandseptic.com/septic-expansion-area-santa-cruz",
+			"type": "markdown_content",
+			"lifecycle": "CONTENT_MANAGED",
+			"owner": null,
+			"metadata_declared": true,
+			"canonical_declared": false,
+			"json_ld_blocks": 0,
+			"classification": "MOCK_VERIFIED"
+		},
+		{
+			"url": "/septic-installation-day-santa-cruz",
+			"source_path": "content/posts/septic-installation-day-santa-cruz.md",
+			"canonical_url": "https://www.wadesplumbingandseptic.com/septic-installation-day-santa-cruz",
+			"type": "markdown_content",
+			"lifecycle": "CONTENT_MANAGED",
+			"owner": null,
+			"metadata_declared": true,
+			"canonical_declared": false,
+			"json_ld_blocks": 0,
+			"classification": "MOCK_VERIFIED"
+		},
+		{
+			"url": "/septic-leach-field-repairs-santa-cruz",
+			"source_path": "content/posts/septic-leach-field-repairs-santa-cruz.md",
+			"canonical_url": "https://www.wadesplumbingandseptic.com/septic-leach-field-repairs-santa-cruz",
 			"type": "markdown_content",
 			"lifecycle": "CONTENT_MANAGED",
 			"owner": null,
@@ -1480,9 +1672,33 @@
 			"classification": "MOCK_VERIFIED"
 		},
 		{
+			"url": "/service-offerings/new-construction-plumbing",
+			"source_path": "content/services/new-construction-plumbing.md",
+			"canonical_url": "https://www.wadesplumbingandseptic.com/service-offerings/new-construction-plumbing",
+			"type": "service_content",
+			"lifecycle": "CONTENT_MANAGED",
+			"owner": null,
+			"metadata_declared": true,
+			"canonical_declared": false,
+			"json_ld_blocks": 0,
+			"classification": "MOCK_VERIFIED"
+		},
+		{
 			"url": "/service-offerings/pipe-repair-and-replacement",
 			"source_path": "content/services/pipe-repair-and-replacement.md",
 			"canonical_url": "https://www.wadesplumbingandseptic.com/service-offerings/pipe-repair-and-replacement",
+			"type": "service_content",
+			"lifecycle": "CONTENT_MANAGED",
+			"owner": null,
+			"metadata_declared": true,
+			"canonical_declared": false,
+			"json_ld_blocks": 0,
+			"classification": "MOCK_VERIFIED"
+		},
+		{
+			"url": "/service-offerings/residential-plumbing",
+			"source_path": "content/services/residential-plumbing.md",
+			"canonical_url": "https://www.wadesplumbingandseptic.com/service-offerings/residential-plumbing",
 			"type": "service_content",
 			"lifecycle": "CONTENT_MANAGED",
 			"owner": null,
@@ -1854,7 +2070,7 @@
 		{
 			"metadata_declared": true,
 			"canonical_declared": false,
-			"json_ld_blocks": 0,
+			"json_ld_blocks": 1,
 			"url": "/services/popular",
 			"source_path": "app/(site)/services/popular/page.tsx",
 			"canonical_url": "https://www.wadesplumbingandseptic.com/services/popular",
@@ -1866,7 +2082,7 @@
 		{
 			"metadata_declared": true,
 			"canonical_declared": false,
-			"json_ld_blocks": 0,
+			"json_ld_blocks": 1,
 			"url": "/services/trending",
 			"source_path": "app/(site)/services/trending/page.tsx",
 			"canonical_url": "https://www.wadesplumbingandseptic.com/services/trending",
@@ -1879,6 +2095,18 @@
 			"url": "/sewer-camera-inspection-santa-cruz-homes",
 			"source_path": "content/posts/sewer-camera-inspection-santa-cruz-homes.md",
 			"canonical_url": "https://www.wadesplumbingandseptic.com/sewer-camera-inspection-santa-cruz-homes",
+			"type": "markdown_content",
+			"lifecycle": "CONTENT_MANAGED",
+			"owner": null,
+			"metadata_declared": true,
+			"canonical_declared": false,
+			"json_ld_blocks": 0,
+			"classification": "MOCK_VERIFIED"
+		},
+		{
+			"url": "/sewer-cleanout-santa-cruz-homes",
+			"source_path": "content/posts/sewer-cleanout-santa-cruz-homes.md",
+			"canonical_url": "https://www.wadesplumbingandseptic.com/sewer-cleanout-santa-cruz-homes",
 			"type": "markdown_content",
 			"lifecycle": "CONTENT_MANAGED",
 			"owner": null,
@@ -1963,6 +2191,18 @@
 			"url": "/slow-drains-solutions-santa-cruz",
 			"source_path": "content/posts/slow-drains-solutions-santa-cruz.md",
 			"canonical_url": "https://www.wadesplumbingandseptic.com/slow-drains-solutions-santa-cruz",
+			"type": "markdown_content",
+			"lifecycle": "CONTENT_MANAGED",
+			"owner": null,
+			"metadata_declared": true,
+			"canonical_declared": false,
+			"json_ld_blocks": 0,
+			"classification": "MOCK_VERIFIED"
+		},
+		{
+			"url": "/sump-pump-discharge-santa-cruz-drainfield",
+			"source_path": "content/posts/sump-pump-discharge-santa-cruz-drainfield.md",
+			"canonical_url": "https://www.wadesplumbingandseptic.com/sump-pump-discharge-santa-cruz-drainfield",
 			"type": "markdown_content",
 			"lifecycle": "CONTENT_MANAGED",
 			"owner": null,
@@ -2104,9 +2344,9 @@
 			"classification": "MOCK_VERIFIED"
 		},
 		{
-			"url": "/water-main-sewer-line-repair-santa-cruz-county",
-			"source_path": "content/pages/water-main-sewer-line-repair-santa-cruz-county.md",
-			"canonical_url": "https://www.wadesplumbingandseptic.com/water-main-sewer-line-repair-santa-cruz-county",
+			"url": "/water-pressure-problems-santa-cruz-homes",
+			"source_path": "content/posts/water-pressure-problems-santa-cruz-homes.md",
+			"canonical_url": "https://www.wadesplumbingandseptic.com/water-pressure-problems-santa-cruz-homes",
 			"type": "markdown_content",
 			"lifecycle": "CONTENT_MANAGED",
 			"owner": null,
@@ -2140,6 +2380,18 @@
 			"classification": "MOCK_VERIFIED"
 		},
 		{
+			"url": "/watsonville-pajaro-valley-clay-sewer-lines",
+			"source_path": "content/posts/watsonville-pajaro-valley-clay-sewer-lines.md",
+			"canonical_url": "https://www.wadesplumbingandseptic.com/watsonville-pajaro-valley-clay-sewer-lines",
+			"type": "markdown_content",
+			"lifecycle": "CONTENT_MANAGED",
+			"owner": null,
+			"metadata_declared": true,
+			"canonical_declared": false,
+			"json_ld_blocks": 0,
+			"classification": "MOCK_VERIFIED"
+		},
+		{
 			"url": "/what-is-hard-water-why-does-it-matter-for-your-home",
 			"source_path": "content/posts/what-is-hard-water-why-does-it-matter-for-your-home.md",
 			"canonical_url": "https://www.wadesplumbingandseptic.com/what-is-hard-water-why-does-it-matter-for-your-home",
@@ -2164,6 +2416,18 @@
 			"classification": "MOCK_VERIFIED"
 		},
 		{
+			"url": "/why-does-my-sink-smell-like-sewer",
+			"source_path": "content/posts/why-does-my-sink-smell-like-sewer.md",
+			"canonical_url": "https://www.wadesplumbingandseptic.com/why-does-my-sink-smell-like-sewer",
+			"type": "markdown_content",
+			"lifecycle": "CONTENT_MANAGED",
+			"owner": null,
+			"metadata_declared": true,
+			"canonical_declared": false,
+			"json_ld_blocks": 0,
+			"classification": "MOCK_VERIFIED"
+		},
+		{
 			"url": "/why-is-dirty-water-backing-up-into-your-shower",
 			"source_path": "content/posts/why-is-dirty-water-backing-up-into-your-shower.md",
 			"canonical_url": "https://www.wadesplumbingandseptic.com/why-is-dirty-water-backing-up-into-your-shower",
@@ -2179,6 +2443,18 @@
 			"url": "/why-you-should-never-ignore-septic-system-warning-signs",
 			"source_path": "content/posts/why-you-should-never-ignore-septic-system-warning-signs.md",
 			"canonical_url": "https://www.wadesplumbingandseptic.com/why-you-should-never-ignore-septic-system-warning-signs",
+			"type": "markdown_content",
+			"lifecycle": "CONTENT_MANAGED",
+			"owner": null,
+			"metadata_declared": true,
+			"canonical_declared": false,
+			"json_ld_blocks": 0,
+			"classification": "MOCK_VERIFIED"
+		},
+		{
+			"url": "/winter-plumbing-checklist-santa-cruz-homes",
+			"source_path": "content/posts/winter-plumbing-checklist-santa-cruz-homes.md",
+			"canonical_url": "https://www.wadesplumbingandseptic.com/winter-plumbing-checklist-santa-cruz-homes",
 			"type": "markdown_content",
 			"lifecycle": "CONTENT_MANAGED",
 			"owner": null,

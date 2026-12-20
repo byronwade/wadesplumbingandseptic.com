@@ -8,12 +8,17 @@
 		"/",
 		"/category/[slug]",
 		"/expert-tips",
+		"/expert-tips/popular",
+		"/expert-tips/trending",
 		"/facts",
 		"/glossary",
+		"/leaks-and-logic",
 		"/service-area/[city]/[service]",
 		"/service-areas",
 		"/service-category/[slug]",
-		"/services"
+		"/services",
+		"/services/popular",
+		"/services/trending"
 	],
 	"findings": [
 		{
@@ -59,7 +64,17 @@
 		{
 			"severity": "info",
 			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
+			"url": "/atmospheric-river-drainfield-saturation-santa-cruz"
+		},
+		{
+			"severity": "info",
+			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
 			"url": "/backflow-testing-santa-cruz-county-homes"
+		},
+		{
+			"severity": "info",
+			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
+			"url": "/capitola-aptos-salt-air-tankless-plumbing"
 		},
 		{
 			"severity": "info",
@@ -94,12 +109,27 @@
 		{
 			"severity": "info",
 			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
+			"url": "/compare/copper-vs-pex-repiping"
+		},
+		{
+			"severity": "info",
+			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
 			"url": "/compare/hydro-jetting-vs-snaking"
 		},
 		{
 			"severity": "info",
 			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
 			"url": "/compare/repair-vs-replace-water-heater"
+		},
+		{
+			"severity": "info",
+			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
+			"url": "/compare/tank-vs-tankless-water-heater"
+		},
+		{
+			"severity": "info",
+			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
+			"url": "/compare/trenchless-vs-open-trench-sewer-replacement"
 		},
 		{
 			"severity": "info",
@@ -115,11 +145,6 @@
 			"severity": "info",
 			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
 			"url": "/efficient-water-filtration-santa-cruz"
-		},
-		{
-			"severity": "info",
-			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
-			"url": "/engineered-septic-systems-santa-cruz-county"
 		},
 		{
 			"severity": "info",
@@ -149,7 +174,7 @@
 		{
 			"severity": "info",
 			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
-			"url": "/failed-septic-repair-replacement-santa-cruz-county"
+			"url": "/failed-septic-engineered-replacement-santa-cruz"
 		},
 		{
 			"severity": "info",
@@ -165,6 +190,11 @@
 			"severity": "info",
 			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
 			"url": "/franchise"
+		},
+		{
+			"severity": "info",
+			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
+			"url": "/frozen-pipes-why-they-burst-where-theres-no-ice"
 		},
 		{
 			"severity": "info",
@@ -190,6 +220,16 @@
 			"severity": "info",
 			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
 			"url": "/glossary/septic/[slug]"
+		},
+		{
+			"severity": "info",
+			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
+			"url": "/how-a-p-trap-can-fail-even-when-your-sink-drains"
+		},
+		{
+			"severity": "info",
+			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
+			"url": "/how-a-pressure-reducing-valve-works"
 		},
 		{
 			"severity": "info",
@@ -224,6 +264,11 @@
 		{
 			"severity": "info",
 			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
+			"url": "/how-to-prepare-for-a-quote-visit-santa-cruz"
+		},
+		{
+			"severity": "info",
+			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
 			"url": "/how-to-prepare-for-a-re-pipe-santa-cruz"
 		},
 		{
@@ -240,6 +285,11 @@
 			"severity": "info",
 			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
 			"url": "/insurance-claims"
+		},
+		{
+			"severity": "info",
+			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
+			"url": "/leaks-and-logic"
 		},
 		{
 			"severity": "info",
@@ -269,17 +319,17 @@
 		{
 			"severity": "info",
 			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
+			"url": "/pex-pinhole-leaks-why-a-second-leak-shows-up"
+		},
+		{
+			"severity": "info",
+			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
 			"url": "/pipe-leak-solutions-santa-cruz-septic"
 		},
 		{
 			"severity": "info",
 			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
 			"url": "/plumbing-maintenance-and-repairs-in-santa-cruz-county-ca"
-		},
-		{
-			"severity": "info",
-			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
-			"url": "/plumbing-repair-services-santa-cruz-county"
 		},
 		{
 			"severity": "info",
@@ -314,7 +364,32 @@
 		{
 			"severity": "info",
 			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
+			"url": "/san-lorenzo-valley-redwood-roots-septic-sewer"
+		},
+		{
+			"severity": "info",
+			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
+			"url": "/santa-cruz-county-septic-records-lookup"
+		},
+		{
+			"severity": "info",
+			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
+			"url": "/santa-cruz-mountains-septic-replacement"
+		},
+		{
+			"severity": "info",
+			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
+			"url": "/santa-cruz-nitrate-concern-areas-septic"
+		},
+		{
+			"severity": "info",
+			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
 			"url": "/santa-cruz-septic-inspection-at-sale"
+		},
+		{
+			"severity": "info",
+			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
+			"url": "/santa-cruz-sewer-lateral-inspection-at-sale"
 		},
 		{
 			"severity": "info",
@@ -324,12 +399,22 @@
 		{
 			"severity": "info",
 			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
-			"url": "/septic-leach-field-repairs-santa-cruz"
+			"url": "/saturated-drainfield-rainy-season-santa-cruz"
 		},
 		{
 			"severity": "info",
 			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
-			"url": "/septic-replacement-santa-cruz"
+			"url": "/septic-expansion-area-santa-cruz"
+		},
+		{
+			"severity": "info",
+			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
+			"url": "/septic-installation-day-santa-cruz"
+		},
+		{
+			"severity": "info",
+			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
+			"url": "/septic-leach-field-repairs-santa-cruz"
 		},
 		{
 			"severity": "info",
@@ -634,7 +719,17 @@
 		{
 			"severity": "info",
 			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
+			"url": "/service-offerings/new-construction-plumbing"
+		},
+		{
+			"severity": "info",
+			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
 			"url": "/service-offerings/pipe-repair-and-replacement"
+		},
+		{
+			"severity": "info",
+			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
+			"url": "/service-offerings/residential-plumbing"
 		},
 		{
 			"severity": "info",
@@ -804,6 +899,11 @@
 		{
 			"severity": "info",
 			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
+			"url": "/sewer-cleanout-santa-cruz-homes"
+		},
+		{
+			"severity": "info",
+			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
 			"url": "/sewer-line-repair-essentials-santa-cruz"
 		},
 		{
@@ -835,6 +935,11 @@
 			"severity": "info",
 			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
 			"url": "/slow-drains-solutions-santa-cruz"
+		},
+		{
+			"severity": "info",
+			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
+			"url": "/sump-pump-discharge-santa-cruz-drainfield"
 		},
 		{
 			"severity": "info",
@@ -894,7 +999,7 @@
 		{
 			"severity": "info",
 			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
-			"url": "/water-main-sewer-line-repair-santa-cruz-county"
+			"url": "/water-pressure-problems-santa-cruz-homes"
 		},
 		{
 			"severity": "info",
@@ -909,6 +1014,11 @@
 		{
 			"severity": "info",
 			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
+			"url": "/watsonville-pajaro-valley-clay-sewer-lines"
+		},
+		{
+			"severity": "info",
+			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
 			"url": "/what-is-hard-water-why-does-it-matter-for-your-home"
 		},
 		{
@@ -919,12 +1029,22 @@
 		{
 			"severity": "info",
 			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
+			"url": "/why-does-my-sink-smell-like-sewer"
+		},
+		{
+			"severity": "info",
+			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
 			"url": "/why-is-dirty-water-backing-up-into-your-shower"
 		},
 		{
 			"severity": "info",
 			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
 			"url": "/why-you-should-never-ignore-septic-system-warning-signs"
+		},
+		{
+			"severity": "info",
+			"code": "CANONICAL_INHERITED_OR_UNDECLARED",
+			"url": "/winter-plumbing-checklist-santa-cruz-homes"
 		},
 		{
 			"severity": "info",

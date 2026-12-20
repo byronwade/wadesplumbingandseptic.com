@@ -18,6 +18,7 @@ import {
 } from "../../lib/entity-links"
 import {
 	aboutPageJsonLd,
+	contactPageJsonLd,
 	areaServedDriftIssues,
 	articleJsonLd,
 	breadcrumbJsonLd,
@@ -50,6 +51,7 @@ import {
 import { parsePostVideo } from "../../lib/video"
 import { listedServicePages } from "../../lib/service-listings"
 import { serviceAreaLocations } from "../../lib/service-areas"
+import { siteConfig } from "../../lib/site"
 import type { ContentDocument } from "../../lib/content"
 import { normalizeConversion } from "../../lib/content-conversion"
 import {
@@ -156,6 +158,11 @@ test("site JSON-LD generators include the required fields", () => {
 			slug: "about-us",
 			title: "About Us",
 		}),
+		contactPageJsonLd({
+			...document,
+			slug: "contact",
+			title: "Contact Us",
+		}),
 		founderPersonJsonLd(),
 	]
 	for (const node of nodes) {
@@ -185,6 +192,33 @@ test("required-field checks fail closed on empty FAQ, breadcrumb, and plumber no
 			"@type": "Plumber",
 			name: "Wade's Plumbing & Septic",
 		}).some((issue) => issue.includes("telephone")),
+	)
+	assert.ok(
+		jsonLdRequiredFieldIssues({
+			"@type": "ContactPoint",
+			contactType: "customer service",
+		}).some((issue) => issue.includes("telephone")),
+	)
+	assert.ok(
+		jsonLdRequiredFieldIssues({
+			"@type": "Plumber",
+			name: "Wade's Plumbing & Septic",
+			telephone: siteConfig.phoneE164,
+			url: siteConfig.url,
+			address: {
+				"@type": "PostalAddress",
+				streetAddress: siteConfig.address.street,
+				addressLocality: siteConfig.address.city,
+				addressRegion: siteConfig.address.region,
+				postalCode: siteConfig.address.postalCode,
+			},
+			founder: { "@id": founderPersonId },
+			contactPoint: {
+				"@type": "ContactPoint",
+				telephone: siteConfig.phoneE164,
+				contactType: "customer service",
+			},
+		}).some((issue) => issue.includes("contactPoint.email")),
 	)
 	assert.ok(
 		jsonLdRequiredFieldIssues({
@@ -700,6 +734,62 @@ test("/about-us emits AboutPage connected to LocalBusiness and the founder Perso
 			"/about-us",
 		),
 		[],
+	)
+})
+
+test("/contact emits ContactPage connected to LocalBusiness phone, email, and hours", () => {
+	const contact = contactPageJsonLd({
+		...document,
+		slug: "contact",
+		title: "Contact Us",
+		description:
+			"Call 831.225.4344 or email support@wadesinc.io during weekday hours.",
+	})
+	const business = localBusinessJsonLd()
+	assert.equal(contact["@type"], "ContactPage")
+	assert.equal(contact["@id"], `${contact.url}#webpage`)
+	assert.equal(contact.url, "https://www.wadesplumbingandseptic.com/contact")
+	assert.deepEqual(contact.about, { "@id": businessId })
+	assert.deepEqual(contact.mainEntity, { "@id": businessId })
+	assert.deepEqual(contact.isPartOf, { "@id": websiteId })
+	assert.equal("contactPoint" in contact, false)
+	assert.equal(business.telephone, siteConfig.phoneE164)
+	assert.equal(business.email, siteConfig.email)
+	assert.equal(business.openingHours, "Mo-Fr 09:00-17:00")
+	assert.equal(business.contactPoint["@type"], "ContactPoint")
+	assert.equal(business.contactPoint.telephone, business.telephone)
+	assert.equal(business.contactPoint.email, business.email)
+	assert.equal(business.contactPoint.contactType, "customer service")
+	assert.deepEqual(
+		business.contactPoint.hoursAvailable,
+		business.openingHoursSpecification[0],
+	)
+	assert.equal("@id" in business.contactPoint, false)
+	assert.deepEqual(jsonLdRequiredFieldIssues(business), [])
+	assert.deepEqual(jsonLdRequiredFieldIssues(contact), [])
+	assert.deepEqual(jsonLdTypeIssues(contact), [])
+	assert.deepEqual(
+		jsonLdBrokenSamePageIdIssues(
+			[...collectJsonLdNodes(contact), ...collectJsonLdNodes(business)],
+			"/contact",
+		),
+		[],
+	)
+	assert.deepEqual(
+		jsonLdIdConflictIssues(
+			[...collectJsonLdNodes(contact), ...collectJsonLdNodes(business)],
+			"/contact",
+		),
+		[],
+	)
+	assert.ok(
+		jsonLdRequiredFieldIssues({
+			...contact,
+			contactPoint: {
+				"@type": "ContactPoint",
+				telephone: siteConfig.phoneE164,
+			},
+		}).some((issue) => issue.includes("contactPoint belongs on LocalBusiness")),
 	)
 })
 

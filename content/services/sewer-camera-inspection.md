@@ -9,7 +9,7 @@ featured: true
 image: >-
   /images/wordpress/stacked-concrete-pipes-in-an-outdoor-storage-area-surrounded-by-grass-ebc75f-1.webp
 imageAlt: Underground piping staged for a Santa Cruz County sewer camera inspection
-updated: "2026-12-05"
+updated: "2026-12-20"
 ---
 
 Wade's Plumbing & Septic cameras building sewers for Santa Cruz County homes, including [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services), [Capitola](/service-area/capitola-ca-plumbing-septic-services), [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services), [Watsonville](/service-area/watsonville-ca-plumbing-septic-services), and [Aptos](/service-area/aptos-ca-plumbing-septic-services), plus selected nearby foothill addresses. Coverage in [Los Gatos](/service-area/los-gatos-ca-plumbing-septic-services) and [Saratoga](/service-area/saratoga-ca-plumbing-septic-services) is address-specific (generally west of Highway 101). Call with the street address to confirm. We run a camera through the owner lateral, show you the footage, and explain whether cleaning, lining, or replacement is next. Quotes are free.
@@ -56,7 +56,7 @@ We record roots, cracks, bellies, and offsets and mark the location at grade. If
 
 ### Show you the footage
 
-Then a flat-rate quote for cleaning, [hydro jetting](/service-offerings/hydro-jetting), [trenchless replacement](/service-offerings/trenchless-sewer-line-replacement), or open [pipe repair](/service-offerings/pipe-repair-and-replacement) when that is the fit. You see the options before anyone digs.
+Then a flat-rate quote for cleaning, [hydro jetting](/service-offerings/hydro-jetting), [trenchless replacement](/service-offerings/trenchless-sewer-line-replacement), or open [pipe repair](/service-offerings/pipe-repair-and-replacement) when that is the fit. You see the options before anyone digs. Trenchless versus open trench after the camera is [trenchless versus open-trench sewer replacement](/compare/trenchless-vs-open-trench-sewer-replacement).
 
 ## Permits, laterals at sale, and who owns the line
 

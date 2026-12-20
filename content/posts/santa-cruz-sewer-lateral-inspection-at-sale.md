@@ -6,7 +6,7 @@ description: >-
   owner.
 category: Plumbing Tips
 date: "2026-12-06"
-updated: "2026-12-06"
+updated: "2026-12-20"
 tags:
   - santa cruz
   - sewer lateral
@@ -27,7 +27,7 @@ Homes in [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services) on t
 - Before closing, the seller has the building sanitary sewer inspected for defects, completes needed repairs, and submits the city's inspection form, unless an exemption applies or buyer and seller file a transfer of responsibility.
 - The property owner owns the lateral from the house to the public main, including the part under the street and the connection at the main. A cleanout should be accessible, usually in or near the sidewalk.
 - The city publishes a list of certified sewer lateral inspectors. Wade's cameras owner laterals and does replacement work. Confirm the current list with the city before anyone files the sale form.
-- A failed recording can mean a spot repair, a [trenchless replacement](/service-offerings/trenchless-sewer-line-replacement), or an open-trench replacement. A camera comes first. See [what a sewer camera inspection shows](/sewer-camera-inspection-santa-cruz-homes).
+- A failed recording can mean a spot repair, a [trenchless replacement](/service-offerings/trenchless-sewer-line-replacement), or an open-trench replacement. A camera comes first. See [what a sewer camera inspection shows](/sewer-camera-inspection-santa-cruz-homes) and [trenchless versus open-trench sewer replacement](/compare/trenchless-vs-open-trench-sewer-replacement).
 
 ## What the city actually requires
 

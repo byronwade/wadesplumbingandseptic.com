@@ -5,7 +5,7 @@ description: >-
   hose bibs, and valves. Inspection first. Wade's quotes replacement prep.
 category: Plumbing Tips
 date: "2026-12-18"
-updated: "2026-12-18"
+updated: "2026-12-20"
 tags:
   - tankless water heater
   - salt air
@@ -25,7 +25,7 @@ Coastal salt air and marine moisture along Capitola, Aptos, Rio Del Mar, and Liv
 - Outdoor tankless units, condensate drains, intake screens, and exterior valves sit in salt air. Corrosion shows as rust, pitting, seized fasteners, and brittle plastic covers before the unit stops heating.
 - A site look on the [water heater installation](/service-offerings/water-heater-installation) path comes before a replacement quote. Error codes, a unit that will not ignite, or a housing that is rusted through are reasons to look, not reasons to guess.
 - Hose bibs, hose bib vacuum breakers, and exposed valves on the ocean side of the house fail in the same air. A seized bib is a [pipe repair](/service-offerings/pipe-repair-and-replacement) job when the valve will not close. A leaking irrigation backflow assembly is a [backflow prevention testing](/service-offerings/backflow-prevention-testing) visit.
-- Indoor tankless installs and enclosed mechanical rooms avoid some of that salt load. They still need combustion air, condensate handling, and a permit. See [tankless water heaters in Santa Cruz County homes](/tankless-water-heater-santa-cruz-homes).
+- Indoor tankless installs and enclosed mechanical rooms avoid some of that salt load. They still need combustion air, condensate handling, and a permit. See [tankless water heaters in Santa Cruz County homes](/tankless-water-heater-santa-cruz-homes). Tank versus tankless, including salt air, is [tank versus tankless water heater](/compare/tank-vs-tankless-water-heater).
 - Wade's does not pump tanks. Septic work on these coastal parcels is a separate inspection or install path.
 
 Homes in [Capitola](/service-area/capitola-ca-plumbing-septic-services), [Aptos](/service-area/aptos-ca-plumbing-septic-services), [Rio Del Mar](/service-area/rio-del-mar-ca-plumbing-septic-services), and [Live Oak](/service-area/live-oak-ca-plumbing-septic-services) share this pattern. Units on the windward wall see more salt than units in a garage or a well-vented closet.

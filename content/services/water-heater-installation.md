@@ -8,7 +8,7 @@ order: 25
 featured: true
 image: /images/work/water-heater-installation.webp
 imageAlt: Water heater installation on a Santa Cruz County residential job
-updated: "2026-12-19"
+updated: "2026-12-20"
 ---
 
 Wade's Plumbing & Septic installs and replaces tank and tankless water heaters for Santa Cruz County homes, including [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services), [Capitola](/service-area/capitola-ca-plumbing-septic-services), [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services), [Watsonville](/service-area/watsonville-ca-plumbing-septic-services), and [Aptos](/service-area/aptos-ca-plumbing-septic-services), plus selected nearby foothill addresses. Coverage in [Los Gatos](/service-area/los-gatos-ca-plumbing-septic-services) and [Saratoga](/service-area/saratoga-ca-plumbing-septic-services) is address-specific (generally west of Highway 101). Call with the street address to confirm. We look at the unit you have, explain permit, venting, seismic strapping, and expansion tank needs, then install to current code. Quotes are free, and the price is a flat rate quoted on site.
@@ -21,7 +21,7 @@ A replacement can be a like-for-like tank, a tankless (demand) unit, or another 
 - **Tankless water heaters** heat water as it flows. They need the right gas or electrical supply and a vent path that matches the unit. See [tankless water heater installation](/service-offerings/tankless-water-heater-installation).
 - **Code items on a replacement** include seismic strapping on tank units, a listed temperature and pressure relief valve, venting for gas units, and an expansion tank when the house is on a closed water system.
 
-If you are deciding whether the tank can still be repaired, start with [repair versus replace a water heater](/compare/repair-vs-replace-water-heater). Homeowner-safe winter checks are in the [winter plumbing checklist](/winter-plumbing-checklist-santa-cruz-homes).
+If you are deciding whether the tank can still be repaired, start with [repair versus replace a water heater](/compare/repair-vs-replace-water-heater). Tank versus tankless is a separate choice: [tank versus tankless water heater](/compare/tank-vs-tankless-water-heater). Homeowner-safe winter checks are in the [winter plumbing checklist](/winter-plumbing-checklist-santa-cruz-homes).
 
 ## When a water heater needs replacement
 
