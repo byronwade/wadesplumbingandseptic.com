@@ -24,6 +24,48 @@ function extractBulletItems(body: string) {
 	return items
 }
 
+function isBulletLine(line: string) {
+	return /^\s*[-*]\s+\S/.test(line)
+}
+
+/**
+ * Bullet bands keep surrounding markdown. The panel list is only the first
+ * contiguous run of `-` / `*` items. Lead and trail stay visible so mixed
+ * sections (a list plus a warning paragraph) do not drop authored copy.
+ */
+export function splitBulletBand(body: string): {
+	lead: string
+	bullets: string[]
+	trail: string
+} {
+	const lines = body.split("\n")
+	const firstBullet = lines.findIndex((line) => isBulletLine(line))
+	if (firstBullet === -1) {
+		return { lead: body.trim(), bullets: [], trail: "" }
+	}
+
+	let lastBullet = firstBullet
+	for (let index = firstBullet + 1; index < lines.length; index += 1) {
+		const trimmed = lines[index]?.trim() ?? ""
+		if (!trimmed || isBulletLine(lines[index] ?? "")) {
+			if (isBulletLine(lines[index] ?? "")) lastBullet = index
+			continue
+		}
+		break
+	}
+
+	return {
+		lead: lines.slice(0, firstBullet).join("\n").trim(),
+		bullets: extractBulletItems(
+			lines.slice(firstBullet, lastBullet + 1).join("\n"),
+		),
+		trail: lines
+			.slice(lastBullet + 1)
+			.join("\n")
+			.trim(),
+	}
+}
+
 /**
  * Only real questions become an accordion. Step lists and descriptive
  * subsections ("What We Help With", "Initial Assessment") stay as prose so
@@ -74,6 +116,26 @@ function BulletPanels({ items }: { items: string[] }) {
 	)
 }
 
+function BulletBand({ body }: { body: string }) {
+	const { lead, bullets, trail } = splitBulletBand(body)
+
+	return (
+		<div className="flex flex-col gap-[var(--space-grid)]">
+			{lead ? (
+				<div className="max-w-3xl">
+					<MarkdownContent content={lead} demoteH1 />
+				</div>
+			) : null}
+			{bullets.length ? <BulletPanels items={bullets} /> : null}
+			{trail ? (
+				<div className="max-w-3xl">
+					<MarkdownContent content={trail} demoteH1 />
+				</div>
+			) : null}
+		</div>
+	)
+}
+
 function SectionBand({
 	heading,
 	body,
@@ -99,9 +161,7 @@ function SectionBand({
 				</div>
 
 				<div className="reveal min-w-0">
-					{kind === "bullets" ? (
-						<BulletPanels items={extractBulletItems(body)} />
-					) : null}
+					{kind === "bullets" ? <BulletBand body={body} /> : null}
 
 					{kind === "faq" ? <HomeFaq faqs={extractFaqPairs(body)} /> : null}
 

@@ -583,27 +583,13 @@ export function jsonLdRequiredFieldIssues(
 		}
 
 		if (types.includes("ContactPage")) {
-			for (const field of [
-				"name",
-				"url",
-				"about",
-				"mainEntity",
-				"contactPoint",
-			] as const) {
+			for (const field of ["name", "url", "about", "mainEntity"] as const) {
 				if (!hasField(node, field)) issues.push(`${here}: missing ${field}`)
 			}
-			const point = node.contactPoint
-			if (point && typeof point === "object" && !Array.isArray(point)) {
-				const contact = point as JsonLdNode
-				for (const field of [
-					"telephone",
-					"email",
-					"contactType",
-					"hoursAvailable",
-				] as const) {
-					if (!hasField(contact, field))
-						issues.push(`${here}: missing contactPoint.${field}`)
-				}
+			if ("contactPoint" in node) {
+				issues.push(
+					`${here}: contactPoint belongs on LocalBusiness, not ContactPage`,
+				)
 			}
 		}
 

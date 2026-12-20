@@ -705,9 +705,9 @@ export function aboutPageJsonLd(document: ContentDocument) {
 
 /**
  * /contact graph: ContactPage plus a pointer to the canonical LocalBusiness.
- * ContactPoint repeats the same phone, email, and weekday hours already on
- * that LocalBusiness node. It has no @id, so it does not duplicate or
- * conflict with the sitewide Plumber graph.
+ * Schema.org defines contactPoint on Organization, Person, and
+ * HealthInsurancePlan, not ContactPage. Phone, email, and weekday hours stay
+ * on the sitewide Plumber node. This page does not repeat them.
  */
 export function contactPageJsonLd(document: ContentDocument) {
 	const url = absoluteUrl(`/${document.slug}`)
@@ -726,13 +726,6 @@ export function contactPageJsonLd(document: ContentDocument) {
 		},
 		mainEntity: {
 			"@id": businessId,
-		},
-		contactPoint: {
-			"@type": "ContactPoint",
-			telephone: siteConfig.phoneE164,
-			email: siteConfig.email,
-			contactType: "customer service",
-			hoursAvailable: openingHoursJsonLd(),
 		},
 	}
 }

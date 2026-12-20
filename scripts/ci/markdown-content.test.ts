@@ -3,7 +3,11 @@ import { test } from "node:test"
 import { createElement } from "react"
 import { renderToStaticMarkup } from "react-dom/server"
 
-import { classifyBand } from "../../components/content-section-bands"
+import {
+	classifyBand,
+	ContentSectionBands,
+	splitBulletBand,
+} from "../../components/content-section-bands"
 import { MarkdownContent } from "../../components/markdown-content"
 import { siteConfig } from "../../lib/site"
 
@@ -156,6 +160,35 @@ test("Markdown still blocks unsafe and unsupported URL protocols", () => {
 		const html = render(`[Unsafe link](${url})`)
 		assert.ok(!html.includes(`href="${url}"`), html)
 	}
+})
+
+test("bullet bands keep lead and trail prose around the first list", () => {
+	const body = `Trenchless is the better tool when:
+
+- A camera shows collapsed clay
+- Backups return after jetting
+- The building sewer sits under a driveway
+
+Heavy roots grew in through an opening. Do not jet a line you have reason to think is broken.
+`
+	assert.equal(
+		classifyBand("Trenchless: when the host pipe can take it", body),
+		"bullets",
+	)
+	const split = splitBulletBand(body)
+	assert.match(split.lead, /Trenchless is the better tool/)
+	assert.equal(split.bullets.length, 3)
+	assert.match(
+		split.trail,
+		/Do not jet a line you have reason to think is broken/,
+	)
+	const html = renderToStaticMarkup(
+		createElement(ContentSectionBands, {
+			content: `## Trenchless: when the host pipe can take it\n\n${body}`,
+		}),
+	)
+	assert.match(html, /Do not jet a line you have reason to think is broken/)
+	assert.match(html, /A camera shows collapsed clay/)
 })
 
 test("step lists stay prose; only question headings become an FAQ accordion", () => {
