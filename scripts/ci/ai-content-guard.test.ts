@@ -7,10 +7,12 @@ import { cityServicePages, getCityLocation } from "../../lib/city-service-pages"
 import { faqs as homeFaqs } from "../../lib/home-content"
 import { factsFaqs, townAssistantFaqs } from "../../lib/public-facts"
 import {
+	aboutPageJsonLd,
 	articleJsonLd,
 	companyFactsJsonLd,
 	extractFaqPairs,
 	faqPageJsonLd,
+	founderPersonJsonLd,
 	listedServicesJsonLd,
 	localBusinessJsonLd,
 	serviceAreaJsonLd,
@@ -161,6 +163,19 @@ test("llms.txt, llms-full.txt, markdown twins, and JSON-LD have no banned claims
 		"WebSite JSON-LD",
 		jsonLdBusinessFactIssues(websiteJsonLd()),
 	)
+	recordIssues(
+		errors,
+		"founder Person JSON-LD",
+		jsonLdBusinessFactIssues(founderPersonJsonLd()),
+	)
+	const aboutUs = pages.find((page) => page.slug === "about-us")
+	if (!aboutUs) errors.push("about-us page missing")
+	else
+		recordIssues(
+			errors,
+			"AboutPage JSON-LD",
+			jsonLdBusinessFactIssues(aboutPageJsonLd(aboutUs)),
+		)
 	recordIssues(
 		errors,
 		"homepage FAQPage JSON-LD",

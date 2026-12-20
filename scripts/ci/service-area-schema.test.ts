@@ -13,13 +13,21 @@ import {
 } from "../../lib/service-areas"
 import {
 	areaServedDriftIssues,
+	areaServedIds,
 	cityNameFromServiceArea,
+	expectedAreaServedIds,
 	forbiddenCountywideAreaNames,
 	localBusinessJsonLd,
 	openingHoursJsonLd,
 	santaCruzCountyId,
 	serviceAreaJsonLd,
 } from "../../lib/seo"
+import {
+	cityServicePages,
+	cityServicePath,
+	locationForServiceAreaPathname,
+	publishedServiceAreaPathnames,
+} from "../../lib/city-service-pages"
 import { siteConfig } from "../../lib/site"
 
 function documentFor(href: string): ContentDocument {
@@ -210,6 +218,45 @@ test("every mapped community links to existing content with unique identifiers",
 		assert.ok(!slugs.has(location.slug), location.slug)
 		ids.add(location.href)
 		slugs.add(location.slug)
+	}
+})
+
+test("all 55 published /service-area/* URLs map to areaServed Place #area ids", () => {
+	const paths = publishedServiceAreaPathnames()
+	assert.equal(serviceAreaLocations.length, 30)
+	assert.equal(cityServicePages.length, 25)
+	assert.equal(paths.length, 55)
+	assert.equal(new Set(paths).size, 55)
+
+	const areaIds = areaServedIds(localBusinessJsonLd().areaServed)
+	assert.deepEqual(areaIds, expectedAreaServedIds())
+	assert.equal(areaIds.length, 31)
+
+	for (const pathname of paths) {
+		const location = locationForServiceAreaPathname(pathname)
+		assert.ok(location, pathname)
+		const areaId = `${siteConfig.url}${location.href}#area`
+		assert.ok(areaIds.includes(areaId), `${pathname} -> ${areaId}`)
+		if (pathname === location.href) continue
+		assert.equal(
+			pathname,
+			cityServicePath(location.slug, pathname.split("/")[3]!),
+			pathname,
+		)
+	}
+
+	for (const page of cityServicePages) {
+		const location = locationForServiceAreaPathname(
+			cityServicePath(page.citySlug, page.serviceSlug),
+		)
+		assert.ok(location, page.citySlug)
+		assert.equal(location.slug, page.citySlug)
+		assert.ok(
+			!areaIds.includes(
+				`${siteConfig.url}${cityServicePath(page.citySlug, page.serviceSlug)}#area`,
+			),
+			"city-service spokes must not mint extra #area Place ids",
+		)
 	}
 })
 

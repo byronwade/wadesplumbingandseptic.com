@@ -155,6 +155,13 @@ function jsonLdProviderId(node: JsonLdNode) {
 	return undefined
 }
 
+function jsonLdRefId(value: unknown) {
+	if (typeof value === "string") return value
+	if (value && typeof value === "object" && !Array.isArray(value))
+		return (value as JsonLdNode)["@id"]
+	return undefined
+}
+
 function indexNowKeyFromPublic() {
 	const names = fs
 		.readdirSync("public")
@@ -1064,6 +1071,10 @@ async function main() {
 				issues.push(
 					`${pathname}: LocalBusiness hours ${String(business.openingHours)}`,
 				)
+			if (jsonLdRefId(business.founder) !== `${expectedUrl}/#byron-wade`)
+				issues.push(
+					`${pathname}: LocalBusiness founder ${String(jsonLdRefId(business.founder))} is not the Person @id`,
+				)
 			const address = business.address as JsonLdNode | undefined
 			if (address?.streetAddress !== expectedStreet)
 				issues.push(
@@ -1100,6 +1111,32 @@ async function main() {
 		) {
 			if (!nodes.some((node) => nodeHasType(node, "BreadcrumbList")))
 				issues.push(`${pathname}: missing BreadcrumbList`)
+		}
+		if (pathname === "/about-us") {
+			if (!nodes.some((node) => nodeHasType(node, "AboutPage")))
+				issues.push(`${pathname}: missing AboutPage`)
+			if (
+				!nodes.some(
+					(node) =>
+						nodeHasType(node, "Person") &&
+						node["@id"] === `${expectedUrl}/#byron-wade`,
+				)
+			)
+				issues.push(`${pathname}: missing founder Person node`)
+		}
+		if (
+			pathname === "/facts" ||
+			pathname === "/leaks-and-logic" ||
+			nodes.some((node) => nodeHasType(node, "VideoObject"))
+		) {
+			if (
+				!nodes.some(
+					(node) =>
+						nodeHasType(node, "Person") &&
+						node["@id"] === `${expectedUrl}/#byron-wade`,
+				)
+			)
+				issues.push(`${pathname}: missing founder Person node`)
 		}
 		if (pathname === "/") {
 			const jsonLdBytes = jsonLdScriptBytes(body)

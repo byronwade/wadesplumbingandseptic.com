@@ -20,6 +20,10 @@ import {
 	orderedListedServices,
 } from "../../lib/service-listings"
 import {
+	cityServicePages,
+	publishedServiceAreaPathnames,
+} from "../../lib/city-service-pages"
+import {
 	coverageDependsOnAddress,
 	serviceAreaCountyOrder,
 	serviceAreaLocations,
@@ -66,6 +70,11 @@ test("areaServed matches the town hub list and never names Monterey or Santa Cla
 	assert.deepEqual(areaServedDriftIssues(areas), [])
 	assert.equal(areas.length, serviceAreaLocations.length + 1)
 	assert.equal(serviceAreaLocations.length, 30)
+	assert.equal(cityServicePages.length, 25)
+	assert.equal(publishedServiceAreaPathnames().length, 55)
+	assert.deepEqual(localBusinessJsonLd().founder, {
+		"@id": `${siteConfig.url}/#byron-wade`,
+	})
 	for (const forbidden of forbiddenCountywideAreaNames) {
 		assert.ok(
 			!areas.some((area) => (area as { name?: string }).name === forbidden),

@@ -387,6 +387,7 @@ export function localBusinessJsonLd(
 			identifier: siteConfig.licenseNumber,
 			recognizedBy: { "@id": cslbOrganizationId },
 		})),
+		founder: { "@id": founderPersonId },
 		// Layout emits `{ "@id" }` pointers. Homepage stays under the JSON-LD
 		// budget. /service-areas and town hubs expand the Place nodes.
 		areaServed: areaServedNode(areaServed),
@@ -472,13 +473,15 @@ function videoCreatorSameAs(video: PostVideo) {
  * Wade's business profiles (those stay on LocalBusiness).
  */
 export function founderPersonJsonLd() {
+	const organization = { "@id": businessId }
 	return {
 		"@context": "https://schema.org",
 		"@type": "Person",
 		"@id": founderPersonId,
 		name: leaksAndLogicChannel.creator,
 		jobTitle: "Founder",
-		worksFor: { "@id": businessId },
+		worksFor: organization,
+		affiliation: organization,
 		url: absoluteUrl(LEAKS_AND_LOGIC_PATH),
 		sameAs: [leaksAndLogicChannel.url, leaksAndLogicChannel.handleUrl],
 	}
@@ -657,17 +660,46 @@ export function rankedArchiveBreadcrumbs(
 }
 
 export function webPageJsonLd(document: ContentDocument) {
+	const url = absoluteUrl(`/${document.slug}`)
 	return {
 		"@context": "https://schema.org",
 		"@type": "WebPage",
 		name: document.title,
 		description: document.description,
-		url: absoluteUrl(`/${document.slug}`),
+		url,
 		isPartOf: {
 			"@id": websiteId,
 		},
 		about: {
 			"@id": businessId,
+		},
+	}
+}
+
+/**
+ * /about-us graph: AboutPage plus pointers to the canonical LocalBusiness
+ * and founder Person. Full Person and Plumber nodes are emitted alongside.
+ */
+export function aboutPageJsonLd(document: ContentDocument) {
+	const url = absoluteUrl(`/${document.slug}`)
+	return {
+		"@context": "https://schema.org",
+		"@type": "AboutPage",
+		"@id": `${url}#webpage`,
+		name: document.title,
+		description: document.description,
+		url,
+		isPartOf: {
+			"@id": websiteId,
+		},
+		about: {
+			"@id": businessId,
+		},
+		mainEntity: {
+			"@id": businessId,
+		},
+		mentions: {
+			"@id": founderPersonId,
 		},
 	}
 }
@@ -701,11 +733,13 @@ export function collectionPageJsonLd({
 	description,
 	pathname,
 	items,
+	creator,
 }: {
 	name: string
 	description: string
 	pathname: string
 	items: Array<{ name: string; path: string }>
+	creator?: { "@id": string }
 }) {
 	const url = absoluteUrl(pathname)
 	return {
@@ -717,6 +751,7 @@ export function collectionPageJsonLd({
 		url,
 		isPartOf: { "@id": websiteId },
 		about: { "@id": businessId },
+		...(creator ? { creator } : {}),
 		inLanguage: "en-US",
 		mainEntity: {
 			"@type": "ItemList",

@@ -68,8 +68,10 @@ Source: ${siteConfig.url}/service-offerings/drain-cleaning`,
 	const { getAllRoutes } = await import("../../lib/content")
 	const { buildSitemapEntries } = await import("../../lib/sitemap")
 	const { serviceAreaLocations } = await import("../../lib/service-areas")
-	const { cityServicePages, cityServicePath } =
+	const { cityServicePages, cityServicePath, publishedServiceAreaPathnames } =
 		await import("../../lib/city-service-pages")
+	const { leaksAndLogicChannel, leaksAndLogicEpisodes } =
+		await import("../../lib/leaks-and-logic")
 	const { getAllGlossaryEntries, glossaryTermPath } =
 		await import("../../lib/glossary")
 	const { guideCategorySlugs } = await import("../../lib/guide-categories")
@@ -104,6 +106,14 @@ Source: ${siteConfig.url}/service-offerings/drain-cleaning`,
 	assert.ok(liveTowns.length > 0, "expected town hubs")
 	assert.ok(liveGuides.length > 0, "expected indexable guides")
 	assert.ok(liveCityServices.length > 0, "expected city x service pages")
+	assert.equal(liveTowns.length, 30, "expected 30 town hubs")
+	assert.equal(liveCityServices.length, 25, "expected 25 city-service spokes")
+	assert.equal(
+		publishedServiceAreaPathnames().length,
+		55,
+		"expected 55 published /service-area/* URLs",
+	)
+	assert.equal(liveTowns.length + liveCityServices.length, 55)
 	assert.ok(liveCategories.length > 0, "expected guide category archives")
 	assert.ok(glossaryEntries.length > 0, "expected glossary terms")
 
@@ -371,6 +381,27 @@ Source: ${siteConfig.url}/service-offerings/drain-cleaning`,
 			problems.push(
 				`llms-full.txt names a URL that is not in the sitemap: ${path}`,
 			)
+	}
+
+	if (!llms.includes(leaksAndLogicChannel.url))
+		problems.push("llms.txt missing Leaks & Logic YouTube channel")
+	if (!llmsFull.includes(leaksAndLogicChannel.url))
+		problems.push("llms-full.txt missing Leaks & Logic YouTube channel")
+	if (!llmsHtmlPaths.has("/about-us"))
+		problems.push("llms.txt missing /about-us")
+	if (!llmsHtmlPaths.has("/facts")) problems.push("llms.txt missing /facts")
+	if (!llmsHtmlPaths.has("/leaks-and-logic"))
+		problems.push("llms.txt missing /leaks-and-logic")
+	if (!llmsFullHtmlPaths.has("/about-us"))
+		problems.push("llms-full.txt missing /about-us")
+	if (!llmsFull.includes(`Source: ${siteConfig.url}/facts`))
+		problems.push("llms-full.txt missing /facts body")
+	for (const episode of leaksAndLogicEpisodes) {
+		const path = `/${episode.slug}`
+		if (!llmsHtmlPaths.has(path))
+			problems.push(`llms.txt missing Leaks & Logic article ${path}`)
+		if (!llmsFull.includes(`Source: ${siteConfig.url}${path}`))
+			problems.push(`llms-full.txt missing Leaks & Logic article body ${path}`)
 	}
 
 	assert.deepEqual(problems, [])

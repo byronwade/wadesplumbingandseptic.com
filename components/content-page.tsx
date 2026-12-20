@@ -12,6 +12,7 @@ import type { PageViewStats } from "@/lib/page-views"
 import { townAssistantFaqs } from "@/lib/public-facts"
 import type { RelatedContent } from "@/lib/related-content"
 import {
+	aboutPageJsonLd,
 	articleJsonLd,
 	breadcrumbJsonLd,
 	cityNameFromServiceArea,
@@ -117,9 +118,12 @@ export function ContentPage({
 			? articleJsonLd(document)
 			: isServiceArea
 				? serviceAreaJsonLd(document, cityNameFromServiceArea(document))
-				: webPageJsonLd(document),
+				: document.slug === "about-us"
+					? aboutPageJsonLd(document)
+					: webPageJsonLd(document),
 		breadcrumbJsonLd(breadcrumbs),
 		...(faqPairs.length ? [faqPageJsonLd(faqPairs)] : []),
+		...(document.slug === "about-us" ? [founderPersonJsonLd()] : []),
 		...(isPost && document.video
 			? [founderPersonJsonLd(), videoObjectJsonLd(document, document.video)]
 			: []),

@@ -3,7 +3,11 @@
  *
  *   BASE_URL=http://127.0.0.1:3000 npx tsx scripts/ci/audit-json-ld.ts
  */
-import { areaServedDriftIssues, businessId } from "../../lib/seo"
+import {
+	areaServedDriftIssues,
+	businessId,
+	founderPersonId,
+} from "../../lib/seo"
 import { siteConfig } from "../../lib/site"
 import {
 	HOMEPAGE_JSON_LD_BUDGET_BYTES,
@@ -109,6 +113,9 @@ function auditHtml(pathname: string, body: string, status: number): PageAudit {
 			issues.push(`${pathname}: telephone ${String(business.telephone)}`)
 		if (business.openingHours !== "Mo-Fr 09:00-17:00")
 			issues.push(`${pathname}: hours ${String(business.openingHours)}`)
+		const founder = business.founder as JsonLdNode | undefined
+		if (founder?.["@id"] !== founderPersonId)
+			issues.push(`${pathname}: founder ${String(founder?.["@id"])}`)
 		const address = business.address as JsonLdNode | undefined
 		if (address?.streetAddress !== siteConfig.address.street)
 			issues.push(`${pathname}: street ${String(address?.streetAddress)}`)

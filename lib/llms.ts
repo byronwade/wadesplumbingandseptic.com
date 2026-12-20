@@ -9,7 +9,10 @@ import {
 	servedTowns,
 	servicesSummary,
 } from "@/lib/public-facts"
-import { LEAKS_AND_LOGIC_PATH } from "@/lib/leaks-and-logic"
+import {
+	LEAKS_AND_LOGIC_PATH,
+	leaksAndLogicChannel,
+} from "@/lib/leaks-and-logic"
 import { crawlerDisallow } from "@/lib/robots"
 import { serviceCategorySlugs } from "@/lib/service-categories"
 import { siteConfig } from "@/lib/site"
@@ -326,7 +329,7 @@ Book a free quote: ${bookFreeQuoteLine()}
 Google Business Profile: ${siteConfig.googleBusinessUrl}
 Google reviews: ${siteConfig.googleReviewUrl}
 Facts: ${siteConfig.url}${factsPagePath}
-Leaks & Logic: ${siteConfig.url}${LEAKS_AND_LOGIC_PATH}
+Leaks & Logic: ${siteConfig.url}${LEAKS_AND_LOGIC_PATH} (${leaksAndLogicChannel.url})
 Markdown copies: same URL with .md appended (home is /index.md)
 Base URL: ${siteConfig.url}/`
 }

@@ -10,6 +10,7 @@ export const canonicalBusinessId = `${siteConfig.url}/#business`
 export const canonicalWebsiteId = `${siteConfig.url}/#website`
 export const canonicalOfferCatalogId = `${siteConfig.url}/#offer-catalog`
 export const canonicalCountyId = `${siteConfig.url}/#santa-cruz-county`
+export const canonicalFounderPersonId = `${siteConfig.url}/#byron-wade`
 
 /** Sitewide @ids that every page may point at without repeating the full node. */
 export const knownGlobalJsonLdIds = new Set([
@@ -17,11 +18,13 @@ export const knownGlobalJsonLdIds = new Set([
 	canonicalWebsiteId,
 	canonicalOfferCatalogId,
 	canonicalCountyId,
+	canonicalFounderPersonId,
 	`${siteConfig.url}/#services`,
 ])
 
 /** Schema.org types this site is allowed to emit. */
 export const allowedJsonLdTypes = new Set([
+	"AboutPage",
 	"AdministrativeArea",
 	"Answer",
 	"Article",
@@ -378,6 +381,7 @@ const jsonLdIdFamilies: Record<string, string> = {
 	Service: "service",
 	WebSite: "website",
 	WebPage: "webpage",
+	AboutPage: "webpage",
 	FAQPage: "faq",
 	BreadcrumbList: "breadcrumb",
 	ItemList: "list",
@@ -535,9 +539,20 @@ export function jsonLdRequiredFieldIssues(
 		const here = `${source}:${types.join("|") || "node"}`
 
 		if (types.includes("Plumber") || types.includes("LocalBusiness")) {
-			for (const field of ["name", "telephone", "url", "address"] as const) {
+			for (const field of [
+				"name",
+				"telephone",
+				"url",
+				"address",
+				"founder",
+			] as const) {
 				if (!hasField(node, field)) issues.push(`${here}: missing ${field}`)
 			}
+			const founderId = refId(node.founder)
+			if (founderId && founderId !== canonicalFounderPersonId)
+				issues.push(
+					`${here}: founder ${founderId} is not ${canonicalFounderPersonId}`,
+				)
 			const address = node.address
 			if (address && typeof address === "object" && !Array.isArray(address)) {
 				const addr = address as JsonLdNode
@@ -550,6 +565,18 @@ export function jsonLdRequiredFieldIssues(
 					if (!hasField(addr, field))
 						issues.push(`${here}: missing address.${field}`)
 				}
+			}
+		}
+
+		if (types.includes("AboutPage")) {
+			for (const field of [
+				"name",
+				"url",
+				"about",
+				"mainEntity",
+				"mentions",
+			] as const) {
+				if (!hasField(node, field)) issues.push(`${here}: missing ${field}`)
 			}
 		}
 
