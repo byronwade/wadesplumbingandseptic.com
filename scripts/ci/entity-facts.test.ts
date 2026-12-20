@@ -39,12 +39,15 @@ import {
 } from "../../lib/public-facts"
 import { crawlerDisallow, welcomedCrawlers } from "../../lib/robots"
 import {
+	aboutPageJsonLd,
 	absoluteUrl,
 	articleJsonLd,
 	businessId,
 	collectionPageJsonLd,
 	companyFactsJsonLd,
 	faqPageJsonLd,
+	founderPersonId,
+	founderPersonJsonLd,
 	listedServicesJsonLd,
 	localBusinessJsonLd,
 	serviceJsonLd,
@@ -164,6 +167,14 @@ test("llms.txt header, facts rows, about page, homepage, and LocalBusiness schem
 		about.includes(siteConfig.licenses),
 		"about-us missing CSLB license",
 	)
+	assert.ok(
+		about.includes("Byron Wade is the founder"),
+		"about-us missing founder",
+	)
+	assert.ok(
+		about.includes("/leaks-and-logic"),
+		"about-us missing Leaks & Logic",
+	)
 
 	const hoursFact = faqs.find(
 		(item) => item.question === "What are your hours?",
@@ -182,6 +193,9 @@ test("llms.txt header, facts rows, about page, homepage, and LocalBusiness schem
 	assert.equal(business.address.addressLocality, siteConfig.address.city)
 	assert.equal(business.address.postalCode, siteConfig.address.postalCode)
 	assert.equal(business["@id"], `${siteConfig.url}/#business`)
+	assert.deepEqual(business.founder, { "@id": founderPersonId })
+	assert.deepEqual(founderPersonJsonLd().worksFor, { "@id": businessId })
+	assert.deepEqual(founderPersonJsonLd().affiliation, { "@id": businessId })
 })
 
 test("phone number is one value in every machine-readable form", () => {
@@ -305,10 +319,12 @@ test("every schema node points at one business and one website @id", () => {
 		name: "Sample hub",
 		description: "Sample description",
 		pathname: "/sample-hub",
+		creator: { "@id": founderPersonId },
 		items: [{ name: "Sample", path: "/sample-article" }],
 	})
 	assert.deepEqual(collection.isPartOf, { "@id": websiteId })
 	assert.deepEqual(collection.about, { "@id": businessId })
+	assert.deepEqual(collection.creator, { "@id": founderPersonId })
 	assert.equal(collection.mainEntity.numberOfItems, 1)
 	assert.equal(
 		collection.mainEntity.itemListElement[0].url,
@@ -359,7 +375,7 @@ const summaryLines = [
 	`Google Business Profile: ${siteConfig.googleBusinessUrl}`,
 	`Google reviews: ${siteConfig.googleReviewUrl}`,
 	`Facts: ${siteConfig.url}${factsPagePath}`,
-	`Leaks & Logic: ${siteConfig.url}/leaks-and-logic`,
+	`Leaks & Logic: ${siteConfig.url}/leaks-and-logic (https://www.youtube.com/channel/UCF9VyM1_XVkYiZ0eK-QRd5Q)`,
 	`License: ${siteConfig.licenses}`,
 	"Markdown copies: same URL with .md appended (home is /index.md)",
 	`Base URL: ${siteConfig.url}/`,
@@ -699,6 +715,12 @@ test("JSON-LD for the business, articles, services and homepage FAQ matches conf
 		faqPageJsonLd(faqs),
 		faqPageJsonLd(factsFaqs()),
 		companyFactsJsonLd(),
+		founderPersonJsonLd(),
+		aboutPageJsonLd({
+			...document,
+			slug: "about-us",
+			title: "About Us",
+		}),
 	]
 	for (const node of schema) {
 		assert.deepEqual(

@@ -17,11 +17,13 @@ import {
 	wikipediaUrl,
 } from "../../lib/entity-links"
 import {
+	aboutPageJsonLd,
 	areaServedDriftIssues,
 	articleJsonLd,
 	breadcrumbJsonLd,
 	businessId,
 	cslbOrganizationId,
+	websiteId,
 	companyFactsJsonLd,
 	contentPageBreadcrumbs,
 	faqPageJsonLd,
@@ -55,6 +57,7 @@ import {
 	breadcrumbJsonLdMatchIssues,
 	collectJsonLdNodes,
 	canonicalBusinessId,
+	canonicalFounderPersonId,
 	EXPECTED_OPENING_HOURS,
 	jsonLdArticleIdentityIssues,
 	jsonLdBrokenSamePageIdIssues,
@@ -148,6 +151,12 @@ test("site JSON-LD generators include the required fields", () => {
 			},
 		]),
 		companyFactsJsonLd(),
+		aboutPageJsonLd({
+			...document,
+			slug: "about-us",
+			title: "About Us",
+		}),
+		founderPersonJsonLd(),
 	]
 	for (const node of nodes) {
 		assert.deepEqual(
@@ -635,20 +644,63 @@ test("Leaks & Logic episode catalog matches post video frontmatter", () => {
 
 test("founder Person schema attributes Leaks & Logic, not business profiles", () => {
 	const person = founderPersonJsonLd()
+	const business = localBusinessJsonLd()
 	assert.equal(person["@id"], founderPersonId)
+	assert.equal(person["@id"], canonicalFounderPersonId)
 	assert.equal(person.name, "Byron Wade")
 	assert.equal(person.jobTitle, "Founder")
 	assert.deepEqual(person.worksFor, { "@id": businessId })
+	assert.deepEqual(person.affiliation, { "@id": businessId })
 	assert.deepEqual(person.sameAs, [
 		leaksAndLogicChannel.url,
 		leaksAndLogicChannel.handleUrl,
 	])
 	assert.equal(
-		localBusinessJsonLd().sameAs.join(" ").includes("youtube.com"),
-		false,
+		leaksAndLogicChannel.url,
+		"https://www.youtube.com/channel/UCF9VyM1_XVkYiZ0eK-QRd5Q",
 	)
+	assert.deepEqual(business.founder, { "@id": founderPersonId })
+	assert.equal(business.sameAs.join(" ").includes("youtube.com"), false)
 	assert.deepEqual(jsonLdRequiredFieldIssues(person), [])
+	assert.deepEqual(jsonLdRequiredFieldIssues(business), [])
 	assert.deepEqual(jsonLdTypeIssues(person), [])
+	assert.deepEqual(
+		jsonLdBrokenSamePageIdIssues(
+			[...collectJsonLdNodes(business), ...collectJsonLdNodes(person)],
+			"/",
+		),
+		[],
+	)
+})
+
+test("/about-us emits AboutPage connected to LocalBusiness and the founder Person", () => {
+	const about = aboutPageJsonLd({
+		...document,
+		slug: "about-us",
+		title: "About Us",
+		description:
+			"Family-owned plumbing and septic company serving Santa Cruz County.",
+	})
+	assert.equal(about["@type"], "AboutPage")
+	assert.equal(about["@id"], `${about.url}#webpage`)
+	assert.equal(about.url, "https://www.wadesplumbingandseptic.com/about-us")
+	assert.deepEqual(about.about, { "@id": businessId })
+	assert.deepEqual(about.mainEntity, { "@id": businessId })
+	assert.deepEqual(about.mentions, { "@id": founderPersonId })
+	assert.deepEqual(about.isPartOf, { "@id": websiteId })
+	assert.deepEqual(jsonLdRequiredFieldIssues(about), [])
+	assert.deepEqual(jsonLdTypeIssues(about), [])
+	assert.deepEqual(
+		jsonLdBrokenSamePageIdIssues(
+			[
+				...collectJsonLdNodes(about),
+				...collectJsonLdNodes(localBusinessJsonLd()),
+				...collectJsonLdNodes(founderPersonJsonLd()),
+			],
+			"/about-us",
+		),
+		[],
+	)
 })
 
 test("unparseable ld+json blocks are reported", () => {
@@ -757,6 +809,14 @@ test("homepage JSON-LD parses, names the canonical business, and stays under 15 
 	assert.ok(business, "homepage graph must include /#business")
 	assert.equal(business?.name, "Wade's Plumbing & Septic")
 	assert.equal(business?.telephone, "+18312254344")
+	assert.deepEqual(business?.founder, { "@id": founderPersonId })
+	assert.equal(
+		nodes.some(
+			(node) => node["@type"] === "Person" && node["@id"] === founderPersonId,
+		),
+		false,
+		"homepage keeps the founder Person as an @id pointer",
+	)
 
 	const cslb = nodes.find(
 		(node) =>

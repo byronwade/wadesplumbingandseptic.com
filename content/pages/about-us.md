@@ -28,10 +28,10 @@ gallery:
     height: 900
     caption: "Dave, co-owner"
 eyebrow: About Wade's
-updated: "2026-12-12"
+updated: "2026-12-20"
 ---
 
-Wade's Plumbing & Septic is a family-owned plumbing and septic company based in Ben Lomond. We serve Santa Cruz County, selected Los Gatos and Saratoga foothill addresses, and selected Las Lomas addresses. A short [company facts](/facts) page lists hours, license, service area, and what Wade's does not offer.
+Wade's Plumbing & Septic is a family-owned plumbing and septic company based in Ben Lomond. We serve Santa Cruz County, selected Los Gatos and Saratoga foothill addresses, and selected Las Lomas addresses. A short [company facts](/facts) page lists hours, license, service area, and what Wade's does not offer. Byron Wade is the founder. His plumbing education series is [Leaks & Logic](/leaks-and-logic), with matching written guides on this site.
 
 ## What we do
 

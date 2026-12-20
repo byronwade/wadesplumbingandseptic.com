@@ -21,6 +21,7 @@ import {
 	breadcrumbJsonLd,
 	buildPageMetadata,
 	collectionPageJsonLd,
+	founderPersonId,
 	founderPersonJsonLd,
 } from "@/lib/seo"
 
@@ -158,6 +159,7 @@ export default function LeaksAndLogicPage({
 						name: leaksAndLogicHub.title,
 						description: leaksAndLogicHub.description,
 						pathname: LEAKS_AND_LOGIC_PATH,
+						creator: { "@id": founderPersonId },
 						items: leaksAndLogicEpisodes.map((episode) => ({
 							name: episode.articleTitle,
 							path: leaksAndLogicEpisodePath(episode.slug),

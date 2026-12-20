@@ -578,6 +578,31 @@ export function cityServicePath(citySlug: string, serviceSlug: string) {
 	return `/service-area/${citySlug}/${serviceSlug}`
 }
 
+/**
+ * Every live `/service-area/*` URL: 30 town hubs plus the city × service
+ * spokes. areaServed lists unique town Place `#area` ids, not one Place
+ * per spoke, so these 55 paths collapse onto those 30 communities.
+ */
+export function publishedServiceAreaPathnames() {
+	return [
+		...serviceAreaLocations.map((location) => location.href),
+		...cityServicePages.map((page) =>
+			cityServicePath(page.citySlug, page.serviceSlug),
+		),
+	]
+}
+
+/** Town hub or city × service path to the Place already listed in areaServed. */
+export function locationForServiceAreaPathname(pathname: string) {
+	const hub = serviceAreaLocations.find(
+		(location) => location.href === pathname,
+	)
+	if (hub) return hub
+	const match = /^\/service-area\/([^/]+)\/[^/]+$/.exec(pathname)
+	if (!match) return undefined
+	return getCityLocation(match[1]!)
+}
+
 export function getCityServicePage(citySlug: string, serviceSlug: string) {
 	return (
 		cityServicePages.find(
