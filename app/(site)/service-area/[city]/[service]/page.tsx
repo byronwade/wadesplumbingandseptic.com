@@ -247,11 +247,11 @@ export default async function CityServicePage({
 						context across plumbing and septic, start at the {location.name}{" "}
 						hub.
 					</p>
-					<ul className="mt-8 grid grid-cols-1 gap-2 sm:grid-cols-2">
+					<ul className="mt-8 grid grid-cols-1 gap-[min(0.5rem,8px)] sm:grid-cols-2">
 						<li>
 							<Link
 								prefetch={false}
-								className="border-border bg-background hover:border-border-strong block rounded-lg border px-3.5 py-3 text-sm font-semibold transition-colors"
+								className="related-link-card"
 								href={serviceHref}
 							>
 								{page.serviceTitle} (county overview)
@@ -260,7 +260,7 @@ export default async function CityServicePage({
 						<li>
 							<Link
 								prefetch={false}
-								className="border-border bg-background hover:border-border-strong block rounded-lg border px-3.5 py-3 text-sm font-semibold transition-colors"
+								className="related-link-card"
 								href={cityHubHref}
 							>
 								All {location.name} plumbing and septic
@@ -270,7 +270,7 @@ export default async function CityServicePage({
 							<li key={guide.href}>
 								<Link
 									prefetch={false}
-									className="border-border bg-background hover:border-border-strong block rounded-lg border px-3.5 py-3 text-sm font-semibold transition-colors"
+									className="related-link-card"
 									href={guide.href as Route}
 								>
 									{guide.title}

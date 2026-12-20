@@ -11,8 +11,7 @@ import { siteConfig } from "@/lib/site"
 const tapLinkClass =
 	"text-foreground underline decoration-current/25 underline-offset-4 hover:decoration-current"
 
-const chipClass =
-	"border-border bg-background inline-flex min-h-11 items-center rounded-full border px-2.5 text-[0.75rem] font-semibold tracking-[-0.01em]"
+const chipClass = "quick-answer-chip min-h-11"
 
 /**
  * First-body paragraph assistants can quote: what Wade's does, where, how to
@@ -44,7 +43,7 @@ export function AnswerFirst({
 		>
 			<div className="container-shell py-4 sm:py-5">
 				<p className="spec-label">Quick answer</p>
-				<ul className="mt-3 flex flex-wrap gap-1.5">
+				<ul className="mt-3 flex flex-wrap gap-[min(0.375rem,6px)]">
 					<li>
 						<span className={chipClass}>CSLB #{siteConfig.licenseNumber}</span>
 					</li>
@@ -74,7 +73,7 @@ export function AnswerFirst({
 					</a>{" "}
 					{weekdayHoursPhrase()} (closed Saturday and Sunday), or{" "}
 					{quoteEmailReady ? (
-						<>
+						<span className="whitespace-nowrap">
 							<Link
 								className={tapLinkClass}
 								href={freeQuoteHref as Route}
@@ -83,7 +82,7 @@ export function AnswerFirst({
 								request a free quote
 							</Link>
 							{"."}
-						</>
+						</span>
 					) : (
 						<>
 							<Link

@@ -178,6 +178,11 @@ test("the cinematic hero reserves space for the sticky mobile call bar", () => {
 		/scroll-padding-top:\s*calc\(var\(--header-h\) \+ 0\.75rem\)/,
 		"hash links must clear the sticky header",
 	)
+	assert.match(
+		css,
+		/html:has\(\.on-this-page\)\s*\{[^}]*scroll-padding-top:\s*calc\(var\(--header-h\) \+ var\(--page-jump-h\) \+ 0\.75rem\)/,
+		"pages with jump nav must also clear the sticky On this page bar",
+	)
 	assert.doesNotMatch(
 		css,
 		/:target\s*\{[^}]*--header-offset/,

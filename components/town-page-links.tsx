@@ -76,11 +76,11 @@ export function TownPageLinks({ pathname }: { pathname: string }) {
 					</ul>
 
 					<p className="spec-label mt-12">Homeowner guides</p>
-					<ul className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2">
+					<ul className="mt-4 grid grid-cols-1 gap-[min(0.5rem,8px)] sm:grid-cols-2">
 						{townGuideLinks.map((guide) => (
 							<li key={guide.href}>
 								<Link
-									className="border-border bg-background hover:border-border-strong block rounded-lg border px-3.5 py-3 text-sm font-semibold transition-colors"
+									className="related-link-card"
 									href={guide.href as Route}
 									prefetch={false}
 								>

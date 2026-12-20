@@ -57,6 +57,21 @@ test(".prose wraps long words such as raw URLs used as link text", () => {
 	)
 })
 
+test(".related-link-card wraps long titles and keeps padding capped", () => {
+	assert.equal(overflowWrapOf(globals, ".related-link-card"), "anywhere")
+	assert.match(
+		declarationOf(globals, ".related-link-card", "padding") ?? "",
+		/min\(/,
+	)
+})
+
+test(".page-jump-pill padding stays capped in px", () => {
+	assert.match(
+		declarationOf(globals, ".page-jump-pill", "padding") ?? "",
+		/min\(/,
+	)
+})
+
 // Hero and section leads sit in flex and grid parents too.
 for (const selector of [
 	".type-lead",

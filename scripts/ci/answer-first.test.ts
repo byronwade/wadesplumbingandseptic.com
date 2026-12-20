@@ -116,6 +116,7 @@ test("the visible answer-first block matches the plain sentence", () => {
 	assert.ok(html.includes("request a free quote"), html)
 	assert.ok(html.includes(weekdayHoursPhrase()), html)
 	assert.match(html, /request a free quote<\/a>\./)
+	assert.match(html, /whitespace-nowrap/)
 	assert.doesNotMatch(html, /<\/a>\s+\./)
 })
 

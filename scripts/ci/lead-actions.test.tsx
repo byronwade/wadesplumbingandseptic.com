@@ -1,4 +1,5 @@
 import assert from "node:assert/strict"
+import fs from "node:fs"
 import test from "node:test"
 import { createElement } from "react"
 import { renderToStaticMarkup } from "react-dom/server"
@@ -25,7 +26,8 @@ import {
 	freeQuoteHref,
 	weekdayHoursPhrase,
 } from "../../lib/public-facts"
-import { compactJumpLabel } from "../../lib/page-jumps"
+import { getCityServiceLinksForService } from "../../lib/city-service-pages"
+import { compactJumpLabel, uniqueJumps } from "../../lib/page-jumps"
 import { mobilePopularServices } from "../../lib/navigation"
 import { siteConfig } from "../../lib/site"
 
@@ -289,6 +291,55 @@ test("jump labels stay short and distinct", () => {
 		"Conditions",
 	)
 	assert.ok(compactJumpLabel("Permits, grease, wipes, and roots").length <= 22)
+	assert.equal(compactJumpLabel("Pricing and what a job costs"), "Pricing")
+	assert.equal(compactJumpLabel("What a job costs"), "Pricing")
+	assert.equal(compactJumpLabel("Get a quote"), "Quote")
+	assert.equal(compactJumpLabel("Request a free quote"), "Quote")
+})
+
+test("jump nav pins quote and local links instead of dropping them at the cap", () => {
+	const jumps = uniqueJumps([
+		{ id: "what-we-do", label: "What we do" },
+		{ id: "issues", label: "Issues" },
+		{ id: "process", label: "Process" },
+		{ id: "permits", label: "Permits" },
+		{ id: "conditions", label: "Conditions" },
+		{ id: "faq", label: "FAQ" },
+		{ id: "sources", label: "Sources" },
+		{ id: "not-offered", label: "Not offered" },
+		{ id: "local-pages", label: "Local details" },
+		{ id: "towns-we-serve", label: "Towns" },
+		{ id: "get-a-quote", label: "Quote" },
+	])
+	assert.equal(jumps.length, 7)
+	assert.deepEqual(jumps.map((item) => item.id).slice(-3), [
+		"local-pages",
+		"towns-we-serve",
+		"get-a-quote",
+	])
+	assert.ok(jumps.some((item) => item.id === "get-a-quote"))
+})
+
+test("a pricing heading does not steal the quote jump label", () => {
+	const jumps = uniqueJumps([
+		{ id: "what-a-job-costs", label: compactJumpLabel("What a job costs") },
+		{ id: "faq", label: "FAQ" },
+		{ id: "process", label: "Process" },
+		{ id: "get-a-quote", label: compactJumpLabel("Quote") },
+	])
+	assert.equal(
+		jumps.find((item) => item.id === "what-a-job-costs")?.label,
+		"Pricing",
+	)
+	assert.equal(jumps.find((item) => item.id === "get-a-quote")?.label, "Quote")
+})
+
+test("service jump nav omits local details when the service has no city spokes", () => {
+	assert.equal(getCityServiceLinksForService("residential-plumbing").length, 0)
+	assert.ok(getCityServiceLinksForService("drain-cleaning").length > 0)
+	const landing = fs.readFileSync("components/service-landing-page.tsx", "utf8")
+	assert.match(landing, /getCityServiceLinksForService\(service\.slug\)/)
+	assert.match(landing, /localPages\.length/)
 })
 
 test("mobile popular services lead with drain cleaning and water heaters", () => {

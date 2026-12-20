@@ -189,6 +189,8 @@
 	   tablets reserve this so first-screen heroes and focused fields sit above
 	   the bar instead of under it. */
 	--call-bar-h: 0px;
+	/* Sticky On this page bar. 0 until html:has(.on-this-page) sets it. */
+	--page-jump-h: 0px;
 
 	/* Motion: 120ms ease-out, transform and opacity only. */
 	--motion-fast: 120ms;
@@ -386,6 +388,11 @@
 		-webkit-text-size-adjust: 100%;
 	}
 
+	html:has(.on-this-page) {
+		--page-jump-h: 60px;
+		scroll-padding-top: calc(var(--header-h) + var(--page-jump-h) + 0.75rem);
+	}
+
 	/* Keep keyboard-focused content above the mobile call bar. */
 	@media (width < 64rem) {
 		html:has(.mobile-call-bar) {
@@ -471,8 +478,8 @@
 	.page-jump-pill {
 		display: inline-flex;
 		align-items: center;
-		min-height: 2rem;
-		padding: 0.3rem 0.8rem;
+		min-height: min(2rem, 32px);
+		padding: min(0.3rem, 5px) min(0.8rem, 13px);
 		border: 1px solid var(--border);
 		border-radius: 999px;
 		background: var(--card);
@@ -485,6 +492,36 @@
 		transition:
 			border-color var(--motion-fast) var(--ease-out),
 			background-color var(--motion-fast) var(--ease-out);
+	}
+
+	.related-link-card {
+		display: block;
+		min-width: 0;
+		padding: min(0.75rem, 12px) min(0.875rem, 14px);
+		border: 1px solid var(--border);
+		border-radius: var(--radius-lg);
+		background: var(--background);
+		font-size: 0.875rem;
+		font-weight: 600;
+		overflow-wrap: anywhere;
+		transition: border-color var(--motion-fast) var(--ease-out);
+	}
+
+	.related-link-card:hover {
+		border-color: var(--border-strong);
+	}
+
+	.quick-answer-chip {
+		display: inline-flex;
+		align-items: center;
+		min-height: 2.75rem;
+		padding: 0 min(0.625rem, 10px);
+		border: 1px solid var(--border);
+		border-radius: 999px;
+		background: var(--background);
+		font-size: 0.75rem;
+		font-weight: 600;
+		letter-spacing: -0.01em;
 	}
 
 	.page-jump-pill:hover {
@@ -778,7 +815,7 @@
 
 		.band-split-head {
 			position: sticky;
-			top: calc(var(--header-h) + 2rem);
+			top: calc(var(--header-h) + var(--page-jump-h) + 2rem);
 		}
 	}
 
