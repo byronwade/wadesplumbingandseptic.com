@@ -195,6 +195,33 @@ test("required-field checks fail closed on empty FAQ, breadcrumb, and plumber no
 	)
 	assert.ok(
 		jsonLdRequiredFieldIssues({
+			"@type": "ContactPoint",
+			contactType: "customer service",
+		}).some((issue) => issue.includes("telephone")),
+	)
+	assert.ok(
+		jsonLdRequiredFieldIssues({
+			"@type": "Plumber",
+			name: "Wade's Plumbing & Septic",
+			telephone: siteConfig.phoneE164,
+			url: siteConfig.url,
+			address: {
+				"@type": "PostalAddress",
+				streetAddress: siteConfig.address.street,
+				addressLocality: siteConfig.address.city,
+				addressRegion: siteConfig.address.region,
+				postalCode: siteConfig.address.postalCode,
+			},
+			founder: { "@id": founderPersonId },
+			contactPoint: {
+				"@type": "ContactPoint",
+				telephone: siteConfig.phoneE164,
+				contactType: "customer service",
+			},
+		}).some((issue) => issue.includes("contactPoint.email")),
+	)
+	assert.ok(
+		jsonLdRequiredFieldIssues({
 			"@type": "BlogPosting",
 			headline: "A guide",
 		}).some((issue) => issue.includes("datePublished")),
@@ -729,6 +756,16 @@ test("/contact emits ContactPage connected to LocalBusiness phone, email, and ho
 	assert.equal(business.telephone, siteConfig.phoneE164)
 	assert.equal(business.email, siteConfig.email)
 	assert.equal(business.openingHours, "Mo-Fr 09:00-17:00")
+	assert.equal(business.contactPoint["@type"], "ContactPoint")
+	assert.equal(business.contactPoint.telephone, business.telephone)
+	assert.equal(business.contactPoint.email, business.email)
+	assert.equal(business.contactPoint.contactType, "customer service")
+	assert.deepEqual(
+		business.contactPoint.hoursAvailable,
+		business.openingHoursSpecification[0],
+	)
+	assert.equal("@id" in business.contactPoint, false)
+	assert.deepEqual(jsonLdRequiredFieldIssues(business), [])
 	assert.deepEqual(jsonLdRequiredFieldIssues(contact), [])
 	assert.deepEqual(jsonLdTypeIssues(contact), [])
 	assert.deepEqual(

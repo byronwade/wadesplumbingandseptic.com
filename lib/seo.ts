@@ -216,6 +216,20 @@ export function openingHoursJsonLd() {
 	}
 }
 
+/**
+ * Schema.org contactPoint belongs on Organization (LocalBusiness / Plumber),
+ * not ContactPage. No @id, so it does not clash with the business node.
+ */
+export function contactPointJsonLd() {
+	return {
+		"@type": "ContactPoint",
+		telephone: siteConfig.phoneE164,
+		email: siteConfig.email,
+		contactType: "customer service",
+		hoursAvailable: openingHoursJsonLd(),
+	}
+}
+
 export function listedServiceEntry(service: ListedService) {
 	const serviceType = gbpServiceType(service.slug, service.title)
 	const alternateName = gbpAlternateName(service.slug, service.title)
@@ -393,6 +407,7 @@ export function localBusinessJsonLd(
 		areaServed: areaServedNode(areaServed),
 		openingHours: "Mo-Fr 09:00-17:00",
 		openingHoursSpecification: [openingHoursJsonLd()],
+		contactPoint: contactPointJsonLd(),
 		sameAs: [
 			siteConfig.googleBusinessUrl,
 			siteConfig.social.facebook,
@@ -706,8 +721,9 @@ export function aboutPageJsonLd(document: ContentDocument) {
 /**
  * /contact graph: ContactPage plus a pointer to the canonical LocalBusiness.
  * Schema.org defines contactPoint on Organization, Person, and
- * HealthInsurancePlan, not ContactPage. Phone, email, and weekday hours stay
- * on the sitewide Plumber node. This page does not repeat them.
+ * HealthInsurancePlan, not ContactPage. The ContactPoint lives on the
+ * sitewide Plumber node (telephone, email, weekday hours). This page only
+ * points at that node.
  */
 export function contactPageJsonLd(document: ContentDocument) {
 	const url = absoluteUrl(`/${document.slug}`)

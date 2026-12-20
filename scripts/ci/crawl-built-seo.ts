@@ -89,9 +89,31 @@ const requiredBots = [
 const expectedName = "Wade's Plumbing & Septic"
 const expectedPhone = "+18312254344"
 const expectedTel = `tel:${expectedPhone}`
+const expectedEmail = "support@wadesinc.io"
 const expectedUrl = "https://www.wadesplumbingandseptic.com"
 const expectedStreet = "7737 Highway 9"
 const expectedHours = "Mo-Fr 09:00-17:00"
+
+const compareGuidePublishedSentences = new Map<string, readonly string[]>([
+	[
+		"/compare/tank-vs-tankless-water-heater",
+		[
+			"The 2025 California Plumbing Code section 507.2 requires straps in the upper third and lower third of the tank.",
+			"The 2025 California Plumbing Code section 608.3 requires an expansion tank (or similar device) on a closed water system.",
+		],
+	],
+	[
+		"/compare/copper-vs-pex-repiping",
+		[
+			"EPA lists galvanized pipe as a source of lead in drinking water.",
+			"A single copper pinhole can be a section repair when the rest of that run is sound.",
+		],
+	],
+	[
+		"/compare/trenchless-vs-open-trench-sewer-replacement",
+		["Do not jet a line you have reason to think is broken."],
+	],
+])
 
 /** Lead routes measured at 97 to 100 mobile Lighthouse. Keep maplibre off first load. */
 const LEAD_JS_BUDGET_PATHS = new Set([
@@ -1065,6 +1087,30 @@ async function main() {
 				issues.push(
 					`${pathname}: LocalBusiness telephone ${String(business.telephone)}`,
 				)
+			const point = business.contactPoint
+			if (!point || typeof point !== "object" || Array.isArray(point)) {
+				issues.push(`${pathname}: LocalBusiness missing contactPoint`)
+			} else {
+				const contact = point as JsonLdNode
+				if (contact["@type"] !== "ContactPoint")
+					issues.push(
+						`${pathname}: LocalBusiness contactPoint type ${String(contact["@type"])}`,
+					)
+				if (contact.telephone !== expectedPhone)
+					issues.push(
+						`${pathname}: ContactPoint telephone ${String(contact.telephone)}`,
+					)
+				if (contact.email !== expectedEmail)
+					issues.push(
+						`${pathname}: ContactPoint email ${String(contact.email)}`,
+					)
+				if (contact.contactType !== "customer service")
+					issues.push(
+						`${pathname}: ContactPoint contactType ${String(contact.contactType)}`,
+					)
+				if ("@id" in contact)
+					issues.push(`${pathname}: ContactPoint must not have @id`)
+			}
 			if (business.url !== expectedUrl)
 				issues.push(`${pathname}: LocalBusiness url ${String(business.url)}`)
 			if (business.openingHours !== expectedHours)
@@ -1121,6 +1167,8 @@ async function main() {
 				jsonLdRefId(contactPage.mainEntity) !== `${expectedUrl}/#business`
 			)
 				issues.push(`${pathname}: ContactPage mainEntity is not LocalBusiness`)
+			if (contactPage && "contactPoint" in contactPage)
+				issues.push(`${pathname}: ContactPage must not have contactPoint`)
 		}
 		if (pathname === "/about-us") {
 			if (!nodes.some((node) => nodeHasType(node, "AboutPage")))
@@ -1256,6 +1304,15 @@ async function main() {
 
 		const h1 = headingCount(body)
 		if (h1 !== 1) issues.push(`${pathname}: expected 1 H1, found ${h1}`)
+
+		const requiredSentences = compareGuidePublishedSentences.get(pathname)
+		if (requiredSentences) {
+			const text = visiblePageText(body)
+			for (const sentence of requiredSentences) {
+				if (!text.includes(sentence))
+					issues.push(`${pathname}: missing published sentence: ${sentence}`)
+			}
+		}
 
 		if (isServiceOrTown(pathname)) {
 			const lead = visibleLead(body)

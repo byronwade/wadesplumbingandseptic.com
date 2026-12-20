@@ -547,6 +547,7 @@ export function jsonLdRequiredFieldIssues(
 				"url",
 				"address",
 				"founder",
+				"contactPoint",
 			] as const) {
 				if (!hasField(node, field)) issues.push(`${here}: missing ${field}`)
 			}
@@ -555,6 +556,19 @@ export function jsonLdRequiredFieldIssues(
 				issues.push(
 					`${here}: founder ${founderId} is not ${canonicalFounderPersonId}`,
 				)
+			const point = node.contactPoint
+			if (point && typeof point === "object" && !Array.isArray(point)) {
+				const contact = point as JsonLdNode
+				for (const field of [
+					"telephone",
+					"email",
+					"contactType",
+					"hoursAvailable",
+				] as const) {
+					if (!hasField(contact, field))
+						issues.push(`${here}: missing contactPoint.${field}`)
+				}
+			}
 			const address = node.address
 			if (address && typeof address === "object" && !Array.isArray(address)) {
 				const addr = address as JsonLdNode
@@ -590,6 +604,15 @@ export function jsonLdRequiredFieldIssues(
 				issues.push(
 					`${here}: contactPoint belongs on LocalBusiness, not ContactPage`,
 				)
+			}
+		}
+
+		if (types.includes("ContactPoint")) {
+			for (const field of ["telephone", "contactType"] as const) {
+				if (!hasField(node, field)) issues.push(`${here}: missing ${field}`)
+			}
+			if ("@id" in node) {
+				issues.push(`${here}: ContactPoint must not have @id`)
 			}
 		}
 
