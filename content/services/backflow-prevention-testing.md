@@ -9,7 +9,7 @@ featured: true
 image: >-
   /images/wordpress/industrial-building-facade-with-large-machinery-components-and-pipes-visible-314393.webp
 imageAlt: Commercial piping assembled for a Santa Cruz County backflow test
-updated: "2026-12-05"
+updated: "2026-12-21"
 ---
 
 Wade's Plumbing & Septic tests backflow prevention assemblies for Santa Cruz County properties, including [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services), [Capitola](/service-area/capitola-ca-plumbing-septic-services), [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services), [Watsonville](/service-area/watsonville-ca-plumbing-septic-services), and [Aptos](/service-area/aptos-ca-plumbing-septic-services), plus selected nearby foothill addresses. Coverage in [Los Gatos](/service-area/los-gatos-ca-plumbing-septic-services) and [Saratoga](/service-area/saratoga-ca-plumbing-septic-services) is address-specific (generally west of Highway 101). Selected [Las Lomas](/service-area/las-lomas-ca-plumbing-septic-services) addresses next to the Santa Cruz County line are also address-specific. Call with the street address to confirm. We test the device, record the results, and tell you if repair or replacement is needed. Quotes are free, and the price is a flat rate quoted on site.
@@ -29,7 +29,7 @@ The water system sets the test interval and whose results it accepts. Confirm th
 
 Santa Cruz County Environmental Health publishes a list of backflow prevention device testers as a reference. The county does not recommend one company over another. The water system using the list is responsible for checking whose results it accepts. Being on a published PDF is not a Wade claim on this page.
 
-Irrigation, fire, and commercial process lines are the usual assemblies. A failed test does not mean we promise a passing retest. Repair or replacement is quoted separately. Installing a new assembly is [backflow prevention installation](/service-offerings/backflow-prevention-installation).
+Irrigation, fire, and commercial process lines are the usual assemblies. A failed test does not mean we promise a passing retest. Repair or replacement is quoted separately. Installing a new assembly is [backflow prevention installation](/service-offerings/backflow-prevention-installation). A small hose-bib vacuum breaker on a spigot is not a testable assembly. How that fitting works is in the [Leaks & Logic](/leaks-and-logic) guide [how a hose bibb vacuum breaker works](/how-a-hose-bibb-vacuum-breaker-works).
 
 ## When testing is the right job, and when it is not
 

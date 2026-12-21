@@ -10,6 +10,7 @@ import {
 	countySepticQuickFacts,
 	episodeQuickFacts,
 	factsPageQuickFacts,
+	hoseBibbVacuumBreakerQuickFacts,
 	leaksAndLogicHubQuickFacts,
 	pexLeakQuickFacts,
 	prvQuickFacts,
@@ -37,10 +38,11 @@ test("every Leaks & Logic episode has a Quick Reference block in markdown", () =
 })
 
 test("facts and hub stacks reuse the episode and county blocks", () => {
-	assert.equal(leaksAndLogicHubQuickFacts.length, 4)
+	assert.equal(leaksAndLogicHubQuickFacts.length, 5)
 	assert.equal(factsPageQuickFacts[0], countySepticQuickFacts)
 	assert.ok(factsPageQuickFacts.includes(pexLeakQuickFacts))
 	assert.ok(factsPageQuickFacts.includes(prvQuickFacts))
+	assert.ok(factsPageQuickFacts.includes(hoseBibbVacuumBreakerQuickFacts))
 	assert.match(quickFactsMarkdown(countySepticQuickFacts), /7\.38\.216/)
 	assert.match(quickFactsPlainText(factsPageQuickFacts), /3 to 5 years/)
 	assert.match(

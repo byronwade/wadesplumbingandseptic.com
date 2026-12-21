@@ -8,7 +8,7 @@ order: 40
 image: >-
   /images/wordpress/close-up-view-of-an-industrial-plumbing-system-featuring-a-pressure-gauge-and-steel-pipes-040c6c.webp
 imageAlt: Backflow prevention piping for a Santa Cruz County property
-updated: "2026-12-11"
+updated: "2026-12-21"
 ---
 
 Wade's Plumbing & Septic installs backflow preventers for Santa Cruz County homes and businesses, including [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services), [Capitola](/service-area/capitola-ca-plumbing-septic-services), [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services), [Watsonville](/service-area/watsonville-ca-plumbing-septic-services), and [Aptos](/service-area/aptos-ca-plumbing-septic-services), plus selected nearby foothill addresses. Coverage in [Los Gatos](/service-area/los-gatos-ca-plumbing-septic-services) and [Saratoga](/service-area/saratoga-ca-plumbing-septic-services) is address-specific (generally west of Highway 101). Call with the street address to confirm. We set pressure vacuum breakers, double-check valves, and reduced-pressure devices so irrigation, fire, or commercial lines cannot push used water back into the potable supply, then test the assembly. Quotes are free, and the price is a flat rate quoted on site.
@@ -38,7 +38,7 @@ These signs do not prove the city main is contaminated. They do mean a cross-con
 - An older hose bib or irrigation tie-in with no vacuum breaker
 - A failed assembly that has to be replaced rather than rebuilt
 
-A hose-bib vacuum breaker is a small device on a spigot. Assemblies for irrigation or fire lines are larger, testable, and usually required by the water system. They are not the same thing.
+A hose-bib vacuum breaker is a small device on a spigot. Assemblies for irrigation or fire lines are larger, testable, and usually required by the water system. They are not the same thing. How the hose-bib fitting works is in the [Leaks & Logic](/leaks-and-logic) guide [how a hose bibb vacuum breaker works](/how-a-hose-bibb-vacuum-breaker-works).
 
 ## How installation works
 

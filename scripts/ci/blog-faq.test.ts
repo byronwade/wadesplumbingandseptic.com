@@ -57,6 +57,7 @@ const newPostSlugs = [
 	"frozen-pipes-why-they-burst-where-theres-no-ice",
 	"pex-pinhole-leaks-why-a-second-leak-shows-up",
 	"how-a-pressure-reducing-valve-works",
+	"how-a-hose-bibb-vacuum-breaker-works",
 	"san-lorenzo-valley-redwood-roots-septic-sewer",
 	"atmospheric-river-drainfield-saturation-santa-cruz",
 	"capitola-aptos-salt-air-tankless-plumbing",

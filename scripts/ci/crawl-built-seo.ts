@@ -757,12 +757,12 @@ async function main() {
 	]
 	assert.equal(
 		glossaryTermSources.length,
-		95,
-		"llms-full should copy all 95 glossary term pages",
+		96,
+		"llms-full should copy all 96 glossary term pages",
 	)
 	assert.equal(
 		[...llmsFullUnion.matchAll(/^### Santa Cruz County$/gm)].length,
-		95,
+		96,
 		"llms-full should keep Santa Cruz County copy on every glossary term",
 	)
 	assert.ok(

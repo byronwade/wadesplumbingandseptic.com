@@ -155,7 +155,7 @@ test("llms.txt lists every live service, town, and guide once with the current s
 	const { getAllGlossaryEntries, glossaryTermPath } =
 		await import("../../lib/glossary")
 	const glossaryEntries = await getAllGlossaryEntries()
-	assert.equal(glossaryEntries.length, 95, "expected 95 glossary terms")
+	assert.equal(glossaryEntries.length, 96, "expected 96 glossary terms")
 	for (const { topic, term } of glossaryEntries) {
 		const href = markdownPageUrl(glossaryTermPath(topic, term.slug))
 		assert.equal(body.split(href).length - 1, 1, href)

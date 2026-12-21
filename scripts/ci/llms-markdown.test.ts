@@ -287,6 +287,24 @@ test("markdown copies exist for every sitemap HTML page", async () => {
 		prvTerm.body.includes("[How a Pressure-Reducing Valve Works]("),
 		prvTerm.body,
 	)
+
+	const hoseBibbPost = await markdownForPathname(
+		"/how-a-hose-bibb-vacuum-breaker-works",
+	)
+	assert.ok(hoseBibbPost)
+	assert.ok(
+		hoseBibbPost.body.includes("https://www.youtube.com/watch?v=RYx1hHk6wVM"),
+	)
+	assert.ok(hoseBibbPost.body.includes("[vacuum breaker]("))
+
+	const vacuumBreakerTerm = await markdownForPathname(
+		"/glossary/plumbing/vacuum-breaker",
+	)
+	assert.ok(vacuumBreakerTerm)
+	assert.ok(
+		vacuumBreakerTerm.body.includes("[How a Hose Bibb Vacuum Breaker Works]("),
+		vacuumBreakerTerm.body,
+	)
 })
 
 test("llms.txt file lists point at markdown copies", async () => {
@@ -332,7 +350,7 @@ test("llms.txt file lists point at markdown copies", async () => {
 	const { getAllGlossaryEntries, glossaryTermPath } =
 		await import("../../lib/glossary")
 	const glossaryEntries = await getAllGlossaryEntries()
-	assert.equal(glossaryEntries.length, 95, "expected 95 glossary terms")
+	assert.equal(glossaryEntries.length, 96, "expected 96 glossary terms")
 	for (const { topic, term } of glossaryEntries) {
 		assert.ok(
 			body.includes(markdownPageUrl(glossaryTermPath(topic, term.slug))),
@@ -429,7 +447,7 @@ test("llms-full copies the glossary hub and every guide markdown twin", async ()
 	assert.ok(glossarySection.includes("# Glossary"))
 	assert.ok(glossarySection.includes(`Source: ${siteConfig.url}/glossary`))
 	const glossaryEntries = await getAllGlossaryEntries()
-	assert.equal(glossaryEntries.length, 95, "expected 95 glossary terms")
+	assert.equal(glossaryEntries.length, 96, "expected 96 glossary terms")
 	for (const { topic, term } of glossaryEntries) {
 		assert.ok(
 			glossarySection.includes(`[${term.term}](`),
@@ -458,17 +476,17 @@ test("llms-full copies the glossary hub and every guide markdown twin", async ()
 	}
 	assert.equal(
 		[...glossarySection.matchAll(/^### Santa Cruz County$/gm)].length,
-		95,
+		96,
 		"each glossary term should keep its Santa Cruz County heading",
 	)
 	assert.equal(
 		[...glossarySection.matchAll(/^### Definition$/gm)].length,
-		95,
+		96,
 		"each glossary term should keep its Definition heading",
 	)
 	assert.equal(
 		[...glossarySection.matchAll(/^### Homeowner tip$/gm)].length,
-		95,
+		96,
 		"each glossary term should keep its Homeowner tip heading",
 	)
 	assert.equal(

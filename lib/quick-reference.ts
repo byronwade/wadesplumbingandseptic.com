@@ -74,6 +74,35 @@ export const frozenPipesQuickFacts: QuickReferenceBlock = {
 	],
 }
 
+export const hoseBibbVacuumBreakerQuickFacts: QuickReferenceBlock = {
+	id: "hose-bibb-vacuum-breaker",
+	heading: "Hose bibb vacuum breaker: key facts",
+	intro:
+		"From plumber Byron Wade's Leaks & Logic walkthrough of a hose connection vacuum breaker. General information only, not a diagnosis of your house.",
+	rows: [
+		{
+			term: "Backsiphonage",
+			detail:
+				"If a hose end sits in water you would never drink, and supply pressure drops far enough, that water can be pulled backward into drinking-water piping. The submerged hose is a cross-connection.",
+		},
+		{
+			term: "Check closes, vent opens",
+			detail:
+				"A typical hose connection vacuum breaker is built around a check valve and an atmospheric air vent. When upstream pressure is lost, the check closes toward the supply, the air vent opens, and the siphon breaks.",
+		},
+		{
+			term: "ASSE 1011 limits",
+			detail:
+				"A typical hose connection vacuum breaker listed to ASSE 1011 is intended to protect against backsiphonage and a limited amount of low-head backpressure, such as an elevated hose. It is not a universal backflow preventer, and it is not intended to remain under continuous water pressure for more than 12 hours.",
+		},
+		{
+			term: "Rules are not the same everywhere",
+			detail:
+				"Hose connection protection shows up in model codes (2021 IPC 608.15.4.2, IRC P2902.4.3, UPC 603.5.7), but the same section number and retrofit rule do not apply to every home in all 50 states. A new-install rule does not automatically require every older untouched faucet to be retrofitted tomorrow. Check the code and water supplier requirements that govern the property.",
+		},
+	],
+}
+
 export const prvQuickFacts: QuickReferenceBlock = {
 	id: "prv",
 	heading: "Pressure-reducing valve: key facts",
@@ -340,6 +369,7 @@ export const episodeQuickFacts: Record<string, QuickReferenceBlock> = {
 	"frozen-pipes-why-they-burst-where-theres-no-ice": frozenPipesQuickFacts,
 	"pex-pinhole-leaks-why-a-second-leak-shows-up": pexLeakQuickFacts,
 	"how-a-pressure-reducing-valve-works": prvQuickFacts,
+	"how-a-hose-bibb-vacuum-breaker-works": hoseBibbVacuumBreakerQuickFacts,
 }
 
 export const compareQuickFacts: Record<string, QuickReferenceBlock> = {
@@ -357,6 +387,7 @@ export const leaksAndLogicHubQuickFacts: readonly QuickReferenceBlock[] = [
 	frozenPipesQuickFacts,
 	pexLeakQuickFacts,
 	prvQuickFacts,
+	hoseBibbVacuumBreakerQuickFacts,
 ]
 
 export const factsPageQuickFacts: readonly QuickReferenceBlock[] = [
@@ -365,6 +396,7 @@ export const factsPageQuickFacts: readonly QuickReferenceBlock[] = [
 	frozenPipesQuickFacts,
 	pexLeakQuickFacts,
 	prvQuickFacts,
+	hoseBibbVacuumBreakerQuickFacts,
 ]
 
 export function quickFactsMarkdown(block: QuickReferenceBlock) {

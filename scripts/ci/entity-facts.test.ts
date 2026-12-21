@@ -472,7 +472,7 @@ test("llms-full.txt carries the summary, every service and the key pages", async
 	const { getAllGlossaryEntries, glossaryTermPath } =
 		await import("../../lib/glossary")
 	const glossaryEntries = await getAllGlossaryEntries()
-	assert.equal(glossaryEntries.length, 95, "expected 95 glossary terms")
+	assert.equal(glossaryEntries.length, 96, "expected 96 glossary terms")
 	for (const { topic, term } of glossaryEntries) {
 		assert.ok(
 			body.includes(

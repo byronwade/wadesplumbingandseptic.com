@@ -622,6 +622,12 @@ test("matching service pages link to Leaks & Logic video guides", () => {
 			"/how-a-pressure-reducing-valve-works",
 		],
 		["water-heater-installation.md", "/how-a-pressure-reducing-valve-works"],
+		[
+			"backflow-prevention-installation.md",
+			"/how-a-hose-bibb-vacuum-breaker-works",
+		],
+		["backflow-prevention-testing.md", "/how-a-hose-bibb-vacuum-breaker-works"],
+		["fixture-installation.md", "/how-a-hose-bibb-vacuum-breaker-works"],
 	]
 	for (const [file, href] of cases) {
 		const body = markdownBody(path.join(servicesDir, file))
