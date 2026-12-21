@@ -93,6 +93,24 @@ export default async function ServicesPage({
 				</ul>
 			</nav>
 
+			<nav
+				aria-label="Comparison guides"
+				className="container-shell pb-[var(--space-grid)]"
+			>
+				<p className="text-muted-foreground max-w-3xl text-sm leading-relaxed">
+					Choosing between two common paths? See the{" "}
+					<Link
+						prefetch={false}
+						className="text-link font-semibold"
+						href={"/compare" as Route}
+					>
+						compare guides
+					</Link>{" "}
+					for septic systems, water heaters, drains, piping, and sewer
+					replacement.
+				</p>
+			</nav>
+
 			<ServiceDirectory services={items} />
 
 			<RankedContentArchive

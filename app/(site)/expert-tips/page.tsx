@@ -64,7 +64,17 @@ export default async function ExpertTipsPage({
 					>
 						Leaks & Logic
 					</Link>
-					, with a matching written guide for each video.
+					, with a matching written guide for each video. For side-by-side
+					choices (septic type, water heaters, drains, piping, and sewer
+					replacement), see the{" "}
+					<Link
+						prefetch={false}
+						className="text-link font-semibold"
+						href={"/compare" as Route}
+					>
+						compare guides
+					</Link>
+					.
 				</p>
 			</nav>
 

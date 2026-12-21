@@ -7,6 +7,7 @@ import { cityServicePages, cityServicePath } from "@/lib/city-service-pages"
 import { getAllRoutes, taxonomySlug, type ContentDocument } from "@/lib/content"
 import { getAllGlossaryEntries, glossaryHubs } from "@/lib/glossary"
 import { postCategoryAliases } from "@/lib/post-categories"
+import { COMPARE_HUB_PATH } from "@/lib/compare-guides"
 import { LEAKS_AND_LOGIC_PATH } from "@/lib/leaks-and-logic"
 import { LLMS_TXT_PATH, llmsFullFilePaths } from "@/lib/llms"
 import { factsPagePath, factsUpdated } from "@/lib/public-facts"
@@ -50,6 +51,7 @@ const PATH_PRIORITY: Record<string, number> = {
 	"/service-areas": 0.95,
 	"/expert-tips": 0.9,
 	[LEAKS_AND_LOGIC_PATH]: 0.85,
+	[COMPARE_HUB_PATH]: 0.8,
 	"/contact": 0.9,
 	"/about-us": 0.8,
 	"/facts": 0.85,
@@ -71,6 +73,7 @@ const PATH_CHANGE_FREQUENCY: Record<string, ChangeFrequency> = {
 	"/service-areas": "weekly",
 	"/expert-tips": "weekly",
 	[LEAKS_AND_LOGIC_PATH]: "weekly",
+	[COMPARE_HUB_PATH]: "monthly",
 	"/contact": "monthly",
 }
 
@@ -238,6 +241,19 @@ export async function buildSitemapEntries(): Promise<MetadataRoute.Sitemap> {
 		changeFrequency: "weekly",
 		lastModified: newestPost,
 		images: absoluteImages("/images/team/byron-working.webp"),
+	})
+
+	const newestCompare = maxTimestamp(
+		indexablePages
+			.filter((page) => page.slug.startsWith("compare/"))
+			.map(contentLastModified),
+	)
+	upsertEntry(entries, {
+		pathname: COMPARE_HUB_PATH,
+		priority: 0.8,
+		changeFrequency: "monthly",
+		lastModified: newestCompare ?? newestContent,
+		images: absoluteImages("/images/work/engineered-septic-hero.webp"),
 	})
 
 	// Ranked popular/trending views are noindex browsing aids, like tag

@@ -185,6 +185,25 @@ test("markdown copies exist for every sitemap HTML page", async () => {
 	)
 	const facts = await markdownForPathname(factsPagePath)
 	assert.ok(facts?.body.includes("Does Wade's pump septic tanks?"))
+	const { COMPARE_HUB_PATH, compareGuidePathnames, compareHub } =
+		await import("../../lib/compare-guides")
+	const compare = await markdownForPathname(COMPARE_HUB_PATH)
+	assert.ok(compare)
+	assert.ok(compare.body.startsWith(`# ${compareHub.title}`))
+	assert.ok(
+		compare.body.includes(`Source: ${siteConfig.url}${COMPARE_HUB_PATH}`),
+	)
+	assert.equal(
+		compareGuidePathnames.length,
+		6,
+		"compare hub should list six guides",
+	)
+	for (const pathname of compareGuidePathnames) {
+		assert.ok(
+			compare.body.includes(markdownPageUrl(pathname)),
+			`compare.md missing ${pathname}`,
+		)
+	}
 	const septic = await markdownForPathname(
 		"/service-offerings/septic-system-installation",
 	)

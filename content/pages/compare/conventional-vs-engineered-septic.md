@@ -131,6 +131,7 @@ Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM (closed Saturday and Sund
 
 ## Related services
 
+- [All comparison guides](/compare)
 - [Engineered septic system installation](/service-offerings/engineered-septic-system-installation)
 - [Septic system installation](/service-offerings/septic-system-installation)
 - [Septic tank design and engineering](/service-offerings/septic-tank-design-and-engineering)

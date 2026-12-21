@@ -25,6 +25,11 @@ import {
 	areaServedDriftIssues,
 	offerCatalogDriftIssues,
 } from "../../lib/seo"
+import {
+	COMPARE_HUB_PATH,
+	compareGuidePathnames,
+	compareHub,
+} from "../../lib/compare-guides"
 import { listedServicePages } from "../../lib/service-listings"
 import { serviceAreaLocations } from "../../lib/service-areas"
 import { jsonLdBusinessFactIssues } from "./business-facts"
@@ -725,6 +730,7 @@ async function main() {
 		"/septic-solutions",
 		"/testimonials",
 		"/leaks-and-logic",
+		COMPARE_HUB_PATH,
 		"/careers",
 		"/rebates",
 		"/category/plumbing-tips",
@@ -1150,6 +1156,8 @@ async function main() {
 			pathname === "/about-us" ||
 			pathname === "/faq" ||
 			pathname === "/facts" ||
+			pathname === COMPARE_HUB_PATH ||
+			pathname.startsWith("/compare/") ||
 			isServicePage(pathname) ||
 			isTownHub(pathname) ||
 			isCityServicePage(pathname) ||
@@ -1157,6 +1165,62 @@ async function main() {
 		) {
 			if (!nodes.some((node) => nodeHasType(node, "BreadcrumbList")))
 				issues.push(`${pathname}: missing BreadcrumbList`)
+		}
+		if (
+			pathname === COMPARE_HUB_PATH ||
+			pathname.startsWith("/service-category/")
+		) {
+			const collection = nodes.find((node) =>
+				nodeHasType(node, "CollectionPage"),
+			)
+			if (!collection) {
+				issues.push(`${pathname}: missing CollectionPage`)
+			} else {
+				const main = collection.mainEntity
+				const mainNode =
+					main && typeof main === "object" && !Array.isArray(main)
+						? (main as JsonLdNode)
+						: undefined
+				const mainTypes = mainNode
+					? Array.isArray(mainNode["@type"])
+						? mainNode["@type"]
+						: [mainNode["@type"]]
+					: []
+				if (!mainTypes.includes("ItemList")) {
+					issues.push(`${pathname}: CollectionPage mainEntity must be ItemList`)
+				} else {
+					const items = Array.isArray(mainNode?.itemListElement)
+						? mainNode.itemListElement
+						: []
+					if (items.length === 0)
+						issues.push(`${pathname}: CollectionPage ItemList is empty`)
+					const urls = items
+						.map((item) =>
+							item && typeof item === "object" && "url" in item
+								? String((item as JsonLdNode).url ?? "")
+								: "",
+						)
+						.filter(Boolean)
+					if (pathname === COMPARE_HUB_PATH) {
+						if (urls.length !== compareGuidePathnames.length)
+							issues.push(
+								`${pathname}: CollectionPage ItemList has ${urls.length} guides, expected ${compareGuidePathnames.length}`,
+							)
+						for (const guidePath of compareGuidePathnames) {
+							if (!urls.includes(`${expectedUrl}${guidePath}`))
+								issues.push(`${pathname}: CollectionPage missing ${guidePath}`)
+						}
+					}
+					if (pathname.startsWith("/service-category/")) {
+						for (const url of urls) {
+							if (!url.includes("/service-offerings/"))
+								issues.push(
+									`${pathname}: CollectionPage item is not a service URL: ${url}`,
+								)
+						}
+					}
+				}
+			}
 		}
 		if (pathname === "/contact") {
 			if (!nodes.some((node) => nodeHasType(node, "ContactPage")))
@@ -1233,6 +1297,42 @@ async function main() {
 		const description = metaDescription(body)
 		const socialDescription = ogDescription(body)
 		const canonical = canonicalHref(body)
+		if (
+			pathname.startsWith("/service-category/") &&
+			title &&
+			!/Santa Cruz County/i.test(decodeHtmlText(title))
+		) {
+			issues.push(`${pathname}: title missing Santa Cruz County`)
+		}
+		if (pathname === "/service-category/septic" && title) {
+			const decoded = decodeHtmlText(title)
+			if (!/install/i.test(decoded))
+				issues.push(`${pathname}: title should name septic installation`)
+			if (/pump/i.test(decoded))
+				issues.push(`${pathname}: title must not mention pumping`)
+		}
+		if (pathname === COMPARE_HUB_PATH) {
+			const crumbs = extractBreadcrumbLabels(body)
+			if (crumbs.length !== 2)
+				issues.push(
+					`${pathname}: expected Home and ${compareHub.breadcrumbLabel} breadcrumbs`,
+				)
+			else if (crumbs[1]?.name !== compareHub.breadcrumbLabel)
+				issues.push(
+					`${pathname}: last breadcrumb should be ${compareHub.breadcrumbLabel}`,
+				)
+		}
+		if (pathname.startsWith("/compare/")) {
+			const crumbs = extractBreadcrumbLabels(body)
+			if (crumbs.length !== 3)
+				issues.push(
+					`${pathname}: expected Home, ${compareHub.breadcrumbLabel}, Guide breadcrumbs`,
+				)
+			else if (crumbs[1]?.name !== compareHub.breadcrumbLabel)
+				issues.push(
+					`${pathname}: middle breadcrumb should be ${compareHub.breadcrumbLabel}`,
+				)
+		}
 		const expectedCanonical = `${expectedUrl}${pathname === "/" ? "" : pathname}`
 		const noindex = robotsNoindex(body)
 		if (!noindex) {
