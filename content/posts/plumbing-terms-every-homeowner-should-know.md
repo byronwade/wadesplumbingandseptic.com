@@ -6,7 +6,7 @@ description: >-
   list.
 category: Plumbing Tips
 date: "2025-06-24"
-updated: "2026-12-19"
+updated: "2026-12-21"
 tags:
   - santa cruz plumbing
   - plumbing terms
@@ -37,6 +37,10 @@ A small valve under a sink or behind a toilet that turns off water to that one f
 ### Pressure regulator (PRV)
 
 A valve on the main line that lowers incoming water pressure from the street to a level that is safer for pipes, fixtures and appliances. Banging pipes or a dripping relief valve on the water heater can be signs it needs attention. How the valve works, and the overnight gauge test, is in [how a pressure-reducing valve works](/how-a-pressure-reducing-valve-works).
+
+### Hose bib and vacuum breaker
+
+An outdoor faucet for a garden hose. The small brass fitting on the spout is a hose connection vacuum breaker. It is there to interrupt a siphon if the hose is submerged and supply pressure drops. How it works, and why spraying from the vent is not automatic failure, is in [how a hose bibb vacuum breaker works](/how-a-hose-bibb-vacuum-breaker-works).
 
 ### PEX
 

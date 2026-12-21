@@ -6,7 +6,7 @@ description: >-
   reported.
 category: Plumbing Tips
 date: "2026-11-24"
-updated: "2026-12-05"
+updated: "2026-12-21"
 tags:
   - santa cruz county
   - backflow testing
@@ -31,7 +31,7 @@ If your water provider required a backflow preventer on your irrigation, well co
 
 ## What backflow is
 
-Backflow is water reversing direction in a pipe. It can pull irrigation water, stagnant hose water or other non-potable water toward the drinking-water supply when pressure drops or a downstream pump overpowers the street main. A backflow prevention assembly is a mechanical device, often near the meter, the irrigation point of connection, or a well interconnection, that is designed to stop that reversal.
+Backflow is water reversing direction in a pipe. It can pull irrigation water, stagnant hose water or other non-potable water toward the drinking-water supply when pressure drops or a downstream pump overpowers the street main. A backflow prevention assembly is a mechanical device, often near the meter, the irrigation point of connection, or a well interconnection, that is designed to stop that reversal. A small hose-bib vacuum breaker on a spigot is not the same device. How that fitting works is in the [Leaks & Logic](/leaks-and-logic) guide [how a hose bibb vacuum breaker works](/how-a-hose-bibb-vacuum-breaker-works).
 
 You cannot tell whether the internal checks still seal by looking at the outside of the device. That is why the test is a field procedure, not a visual glance.
 

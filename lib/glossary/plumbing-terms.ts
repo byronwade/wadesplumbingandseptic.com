@@ -55,6 +55,13 @@ export const plumbingTerms: GlossaryTerm[] = [
 			"Santa Cruz County water districts require annual backflow testing for many commercial kitchens, irrigation meters, and multi-unit properties from Santa Cruz to Live Oak. Coastal fog and hillside irrigation zones increase the number of protected connections on older duplexes and vacation rentals.",
 		homeownerTip:
 			"Never bypass or remove a backflow device to fix low pressure; call a certified tester instead.",
+		relatedGuides: [
+			{
+				href: "/how-a-hose-bibb-vacuum-breaker-works",
+				title: "How a Hose Bibb Vacuum Breaker Works",
+				lead: "A hose connection vacuum breaker is not a universal backflow preventer. The walkthrough of what it can and cannot do is in",
+			},
+		],
 		relatedServiceSlugs: [
 			"backflow-prevention-installation",
 			"backflow-prevention-testing",
@@ -64,6 +71,7 @@ export const plumbingTerms: GlossaryTerm[] = [
 			"potable-water",
 			"prv",
 			"check-valve",
+			"vacuum-breaker",
 		],
 	},
 	{
@@ -123,6 +131,13 @@ export const plumbingTerms: GlossaryTerm[] = [
 			"Crawl spaces in Capitola and Pleasure Point flood during king tides and heavy storms. Sump pump check valves in low-lying lots prevent discharged water from flowing back into the pit when the pump stops.",
 		homeownerTip:
 			"If your sump pump runs constantly or you hear thumping in pipes, ask about check valve condition.",
+		relatedGuides: [
+			{
+				href: "/how-a-hose-bibb-vacuum-breaker-works",
+				title: "How a Hose Bibb Vacuum Breaker Works",
+				lead: "A hose connection vacuum breaker uses a check that closes toward the supply when pressure is lost. That sequence is in",
+			},
+		],
 		relatedServiceSlugs: [
 			"sump-pump-installation",
 			"backflow-prevention-installation",
@@ -132,6 +147,7 @@ export const plumbingTerms: GlossaryTerm[] = [
 			"sump-pump",
 			"recirculation-pump",
 			"supply-line",
+			"vacuum-breaker",
 		],
 	},
 	{
@@ -187,6 +203,13 @@ export const plumbingTerms: GlossaryTerm[] = [
 			"Vacation rentals and hillside irrigation systems across Santa Cruz County are common cross-connection inspection points. Older Soquel and Live Oak properties with shared wells need careful separation between outdoor hoses and kitchen supply.",
 		homeownerTip:
 			"Never leave a hose running in a bucket or pool without a vacuum breaker on the hose bib.",
+		relatedGuides: [
+			{
+				href: "/how-a-hose-bibb-vacuum-breaker-works",
+				title: "How a Hose Bibb Vacuum Breaker Works",
+				lead: "A submerged garden hose is a cross-connection. How a hose connection vacuum breaker interrupts that siphon is in",
+			},
+		],
 		relatedServiceSlugs: [
 			"backflow-prevention-installation",
 			"backflow-prevention-testing",
@@ -196,6 +219,7 @@ export const plumbingTerms: GlossaryTerm[] = [
 			"potable-water",
 			"hose-bib",
 			"check-valve",
+			"vacuum-breaker",
 		],
 	},
 	{
@@ -475,6 +499,13 @@ export const plumbingTerms: GlossaryTerm[] = [
 			"Santa Cruz County mild winters still see occasional pipe bursts on exposed bibs in mountain cabins above the fog line. Salt air corrodes exterior fittings on ocean-facing homes in Rio Del Mar and Seacliff.",
 		homeownerTip:
 			"Disconnect hoses in cold snaps and repair dripping hose bibs promptly to avoid hidden wall damage.",
+		relatedGuides: [
+			{
+				href: "/how-a-hose-bibb-vacuum-breaker-works",
+				title: "How a Hose Bibb Vacuum Breaker Works",
+				lead: "The brass fitting on an outdoor faucet is a hose connection vacuum breaker. How it breaks a siphon is in",
+			},
+		],
 		relatedServiceSlugs: [
 			"fixture-installation",
 			"water-line-repair-and-installation",
@@ -485,6 +516,7 @@ export const plumbingTerms: GlossaryTerm[] = [
 			"backflow-preventer",
 			"supply-line",
 			"potable-water",
+			"vacuum-breaker",
 		],
 	},
 	{
@@ -1042,6 +1074,41 @@ export const plumbingTerms: GlossaryTerm[] = [
 			"pipe-bursting",
 			"main-sewer-line",
 			"sewer-camera-inspection",
+		],
+	},
+	{
+		slug: "vacuum-breaker",
+		term: "Vacuum Breaker",
+		alsoKnownAs: [
+			"Hose Connection Vacuum Breaker",
+			"Hose Bib Vacuum Breaker",
+			"HCVB",
+		],
+		shortDefinition:
+			"A hose-bib fitting with a check valve and air vent. It breaks a siphon if supply pressure drops so a submerged hose cannot pull dirty water backward.",
+		definition:
+			"A typical hose connection vacuum breaker listed to ASSE 1011 uses a check valve and an atmospheric air vent. When water flows toward the hose, the vent stays closed. When upstream pressure is lost, the check closes toward the supply, the vent opens, and air admitted on the hose side interrupts the siphon.\n\nThat device is intended to protect against backsiphonage and a limited amount of low-head backpressure, such as an elevated hose. It is not a universal backflow preventer, and it is not intended to remain under continuous water pressure for more than 12 hours. A vent discharge when you shut a hose off is not by itself proof the fitting has failed.",
+		localContext:
+			"Coastal salt air on ocean-facing homes in Rio Del Mar, Seacliff, Capitola, and Aptos pits chrome and brass on outdoor fittings. A vacuum breaker that will not reseat drips. Missing breakers on older bibs remain a cross-connection risk if a hose ends up submerged.",
+		homeownerTip:
+			"Do not remove the brass fitting without providing the appropriate approved protection. Leaving a faucet open against a closed spray nozzle day and night may put a typical ASSE 1011 device outside its intended operating conditions.",
+		relatedGuides: [
+			{
+				href: "/how-a-hose-bibb-vacuum-breaker-works",
+				title: "How a Hose Bibb Vacuum Breaker Works",
+				lead: "For how the fitting works, what ASSE 1011 does not cover, and why a vent spray is not automatic failure, see",
+			},
+		],
+		relatedServiceSlugs: [
+			"backflow-prevention-installation",
+			"fixture-installation",
+			"backflow-prevention-testing",
+		],
+		relatedTermSlugs: [
+			"hose-bib",
+			"backflow-preventer",
+			"cross-connection",
+			"check-valve",
 		],
 	},
 	{

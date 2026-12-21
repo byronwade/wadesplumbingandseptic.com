@@ -18,7 +18,7 @@ export const leaksAndLogicHub = {
 	title: "Leaks & Logic",
 	eyebrow: "YouTube education",
 	description:
-		"Leaks & Logic is plumber Byron Wade's YouTube series on traps, frozen pipes, PEX leaks, and water pressure. Watch each video, then read the matching guide.",
+		"Leaks & Logic is plumber Byron Wade's YouTube series on traps, frozen pipes, PEX leaks, water pressure, and hose bibs. Watch, then read the matching guide.",
 } as const
 
 export type LeaksAndLogicEpisode = {
@@ -134,6 +134,33 @@ export const leaksAndLogicEpisodes: readonly LeaksAndLogicEpisode[] = [
 				["The problem it creates", 611, 733],
 				["How they wear out", 733, 789],
 				["The one honest test", 789, 848],
+			]),
+		},
+	},
+	{
+		slug: "how-a-hose-bibb-vacuum-breaker-works",
+		articleTitle: "How a Hose Bibb Vacuum Breaker Works",
+		summary:
+			"A submerged garden hose can pull dirty water backward into drinking pipes. The brass fitting on the faucet is a vacuum breaker, not a universal backflow preventer.",
+		video: {
+			id: "RYx1hHk6wVM",
+			name: "Why Is This Brass Thing on Your Hose Bibb?",
+			description:
+				"Ever shut off a garden hose and gotten sprayed by that little brass fitting? Follow the water from a submerged hose back toward the house, then watch what happens when a check valve closes and an air vent opens. Plumber Byron Wade looks at a documented Texas pesticide incident, the limits of a hose connection vacuum breaker, and why an older faucet can raise a different code question than a new installation.",
+			uploadDate: "2026-12-21T02:00:20+00:00",
+			duration: "PT10M44S",
+			...channelFields,
+			clips: clips([
+				["The fitting on your faucet", 0, 52],
+				["How a garden hose can flow backward", 52, 121],
+				["A pesticide tank in Texas", 121, 164],
+				["Inside the vacuum breaker", 164, 217],
+				["Backpressure and continuous pressure", 217, 310],
+				["Corpus Christi's water advisory", 310, 384],
+				["Where the rules came from", 384, 443],
+				["Air gaps and movable outlets", 443, 463],
+				["Plumbing codes and local requirements", 463, 574],
+				["What to check at your faucet", 574, 644],
 			]),
 		},
 	},

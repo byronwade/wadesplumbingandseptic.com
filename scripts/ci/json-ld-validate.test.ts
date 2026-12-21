@@ -590,8 +590,38 @@ test("PRV VideoObject uses PT14M8S, exact uploadDate, and ten chapter Clips", ()
 	)
 })
 
+test("hose bibb vacuum breaker VideoObject uses PT10M44S, exact uploadDate, and ten chapter Clips", () => {
+	const episode = leaksAndLogicEpisodes.find(
+		(item) => item.slug === "how-a-hose-bibb-vacuum-breaker-works",
+	)
+	assert.ok(episode)
+	const jsonLd = videoObjectJsonLd({ slug: episode.slug }, episode.video)
+	assert.equal(jsonLd.duration, "PT10M44S")
+	assert.equal(jsonLd.uploadDate, "2026-12-21T02:00:20+00:00")
+	assert.equal(jsonLd.contentUrl, "https://www.youtube.com/watch?v=RYx1hHk6wVM")
+	assert.equal(jsonLd.embedUrl, "https://www.youtube.com/embed/RYx1hHk6wVM")
+	assert.equal(
+		jsonLd.thumbnailUrl[0],
+		"https://i.ytimg.com/vi/RYx1hHk6wVM/maxresdefault.jpg",
+	)
+	assert.equal(jsonLd.publisher["@id"], businessId)
+	assert.deepEqual(jsonLdRequiredFieldIssues(jsonLd), [])
+	assert.deepEqual(jsonLdTypeIssues(jsonLd), [])
+	assert.equal(jsonLd.hasPart.length, 10)
+	assert.equal(jsonLd.hasPart[0]?.name, "The fitting on your faucet")
+	assert.equal(jsonLd.hasPart[0]?.startOffset, 0)
+	assert.equal(jsonLd.hasPart[0]?.endOffset, 52)
+	assert.equal(jsonLd.hasPart[9]?.name, "What to check at your faucet")
+	assert.equal(jsonLd.hasPart[9]?.startOffset, 574)
+	assert.equal(jsonLd.hasPart[9]?.endOffset, 644)
+	assert.equal(
+		jsonLd.hasPart[9]?.url,
+		"https://www.youtube.com/watch?v=RYx1hHk6wVM&t=574s",
+	)
+})
+
 test("Leaks & Logic VideoObjects share /#business and required video fields", () => {
-	assert.equal(leaksAndLogicEpisodes.length, 4)
+	assert.equal(leaksAndLogicEpisodes.length, 5)
 	for (const episode of leaksAndLogicEpisodes) {
 		const jsonLd = videoObjectJsonLd({ slug: episode.slug }, episode.video)
 		assert.equal(jsonLd["@type"], "VideoObject")
@@ -656,6 +686,19 @@ test("Leaks & Logic VideoObjects share /#business and required video fields", ()
 		"2026-12-19T14:00:33+00:00",
 	)
 	assert.equal(bySlug["how-a-pressure-reducing-valve-works"]?.clips.length, 10)
+	assert.equal(
+		bySlug["how-a-hose-bibb-vacuum-breaker-works"]?.id,
+		"RYx1hHk6wVM",
+	)
+	assert.equal(
+		bySlug["how-a-hose-bibb-vacuum-breaker-works"]?.duration,
+		"PT10M44S",
+	)
+	assert.equal(
+		bySlug["how-a-hose-bibb-vacuum-breaker-works"]?.uploadDate,
+		"2026-12-21T02:00:20+00:00",
+	)
+	assert.equal(bySlug["how-a-hose-bibb-vacuum-breaker-works"]?.clips.length, 10)
 })
 
 test("Leaks & Logic episode catalog matches post video frontmatter", () => {

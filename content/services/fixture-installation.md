@@ -10,7 +10,7 @@ featured: true
 image: >-
   /images/wordpress/close-up-of-water-flowing-from-a-faucet-into-a-bathroom-sink-8aeca7.webp
 imageAlt: Bathroom faucet during fixture installation in Santa Cruz County
-updated: "2026-12-12"
+updated: "2026-12-21"
 ---
 
 Wade's Plumbing & Septic installs sinks, faucets, toilets, and related trim for Santa Cruz County homes, including [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services), [Capitola](/service-area/capitola-ca-plumbing-septic-services), [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services), [Watsonville](/service-area/watsonville-ca-plumbing-septic-services), and [Aptos](/service-area/aptos-ca-plumbing-septic-services), plus selected nearby foothill addresses. Coverage in [Los Gatos](/service-area/los-gatos-ca-plumbing-septic-services) and [Saratoga](/service-area/saratoga-ca-plumbing-septic-services) is address-specific (generally west of Highway 101). Selected [Las Lomas](/service-area/las-lomas-ca-plumbing-septic-services) addresses next to the Santa Cruz County line are also address-specific. Call with the street address to confirm. We set the fixture, make the supply and drain connections, and test for leaks before we leave. Quotes are free, and the price is a flat rate quoted on site.
@@ -27,7 +27,7 @@ Typical fixture work includes:
 - Supply stops that no longer shut off
 - Low flow from mineral scale that cleaning does not restore
 
-Showers with valve or pan work are on [shower installation and repair](/service-offerings/shower-installation-and-repair). Kitchen grinders are on [garbage disposal installation](/service-offerings/garbage-disposal-installation). Running, leaking, or clogged toilets as a repair (not a remodel swap) are on [toilet repair](/service-offerings/toilet-repair). Larger supply work is [pipe repair and replacement](/service-offerings/pipe-repair-and-replacement). When the job is a new toilet, [how to choose a toilet](/5-types-of-toilets-how-to-choose-the-right-one-for-your-home) covers flush types, California's 1.28 gallon limit, and what to measure.
+Showers with valve or pan work are on [shower installation and repair](/service-offerings/shower-installation-and-repair). Kitchen grinders are on [garbage disposal installation](/service-offerings/garbage-disposal-installation). Running, leaking, or clogged toilets as a repair (not a remodel swap) are on [toilet repair](/service-offerings/toilet-repair). Larger supply work is [pipe repair and replacement](/service-offerings/pipe-repair-and-replacement). When the job is a new toilet, [how to choose a toilet](/5-types-of-toilets-how-to-choose-the-right-one-for-your-home) covers flush types, California's 1.28 gallon limit, and what to measure. Replacing an outdoor faucet is this page. How the brass fitting on a hose bib works is in the [Leaks & Logic](/leaks-and-logic) guide [how a hose bibb vacuum breaker works](/how-a-hose-bibb-vacuum-breaker-works).
 
 ## When a new fixture is the right job
 
