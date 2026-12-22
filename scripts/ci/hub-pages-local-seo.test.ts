@@ -16,7 +16,7 @@ import {
 	documentTitle,
 	extractFaqPairs,
 } from "../../lib/seo"
-import { serviceAreaLocations } from "../../lib/service-areas"
+import { serviceAreaLocations, serviceAreasHub } from "../../lib/service-areas"
 import { siteConfig } from "../../lib/site"
 
 function pageFrontmatter(slug: string) {
@@ -48,7 +48,7 @@ const hubTitles = {
 	financing: "Financing in Santa Cruz County",
 	warranties: "Warranties in Santa Cruz County",
 	rebates: "Rebates in Santa Cruz County",
-	"service-areas": "Santa Cruz County Service Areas",
+	"service-areas": serviceAreasHub.title,
 } as const
 
 test("trust and directory hub SERP titles name Santa Cruz County and fit 60 characters", () => {
@@ -74,17 +74,16 @@ test("/service-areas JSON-LD is a CollectionPage ItemList of every town hub", ()
 	const source = fs.readFileSync("app/(site)/service-areas/page.tsx", "utf8")
 	assert.match(source, /collectionPageJsonLd/)
 	assert.doesNotMatch(source, /webPageJsonLd/)
-	assert.match(source, /title: pageTitle/)
-	assert.match(source, /Santa Cruz County Service Areas/)
+	assert.match(source, /title: serviceAreasHub.title/)
+	assert.match(source, /name: serviceAreasHub.title/)
 
 	const items = serviceAreaLocations.map((location) => ({
 		name: location.name,
 		path: location.href,
 	}))
 	const node = collectionPageJsonLd({
-		name: hubTitles["service-areas"],
-		description:
-			"Santa Cruz County plumbing and septic coverage map, plus selected Los Gatos, Saratoga, and Las Lomas addresses. Call 831.225.4344.",
+		name: serviceAreasHub.title,
+		description: serviceAreasHub.description,
 		pathname: "/service-areas",
 		items,
 	})
@@ -115,6 +114,20 @@ test("/service-areas JSON-LD is a CollectionPage ItemList of every town hub", ()
 	assert.match(source, /"@type": "Service"/)
 	assert.match(source, /provider: \{ "@id": businessId \}/)
 	assert.match(source, /breadcrumbJsonLd/)
+})
+
+test("/service-areas.md twin uses the same Santa Cruz County hub title as HTML", () => {
+	const markdownSource = fs.readFileSync("lib/markdown-page.ts", "utf8")
+	assert.match(markdownSource, /wrapPage\(serviceAreasHub\.title/)
+	assert.doesNotMatch(
+		markdownSource,
+		/wrapPage\("Plumbing & Septic Service Areas"/,
+	)
+
+	const pageSource = fs.readFileSync("app/(site)/service-areas/page.tsx", "utf8")
+	assert.match(pageSource, /title: serviceAreasHub.title/)
+	assert.equal(serviceAreasHub.title, "Santa Cruz County Service Areas")
+	assert.equal(pageFrontmatter("service-areas").title, serviceAreasHub.title)
 })
 
 test("/testimonials surfaces the Google review CTA without invented ratings", () => {

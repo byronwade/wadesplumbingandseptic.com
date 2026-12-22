@@ -16,6 +16,7 @@ import {
 	locationsByCounty,
 	serviceAreaCountyOrder,
 	serviceAreaLocations,
+	serviceAreasHub,
 	type ServiceAreaCounty,
 } from "@/lib/service-areas"
 import {
@@ -27,14 +28,9 @@ import {
 } from "@/lib/seo"
 import { siteConfig } from "@/lib/site"
 
-const description =
-	"Santa Cruz County plumbing and septic coverage map, plus selected Los Gatos, Saratoga, and Las Lomas addresses. Call 831.225.4344."
-const pageTitle = "Santa Cruz County Service Areas"
-const pageHeading = "Plumbing & septic service areas"
-
 export const metadata: Metadata = buildPageMetadata({
-	title: pageTitle,
-	description,
+	title: serviceAreasHub.title,
+	description: serviceAreasHub.description,
 	pathname: "/service-areas",
 	image: "/images/locations/santa-cruz-redwoods.webp",
 	eyebrow: "Local Coverage",
@@ -91,13 +87,13 @@ export default function ServiceAreasPage() {
 			<ContentHero
 				breadcrumbs={[
 					{ href: "/" as Route, label: "Home" },
-					{ label: pageHeading },
+					{ label: serviceAreasHub.heading },
 				]}
-				description={description}
+				description={serviceAreasHub.description}
 				eyebrow="Local coverage"
 				image="/images/locations/santa-cruz-redwoods.webp"
 				imageAlt="Coastal redwoods in the Santa Cruz County service area"
-				title={pageHeading}
+				title={serviceAreasHub.heading}
 				variant="page"
 			/>
 
@@ -180,14 +176,14 @@ export default function ServiceAreasPage() {
 			<JsonLd
 				data={[
 					collectionPageJsonLd({
-						name: pageTitle,
-						description,
+						name: serviceAreasHub.title,
+						description: serviceAreasHub.description,
 						pathname: "/service-areas",
 						items: townPages,
 					}),
 					breadcrumbJsonLd([
 						{ name: "Home", path: "/" },
-						{ name: pageHeading, path: "/service-areas" },
+						{ name: serviceAreasHub.heading, path: "/service-areas" },
 					]),
 					{
 						"@context": "https://schema.org",
