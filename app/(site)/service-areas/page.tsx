@@ -9,8 +9,6 @@ import { MapPin } from "@/components/icons"
 import { JsonLd } from "@/components/json-ld"
 import { ServiceAreasMapLazy } from "@/components/service-areas-map-lazy"
 import { TownLookup } from "@/components/town-lookup"
-import type { ContentDocument } from "@/lib/content"
-import { normalizeConversion } from "@/lib/content-conversion"
 import {
 	countyCoverageSummary,
 	coverageDependsOnAddress,
@@ -24,20 +22,22 @@ import {
 	breadcrumbJsonLd,
 	buildPageMetadata,
 	businessId,
+	collectionPageJsonLd,
 	serviceAreasJsonLd,
-	webPageJsonLd,
 } from "@/lib/seo"
 import { siteConfig } from "@/lib/site"
 
 const description =
-	"Map of Wade's coverage across Santa Cruz County. Selected Los Gatos, Saratoga, and Las Lomas addresses are also on the map."
+	"Santa Cruz County plumbing and septic coverage map, plus selected Los Gatos, Saratoga, and Las Lomas addresses. Call 831.225.4344."
+const pageTitle = "Santa Cruz County Service Areas"
 const pageHeading = "Plumbing & septic service areas"
 
 export const metadata: Metadata = buildPageMetadata({
-	title: "Plumbing & Septic Service Areas",
+	title: pageTitle,
 	description,
 	pathname: "/service-areas",
 	image: "/images/locations/santa-cruz-redwoods.webp",
+	eyebrow: "Local Coverage",
 })
 
 function countySection(county: ServiceAreaCounty) {
@@ -81,22 +81,18 @@ function TownList({
 }
 
 export default function ServiceAreasPage() {
-	const document: ContentDocument = {
-		title: "Plumbing & Septic Service Areas",
-		description,
-		slug: "service-areas",
-		content: "",
-		conversion: normalizeConversion(null, {
-			title: "Plumbing & Septic Service Areas",
-			description,
-			slug: "service-areas",
-			eyebrow: "Local Coverage",
-		}),
-	}
+	const townPages = serviceAreaLocations.map((location) => ({
+		name: location.name,
+		path: location.href,
+	}))
 
 	return (
 		<main id="main-content">
 			<ContentHero
+				breadcrumbs={[
+					{ href: "/" as Route, label: "Home" },
+					{ label: pageHeading },
+				]}
 				description={description}
 				eyebrow="Local coverage"
 				image="/images/locations/santa-cruz-redwoods.webp"
@@ -183,7 +179,12 @@ export default function ServiceAreasPage() {
 			/>
 			<JsonLd
 				data={[
-					webPageJsonLd(document),
+					collectionPageJsonLd({
+						name: pageTitle,
+						description,
+						pathname: "/service-areas",
+						items: townPages,
+					}),
 					breadcrumbJsonLd([
 						{ name: "Home", path: "/" },
 						{ name: pageHeading, path: "/service-areas" },

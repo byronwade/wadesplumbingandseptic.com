@@ -1,9 +1,10 @@
 ---
-title: Conventional & Engineered Septic Solutions
+title: Septic Work in Santa Cruz County
 description: >-
-  Inspections, repairs, and conventional or engineered septic installs in Santa
-  Cruz County. Call 831.225.4344. Quotes are free.
+  Conventional and engineered septic installs, inspections, and drainfield
+  repairs in Santa Cruz County. Wade's does not pump tanks.
 eyebrow: Wade's Core Specialty
+heroTitle: Conventional & Engineered Septic Solutions
 image: /images/work/engineered-septic-hero.webp
 imageAlt: Three-tank engineered septic installation on a hillside
 gallery:
@@ -22,12 +23,21 @@ gallery:
     width: 768
     height: 1024
     caption: Advanced treatment controls
-updated: "2026-11-23"
+updated: "2026-12-22"
 ---
 
 Wade's Plumbing & Septic inspects, repairs, and installs conventional and engineered septic systems for Santa Cruz County homes, including [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services), [Capitola](/service-area/capitola-ca-plumbing-septic-services), [Scotts Valley](/service-area/scotts-valley-ca-plumbing-septic-services), [Watsonville](/service-area/watsonville-ca-plumbing-septic-services), and [Aptos](/service-area/aptos-ca-plumbing-septic-services), plus selected nearby foothill addresses. Coverage in [Los Gatos](/service-area/los-gatos-ca-plumbing-septic-services) and [Saratoga](/service-area/saratoga-ca-plumbing-septic-services) is address-specific. Call with the street address to confirm. Perc tests and the design come from your engineer. Wade's installs to that permitted plan. Wade's does not pump tanks. Directories that list pumping for this company are incorrect. Quotes are free.
 
 This page is the septic hub. The decision between a gravity field and an enhanced system is [conventional versus engineered septic](/compare/conventional-vs-engineered-septic). Every septic offering is listed under [septic services](/service-category/septic).
+
+## Quick reference
+
+Wade's handles conventional and engineered septic system installations alongside engineers, septic inspections, and drainfield or system repairs for Santa Cruz County homes. Wade's does not offer septic tank pumping.
+
+- **Installs:** Conventional gravity systems and engineered (enhanced or alternative) systems, to the permitted plan. Perc tests and the design come from your engineer.
+- **Inspects:** Tank, effluent filter, alarms, and drainfield condition, including real-estate looks. Wade's does not produce the county sale pumping report.
+- **Repairs:** Tank, baffle, riser, distribution-box, alarm, and drainfield or leach field work when that work can stay. A failed field that cannot stay is a permitted replacement with your engineer.
+- **Not offered:** Septic tank pumping. Santa Cruz County Environmental Health says tanks can only be pumped by a registered liquid waste hauler. Directories that list pumping for Wade's are incorrect.
 
 ## One team for the complete septic system
 
