@@ -10,6 +10,11 @@ import {
 	glossaryTermPath,
 	groupTermsByLetter,
 } from "@/lib/glossary"
+import {
+	glossaryTermSetId,
+	glossaryWebPageId,
+	withGlossaryTermSetLinks,
+} from "@/lib/glossary/schema"
 import type {
 	GlossaryHub,
 	GlossaryTerm,
@@ -144,23 +149,29 @@ export function GlossaryTopicHub({
 					{
 						"@context": "https://schema.org",
 						"@type": "CollectionPage",
-						name: hub.title,
+						"@id": glossaryWebPageId(hubPath),
+						name: hub.metaTitle,
 						description: hub.description,
 						url: absoluteUrl(hubPath),
 						isPartOf: { "@id": websiteId },
 						about: { "@id": businessId },
+						publisher: { "@id": businessId },
+						mainEntity: { "@id": glossaryTermSetId(hub.topic) },
 					},
 					breadcrumbJsonLd(breadcrumbs),
-					definedTermSetJsonLd({
-						name: hub.title,
-						description: hub.description,
-						url: hubPath,
-						terms: terms.map((term) => ({
-							name: term.term,
-							description: term.shortDefinition,
-							url: glossaryTermPath(hub.topic, term.slug),
-						})),
-					}),
+					withGlossaryTermSetLinks(
+						definedTermSetJsonLd({
+							name: hub.title,
+							description: hub.description,
+							url: hubPath,
+							terms: terms.map((term) => ({
+								name: term.term,
+								description: term.shortDefinition,
+								url: glossaryTermPath(hub.topic, term.slug),
+							})),
+						}),
+						hub.topic,
+					),
 				]}
 			/>
 		</main>
