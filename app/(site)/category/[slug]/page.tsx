@@ -7,7 +7,10 @@ import { JsonLd } from "@/components/json-ld"
 import { getCollection, taxonomySlug } from "@/lib/content"
 import {
 	postCategoryAliases,
-	postCategoryDescriptions,
+	postCategoryArchiveDescription,
+	postCategoryArchiveImage,
+	postCategoryArchiveLabel,
+	postCategoryArchiveTitle,
 } from "@/lib/post-categories"
 import { getRelatedForTopic } from "@/lib/related-content"
 import {
@@ -39,6 +42,15 @@ async function postsForCategory(slug: string) {
 	})
 }
 
+function categoryCopy(slug: string, fallbackLabel: string) {
+	const label = postCategoryArchiveLabel(slug, fallbackLabel)
+	return {
+		label,
+		title: postCategoryArchiveTitle(slug, label),
+		description: postCategoryArchiveDescription(slug, label),
+	}
+}
+
 export async function generateMetadata({
 	params,
 }: {
@@ -49,15 +61,17 @@ export async function generateMetadata({
 
 	if (!posts.length) return {}
 
-	const label =
-		postCategoryAliases[slug]?.[0] ?? posts[0]?.category ?? "Expert Tips"
+	const { title, description } = categoryCopy(
+		slug,
+		posts[0]?.category ?? "Expert Tips",
+	)
 
 	return buildPageMetadata({
-		title: label,
-		description:
-			postCategoryDescriptions[slug] ??
-			`Santa Cruz County plumbing and septic articles in ${label}, written for local homeowners. Quotes are free.`,
+		title,
+		description,
 		pathname: `/category/${slug}`,
+		image: postCategoryArchiveImage,
+		eyebrow: "Expert Tips",
 	})
 }
 
@@ -69,20 +83,19 @@ async function getCategoryArchiveData(slug: string) {
 	const posts = await postsForCategory(slug)
 	if (!posts.length) return null
 
-	const label =
-		postCategoryAliases[slug]?.[0] ?? posts[0]?.category ?? "Expert Tips"
+	const copy = categoryCopy(slug, posts[0]?.category ?? "Expert Tips")
 	const related = await getRelatedForTopic(
 		{
-			label,
-			description: `Practical ${label.toLowerCase()} from Wade's field experience.`,
-			categories: postCategoryAliases[slug] ?? [label],
-			keywords: [label, slug.replaceAll("-", " ")],
+			label: copy.label,
+			description: copy.description,
+			categories: postCategoryAliases[slug] ?? [copy.label],
+			keywords: [copy.label, slug.replaceAll("-", " ")],
 			excludeSlugs: posts.map((post) => post.slug),
 		},
 		{ posts: 3, services: 3 },
 	)
 
-	return { posts, label, related }
+	return { posts, related, ...copy }
 }
 
 async function CategoryArchive({
@@ -99,24 +112,23 @@ async function CategoryArchive({
 	const data = await getCategoryArchiveData(slug)
 	if (!data) return null
 
-	const description = `Practical ${data.label.toLowerCase()} from Wade's field experience.`
 	const pathname = `/category/${slug}`
 
 	return (
 		<>
 			<ArticleArchive
-				description={description}
+				description={data.description}
 				pathname={pathname}
 				posts={data.posts}
 				related={data.related}
 				searchParams={searchParams}
-				title={data.label}
+				title={data.title}
 			/>
 			<JsonLd
 				data={[
 					collectionPageJsonLd({
-						name: data.label,
-						description,
+						name: data.title,
+						description: data.description,
 						pathname,
 						items: data.posts.map((post) => ({
 							name: post.title,
@@ -126,7 +138,7 @@ async function CategoryArchive({
 					breadcrumbJsonLd([
 						{ name: "Home", path: "/" },
 						{ name: "Expert Tips", path: "/expert-tips" },
-						{ name: data.label, path: pathname },
+						{ name: data.title, path: pathname },
 					]),
 				]}
 			/>
