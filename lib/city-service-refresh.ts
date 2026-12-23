@@ -1157,6 +1157,24 @@ Former cabins along Highway 9 often run full-time households on small tanks, wit
 			src.countyPermit,
 			src.sccsd,
 		],
+		faq: [
+			{
+				question: "How often should a Ben Lomond septic system be inspected?",
+				answer:
+					"EPA homeowner guidance is a professional inspection at least every three years for a typical household system, and generally once a year for systems with pumps. Former cabins along Highway 9 that now run full-time often sit on small tanks with buried lids, so a look at the tank, baffles, filter, and risers is the practical interval. Santa Cruz County Environmental Health recommends pumping every 5 to 10 years by a county registered liquid waste hauler. Wade's inspects tanks, services filters, and adds risers. Wade's does not pump septic tanks. Quotes are free.",
+			},
+			{
+				question:
+					"Do I need a permit to service a Ben Lomond septic tank, filter, or riser?",
+				answer:
+					"Not for minor maintenance. County Environmental Health lists replacement of sanitary tees, effluent filters, and lids as work that does not need a sewage disposal permit. Risers that bring buried lids to grade, filter cleaning, and pump or alarm checks are that class of work. A cracked tank or a failed field is a different job and needs a permit. Perc tests and the design come from your engineer. Wade's inspects tanks, services filters, and installs to the permitted plan. Wade's does not pump septic tanks. Quotes are free.",
+			},
+			{
+				question: "Does Wade's pump septic tanks in Ben Lomond?",
+				answer:
+					"No. Emptying the tank is done by a county registered liquid waste hauler. Environmental Health publishes a list of permitted pumper companies. Wade's inspects tanks, services filters and baffles, and installs to the permitted plan. Wade's does not pump septic tanks. Quotes are free.",
+			},
+		],
 		metaDescription:
 			"Septic inspection and filter care for Ben Lomond homes on the San Lorenzo. We do not pump tanks. Quotes are free. Call 831.225.4344.",
 		relatedGuides: [
@@ -1180,6 +1198,25 @@ County Environmental Health lists replacement of sanitary tees, effluent filters
 			src.owtsRepair,
 			src.countyPermit,
 			src.sccsd,
+		],
+		faq: [
+			{
+				question: "How often should a Felton septic system be inspected?",
+				answer:
+					"EPA homeowner guidance is a professional inspection at least every three years for a typical household system, and generally once a year for systems with pumps. Hillside lots up Zayante, Lompico, and Felton Empire roads often hide tanks under redwood duff, so risers, lids, baffles, and effluent filters are the first things to check. Emptying is a separate visit by a county registered liquid waste hauler. Wade's inspects tanks, cleans and replaces effluent filters, and adds risers. Wade's does not pump septic tanks. Quotes are free.",
+			},
+			{
+				question:
+					"What septic work in Felton is minor maintenance versus a permitted repair?",
+				answer:
+					"County Environmental Health lists replacement of sanitary tees, effluent filters, and lids as minor maintenance that does not need a sewage disposal permit. Risers make the next inspection and the hauler's visit possible without digging. A failed tank or field is a different job and needs a permit. County Environmental Health also says not to drive over, build over, or dig into the leach field, and to plant grass or shallow rooted plants instead of trees. Wade's does not pump septic tanks. Quotes are free.",
+			},
+			{
+				question:
+					"Does septic inspection and filter care include pumping in Felton?",
+				answer:
+					"No. Emptying the tank is a separate visit by a county registered liquid waste hauler. The Santa Cruz County Sanitation District does not collect sewer here, so onsite wastewater is the normal setup. Wade's inspects tanks, services filters and baffles, and adds risers. Wade's does not pump septic tanks. Quotes are free.",
+			},
 		],
 		metaDescription:
 			"Septic inspection and filter care for Felton hillside and river-flat homes. We do not pump tanks. Quotes are free. Call 831.225.4344.",
@@ -1207,6 +1244,25 @@ County Environmental Health lists pumps, valves, lids, risers, and electrical pa
 			src.slvwdHistory,
 			src.csa07,
 		],
+		faq: [
+			{
+				question:
+					"How often should a Boulder Creek septic system with a pump be inspected?",
+				answer:
+					"EPA homeowner guidance is generally a yearly inspection when the system has pumps. Lots outside Bear Creek Estates and County Public Works CSA 07 stay on a tank and drainfield, often with a pump and alarm to move effluent uphill. After a storm or outage, an alarm usually means the pump tank is high. Cut water use and have the pump, floats, and wiring checked. Emptying is done by a county registered liquid waste hauler. Wade's does not pump septic tanks. Quotes are free.",
+			},
+			{
+				question:
+					"Do I need a permit to service a Boulder Creek septic pump, alarm, or riser?",
+				answer:
+					"Not for minor maintenance. County Environmental Health lists pumps, valves, lids, risers, and electrical parts as work that does not need a sewage disposal permit. A failing tank or field must be fixed under a County Environmental Health permit. Owners of enhanced treatment or alternative dispersal systems must contract with an approved Onsite System Service Provider. Do not assume the installer is also that provider. Wade's does not pump septic tanks. Quotes are free.",
+			},
+			{
+				question: "Does Wade's pump septic tanks in Boulder Creek?",
+				answer:
+					"No. Emptying the tank is done by a county registered liquid waste hauler. Environmental Health publishes a list of permitted pumper companies. Wade's inspects tanks, filters, baffles, pumps, and alarms. Wade's does not pump septic tanks. Quotes are free.",
+			},
+		],
 		metaDescription:
 			"Septic inspection and filter care for Boulder Creek pump and alarm systems. We do not pump tanks. Quotes are free. Call 831.225.4344.",
 		relatedGuides: septicCareGuides,
@@ -1228,6 +1284,25 @@ County Environmental Health requires owners of enhanced treatment or alternative
 			src.slvwdAbout,
 			src.deirUtilities,
 			src.sccsd,
+		],
+		faq: [
+			{
+				question:
+					"How often should a Bonny Doon well-and-septic system be inspected?",
+				answer:
+					"EPA homeowner guidance is a professional inspection at least every three years for a typical household system, and generally once a year for systems with pumps. Most Bonny Doon parcels pair a private well with a tank and drainfield on the same lot, so a healthy field protects the water source as well as the house. Emptying is done by a county registered liquid waste hauler. Wade's inspects tanks and filters. Wade's does not pump septic tanks. Quotes are free.",
+			},
+			{
+				question:
+					"What septic work in Bonny Doon is minor maintenance versus a permitted repair?",
+				answer:
+					"County Environmental Health lists replacement of sanitary tees, effluent filters, and lids as minor maintenance that does not need a sewage disposal permit. Risers help on long driveways where a hauler needs a clear lid. A failed tank or field needs a permit. Owners of enhanced treatment or alternative dispersal systems, including many CZU rebuilds, must contract with an approved Onsite System Service Provider. Do not assume the installer is also that provider. Wade's inspects tanks and filters and installs to the permitted plan. Wade's does not pump septic tanks. Quotes are free.",
+			},
+			{
+				question: "Does Wade's pump septic tanks in Bonny Doon?",
+				answer:
+					"No. Emptying the tank is done by a county registered liquid waste hauler. Environmental Health publishes a list of permitted pumper companies. Wade's inspects tanks, baffles, filters, and risers. Wade's does not pump septic tanks. Quotes are free.",
+			},
 		],
 		metaDescription:
 			"Septic inspection and filter care for Bonny Doon well-and-septic parcels. We do not pump tanks. Quotes are free. Call 831.225.4344.",
@@ -1255,6 +1330,26 @@ County Environmental Health treats an additional tank or system for an accessory
 			src.svwd,
 			src.slvwdRules,
 			src.sccsd,
+		],
+		faq: [
+			{
+				question:
+					"Is my Scotts Valley home on sewer or septic, and how often should a remaining tank be inspected?",
+				answer:
+					"Much of the core connects to city sewer. Parcels toward Pasatiempo, the north end of town, or roads climbing toward Mount Hermon may still use onsite wastewater. A sewered neighbor does not mean your lot is sewered. Check your sewer bill, look for a tank lid or riser, and look up the parcel in County Environmental Health files. EPA homeowner guidance is a professional inspection at least every three years for a typical household system. Wade's inspects remaining tanks, baffles, and filters. Wade's does not pump septic tanks. Quotes are free.",
+			},
+			{
+				question:
+					"Can I add an ADU to a Scotts Valley home on septic as minor maintenance?",
+				answer:
+					"No. County Environmental Health treats an additional tank or system for an accessory dwelling unit, extra bedrooms, or more than 500 added square feet as an upgrade that must meet current standards. Repair standards only cover a one time addition of up to 500 square feet with no new bedrooms. Replacement of sanitary tees, effluent filters, and lids is minor maintenance that does not need a sewage disposal permit. Remaining hillside tanks are permitted through County Environmental Health, not the city sewer plant. Wade's does not pump septic tanks. Quotes are free.",
+			},
+			{
+				question:
+					"What septic report is needed to sell a Scotts Valley home on septic?",
+				answer:
+					"County Environmental Health's Rural Real Estate Sales page covers remaining tanks at transfer. Homes on public sewer are exempt. If the report finds a failure, the seller repairs it under a county permit before sale, or buyer and seller file a Transfer of Responsibility. The buyer then applies for the repair permit within 30 days of close and finishes the work within 90 days of close. Wade's inspects remaining tanks. Wade's does not pump septic tanks. Quotes are free.",
+			},
 		],
 		metaDescription:
 			"Septic inspection and filter care for remaining Scotts Valley septic lots. We do not pump tanks. Quotes are free. Call 831.225.4344.",

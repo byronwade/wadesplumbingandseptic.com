@@ -5,6 +5,7 @@ import { notFound } from "next/navigation"
 import { Check } from "@/components/icons"
 
 import { AnswerFirst } from "@/components/answer-first"
+import { CompactBusinessFacts } from "@/components/business-facts"
 import { CallButton } from "@/components/call-button"
 import { ContactCta } from "@/components/contact-cta"
 import { FreeQuoteButton } from "@/components/free-quote-button"
@@ -29,12 +30,14 @@ import { gbpServiceType } from "@/lib/gbp-services"
 import { cityServiceImageAlt } from "@/lib/page-image-alts"
 import { getServiceImage } from "@/lib/service-images"
 import {
+	absoluteUrl,
 	breadcrumbJsonLd,
 	buildPageMetadata,
 	businessId,
 	openingHoursJsonLd,
 	serviceAreaPlaceJsonLd,
 	serviceFaqJsonLd,
+	websiteId,
 } from "@/lib/seo"
 import { coverageDependsOnAddress } from "@/lib/service-areas"
 import { siteConfig } from "@/lib/site"
@@ -64,11 +67,16 @@ export async function generateMetadata({
 	const description =
 		page.metaDescription?.trim() ||
 		`${page.serviceTitle} for ${location.name} homes.${septicNote} ${issue}. Quotes are free. Call 831.225.4344.`
+	const serviceDoc = await getDocument("services", service)
+	const image = getServiceImage(
+		serviceDoc?.category,
+		serviceDoc?.image ?? "/images/locations/santa-cruz-plumber.webp",
+	)
 	return buildPageMetadata({
 		title: `${page.serviceTitle} in ${location.name}, CA`,
 		description,
 		pathname: cityServicePath(city, service),
-		image: "/images/locations/santa-cruz-plumber.webp",
+		image,
 	})
 }
 
@@ -95,13 +103,22 @@ export default async function CityServicePage({
 	const pathname = cityServicePath(city, service)
 
 	const hours = openingHoursJsonLd()
+	const pageUrl = `${siteConfig.url}${pathname}`
+	const pageName = `${page.serviceTitle} in ${location.name}`
+	const issue = page.commonIssues[0]!.replace(/\.$/, "")
+	const septicNote = isSepticWork(page.serviceTitle)
+		? " We do not pump tanks."
+		: ""
+	const pageDescription =
+		page.metaDescription?.trim() ||
+		`${page.serviceTitle} for ${location.name} homes.${septicNote} ${issue}. Quotes are free. Call 831.225.4344.`
 	const schema = {
 		"@context": "https://schema.org",
 		"@type": "Service",
-		"@id": `${siteConfig.url}${pathname}#service`,
-		name: `${page.serviceTitle} in ${location.name}`,
+		"@id": `${pageUrl}#service`,
+		name: pageName,
 		description: page.localAngle,
-		url: `${siteConfig.url}${pathname}`,
+		url: pageUrl,
 		serviceType: gbpServiceType(page.serviceSlug, page.serviceTitle),
 		areaServed: serviceAreaPlaceJsonLd(location),
 		provider: {
@@ -119,6 +136,21 @@ export default async function CityServicePage({
 			},
 		},
 	}
+	const webPage = {
+		"@context": "https://schema.org",
+		"@type": "WebPage",
+		"@id": `${pageUrl}#webpage`,
+		url: pageUrl,
+		name: pageName,
+		description: pageDescription,
+		isPartOf: { "@id": websiteId },
+		about: { "@id": businessId },
+		mainEntity: { "@id": `${pageUrl}#service` },
+		primaryImageOfPage: {
+			"@type": "ImageObject",
+			url: absoluteUrl(image),
+		},
+	}
 
 	const faqs = cityServiceFaqs(
 		page.serviceTitle,
@@ -130,6 +162,7 @@ export default async function CityServicePage({
 	)
 	const faqSchema = serviceFaqJsonLd(faqs)
 	const jsonLd = [
+		webPage,
 		schema,
 		breadcrumbJsonLd([
 			{ name: "Home", path: "/" },
@@ -173,6 +206,13 @@ export default async function CityServicePage({
 				place={`${location.name}, ${location.county}`}
 				work={page.serviceTitle.toLowerCase()}
 			/>
+
+			<section
+				aria-labelledby="service-facts-heading"
+				className="border-border bg-card border-b"
+			>
+				<CompactBusinessFacts />
+			</section>
 
 			<section className="container-shell section-y" id="local-context">
 				<div className="mx-auto max-w-3xl">
