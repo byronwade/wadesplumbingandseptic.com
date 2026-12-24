@@ -65,10 +65,10 @@ function readStashedJsonLd(id: string): string {
  */
 export function JsonLdInsert({ id }: { id: string }) {
 	const pathname = usePathname()
-	const html = readStashedJsonLd(id)
 	const key = `${pathname}:${id}`
 
 	useServerInsertedHTML(() => {
+		const html = readStashedJsonLd(id)
 		if (!html || alreadyFlushed(key)) return null
 		return (
 			<script

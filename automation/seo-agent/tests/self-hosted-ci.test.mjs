@@ -24,10 +24,7 @@ test("self-hosted workflow is credential-free, pinned, and offline-only", () => 
 	assert.match(workflow, /workflow_dispatch:/);
 	assert.match(workflow, /push:/);
 	assert.doesNotMatch(workflow, /pull_request(?:_target)?:/);
-	assert.match(
-		workflow,
-		/runs-on: \[self-hosted, linux, x64, wades-seo-offline\]/,
-	);
+	assert.match(workflow, /runs-on: \[self-hosted, x64, wades-seo-offline\]/);
 	assert.match(
 		workflow,
 		/actions\/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6\.1\.0/,
@@ -35,7 +32,20 @@ test("self-hosted workflow is credential-free, pinned, and offline-only", () => 
 	assert.match(workflow, /persist-credentials: false/);
 	assert.match(
 		workflow,
+		/node automation\/seo-agent\/scripts\/select-approved-node\.mjs/,
+	);
+	const selectNode = readFileSync(
+		resolve(root, "automation/seo-agent/scripts/select-approved-node.mjs"),
+		"utf8",
+	);
+	assert.match(
+		selectNode,
 		/\/home\/bcw19\/actions-runner-wades\/externals\/node24\/bin/,
+	);
+	assert.match(selectNode, /externals.*node24.*bin/);
+	assert.match(
+		workflow,
+		/node automation\/seo-agent\/scripts\/run-offline-verification\.mjs/,
 	);
 	assert.match(
 		workflow,
@@ -58,23 +68,24 @@ test("self-hosted workflow is credential-free, pinned, and offline-only", () => 
 	assert.equal(typeof rootPackage.scripts?.["seo-agent:verify"], "string");
 	assert.equal(typeof rootPackage.scripts?.["verify:all"], "string");
 	assert.equal(typeof rootPackage.scripts?.["verify:completion"], "string");
-	assert.match(workflow, /npm run verify:all/);
 	assert.match(rootVerification, /"control-plane"/);
 	assert.match(rootVerification, /"seo-agent:control-plane"/);
-	assert.match(workflow, /verification_exit="\$\{PIPESTATUS\[0\]\}"/);
-	assert.match(workflow, /--exit-code="\$verification_exit"/);
-	assert.match(
-		workflow,
-		/--duration-seconds="\$\(\(finished_at - started_at\)\)"/,
+	const runOffline = readFileSync(
+		resolve(root, "automation/seo-agent/scripts/run-offline-verification.mjs"),
+		"utf8",
 	);
-	assert.match(workflow, /exit "\$verification_exit"/);
+	assert.match(runOffline, /npm run verify:all/);
+	assert.match(runOffline, /--verification-command=npm run verify:all/);
+	assert.match(runOffline, /--exit-code=/);
+	assert.match(runOffline, /--duration-seconds=/);
+	assert.match(runOffline, /process\.exit\(verificationExit\)/);
+	assert.doesNotMatch(workflow, /shell: bash/);
 	assert.match(workflow, /artifacts\/verification\/\*\*/);
 	assert.match(workflow, /SEO_AGENT_OFFLINE_CI: "true"/);
 	assert.doesNotMatch(workflow, /secrets\./);
 	assert.doesNotMatch(workflow, /npm run (eve:deploy|eve:dev|live:probe)/);
 	assert.deepEqual(policy.runner_labels, [
 		"self-hosted",
-		"linux",
 		"x64",
 		"wades-seo-offline",
 	]);
