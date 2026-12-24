@@ -25,6 +25,7 @@ import {
 	serviceJsonLd,
 	servicePageBreadcrumbs,
 } from "@/lib/seo"
+import { serviceOfferingWebPageJsonLd } from "@/lib/service-page-schema"
 import { siteConfig } from "@/lib/site"
 
 export function ServiceLandingPage({
@@ -104,6 +105,7 @@ export function ServiceLandingPage({
 			<ContentConversionCta conversion={service.conversion} />
 			<JsonLd
 				data={[
+					serviceOfferingWebPageJsonLd(service),
 					serviceJsonLd(service),
 					...(faqSchema ? [faqSchema] : []),
 					breadcrumbJsonLd(breadcrumbs),

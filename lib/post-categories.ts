@@ -25,3 +25,41 @@ export const postCategoryDescriptions: Record<string, string> = {
 	"septic-maintenance":
 		"Septic maintenance guidance for Santa Cruz County homes. Inspections, drainfield care, and what Wade's does not pump. Quotes are free.",
 }
+
+/**
+ * Local SERP titles for category archives. `documentTitle` appends the brand
+ * when the combined length stays within TITLE_MAX; longer titles stand alone.
+ */
+export const postCategoryTitles: Record<string, string> = {
+	"septic-issues-in-santa-cruz-county": "Septic Guidance in Santa Cruz County",
+	"diy-projects": "DIY Projects in Santa Cruz County",
+	"plumbing-tips": "Plumbing Tips in Santa Cruz County",
+	"septic-maintenance": "Septic Maintenance in Santa Cruz County",
+}
+
+/** Hero and Open Graph image shared with the Expert Tips index. */
+export const postCategoryArchiveImage = "/images/team/byron-working.webp"
+
+export function postCategoryArchiveLabel(
+	slug: string,
+	fallbackLabel: string,
+): string {
+	return postCategoryAliases[slug]?.[0] ?? fallbackLabel
+}
+
+export function postCategoryArchiveTitle(slug: string, label: string): string {
+	const titled = postCategoryTitles[slug]
+	if (titled) return titled
+	if (/santa cruz county/i.test(label)) return label
+	return `${label} in Santa Cruz County`
+}
+
+export function postCategoryArchiveDescription(
+	slug: string,
+	label: string,
+): string {
+	return (
+		postCategoryDescriptions[slug] ??
+		`Santa Cruz County plumbing and septic articles in ${label}, written for local homeowners. Quotes are free.`
+	)
+}

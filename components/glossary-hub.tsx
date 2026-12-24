@@ -11,8 +11,7 @@ import {
 	groupTermsByLetter,
 } from "@/lib/glossary"
 import {
-	glossaryTermSetId,
-	glossaryWebPageId,
+	glossaryHubCollectionJsonLd,
 	withGlossaryTermSetLinks,
 } from "@/lib/glossary/schema"
 import type {
@@ -20,13 +19,7 @@ import type {
 	GlossaryTerm,
 	GlossaryTopic,
 } from "@/lib/glossary/types"
-import {
-	absoluteUrl,
-	breadcrumbJsonLd,
-	businessId,
-	definedTermSetJsonLd,
-	websiteId,
-} from "@/lib/seo"
+import { breadcrumbJsonLd, definedTermSetJsonLd } from "@/lib/seo"
 import { cn } from "@/lib/utils"
 
 export function GlossaryTopicHub({
@@ -146,18 +139,15 @@ export function GlossaryTopicHub({
 
 			<JsonLd
 				data={[
-					{
-						"@context": "https://schema.org",
-						"@type": "CollectionPage",
-						"@id": glossaryWebPageId(hubPath),
+					glossaryHubCollectionJsonLd({
 						name: hub.metaTitle,
 						description: hub.description,
-						url: absoluteUrl(hubPath),
-						isPartOf: { "@id": websiteId },
-						about: { "@id": businessId },
-						publisher: { "@id": businessId },
-						mainEntity: { "@id": glossaryTermSetId(hub.topic) },
-					},
+						topic: hub.topic,
+						terms: terms.map((term) => ({
+							name: term.term,
+							path: glossaryTermPath(hub.topic, term.slug),
+						})),
+					}),
 					breadcrumbJsonLd(breadcrumbs),
 					withGlossaryTermSetLinks(
 						definedTermSetJsonLd({
