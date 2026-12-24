@@ -5,10 +5,12 @@ This repo intentionally **does not use GitHub-hosted runners**
 
 All workflows in `.github/workflows/` target local runner labels:
 
-| Pool    | Labels                                          | Used by                                 |
-| ------- | ----------------------------------------------- | --------------------------------------- |
-| CI      | `self-hosted, linux, x64, wades, wades-ci`      | lint, typecheck, format, build, content |
-| Quality | `self-hosted, linux, x64, wades, wades-quality` | lighthouse, shadscan, npm audit         |
+| Pool    | Labels                                   | Used by                                 |
+| ------- | ---------------------------------------- | --------------------------------------- |
+| CI      | `self-hosted, x64, wades, wades-ci`      | lint, typecheck, format, build, content |
+| Quality | `self-hosted, x64, wades, wades-quality` | lighthouse, shadscan, npm audit         |
+
+Workflows omit the OS label (`linux` / `windows`) so a native Windows x64 runner and a Linux x64 runner can both pick up the same jobs. Keep the `self-hosted` label. Never use GitHub-hosted labels.
 
 ## Quick start (Docker fleet)
 

@@ -1,7 +1,11 @@
+import { cpus as osCpus } from "node:os"
+
 import type { NextConfig } from "next"
 
 import { siteRedirects } from "./config/redirects"
 import { CONTENT_SECURITY_POLICY } from "./lib/security-headers"
+
+const staticWorkers = Math.min(4, Math.max(1, osCpus().length - 1))
 
 const nextConfig: NextConfig = {
 	cacheComponents: true,
@@ -9,6 +13,11 @@ const nextConfig: NextConfig = {
 	poweredByHeader: false,
 	compress: true,
 	experimental: {
+		// Default is os.cpus().length - 1. A 32-core Windows runner then
+		// prerenders with 31 workers, hits the 60s page timeout, and retries
+		// HTML without JSON-LD. Cap workers so prerender stays sequential enough.
+		cpus: staticWorkers,
+		staticGenerationMaxConcurrency: 4,
 		turbopackFileSystemCacheForBuild: true,
 		optimizePackageImports: [
 			"@phosphor-icons/react",
