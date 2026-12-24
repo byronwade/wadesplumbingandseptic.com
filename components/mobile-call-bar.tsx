@@ -21,23 +21,23 @@ export function MobileCallBar() {
 			className="mobile-call-bar bg-ink text-on-dark @container sticky bottom-0 z-40 pt-2 pb-[calc(0.5rem+env(safe-area-inset-bottom))] shadow-[var(--hairline-top)] lg:hidden print:hidden"
 		>
 			<div className="container-shell flex flex-col gap-1.5">
-				<div className="flex items-center gap-2">
-					<BrandMark className="size-9 shrink-0" loading="lazy" size={36} />
-					<div className="grid min-w-0 flex-1 grid-cols-1 gap-2 min-[22.5rem]:grid-cols-2">
-						<CallButton
-							className="w-full px-3 min-[22.5rem]:px-4"
-							desktopLabel={`Call ${contactInfo.phoneDisplay}`}
-							size="lg"
-						/>
-						<FreeQuoteButton
-							className="w-full px-3 text-[0.9375rem] leading-tight min-[22.5rem]:px-4"
-							size="lg"
-							variant="inverse"
-						/>
-					</div>
+				<div className="grid min-w-0 grid-cols-1 gap-2 min-[22.5rem]:grid-cols-2">
+					<CallButton
+						className="w-full px-3 min-[22.5rem]:px-4"
+						desktopLabel={`Call ${contactInfo.phoneDisplay}`}
+						size="lg"
+					/>
+					<FreeQuoteButton
+						className="w-full px-3 text-[0.9375rem] leading-tight min-[22.5rem]:px-4"
+						size="lg"
+						variant="inverse"
+					/>
 				</div>
 				<p className="text-on-dark-subtle min-h-[2lh] text-center text-xs leading-4 max-[22.5rem]:sr-only max-[22.5rem]:min-h-0">
-					<OfficeHoursStatus className="justify-center" />
+					<span className="inline-flex items-center justify-center gap-2">
+						<BrandMark className="size-5 shrink-0" loading="lazy" size={20} />
+						<OfficeHoursStatus className="justify-center" />
+					</span>
 				</p>
 			</div>
 		</nav>

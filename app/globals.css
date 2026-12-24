@@ -554,7 +554,8 @@
 		padding: 0 min(0.625rem, 10px);
 		border: 1px solid var(--border);
 		border-radius: 999px;
-		background: var(--background);
+		background: var(--sunken);
+		color: var(--foreground);
 		font-size: 0.75rem;
 		font-weight: 600;
 		letter-spacing: -0.01em;
@@ -996,14 +997,20 @@
 		box-shadow: var(--hairline-top);
 	}
 
-	/* Warm Paper band on the dark canvas. Remaps type and copper for cream. */
+	/* Warm Paper band on the dark canvas. Remaps type, fills, and copper. */
 	.surface-paper {
+		--background: var(--paper);
 		--foreground: oklch(0.224 0.014 72);
+		--card: oklch(0.9915 0.0035 84.6);
 		--card-foreground: var(--foreground);
+		--popover: var(--card);
+		--popover-foreground: var(--foreground);
+		--muted: var(--sand);
 		--muted-foreground: oklch(0.4 0.012 72);
+		--secondary: var(--sand);
+		--secondary-foreground: var(--foreground);
 		--prose-body: oklch(0.33 0.012 72);
 		--inline-link: var(--foreground);
-		--card: oklch(0.9915 0.0035 84.6);
 		--primary: var(--copper-deep);
 		--primary-foreground: oklch(0.985 0.006 84.6);
 		--primary-hover: oklch(0.47 0.11 50);
@@ -1019,12 +1026,18 @@
 	}
 
 	.surface-sand {
+		--background: var(--sand);
 		--foreground: oklch(0.224 0.014 72);
+		--card: var(--paper);
 		--card-foreground: var(--foreground);
+		--popover: var(--card);
+		--popover-foreground: var(--foreground);
+		--muted: oklch(0.91 0.012 84);
 		--muted-foreground: oklch(0.4 0.012 72);
+		--secondary: var(--paper);
+		--secondary-foreground: var(--foreground);
 		--prose-body: oklch(0.33 0.012 72);
 		--inline-link: var(--foreground);
-		--card: var(--paper);
 		--primary: var(--copper-deep);
 		--primary-foreground: oklch(0.985 0.006 84.6);
 		--primary-hover: oklch(0.47 0.11 50);
@@ -1281,8 +1294,12 @@
 		}
 
 		.proof-bar > li {
-			padding: 0 1.5rem 0 0;
+			padding: 0 1.25rem;
 			box-shadow: inset -1px 0 0 0 oklch(0.224 0.014 72 / 0.12);
+		}
+
+		.proof-bar > li:first-child {
+			padding-left: 0;
 		}
 
 		.proof-bar > li:last-child {
@@ -2184,6 +2201,14 @@
 		letter-spacing: -0.02em;
 		line-height: 1.15;
 		color: var(--on-dark);
+		overflow-wrap: anywhere;
+	}
+
+	.service-group-card-copy {
+		padding: 1rem 1.15rem 1.15rem;
+		color: var(--on-dark-muted);
+		font-size: 0.875rem;
+		line-height: 1.45;
 		overflow-wrap: anywhere;
 	}
 

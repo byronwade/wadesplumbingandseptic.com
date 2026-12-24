@@ -119,11 +119,9 @@ export function HomeBelowFold() {
 										/>
 										<div className="service-group-card-title">
 											<h3>{group.title}</h3>
-											<p className="text-on-dark-muted mt-2 text-sm font-normal tracking-normal">
-												{group.description}
-											</p>
 										</div>
 									</div>
+									<p className="service-group-card-copy">{group.description}</p>
 								</Link>
 							</article>
 						))}
