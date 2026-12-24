@@ -1,6 +1,7 @@
 import assert from "node:assert/strict"
 import fs from "node:fs"
 import path from "node:path"
+import { setTimeout as delay } from "node:timers/promises"
 
 import matter from "gray-matter"
 
@@ -194,17 +195,34 @@ function indexNowKeyFromPublic() {
 	return body === key ? key : null
 }
 
+const FETCH_CONCURRENCY = process.platform === "win32" ? 3 : 8
+const FETCH_ATTEMPTS = process.platform === "win32" ? 3 : 2
+
 async function fetchOnce(path: string, redirect: RequestRedirect = "manual") {
 	const url = path.startsWith("http")
 		? path
 		: `${origin}${path.startsWith("/") ? path : `/${path}`}`
-	const response = await fetch(url, { redirect })
+	const response = await fetch(url, {
+		redirect,
+		headers: { "accept-encoding": "identity" },
+	})
 	return {
 		url,
 		response,
 		body: await response.text(),
 		location: response.headers.get("location"),
 	}
+}
+
+async function fetchHtmlDocument(pathname: string) {
+	let fetched = await fetchOnce(pathname)
+	for (let attempt = 1; attempt < FETCH_ATTEMPTS; attempt++) {
+		if (fetched.response.status !== 200) return fetched
+		if (parseJsonLdScripts(fetched.body).length > 0) return fetched
+		await delay(250 * attempt)
+		fetched = await fetchOnce(pathname)
+	}
+	return fetched
 }
 
 /** Parse loc/lastmod from each <url> block so dates cannot leak across entries. */
@@ -941,7 +959,8 @@ async function main() {
 		}
 
 		const blocks = parseJsonLdScripts(body)
-		if (blocks.length === 0) issues.push(`${pathname}: no JSON-LD`)
+		if (blocks.length === 0)
+			issues.push(`${pathname}: no JSON-LD (${body.length} bytes)`)
 		issues.push(...jsonLdParseIssues(blocks, pathname))
 
 		for (const block of blocks) {
@@ -1390,7 +1409,9 @@ async function main() {
 		const localPath = pathname === "/" ? "/" : pathname
 		let fetched: Awaited<ReturnType<typeof fetchOnce>>
 		try {
-			fetched = await fetchOnce(localPath, "manual")
+			fetched = isHtmlPath(pathname)
+				? await fetchHtmlDocument(localPath)
+				: await fetchOnce(localPath, "manual")
 		} catch (error) {
 			issues.push(
 				`${pathname}: fetch failed (${error instanceof Error ? error.message : "unknown"})`,
@@ -1469,7 +1490,7 @@ async function main() {
 		noteTarget(htmlPathnameFromMarkdown(listed), "/llms.txt")
 	}
 
-	await mapPool(htmlEntries, 8, async (entry) => {
+	await mapPool(htmlEntries, FETCH_CONCURRENCY, async (entry) => {
 		const pathname = new URL(entry.loc).pathname
 		await loadPage(pathname === "/" ? "/" : pathname, true)
 	})
@@ -1477,7 +1498,7 @@ async function main() {
 	for (let round = 0; round < 4 && pending.size > 0; round++) {
 		const batch = [...pending].filter((pathname) => !pages.has(pathname))
 		pending.clear()
-		await mapPool(batch, 8, async (pathname) => {
+		await mapPool(batch, FETCH_CONCURRENCY, async (pathname) => {
 			await loadPage(pathname, false)
 		})
 	}
@@ -1508,7 +1529,7 @@ async function main() {
 		)
 	}
 
-	await mapPool([...assets], 8, async (pathname) => {
+	await mapPool([...assets], FETCH_CONCURRENCY, async (pathname) => {
 		if (pages.has(pathname) && pages.get(pathname)?.status === 200) return
 		const { response, body } = await fetchOnce(pathname, "manual")
 		if (response.status >= 300 && response.status < 400) {
