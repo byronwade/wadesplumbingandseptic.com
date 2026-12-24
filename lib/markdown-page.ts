@@ -47,6 +47,11 @@ import {
 	quickFactsMarkdown,
 } from "@/lib/quick-reference"
 import { quoteEmailConfigured } from "@/lib/quote-request"
+import {
+	COMPARE_HUB_PATH,
+	compareHub,
+	selectCompareGuides,
+} from "@/lib/compare-guides"
 import { crawlerDisallow } from "@/lib/robots"
 import {
 	coverageDependsOnAddress,
@@ -428,6 +433,24 @@ ${items}
 	return wrapPage("Expert Plumbing & Septic Tips", "/expert-tips", body)
 }
 
+async function markdownForCompare(): Promise<MarkdownPage> {
+	const guides = selectCompareGuides(await getCollection("pages"))
+	const items = guides
+		.map((guide) =>
+			listedLink(guide.title, `/${guide.slug}`, guide.description),
+		)
+		.join("\n")
+	const body = `${compareHub.description}
+
+${items}
+
+- [All services](/services)
+- [Company facts](${factsPagePath})
+- [Contact](/contact)
+`
+	return wrapPage(compareHub.title, COMPARE_HUB_PATH, body)
+}
+
 function markdownForLeaksAndLogic(): MarkdownPage {
 	const items = leaksAndLogicEpisodes
 		.map((episode) =>
@@ -473,11 +496,7 @@ async function markdownForServiceCategory(
 
 ${items}
 `
-	return wrapPage(
-		`${category.label} Services`,
-		`/service-category/${slug}`,
-		body,
-	)
+	return wrapPage(category.pageTitle, `/service-category/${slug}`, body)
 }
 
 async function markdownForPostCategory(
@@ -678,6 +697,7 @@ export async function markdownForPathname(
 			"All expert tips",
 		)
 	}
+	if (path === COMPARE_HUB_PATH) return markdownForCompare()
 	if (path === "/service-areas") return markdownForServiceAreas()
 	if (path === "/glossary") return markdownForGlossaryIndex()
 	if (path === "/glossary/plumbing") return markdownForGlossaryHub("plumbing")

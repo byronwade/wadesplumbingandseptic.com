@@ -37,7 +37,7 @@ export async function generateMetadata({
 	if (!category) return {}
 
 	return buildPageMetadata({
-		title: `${category.label} Services`,
+		title: category.pageTitle,
 		description: category.description,
 		pathname: `/service-category/${slug}`,
 		image: category.image,
@@ -145,7 +145,7 @@ export default async function ServiceCategoryPage({
 				imageAlt={data.category.label}
 				indexKind="service"
 				parent={{ href: "/services", label: "Services" }}
-				title={`${data.category.label} Services`}
+				title={data.category.pageTitle}
 				variant="index"
 			/>
 			<RankedCategoryArchive
@@ -162,7 +162,7 @@ export default async function ServiceCategoryPage({
 			<JsonLd
 				data={[
 					collectionPageJsonLd({
-						name: `${data.category.label} Services`,
+						name: data.category.pageTitle,
 						description: data.category.description,
 						pathname: `/service-category/${slug}`,
 						items: data.services.map((service) => ({
@@ -174,7 +174,7 @@ export default async function ServiceCategoryPage({
 						{ name: "Home", path: "/" },
 						{ name: "Services", path: "/services" },
 						{
-							name: `${data.category.label} Services`,
+							name: data.category.pageTitle,
 							path: `/service-category/${slug}`,
 						},
 					]),

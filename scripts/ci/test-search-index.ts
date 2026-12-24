@@ -49,6 +49,7 @@ async function main() {
 		"/services",
 		"/expert-tips",
 		"/leaks-and-logic",
+		"/compare",
 		"/service-area/aptos-ca-plumbing-septic-services",
 		"/glossary",
 	]) {
