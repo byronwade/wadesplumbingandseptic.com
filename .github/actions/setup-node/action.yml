@@ -15,6 +15,12 @@ runs:
       with:
         node-version: ${{ inputs.node-version }}
 
-    - name: Install dependencies
+    - name: Install dependencies (Windows)
+      if: runner.os == 'Windows'
+      shell: powershell
+      run: npm ci --prefer-offline --no-audit --fund=false
+
+    - name: Install dependencies (Unix)
+      if: runner.os != 'Windows'
       shell: bash
       run: npm ci --prefer-offline --no-audit --fund=false

@@ -273,9 +273,7 @@ const cityServiceTitles = cityServicePages.map((page) => {
 assertUnique(cityServiceTitles, "city-service title")
 
 for (const service of services) {
-	const slug = service.file
-		.replace(/^content\/services\//, "")
-		.replace(/\.md$/, "")
+	const slug = path.basename(service.file, ".md")
 	const tokens = slug.split("-").filter((part) => part.length >= 4)
 	assert.ok(
 		tokens.some((token) => service.title.toLowerCase().includes(token)),
