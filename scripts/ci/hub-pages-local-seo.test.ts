@@ -124,7 +124,10 @@ test("/service-areas.md twin uses the same Santa Cruz County hub title as HTML",
 		/wrapPage\("Plumbing & Septic Service Areas"/,
 	)
 
-	const pageSource = fs.readFileSync("app/(site)/service-areas/page.tsx", "utf8")
+	const pageSource = fs.readFileSync(
+		"app/(site)/service-areas/page.tsx",
+		"utf8",
+	)
 	assert.match(pageSource, /title: serviceAreasHub.title/)
 	assert.equal(serviceAreasHub.title, "Santa Cruz County Service Areas")
 	assert.equal(pageFrontmatter("service-areas").title, serviceAreasHub.title)
