@@ -5,8 +5,7 @@ import test from "node:test"
 import { setTimeout as delay } from "node:timers/promises"
 
 import {
-	isWindows,
-	killProcessTree,
+	killProcessTreeSync,
 	pickFreePort,
 	resolveNextBin,
 	resolveTsxCli,
@@ -30,23 +29,31 @@ test("pickFreePort returns a listen-able 127.0.0.1 port", async () => {
 	})
 })
 
-test("killProcessTree stops a child HTTP server", async () => {
+test("killProcessTreeSync stops a nested child HTTP server in the same session", async () => {
 	const port = await pickFreePort()
 	const child = spawn(
 		process.execPath,
 		[
 			"-e",
-			`require("node:http").createServer((req, res) => res.end("ok")).listen(${port}, "127.0.0.1")`,
+			`
+			const { spawn } = require("node:child_process")
+			spawn(
+				process.execPath,
+				["-e", "require('node:http').createServer((req, res) => res.end('ok')).listen(${port}, '127.0.0.1')"],
+				{ stdio: "ignore" },
+			)
+			setInterval(() => {}, 1e9)
+			`,
 		],
 		{
 			stdio: "ignore",
-			detached: !isWindows(),
+			detached: false,
 			windowsHide: true,
 		},
 	)
 	assert.ok(child.pid)
 	await waitForHttp(`http://127.0.0.1:${port}`, child, 10_000)
-	await killProcessTree(child.pid)
+	killProcessTreeSync(child.pid)
 	await delay(500)
 	let unreachable = false
 	try {

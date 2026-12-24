@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 import { spawn, spawnSync } from "node:child_process"
-import { existsSync } from "node:fs"
+import { existsSync, readFileSync } from "node:fs"
 import { createRequire } from "node:module"
 import { createServer } from "node:net"
 import { dirname, join } from "node:path"
@@ -72,8 +72,25 @@ export function pickFreePort(host = "127.0.0.1") {
 	})
 }
 
-export function killProcessTreeSync(pid) {
-	if (pid == null) return
+function linuxChildPids(pid) {
+	try {
+		const text = readFileSync(
+			`/proc/${pid}/task/${pid}/children`,
+			"utf8",
+		).trim()
+		if (!text) return []
+		return text
+			.split(/\s+/)
+			.map(Number)
+			.filter((child) => Number.isInteger(child) && child > 0)
+	} catch {
+		return []
+	}
+}
+
+export function killProcessTreeSync(pid, seen = new Set()) {
+	if (pid == null || seen.has(pid)) return
+	seen.add(pid)
 	if (isWindows()) {
 		spawnSync("taskkill", ["/pid", String(pid), "/T", "/F"], {
 			stdio: "ignore",
@@ -81,34 +98,30 @@ export function killProcessTreeSync(pid) {
 		})
 		return
 	}
+	for (const child of linuxChildPids(pid)) killProcessTreeSync(child, seen)
 	try {
-		process.kill(-pid, "SIGKILL")
+		process.kill(pid, "SIGKILL")
 	} catch {
-		try {
-			process.kill(pid, "SIGKILL")
-		} catch {
-			// already gone
-		}
+		// already gone
 	}
 }
 
 export async function killProcessTree(pid) {
-	if (pid == null) return
-	if (isWindows()) {
-		killProcessTreeSync(pid)
-		return
-	}
-	try {
-		process.kill(-pid, "SIGTERM")
-	} catch {
-		try {
-			process.kill(pid, "SIGTERM")
-		} catch {
-			return
-		}
-	}
-	await delay(1000)
 	killProcessTreeSync(pid)
+}
+
+export function installServerShutdown(getPid) {
+	const stop = () => killProcessTreeSync(getPid())
+	process.once("SIGINT", () => {
+		stop()
+		process.exit(130)
+	})
+	process.once("SIGTERM", () => {
+		stop()
+		process.exit(143)
+	})
+	process.on("exit", stop)
+	return stop
 }
 
 export async function waitForHttp(url, child, timeoutMs = 45_000) {
@@ -151,7 +164,9 @@ export async function startProductionServer({
 				HOSTNAME: host,
 			},
 			stdio: "inherit",
-			detached: !isWindows(),
+			// Stay in the job process group so GitHub Actions cancellation
+			// (SIGTERM/SIGKILL of the step) also stops next start and workers.
+			detached: false,
 			windowsHide: true,
 		},
 	)

@@ -4,7 +4,7 @@ import { join } from "node:path"
 
 import { ensureChromePath } from "./find-chrome.mjs"
 import {
-	killProcessTree,
+	installServerShutdown,
 	runNpmExec,
 	startProductionServer,
 } from "./local-production-server.mjs"
@@ -23,26 +23,7 @@ const maxTtfbMs = 500
 mkdirSync(outputDir, { recursive: true })
 const chromePath = ensureChromePath()
 const server = await startProductionServer()
-let shuttingDown = false
-
-async function shutdown() {
-	if (shuttingDown) return
-	shuttingDown = true
-	await killProcessTree(server.pid)
-}
-
-process.once("SIGINT", () => {
-	shutdown().then(
-		() => process.exit(130),
-		() => process.exit(130),
-	)
-})
-process.once("SIGTERM", () => {
-	shutdown().then(
-		() => process.exit(143),
-		() => process.exit(143),
-	)
-})
+const shutdown = installServerShutdown(() => server.pid)
 
 try {
 	console.log(`production server ready on ${server.url}`)
@@ -86,5 +67,5 @@ try {
 		process.exitCode = 1
 	}
 } finally {
-	await shutdown()
+	shutdown()
 }
