@@ -1,6 +1,6 @@
 import Link from "next/link"
 
-import { BrandMark } from "@/components/brand-mark"
+import { BrandLockup } from "@/components/brand-mark"
 import { DeferredHeaderNav } from "@/components/deferred-header-nav"
 import { HeaderToolbar } from "@/components/header-toolbar"
 import { OfficeHoursStatus } from "@/components/office-status"
@@ -8,16 +8,19 @@ import { siteConfig } from "@/lib/site"
 
 export function SiteHeader() {
 	return (
-		<header className="bg-ink text-on-dark sticky top-0 z-50 shadow-[0_1px_0_0_oklch(1_0_0/0.07)]">
-			<div className="bg-ink-soft hidden sm:block">
-				<div className="container-shell text-on-dark-muted flex items-center justify-between gap-4 py-2 text-xs font-semibold">
+		<header className="bg-ink text-on-dark sticky top-0 z-50 shadow-[var(--hairline-top),var(--chrome-rim)]">
+			<div className="bg-dark-0 hidden sm:block">
+				<div className="container-shell text-on-dark-muted flex items-center justify-between gap-4 py-1.5 text-xs font-medium">
 					<OfficeHoursStatus />
+					<p className="spec-nums hidden tracking-[0.04em] md:block">
+						CSLB #{siteConfig.licenseNumber}
+					</p>
 					<Link
 						prefetch={false}
 						className="hover:text-on-dark hidden max-w-md truncate transition-colors lg:inline"
 						href="/service-areas"
 					>
-						{siteConfig.serviceArea}
+						Ben Lomond · Santa Cruz County
 					</Link>
 				</div>
 			</div>
@@ -34,24 +37,16 @@ export function SiteHeader() {
 					<div className="@container min-w-0 flex-1 @min-[64rem]/header:@container-normal @min-[64rem]/header:flex-initial">
 						<Link
 							prefetch={false}
-							className="flex min-h-11 max-w-full items-center gap-2.5 sm:gap-3"
+							className="flex min-h-11 max-w-full items-center"
 							href="/"
 							aria-label="Wade's Plumbing & Septic home"
 						>
-							<BrandMark
-								className="size-10 shrink-0 rounded-md sm:size-11"
+							<BrandLockup
 								fetchPriority="low"
 								loading="eager"
 								size={44}
+								wordmarkClassName="@max-[7.5rem]:hidden @min-[64rem]/header:[&_span:first-child]:whitespace-nowrap"
 							/>
-							<span className="min-w-0 leading-none @max-[7.5rem]:hidden">
-								<span className="font-display text-on-dark block text-[0.9375rem] leading-tight font-semibold tracking-[-0.03em] sm:text-lg @min-[64rem]/header:whitespace-nowrap">
-									Wade&apos;s Plumbing
-								</span>
-								<span className="text-primary-bright mt-1 block text-xs leading-none font-medium">
-									&amp; Septic
-								</span>
-							</span>
 						</Link>
 					</div>
 

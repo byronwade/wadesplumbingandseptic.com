@@ -38,17 +38,17 @@ const img = hero.match(/<img\b[^>]*>/)?.[0] ?? ""
 
 assert.match(
 	hero,
-	/srcSet="[^"]*byron-working\.webp[^"]*"/,
+	/srcSet="[^"]*hero-desktop\.webp[^"]*"/,
 	`Desktop hero needs the landscape WebP: ${hero}`,
 )
 assert.match(
 	hero,
-	/srcSet="[^"]*byron-working\.avif[^"]*"/,
+	/srcSet="[^"]*hero-desktop\.avif[^"]*"/,
 	`Desktop hero needs the landscape AVIF: ${hero}`,
 )
 assert.match(
 	img,
-	/src="[^"]*engineered-septic-hero-portrait\.webp[^"]*"/,
+	/src="[^"]*hero-mobile\.webp[^"]*"/,
 	`Mobile hero <img> needs the portrait photo: ${img}`,
 )
 assert.match(img, /loading="eager"/, `Hero <img> must not lazy-load: ${img}`)
@@ -64,12 +64,12 @@ assert.match(
 )
 assert.match(
 	hero,
-	/rel="preload"[^>]*href="[^"]*engineered-septic-hero-portrait\.avif/,
+	/rel="preload"[^>]*href="[^"]*hero-mobile\.avif/,
 	`Homepage hero must preload the mobile LCP AVIF: ${hero}`,
 )
 assert.match(
 	hero,
-	/srcSet="[^"]*engineered-septic-hero-portrait\.avif/,
+	/srcSet="[^"]*hero-mobile\.avif/,
 	`Homepage hero must offer a mobile AVIF source: ${hero}`,
 )
 
@@ -79,11 +79,11 @@ function publicFile(src: string) {
 }
 
 assert.ok(
-	existsSync(publicFile("/images/work/engineered-septic-hero-portrait.avif")),
+	existsSync(publicFile("/images/work/hero-mobile.avif")),
 	"missing homepage mobile LCP AVIF",
 )
 assert.ok(
-	existsSync(publicFile("/images/team/byron-working.avif")),
+	existsSync(publicFile("/images/work/hero-desktop.avif")),
 	"missing homepage desktop LCP AVIF",
 )
 
@@ -202,7 +202,7 @@ assert.doesNotMatch(
 	/from ["']next\/image["']/,
 	"Header mark must stay a native img so next/image is not in the first-load JS",
 )
-assert.match(headerSource, /BrandMark/)
+assert.match(headerSource, /BrandLockup|BrandMark/)
 
 const foldSource = readFileSync(
 	join(__dirname, "../../components/home-below-fold.tsx"),

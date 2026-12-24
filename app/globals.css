@@ -27,9 +27,15 @@
 	--color-ink-soft: var(--ink-soft);
 	--color-panel: var(--panel);
 	--color-panel-elevated: var(--panel-elevated);
+	--color-dark-0: var(--dark-0);
 	--color-dark-1: var(--dark-1);
 	--color-dark-2: var(--dark-2);
 	--color-dark-3: var(--dark-3);
+	--color-espresso: var(--espresso);
+	--color-espresso-elevated: var(--espresso-elevated);
+	--color-copper-deep: var(--copper-deep);
+	--color-paper: var(--paper);
+	--color-sand: var(--sand);
 	--color-sunken: var(--sunken);
 	--color-field: var(--field);
 	--color-on-dark: var(--on-dark);
@@ -50,16 +56,17 @@
 
 /*
   Wade's design system, on the Thorbis grammar (design.thorbis.com).
-  Black and copper. Quiet chrome, precise work: a near-black canvas, sheets
-  one step brighter, cream type, and one accent, the copper of the logo.
-  No gradients, no glow, no blur, no colored side rails. A rounded surface
-  that must be found has a 1px rim that follows its radius.
+  Quiet chrome. Precise work. A charcoal void, espresso chapters, warm paper
+  sheets, cream type, and one accent: the copper of the logo. Geometry, scale,
+  and 1px hairline rims do the work. No icon-badge grids, no noisy multi-stop
+  fills, no glowing text shadows. One idea per scene.
 
-  Type is Inter for everything people read and Geist Mono for figures that
+  Type is Inter for everything people read and a mono stack for figures that
   must read exactly: the phone number, licence numbers, dates.
 
   Palette is authored in OKLCH so lightness steps are even and contrast is
-  fixed on lightness, never by adding chroma.
+  fixed on lightness, never by adding chroma. Hex in comments is the brand
+  swatch; JSX never hardcodes it.
 */
 /*
   Light is a retune, not an invert: cream canvas, paper sheets, warm ink.
@@ -67,18 +74,25 @@
   brand. Dark is the default theme (see app/layout.tsx).
 */
 :root {
-	--ink: oklch(0.145 0 0);
-	--ink-soft: oklch(0.175 0 0);
-	--panel: oklch(0.205 0 0);
-	--panel-elevated: oklch(0.245 0 0);
-	--background: oklch(0.968 0.009 84.6);
+	/* Deep Charcoal Void #0E0C0A / #141414 */
+	--ink: oklch(0.145 0.005 60);
+	--ink-soft: oklch(0.175 0.006 58);
+	--dark-0: oklch(0.125 0.006 58);
+	--panel: oklch(0.205 0.006 58);
+	--panel-elevated: oklch(0.245 0.006 58);
+	/* Warm Paper #fcfaf6 */
+	--paper: oklch(0.985 0.008 84.6);
+	/* Sand #f0ece5 */
+	--sand: oklch(0.94 0.012 84);
+	--background: var(--paper);
 	--foreground: oklch(0.224 0.014 72);
 	--card: oklch(0.9915 0.0035 84.6);
 	--card-foreground: oklch(0.224 0.014 72);
 	--popover: oklch(0.9915 0.0035 84.6);
 	--popover-foreground: oklch(0.224 0.014 72);
-	/* Logo copper, retuned on lightness for each theme. */
-	--primary: oklch(0.52 0.12 50);
+	/* Rich Copper #9e511e / #A8551E on paper. Bright Copper on dark chrome. */
+	--copper-deep: oklch(0.52 0.12 50);
+	--primary: var(--copper-deep);
 	--primary-hover: oklch(0.47 0.11 50);
 	--primary-foreground: oklch(0.985 0.006 84.6);
 	--primary-bright: oklch(0.76 0.115 62);
@@ -93,8 +107,8 @@
 	--border-strong: oklch(0.82 0.012 84.6);
 	--input: oklch(0.85 0.012 84.6);
 	/* A field is a well: one step darker than the sheet it sits on. */
-	--field: oklch(0.945 0.01 84.6);
-	--ring: oklch(0.52 0.12 50);
+	--field: var(--sand);
+	--ring: var(--copper-deep);
 	--radius: 0.625rem;
 	/* Depth is a whisper: rest, lift, overlay. If it lifts, you can press it. */
 	--shadow-edge: 0 1px 1px color-mix(in oklab, var(--ink) 6%, transparent);
@@ -102,30 +116,49 @@
 		0 1px 2px color-mix(in oklab, var(--ink) 8%, transparent),
 		0 8px 20px -12px color-mix(in oklab, var(--ink) 14%, transparent);
 
-	/* Alternating band, one visible step down from the canvas. */
-	--sunken: oklch(0.938 0.012 84.6);
+	/* Alternating band, one visible step down from the canvas. Sand #f0ece5. */
+	--sunken: var(--sand);
 
-	/* Type on the black chrome: cream, then two quieter greys. */
+	/* Type on the black chrome: Warm Paper #F7F3EC, then two quieter greys. */
 	--on-dark: oklch(0.968 0.009 84.6);
 	--on-dark-muted: oklch(0.85 0.006 84.6);
-	--on-dark-subtle: oklch(0.72 0 0);
+	--on-dark-subtle: oklch(0.72 0.004 60);
 
 	/*
-	  Black elevation ramp, shared by both themes. Each level is one visible
+	  Charcoal elevation ramp, shared by both themes. Each level is one visible
 	  step brighter, so a sheet reads as nearer than the chrome around it.
 
+	    dark-0   L .125  charcoal void
 	    ink      L .145  canvas and chrome
-	    dark-1   L .175  hero bands
-	    dark-2   L .205  sheets, floating panels
-	    dark-3   L .245  a card resting on a sheet
+	    dark-1   L .175  charcoal surface
+	    dark-2   L .205  charcoal card
+	    dark-3   L .245  charcoal sheet
+	    espresso L .205  cinematic chapter (warm)
 	*/
-	--dark-1: oklch(0.175 0 0);
-	--dark-2: oklch(0.205 0 0);
-	--dark-3: oklch(0.245 0 0);
+	--dark-1: oklch(0.175 0.006 58);
+	--dark-2: oklch(0.205 0.006 58);
+	--dark-3: oklch(0.245 0.006 58);
+	/* Espresso Elevation #23140b / #2f1d11 */
+	--espresso: oklch(0.205 0.026 52);
+	--espresso-elevated: oklch(0.255 0.032 52);
 
 	/* A 1px rim that follows the radius, for figures on the black chrome. */
-	--hairline-top: inset 0 1px 0 0 oklch(1 0 0 / 0.06);
-	--hairline-all: inset 0 0 0 1px oklch(1 0 0 / 0.08);
+	--hairline-top: inset 0 1px 0 0 oklch(0.97 0.01 84 / 0.08);
+	--hairline-all: inset 0 0 0 1px oklch(0.97 0.01 84 / 0.1);
+	--copper-rim: inset 0 0 0 1px oklch(0.75 0.125 58 / 0.32);
+	--chrome-rim: 0 1px 0 0 oklch(0.97 0.01 84 / 0.1);
+	/* Flagship dark chapter headers and the closing CTA only. */
+	--copper-glow-subtle: radial-gradient(
+		60% 50% at 50% 0%,
+		oklch(0.75 0.125 58 / 0.1),
+		transparent 70%
+	);
+	--scrim-cinematic: linear-gradient(
+		180deg,
+		oklch(0.11 0.008 55 / 0.45) 0%,
+		oklch(0.11 0.008 55 / 0.35) 38%,
+		oklch(0.11 0.008 55 / 0.84) 100%
+	);
 	--shadow-float:
 		0 1px 2px oklch(0 0 0 / 0.28), 0 18px 48px oklch(0 0 0 / 0.34);
 
@@ -192,8 +225,10 @@
 	/* Sticky On this page bar. 0 until html:has(.on-this-page) sets it. */
 	--page-jump-h: 0px;
 
-	/* Motion: 120ms ease-out, transform and opacity only. */
+	/* Motion: transform and opacity only. Hero copy paints on frame 0. */
+	--motion-press: 90ms;
 	--motion-fast: 120ms;
+	--motion-overlay: 180ms;
 	--ease-out: cubic-bezier(0.23, 1, 0.32, 1);
 
 	/* Focus-ring offset colour. Surfaces override it so rings never halo
@@ -235,34 +270,35 @@
 	size-adjust: 107.89%;
 }
 
-/* The default. A near-black void, sheets one step brighter, cream type. */
+/* The default. A charcoal void, sheets one step brighter, cream type. */
 .dark {
-	--background: oklch(0.145 0 0);
+	--background: var(--dark-0);
 	--foreground: oklch(0.968 0.009 84.6);
-	--card: oklch(0.19 0 0);
+	--card: oklch(0.19 0.006 58);
 	--card-foreground: oklch(0.968 0.009 84.6);
-	--popover: oklch(0.205 0 0);
+	--popover: oklch(0.205 0.006 58);
 	--popover-foreground: oklch(0.968 0.009 84.6);
-	--primary: oklch(0.72 0.13 57);
-	--primary-foreground: oklch(0.145 0 0);
-	--primary-hover: oklch(0.77 0.12 60);
+	/* Bright Copper #e18e4c / #E89B5A on charcoal. */
+	--primary: oklch(0.76 0.115 62);
+	--primary-foreground: oklch(0.145 0.005 60);
+	--primary-hover: oklch(0.8 0.11 60);
 	--primary-bright: oklch(0.78 0.11 64);
-	--secondary: oklch(0.225 0 0);
+	--secondary: oklch(0.225 0.006 58);
 	--secondary-foreground: oklch(0.968 0.009 84.6);
-	--muted: oklch(0.205 0 0);
-	--muted-foreground: oklch(0.76 0 0);
+	--muted: oklch(0.205 0.006 58);
+	--muted-foreground: oklch(0.76 0.004 60);
 	--accent: oklch(0.25 0.035 55);
 	--accent-foreground: oklch(0.8 0.1 64);
 	--destructive: oklch(0.66 0.19 25);
-	--border: oklch(0.255 0 0);
-	--border-strong: oklch(0.32 0 0);
-	--input: oklch(0.32 0 0);
-	--field: oklch(0.12 0 0);
+	--border: oklch(0.255 0.006 58);
+	--border-strong: oklch(0.32 0.006 58);
+	--input: oklch(0.32 0.006 58);
+	--field: oklch(0.12 0.006 58);
 	--ring: oklch(0.78 0.11 64);
 	--shadow-edge: 0 1px 1px oklch(0 0 0 / 0.35);
 	--shadow-panel: 0 1px 2px oklch(0 0 0 / 0.32);
 
-	--sunken: oklch(0.165 0 0);
+	--sunken: oklch(0.165 0.006 58);
 
 	--prose-body: oklch(0.88 0.008 259.8);
 	--prose-quote: oklch(0.9 0.008 259.8);
@@ -543,8 +579,13 @@
 		min-height: 4.5rem;
 		padding: 0.85rem 1rem;
 		border-radius: var(--radius-md);
-		background: oklch(0.97 0.008 84.6);
-		box-shadow: inset 0 0 0 1px oklch(0.224 0.014 72 / 0.1);
+		background: var(--paper);
+		box-shadow: var(--hairline-all);
+	}
+
+	.brand-logo-tile img {
+		filter: grayscale(1) contrast(0.92);
+		opacity: 0.72;
 	}
 
 	/*
@@ -944,6 +985,85 @@
 		box-shadow: var(--hairline-top);
 	}
 
+	.surface-espresso {
+		--border: color-mix(in oklab, white 10%, transparent);
+		--muted-foreground: var(--on-dark-muted);
+		--ring-offset: var(--espresso);
+		position: relative;
+		isolation: isolate;
+		background: var(--espresso);
+		color: var(--on-dark);
+		box-shadow: var(--hairline-top);
+	}
+
+	/* Warm Paper band on the dark canvas. Remaps type and copper for cream. */
+	.surface-paper {
+		--foreground: oklch(0.224 0.014 72);
+		--card-foreground: var(--foreground);
+		--muted-foreground: oklch(0.4 0.012 72);
+		--prose-body: oklch(0.33 0.012 72);
+		--inline-link: var(--foreground);
+		--card: oklch(0.9915 0.0035 84.6);
+		--primary: var(--copper-deep);
+		--primary-foreground: oklch(0.985 0.006 84.6);
+		--primary-hover: oklch(0.47 0.11 50);
+		--ring: var(--copper-deep);
+		--ring-offset: var(--paper);
+		--sunken: var(--sand);
+		--field: var(--sand);
+		--border: oklch(0.885 0.01 84.6);
+		--border-strong: oklch(0.82 0.012 84.6);
+		--input: oklch(0.85 0.012 84.6);
+		background: var(--paper);
+		color: var(--foreground);
+	}
+
+	.surface-sand {
+		--foreground: oklch(0.224 0.014 72);
+		--card-foreground: var(--foreground);
+		--muted-foreground: oklch(0.4 0.012 72);
+		--prose-body: oklch(0.33 0.012 72);
+		--inline-link: var(--foreground);
+		--card: var(--paper);
+		--primary: var(--copper-deep);
+		--primary-foreground: oklch(0.985 0.006 84.6);
+		--primary-hover: oklch(0.47 0.11 50);
+		--ring: var(--copper-deep);
+		--ring-offset: var(--sand);
+		--sunken: oklch(0.91 0.012 84);
+		--field: oklch(0.91 0.012 84);
+		--border: oklch(0.86 0.012 84.6);
+		--border-strong: oklch(0.8 0.012 84.6);
+		--input: oklch(0.82 0.012 84.6);
+		background: var(--sand);
+		color: var(--foreground);
+	}
+
+	/*
+	  Closing conversion band. Espresso chapter with a quiet copper glow at the
+	  top edge. The only place --copper-glow-subtle is used besides flagship
+	  dark chapter headers.
+	*/
+	.surface-cta {
+		--border: color-mix(in oklab, white 10%, transparent);
+		--muted-foreground: var(--on-dark-muted);
+		--ring-offset: var(--espresso);
+		position: relative;
+		isolation: isolate;
+		overflow: hidden;
+		background: var(--espresso);
+		color: var(--on-dark);
+		box-shadow: var(--hairline-top);
+	}
+
+	.surface-cta::before {
+		content: "";
+		position: absolute;
+		inset: 0;
+		pointer-events: none;
+		background: var(--copper-glow-subtle);
+	}
+
 	/*
 	  Interior heroes (not the home cinematic). Each template owns a distinct
 	  first viewport so services, tips, and utility pages do not share one dark
@@ -964,7 +1084,7 @@
 	}
 
 	.footer-credit {
-		background: oklch(0.12 0 0);
+		background: var(--dark-0);
 	}
 
 	/*
@@ -1015,10 +1135,8 @@
 	}
 
 	/*
-	  Scrim. One flat mix over the photograph, not a gradient: the type sits
-	  low in the frame and the mix is what keeps it legible on any photo.
-	  Phones put the lead over the busiest part of the picture, so the mix is
-	  heavier there.
+	  Directional scrim. The field photograph keeps the top two-thirds; APCA
+	  contrast locks at the bottom where the type sits. Named by the brief.
 	*/
 	.hero-cinematic::before {
 		content: "";
@@ -1026,13 +1144,7 @@
 		inset: 0;
 		z-index: -1;
 		pointer-events: none;
-		background: oklch(0 0 0 / 0.62);
-	}
-
-	@media (width < 40rem) {
-		.hero-cinematic::before {
-			background: oklch(0 0 0 / 0.72);
-		}
+		background: var(--scrim-cinematic);
 	}
 
 	/* Intent shortcut tiles in the home hero. */
@@ -1042,17 +1154,27 @@
 		gap: 0.5rem;
 		min-height: 2.75rem;
 		min-width: 0;
+		overflow: hidden;
 		overflow-wrap: anywhere;
 		padding: 0.65rem 0.75rem;
-		border: 1px solid color-mix(in oklab, white 12%, transparent);
 		border-radius: var(--radius-lg);
-		background: color-mix(in oklab, var(--ink) 78%, transparent);
-		transition: border-color var(--motion-fast) var(--ease-out);
+		background: color-mix(in oklab, var(--dark-0) 78%, transparent);
+		box-shadow: var(--hairline-all);
+		transition:
+			box-shadow var(--motion-fast) var(--ease-out),
+			transform var(--motion-press) var(--ease-out);
+	}
+
+	.hero-pick:active {
+		transform: scale(0.985);
 	}
 
 	@media (hover: hover) and (pointer: fine) {
 		.hero-pick:hover {
-			border-color: color-mix(in oklab, var(--primary-bright) 60%, transparent);
+			box-shadow: var(--copper-rim);
+			transform: scale(1.025);
+			transition-duration: 320ms;
+			transition-timing-function: var(--ease-out);
 		}
 	}
 
@@ -1140,23 +1262,32 @@
 		}
 	}
 
-	/* Proof bar under the home hero. */
+	/* Proof bar under the home hero. Four facts, hairline columns, no badges. */
 	.proof-bar {
 		display: grid;
 		grid-template-columns: repeat(auto-fit, minmax(min(15rem, 100%), 1fr));
-		gap: 1.25rem 2rem;
+		gap: 0;
 		padding-block: 1.5rem;
+	}
+
+	.proof-bar > li {
+		padding: 0.75rem 0;
 	}
 
 	@media (width >= 64rem) {
 		.proof-bar {
 			grid-template-columns: repeat(4, minmax(0, 1fr));
-			gap: 2rem;
 			padding-block: 1.75rem;
 		}
 
 		.proof-bar > li {
-			padding-right: 1rem;
+			padding: 0 1.5rem 0 0;
+			box-shadow: inset -1px 0 0 0 oklch(0.224 0.014 72 / 0.12);
+		}
+
+		.proof-bar > li:last-child {
+			padding-right: 0;
+			box-shadow: none;
 		}
 	}
 
@@ -1182,6 +1313,8 @@
 	*/
 	.surface-float,
 	.surface-hero,
+	.surface-espresso,
+	.surface-cta,
 	.surface-dark,
 	.surface-dark-soft,
 	.surface-raised,
@@ -1215,6 +1348,8 @@
 
 	.surface-float .prose a,
 	.surface-hero .prose a,
+	.surface-espresso .prose a,
+	.surface-cta .prose a,
 	.surface-dark .prose a,
 	.surface-dark-soft .prose a,
 	.surface-raised .prose a,
@@ -1397,6 +1532,64 @@
 		font-weight: 500;
 		line-height: 1.4;
 		color: var(--muted-foreground);
+	}
+
+	/* Phone, licence, hours. Figures that must read exactly. */
+	.spec-nums {
+		font-family: var(--font-mono);
+		font-variant-numeric: tabular-nums;
+		letter-spacing: 0.01em;
+	}
+
+	.brand-mark-frame {
+		display: grid;
+		place-items: center;
+		overflow: hidden;
+		border-radius: var(--radius-md);
+		background: var(--dark-0);
+		box-shadow: var(--copper-rim);
+	}
+
+	.brand-mark-frame img {
+		display: block;
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+	}
+
+	.card-cinematic {
+		position: relative;
+		isolation: isolate;
+		overflow: hidden;
+		border-radius: var(--radius-lg);
+		background: var(--dark-2);
+		box-shadow: var(--hairline-all);
+	}
+
+	.card-cinematic-media {
+		position: relative;
+		overflow: hidden;
+		aspect-ratio: 4 / 3;
+		background: var(--dark-1);
+	}
+
+	.card-cinematic-media img {
+		transition: transform 320ms var(--ease-out);
+	}
+
+	@media (hover: hover) and (pointer: fine) {
+		.card-cinematic:hover .card-cinematic-media img {
+			transform: scale(1.025);
+		}
+	}
+
+	.card-cinematic-caption {
+		position: absolute;
+		inset-inline: 0;
+		bottom: 0;
+		padding: 1.25rem 1.25rem 1.35rem;
+		background: var(--scrim-cinematic);
+		color: var(--on-dark);
 	}
 
 	/* Prose */
@@ -1855,7 +2048,13 @@
 			background-color 150ms cubic-bezier(0.23, 1, 0.32, 1);
 	}
 
-	.header-nav-link:hover,
+	@media (hover: hover) and (pointer: fine) {
+		.header-nav-link:hover {
+			color: var(--primary-bright);
+			background: transparent;
+		}
+	}
+
 	.header-nav-link:focus {
 		color: var(--primary-bright);
 		background: transparent;
@@ -1917,11 +2116,23 @@
 		font-weight: 600;
 		overflow-wrap: anywhere;
 		outline: none;
-		transition: border-color 150ms cubic-bezier(0.23, 1, 0.32, 1);
+		background: var(--field);
+		box-shadow: inset 0 1px 1px oklch(0 0 0 / 0.14);
+		transition:
+			box-shadow var(--motion-fast) var(--ease-out),
+			transform var(--motion-press) var(--ease-out);
 	}
 
-	.problem-link:hover {
-		border-color: var(--border-strong);
+	.problem-link:active {
+		transform: scale(0.985);
+	}
+
+	@media (hover: hover) and (pointer: fine) {
+		.problem-link:hover {
+			box-shadow:
+				inset 0 1px 1px oklch(0 0 0 / 0.14),
+				var(--copper-rim);
+		}
 	}
 
 	.problem-link:focus-visible {
@@ -1933,24 +2144,47 @@
 		display: flex;
 		flex-direction: column;
 		overflow: hidden;
-		border: 1px solid var(--border);
 		border-radius: var(--radius-xl);
-		background: var(--card);
-		color: var(--card-foreground);
-		box-shadow: var(--shadow-panel);
+		background: var(--dark-2);
+		color: var(--on-dark);
+		box-shadow: var(--hairline-all);
+		transition: transform var(--motion-press) var(--ease-out);
+	}
+
+	.service-group-card:active {
+		transform: scale(0.985);
+	}
+
+	.service-group-card-media {
+		position: relative;
+		overflow: hidden;
+		aspect-ratio: 4 / 3;
+		background: var(--dark-1);
+	}
+
+	.service-group-card-media img {
+		transition: transform 320ms var(--ease-out);
+	}
+
+	@media (hover: hover) and (pointer: fine) {
+		.service-group-card:hover .service-group-card-media img {
+			transform: scale(1.025);
+		}
 	}
 
 	.service-group-card-title {
 		position: absolute;
 		inset-inline: 0;
 		bottom: 0;
-		padding: 1.25rem;
+		padding: 1.25rem 1.25rem 1.35rem;
+		background: var(--scrim-cinematic);
 		font-family: var(--font-display);
 		font-size: 1.375rem;
 		font-weight: 600;
 		letter-spacing: -0.02em;
 		line-height: 1.15;
 		color: var(--on-dark);
+		overflow-wrap: anywhere;
 	}
 
 	.service-group-card-link {
@@ -1979,8 +2213,8 @@
 		align-self: flex-start;
 		color: var(--on-dark-subtle);
 		transition:
-			color 200ms cubic-bezier(0.23, 1, 0.32, 1),
-			transform 200ms cubic-bezier(0.23, 1, 0.32, 1);
+			color 320ms var(--ease-out),
+			transform 320ms var(--ease-out);
 	}
 
 	@media (width >= 40rem) {
@@ -1989,9 +2223,11 @@
 		}
 	}
 
-	.hero-pick:hover .hero-pick-arrow {
-		color: var(--on-dark);
-		transform: translate(0.125rem, -0.125rem);
+	@media (hover: hover) and (pointer: fine) {
+		.hero-pick:hover .hero-pick-arrow {
+			color: var(--on-dark);
+			transform: translate(2px, -2px);
+		}
 	}
 
 	.inset-row {
@@ -2028,8 +2264,8 @@
 		white-space: nowrap;
 		transition-property:
 			color, background-color, border-color, transform, opacity;
-		transition-duration: 120ms;
-		transition-timing-function: cubic-bezier(0.23, 1, 0.32, 1);
+		transition-duration: var(--motion-fast);
+		transition-timing-function: var(--ease-out);
 		outline: none;
 	}
 
@@ -2046,7 +2282,8 @@
 	}
 
 	.btn:active {
-		transform: translateY(1px);
+		transform: scale(0.985);
+		transition-duration: var(--motion-press);
 	}
 
 	.btn svg {
@@ -2094,8 +2331,10 @@
 			0 1px 1px oklch(0 0 0 / 0.3);
 	}
 
-	.btn-primary:hover {
-		background: var(--primary-hover);
+	@media (hover: hover) and (pointer: fine) {
+		.btn-primary:hover {
+			background: var(--primary-hover);
+		}
 	}
 
 	.btn-secondary {
@@ -2226,6 +2465,17 @@
 	}
 }
 
+@keyframes scene-reveal {
+	from {
+		transform: translateY(14px);
+		opacity: 0.01;
+	}
+	to {
+		transform: translateY(0);
+		opacity: 1;
+	}
+}
+
 @layer components {
 	/* Load-time motion. Correct for the hero, which is on screen at paint. */
 	.motion-rise {
@@ -2262,6 +2512,12 @@
 				animation: reveal linear both;
 				animation-timeline: view();
 				animation-range: entry 15% cover 32%;
+			}
+
+			.scene-reveal {
+				animation: scene-reveal linear both;
+				animation-timeline: view();
+				animation-range: entry 0% entry 24%;
 			}
 		}
 	}

@@ -1,7 +1,7 @@
 import type { Route } from "next"
 import Link from "next/link"
 
-import { BrandMark } from "@/components/brand-mark"
+import { BrandLockup } from "@/components/brand-mark"
 import { CallButton } from "@/components/call-button"
 import { Menu } from "@/components/chrome-icons"
 import { FreeQuoteButton } from "@/components/free-quote-button"
@@ -74,21 +74,14 @@ export function SiteHeaderMobileNav() {
 				id="header-mobile-panel"
 				popover="auto"
 			>
-				<div className="relative shrink-0 px-5 py-4 pr-14 shadow-[inset_0_-1px_0_0_var(--border)]">
+				<div className="bg-ink text-on-dark relative shrink-0 px-5 py-4 pr-14 shadow-[var(--chrome-rim)]">
 					<div className="flex items-center gap-3">
-						<BrandMark className="size-9 rounded-md" size={36} />
-						<div>
-							<p className="text-base font-semibold">
-								Wade&apos;s Plumbing &amp; Septic
-							</p>
-							<p className="text-muted-foreground text-xs">
-								{siteConfig.hours}
-							</p>
-						</div>
+						<BrandLockup size={36} />
 					</div>
+					<p className="text-on-dark-subtle mt-3 text-xs">{siteConfig.hours}</p>
 					<button
 						aria-label="Close main menu"
-						className="text-muted-foreground hover:bg-muted hover:text-foreground focus-visible:ring-ring absolute top-4 right-4 grid size-11 place-items-center rounded-md text-2xl leading-none transition-colors focus-visible:ring-2 focus-visible:outline-none"
+						className="text-on-dark-muted hover:text-on-dark focus-visible:ring-ring absolute top-4 right-4 grid size-11 place-items-center rounded-md text-2xl leading-none transition-colors focus-visible:ring-2 focus-visible:outline-none"
 						popoverTarget="header-mobile-panel"
 						popoverTargetAction="hide"
 						type="button"

@@ -72,7 +72,7 @@ function MegaLink({ href, label, description, icon }: MegaNavItem) {
 					className="focus-visible:ring-ring group relative flex items-start gap-3.5 rounded-lg p-3 transition-colors outline-none hover:bg-white/[0.05] focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--ring-offset)]"
 					href={href as Route}
 				>
-					<span className="surface-raised text-primary-bright grid size-9 shrink-0 place-items-center rounded-md transition-colors group-hover:bg-[color-mix(in_srgb,var(--primary)_30%,var(--dark-3))]">
+					<span className="text-primary-bright grid size-9 shrink-0 place-items-center rounded-md bg-white/[0.04] shadow-[var(--hairline-all)] transition-[box-shadow] group-hover:shadow-[var(--copper-rim)]">
 						<Icon className="size-[1.125rem]" aria-hidden="true" />
 					</span>
 					<span className="min-w-0">

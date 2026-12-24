@@ -1,3 +1,4 @@
+import { BrandMark } from "@/components/brand-mark"
 import { CallButton } from "@/components/call-button"
 import { FreeQuoteButton } from "@/components/free-quote-button"
 import { OfficeHoursStatus } from "@/components/office-status"
@@ -17,22 +18,25 @@ export function MobileCallBar() {
 	return (
 		<nav
 			aria-label="Call or request a free quote"
-			className="mobile-call-bar bg-card border-border @container sticky bottom-0 z-40 border-t pt-2 pb-[calc(0.5rem+env(safe-area-inset-bottom))] lg:hidden print:hidden"
+			className="mobile-call-bar bg-ink text-on-dark @container sticky bottom-0 z-40 pt-2 pb-[calc(0.5rem+env(safe-area-inset-bottom))] shadow-[var(--hairline-top)] lg:hidden print:hidden"
 		>
 			<div className="container-shell flex flex-col gap-1.5">
-				<div className="grid grid-cols-1 gap-2 min-[22.5rem]:grid-cols-2">
-					<CallButton
-						className="w-full px-3 min-[22.5rem]:px-4"
-						desktopLabel={`Call ${contactInfo.phoneDisplay}`}
-						size="lg"
-					/>
-					<FreeQuoteButton
-						className="w-full px-3 text-[0.9375rem] leading-tight min-[22.5rem]:px-4"
-						size="lg"
-						variant="outline"
-					/>
+				<div className="flex items-center gap-2">
+					<BrandMark className="size-9 shrink-0" loading="lazy" size={36} />
+					<div className="grid min-w-0 flex-1 grid-cols-1 gap-2 min-[22.5rem]:grid-cols-2">
+						<CallButton
+							className="w-full px-3 min-[22.5rem]:px-4"
+							desktopLabel={`Call ${contactInfo.phoneDisplay}`}
+							size="lg"
+						/>
+						<FreeQuoteButton
+							className="w-full px-3 text-[0.9375rem] leading-tight min-[22.5rem]:px-4"
+							size="lg"
+							variant="inverse"
+						/>
+					</div>
 				</div>
-				<p className="text-muted-foreground min-h-[2lh] text-center text-xs leading-4 max-[22.5rem]:sr-only max-[22.5rem]:min-h-0">
+				<p className="text-on-dark-subtle min-h-[2lh] text-center text-xs leading-4 max-[22.5rem]:sr-only max-[22.5rem]:min-h-0">
 					<OfficeHoursStatus className="justify-center" />
 				</p>
 			</div>

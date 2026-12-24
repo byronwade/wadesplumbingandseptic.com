@@ -1,17 +1,12 @@
-const MOBILE_HERO = "/images/work/engineered-septic-hero-portrait.webp"
-const MOBILE_HERO_AVIF = "/images/work/engineered-septic-hero-portrait.avif"
-const DESKTOP_HERO = "/images/team/byron-working.webp"
-const DESKTOP_HERO_AVIF = "/images/team/byron-working.avif"
+const MOBILE_HERO = "/images/work/hero-mobile.webp"
+const MOBILE_HERO_AVIF = "/images/work/hero-mobile.avif"
+const DESKTOP_HERO = "/images/work/hero-desktop.webp"
+const DESKTOP_HERO_AVIF = "/images/work/hero-desktop.avif"
 
 /*
  * Art direction for the cinematic frame. The viewport is landscape on desktop
  * and portrait on a phone, so the two orientations get different photographs
  * rather than one image cropped badly at both ends.
- *
- * Desktop is the blue-hour rough-in: 1200px wide against a 1440px band, so it
- * upscales ~1.2x and stays sharp. The old pairing had this backwards, serving a
- * 768x1024 portrait to desktop (a 1.9x upscale) and a 640x400 landscape to
- * phones.
  *
  * One alt for both sources, since <picture> has a single <img>: it has to be
  * true of whichever photograph is served.
@@ -62,7 +57,7 @@ export function HomeHeroMedia() {
 				<source srcSet={MOBILE_HERO_AVIF} type="image/avif" />
 				<img
 					alt={HERO_ALT}
-					className="absolute inset-0 size-full object-cover object-[50%_62%]"
+					className="absolute inset-0 size-full object-cover object-[50%_42%]"
 					/*
 					  Async decode: with gtag off the critical path, sync AVIF decode on a
 					  4x-throttled CPU was ~300ms of extra LCP render delay. The preload
@@ -70,10 +65,10 @@ export function HomeHeroMedia() {
 					*/
 					decoding="async"
 					fetchPriority="high"
-					height={853}
+					height={1104}
 					loading="eager"
 					src={MOBILE_HERO}
-					width={640}
+					width={828}
 				/>
 			</picture>
 		</>

@@ -8,6 +8,7 @@ const licenseClassifications = [
 export const siteConfig = {
 	name: "Wade's Plumbing & Septic",
 	shortName: "Wade's",
+	brandPromise: "The Plumbers you can trust and rely on",
 	description:
 		"Family-owned plumbing and septic specialists serving Santa Cruz County. Selected Santa Clara foothill and Las Lomas addresses are also served.",
 	/** Preferred host matches production redirects (apex → www). */

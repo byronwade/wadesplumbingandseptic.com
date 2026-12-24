@@ -1,33 +1,20 @@
 import type { Route } from "next"
 import Link from "next/link"
-import {
-	ArrowRight,
-	Check,
-	Clock,
-	Droplets,
-	Gauge,
-	HardHat,
-	Mail,
-	MapPin,
-	MapPinned,
-	ShieldCheck,
-} from "@/components/icons"
+import { ArrowRight, Clock, Mail, MapPin, MapPinned } from "@/components/icons"
 
-import { CallButton } from "@/components/call-button"
 import { FreeQuoteButton } from "@/components/free-quote-button"
 import { GoogleReviewButton } from "@/components/google-reviews"
 import { HomeFaq } from "@/components/home-faq"
-import { LeadActions } from "@/components/lead-actions"
 import { LocalImage } from "@/components/local-image"
 import {
 	EmailAddress,
 	ProtectedContactLink,
 } from "@/components/protected-contact"
+import { ServiceAreasMapLazy } from "@/components/service-areas-map-lazy"
 import { buttonVariants } from "@/components/ui/button-variants"
 import { contactInfo } from "@/lib/contact"
 import {
 	faqs,
-	processSteps,
 	serviceGroups,
 	trustedBrands,
 	workGallery,
@@ -36,141 +23,20 @@ import { locationsByCounty, serviceAreaCountyOrder } from "@/lib/service-areas"
 import { siteConfig } from "@/lib/site"
 import { cn } from "@/lib/utils"
 
-const specialtyPoints = [
-	{
-		icon: HardHat,
-		title: "Hillsides & tight lots",
-		text: "Systems planned around slopes, access, and setbacks.",
-	},
-	{
-		icon: ShieldCheck,
-		title: "Built with your engineer",
-		text: "Installed to the engineered design and the county permit.",
-	},
-	{
-		icon: Gauge,
-		title: "Advanced ATU systems",
-		text: "For lots that need an engineered treatment design.",
-	},
-	{
-		icon: Droplets,
-		title: "Free quotes",
-		text: "We tell you what can work before you pay for the job.",
-	},
-] as const
-
 export function HomeBelowFold() {
 	return (
 		<>
-			<section className="section-y section-defer">
+			<section className="surface-espresso section-y section-defer overflow-hidden">
 				<div className="container-shell">
-					<div className="section-head reveal mx-auto max-w-2xl text-center">
-						<p className="spec-label spec-label-center">Our core specialty</p>
-						<h2 className="type-title">
-							Engineered <span className="text-primary">septic systems</span>
-						</h2>
-						<p className="type-lead">
-							When a conventional system will not work (steep slopes, difficult
-							soil, tight lots, or sensitive sites), we install engineered
-							systems with your engineer.
-						</p>
-					</div>
-
-					{/*
-					  items-stretch, not items-center: with the image vertically centred
-					  against a taller card column its top and bottom edges lined up with
-					  nothing on the left.
-					*/}
-					<div className="reveal mt-[var(--space-block)] grid grid-cols-1 items-stretch gap-[var(--space-grid)] lg:grid-cols-2">
-						<div className="panel-grid grid content-start gap-[var(--space-grid)]">
-							{specialtyPoints.map(({ icon: Icon, title, text }) => (
-								<div className="surface-panel panel-inset" key={title}>
-									<span className="bg-accent text-accent-foreground grid size-10 place-items-center rounded-md">
-										<Icon className="size-5" aria-hidden="true" />
-									</span>
-									<h3 className="type-subtitle mt-4 text-[1.0625rem]">
-										{title}
-									</h3>
-									<p className="text-muted-foreground mt-2 text-sm leading-relaxed">
-										{text}
-									</p>
-								</div>
-							))}
-							<div className="col-span-full flex w-full min-w-0 flex-col flex-wrap gap-3 sm:flex-row">
-								<CallButton
-									className="w-full sm:w-auto"
-									desktopLabel={`Call ${contactInfo.phoneDisplay}`}
-									showIcon={false}
-									size="xl"
-								/>
-								<Link
-									prefetch={false}
-									className={cn(
-										buttonVariants({
-											variant: "outline",
-											size: "xl",
-											wrap: true,
-										}),
-										"w-full sm:w-auto",
-									)}
-									href="/service-offerings/engineered-septic-system-installation"
-								>
-									Engineered Septic Services
-								</Link>
-							</div>
-						</div>
-						{/*
-						  The spec-plate treatment lives here now that the hero is a
-						  full-bleed frame. A captioned, framed photo still earns its place
-						  next to the capability list, where it reads as evidence for the
-						  claims beside it.
-						*/}
-						<figure className="surface-panel flex flex-col overflow-hidden p-2">
-							<div className="bg-muted relative aspect-4/3 overflow-hidden rounded-md lg:aspect-auto lg:min-h-[24rem] lg:flex-1">
-								<LocalImage
-									alt="Completed three-tank septic system installation on a hillside property"
-									className="object-cover"
-									fill
-									preferNarrow
-									src="/images/work/completed-multi-tank.webp"
-								/>
-								<span className="bg-ink/85 text-on-dark absolute top-3 left-3 rounded-md px-2.5 py-1.5 text-xs">
-									Engineered ATU
-								</span>
-							</div>
-							<figcaption className="flex flex-wrap items-end justify-between gap-x-4 gap-y-2 px-2 pt-3 pb-1">
-								<span className="text-[0.8125rem] leading-snug font-semibold">
-									Three-tank engineered septic system
-									<span className="text-muted-foreground block font-normal">
-										Hillside property, Santa Cruz Mountains
-									</span>
-								</span>
-								<Link
-									prefetch={false}
-									className="text-primary inline-flex min-h-11 shrink-0 items-center gap-1.5 text-[0.8125rem] font-semibold"
-									href="/service-category/septic"
-								>
-									Septic work
-									<ArrowRight aria-hidden="true" className="size-3.5" />
-								</Link>
-							</figcaption>
-						</figure>
-					</div>
-				</div>
-			</section>
-
-			<section className="surface-hero section-y section-defer overflow-hidden">
-				<div className="container-shell">
-					<div className="section-head-row reveal">
+					<div className="section-head-row scene-reveal">
 						<div className="section-head max-w-2xl">
-							<p className="spec-label">Project gallery</p>
+							<p className="spec-label">Field work</p>
 							<h2 className="type-title text-on-dark">
-								Real work from the Wade&apos;s team.
+								Craftsmanship from the Wade&apos;s crew.
 							</h2>
 							<p className="type-lead text-on-dark-muted">
 								Engineered septic installations, excavation, controls, and
-								finished systems completed on challenging Santa Cruz County
-								properties.
+								finished plumbing on Santa Cruz County properties.
 							</p>
 						</div>
 						<FreeQuoteButton arrow className="w-full shrink-0 sm:w-auto" />
@@ -182,31 +48,33 @@ export function HomeBelowFold() {
 						tabIndex={0}
 					>
 						{workGallery.map((image) => (
-							<figure key={image.src}>
-								<div className="bg-panel-elevated relative aspect-4/5 overflow-hidden rounded-lg">
-									<LocalImage
-										alt={image.alt}
-										className="object-cover"
-										fill
-										preferNarrow
-										src={image.src}
-									/>
+							<figure className="scene-reveal" key={image.src}>
+								<div className="card-cinematic">
+									<div className="card-cinematic-media aspect-4/5">
+										<LocalImage
+											alt={image.alt}
+											className="object-cover"
+											fill
+											preferNarrow
+											src={image.src}
+										/>
+									</div>
+									<figcaption className="card-cinematic-caption text-sm font-semibold">
+										{image.caption}
+									</figcaption>
 								</div>
-								<figcaption className="text-on-dark-subtle mt-3 text-sm font-semibold">
-									{image.caption}
-								</figcaption>
 							</figure>
 						))}
 					</div>
 				</div>
 			</section>
 
-			<section className="section-y surface-sunken section-defer">
+			<section className="section-y surface-paper section-defer">
 				<div className="container-shell">
-					<div className="section-head-row reveal">
+					<div className="section-head-row scene-reveal">
 						<div className="section-head max-w-2xl">
 							<p className="spec-label">What we do</p>
-							<h2 className="type-title">Plumbing &amp; septic services</h2>
+							<h2 className="type-title">Plumbing and septic services</h2>
 							<p className="type-lead">
 								Licensed plumbing and septic work for homes and businesses.
 								Quoted on site before we start.
@@ -225,11 +93,6 @@ export function HomeBelowFold() {
 						</Link>
 					</div>
 
-					{/*
-					  Swipeable on phones (three tall stacked cards was most of a
-					  screen each), a three-up grid once there is room. The photo
-					  carries the title so each card reads as a place, not a form.
-					*/}
 					<div
 						aria-label="Service groups"
 						className="snap-rail service-rail mt-[var(--space-block)]"
@@ -237,42 +100,31 @@ export function HomeBelowFold() {
 						tabIndex={0}
 					>
 						{serviceGroups.map((group) => (
-							<article className="service-group-card" key={group.title}>
-								<div className="bg-muted relative aspect-4/3 overflow-hidden">
-									<LocalImage
-										alt=""
-										className="object-cover"
-										fill
-										preferNarrow
-										src={group.image}
-									/>
-									<div className="absolute inset-0 bg-black/50" />
-									<h3 className="service-group-card-title">{group.title}</h3>
-								</div>
-								<div className="flex flex-1 flex-col p-5 sm:p-6">
-									<p className="text-muted-foreground text-[0.9375rem] leading-relaxed">
-										{group.description}
-									</p>
-									<ul className="mt-4 mb-5 grid gap-2 text-sm">
-										{group.items.map((item) => (
-											<li className="flex items-start gap-2" key={item}>
-												<Check
-													className="text-primary mt-0.5 size-4 shrink-0"
-													aria-hidden="true"
-												/>
-												{item}
-											</li>
-										))}
-									</ul>
-									<Link
-										prefetch={false}
-										className="service-group-card-link"
-										href={group.href as Route}
-									>
-										{group.linkLabel}
-										<ArrowRight aria-hidden="true" className="size-4" />
-									</Link>
-								</div>
+							<article
+								className="service-group-card scene-reveal"
+								key={group.title}
+							>
+								<Link
+									prefetch={false}
+									className="relative block"
+									href={group.href as Route}
+								>
+									<div className="service-group-card-media">
+										<LocalImage
+											alt=""
+											className="object-cover"
+											fill
+											preferNarrow
+											src={group.image}
+										/>
+										<div className="service-group-card-title">
+											<h3>{group.title}</h3>
+											<p className="text-on-dark-muted mt-2 text-sm font-normal tracking-normal">
+												{group.description}
+											</p>
+										</div>
+									</div>
+								</Link>
 							</article>
 						))}
 					</div>
@@ -284,9 +136,9 @@ export function HomeBelowFold() {
 			  states the coverage in plain HTML for people, crawlers, and AI
 			  assistants alike, and passes link weight to the local pages.
 			*/}
-			<section className="section-y section-defer">
+			<section className="section-y surface-sand section-defer">
 				<div className="container-shell grid grid-cols-1 gap-[var(--space-block)] lg:grid-cols-[minmax(0,22rem)_minmax(0,1fr)] lg:gap-16">
-					<div className="section-head">
+					<div className="section-head scene-reveal">
 						<p className="spec-label">Service area</p>
 						<h2 className="type-title">Local to Santa Cruz County.</h2>
 						<p className="type-lead">
@@ -307,8 +159,11 @@ export function HomeBelowFold() {
 						</Link>
 					</div>
 					<div className="grid gap-8">
+						<div className="scene-reveal overflow-hidden rounded-lg shadow-[var(--hairline-all)]">
+							<ServiceAreasMapLazy />
+						</div>
 						{serviceAreaCountyOrder.map((county) => (
-							<div key={county}>
+							<div className="scene-reveal" key={county}>
 								<h3 className="text-muted-foreground text-xs font-medium">
 									{county}
 								</h3>
@@ -335,10 +190,10 @@ export function HomeBelowFold() {
 				</div>
 			</section>
 
-			<section className="border-border bg-card section-y-tight section-defer border-y">
-				<div className="container-shell">
+			<section className="surface-paper section-y-tight section-defer">
+				<div className="container-shell scene-reveal">
 					<p className="spec-label spec-label-center">
-						Experienced with leading equipment brands
+						Trusted equipment partners
 					</p>
 					<div className="mt-10 grid grid-cols-2 items-center gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-5">
 						{trustedBrands.map((brand) => (
@@ -360,81 +215,9 @@ export function HomeBelowFold() {
 				</div>
 			</section>
 
-			{/*
-			  How it works. A numbered process replaces the old grid of four
-			  wrench cards, which restated the trust bar. Steps run down a rail
-			  so the sequence reads at a glance; the Google review panel sits
-			  beside it as the outcome of that process.
-			*/}
-			<section className="section-y section-defer">
-				<div className="container-shell grid grid-cols-1 items-start gap-[var(--space-block)] [overflow-wrap:anywhere] lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:gap-16">
-					<div>
-						<div className="section-head">
-							<p className="spec-label">How it works</p>
-							<h2 className="type-title">
-								Real people. Honest recommendations.
-							</h2>
-							<p className="type-lead">
-								We are not corporate plumbers trying to hit an upsell quota.
-								Here is what happens after you call.
-							</p>
-						</div>
-						<ol className="process-rail mt-[var(--space-block)]">
-							{processSteps.map(({ title, text }, index) => (
-								<li key={title}>
-									<span aria-hidden="true" className="process-num">
-										{String(index + 1).padStart(2, "0")}
-									</span>
-									<div className="min-w-0 pb-8">
-										<h3 className="type-subtitle text-[1.125rem]">{title}</h3>
-										<p className="text-muted-foreground mt-2 max-w-prose text-[0.9375rem] leading-relaxed">
-											{text}
-										</p>
-									</div>
-								</li>
-							))}
-						</ol>
-						<div className="flex w-full min-w-0 flex-col flex-wrap gap-3 sm:flex-row">
-							<LeadActions callVariantWhenQuotePrimary="outline" quoteArrow />
-						</div>
-					</div>
-
-					<div className="surface-float @container relative overflow-hidden rounded-xl px-[min(1.75rem,28px)] py-8 sm:px-[min(2.5rem,40px)] sm:py-10 lg:sticky lg:top-[calc(var(--header-h)+1.5rem)]">
-						<p className="spec-label">Google reviews</p>
-						<h3 className="type-subtitle mt-6">Leave us a Google review</h3>
-						<p className="text-on-dark-muted mt-4 max-w-prose text-[0.9375rem] leading-relaxed">
-							If we recently finished plumbing or septic work at your home, the
-							most helpful place to share how the job went is Google. You can
-							also read reviews on our Google listing. We do not publish star
-							ratings or review counts on this site.
-						</p>
-						<div className="mt-8 flex flex-col items-start gap-3">
-							<GoogleReviewButton onDark />
-							<a
-								className="text-on-dark focus-visible:ring-ring inline-flex min-h-11 items-center rounded-sm text-sm font-semibold underline underline-offset-4 outline-none focus-visible:ring-2"
-								href={siteConfig.googleBusinessUrl}
-							>
-								Read reviews on Google
-							</a>
-						</div>
-						<Link
-							prefetch={false}
-							className={cn(
-								buttonVariants({ variant: "inverse", size: "lg", wrap: true }),
-								"mt-8 w-full sm:w-auto @max-[12rem]:flex-col @max-[12rem]:px-0",
-							)}
-							href="/testimonials"
-						>
-							How we handle reviews
-							<ArrowRight aria-hidden="true" />
-						</Link>
-					</div>
-				</div>
-			</section>
-
-			<section className="section-y border-border surface-sunken section-defer border-y">
+			<section className="section-y surface-sand section-defer">
 				<div className="container-shell grid grid-cols-1 items-start gap-[var(--space-block)] lg:grid-cols-[minmax(0,24rem)_minmax(0,1fr)]">
-					<div className="section-head">
+					<div className="section-head scene-reveal">
 						<p className="spec-label">Frequently asked</p>
 						<h2 className="type-title">
 							Straight answers to common questions.
@@ -444,35 +227,57 @@ export function HomeBelowFold() {
 							<a className="text-link" href={contactInfo.phoneHref}>
 								{contactInfo.phoneDisplay}
 							</a>{" "}
-							and talk to someone who understands the work.
+							or email{" "}
+							<a className="text-link" href={contactInfo.emailHref}>
+								{contactInfo.email}
+							</a>
+							.
 						</p>
+						<div className="surface-espresso mt-8 rounded-xl px-[min(1.75rem,28px)] py-8 sm:px-[min(2.5rem,40px)]">
+							<p className="spec-label">Google reviews</p>
+							<h3 className="type-subtitle text-on-dark mt-6">
+								Leave us a Google review
+							</h3>
+							<p className="text-on-dark-muted mt-4 max-w-prose text-[0.9375rem] leading-relaxed">
+								If we recently finished plumbing or septic work at your home,
+								the most helpful place to share how the job went is Google. You
+								can also read reviews on our Google listing. We do not publish
+								star ratings or review counts on this site.
+							</p>
+							<div className="mt-8 flex flex-col items-start gap-3">
+								<GoogleReviewButton onDark />
+								<a
+									className="text-on-dark focus-visible:ring-ring inline-flex min-h-11 items-center rounded-sm text-sm font-semibold underline underline-offset-4 outline-none focus-visible:ring-2"
+									href={siteConfig.googleBusinessUrl}
+								>
+									Read reviews on Google
+								</a>
+							</div>
+						</div>
 					</div>
-					<HomeFaq faqs={faqs} />
+					<div className="scene-reveal">
+						<HomeFaq faqs={faqs} />
+					</div>
 				</div>
 			</section>
 
-			{/*
-			  Closing band. The number itself is the headline of the right-hand
-			  panel, set large enough to read from across a room, with hours and
-			  email on an aligned icon list beneath it.
-			*/}
-			<section className="surface-hero section-y relative overflow-hidden">
+			<section className="surface-cta section-y relative">
 				<div className="container-shell relative grid grid-cols-1 items-center gap-[var(--space-block)] lg:grid-cols-[minmax(0,1fr)_minmax(0,30rem)] lg:gap-16">
-					<div className="section-head max-w-2xl min-w-0">
+					<div className="section-head scene-reveal max-w-2xl min-w-0">
 						<p className="spec-label">Wade&apos;s Plumbing &amp; Septic</p>
 						<h2 className="type-headline text-on-dark">
-							Ready to get started?
+							{siteConfig.brandPromise}.
 						</h2>
 						<p className="type-lead text-on-dark-muted text-pretty">
 							Call or request a free quote. We explain the options with no
 							pressure. The price is set before any work begins.
 						</p>
 					</div>
-					<div className="surface-float min-w-0 rounded-xl p-[min(1.75rem,28px)] sm:p-8">
+					<div className="surface-float scene-reveal min-w-0 rounded-xl p-[min(1.75rem,28px)] sm:p-8">
 						<p className="text-on-dark-subtle text-xs">Call the office</p>
 						<ProtectedContactLink
 							ariaLabel={`Call ${contactInfo.phoneDisplay}`}
-							className="font-display text-primary-bright hover:text-on-dark mt-2 inline-flex min-h-11 items-center text-[clamp(2rem,5vw,2.75rem)] leading-none font-semibold tracking-[-0.03em] [overflow-wrap:anywhere] transition-colors"
+							className="font-display text-primary-bright hover:text-on-dark spec-nums mt-2 inline-flex min-h-11 items-center text-[clamp(2rem,5vw,2.75rem)] leading-none font-semibold tracking-[-0.03em] [overflow-wrap:anywhere] transition-colors"
 							kind="phone"
 						>
 							{contactInfo.phoneDisplay}
