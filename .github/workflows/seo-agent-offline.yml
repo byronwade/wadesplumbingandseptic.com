@@ -10,14 +10,10 @@ on:
 permissions:
   contents: read
 
-defaults:
-  run:
-    shell: bash
-
 jobs:
   verify:
     name: Credential-free offline verification
-    runs-on: [self-hosted, linux, x64, wades-seo-offline]
+    runs-on: [self-hosted, x64, wades-seo-offline]
     timeout-minutes: 20
     env:
       SEO_AGENT_OFFLINE_CI: "true"
@@ -30,10 +26,7 @@ jobs:
           persist-credentials: false
 
       - name: Select approved Eve runtime
-        run: |
-          echo "/home/bcw19/actions-runner-wades/externals/node24/bin" >> "$GITHUB_PATH"
-          node --version
-          npm --version
+        run: node automation/seo-agent/scripts/select-approved-node.mjs
 
       - name: Verify isolated runner policy
         run: node automation/seo-agent/scripts/verify-self-hosted-runner.mjs
@@ -49,16 +42,7 @@ jobs:
         run: npm ci --offline --ignore-scripts --omit=peer
 
       - name: Run canonical deterministic verification
-        run: |
-          set -o pipefail
-          started_at="$(date +%s)"
-          set +e
-          npm run verify:all 2>&1 | tee "$RUNNER_TEMP/seo-agent-offline.log"
-          verification_exit="${PIPESTATUS[0]}"
-          set -e
-          finished_at="$(date +%s)"
-          node automation/seo-agent/scripts/record-offline-provenance.mjs --verification-command="npm run verify:all" --exit-code="$verification_exit" --duration-seconds="$((finished_at - started_at))"
-          exit "$verification_exit"
+        run: node automation/seo-agent/scripts/run-offline-verification.mjs
 
       - name: Publish redacted offline evidence
         if: always()
