@@ -596,6 +596,27 @@ export function jsonLdRequiredFieldIssues(
 			}
 		}
 
+		if (types.includes("CollectionPage")) {
+			for (const field of ["name", "url"] as const) {
+				if (!hasField(node, field)) issues.push(`${here}: missing ${field}`)
+			}
+			if (hasField(node, "mainEntity")) {
+				const main = node.mainEntity
+				const mainTypes =
+					main && typeof main === "object" && !Array.isArray(main)
+						? schemaTypes((main as JsonLdNode)["@type"])
+						: []
+				if (!mainTypes.includes("ItemList")) {
+					issues.push(`${here}: mainEntity must be an ItemList`)
+				} else {
+					const items = (main as JsonLdNode).itemListElement
+					if (!Array.isArray(items) || items.length === 0) {
+						issues.push(`${here}: ItemList missing itemListElement`)
+					}
+				}
+			}
+		}
+
 		if (types.includes("ContactPage")) {
 			for (const field of ["name", "url", "about", "mainEntity"] as const) {
 				if (!hasField(node, field)) issues.push(`${here}: missing ${field}`)

@@ -185,6 +185,13 @@ export const plumbingTerms: GlossaryTerm[] = [
 			"Mid-century homes from Seabright to Soquel frequently have copper supply lines in slabs and crawl spaces. Coastal salt air can accelerate corrosion on exterior hose bibs and pool lines in Aptos and La Selva Beach.",
 		homeownerTip:
 			"Watch for green staining on pipes or small damp spots on ceilings below bathrooms as early pinhole leak signs.",
+		relatedGuides: [
+			{
+				href: "/frozen-pipes-why-they-burst-where-theres-no-ice",
+				title: "Frozen Pipes: Why They Burst Where There's No Ice",
+				lead: "A copper line can split where the water is still liquid, then leak after the thaw. That sequence is in",
+			},
+		],
 		relatedServiceSlugs: [
 			"pipe-repair-and-replacement",
 			"water-line-repair-and-installation",
@@ -554,6 +561,13 @@ export const plumbingTerms: GlossaryTerm[] = [
 			"Santa Cruz County slab-on-grade homes from the 1950s and 1960s in Live Oak and Aptos frequently hide pinhole leaks under tile. Hillside properties with long exterior supply runs use leak detection to avoid trenching entire yards.",
 		homeownerTip:
 			"An unexplained jump on your water bill or warm spot on the floor warrants leak detection before repainting or retiling.",
+		relatedGuides: [
+			{
+				href: "/pex-pinhole-leaks-why-a-second-leak-shows-up",
+				title: "PEX Pinhole Leaks: Why a Second Leak Shows Up",
+				lead: "The first leak is a repair. The second leak changes what evidence to keep. That walkthrough is in",
+			},
+		],
 		relatedServiceSlugs: [
 			"leak-detection",
 			"pipe-repair-and-replacement",
@@ -974,6 +988,13 @@ export const plumbingTerms: GlossaryTerm[] = [
 			"Santa Cruz repipes often replace galvanized supply in 1940s cottages with PEX homeruns from a manifold. Long supply runs in mountain chalets need insulation where pipes pass through unheated crawl spaces.",
 		homeownerTip:
 			"Replace braided supply hoses to washing machines and toilets every five to seven years as preventive maintenance.",
+		relatedGuides: [
+			{
+				href: "/frozen-pipes-why-they-burst-where-theres-no-ice",
+				title: "Frozen Pipes: Why They Burst Where There's No Ice",
+				lead: "Unheated crawl-space supply lines can freeze, then leak after the thaw. That sequence is in",
+			},
+		],
 		relatedServiceSlugs: [
 			"water-line-repair-and-installation",
 			"pipe-repair-and-replacement",
@@ -1185,6 +1206,13 @@ export const plumbingTerms: GlossaryTerm[] = [
 			"Santa Cruz County properties mix meter locations at the street, sidewalk, or side yard, especially on hillside driveways in Scotts Valley. Long uninsulated lines in crawl spaces can freeze during rare cold snaps above the fog belt.",
 		homeownerTip:
 			"Know where your water meter and main shutoff are before a leak; label them for household members.",
+		relatedGuides: [
+			{
+				href: "/frozen-pipes-why-they-burst-where-theres-no-ice",
+				title: "Frozen Pipes: Why They Burst Where There's No Ice",
+				lead: "Long uninsulated water lines can freeze in a rare cold snap, then leak after the thaw. That sequence is in",
+			},
+		],
 		relatedServiceSlugs: [
 			"water-line-repair-and-installation",
 			"leak-detection",

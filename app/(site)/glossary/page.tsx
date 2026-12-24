@@ -14,19 +14,21 @@ import {
 	getGlossaryTerms,
 	glossaryHubPath,
 	glossaryHubs,
+	glossaryIndex,
 	glossaryTermPath,
 } from "@/lib/glossary"
-import { absoluteUrl, breadcrumbJsonLd, buildPageMetadata } from "@/lib/seo"
+import { GLOSSARY_INDEX_IMAGE_ALT } from "@/lib/glossary/image-alts"
+import { glossaryIndexCollectionJsonLd } from "@/lib/glossary/schema"
+import { breadcrumbJsonLd, buildPageMetadata } from "@/lib/seo"
 import { cn } from "@/lib/utils"
 
-const pageHeading = "Plumbing & Septic Glossary"
+const pageHeading = glossaryIndex.heading
 
 export const metadata: Metadata = buildPageMetadata({
-	title: pageHeading,
-	description:
-		"Two plain-English glossaries for Santa Cruz County homeowners. Plumbing terms and septic system terms from Wade's licensed local team.",
+	title: glossaryIndex.title,
+	description: glossaryIndex.description,
 	pathname: "/glossary",
-	image: "/images/work/precision-valve-installation.webp",
+	image: glossaryIndex.image,
 })
 
 async function GlossaryIndexBody() {
@@ -145,10 +147,14 @@ export default function GlossaryIndexPage() {
 	return (
 		<main id="main-content">
 			<ContentHero
+				breadcrumbs={[
+					{ href: "/" as Route, label: "Home" },
+					{ label: pageHeading },
+				]}
 				description="Plain-English plumbing and septic definitions written for Santa Cruz County homeowners and property managers."
 				eyebrow="Reference"
-				image="/images/work/precision-valve-installation.webp"
-				imageAlt="Professional plumbing workmanship"
+				image={glossaryIndex.image}
+				imageAlt={GLOSSARY_INDEX_IMAGE_ALT}
 				title={pageHeading}
 				variant="page"
 			/>
@@ -159,26 +165,20 @@ export default function GlossaryIndexPage() {
 			/>
 			<JsonLd
 				data={[
-					{
-						"@context": "https://schema.org",
-						"@type": "CollectionPage",
-						name: pageHeading,
-						description:
-							"Plumbing and septic glossaries for Santa Cruz County homeowners.",
-						url: absoluteUrl("/glossary"),
-						hasPart: [
+					glossaryIndexCollectionJsonLd({
+						name: glossaryIndex.title,
+						description: glossaryIndex.description,
+						hubs: [
 							{
-								"@type": "CollectionPage",
+								topic: "plumbing",
 								name: glossaryHubs.plumbing.title,
-								url: absoluteUrl(glossaryHubPath("plumbing")),
 							},
 							{
-								"@type": "CollectionPage",
+								topic: "septic",
 								name: glossaryHubs.septic.title,
-								url: absoluteUrl(glossaryHubPath("septic")),
 							},
 						],
-					},
+					}),
 					breadcrumbJsonLd([
 						{ name: "Home", path: "/" },
 						{ name: pageHeading, path: "/glossary" },

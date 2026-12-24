@@ -36,6 +36,7 @@ import {
 	orderedListedServices,
 	type ListedService,
 } from "@/lib/service-listings"
+import { COMPARE_HUB_PATH, compareHub } from "@/lib/compare-guides"
 import { siteConfig } from "@/lib/site"
 
 /** Google often truncates meta descriptions near this length. */
@@ -546,6 +547,7 @@ export function contentPageBreadcrumbs(
 ) {
 	const isPost = Boolean(options?.isPost)
 	const isServiceArea = document.slug.startsWith("service-area/")
+	const isCompareGuide = document.slug.startsWith("compare/")
 	const isFaq = document.slug === "faq"
 	const currentName = document.heroTitle?.trim() || document.title
 	return [
@@ -553,6 +555,9 @@ export function contentPageBreadcrumbs(
 		...(isPost ? [{ name: "Expert Tips", path: "/expert-tips" }] : []),
 		...(isServiceArea
 			? [{ name: "Service Areas", path: "/service-areas" }]
+			: []),
+		...(isCompareGuide
+			? [{ name: compareHub.breadcrumbLabel, path: COMPARE_HUB_PATH }]
 			: []),
 		...(isFaq ? [{ name: "About Us", path: "/about-us" }] : []),
 		{ name: currentName, path: `/${document.slug}` },

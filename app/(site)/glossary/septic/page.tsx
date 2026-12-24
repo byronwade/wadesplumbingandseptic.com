@@ -6,7 +6,7 @@ import { getGlossaryTerms, glossaryHubs } from "@/lib/glossary"
 import { buildPageMetadata } from "@/lib/seo"
 
 export const metadata: Metadata = buildPageMetadata({
-	title: glossaryHubs.septic.title,
+	title: glossaryHubs.septic.metaTitle,
 	description: glossaryHubs.septic.description,
 	pathname: "/glossary/septic",
 	image: glossaryHubs.septic.image,

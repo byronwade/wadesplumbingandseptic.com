@@ -98,6 +98,7 @@ Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM (closed Saturday and Sund
 
 ## Related services
 
+- [All comparison guides](/compare)
 - [Drain cleaning](/service-offerings/drain-cleaning)
 - [Leak detection](/service-offerings/leak-detection)
 - [Water heater installation](/service-offerings/water-heater-installation)

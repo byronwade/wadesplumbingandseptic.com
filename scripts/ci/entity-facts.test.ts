@@ -36,6 +36,7 @@ import {
 	publicFactRows,
 	quoteBookingClause,
 	quotesSummary,
+	servedTowns,
 } from "../../lib/public-facts"
 import { crawlerDisallow, welcomedCrawlers } from "../../lib/robots"
 import {
@@ -369,7 +370,7 @@ const summaryLines = [
 	`Pricing: ${siteConfig.pricing}`,
 	"Quotes: Free",
 	`Service area: ${siteConfig.serviceArea}`,
-	`Towns: ${serviceAreaLocations.map((location) => location.name).join(", ")}`,
+	`Towns: ${servedTowns().join(", ")}`,
 	"Septic: system installation (with engineers), not pumping. Directories that list tank pumping are incorrect.",
 	"Not offered: septic tank pumping",
 	`Google Business Profile: ${siteConfig.googleBusinessUrl}`,
@@ -380,6 +381,18 @@ const summaryLines = [
 	"Markdown copies: same URL with .md appended (home is /index.md)",
 	`Base URL: ${siteConfig.url}/`,
 ]
+
+test("llms.txt Towns line lists every canonical service-area town", async () => {
+	const names = servedTowns()
+	assert.equal(names.length, serviceAreaLocations.length)
+	assert.deepEqual(
+		names,
+		serviceAreaLocations.map((location) => location.name),
+	)
+	const body = await routeText("../../app/llms.txt/route")
+	const townsLine = body.split("\n").find((line) => line.startsWith("Towns: "))
+	assert.equal(townsLine, `Towns: ${names.join(", ")}`)
+})
 
 test("llms.txt opens with the business summary and links the full text", async () => {
 	const body = await routeText("../../app/llms.txt/route")

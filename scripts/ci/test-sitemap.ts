@@ -72,6 +72,7 @@ async function main() {
 		pathSet.has("/leaks-and-logic"),
 		"Leaks & Logic hub must be present",
 	)
+	assert.ok(pathSet.has("/compare"), "Compare hub must be present")
 	assert.ok(pathSet.has("/contact"), "Contact must be present")
 	assert.ok(pathSet.has("/facts"), "Company facts must be present")
 	assert.ok(pathSet.has("/glossary"), "Glossary hub must be present")

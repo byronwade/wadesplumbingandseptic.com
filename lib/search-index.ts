@@ -11,6 +11,7 @@ import {
 import { getCollection } from "@/lib/content"
 import { getAllGlossaryEntries } from "@/lib/glossary"
 import { freeQuoteHref } from "@/lib/public-facts"
+import { serviceCategories } from "@/lib/service-categories"
 import { getServiceImage } from "@/lib/service-images"
 import type { SearchDocument, SearchIntent } from "@/lib/search"
 import {
@@ -241,9 +242,8 @@ export async function getSearchIndex(): Promise<SearchDocument[]> {
 		{
 			id: "category:plumbing",
 			type: "page",
-			title: "Residential Plumbing Services",
-			description:
-				"Browse residential plumbing services for Santa Cruz County homes.",
+			title: serviceCategories.plumbing.pageTitle,
+			description: serviceCategories.plumbing.description,
 			href: "/service-category/plumbing",
 			category: "Category",
 			keywords: keywordsFromText(
@@ -252,6 +252,7 @@ export async function getSearchIndex(): Promise<SearchDocument[]> {
 				"pipes",
 				"fixtures",
 				"water heater",
+				"Santa Cruz County",
 			),
 			popularity: 32,
 			intents: ["service", "browse"],
@@ -259,17 +260,18 @@ export async function getSearchIndex(): Promise<SearchDocument[]> {
 		{
 			id: "category:septic",
 			type: "page",
-			title: "Septic Services",
-			description:
-				"Septic installations with engineers, inspections, and repairs.",
+			title: serviceCategories.septic.pageTitle,
+			description: serviceCategories.septic.description,
 			href: "/service-category/septic",
 			category: "Category",
 			keywords: keywordsFromText(
 				"septic",
 				"tank",
 				"installation",
+				"engineered",
 				"leach field",
 				"drainfield",
+				"Santa Cruz County",
 			),
 			popularity: 31,
 			intents: ["service", "browse"],
@@ -277,8 +279,8 @@ export async function getSearchIndex(): Promise<SearchDocument[]> {
 		{
 			id: "category:commercial",
 			type: "page",
-			title: "Commercial Plumbing",
-			description: "Grease traps, backflow, and commercial maintenance.",
+			title: serviceCategories.commercial.pageTitle,
+			description: serviceCategories.commercial.description,
 			href: "/service-category/commercial",
 			category: "Category",
 			keywords: keywordsFromText(
@@ -286,6 +288,7 @@ export async function getSearchIndex(): Promise<SearchDocument[]> {
 				"restaurant",
 				"grease trap",
 				"business",
+				"Santa Cruz County",
 			),
 			popularity: 26,
 			intents: ["service", "browse"],

@@ -110,6 +110,7 @@ Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM (closed Saturday and Sund
 
 ## Related services
 
+- [All comparison guides](/compare)
 - [Pipe repair and replacement](/service-offerings/pipe-repair-and-replacement)
 - [Leak detection](/service-offerings/leak-detection)
 - [How to prepare for a re-pipe](/how-to-prepare-for-a-re-pipe-santa-cruz)

@@ -25,7 +25,10 @@ export type GlossaryTerm = {
 
 export type GlossaryHub = {
 	topic: GlossaryTopic
+	/** Visible H1 and breadcrumb label. */
 	title: string
+	/** SERP title: Santa Cruz County local intent, fits 60 chars with brand suffix. */
+	metaTitle: string
 	eyebrow: string
 	description: string
 	intro: string[]

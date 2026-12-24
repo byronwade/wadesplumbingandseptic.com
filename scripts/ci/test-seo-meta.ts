@@ -5,6 +5,7 @@ import path from "node:path"
 import matter from "gray-matter"
 
 import { cityServicePages, getCityLocation } from "../../lib/city-service-pages"
+import { compareHub } from "../../lib/compare-guides"
 import { plumbingTerms } from "../../lib/glossary/plumbing-terms"
 import { septicTerms } from "../../lib/glossary/septic-terms"
 import { postCategoryDescriptions } from "../../lib/post-categories"
@@ -333,9 +334,31 @@ for (const [slug, description] of Object.entries(postCategoryDescriptions)) {
 
 for (const [slug, category] of Object.entries(serviceCategories)) {
 	assertMetaReady(`service-category:${slug}`, category.description)
+	assert.ok(
+		category.pageTitle.includes("Santa Cruz County"),
+		`service-category:${slug} pageTitle must name Santa Cruz County`,
+	)
+	assert.ok(
+		category.pageTitle.length <= TITLE_MAX,
+		`service-category:${slug} pageTitle is ${category.pageTitle.length} characters`,
+	)
 }
+assert.match(
+	serviceCategories.septic.pageTitle,
+	/install/i,
+	"septic category title should name installation",
+)
+assert.doesNotMatch(
+	serviceCategories.septic.description,
+	/pumping as a service|we pump/i,
+)
+assert.match(
+	serviceCategories.septic.description,
+	/engineered septic system installation/i,
+)
 
 assertMetaReady("siteConfig.description", siteConfig.description)
 assertMetaReady("factsPageDescription", factsPageDescription)
+assertMetaReady("compareHub.description", compareHub.description)
 
 console.log("seo meta helpers ok")

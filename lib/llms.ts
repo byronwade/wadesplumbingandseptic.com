@@ -15,6 +15,7 @@ import {
 } from "@/lib/leaks-and-logic"
 import { crawlerDisallow } from "@/lib/robots"
 import { serviceCategorySlugs } from "@/lib/service-categories"
+import { COMPARE_HUB_PATH, compareGuidePathnames } from "@/lib/compare-guides"
 import { siteConfig } from "@/lib/site"
 
 export const LLMS_FULL_PATH = "/llms-full.txt"
@@ -235,12 +236,8 @@ export const llmsFullCategoryArchivePathnames: readonly string[] =
  * are dropped so the 1.6 MB cap still holds after a deep refresh.
  */
 export const llmsFullHomeownerGuidePathnames = [
-	"/compare/conventional-vs-engineered-septic",
-	"/compare/hydro-jetting-vs-snaking",
-	"/compare/repair-vs-replace-water-heater",
-	"/compare/tank-vs-tankless-water-heater",
-	"/compare/copper-vs-pex-repiping",
-	"/compare/trenchless-vs-open-trench-sewer-replacement",
+	COMPARE_HUB_PATH,
+	...compareGuidePathnames,
 	"/maintenance-guide",
 ] as const
 
@@ -325,6 +322,7 @@ Quotes: ${quotesSummary}
 License: ${siteConfig.licenses}
 Service area: ${siteConfig.serviceArea}
 Towns: ${servedTowns().join(", ")}
+
 Services: ${servicesSummary}
 Septic: ${septicSummary}
 Not offered: ${notOfferedSummary}

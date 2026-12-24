@@ -25,6 +25,7 @@ import {
 	businessId,
 	cslbOrganizationId,
 	websiteId,
+	collectionPageJsonLd,
 	companyFactsJsonLd,
 	contentPageBreadcrumbs,
 	faqPageJsonLd,
@@ -164,6 +165,17 @@ test("site JSON-LD generators include the required fields", () => {
 			title: "Contact Us",
 		}),
 		founderPersonJsonLd(),
+		collectionPageJsonLd({
+			name: "Compare Guides",
+			description: "Side-by-side plumbing and septic choice guides.",
+			pathname: "/compare",
+			items: [
+				{
+					name: "Conventional vs Engineered Septic",
+					path: "/compare/conventional-vs-engineered-septic",
+				},
+			],
+		}),
 	]
 	for (const node of nodes) {
 		assert.deepEqual(
@@ -175,6 +187,14 @@ test("site JSON-LD generators include the required fields", () => {
 })
 
 test("required-field checks fail closed on empty FAQ, breadcrumb, and plumber nodes", () => {
+	assert.ok(
+		jsonLdRequiredFieldIssues({
+			"@type": "CollectionPage",
+			name: "Hub",
+			url: "https://www.wadesplumbingandseptic.com/compare",
+			mainEntity: { "@type": "Thing" },
+		}).some((issue) => issue.includes("ItemList")),
+	)
 	assert.ok(
 		jsonLdRequiredFieldIssues({
 			"@type": "FAQPage",
@@ -412,6 +432,21 @@ test("visible breadcrumbs and BreadcrumbList must use the same labels", () => {
 	assert.deepEqual(
 		faq.map((item) => item.name),
 		["Home", "About Us", "FAQ"],
+	)
+	const compareGuide = contentPageBreadcrumbs({
+		slug: "compare/conventional-vs-engineered-septic",
+		title: "Conventional vs Engineered Septic in Santa Cruz County",
+	})
+	assert.deepEqual(
+		compareGuide.map((item) => ({ name: item.name, path: item.path })),
+		[
+			{ name: "Home", path: "/" },
+			{ name: "Compare Guides", path: "/compare" },
+			{
+				name: "Conventional vs Engineered Septic in Santa Cruz County",
+				path: "/compare/conventional-vs-engineered-septic",
+			},
+		],
 	)
 	const service = servicePageBreadcrumbs({
 		slug: "engineered-septic-system-installation",

@@ -393,6 +393,7 @@ test("indexable money pages are not markdown orphans", () => {
 
 	const required = [
 		"/facts",
+		"/compare",
 		"/maintenance-guide",
 		"/septic-solutions",
 		"/compare/conventional-vs-engineered-septic",

@@ -4,42 +4,9 @@ import { cacheLife, cacheTag } from "next/cache"
 
 import { plumbingTerms } from "@/lib/glossary/plumbing-terms"
 import { septicTerms } from "@/lib/glossary/septic-terms"
-import type {
-	GlossaryHub,
-	GlossaryTerm,
-	GlossaryTopic,
-} from "@/lib/glossary/types"
+import type { GlossaryTerm, GlossaryTopic } from "@/lib/glossary/types"
 
-export const glossaryHubs: Record<GlossaryTopic, GlossaryHub> = {
-	plumbing: {
-		topic: "plumbing",
-		title: "Plumbing Glossary",
-		eyebrow: "Homeowner Reference",
-		description:
-			"Plain-English plumbing definitions for Santa Cruz County homeowners. Covers drains, sewers, water heaters, fixtures, and water quality.",
-		intro: [
-			"Plumbing jobs move faster when everyone shares the same vocabulary. This glossary explains the terms Wade's crews use on residential and commercial calls across Santa Cruz County and nearby foothill communities.",
-			"Use it before a repair visit, while reading an estimate, or when you want to understand why a drain, water heater, or sewer recommendation matters for an older coastal or hillside home.",
-		],
-		image: "/images/work/precision-valve-installation.webp",
-		imageAlt: "Precision plumbing valve installation",
-		updated: "2026-12-21",
-	},
-	septic: {
-		topic: "septic",
-		title: "Septic Glossary",
-		eyebrow: "System Literacy",
-		description:
-			"Clear septic system definitions for tanks, drain fields, engineered treatment, alarms, and permitting in Santa Cruz County.",
-		intro: [
-			"Septic systems have their own language, especially once Santa Cruz County Environmental Health, soil conditions, and engineered treatment enter the conversation.",
-			"These definitions help homeowners understand inspections, repairs, and replacement options for conventional and advanced systems on coastal, mountain, and foothill lots. Wade's installs septic systems alongside engineers and does not pump tanks.",
-		],
-		image: "/images/work/engineered-septic-hero.webp",
-		imageAlt: "Engineered septic installation in Santa Cruz County",
-		updated: "2026-10-20",
-	},
-}
+export { glossaryHubs, glossaryIndex } from "@/lib/glossary/hubs"
 
 function termsForTopic(topic: GlossaryTopic): GlossaryTerm[] {
 	return topic === "plumbing" ? plumbingTerms : septicTerms

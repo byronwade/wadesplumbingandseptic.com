@@ -1,9 +1,11 @@
+import { COMPARE_HUB_PATH, compareHub } from "@/lib/compare-guides"
 import {
 	LEAKS_AND_LOGIC_PATH,
 	leaksAndLogicChannel,
 } from "@/lib/leaks-and-logic"
 import { factsPageQuickFacts, quickFactsPlainText } from "@/lib/quick-reference"
 import { quoteEmailConfigured } from "@/lib/quote-request"
+import { serviceCategories } from "@/lib/service-categories"
 import {
 	coverageDependsOnAddress,
 	serviceAreaLocations,
@@ -58,6 +60,7 @@ export const coreServiceSlugs = [
 /** Guides worth quoting when someone asks how to choose a plumber or septic system. */
 export const bestGuideHrefs = [
 	"/how-to-locate-trustworthy-plumbing-services-nearby",
+	COMPARE_HUB_PATH,
 	"/compare/conventional-vs-engineered-septic",
 	"/compare/hydro-jetting-vs-snaking",
 	"/compare/repair-vs-replace-water-heater",
@@ -80,14 +83,24 @@ export const keyPages = [
 	{ href: "/", title: "Home" },
 	{ href: factsPagePath, title: "Company Facts" },
 	{ href: "/services", title: "All Services" },
-	{ href: "/service-category/plumbing", title: "Residential Plumbing" },
-	{ href: "/service-category/septic", title: "Septic Services" },
-	{ href: "/service-category/commercial", title: "Commercial Services" },
+	{
+		href: "/service-category/plumbing",
+		title: serviceCategories.plumbing.pageTitle,
+	},
+	{
+		href: "/service-category/septic",
+		title: serviceCategories.septic.pageTitle,
+	},
+	{
+		href: "/service-category/commercial",
+		title: serviceCategories.commercial.pageTitle,
+	},
 	{ href: "/service-areas", title: "Service Areas" },
 	{ href: "/about-us", title: "About Us" },
 	{ href: "/faq", title: "FAQ" },
 	{ href: "/testimonials", title: "Customer Reviews" },
 	{ href: "/expert-tips", title: "Expert Tips" },
+	{ href: COMPARE_HUB_PATH, title: compareHub.breadcrumbLabel },
 	{ href: "/leaks-and-logic", title: "Leaks & Logic" },
 	{ href: "/glossary", title: "Plumbing & Septic Glossary" },
 	{ href: "/glossary/plumbing", title: "Plumbing Glossary" },
@@ -123,6 +136,11 @@ export const factLinks = [
 	{ href: freeQuoteHref, title: "Request a free quote" },
 ] as const
 
+/**
+ * Every canonical town-hub name from `serviceAreaLocations`. City × service
+ * spokes reuse those Place names; they are not extra towns. Keep this the
+ * only source for the llms.txt `Towns:` line.
+ */
 export function servedTowns() {
 	return serviceAreaLocations.map((location) => location.name)
 }
