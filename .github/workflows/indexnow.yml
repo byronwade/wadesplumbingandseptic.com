@@ -21,7 +21,7 @@ permissions:
 jobs:
   submit:
     name: Submit changed pages
-    runs-on: [self-hosted, linux, x64, wades, wades-ci]
+    runs-on: [self-hosted, x64, wades, wades-ci]
     timeout-minutes: 10
     steps:
       - name: Checkout
@@ -29,12 +29,10 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Submit to IndexNow
-        env:
-          SCOPE: ${{ inputs.scope || 'changed' }}
-        run: |
-          if [ "$SCOPE" = "all" ]; then
-            node scripts/indexnow.mjs --all
-          else
-            node scripts/indexnow.mjs --changed HEAD~1 HEAD
-          fi
+      - name: Submit all sitemap URLs
+        if: ${{ inputs.scope == 'all' }}
+        run: node scripts/indexnow.mjs --all
+
+      - name: Submit pages changed since HEAD~1
+        if: ${{ inputs.scope != 'all' }}
+        run: node scripts/indexnow.mjs --changed HEAD~1 HEAD
