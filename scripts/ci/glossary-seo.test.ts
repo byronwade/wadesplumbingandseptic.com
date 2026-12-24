@@ -11,6 +11,7 @@ import {
 } from "../../lib/glossary/image-alts"
 import { plumbingTerms } from "../../lib/glossary/plumbing-terms"
 import {
+	glossaryHubCollectionJsonLd,
 	glossaryIndexCollectionJsonLd,
 	glossaryTermSetId,
 	withGlossaryTermSetLinks,
@@ -32,6 +33,7 @@ import {
 	websiteId,
 } from "../../lib/seo"
 import { siteConfig } from "../../lib/site"
+import { jsonLdRequiredFieldIssues } from "./json-ld-validate"
 
 const GENERIC_INDEX_ALT = "Professional plumbing workmanship"
 const BANNED_CLAIMS = /Satisfaction guaranteed|Since 2005|Fast response/
@@ -99,7 +101,7 @@ test("septic glossary hub intro states installs, repairs, engineers, and no pump
 	assert.doesNotMatch(intro, /we pump|pumping as a service/i)
 })
 
-test("/glossary CollectionPage JSON-LD points at DefinedTermSet hubs", () => {
+test("/glossary CollectionPage JSON-LD lists hubs and points at DefinedTermSet nodes", () => {
 	const node = glossaryIndexCollectionJsonLd({
 		name: glossaryIndex.title,
 		description: glossaryIndex.description,
@@ -114,6 +116,16 @@ test("/glossary CollectionPage JSON-LD points at DefinedTermSet hubs", () => {
 	assert.deepEqual(node.about, { "@id": businessId })
 	assert.deepEqual(node.publisher, { "@id": businessId })
 	assert.equal(node.about["@id"], `${siteConfig.url}/#business`)
+	assert.equal(node.mainEntity["@type"], "ItemList")
+	assert.equal(node.mainEntity.numberOfItems, 2)
+	assert.deepEqual(
+		node.mainEntity.itemListElement.map((item: { url: string }) => item.url),
+		[
+			`${siteConfig.url}/glossary/plumbing`,
+			`${siteConfig.url}/glossary/septic`,
+		],
+	)
+	assert.deepEqual(jsonLdRequiredFieldIssues(node), [])
 	assert.equal(node.hasPart.length, 2)
 	for (const [index, topic] of (["plumbing", "septic"] as const).entries()) {
 		const part = node.hasPart[index]
@@ -122,6 +134,45 @@ test("/glossary CollectionPage JSON-LD points at DefinedTermSet hubs", () => {
 		assert.equal(part["@id"], `${siteConfig.url}/glossary/${topic}#termset`)
 		assert.equal(part.url, `${siteConfig.url}/glossary/${topic}`)
 	}
+
+	const hubPage = glossaryHubCollectionJsonLd({
+		name: glossaryHubs.plumbing.metaTitle,
+		description: glossaryHubs.plumbing.description,
+		topic: "plumbing",
+		terms: plumbingTerms.map((term) => ({
+			name: term.term,
+			path: `/glossary/plumbing/${term.slug}`,
+		})),
+	})
+	assert.equal(hubPage["@type"], "CollectionPage")
+	assert.equal(hubPage["@id"], `${siteConfig.url}/glossary/plumbing#webpage`)
+	assert.equal(hubPage.mainEntity["@type"], "ItemList")
+	assert.equal(hubPage.mainEntity.numberOfItems, plumbingTerms.length)
+	const firstPlumbing = plumbingTerms[0]
+	assert.ok(firstPlumbing)
+	assert.equal(
+		hubPage.mainEntity.itemListElement[0].url,
+		`${siteConfig.url}/glossary/plumbing/${firstPlumbing.slug}`,
+	)
+	assert.deepEqual(hubPage.hasPart, { "@id": glossaryTermSetId("plumbing") })
+	assert.deepEqual(hubPage.isPartOf, { "@id": websiteId })
+	assert.deepEqual(hubPage.about, { "@id": businessId })
+	assert.deepEqual(hubPage.publisher, { "@id": businessId })
+	assert.deepEqual(jsonLdRequiredFieldIssues(hubPage), [])
+
+	const septicHub = glossaryHubCollectionJsonLd({
+		name: glossaryHubs.septic.metaTitle,
+		description: glossaryHubs.septic.description,
+		topic: "septic",
+		terms: septicTerms.map((term) => ({
+			name: term.term,
+			path: `/glossary/septic/${term.slug}`,
+		})),
+	})
+	assert.equal(septicHub.mainEntity["@type"], "ItemList")
+	assert.equal(septicHub.mainEntity.numberOfItems, septicTerms.length)
+	assert.deepEqual(septicHub.hasPart, { "@id": glossaryTermSetId("septic") })
+	assert.deepEqual(jsonLdRequiredFieldIssues(septicHub), [])
 
 	const helper = definedTermSetJsonLd({
 		name: glossaryHubs.plumbing.title,
@@ -149,10 +200,12 @@ test("/glossary CollectionPage JSON-LD points at DefinedTermSet hubs", () => {
 	assert.doesNotMatch(indexSource, /Professional plumbing workmanship/)
 
 	const hubSource = fs.readFileSync("components/glossary-hub.tsx", "utf8")
+	assert.match(hubSource, /glossaryHubCollectionJsonLd/)
 	assert.match(hubSource, /withGlossaryTermSetLinks/)
-	assert.match(hubSource, /glossaryTermSetId/)
-	assert.match(hubSource, /websiteId/)
-	assert.match(hubSource, /businessId/)
+	assert.doesNotMatch(
+		hubSource,
+		/mainEntity:\s*\{\s*"@id":\s*glossaryTermSetId/,
+	)
 })
 
 test("glossary index and term pages use descriptive Santa Cruz County alt text", () => {
