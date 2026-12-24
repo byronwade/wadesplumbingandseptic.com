@@ -6,7 +6,13 @@ import { ContentHero } from "@/components/content-hero"
 import { JsonLd } from "@/components/json-ld"
 import { ProtectedPhoneText } from "@/components/protected-contact"
 import { glossaryHubPath, glossaryTermPath } from "@/lib/glossary"
+import { glossaryTermImageAlt } from "@/lib/glossary/image-alts"
 import type { GlossaryTerm, GlossaryTopic } from "@/lib/glossary/types"
+import {
+	glossaryWalkthroughsFor,
+	isLeaksAndLogicArticlePath,
+} from "@/lib/glossary/walkthroughs"
+import { leaksAndLogicEpisodePath } from "@/lib/leaks-and-logic"
 import {
 	absoluteUrl,
 	breadcrumbJsonLd,
@@ -14,6 +20,7 @@ import {
 	definedTermJsonLd,
 	websiteId,
 } from "@/lib/seo"
+
 function paragraphs(text: string) {
 	return text
 		.split(/\n\n+/)
@@ -44,6 +51,10 @@ export function GlossaryTermPage({
 		{ name: hubLabel, path: hubPath },
 		{ name: term.term, path: termPath },
 	]
+	const walkthroughs = glossaryWalkthroughsFor(topic, term.slug)
+	const extraGuides = (term.relatedGuides ?? []).filter(
+		(guide) => !isLeaksAndLogicArticlePath(guide.href),
+	)
 
 	return (
 		<main id="main-content">
@@ -61,7 +72,7 @@ export function GlossaryTermPage({
 						? "/images/work/precision-valve-installation.webp"
 						: "/images/work/engineered-septic-hero.webp"
 				}
-				imageAlt={term.term}
+				imageAlt={glossaryTermImageAlt(topic, term.term)}
 				title={term.term}
 				variant="article"
 			/>
@@ -82,7 +93,7 @@ export function GlossaryTermPage({
 							{paragraph}
 						</p>
 					))}
-					{term.relatedGuides?.map((guide) => (
+					{extraGuides.map((guide) => (
 						<p className="type-body" key={guide.href}>
 							{guide.lead}{" "}
 							<Link
@@ -113,6 +124,35 @@ export function GlossaryTermPage({
 					</h2>
 					<p className="type-body">{term.homeownerTip}</p>
 				</section>
+
+				{walkthroughs.length ? (
+					<section
+						aria-labelledby="walkthrough-heading"
+						className="border-border rounded-lg border p-5 px-[min(1.25rem,20px)]"
+					>
+						<h2 className="type-card-title mb-2" id="walkthrough-heading">
+							{walkthroughs.length === 1
+								? "Watch the Leaks & Logic walkthrough"
+								: "Related Leaks & Logic walkthroughs"}
+						</h2>
+						<ul className="space-y-3">
+							{walkthroughs.map((episode) => (
+								<li key={episode.slug}>
+									<p className="type-body">
+										<Link
+											prefetch={false}
+											className="text-link font-semibold"
+											href={leaksAndLogicEpisodePath(episode.slug) as Route}
+										>
+											{episode.articleTitle}
+										</Link>
+										. {episode.summary}
+									</p>
+								</li>
+							))}
+						</ul>
+					</section>
+				) : null}
 
 				{relatedServices.length ? (
 					<section aria-labelledby="services-heading" className="space-y-4">
