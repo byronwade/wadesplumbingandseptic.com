@@ -117,6 +117,7 @@ export type ContentHeroVariant =
 	| "service"
 	| "article"
 	| "index"
+	| "film"
 	/** @deprecated Prefer `page`. Kept so older call sites keep compiling. */
 	| "default"
 	| "marketing"
@@ -224,7 +225,7 @@ function BreadcrumbTrail({
 
 function normalizeVariant(
 	variant: ContentHeroVariant,
-): "page" | "service" | "article" | "index" {
+): "page" | "service" | "article" | "index" | "film" {
 	if (variant === "default" || variant === "marketing") return "page"
 	return variant
 }
@@ -248,6 +249,7 @@ function FilmCredentialStrip() {
  * - article: editorial / blog post intro (light, featured image, Call / Free Quote)
  * - service: Film Hero. Charcoal/espresso canvas, aspect-locked work photo,
  *   hairline breadcrumb, tabular credentials, Call / Email / Quote.
+ * - film: Charcoal media header for Leaks & Logic episodes (16:9 player slot).
  * - index: Editorial Header. Quiet chrome for hubs and catalogs.
  * - page: Editorial Header. Store, evidence, and utility landings.
  */
@@ -265,6 +267,7 @@ export function ContentHero({
 	showActions,
 	compact = false,
 	actions,
+	children,
 }: {
 	title: string
 	description: ReactNode
@@ -284,6 +287,8 @@ export function ContentHero({
 	compact?: boolean
 	/** Replace the default Quote + Call pair (contact uses Call + Email). */
 	actions?: ReactNode
+	/** Film variant: 16:9 player or other media under the dek. */
+	children?: ReactNode
 }) {
 	const kind = normalizeVariant(variant)
 	const trail = buildBreadcrumbs({ title, parent, breadcrumbs })
@@ -332,6 +337,38 @@ export function ContentHero({
 									src={image}
 								/>
 							</div>
+						</figure>
+					) : null}
+				</div>
+			</header>
+		)
+	}
+
+	if (kind === "film") {
+		return (
+			<header className="hero-film surface-hero overflow-hidden">
+				<div className="container-shell pt-7 pb-8 sm:pt-10 lg:py-14">
+					<BreadcrumbTrail items={trail} tone="dark" />
+					<div className="section-head max-w-3xl">
+						{eyebrow ? <p className="spec-label">{eyebrow}</p> : null}
+						<h1 className="type-headline text-on-dark">{title}</h1>
+						<p className="type-lead text-on-dark-muted">{description}</p>
+					</div>
+					{actionRow ? (
+						<div className="mt-6 flex min-w-0 flex-col flex-wrap items-stretch gap-3 sm:mt-8 sm:flex-row sm:items-center">
+							{actions ?? <LeadActions size="lg" />}
+						</div>
+					) : null}
+					{meta ? <div className="text-on-dark-muted mt-6">{meta}</div> : null}
+					{children ? (
+						<div className="film-player mt-8 sm:mt-10">{children}</div>
+					) : image ? (
+						<figure className="film-player relative mt-8 aspect-video sm:mt-10">
+							<ContentHeroImage
+								alt={imageAlt?.trim() || title}
+								priority
+								src={image}
+							/>
 						</figure>
 					) : null}
 				</div>

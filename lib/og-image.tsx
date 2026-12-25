@@ -14,11 +14,12 @@ export type OgRenderOptions = {
 	image?: string | null
 }
 
-const INK = "#0c0b0a"
-const COPPER = "#c4783a"
-const COPPER_BRIGHT = "#e0a35c"
-const PAPER = "#f7f7f5"
-const MUTED = "#c4b8a8"
+const INK = "#0E0C0A"
+const ESPRESSO = "#23140b"
+const COPPER = "#9e511e"
+const COPPER_BRIGHT = "#e18e4c"
+const PAPER = "#fcfaf6"
+const MUTED = "#d6cfc4"
 
 async function loadOgAsset(filename: string) {
 	return readFile(join(process.cwd(), "assets/og", filename))
@@ -147,8 +148,8 @@ export async function renderOgImage({
 					height: OG_HEIGHT,
 					display: "flex",
 					backgroundImage: hasPhoto
-						? `linear-gradient(105deg, rgba(12,11,10,0.96) 0%, rgba(12,11,10,0.88) 38%, rgba(12,11,10,0.45) 62%, rgba(12,11,10,0.2) 100%)`
-						: `linear-gradient(145deg, #14110e 0%, ${INK} 48%, #1a1510 100%)`,
+						? `linear-gradient(105deg, rgba(14,12,10,0.96) 0%, rgba(14,12,10,0.88) 38%, rgba(35,20,11,0.45) 62%, rgba(14,12,10,0.2) 100%)`
+						: `linear-gradient(145deg, ${ESPRESSO} 0%, ${INK} 48%, #141414 100%)`,
 				}}
 			/>
 
@@ -183,7 +184,7 @@ export async function renderOgImage({
 					paddingRight: 56,
 				}}
 			>
-				{/* Wordmark — mark sits plain, no circular badge frame */}
+				{/* Wordmark: mark sits plain, no circular badge frame */}
 				<div
 					style={{
 						display: "flex",
@@ -303,7 +304,7 @@ export async function renderOgImage({
 						flexDirection: "row",
 						alignItems: "center",
 						justifyContent: "space-between",
-						borderTop: "2px solid rgba(196,120,58,0.55)",
+						borderTop: "2px solid rgba(225,142,76,0.45)",
 						paddingTop: 18,
 						width: 700,
 					}}
@@ -314,10 +315,10 @@ export async function renderOgImage({
 							fontFamily: "Manrope",
 							fontSize: 16,
 							fontWeight: 500,
-							color: MUTED,
+							color: PAPER,
 						}}
 					>
-						Santa Cruz County, CA
+						{siteConfig.brandPromise}
 					</div>
 					<div
 						style={{

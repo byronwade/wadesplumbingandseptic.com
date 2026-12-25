@@ -198,6 +198,7 @@ export function publicFactRows(
 ): PublicFactRow[] {
 	return [
 		{ term: "Business", detail: siteConfig.name },
+		{ term: "Promise", detail: siteConfig.brandPromise },
 		{ term: "What we do", detail: siteConfig.description },
 		{ term: "Services", detail: servicesSummary },
 		{

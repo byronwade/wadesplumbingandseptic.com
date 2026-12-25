@@ -8,6 +8,7 @@ import {
 	youtubeThumbnailUrl,
 	youtubeWatchUrl,
 } from "@/lib/video"
+import { cn } from "@/lib/utils"
 
 export function YouTubeLiteEmbed({
 	videoId,
@@ -15,19 +16,21 @@ export function YouTubeLiteEmbed({
 	caption,
 	channelName,
 	channelUrl,
+	className,
 }: {
 	videoId: string
 	title: string
 	caption: string
 	channelName: string
 	channelUrl: string
+	className?: string
 }) {
 	const [playing, setPlaying] = useState(false)
 	const watchUrl = youtubeWatchUrl(videoId)
 	const thumbnailUrl = youtubeThumbnailUrl(videoId)
 
 	return (
-		<figure className="youtube-lite not-prose my-8">
+		<figure className={cn("youtube-lite not-prose my-8", className)}>
 			<div className="relative aspect-video w-full overflow-hidden rounded-lg bg-black">
 				{playing ? (
 					<iframe
@@ -65,17 +68,17 @@ export function YouTubeLiteEmbed({
 							aria-hidden="true"
 							className="absolute inset-0 grid place-items-center"
 						>
-							<span className="youtube-lite-play grid h-16 w-16 place-items-center rounded-full bg-red-600 shadow-lg">
-								<span className="ml-0.5 border-y-8 border-l-[14px] border-y-transparent border-l-white" />
+							<span className="youtube-lite-play">
+								<span className="youtube-lite-play-icon" />
 							</span>
 						</span>
 					</a>
 				)}
 			</div>
-			<figcaption className="text-muted-foreground mt-3 text-sm leading-relaxed">
+			<figcaption className="text-on-dark-muted mt-3 text-sm leading-relaxed">
 				{caption}{" "}
 				<a
-					className="text-link font-semibold"
+					className="text-on-dark font-semibold underline decoration-current/40 underline-offset-4 hover:decoration-current"
 					href={channelUrl}
 					rel="noreferrer"
 					target="_blank"

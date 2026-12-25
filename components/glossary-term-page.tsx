@@ -5,7 +5,7 @@ import { ContactCta } from "@/components/contact-cta"
 import { ContentHero } from "@/components/content-hero"
 import { JsonLd } from "@/components/json-ld"
 import { ProtectedPhoneText } from "@/components/protected-contact"
-import { glossaryHubPath, glossaryTermPath } from "@/lib/glossary"
+import { glossaryHubPath, glossaryTermPath } from "@/lib/glossary/paths"
 import { glossaryTermImageAlt } from "@/lib/glossary/image-alts"
 import type { GlossaryTerm, GlossaryTopic } from "@/lib/glossary/types"
 import {
@@ -77,15 +77,24 @@ export function GlossaryTermPage({
 				variant="article"
 			/>
 
-			<article className="article-wide-shell section-y space-y-8 [&>*]:max-w-3xl">
-				{term.alsoKnownAs?.length ? (
-					<p className="type-meta text-muted-foreground font-semibold">
-						Also called: {term.alsoKnownAs.join(", ")}
+			<article className="surface-paper article-wide-shell section-y space-y-8 [&>*]:max-w-[var(--measure-evidence)]">
+				<section
+					aria-labelledby="definition-heading"
+					className="definition-callout space-y-3"
+				>
+					<p className="spec-label" id="definition-heading">
+						Definition
 					</p>
-				) : null}
+					<p className="type-lead text-foreground">{term.shortDefinition}</p>
+					{term.alsoKnownAs?.length ? (
+						<p className="type-meta text-muted-foreground font-semibold">
+							Also called: {term.alsoKnownAs.join(", ")}
+						</p>
+					) : null}
+				</section>
 
-				<section aria-labelledby="definition-heading" className="space-y-4">
-					<h2 className="type-title" id="definition-heading">
+				<section aria-labelledby="meaning-heading" className="space-y-4">
+					<h2 className="type-title" id="meaning-heading">
 						What it means
 					</h2>
 					{paragraphs(term.definition).map((paragraph) => (
@@ -97,9 +106,9 @@ export function GlossaryTermPage({
 						<p className="type-body" key={guide.href}>
 							{guide.lead}{" "}
 							<Link
-								prefetch={false}
 								className="text-link"
 								href={guide.href as Route}
+								prefetch={false}
 							>
 								{guide.title}
 							</Link>
@@ -117,9 +126,9 @@ export function GlossaryTermPage({
 
 				<section
 					aria-labelledby="tip-heading"
-					className="border-border bg-muted/40 rounded-lg border p-5 px-[min(1.25rem,20px)]"
+					className="definition-callout space-y-2"
 				>
-					<h2 className="type-card-title mb-2" id="tip-heading">
+					<h2 className="type-card-title" id="tip-heading">
 						Homeowner tip
 					</h2>
 					<p className="type-body">{term.homeownerTip}</p>
@@ -140,9 +149,9 @@ export function GlossaryTermPage({
 								<li key={episode.slug}>
 									<p className="type-body">
 										<Link
-											prefetch={false}
 											className="text-link font-semibold"
 											href={leaksAndLogicEpisodePath(episode.slug) as Route}
+											prefetch={false}
 										>
 											{episode.articleTitle}
 										</Link>
@@ -163,9 +172,9 @@ export function GlossaryTermPage({
 							{relatedServices.map((service) => (
 								<li key={service.slug}>
 									<Link
-										prefetch={false}
-										className="border-border hover:border-primary/40 hover:bg-muted/40 block rounded-lg border p-4 px-[min(1rem,16px)] font-semibold [overflow-wrap:anywhere] transition-colors"
+										className="related-link-card"
 										href={`/service-offerings/${service.slug}` as Route}
+										prefetch={false}
 									>
 										{service.title}
 									</Link>
@@ -187,9 +196,9 @@ export function GlossaryTermPage({
 							{relatedTerms.map((related) => (
 								<li key={related.slug}>
 									<Link
-										prefetch={false}
-										className="border-border hover:border-primary/40 hover:bg-muted/40 inline-flex rounded-md border px-3 py-1.5 text-sm font-semibold transition-colors"
+										className="term-link"
 										href={glossaryTermPath(topic, related.slug) as Route}
+										prefetch={false}
 									>
 										{related.term}
 									</Link>
@@ -202,9 +211,9 @@ export function GlossaryTermPage({
 				<p className="type-body text-muted-foreground">
 					Also explore the{" "}
 					<Link
-						prefetch={false}
 						className="text-link"
 						href={glossaryHubPath(otherTopic) as Route}
+						prefetch={false}
 					>
 						{otherTopic === "plumbing"
 							? "Plumbing Glossary"

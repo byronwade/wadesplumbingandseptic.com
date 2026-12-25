@@ -41,69 +41,73 @@ export function AnswerFirst({
 	return (
 		<section
 			aria-label="Quick answer"
-			className={cn("border-border bg-card border-b", className)}
+			className={cn("border-border bg-paper border-b", className)}
 		>
 			<div className="container-shell py-6 sm:py-8">
-				<p className="spec-label">Quick answer</p>
-				<ul className="mt-3 flex flex-wrap gap-[min(0.375rem,6px)]">
-					<li>
-						<span className={chipClass}>CSLB #{siteConfig.licenseNumber}</span>
-					</li>
-					<li>
-						<span className={chipClass}>Quotes are free</span>
-					</li>
-					<li>
-						<span className={chipClass}>{weekdayHoursPhrase()}</span>
-					</li>
-					<li>
-						<a className={chipClass} href={siteConfig.phoneHref}>
-							{siteConfig.phone}
-						</a>
-					</li>
-					{quoteEmailReady ? null : (
+				<div className="definition-callout">
+					<p className="spec-label">Quick answer</p>
+					<ul className="mt-3 flex flex-wrap gap-[min(0.375rem,6px)]">
 						<li>
-							<a className={chipClass} href={contactInfo.emailHref}>
-								{siteConfig.email}
+							<span className={chipClass}>
+								CSLB #{siteConfig.licenseNumber}
+							</span>
+						</li>
+						<li>
+							<span className={chipClass}>Quotes are free</span>
+						</li>
+						<li>
+							<span className={chipClass}>{weekdayHoursPhrase()}</span>
+						</li>
+						<li>
+							<a className={chipClass} href={siteConfig.phoneHref}>
+								{siteConfig.phone}
 							</a>
 						</li>
-					)}
-				</ul>
-				<p className="text-muted-foreground mt-3 max-w-3xl text-sm leading-relaxed text-pretty">
-					{lead} Quotes are free. Licensed {siteConfig.licenses}. Call{" "}
-					<a className={tapLinkClass} href={siteConfig.phoneHref}>
-						{siteConfig.phone}
-					</a>{" "}
-					{weekdayHoursPhrase()} (closed Saturday and Sunday), or{" "}
-					{quoteEmailReady ? (
-						<span className="whitespace-nowrap">
-							<Link
-								className={tapLinkClass}
-								href={freeQuoteHref as Route}
-								prefetch={false}
-							>
-								request a free quote
-							</Link>
-							{"."}
-						</span>
-					) : (
-						<>
-							<Link
-								className={tapLinkClass}
-								href={freeQuoteHref as Route}
-								prefetch={false}
-							>
-								request a free quote
-							</Link>{" "}
-							or email{" "}
-							<span className="whitespace-nowrap">
-								<a className={tapLinkClass} href={contactInfo.emailHref}>
+						{quoteEmailReady ? null : (
+							<li>
+								<a className={chipClass} href={contactInfo.emailHref}>
 									{siteConfig.email}
 								</a>
+							</li>
+						)}
+					</ul>
+					<p className="text-muted-foreground mt-3 max-w-3xl text-sm leading-relaxed text-pretty">
+						{lead} Quotes are free. Licensed {siteConfig.licenses}. Call{" "}
+						<a className={tapLinkClass} href={siteConfig.phoneHref}>
+							{siteConfig.phone}
+						</a>{" "}
+						{weekdayHoursPhrase()} (closed Saturday and Sunday), or{" "}
+						{quoteEmailReady ? (
+							<span className="whitespace-nowrap">
+								<Link
+									className={tapLinkClass}
+									href={freeQuoteHref as Route}
+									prefetch={false}
+								>
+									request a free quote
+								</Link>
 								{"."}
 							</span>
-						</>
-					)}
-				</p>
+						) : (
+							<>
+								<Link
+									className={tapLinkClass}
+									href={freeQuoteHref as Route}
+									prefetch={false}
+								>
+									request a free quote
+								</Link>{" "}
+								or email{" "}
+								<span className="whitespace-nowrap">
+									<a className={tapLinkClass} href={contactInfo.emailHref}>
+										{siteConfig.email}
+									</a>
+									{"."}
+								</span>
+							</>
+						)}
+					</p>
+				</div>
 			</div>
 		</section>
 	)

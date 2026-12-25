@@ -55,91 +55,103 @@ export default function LeaksAndLogicPage({
 
 			<section
 				aria-labelledby="leaks-and-logic-videos-heading"
-				className="container-shell py-[var(--space-section-y)]"
+				className="surface-paper py-[var(--space-section-y)]"
 			>
-				<h2 className="type-title" id="leaks-and-logic-videos-heading">
-					Videos and matching guides
-				</h2>
-				<p className="text-muted-foreground mt-3 max-w-3xl text-sm leading-relaxed">
-					Each card is a Leaks & Logic walkthrough by plumber Byron Wade. The
-					thumbnail loads from YouTube. The article is the written version on
-					this site. Watch on the{" "}
-					<a
-						className="text-link font-semibold"
-						href={leaksAndLogicChannel.url}
-						rel="noreferrer"
-						target="_blank"
-					>
-						{leaksAndLogicChannel.name} channel
-					</a>
-					.
-				</p>
-				<ul className="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-					{leaksAndLogicEpisodes.map((episode) => {
-						const articleHref = leaksAndLogicEpisodePath(episode.slug) as Route
-						const watchUrl = leaksAndLogicWatchUrl(episode.video.id)
-						const thumb = leaksAndLogicThumbnailUrl(episode.video.id)
-						return (
-							<li key={episode.slug}>
-								<article className="surface-panel flex h-full min-w-0 flex-col overflow-hidden">
-									<a
-										className="relative block aspect-video bg-black"
-										href={watchUrl}
-										rel="noreferrer"
-										target="_blank"
-									>
-										{/* Native img: i.ytimg.com thumbnail, no next/image or third-party JS. */}
-										{/* eslint-disable-next-line @next/next/no-img-element */}
-										<img
-											alt=""
-											className="absolute inset-0 h-full w-full object-cover"
-											decoding="async"
-											height={720}
-											loading="lazy"
-											src={thumb}
-											width={1280}
-										/>
-										<span className="sr-only">
-											Watch on YouTube: {episode.video.name}
-										</span>
-									</a>
-									<div className="flex min-w-0 flex-1 flex-col gap-3 p-[min(1.25rem,20px)]">
-										<h3 className="type-title text-lg">
-											<Link
-												prefetch={false}
-												className="text-link"
-												href={articleHref}
+				<div className="container-shell">
+					<h2 className="type-title" id="leaks-and-logic-videos-heading">
+						Videos and matching guides
+					</h2>
+					<p className="text-muted-foreground mt-3 max-w-3xl text-sm leading-relaxed">
+						Each card is a Leaks & Logic walkthrough by plumber Byron Wade. The
+						thumbnail loads from YouTube. The article is the written version on
+						this site. Watch on the{" "}
+						<a
+							className="text-link font-semibold"
+							href={leaksAndLogicChannel.url}
+							rel="noreferrer"
+							target="_blank"
+						>
+							{leaksAndLogicChannel.name} channel
+						</a>
+						.
+					</p>
+					<ul className="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+						{leaksAndLogicEpisodes.map((episode) => {
+							const articleHref = leaksAndLogicEpisodePath(
+								episode.slug,
+							) as Route
+							const watchUrl = leaksAndLogicWatchUrl(episode.video.id)
+							const thumb = leaksAndLogicThumbnailUrl(episode.video.id)
+							return (
+								<li key={episode.slug}>
+									<article className="explore-tile bg-card flex h-full min-w-0 flex-col overflow-hidden rounded-lg">
+										<a
+											className="relative block aspect-video bg-black"
+											href={watchUrl}
+											rel="noreferrer"
+											target="_blank"
+										>
+											{/* Native img: i.ytimg.com thumbnail, no next/image or third-party JS. */}
+											{/* eslint-disable-next-line @next/next/no-img-element */}
+											<img
+												alt=""
+												className="absolute inset-0 h-full w-full object-cover"
+												decoding="async"
+												height={720}
+												loading="lazy"
+												src={thumb}
+												width={1280}
+											/>
+											<span
+												aria-hidden="true"
+												className="absolute inset-0 grid place-items-center"
 											>
-												{episode.articleTitle}
-											</Link>
-										</h3>
-										<p className="text-muted-foreground text-sm leading-relaxed">
-											{episode.summary}
-										</p>
-										<p className="mt-auto text-sm">
-											<Link
-												prefetch={false}
-												className="text-link font-semibold"
-												href={articleHref}
-											>
-												Read the guide
-											</Link>
-											<span aria-hidden="true"> · </span>
-											<a
-												className="text-link font-semibold"
-												href={watchUrl}
-												rel="noreferrer"
-												target="_blank"
-											>
-												Watch on YouTube
-											</a>
-										</p>
-									</div>
-								</article>
-							</li>
-						)
-					})}
-				</ul>
+												<span className="youtube-lite-play">
+													<span className="youtube-lite-play-icon" />
+												</span>
+											</span>
+											<span className="sr-only">
+												Watch on YouTube: {episode.video.name}
+											</span>
+										</a>
+										<div className="flex min-w-0 flex-1 flex-col gap-3 p-[min(1.25rem,20px)]">
+											<h3 className="type-title text-lg">
+												<Link
+													prefetch={false}
+													className="text-link"
+													href={articleHref}
+												>
+													{episode.articleTitle}
+												</Link>
+											</h3>
+											<p className="text-muted-foreground text-sm leading-relaxed">
+												{episode.summary}
+											</p>
+											<p className="mt-auto text-sm">
+												<Link
+													prefetch={false}
+													className="text-link font-semibold"
+													href={articleHref}
+												>
+													Read the guide
+												</Link>
+												<span aria-hidden="true"> · </span>
+												<a
+													className="text-link font-semibold"
+													href={watchUrl}
+													rel="noreferrer"
+													target="_blank"
+												>
+													Watch on YouTube
+												</a>
+											</p>
+										</div>
+									</article>
+								</li>
+							)
+						})}
+					</ul>
+				</div>
 			</section>
 
 			<QuickReferenceStack

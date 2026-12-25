@@ -21,27 +21,13 @@ const linkClass =
 const tapLinkClass =
 	"text-foreground inline-flex min-h-11 items-center underline decoration-current/25 underline-offset-4 hover:decoration-current"
 
-function FactRows({
-	rows,
-	columns,
-}: {
-	rows: Array<{ term: string; detail: string }>
-	columns: "compact" | "full"
-}) {
+function FactRows({ rows }: { rows: Array<{ term: string; detail: string }> }) {
 	return (
-		<dl
-			className={
-				columns === "compact"
-					? "mt-4 grid grid-cols-1 gap-x-8 gap-y-4 sm:grid-cols-2 lg:grid-cols-4"
-					: "mt-6 grid grid-cols-1 gap-x-10 gap-y-5 sm:grid-cols-2"
-			}
-		>
+		<dl className="fact-sheet mt-6">
 			{rows.map((row) => (
 				<div key={row.term}>
-					<dt className="text-muted-foreground text-xs font-semibold">
-						{row.term}
-					</dt>
-					<dd className="mt-1 text-sm font-semibold">
+					<dt>{row.term}</dt>
+					<dd>
 						{row.term === "Leaks & Logic" ? (
 							<>
 								Plumber Byron Wade&apos;s YouTube plumbing education channel:{" "}
@@ -159,7 +145,7 @@ export function CompanyFacts({
 					Plain facts about {siteConfig.name}. Quotes are free. Pricing is
 					flat-rate and quoted on site before work begins.
 				</p>
-				<FactRows columns="full" rows={publicFactRows()} />
+				<FactRows rows={publicFactRows()} />
 				<ul className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm font-semibold">
 					{links.map((item) => (
 						<li key={item.href}>
