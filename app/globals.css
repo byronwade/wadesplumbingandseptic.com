@@ -328,7 +328,7 @@
 	}
 }
 
-@media (width < 22.5rem) {
+@media (width < 24rem) {
 	:root {
 		/* Stacked Call + Quote buttons, hours are screen-reader only. */
 		--call-bar-h: 8.25rem;
@@ -565,24 +565,8 @@
 
 	@media (width < 48rem) {
 		.page-jump-pill {
-			min-height: 2.5rem;
+			min-height: min(2.5rem, 40px);
 			padding: min(0.4rem, 6px) min(1rem, 16px);
-		}
-
-		/* Clipped jump pills fade at the right edge instead of cutting mid-letter. */
-		.on-this-page-scroller {
-			-webkit-mask-image: linear-gradient(
-				to right,
-				#000 0%,
-				#000 calc(100% - 1.5rem),
-				transparent 100%
-			);
-			mask-image: linear-gradient(
-				to right,
-				#000 0%,
-				#000 calc(100% - 1.5rem),
-				transparent 100%
-			);
 		}
 	}
 
@@ -2974,21 +2958,16 @@
 		white-space: normal;
 		overflow-wrap: anywhere;
 	}
+}
 
-	/* Sticky call bar: keep Call and Quote on one matched line at 390px. */
-	.mobile-call-bar .btn,
-	.mobile-call-bar .btn-wrap {
-		height: 3rem;
-		padding-inline: 0.75rem;
-		font-size: 13px;
-		line-height: 1;
-		white-space: nowrap;
-		overflow-wrap: normal;
-	}
-
-	.mobile-call-bar .btn .min-w-0 {
-		white-space: nowrap;
-	}
+/* Sticky call bar: unlayered so 13px type and 12px padding beat wrap
+   utilities. Floor height only. CallLabel must still wrap under enlarged
+   text. */
+.mobile-call-bar .btn,
+.mobile-call-bar .btn-wrap {
+	min-height: 3rem;
+	padding-inline: 0.75rem;
+	font-size: 13px;
 }
 
 /* A link inside a sentence outside Markdown: same look as `.prose a`, so the

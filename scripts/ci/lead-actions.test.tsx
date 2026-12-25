@@ -255,6 +255,12 @@ test("on-this-page jump nav appears with three or more sections", () => {
 	)
 	assert.ok(html.includes("On this page"), html)
 	assert.ok(html.includes("on-this-page-scroller"), html)
+	assert.ok(html.includes(">Quote</a>"), html)
+	assert.doesNotMatch(
+		fs.readFileSync("components/on-this-page.tsx", "utf8"),
+		/^["']use client["']/,
+		"OnThisPage must stay a zero-JS Server Component",
+	)
 	assert.ok(html.includes('href="#what-we-do"'), html)
 	assert.ok(html.includes('href="#get-a-quote"'), html)
 	assert.equal(

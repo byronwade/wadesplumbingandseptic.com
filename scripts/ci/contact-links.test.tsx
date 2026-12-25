@@ -210,8 +210,8 @@ test("the cinematic hero reserves space for the sticky mobile call bar", () => {
 	)
 	assert.match(
 		css,
-		/@media \(width < 22\.5rem\) \{[\s\S]*--call-bar-h: 8\.25rem;/,
-		"stacked 320px call bar needs a taller reserved height",
+		/@media \(width < 24rem\) \{[\s\S]*--call-bar-h: 8\.25rem;/,
+		"stacked 360px call bar needs a taller reserved height",
 	)
 	const home = fs.readFileSync("app/(home)/page.tsx", "utf8")
 	assert.match(home, /min-\[22\.5rem\]:grid-cols-2/)
@@ -222,13 +222,13 @@ test("mobile touch targets keep jump pills, catalog links, map chrome, and the c
 	const css = fs.readFileSync("app/globals.css", "utf8")
 	assert.match(
 		css,
-		/\.page-jump-pill \{\s*min-height: 2\.5rem;/,
-		"jump pills must be at least 40px on phones",
+		/\.page-jump-pill \{\s*min-height: min\(2\.5rem, 40px\);/,
+		"jump pills must be 40px on phones and stay px-capped at 200% text",
 	)
-	assert.match(
+	assert.doesNotMatch(
 		css,
-		/\.on-this-page-scroller \{[\s\S]*?mask-image:\s*linear-gradient/,
-		"the On this page scroller must fade clipped pills on phones",
+		/\.on-this-page-scroller \{[\s\S]*?mask-image/,
+		"jump pills must not fade when the list fits or is scrolled to the end",
 	)
 	assert.match(
 		css,
@@ -247,8 +247,18 @@ test("mobile touch targets keep jump pills, catalog links, map chrome, and the c
 	)
 	assert.match(
 		css,
-		/\.mobile-call-bar \.btn,\s*\.mobile-call-bar \.btn-wrap \{[\s\S]*?white-space: nowrap;/,
-		"sticky call bar buttons must stay on one line",
+		/\.mobile-call-bar \.btn,\s*\.mobile-call-bar \.btn-wrap \{[\s\S]*?min-height: 3rem;/,
+		"sticky call bar buttons must stay at least 48px tall",
+	)
+	assert.doesNotMatch(
+		css,
+		/\.mobile-call-bar \.btn,\s*\.mobile-call-bar \.btn-wrap \{[^}]*(?<!min-)height:\s*3rem/,
+		"sticky call bar must not lock a fixed 48px height",
+	)
+	assert.doesNotMatch(
+		css,
+		/\.mobile-call-bar \.btn,\s*\.mobile-call-bar \.btn-wrap \{[^}]*white-space:\s*nowrap/,
+		"sticky call bar must let CallLabel wrap under enlarged text",
 	)
 	assert.match(
 		css,
@@ -279,8 +289,13 @@ test("mobile call bar keeps Call, Get a Free Quote, and hours in its HTML", () =
 	assert.ok(html.includes(siteConfig.hours), html)
 	assert.ok(html.includes("min-h-[2lh]"), html)
 	assert.ok(html.includes("grid-cols-1"), html)
-	assert.ok(html.includes("min-[22.5rem]:grid-cols-2"), html)
-	assert.ok(html.includes("max-[22.5rem]:sr-only"), html)
+	assert.ok(html.includes("min-[24rem]:grid-cols-2"), html)
+	assert.ok(html.includes("max-[24rem]:sr-only"), html)
+	assert.ok(html.includes("px-3 text-[13px]"), html)
+	assert.ok(
+		!html.includes("px-3 text-[13px] leading-none whitespace-nowrap"),
+		html,
+	)
 	assert.ok(html.includes("whitespace-nowrap"), html)
 	assert.ok(html.includes("text-[13px]"), html)
 })
