@@ -51,52 +51,49 @@ export default async function HomePage() {
 	return (
 		<main id="main-content">
 			{/*
-			  Cinematic frame. Full-bleed work photograph sized to the visible
-			  viewport, with the headline set at --type-cinematic and anchored low so
-			  the picture carries the top of the frame and the type carries the
-			  bottom. Structure follows the pattern used by Lightship and Locomotive:
-			  minimal chrome, one oversized statement, credentials pinned to the
-			  bottom edge as a hairline bar.
+			  Editorial film-stage. Copy sits on a charcoal-to-espresso studio
+			  canvas so the H1 never fights a stretched photograph. The real
+			  jobsite still carries the first screen, framed as a cinema still
+			  rather than a full-bleed wash.
 
 			  Title and lead paint immediately. Entrance motion on first-screen
 			  copy delayed LCP under mobile Lighthouse.
 			*/}
 			<section className="hero-cinematic">
-				<div className="absolute inset-0 -z-20">
-					<div className="relative size-full">
-						<HomeHeroMedia />
-					</div>
-				</div>
+				<div className="container-shell relative flex flex-1 flex-col justify-between gap-4 pt-5 pb-4 sm:gap-6 sm:pt-8 sm:pb-6 lg:pt-10 lg:pb-7">
+					<div className="grid grid-cols-1 items-center gap-5 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:gap-12">
+						<div className="min-w-0">
+							<h1 className="text-on-dark">
+								<span className="spec-label text-primary-bright mb-2.5 block tracking-normal sm:mb-4">
+									Santa Cruz County Plumbing &amp; Septic
+								</span>
+								<span className="type-cinematic block">
+									The Plumbers you can trust and rely on.
+								</span>
+							</h1>
 
-				<div className="container-shell relative flex items-start justify-between gap-6 pt-5 sm:pt-10">
-					<p className="spec-label text-on-dark-muted">Santa Cruz County, CA</p>
-					<p className="text-on-dark-subtle hidden text-xs sm:block">
-						Family owned
-					</p>
-				</div>
+							<p className="type-lead text-on-dark-muted mt-4 max-w-md sm:mt-6">
+								Licensed plumbing and septic for Santa Cruz County homes and
+								businesses. No sales pressure. Flat-rate pricing, quoted on site
+								before work begins.
+							</p>
 
-				<div className="container-shell relative mt-auto pt-6 pb-4 sm:pt-10 sm:pb-10">
-					<h1 className="text-on-dark">
-						<span className="spec-label text-primary-bright mb-4 block tracking-normal">
-							Santa Cruz County Plumbing &amp; Septic
-						</span>
-						<span className="type-cinematic block">
-							The Plumbers you can
-							<br />
-							trust and rely on.
-						</span>
-					</h1>
-
-					<div className="mt-5 flex flex-col gap-5 sm:mt-8 sm:gap-6 lg:flex-row lg:items-end lg:justify-between">
-						<p className="type-lead text-on-dark-muted max-w-md">
-							Licensed plumbing and septic for Santa Cruz County homes and
-							businesses. No sales pressure. Flat-rate pricing, quoted on site
-							before work begins.
-						</p>
-
-						<div className="flex min-w-0 flex-col flex-wrap items-stretch gap-3 sm:flex-row sm:items-center lg:shrink-0">
-							<LeadActions quoteArrow size="lg" />
+							<div className="mt-4 grid min-w-0 grid-cols-1 gap-3 min-[22.5rem]:grid-cols-2 sm:mt-7 sm:flex sm:flex-row sm:items-center">
+								<LeadActions
+									actionClassName="w-full sm:w-auto"
+									quoteArrow
+									size="lg"
+								/>
+							</div>
 						</div>
+
+						<figure className="hero-cinematic-frame">
+							<HomeHeroMedia />
+							<figcaption className="hero-cinematic-caption">
+								Santa Cruz County · Real jobsite, Ben Lomond &amp; surrounding
+								towns
+							</figcaption>
+						</figure>
 					</div>
 
 					{/*
@@ -109,7 +106,7 @@ export default async function HomePage() {
 					*/}
 					<nav
 						aria-label="Popular services"
-						className="mt-5 grid grid-cols-1 gap-2 min-[22.5rem]:grid-cols-2 sm:mt-10 sm:gap-3 lg:grid-cols-4"
+						className="grid grid-cols-1 gap-2 min-[22.5rem]:grid-cols-2 sm:gap-3 lg:grid-cols-4"
 					>
 						{heroQuickLinks.map(({ label, detail, href, icon }) => {
 							const Icon = quickLinkIcons[icon]
@@ -143,19 +140,17 @@ export default async function HomePage() {
 				</div>
 
 				{/*
-				  Credential bar on the bottom edge. Desktop only: on phones the
-				  sticky call bar owns that edge, and the proof row under the hero
-				  already repeats licence, pricing, and hours.
+				  Credential bar on the bottom edge of the first screen. Desktop
+				  only: on phones the sticky call bar owns that edge, and the proof
+				  row under the hero already repeats licence, pricing, and hours.
 				*/}
-				<div className="bg-dark-0/80 relative hidden shadow-[var(--hairline-top)] lg:block">
-					<div className="container-shell flex items-center justify-between gap-6 py-3.5">
-						<dl className="flex flex-wrap items-center gap-x-7 gap-y-1.5">
+				<div className="hero-cinematic-spec hidden lg:block">
+					<div className="container-shell">
+						<dl>
 							{heroStats.map(({ label, value }) => (
-								<div className="flex items-baseline gap-2" key={label}>
-									<dt className="text-on-dark-subtle text-xs">{label}</dt>
-									<dd className="text-on-dark spec-nums text-[0.8125rem] font-medium">
-										{value}
-									</dd>
+								<div key={label}>
+									<dt className="text-on-dark-subtle">{label}</dt>
+									<dd className="text-on-dark spec-nums">{value}</dd>
 								</div>
 							))}
 						</dl>

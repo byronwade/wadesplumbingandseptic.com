@@ -30,26 +30,36 @@ assert.equal(
 
 /*
  * The homepage hero is the first-screen LCP image. It must load eagerly, and
- * the desktop <source> must name a file. An empty <source> silently sent
- * desktop the phone portrait.
+ * the framed still must be the 1200px Byron working photograph, never blown
+ * past that native width.
  */
 const hero = renderToStaticMarkup(createElement(HomeHeroMedia))
 const img = hero.match(/<img\b[^>]*>/)?.[0] ?? ""
 
 assert.match(
 	hero,
-	/srcSet="[^"]*hero-desktop\.webp[^"]*"/,
-	`Desktop hero needs the landscape WebP: ${hero}`,
+	/srcSet="[^"]*byron-working\.webp 1200w/,
+	`Hero needs the 1200px WebP: ${hero}`,
 )
 assert.match(
 	hero,
-	/srcSet="[^"]*hero-desktop\.avif[^"]*"/,
-	`Desktop hero needs the landscape AVIF: ${hero}`,
+	/srcSet="[^"]*byron-working\.avif 1200w/,
+	`Hero needs the 1200px AVIF: ${hero}`,
+)
+assert.match(
+	hero,
+	/srcSet="[^"]*byron-working-640\.webp 640w/,
+	`Hero needs the 640px WebP sibling: ${hero}`,
+)
+assert.match(
+	hero,
+	/srcSet="[^"]*byron-working-828\.webp 828w/,
+	`Hero needs the 828px WebP sibling: ${hero}`,
 )
 assert.match(
 	img,
-	/src="[^"]*hero-mobile\.webp[^"]*"/,
-	`Mobile hero <img> needs the portrait photo: ${img}`,
+	/src="[^"]*byron-working\.webp"/,
+	`Hero <img> fallback must be the 1200px photograph: ${img}`,
 )
 assert.match(img, /loading="eager"/, `Hero <img> must not lazy-load: ${img}`)
 assert.match(
@@ -63,14 +73,19 @@ assert.match(
 	`Hero <img> must decode off the main thread so LCP paint is not held on a 4x CPU: ${img}`,
 )
 assert.match(
+	img,
+	/sizes="\(min-width: 64rem\) min\(38rem, 46vw\), min\(76rem, 92vw\)"/,
+	`Hero sizes must match the split card on lg and the full container below: ${img}`,
+)
+assert.doesNotMatch(
 	hero,
-	/rel="preload"[^>]*href="[^"]*hero-mobile\.avif/,
-	`Homepage hero must preload the mobile LCP AVIF: ${hero}`,
+	/\b(1440|1920|2560|3840)w\b/,
+	`Hero srcset must not request past the 1200px original: ${hero}`,
 )
 assert.match(
 	hero,
-	/srcSet="[^"]*hero-mobile\.avif/,
-	`Homepage hero must offer a mobile AVIF source: ${hero}`,
+	/rel="preload"[^>]*(imageSrcSet|imagesrcset)="[^"]*byron-working\.avif 1200w/,
+	`Homepage hero must preload the LCP AVIF srcset: ${hero}`,
 )
 
 const publicRoot = join(__dirname, "../../public")
@@ -79,12 +94,28 @@ function publicFile(src: string) {
 }
 
 assert.ok(
-	existsSync(publicFile("/images/work/hero-mobile.avif")),
-	"missing homepage mobile LCP AVIF",
+	existsSync(publicFile("/images/team/byron-working.avif")),
+	"missing homepage hero AVIF",
 )
 assert.ok(
-	existsSync(publicFile("/images/work/hero-desktop.avif")),
-	"missing homepage desktop LCP AVIF",
+	existsSync(publicFile("/images/team/byron-working-828.avif")),
+	"missing homepage 828px AVIF",
+)
+assert.ok(
+	existsSync(publicFile("/images/team/byron-working-640.avif")),
+	"missing homepage 640px AVIF",
+)
+
+const homePage = readFileSync(
+	join(__dirname, "../../app/(home)/page.tsx"),
+	"utf8",
+)
+assert.match(homePage, /hero-cinematic-frame/)
+assert.match(homePage, /Santa Cruz County · Real jobsite, Ben Lomond/)
+assert.doesNotMatch(homePage, /hero-desktop|hero-mobile/)
+assert.doesNotMatch(
+	readFileSync(join(__dirname, "../../components/home-hero-media.tsx"), "utf8"),
+	/hero-desktop|hero-mobile/,
 )
 
 const septicHero = "/images/work/engineered-septic-hero.webp"
@@ -216,5 +247,5 @@ for (const brand of trustedBrands) {
 }
 
 console.log(
-	"Image delivery policy passes: local images bypass /_next/image; homepage and guide heroes load eagerly with async decode, both sources, and a mobile preload.",
+	"Image delivery policy passes: local images bypass /_next/image; homepage and guide heroes load eagerly with async decode, framed 1200px srcset, and an LCP preload.",
 )
