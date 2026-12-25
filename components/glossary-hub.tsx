@@ -3,13 +3,9 @@ import Link from "next/link"
 
 import { ContactCta } from "@/components/contact-cta"
 import { ContentHero } from "@/components/content-hero"
+import { GlossaryTermDirectory } from "@/components/glossary-term-directory"
 import { JsonLd } from "@/components/json-ld"
-import { buttonVariants } from "@/components/ui/button-variants"
-import {
-	glossaryHubPath,
-	glossaryTermPath,
-	groupTermsByLetter,
-} from "@/lib/glossary"
+import { glossaryHubPath, glossaryTermPath } from "@/lib/glossary/paths"
 import {
 	glossaryHubCollectionJsonLd,
 	withGlossaryTermSetLinks,
@@ -20,7 +16,6 @@ import type {
 	GlossaryTopic,
 } from "@/lib/glossary/types"
 import { breadcrumbJsonLd, definedTermSetJsonLd } from "@/lib/seo"
-import { cn } from "@/lib/utils"
 
 export function GlossaryTopicHub({
 	hub,
@@ -31,8 +26,6 @@ export function GlossaryTopicHub({
 	terms: GlossaryTerm[]
 	otherTopic: { topic: GlossaryTopic; label: string }
 }) {
-	const groups = groupTermsByLetter(terms)
-	const letters = groups.map(([letter]) => letter)
 	const hubPath = glossaryHubPath(hub.topic)
 
 	const breadcrumbs = [
@@ -51,84 +44,36 @@ export function GlossaryTopicHub({
 				]}
 				description={hub.description}
 				eyebrow={hub.eyebrow}
-				image={hub.image}
-				imageAlt={hub.imageAlt}
 				title={hub.title}
 				variant="page"
 			/>
 
-			<section className="container-shell section-y space-y-[var(--space-block)]">
-				<div className="reveal mx-auto max-w-3xl space-y-4">
-					{hub.intro.map((paragraph) => (
-						<p className="type-lead" key={paragraph.slice(0, 48)}>
-							{paragraph}
-						</p>
-					))}
-					<p className="type-body text-muted-foreground">
-						Looking for the other glossary? Browse the{" "}
-						<Link
-							prefetch={false}
-							className="text-link"
-							href={glossaryHubPath(otherTopic.topic) as Route}
-						>
-							{otherTopic.label}
-						</Link>
-						.
-					</p>
-				</div>
-
-				<nav
-					aria-label={`${hub.title} A to Z`}
-					className="reveal flex flex-wrap justify-center gap-2"
-				>
-					{letters.map((letter) => (
-						<a
-							className={cn(
-								buttonVariants({ variant: "outline", size: "sm" }),
-								"min-w-10 font-mono",
-							)}
-							href={`#letter-${letter}`}
-							key={letter}
-						>
-							{letter}
-						</a>
-					))}
-				</nav>
-
-				<div className="space-y-[var(--space-block)]">
-					{groups.map(([letter, letterTerms]) => (
-						<section
-							aria-labelledby={`letter-${letter}-heading`}
-							className="reveal"
-							id={`letter-${letter}`}
-							key={letter}
-						>
-							<h2
-								className="type-title border-border mb-6 border-b pb-3"
-								id={`letter-${letter}-heading`}
+			<section className="surface-paper section-y">
+				<div className="container-shell space-y-[var(--space-block)]">
+					<div className="measure-evidence mx-auto space-y-4">
+						{hub.intro.map((paragraph) => (
+							<p className="type-lead" key={paragraph.slice(0, 48)}>
+								{paragraph}
+							</p>
+						))}
+						<p className="type-body text-muted-foreground">
+							Looking for the other glossary? Browse the{" "}
+							<Link
+								className="text-link"
+								href={glossaryHubPath(otherTopic.topic) as Route}
+								prefetch={false}
 							>
-								{letter}
-							</h2>
-							<ul className="grid grid-cols-1 gap-4 md:grid-cols-2">
-								{letterTerms.map((term) => (
-									<li key={term.slug}>
-										<Link
-											prefetch={false}
-											className="border-border bg-background hover:border-primary/40 hover:bg-muted/40 group flex h-full flex-col gap-2 rounded-lg border p-5 px-[min(1.25rem,20px)] [overflow-wrap:anywhere] transition-colors"
-											href={glossaryTermPath(hub.topic, term.slug) as Route}
-										>
-											<span className="type-card-title group-hover:text-primary transition-colors">
-												{term.term}
-											</span>
-											<span className="type-body text-muted-foreground text-sm">
-												{term.shortDefinition}
-											</span>
-										</Link>
-									</li>
-								))}
-							</ul>
-						</section>
-					))}
+								{otherTopic.label}
+							</Link>
+							.
+						</p>
+					</div>
+
+					<GlossaryTermDirectory
+						terms={terms}
+						title={hub.title}
+						topic={hub.topic}
+					/>
 				</div>
 			</section>
 

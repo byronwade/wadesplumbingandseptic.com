@@ -200,7 +200,7 @@ export function ContentPage({
 
 	const articleMeta = isPost ? (
 		<div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
-			<p className="type-meta text-muted-foreground flex flex-wrap items-center gap-x-2 gap-y-1 font-semibold">
+			<p className="type-meta flex flex-wrap items-center gap-x-2 gap-y-1 font-semibold">
 				{document.date ? (
 					<span>
 						Published{" "}
@@ -210,14 +210,14 @@ export function ContentPage({
 					</span>
 				) : null}
 				{document.date && readingTime ? (
-					<span aria-hidden="true" className="text-border">
+					<span aria-hidden="true" className="opacity-40">
 						·
 					</span>
 				) : null}
 				{readingTime ? <span>{readingTime}</span> : null}
 				{document.updated ? (
 					<>
-						<span aria-hidden="true" className="text-border">
+						<span aria-hidden="true" className="opacity-40">
 							·
 						</span>
 						<span>
@@ -248,16 +248,42 @@ export function ContentPage({
 						document.description
 					)
 				}
-				eyebrow={document.eyebrow ?? document.category}
-				image={document.image}
+				eyebrow={
+					document.video
+						? "Leaks & Logic"
+						: (document.eyebrow ?? document.category)
+				}
+				image={document.video ? undefined : document.image}
 				imageAlt={document.imageAlt}
 				meta={articleMeta}
 				showActions={document.slug !== "contact"}
 				title={document.heroTitle ?? document.title}
-				variant={isPost ? "article" : filmHero ? "service" : "page"}
-			/>
+				variant={
+					isPost
+						? document.video
+							? "film"
+							: "article"
+						: filmHero
+							? "service"
+							: "page"
+				}
+			>
+				{document.video ? (
+					<YouTubeLiteEmbed
+						caption={youtubeWalkthroughCaption(document.video.duration)}
+						channelName={document.video.channelName}
+						channelUrl={document.video.channelUrl}
+						className="my-0"
+						priority
+						title={document.video.name}
+						videoId={document.video.id}
+					/>
+				) : null}
+			</ContentHero>
 
-			{document.slug !== "contact" ? <OnThisPage items={pageJumps} /> : null}
+			{document.slug !== "contact" ? (
+				<OnThisPage hiddenOnDesktop={isPost} items={pageJumps} />
+			) : null}
 
 			{document.slug === "contact" && searchParams ? (
 				<ContactLeadSlot searchParams={searchParams} />
@@ -326,58 +352,53 @@ export function ContentPage({
 					<ContentSectionBands content={articleBody} />
 				</>
 			) : isPost ? (
-				<div className="article-wide-shell grid grid-cols-1 gap-16 pt-8 pb-[var(--space-section-y)] sm:pt-10 lg:grid-cols-[minmax(0,1fr)_17rem]">
-					<article className="min-w-0">
-						{document.gallery?.length ? (
-							<ContentGallery images={document.gallery} />
-						) : null}
-						{document.video ? (
-							<>
-								{videoIntro?.intro ? (
-									<MarkdownContent
-										anchorHeadings
-										content={videoIntro.intro}
-										demoteH1
-									/>
-								) : null}
-								<YouTubeLiteEmbed
-									caption={youtubeWalkthroughCaption(document.video.duration)}
-									channelName={document.video.channelName}
-									channelUrl={document.video.channelUrl}
-									title={document.video.name}
-									videoId={document.video.id}
+				<div className="surface-paper">
+					<div className="article-wide-shell grid grid-cols-1 gap-16 pt-8 pb-[var(--space-section-y)] sm:pt-10 lg:grid-cols-[minmax(0,1fr)_17rem]">
+						<article className="measure-evidence min-w-0">
+							{document.gallery?.length ? (
+								<ContentGallery images={document.gallery} />
+							) : null}
+							{document.video ? (
+								<>
+									{videoIntro?.intro ? (
+										<MarkdownContent
+											anchorHeadings
+											content={videoIntro.intro}
+											demoteH1
+										/>
+									) : null}
+									{videoIntro?.body ? (
+										<MarkdownContent
+											anchorHeadings
+											content={videoIntro.body}
+											demoteH1
+										/>
+									) : null}
+								</>
+							) : (
+								<MarkdownContent
+									anchorHeadings
+									content={articleWithoutTranscript}
+									demoteH1
 								/>
-								{videoIntro?.body ? (
-									<MarkdownContent
-										anchorHeadings
-										content={videoIntro.body}
-										demoteH1
-									/>
-								) : null}
-							</>
-						) : (
-							<MarkdownContent
-								anchorHeadings
-								content={articleWithoutTranscript}
-								demoteH1
-							/>
-						)}
-						{transcript ? <ArticleTranscript content={transcript} /> : null}
-						{articleAfterTranscript ? (
-							<MarkdownContent
-								anchorHeadings
-								content={articleAfterTranscript}
-								demoteH1
-							/>
-						) : null}
-						{related ? (
-							<GuideLocalLinks
-								services={related.services}
-								towns={related.towns}
-							/>
-						) : null}
-					</article>
-					<ArticleAside headings={articleHeadings} />
+							)}
+							{transcript ? <ArticleTranscript content={transcript} /> : null}
+							{articleAfterTranscript ? (
+								<MarkdownContent
+									anchorHeadings
+									content={articleAfterTranscript}
+									demoteH1
+								/>
+							) : null}
+							{related ? (
+								<GuideLocalLinks
+									services={related.services}
+									towns={related.towns}
+								/>
+							) : null}
+						</article>
+						<ArticleAside jumps={pageJumps} />
+					</div>
 				</div>
 			) : (
 				<article className="article-shell section-y">

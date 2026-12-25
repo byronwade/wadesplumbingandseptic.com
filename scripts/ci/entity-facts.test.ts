@@ -137,6 +137,7 @@ test("llms.txt header, facts rows, about page, homepage, and LocalBusiness schem
 		publicFactRows().map((row) => [row.term, row.detail]),
 	)
 	assert.equal(facts.Business, siteConfig.name)
+	assert.equal(facts.Promise, siteConfig.brandPromise)
 	assert.equal(facts.Phone, siteConfig.phone)
 	assert.equal(facts.Email, siteConfig.email)
 	assert.equal(facts.Office, siteConfig.address.display)
@@ -362,6 +363,7 @@ test("vCard repeats the same name, phone, address and hours", () => {
 
 const summaryLines = [
 	`# ${siteConfig.name}`,
+	`> ${siteConfig.brandPromise}`,
 	`> ${siteConfig.description}`,
 	`Website: ${siteConfig.url}`,
 	`Phone: ${siteConfig.phone}`,

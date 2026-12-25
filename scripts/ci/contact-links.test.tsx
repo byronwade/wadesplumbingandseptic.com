@@ -183,6 +183,11 @@ test("the cinematic hero reserves space for the sticky mobile call bar", () => {
 		/html:has\(\.on-this-page\)\s*\{[^}]*scroll-padding-top:\s*calc\(var\(--header-h\) \+ var\(--page-jump-h\) \+ 0\.75rem\)/,
 		"pages with jump nav must also clear the sticky On this page bar",
 	)
+	assert.match(
+		css,
+		/@media \(width >= 64rem\)\s*\{\s*html:has\(\.on-this-page-mobile\)\s*\{[^}]*--page-jump-h:\s*0px/,
+		"desktop posts must not keep 60px of jump-bar scroll padding after the bar hides",
+	)
 	assert.doesNotMatch(
 		css,
 		/:target\s*\{[^}]*--header-offset/,

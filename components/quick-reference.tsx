@@ -14,7 +14,7 @@ export function QuickReference({
 	return (
 		<section
 			aria-labelledby={`${block.id}-heading`}
-			className="border-border bg-card border-b"
+			className="surface-paper border-border border-b"
 		>
 			<div className="container-shell py-8 sm:py-10">
 				<Heading className={headingClass} id={`${block.id}-heading`}>
@@ -23,13 +23,11 @@ export function QuickReference({
 				<p className="text-muted-foreground mt-3 max-w-3xl text-sm leading-relaxed">
 					{block.intro}
 				</p>
-				<dl className="mt-6 grid grid-cols-1 gap-x-10 gap-y-5 sm:grid-cols-2">
+				<dl className="fact-sheet mt-6">
 					{block.rows.map((row) => (
 						<div key={row.term}>
-							<dt className="text-muted-foreground text-xs font-semibold">
-								{row.term}
-							</dt>
-							<dd className="mt-1 text-sm leading-relaxed">{row.detail}</dd>
+							<dt>{row.term}</dt>
+							<dd>{row.detail}</dd>
 						</div>
 					))}
 				</dl>
@@ -50,7 +48,7 @@ export function QuickReferenceStack({
 	return (
 		<section
 			aria-labelledby="quick-reference-heading"
-			className="border-border bg-card border-b"
+			className="surface-paper border-border border-b"
 		>
 			<div className="container-shell py-8 sm:py-10">
 				<h2 className="spec-label" id="quick-reference-heading">
@@ -68,15 +66,11 @@ export function QuickReferenceStack({
 							<p className="text-muted-foreground mt-2 max-w-3xl text-sm leading-relaxed">
 								{block.intro}
 							</p>
-							<dl className="mt-5 grid grid-cols-1 gap-x-10 gap-y-5 sm:grid-cols-2">
+							<dl className="fact-sheet mt-5">
 								{block.rows.map((row) => (
 									<div key={row.term}>
-										<dt className="text-muted-foreground text-xs font-semibold">
-											{row.term}
-										</dt>
-										<dd className="mt-1 text-sm leading-relaxed">
-											{row.detail}
-										</dd>
+										<dt>{row.term}</dt>
+										<dd>{row.detail}</dd>
 									</div>
 								))}
 							</dl>

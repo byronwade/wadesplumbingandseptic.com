@@ -86,18 +86,19 @@ export function TipsSignupForm({
 	return (
 		<section
 			aria-labelledby={`${formId}-heading`}
-			className="border-border bg-card border-y"
+			className="tips-signup"
 			id={TIPS_SIGNUP_HASH}
 		>
 			<div className="container-shell py-8 sm:py-10">
-				<h2 className="type-title" id={`${formId}-heading`}>
+				<p className="spec-label">Expert Tips</p>
+				<h2 className="type-title text-on-dark mt-3" id={`${formId}-heading`}>
 					One plumbing tip a week
 				</h2>
-				<p className="text-muted-foreground mt-3 max-w-2xl text-sm leading-relaxed">
+				<p className="text-on-dark-muted mt-3 max-w-2xl text-sm leading-relaxed">
 					Enter your email for a weekly plumbing tip. {tipsSignupPrivacyNote}{" "}
 					<Link
 						prefetch={false}
-						className="text-link font-semibold"
+						className="text-on-dark font-semibold underline decoration-current/40 underline-offset-4 hover:decoration-current"
 						href="/privacy-policy"
 					>
 						Privacy policy
@@ -127,7 +128,10 @@ export function TipsSignupForm({
 					</div>
 					<div className="flex min-w-0 flex-col gap-3 sm:flex-row sm:items-end">
 						<div className="min-w-0 flex-1">
-							<label className="text-sm font-semibold" htmlFor={emailId}>
+							<label
+								className="text-on-dark text-sm font-semibold"
+								htmlFor={emailId}
+							>
 								Email
 							</label>
 							<input
@@ -153,7 +157,10 @@ export function TipsSignupForm({
 						</button>
 					</div>
 					{status === "success" ? (
-						<p className="mt-3 text-sm font-semibold" role="status">
+						<p
+							className="text-on-dark mt-3 text-sm font-semibold"
+							role="status"
+						>
 							{tipsSignupSuccessCopy}
 						</p>
 					) : null}

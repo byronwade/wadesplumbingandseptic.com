@@ -7,6 +7,7 @@ import { DefaultFilterableArchive } from "@/components/filterable-archive"
 import { GuideDirectory } from "@/components/guide-directory"
 import { RelatedContentSectionsWithStats } from "@/components/related-content-with-stats"
 import { RequestArchive } from "@/components/request-archive"
+import { TipsSignupSlot } from "@/components/tips-signup-slot"
 import { toArchiveItem } from "@/lib/archive"
 import { getCollection, type ContentDocument } from "@/lib/content"
 import { rankItemsWithLiveStats } from "@/lib/page-views/live"
@@ -29,6 +30,7 @@ export async function ArticleArchive({
 		category?: string | string[]
 		page?: string | string[]
 		sort?: string | string[]
+		tips?: string | string[]
 	}>
 }) {
 	const catalogGuides = await getCollection("posts")
@@ -91,6 +93,7 @@ export async function ArticleArchive({
 					servicesTitle="Related services"
 				/>
 			) : null}
+			<TipsSignupSlot pathname={pathname} searchParams={searchParams} />
 			<ContactCta title="Need professional help?" />
 		</main>
 	)

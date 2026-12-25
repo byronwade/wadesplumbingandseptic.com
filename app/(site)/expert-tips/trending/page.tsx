@@ -7,6 +7,7 @@ import { ContentHero, heroCrumbsFromTrail } from "@/components/content-hero"
 import { GuideDirectory } from "@/components/guide-directory"
 import { JsonLd } from "@/components/json-ld"
 import { RankedContentArchive } from "@/components/ranked-content-archive"
+import { TipsSignupSlot } from "@/components/tips-signup-slot"
 import { buttonVariants } from "@/components/ui/button-variants"
 import { getCollection } from "@/lib/content"
 import { PAGE_VIEW_TREND_DAYS } from "@/lib/page-views/types"
@@ -36,6 +37,7 @@ export default async function TrendingTipsPage({
 		category?: string | string[]
 		page?: string | string[]
 		sort?: string | string[]
+		tips?: string | string[]
 	}>
 }) {
 	const guides = await getCollection("posts")
@@ -100,6 +102,10 @@ export default async function TrendingTipsPage({
 				variant="tip"
 			/>
 
+			<TipsSignupSlot
+				pathname="/expert-tips/trending"
+				searchParams={searchParams}
+			/>
 			<ContactCta title="Have a plumbing or septic question?" />
 			<JsonLd data={[breadcrumbJsonLd(breadcrumbs)]} />
 		</main>

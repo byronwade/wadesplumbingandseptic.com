@@ -56,12 +56,12 @@ async function GlossaryIndexBody() {
 
 	return (
 		<>
-			<section className="section-y">
+			<section className="surface-paper section-y">
 				<div className="container-shell band-split">
 					<div className="band-split-head reveal">
 						<p className="spec-label">How to use it</p>
 					</div>
-					<div className="reveal max-w-3xl min-w-0 space-y-4">
+					<div className="measure-evidence reveal min-w-0 space-y-4">
 						<p className="type-lead">
 							Whether you are reading an estimate, preparing for a repair visit,
 							or trying to understand a septic inspection report, clear
@@ -77,11 +77,11 @@ async function GlossaryIndexBody() {
 				</div>
 			</section>
 
-			<section className="surface-sunken border-border section-y border-y">
+			<section className="surface-sand border-border section-y border-y">
 				<ul className="container-shell grid grid-cols-1 gap-[var(--space-grid)] md:grid-cols-2">
 					{hubs.map((hub) => (
 						<li
-							className="surface-panel reveal flex min-w-0 flex-col overflow-hidden rounded-lg [overflow-wrap:anywhere]"
+							className="explore-tile reveal bg-card flex min-w-0 flex-col overflow-hidden rounded-lg [overflow-wrap:anywhere]"
 							key={hub.topic}
 						>
 							<div className="bg-muted relative aspect-[16/7]">
@@ -115,7 +115,7 @@ async function GlossaryIndexBody() {
 										<li key={term.slug}>
 											<Link
 												prefetch={false}
-												className="border-border bg-background hover:border-primary hover:text-primary inline-flex rounded-md border px-3 py-1.5 text-sm font-semibold transition-colors"
+												className="term-link"
 												href={glossaryTermPath(hub.topic, term.slug) as Route}
 											>
 												{term.term}

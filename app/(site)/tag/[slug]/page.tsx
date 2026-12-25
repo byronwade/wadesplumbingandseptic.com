@@ -86,6 +86,7 @@ async function TagArchive({
 		category?: string | string[]
 		page?: string | string[]
 		sort?: string | string[]
+		tips?: string | string[]
 	}>
 }) {
 	const data = await getTagArchiveData(slug)
@@ -112,6 +113,7 @@ export default async function TagPage({
 		category?: string | string[]
 		page?: string | string[]
 		sort?: string | string[]
+		tips?: string | string[]
 	}>
 }) {
 	const { slug } = await params

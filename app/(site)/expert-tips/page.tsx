@@ -7,6 +7,7 @@ import { ContentHero } from "@/components/content-hero"
 import { GuideDirectory } from "@/components/guide-directory"
 import { JsonLd } from "@/components/json-ld"
 import { RankedContentArchive } from "@/components/ranked-content-archive"
+import { TipsSignupSlot } from "@/components/tips-signup-slot"
 import { TipTopicLinks } from "@/components/tip-topic-links"
 import { getCollection } from "@/lib/content"
 import {
@@ -33,6 +34,7 @@ export default async function ExpertTipsPage({
 		category?: string | string[]
 		page?: string | string[]
 		sort?: string | string[]
+		tips?: string | string[]
 	}>
 }) {
 	const items = await getCollection("posts")
@@ -97,6 +99,7 @@ export default async function ExpertTipsPage({
 				variant="tip"
 			/>
 
+			<TipsSignupSlot pathname="/expert-tips" searchParams={searchParams} />
 			<ContactCta title="Have a plumbing or septic question?" />
 			<JsonLd
 				data={[

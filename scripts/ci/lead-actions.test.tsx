@@ -267,6 +267,18 @@ test("on-this-page jump nav appears with three or more sections", () => {
 		),
 		"",
 	)
+	const mobileOnly = renderToStaticMarkup(
+		createElement(OnThisPage, {
+			hiddenOnDesktop: true,
+			items: [
+				{ id: "what-we-do", label: "What we do" },
+				{ id: "local-details", label: "Local details" },
+				{ id: "get-a-quote", label: "Quote" },
+			],
+		}),
+	)
+	assert.match(mobileOnly, /on-this-page-mobile/)
+	assert.match(mobileOnly, /lg:hidden/)
 })
 
 test("jump labels stay short and distinct", () => {

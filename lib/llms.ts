@@ -310,6 +310,8 @@ export function extractLlmsSitePaths(body: string, origin = siteConfig.url) {
 export function llmsBusinessSummary() {
 	return `# ${siteConfig.name}
 
+> ${siteConfig.brandPromise}
+
 > ${siteConfig.description}
 
 Website: ${siteConfig.url}
