@@ -70,6 +70,11 @@ test(".page-jump-pill padding stays capped in px", () => {
 		declarationOf(globals, ".page-jump-pill", "padding") ?? "",
 		/min\(/,
 	)
+	assert.match(
+		declarationOf(globals, ".page-jump-pill", "min-height") ?? "",
+		/min\(2\.5rem,\s*40px\)/,
+		"jump pills must stay inside --page-jump-h at 200% text",
+	)
 })
 
 // Hero and section leads sit in flex and grid parents too.

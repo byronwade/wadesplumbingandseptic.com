@@ -152,6 +152,11 @@ test("related town chips use capped overflow wrap", () => {
 		/\.town-chip\s*\{[^}]*overflow-wrap:\s*anywhere/,
 		"Town chips must wrap long names anywhere instead of overflowing.",
 	)
+	assert.match(
+		css,
+		/\.town-chip\s*\{[^}]*min-height:\s*2\.5rem/,
+		"Town chips must keep a 40px tap target.",
+	)
 })
 
 test("city x service spokes are linked from their town hubs", () => {

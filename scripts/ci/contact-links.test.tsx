@@ -210,12 +210,72 @@ test("the cinematic hero reserves space for the sticky mobile call bar", () => {
 	)
 	assert.match(
 		css,
-		/@media \(width < 22\.5rem\) \{[\s\S]*--call-bar-h: 8\.25rem;/,
-		"stacked 320px call bar needs a taller reserved height",
+		/@media \(width < 24rem\) \{[\s\S]*--call-bar-h: 8\.25rem;/,
+		"stacked 360px call bar needs a taller reserved height",
 	)
 	const home = fs.readFileSync("app/(home)/page.tsx", "utf8")
 	assert.match(home, /min-\[22\.5rem\]:grid-cols-2/)
 	assert.doesNotMatch(home, /min-\[23rem\]:grid-cols-2/)
+})
+
+test("mobile touch targets keep jump pills, catalog links, map chrome, and the call bar tappable", () => {
+	const css = fs.readFileSync("app/globals.css", "utf8")
+	assert.match(
+		css,
+		/\.page-jump-pill \{\s*min-height: min\(2\.5rem, 40px\);/,
+		"jump pills must be 40px on phones and stay px-capped at 200% text",
+	)
+	assert.doesNotMatch(
+		css,
+		/\.on-this-page-scroller \{[\s\S]*?mask-image/,
+		"jump pills must not fade when the list fits or is scrolled to the end",
+	)
+	assert.match(
+		css,
+		/\.catalog-a \{\s*min-height: 2\.5rem;/,
+		"catalog list links must be at least 40px on phones",
+	)
+	assert.match(
+		css,
+		/@media \(pointer: coarse\)/,
+		"MapLibre touch targets must apply on coarse pointers",
+	)
+	assert.match(
+		css,
+		/\.maplibregl-ctrl-group button,\s*\.maplibregl-ctrl-attrib-button,\s*\.map-ctrl-button \{[\s\S]*?min-height: 40px !important;/,
+		"MapLibre controls must be at least 40px on touch devices",
+	)
+	assert.match(
+		css,
+		/\.mobile-call-bar \.btn,\s*\.mobile-call-bar \.btn-wrap \{[\s\S]*?min-height: 3rem;/,
+		"sticky call bar buttons must stay at least 48px tall",
+	)
+	assert.doesNotMatch(
+		css,
+		/\.mobile-call-bar \.btn,\s*\.mobile-call-bar \.btn-wrap \{[^}]*(?<!min-)height:\s*3rem/,
+		"sticky call bar must not lock a fixed 48px height",
+	)
+	assert.doesNotMatch(
+		css,
+		/\.mobile-call-bar \.btn,\s*\.mobile-call-bar \.btn-wrap \{[^}]*white-space:\s*nowrap/,
+		"sticky call bar must let CallLabel wrap under enlarged text",
+	)
+	assert.match(
+		css,
+		/\.town-chip \{\s*display: inline-flex;\s*min-height: 2\.5rem;/,
+		"town chips must be at least 40px tall",
+	)
+	const footer = fs.readFileSync("components/site-footer.tsx", "utf8")
+	assert.match(
+		footer,
+		/min-h-11 items-center[\s\S]{0,220}kind="email"/,
+		"footer email must keep a 44px tap target",
+	)
+	assert.match(
+		footer,
+		/inline-flex min-h-10 items-center[\s\S]*?byronwade\.com/,
+		"footer byronwade.com credit must keep a 40px tap target on phones",
+	)
 })
 
 test("mobile call bar keeps Call, Get a Free Quote, and hours in its HTML", () => {
@@ -229,8 +289,15 @@ test("mobile call bar keeps Call, Get a Free Quote, and hours in its HTML", () =
 	assert.ok(html.includes(siteConfig.hours), html)
 	assert.ok(html.includes("min-h-[2lh]"), html)
 	assert.ok(html.includes("grid-cols-1"), html)
-	assert.ok(html.includes("min-[22.5rem]:grid-cols-2"), html)
-	assert.ok(html.includes("max-[22.5rem]:sr-only"), html)
+	assert.ok(html.includes("min-[24rem]:grid-cols-2"), html)
+	assert.ok(html.includes("max-[24rem]:sr-only"), html)
+	assert.ok(html.includes("px-3 text-[13px]"), html)
+	assert.ok(
+		!html.includes("px-3 text-[13px] leading-none whitespace-nowrap"),
+		html,
+	)
+	assert.ok(html.includes("whitespace-nowrap"), html)
+	assert.ok(html.includes("text-[13px]"), html)
 })
 
 test("wrapping call buttons shed side padding only for enlarged text", () => {
