@@ -1,63 +1,49 @@
-const MOBILE_HERO = "/images/work/hero-mobile.webp"
-const MOBILE_HERO_AVIF = "/images/work/hero-mobile.avif"
-const DESKTOP_HERO = "/images/work/hero-desktop.webp"
-const DESKTOP_HERO_AVIF = "/images/work/hero-desktop.avif"
+const HERO_SRC = "/images/team/byron-working.webp"
+const HERO_AVIF = "/images/team/byron-working.avif"
+const HERO_828 = "/images/team/byron-working-828.webp"
+const HERO_828_AVIF = "/images/team/byron-working-828.avif"
+const HERO_640 = "/images/team/byron-working-640.webp"
+const HERO_640_AVIF = "/images/team/byron-working-640.avif"
 
 /*
- * Art direction for the cinematic frame. The viewport is landscape on desktop
- * and portrait on a phone, so the two orientations get different photographs
- * rather than one image cropped badly at both ends.
+ * Framed homepage photograph. Local files skip `/_next/image` (that route 404s
+ * here, and next/image still ships client JS), so this is a plain <picture>
+ * rather than next/image. quality={90} is a no-op without the optimizer, and 90
+ * is not in next.config images.qualities. Serve the already-encoded 1200px
+ * original plus 640/828 siblings, and cap sizes so the frame never requests a
+ * file wider than the native 1200px photograph.
  *
- * One alt for both sources, since <picture> has a single <img>: it has to be
- * true of whichever photograph is served.
- *
- * Local files skip `/_next/image`, so this is a plain <picture> rather than
- * next/image getImageProps. The <img> is the homepage LCP, so it loads eagerly;
- * <picture> still fetches only the one matching source. AVIF is listed first so
- * supporting browsers skip the heavier WebP.
+ * Displayed width of the cinema frame: about half the 76rem shell on desktop,
+ * nearly the container on a phone. 2x still lands on the 1200w original.
  */
+const HERO_SIZES = "(min-width: 64rem) min(38rem, 46vw), min(34rem, 92vw)"
+const AVIF_SRCSET = `${HERO_640_AVIF} 640w, ${HERO_828_AVIF} 828w, ${HERO_AVIF} 1200w`
+const WEBP_SRCSET = `${HERO_640} 640w, ${HERO_828} 828w, ${HERO_SRC} 1200w`
+
 const HERO_ALT =
-	"Recent Wade's Plumbing & Septic work on a Santa Cruz County property"
+	"Byron Wade installing rough-in plumbing on a Santa Cruz County foundation at twilight"
 
 export function HomeHeroMedia() {
 	return (
 		<>
 			{/*
-			  Discover the LCP file from <head> instead of after the 44KB HTML
-			  parse. Media keeps desktop from downloading the portrait. href
-			  must match the <source> the browser will pick, including type.
+			  Discover the LCP file from <head> instead of after the HTML parse.
+			  imageSrcSet + imageSizes pick the same candidate the <picture> will.
 			*/}
 			<link
 				rel="preload"
 				as="image"
 				type="image/avif"
 				fetchPriority="high"
-				href={MOBILE_HERO_AVIF}
-				media="(max-width: 639px)"
-			/>
-			<link
-				rel="preload"
-				as="image"
-				type="image/avif"
-				fetchPriority="high"
-				href={DESKTOP_HERO_AVIF}
-				media="(min-width: 640px)"
+				imageSrcSet={AVIF_SRCSET}
+				imageSizes={HERO_SIZES}
 			/>
 			<picture>
-				<source
-					media="(min-width: 640px)"
-					srcSet={DESKTOP_HERO_AVIF}
-					type="image/avif"
-				/>
-				<source
-					media="(min-width: 640px)"
-					srcSet={DESKTOP_HERO}
-					type="image/webp"
-				/>
-				<source srcSet={MOBILE_HERO_AVIF} type="image/avif" />
+				<source srcSet={AVIF_SRCSET} sizes={HERO_SIZES} type="image/avif" />
+				<source srcSet={WEBP_SRCSET} sizes={HERO_SIZES} type="image/webp" />
 				<img
 					alt={HERO_ALT}
-					className="absolute inset-0 size-full object-cover object-[50%_42%]"
+					className="absolute inset-0 size-full object-cover object-[center_55%]"
 					/*
 					  Async decode: with gtag off the critical path, sync AVIF decode on a
 					  4x-throttled CPU was ~300ms of extra LCP render delay. The preload
@@ -65,10 +51,11 @@ export function HomeHeroMedia() {
 					*/
 					decoding="async"
 					fetchPriority="high"
-					height={1104}
+					height={900}
 					loading="eager"
-					src={MOBILE_HERO}
-					width={828}
+					sizes={HERO_SIZES}
+					src={HERO_SRC}
+					width={1200}
 				/>
 			</picture>
 		</>
