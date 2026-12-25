@@ -34,6 +34,10 @@ test("YouTube lite facade uses a thumbnail and play control with no iframe", () 
 	)
 	assert.match(html, /i\.ytimg\.com\/vi\/X7WK43rkMis\/maxresdefault\.jpg/)
 	assert.match(html, /Play video: How a P-Trap Can Fail/)
+	assert.match(
+		html,
+		/alt="How a P-Trap Can Fail Even When Your Sink Drains Perfectly video thumbnail"/,
+	)
 	assert.match(html, /youtube\.com\/watch\?v=X7WK43rkMis/)
 	assert.doesNotMatch(html, /<iframe/)
 	assert.doesNotMatch(html, /youtube-nocookie/)

@@ -1,5 +1,5 @@
 ---
-title: "Plumber in Ben Lomond, CA: septic inspection, plumbing"
+title: "Plumber in Ben Lomond, CA: Septic Inspection, Plumbing"
 heroTitle: "Plumber in Ben Lomond, CA"
 description: >-
   Septic inspection, installation with engineers, and plumbing repair for Ben

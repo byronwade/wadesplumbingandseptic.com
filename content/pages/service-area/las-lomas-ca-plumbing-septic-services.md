@@ -1,5 +1,5 @@
 ---
-title: "Plumber in Las Lomas, CA: selected Pajaro plumbing"
+title: "Plumber in Las Lomas, CA: Selected Pajaro Plumbing"
 heroTitle: "Plumber in Las Lomas, CA"
 description: >-
   Plumbing repair and septic work for selected Las Lomas addresses only. Confirm

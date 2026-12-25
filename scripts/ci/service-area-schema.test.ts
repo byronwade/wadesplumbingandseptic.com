@@ -14,6 +14,7 @@ import {
 import {
 	areaServedDriftIssues,
 	areaServedIds,
+	businessId,
 	cityNameFromServiceArea,
 	expectedAreaServedIds,
 	forbiddenCountywideAreaNames,
@@ -21,6 +22,8 @@ import {
 	openingHoursJsonLd,
 	santaCruzCountyId,
 	serviceAreaJsonLd,
+	serviceAreaWebPageJsonLd,
+	websiteId,
 } from "../../lib/seo"
 import {
 	cityServicePages,
@@ -74,6 +77,46 @@ test("business schema links every existing mapped community exactly once", () =>
 		assert.ok(
 			!areas.some((area) => (area as { name?: string }).name === outsider),
 			`${outsider} is not a served town`,
+		)
+	}
+})
+
+test("town hubs emit a WebPage node linked to #service, #area, and #business", () => {
+	for (const location of serviceAreaLocations) {
+		const document = {
+			...documentFor(location.href),
+			image: "/images/locations/santa-cruz-redwoods.webp",
+		}
+		const webPage = serviceAreaWebPageJsonLd(
+			document,
+			cityNameFromServiceArea(document),
+		)
+		const url = `${siteConfig.url}${location.href}`
+		assert.equal(webPage["@type"], "WebPage", location.slug)
+		assert.equal(webPage["@id"], `${url}#webpage`, location.slug)
+		assert.equal(webPage.url, url, location.slug)
+		assert.deepEqual(webPage.isPartOf, { "@id": websiteId }, location.slug)
+		assert.deepEqual(webPage.about, { "@id": `${url}#area` }, location.slug)
+		assert.deepEqual(
+			webPage.mainEntity,
+			{ "@id": `${url}#service` },
+			location.slug,
+		)
+		assert.deepEqual(webPage.publisher, { "@id": businessId }, location.slug)
+		assert.equal(webPage.speakable["@type"], "SpeakableSpecification")
+		assert.ok(
+			webPage.speakable.cssSelector.includes("h1.speakable-headline"),
+			location.slug,
+		)
+		assert.ok(
+			webPage.speakable.cssSelector.includes(".speakable-summary"),
+			location.slug,
+		)
+		assert.ok(webPage.primaryImageOfPage, location.slug)
+		assert.equal(
+			webPage.primaryImageOfPage.url,
+			`${siteConfig.url}/images/locations/santa-cruz-redwoods.webp`,
+			location.slug,
 		)
 	}
 })

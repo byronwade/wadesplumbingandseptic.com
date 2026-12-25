@@ -309,8 +309,12 @@ export function ContentHero({
 						  No entrance motion on title/lead: they are common LCP nodes.
 						  motion-rise with fill-mode both delayed first paint by ~2s.
 						*/}
-						<h1 className="type-headline text-foreground">{title}</h1>
-						<p className="type-lead text-muted-foreground">{description}</p>
+						<h1 className="type-headline speakable-headline text-foreground">
+							{title}
+						</h1>
+						<p className="type-lead speakable-summary text-muted-foreground">
+							{description}
+						</p>
 					</div>
 					{actionRow ? (
 						<div className="mt-8 flex min-w-0 flex-col flex-wrap items-stretch gap-3 sm:flex-row sm:items-center">
@@ -351,8 +355,12 @@ export function ContentHero({
 					<BreadcrumbTrail items={trail} tone="dark" />
 					<div className="section-head max-w-3xl">
 						{eyebrow ? <p className="spec-label">{eyebrow}</p> : null}
-						<h1 className="type-headline text-on-dark">{title}</h1>
-						<p className="type-lead text-on-dark-muted">{description}</p>
+						<h1 className="type-headline speakable-headline text-on-dark">
+							{title}
+						</h1>
+						<p className="type-lead speakable-summary text-on-dark-muted">
+							{description}
+						</p>
 					</div>
 					{actionRow ? (
 						<div className="mt-6 flex min-w-0 flex-col flex-wrap items-stretch gap-3 sm:mt-8 sm:flex-row sm:items-center">
@@ -384,8 +392,12 @@ export function ContentHero({
 						<BreadcrumbTrail items={trail} tone="dark" />
 						<div className="section-head">
 							{eyebrow ? <p className="spec-label">{eyebrow}</p> : null}
-							<h1 className="type-headline text-on-dark">{title}</h1>
-							<p className="type-lead text-on-dark-muted">{description}</p>
+							<h1 className="type-headline speakable-headline text-on-dark">
+								{title}
+							</h1>
+							<p className="type-lead speakable-summary text-on-dark-muted">
+								{description}
+							</p>
 						</div>
 						{actionRow ? (
 							<div className="mt-6 flex min-w-0 flex-col flex-wrap items-stretch gap-3 sm:mt-8 sm:flex-row sm:items-center">
@@ -432,8 +444,10 @@ export function ContentHero({
 					<BreadcrumbTrail items={trail} tone="dark" />
 					<div className="section-head max-w-2xl">
 						{eyebrow ? <p className="spec-label">{eyebrow}</p> : null}
-						<h1 className="type-headline text-on-dark">{title}</h1>
-						<p className="type-lead text-on-dark-muted max-w-xl">
+						<h1 className="type-headline speakable-headline text-on-dark">
+							{title}
+						</h1>
+						<p className="type-lead speakable-summary text-on-dark-muted max-w-xl">
 							{description}
 						</p>
 					</div>
@@ -469,8 +483,12 @@ export function ContentHero({
 				<BreadcrumbTrail items={trail} tone="dark" />
 				<div className="section-head max-w-2xl">
 					{eyebrow ? <p className="spec-label">{eyebrow}</p> : null}
-					<h1 className="type-headline text-on-dark">{title}</h1>
-					<p className="type-lead text-on-dark-muted">{description}</p>
+					<h1 className="type-headline speakable-headline text-on-dark">
+						{title}
+					</h1>
+					<p className="type-lead speakable-summary text-on-dark-muted">
+						{description}
+					</p>
 				</div>
 				{actionRow ? (
 					<div className="mt-6 flex min-w-0 flex-col flex-wrap items-stretch gap-3 sm:mt-8 sm:flex-row sm:items-center">

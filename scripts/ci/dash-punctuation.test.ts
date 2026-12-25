@@ -153,6 +153,7 @@ test("business and site JSON-LD have no dash punctuation", async () => {
 		localBusinessJsonLd,
 		openingHoursJsonLd,
 		serviceAreaJsonLd,
+		serviceAreaWebPageJsonLd,
 		serviceAreasJsonLd,
 		websiteJsonLd,
 	} = await import("../../lib/seo")
@@ -169,6 +170,7 @@ test("business and site JSON-LD have no dash punctuation", async () => {
 		openingHoursJsonLd: openingHoursJsonLd(),
 		contactPointJsonLd: contactPointJsonLd(),
 		serviceAreaJsonLd: serviceAreaJsonLd(town, "Santa Cruz"),
+		serviceAreaWebPageJsonLd: serviceAreaWebPageJsonLd(town, "Santa Cruz"),
 		serviceAreasJsonLd: serviceAreasJsonLd(),
 		websiteJsonLd: websiteJsonLd(),
 		founderPersonJsonLd: founderPersonJsonLd(),

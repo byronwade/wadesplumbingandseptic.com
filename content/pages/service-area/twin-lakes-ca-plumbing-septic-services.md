@@ -1,5 +1,5 @@
 ---
-title: "Plumber in Twin Lakes, CA: plumbing repair, heaters"
+title: "Plumber in Twin Lakes, CA: Plumbing Repair, Heaters"
 heroTitle: "Plumber in Twin Lakes, CA"
 description: >-
   Beach-lot plumbing, water heaters, and sewer laterals for Twin Lakes homes in

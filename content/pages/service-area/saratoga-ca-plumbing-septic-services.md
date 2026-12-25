@@ -1,5 +1,5 @@
 ---
-title: "Plumber in Saratoga, CA: selected foothill plumbing"
+title: "Plumber in Saratoga, CA: Selected Foothill Plumbing"
 heroTitle: "Plumber in Saratoga, CA"
 description: >-
   Plumbing repair and septic work for selected Saratoga foothill addresses only.

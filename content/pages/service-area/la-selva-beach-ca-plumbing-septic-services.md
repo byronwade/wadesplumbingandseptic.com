@@ -1,5 +1,5 @@
 ---
-title: "Plumber in La Selva Beach, CA: plumbing and septic"
+title: "Plumber in La Selva Beach, CA: Plumbing and Septic"
 heroTitle: "Plumber in La Selva Beach, CA"
 description: >-
   Beach plumbing, sewer laterals, and septic work for La Selva Beach homes in

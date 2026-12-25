@@ -19,6 +19,7 @@ import {
 } from "@/lib/public-facts"
 import { factsPageQuickFacts } from "@/lib/quick-reference"
 import {
+	absoluteUrl,
 	breadcrumbJsonLd,
 	buildPageMetadata,
 	companyFactsJsonLd,
@@ -98,7 +99,10 @@ export default function FactsPage() {
 			/>
 			<JsonLd
 				data={[
-					webPageJsonLd(document),
+					{
+						...webPageJsonLd(document),
+						mainEntity: { "@id": `${absoluteUrl(factsPagePath)}#facts` },
+					},
 					breadcrumbJsonLd([
 						{ name: "Home", path: "/" },
 						{ name: "Company Facts", path: factsPagePath },

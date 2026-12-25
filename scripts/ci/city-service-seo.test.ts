@@ -5,7 +5,11 @@ import test from "node:test"
 import { cityServiceRefresh } from "../../lib/city-service-refresh"
 import { cityServicePages, getCityLocation } from "../../lib/city-service-pages"
 import { isSepticWork } from "../../lib/answer-first"
-import { businessId, websiteId } from "../../lib/seo"
+import {
+	businessId,
+	speakableSpecificationJsonLd,
+	websiteId,
+} from "../../lib/seo"
 import { siteConfig } from "../../lib/site"
 import { businessFactIssues } from "./business-facts"
 import { jsonLdRequiredFieldIssues, jsonLdTypeIssues } from "./json-ld-validate"
@@ -102,11 +106,16 @@ test("city × service FAQ and copy keep Wade's accuracy rules", () => {
 
 test("city × service page emits a WebPage node linked to #service and #business", () => {
 	assert.match(pageSource, /CompactBusinessFacts/)
-	assert.match(pageSource, /border-border bg-card border-b/)
+	assert.match(pageSource, /border-border bg-card scene-reveal border-b/)
 	assert.match(pageSource, /"@type": "WebPage"/)
 	assert.match(pageSource, /#webpage/)
 	assert.match(pageSource, /mainEntity: \{ "@id": `\$\{pageUrl\}#service` \}/)
-	assert.match(pageSource, /about: \{ "@id": businessId \}/)
+	assert.match(
+		pageSource,
+		/about: \{ "@id": `\$\{absoluteUrl\(location\.href\)\}#area` \}/,
+	)
+	assert.match(pageSource, /publisher: \{ "@id": businessId \}/)
+	assert.match(pageSource, /speakable: speakableSpecificationJsonLd\(\)/)
 	assert.match(pageSource, /isPartOf: \{ "@id": websiteId \}/)
 	assert.match(pageSource, /primaryImageOfPage/)
 	assert.match(
@@ -131,8 +140,12 @@ test("city × service page emits a WebPage node linked to #service and #business
 		description:
 			"Septic inspection and filter care for Felton hillside and river-flat homes. We do not pump tanks. Quotes are free. Call 831.225.4344.",
 		isPartOf: { "@id": websiteId },
-		about: { "@id": businessId },
+		about: {
+			"@id": `${siteConfig.url}/service-area/felton-ca-plumbing-septic-services#area`,
+		},
 		mainEntity: { "@id": `${pageUrl}#service` },
+		publisher: { "@id": businessId },
+		speakable: speakableSpecificationJsonLd(),
 		primaryImageOfPage: {
 			"@type": "ImageObject",
 			url: `${siteConfig.url}/images/work/new-construction-rough-in.webp`,
@@ -141,7 +154,12 @@ test("city × service page emits a WebPage node linked to #service and #business
 
 	assert.deepEqual(jsonLdTypeIssues(webPage), [])
 	assert.deepEqual(jsonLdRequiredFieldIssues(webPage), [])
-	assert.equal(webPage.about["@id"], businessId)
+	assert.equal(
+		webPage.about["@id"],
+		`${siteConfig.url}/service-area/felton-ca-plumbing-septic-services#area`,
+	)
+	assert.equal(webPage.publisher["@id"], businessId)
+	assert.equal(webPage.speakable["@type"], "SpeakableSpecification")
 	assert.equal(webPage.isPartOf["@id"], `${siteConfig.url}/#website`)
 	assert.equal(webPage.mainEntity["@id"], `${pageUrl}#service`)
 })
