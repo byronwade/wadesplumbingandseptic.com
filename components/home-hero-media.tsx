@@ -13,10 +13,11 @@ const HERO_640_AVIF = "/images/team/byron-working-640.avif"
  * original plus 640/828 siblings, and cap sizes so the frame never requests a
  * file wider than the native 1200px photograph.
  *
- * Displayed width of the cinema frame: about half the 76rem shell on desktop,
- * nearly the container on a phone. 2x still lands on the 1200w original.
+ * Displayed width of the cinema frame: about half the 76rem shell from lg up.
+ * Below lg the layout is still one column, so the card is nearly the container
+ * (92vw, capped at the 76rem shell). Srcset still stops at the 1200w original.
  */
-const HERO_SIZES = "(min-width: 64rem) min(38rem, 46vw), min(34rem, 92vw)"
+const HERO_SIZES = "(min-width: 64rem) min(38rem, 46vw), min(76rem, 92vw)"
 const AVIF_SRCSET = `${HERO_640_AVIF} 640w, ${HERO_828_AVIF} 828w, ${HERO_AVIF} 1200w`
 const WEBP_SRCSET = `${HERO_640} 640w, ${HERO_828} 828w, ${HERO_SRC} 1200w`
 

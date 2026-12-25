@@ -74,8 +74,8 @@ assert.match(
 )
 assert.match(
 	img,
-	/sizes="\(min-width: 64rem\) min\(38rem, 46vw\), min\(34rem, 92vw\)"/,
-	`Hero sizes must describe the framed card, not 100vw: ${img}`,
+	/sizes="\(min-width: 64rem\) min\(38rem, 46vw\), min\(76rem, 92vw\)"/,
+	`Hero sizes must match the split card on lg and the full container below: ${img}`,
 )
 assert.doesNotMatch(
 	hero,
