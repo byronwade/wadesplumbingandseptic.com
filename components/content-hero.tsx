@@ -369,6 +369,11 @@ export function ContentHero({
 
 					{image ? (
 						<div className="hero-film-media hero-service-media">
+							{/*
+							  Aspect is 2/1 on phones, 16/10 from sm, 4/3 from lg
+							  (see .hero-film-media). Phone stays short so the
+							  sticky call bar cannot clip this LCP photograph.
+							*/}
 							<ContentHeroImage
 								alt={imageAlt?.trim() || title}
 								priority

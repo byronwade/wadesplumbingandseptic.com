@@ -1108,10 +1108,27 @@
 		position: relative;
 		isolation: isolate;
 		overflow: hidden;
-		aspect-ratio: 4 / 3;
+		/*
+		  Aspect-locked at every width so the photo never distorts or shifts
+		  layout. Phone stays 2 / 1 so the sticky call bar cannot clip the
+		  LCP image; sm is 16 / 10; lg is the 4 / 3 film frame.
+		*/
+		aspect-ratio: 2 / 1;
 		border-radius: var(--radius-lg);
 		background: var(--dark-1);
 		box-shadow: var(--hairline-all);
+	}
+
+	@media (width >= 40rem) {
+		.hero-film-media {
+			aspect-ratio: 16 / 10;
+		}
+	}
+
+	@media (width >= 64rem) {
+		.hero-film-media {
+			aspect-ratio: 4 / 3;
+		}
 	}
 
 	.hero-film-media::after {
@@ -1124,8 +1141,8 @@
 	}
 
 	.hero-crumb {
-		margin-bottom: 1rem;
-		padding-bottom: 0.75rem;
+		margin-bottom: min(1rem, 16px);
+		padding-bottom: min(0.75rem, 12px);
 		box-shadow: inset 0 -1px 0 0
 			color-mix(in oklab, var(--on-dark) 12%, transparent);
 	}
@@ -1137,9 +1154,9 @@
 	.credential-strip {
 		display: flex;
 		flex-wrap: wrap;
-		gap: 0.75rem 1.75rem;
-		margin-top: 1.5rem;
-		padding-top: 1rem;
+		gap: min(0.75rem, 12px) min(1.75rem, 28px);
+		margin-top: min(1.5rem, 24px);
+		padding-top: min(1rem, 16px);
 		box-shadow: inset 0 1px 0 0
 			color-mix(in oklab, var(--on-dark) 12%, transparent);
 	}
@@ -1147,7 +1164,7 @@
 	.credential-strip > div {
 		display: flex;
 		flex-direction: column;
-		gap: 0.2rem;
+		gap: min(0.2rem, 4px);
 		min-width: 0;
 	}
 
@@ -1325,15 +1342,15 @@
 	.town-grid {
 		display: grid;
 		grid-template-columns: repeat(auto-fill, minmax(min(10.5rem, 100%), 1fr));
-		gap: 0.5rem;
+		gap: min(0.5rem, 8px);
 	}
 
 	.town-link {
 		display: flex;
 		align-items: center;
-		gap: 0.5rem;
-		min-height: 2.75rem;
-		padding: 0.5rem 0.75rem;
+		gap: min(0.5rem, 8px);
+		min-height: min(2.75rem, 44px);
+		padding: min(0.5rem, 8px) min(0.75rem, 12px);
 		overflow-wrap: anywhere;
 		border: 1px solid var(--border);
 		border-radius: var(--radius-md);
@@ -2100,8 +2117,8 @@
 		display: flex;
 		flex-direction: column;
 		height: 100%;
-		min-height: 2.75rem;
-		padding: 1.25rem;
+		min-height: min(2.75rem, 44px);
+		padding: min(1.25rem, 20px);
 		border-radius: var(--radius-lg);
 		background: var(--card);
 		box-shadow: inset 0 0 0 1px var(--border);
@@ -2151,8 +2168,8 @@
 		min-width: 0;
 		flex: 1;
 		flex-direction: column;
-		gap: 0.75rem;
-		padding: 1.25rem;
+		gap: min(0.75rem, 12px);
+		padding: min(1.25rem, 20px);
 	}
 
 	.map-frame {
@@ -2165,7 +2182,7 @@
 	.lookup-well {
 		border-radius: var(--radius-lg);
 		background: var(--field);
-		padding: 1.25rem;
+		padding: min(1.25rem, 20px);
 		box-shadow:
 			inset 0 1px 1px oklch(0 0 0 / 0.18),
 			inset 0 0 0 1px var(--border);
@@ -2173,10 +2190,10 @@
 
 	.store-action {
 		display: flex;
-		min-height: 2.75rem;
+		min-height: min(2.75rem, 44px);
 		flex-direction: column;
-		gap: 0.25rem;
-		padding: 1rem 1.125rem;
+		gap: min(0.25rem, 4px);
+		padding: min(1rem, 16px) min(1.125rem, 18px);
 		border-radius: var(--radius-lg);
 		background: var(--field);
 		text-decoration: none;
@@ -2209,8 +2226,8 @@
 		display: flex;
 		min-width: 0;
 		align-items: flex-start;
-		gap: 0.75rem;
-		padding: 0.85rem 0;
+		gap: min(0.75rem, 12px);
+		padding: min(0.85rem, 14px) 0;
 		overflow-wrap: anywhere;
 		box-shadow: inset 0 -1px 0 0 var(--border);
 	}
