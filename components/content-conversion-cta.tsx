@@ -6,11 +6,13 @@ import { ProtectedContactLink } from "@/components/protected-contact"
 import { buttonVariants } from "@/components/ui/button-variants"
 import type { ContentConversion } from "@/lib/content-conversion"
 import { contactInfo } from "@/lib/contact"
+import { siteConfig } from "@/lib/site"
 import { cn } from "@/lib/utils"
 
 export function ContentConversionCta({
 	conversion,
 	secondaryAction,
+	echoPromise = false,
 }: {
 	conversion: ContentConversion
 	/** Override the secondary CTA (defaults to Contact / Get a Free Quote). */
@@ -21,6 +23,8 @@ export function ContentConversionCta({
 		/** Native contact link that also works before JavaScript loads. */
 		contact?: "email" | "phone" | "vcard"
 	}
+	/** Use the brand promise as the conversion headline. */
+	echoPromise?: boolean
 }) {
 	const secondary = secondaryAction
 	const secondaryClassName = cn(
@@ -29,18 +33,22 @@ export function ContentConversionCta({
 	)
 
 	return (
-		<section className="surface-hero overflow-hidden" id="get-a-quote">
+		<section className="surface-cta overflow-hidden" id="get-a-quote">
 			<div className="container-shell section-y relative">
 				<div className="mx-auto max-w-3xl text-center">
-					<div className="section-head reveal items-center text-center">
-						<p className="spec-label spec-label-center">{conversion.eyebrow}</p>
-						<h2 className="type-title text-on-dark">{conversion.title}</h2>
+					<div className="section-head scene-reveal items-center text-center">
+						<p className="spec-label spec-label-center">
+							{echoPromise ? "Wade's Plumbing & Septic" : conversion.eyebrow}
+						</p>
+						<h2 className="type-title text-on-dark">
+							{echoPromise ? `${siteConfig.brandPromise}.` : conversion.title}
+						</h2>
 						<p className="type-lead text-on-dark-muted mx-auto max-w-2xl">
 							{conversion.description}
 						</p>
 					</div>
 
-					<div className="reveal mt-8 flex min-w-0 flex-col flex-wrap items-stretch justify-center gap-3 sm:flex-row sm:items-center">
+					<div className="scene-reveal mt-8 flex min-w-0 flex-col flex-wrap items-stretch justify-center gap-3 sm:flex-row sm:items-center">
 						{secondary?.contact ? (
 							<>
 								<CallButton
@@ -71,7 +79,7 @@ export function ContentConversionCta({
 						<ul className="grid grid-cols-1 gap-8 md:grid-cols-3 md:gap-10">
 							{conversion.testimonials.map((testimonial) => (
 								<li
-									className="reveal relative"
+									className="scene-reveal relative"
 									key={`${testimonial.name}-${testimonial.location ?? "local"}`}
 								>
 									<blockquote className="border-t border-white/10 pt-5">

@@ -24,7 +24,7 @@ export function TownPageLinks({ pathname }: { pathname: string }) {
 	const services = townServiceLinks(location)
 
 	return (
-		<section className="border-border bg-card border-y">
+		<section className="border-border bg-card scene-reveal border-y">
 			<div className="container-shell section-y">
 				<div className="mx-auto max-w-3xl">
 					<p className="spec-label">Local plumbing and septic</p>

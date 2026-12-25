@@ -201,6 +201,7 @@ export default async function CityServicePage({
 			/>
 
 			<AnswerFirst
+				className="scene-reveal"
 				confirmAddress={coverageDependsOnAddress(location)}
 				includeSepticNote={isSepticWork(page.serviceTitle)}
 				place={`${location.name}, ${location.county}`}
@@ -209,34 +210,36 @@ export default async function CityServicePage({
 
 			<section
 				aria-labelledby="service-facts-heading"
-				className="border-border bg-card border-b"
+				className="border-border bg-card scene-reveal border-b"
 			>
 				<CompactBusinessFacts />
 			</section>
 
-			<section className="container-shell section-y" id="local-context">
-				<div className="mx-auto max-w-3xl">
-					<p className="spec-label">Local context</p>
-					<h2 className="type-title mt-3">
-						Why this matters in {location.name}
-					</h2>
-					<p className="type-lead mt-4">{page.localAngle}</p>
-					{page.localDetail ? (
-						<MarkdownContent
-							className="type-body text-muted-foreground mt-4"
-							content={page.localDetail}
-						/>
-					) : null}
-					<div className="mt-8 flex min-w-0 flex-col flex-wrap items-stretch gap-3 sm:flex-row sm:items-center">
-						<CallButton
-							className="w-full sm:w-auto"
-							desktopLabel={`Call ${contactInfo.phoneDisplay}`}
-							size="lg"
-						/>
-						<FreeQuoteButton
-							className="w-full justify-center sm:w-auto"
-							variant="outline"
-						/>
+			<section className="section-y surface-paper" id="local-context">
+				<div className="container-shell">
+					<div className="scene-reveal mx-auto max-w-3xl">
+						<p className="spec-label">Local context</p>
+						<h2 className="type-title mt-3">
+							Why this matters in {location.name}
+						</h2>
+						<p className="type-lead mt-4">{page.localAngle}</p>
+						{page.localDetail ? (
+							<MarkdownContent
+								className="type-body text-muted-foreground mt-4"
+								content={page.localDetail}
+							/>
+						) : null}
+						<div className="mt-8 flex min-w-0 flex-col flex-wrap items-stretch gap-3 sm:flex-row sm:items-center">
+							<CallButton
+								className="w-full sm:w-auto"
+								desktopLabel={`Call ${contactInfo.phoneDisplay}`}
+								size="lg"
+							/>
+							<FreeQuoteButton
+								className="w-full justify-center sm:w-auto"
+								variant="outline"
+							/>
+						</div>
 					</div>
 				</div>
 			</section>
@@ -251,16 +254,13 @@ export default async function CityServicePage({
 						<h2 className="type-title mt-3">
 							What {location.name} homeowners call about
 						</h2>
-						<ul className="mt-[var(--space-block)] grid gap-[var(--space-grid)]">
+						<ul className="mt-[var(--space-block)] grid">
 							{page.commonIssues.map((issue) => (
-								<li
-									className="inset-row surface-panel panel-inset text-sm font-semibold"
-									key={issue}
-								>
-									<span className="bg-accent text-accent-foreground mt-0.5 grid size-[min(2rem,32px)] shrink-0 place-items-center rounded-md">
+								<li className="spec-row text-sm font-semibold" key={issue}>
+									<span className="bg-accent text-accent-foreground mt-0.5 grid size-[min(1.75rem,28px)] shrink-0 place-items-center rounded-md">
 										<Check
 											aria-hidden="true"
-											className="size-[min(1rem,16px)]"
+											className="size-[min(0.875rem,14px)]"
 										/>
 									</span>
 									{issue}
@@ -327,11 +327,11 @@ export default async function CityServicePage({
 						<div className="mx-auto max-w-3xl">
 							<p className="spec-label">FAQ</p>
 							<h2 className="type-title mt-3">Quick answers</h2>
-							<dl className="mt-[var(--space-block)] grid gap-6">
+							<dl className="mt-[var(--space-block)] grid min-w-0 gap-6">
 								{faqs.map((item) => (
-									<div key={item.question}>
+									<div className="min-w-0" key={item.question}>
 										<dt className="type-title text-xl">{item.question}</dt>
-										<dd className="type-body text-muted-foreground mt-2">
+										<dd className="type-body text-muted-foreground mt-2 min-w-0">
 											{item.answer}
 										</dd>
 									</div>

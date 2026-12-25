@@ -39,7 +39,7 @@ export function TownLookup({ towns }: { towns: Town[] }) {
 		: []
 
 	return (
-		<div className="surface-panel panel-inset rounded-lg">
+		<div className="lookup-well">
 			<label className="type-subtitle block" htmlFor={inputId}>
 				Do you cover my town?
 			</label>

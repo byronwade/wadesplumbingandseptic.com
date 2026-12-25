@@ -1,7 +1,7 @@
 import type { Route } from "next"
 import Link from "next/link"
 import type { ReactNode } from "react"
-import { BadgeCheck, ChevronRight } from "@/components/icons"
+import { ChevronRight } from "@/components/icons"
 
 import { CallButton } from "@/components/call-button"
 import { EmailButton } from "@/components/email-button"
@@ -99,12 +99,11 @@ function ContentHeroImage({
 	)
 }
 
-/* Confirmed facts only: license and insurance, how pricing works, free quotes. */
-const serviceHeroFacts = [
-	`CSLB #${siteConfig.licenseNumber}`,
-	"Licensed & insured",
-	"Flat-rate, quoted on site",
-	"Free quotes",
+/* Tabular film-hero credentials. Confirmed facts only. */
+const filmCredentials = [
+	{ label: "License", value: `CSLB #${siteConfig.licenseNumber}` },
+	{ label: "Classes", value: "C-36 & C-42" },
+	{ label: "Hours", value: "Mon to Fri 9 to 5" },
 ] as const
 
 export type HeroBreadcrumb = {
@@ -165,8 +164,10 @@ function BreadcrumbTrail({
 		<nav
 			aria-label="Breadcrumb"
 			className={cn(
-				"mb-4 text-[0.8125rem] leading-snug sm:mb-6",
-				light ? "text-muted-foreground" : "text-on-dark-subtle",
+				"hero-crumb mb-4 text-[0.8125rem] leading-snug sm:mb-6",
+				light
+					? "hero-crumb-light text-muted-foreground"
+					: "text-on-dark-subtle",
 			)}
 		>
 			<ol className="flex flex-wrap items-center gap-x-1.5 gap-y-1">
@@ -228,13 +229,27 @@ function normalizeVariant(
 	return variant
 }
 
+function FilmCredentialStrip() {
+	return (
+		<dl className="credential-strip">
+			{filmCredentials.map((item) => (
+				<div key={item.label}>
+					<dt>{item.label}</dt>
+					<dd>{item.value}</dd>
+				</div>
+			))}
+		</dl>
+	)
+}
+
 /**
  * Interior page heroes. The homepage cinematic hero is separate on purpose.
  *
  * - article: editorial / blog post intro (light, featured image, Call / Free Quote)
- * - service: work-photo band under a quiet title row (one call action)
- * - index: compact catalog intro for /services and /expert-tips
- * - page: quieter utility / company / area landing intro
+ * - service: Film Hero. Charcoal/espresso canvas, aspect-locked work photo,
+ *   hairline breadcrumb, tabular credentials, Call / Email / Quote.
+ * - index: Editorial Header. Quiet chrome for hubs and catalogs.
+ * - page: Editorial Header. Store, evidence, and utility landings.
  */
 export function ContentHero({
 	title,
@@ -325,13 +340,8 @@ export function ContentHero({
 	}
 
 	if (kind === "service") {
-		/*
-		  Split hero on a dark band, matching the home hero. Title, actions and
-		  the quick facts share the first screen with the work photo, instead of
-		  a full-width photo pushing the facts below the fold.
-		*/
 		return (
-			<header className="hero-service surface-hero overflow-hidden">
+			<header className="hero-film surface-espresso overflow-hidden">
 				<div className="container-shell grid grid-cols-1 items-center gap-6 pt-7 pb-8 sm:gap-8 sm:pt-10 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:gap-14 lg:py-14">
 					<div className="min-w-0">
 						<BreadcrumbTrail items={trail} tone="dark" />
@@ -342,24 +352,28 @@ export function ContentHero({
 						</div>
 						{actionRow ? (
 							<div className="mt-6 flex min-w-0 flex-col flex-wrap items-stretch gap-3 sm:mt-8 sm:flex-row sm:items-center">
-								{actions ?? <LeadActions size="lg" />}
+								{actions ?? (
+									<>
+										<LeadActions size="lg" />
+										<EmailButton
+											className="w-full sm:w-auto"
+											size="lg"
+											variant="inverse"
+										/>
+									</>
+								)}
 							</div>
 						) : null}
-						<ul className="text-on-dark-muted mt-5 flex flex-wrap gap-x-5 gap-y-2 text-[0.8125rem] font-semibold sm:mt-7">
-							{serviceHeroFacts.map((fact) => (
-								<li className="flex items-center gap-2" key={fact}>
-									<BadgeCheck
-										aria-hidden="true"
-										className="text-primary-bright size-4 shrink-0"
-									/>
-									{fact}
-								</li>
-							))}
-						</ul>
+						<FilmCredentialStrip />
 					</div>
 
 					{image ? (
-						<div className="hero-service-media relative aspect-[2/1] overflow-hidden rounded-xl shadow-[var(--shadow-float)] sm:aspect-[16/10] lg:aspect-[4/3]">
+						<div className="hero-film-media hero-service-media">
+							{/*
+							  Aspect is 2/1 on phones, 16/10 from sm, 4/3 from lg
+							  (see .hero-film-media). Phone stays short so the
+							  sticky call bar cannot clip this LCP photograph.
+							*/}
 							<ContentHeroImage
 								alt={imageAlt?.trim() || title}
 								priority
@@ -375,87 +389,38 @@ export function ContentHero({
 	if (kind === "index") {
 		const tip = indexKind === "tip"
 
-		/*
-		  Catalog intro for /services and /expert-tips. Same dark brand band as
-		  the other heroes, with the photo framed on the right and the call path
-		  in the first screen.
-		*/
 		return (
-			<header className="hero-index surface-hero relative overflow-hidden">
+			<header className="hero-editorial surface-hero relative overflow-hidden">
 				<div className="container-shell relative pt-10 pb-10 sm:pt-14 lg:py-16">
 					<BreadcrumbTrail items={trail} tone="dark" />
-					<div
-						className={cn(
-							"grid items-center gap-10",
-							image
-								? "lg:grid-cols-[minmax(0,1fr)_minmax(0,26rem)]"
-								: undefined,
-						)}
-					>
-						<div>
-							<div className="section-head max-w-2xl">
-								{eyebrow ? <p className="spec-label">{eyebrow}</p> : null}
-								<h1 className="type-headline text-on-dark">{title}</h1>
-								<p className="type-lead text-on-dark-muted max-w-xl">
-									{description}
-								</p>
-							</div>
-							<div className="mt-8 flex min-w-0 flex-col flex-wrap items-stretch gap-3 sm:flex-row sm:items-center">
-								<LeadActions size="lg" />
-							</div>
-							{tip ? null : (
-								<p className="text-on-dark-muted mt-4 text-sm">
-									<Link
-										prefetch={false}
-										className="text-on-dark inline-flex min-h-11 items-center underline decoration-current/40 underline-offset-4 hover:decoration-current"
-										href={"/service-areas" as Route}
-									>
-										See if we serve your town
-									</Link>
-								</p>
-							)}
-						</div>
-						{image ? (
-							<div className="hero-service-media relative hidden aspect-[4/3] overflow-hidden rounded-lg lg:block">
-								{/*
-								  Hidden below lg, so it is not the mobile LCP. Leave it
-								  lazy: a high-priority preload would still download on
-								  phones and race the first-screen type.
-								*/}
-								<ContentHeroImage alt={imageAlt?.trim() || title} src={image} />
-							</div>
-						) : null}
+					<div className="section-head max-w-2xl">
+						{eyebrow ? <p className="spec-label">{eyebrow}</p> : null}
+						<h1 className="type-headline text-on-dark">{title}</h1>
+						<p className="type-lead text-on-dark-muted max-w-xl">
+							{description}
+						</p>
 					</div>
+					<div className="mt-8 flex min-w-0 flex-col flex-wrap items-stretch gap-3 sm:flex-row sm:items-center">
+						<LeadActions size="lg" />
+					</div>
+					{tip ? null : (
+						<p className="text-on-dark-muted mt-4 text-sm">
+							<Link
+								prefetch={false}
+								className="text-on-dark inline-flex min-h-11 items-center underline decoration-current/40 underline-offset-4 hover:decoration-current"
+								href={"/service-areas" as Route}
+							>
+								See if we serve your town
+							</Link>
+						</p>
+					)}
 				</div>
 			</header>
 		)
 	}
 
-	/*
-	  Company, area and utility pages. Same dark band as the home and service
-	  heroes so every template opens in the brand, with the page photo as a
-	  faded wash on the right and the call path in the first screen.
-
-	  The wash is hidden below lg so a 35% opacity decoration cannot become
-	  the mobile LCP. Leave it lazy: a high-priority preload still downloads
-	  on phones and races the first-screen type.
-	*/
 	return (
-		<header className="hero-page surface-hero relative overflow-hidden">
-			{image ? (
-				<div
-					aria-hidden="true"
-					className="pointer-events-none absolute inset-y-0 right-0 -z-10 hidden w-full opacity-35 lg:block lg:w-3/5"
-				>
-					<ContentHeroImage alt="" src={image} />
-					<div className="absolute inset-0 bg-[color-mix(in_oklab,var(--dark-1)_45%,transparent)]" />
-				</div>
-			) : null}
-
-			{image ? (
-				<span className="sr-only">{imageAlt?.trim() || title}</span>
-			) : null}
-
+		<header className="hero-editorial surface-hero relative overflow-hidden">
 			<div
 				className={cn(
 					"container-shell relative",
@@ -474,19 +439,6 @@ export function ContentHero({
 					<div className="mt-6 flex min-w-0 flex-col flex-wrap items-stretch gap-3 sm:mt-8 sm:flex-row sm:items-center">
 						{actions ?? <LeadActions size="lg" />}
 					</div>
-				) : null}
-				{defaultActions && !compact && !actions ? (
-					<ul className="text-on-dark-muted mt-7 flex flex-wrap gap-x-5 gap-y-2 text-[0.8125rem] font-semibold">
-						{serviceHeroFacts.map((fact) => (
-							<li className="flex items-center gap-2" key={fact}>
-								<BadgeCheck
-									aria-hidden="true"
-									className="text-primary-bright size-4 shrink-0"
-								/>
-								{fact}
-							</li>
-						))}
-					</ul>
 				) : null}
 			</div>
 		</header>

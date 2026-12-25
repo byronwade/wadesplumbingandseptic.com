@@ -31,7 +31,7 @@ export function VirtualBusinessCard({
 			className={cn(
 				"min-w-0 overflow-hidden [overflow-wrap:anywhere]",
 				dark
-					? "rounded-xl border border-white/10 bg-white/[0.04]"
+					? "bg-dark-0 rounded-xl shadow-[var(--hairline-all)]"
 					: "border-border bg-card rounded-xl border shadow-[var(--shadow-panel)]",
 				className,
 			)}
@@ -62,6 +62,14 @@ export function VirtualBusinessCard({
 							>
 								{contactInfo.displayName}
 							</h2>
+							<p
+								className={cn(
+									"spec-nums mt-1 text-xs",
+									dark ? "text-on-dark-muted" : "text-muted-foreground",
+								)}
+							>
+								CSLB #{contactInfo.licenseNumber}
+							</p>
 						</div>
 					</div>
 

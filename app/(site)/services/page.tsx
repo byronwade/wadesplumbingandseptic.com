@@ -70,10 +70,10 @@ export default async function ServicesPage({
 					{serviceCategorySlugs.map((slug) => {
 						const category = serviceCategories[slug]
 						return (
-							<li key={slug}>
+							<li className="scene-reveal" key={slug}>
 								<Link
 									prefetch={false}
-									className="surface-panel panel-inset flex h-full min-h-11 flex-col rounded-lg no-underline"
+									className="explore-card"
 									href={`/service-category/${slug}` as Route}
 								>
 									<span className="type-subtitle text-[1.0625rem]">

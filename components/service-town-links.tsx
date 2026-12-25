@@ -3,14 +3,12 @@ import Link from "next/link"
 
 import { featuredTownLinks } from "@/lib/town-page-links"
 
-const chipClass = "town-chip surface-panel"
-
 export function ServiceTownLinks() {
 	const towns = featuredTownLinks()
 
 	return (
 		<section className="container-shell section-y" id="towns-we-serve">
-			<div className="mx-auto max-w-3xl">
+			<div className="scene-reveal mx-auto max-w-3xl">
 				<p className="spec-label">Service area</p>
 				<h2 className="type-title mt-3">Towns we serve</h2>
 				<p className="type-lead mt-4">
@@ -18,11 +16,11 @@ export function ServiceTownLinks() {
 					Clara County foothill communities. Confirm your address when you
 					request a free quote.
 				</p>
-				<ul className="mt-6 flex flex-wrap gap-[min(0.75rem,12px)]">
+				<ul className="town-grid mt-6">
 					{towns.map((town) => (
-						<li className="town-chip-wrap" key={town.slug}>
+						<li key={town.slug}>
 							<Link
-								className={chipClass}
+								className="town-link"
 								href={town.href as Route}
 								prefetch={false}
 							>
@@ -30,9 +28,9 @@ export function ServiceTownLinks() {
 							</Link>
 						</li>
 					))}
-					<li className="town-chip-wrap">
+					<li>
 						<Link
-							className={chipClass}
+							className="town-link"
 							href={"/service-areas" as Route}
 							prefetch={false}
 						>

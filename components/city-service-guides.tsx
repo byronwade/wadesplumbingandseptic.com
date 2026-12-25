@@ -15,15 +15,15 @@ export function CityServiceGuides({ pathname }: { pathname: string }) {
 
 	return (
 		<section className="container-shell section-y">
-			<div className="mx-auto max-w-3xl">
+			<div className="scene-reveal mx-auto max-w-3xl">
 				<p className="spec-label">Local services</p>
 				<h2 className="type-title mt-3">Services in {cityName}</h2>
-				<ul className="mt-6 flex flex-wrap gap-[min(0.75rem,12px)]">
+				<ul className="town-grid mt-6">
 					{links.map((link) => (
-						<li className="town-chip-wrap" key={link.href}>
+						<li key={link.href}>
 							<Link
 								prefetch={false}
-								className="town-chip surface-panel"
+								className="town-link"
 								href={link.href as Route}
 							>
 								{link.title} in {cityName}
@@ -43,15 +43,15 @@ export function ServiceCityLinks({ serviceSlug }: { serviceSlug: string }) {
 
 	return (
 		<section className="container-shell section-y" id="local-pages">
-			<div className="mx-auto max-w-3xl">
+			<div className="scene-reveal mx-auto max-w-3xl">
 				<p className="spec-label">Local pages</p>
 				<h2 className="type-title mt-3">{links[0]!.title} near you</h2>
-				<ul className="mt-6 flex flex-wrap gap-[min(0.75rem,12px)]">
+				<ul className="town-grid mt-6">
 					{links.map((link) => (
-						<li className="town-chip-wrap" key={link.href}>
+						<li key={link.href}>
 							<Link
 								prefetch={false}
-								className="town-chip surface-panel"
+								className="town-link"
 								href={link.href as Route}
 							>
 								{link.title} in {link.cityName}

@@ -102,6 +102,8 @@ export function ContentPage({
 	const isFaq = document.slug === "faq"
 	const layout = resolveContentLayout(document, { isPost })
 	const marketing = layout === "marketing"
+	const filmHero =
+		document.slug === "about-us" || document.slug === "septic-solutions"
 
 	const breadcrumbs = contentPageBreadcrumbs(document, { isPost })
 
@@ -252,7 +254,7 @@ export function ContentPage({
 				meta={articleMeta}
 				showActions={document.slug !== "contact"}
 				title={document.heroTitle ?? document.title}
-				variant={isPost ? "article" : "page"}
+				variant={isPost ? "article" : filmHero ? "service" : "page"}
 			/>
 
 			{document.slug !== "contact" ? <OnThisPage items={pageJumps} /> : null}
@@ -411,6 +413,7 @@ export function ContentPage({
 			{related ? <RelatedContentSectionsWithStats related={related} /> : null}
 			<ContentConversionCta
 				conversion={document.conversion}
+				echoPromise={filmHero}
 				secondaryAction={
 					document.slug === "contact"
 						? { label: "Email Us", contact: "email" }

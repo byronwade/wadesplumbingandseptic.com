@@ -3,6 +3,7 @@ import { CompactBusinessFacts } from "@/components/business-facts"
 import { ServiceCityLinks } from "@/components/city-service-guides"
 import { ServiceTownLinks } from "@/components/service-town-links"
 import { ContentConversionCta } from "@/components/content-conversion-cta"
+import { ContentGallery } from "@/components/content-gallery"
 import { ContentHero, heroCrumbsFromTrail } from "@/components/content-hero"
 import { GoogleReviewInvite } from "@/components/google-reviews"
 import { JsonLd } from "@/components/json-ld"
@@ -14,6 +15,7 @@ import { isSepticWork, serviceWorkLabel } from "@/lib/answer-first"
 import type { ContentDocument } from "@/lib/content"
 import type { PageViewStats } from "@/lib/page-views"
 import { getCityServiceLinksForService } from "@/lib/city-service-pages"
+import { workGallery } from "@/lib/home-content"
 import { uniqueJumps, jumpsFromServiceSections } from "@/lib/page-jumps"
 import type { RelatedContent } from "@/lib/related-content"
 import { serviceOfferingImageAlt } from "@/lib/page-image-alts"
@@ -68,6 +70,7 @@ export function ServiceLandingPage({
 			<OnThisPage items={pageJumps} />
 
 			<AnswerFirst
+				className="scene-reveal"
 				includeSepticNote={isSepticWork(service.title)}
 				place={siteConfig.serviceArea}
 				work={serviceWorkLabel(service.title).toLowerCase()}
@@ -75,7 +78,7 @@ export function ServiceLandingPage({
 
 			<section
 				aria-labelledby="service-facts-heading"
-				className="border-border bg-card border-b"
+				className="border-border bg-card scene-reveal border-b"
 			>
 				<CompactBusinessFacts />
 			</section>
@@ -91,6 +94,17 @@ export function ServiceLandingPage({
 				content={service.content}
 			/>
 
+			<ContentGallery
+				images={workGallery.map((image) => ({
+					src: image.src,
+					alt: image.alt,
+					caption: image.caption,
+					width: 1200,
+					height: 1500,
+				}))}
+				variant="rail"
+			/>
+
 			<ServiceCityLinks serviceSlug={service.slug} />
 			<ServiceTownLinks />
 
@@ -102,7 +116,7 @@ export function ServiceLandingPage({
 				/>
 			) : null}
 			<GoogleReviewInvite message="If we recently finished this work at your home, leave us a Google review." />
-			<ContentConversionCta conversion={service.conversion} />
+			<ContentConversionCta echoPromise conversion={service.conversion} />
 			<JsonLd
 				data={[
 					serviceOfferingWebPageJsonLd(service),

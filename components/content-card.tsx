@@ -74,14 +74,14 @@ export function ContentCard({
 					width={640}
 				/>
 			</picture>
-			<span className="card-chip">{item.category}</span>
 		</Link>
 	)
 
 	const copy = (
 		<>
 			<CardHeader className="flex-1 pb-[var(--space-card)]">
-				<CardTitle className="group-hover:text-primary transition-colors">
+				<p className="spec-tag">{item.category}</p>
+				<CardTitle className="group-hover:text-primary mt-2 transition-colors">
 					<Link prefetch={false} href={item.href as Route}>
 						{item.title}
 					</Link>
@@ -122,7 +122,7 @@ export function ContentCard({
 	return (
 		<Card
 			className={cn(
-				"group hover:border-border-strong h-full overflow-hidden transition-colors duration-200",
+				"explore-tile group h-full overflow-hidden border-0 shadow-none",
 				featured && "card-featured",
 			)}
 		>

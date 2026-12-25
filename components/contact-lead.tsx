@@ -88,7 +88,7 @@ export function ContactLead({
 						<QuoteCallEmail />
 					</div>
 				)}
-				<VirtualBusinessCard id="contact-business-card" />
+				<VirtualBusinessCard id="contact-business-card" tone="dark" />
 			</div>
 		</section>
 	)
