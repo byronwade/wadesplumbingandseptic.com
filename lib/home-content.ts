@@ -77,14 +77,14 @@ export const craftDetails = [
 
 export const craftCloseups = [
 	{
-		src: "/images/work/precision-valve-installation.webp",
-		alt: "Precision valve installation on a Santa Cruz County plumbing job",
-		caption: "Precision valve installation",
+		src: "/images/work/tankless-water-heater-installation.webp",
+		alt: "Tankless water heater installation on a Santa Cruz County plumbing job",
+		caption: "Tankless water heater installation",
 	},
 	{
-		src: "/images/work/new-construction-rough-in.webp",
-		alt: "New construction plumbing rough-in on a Santa Cruz County foundation",
-		caption: "New construction rough-in",
+		src: "/images/work/drain-cleaning-equipment.webp",
+		alt: "Drain cleaning equipment on a Santa Cruz County job",
+		caption: "Drain cleaning equipment",
 	},
 ] as const
 

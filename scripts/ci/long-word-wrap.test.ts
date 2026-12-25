@@ -44,6 +44,10 @@ test("ignores commented-out declarations and other selectors", () => {
 
 const globals = fs.readFileSync("app/globals.css", "utf8")
 
+test("enlarged text on the document can wrap instead of widening the page", () => {
+	assert.equal(overflowWrapOf(globals, "html"), "anywhere")
+})
+
 for (const name of HEADING_CLASSES) {
 	test(`.${name} wraps long words and lets its parent shrink`, () => {
 		assert.equal(overflowWrapOf(globals, `.${name}`), "anywhere")

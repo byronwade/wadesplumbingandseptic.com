@@ -99,6 +99,29 @@ export function HomeBelowFold() {
 							frameClassName="aspect-4/3"
 							src={crewPhoto.src}
 						/>
+						<aside className="craft-crew-note scene-reveal">
+							<h3 className="type-subtitle text-on-dark">
+								The shop and the license.
+							</h3>
+							<dl>
+								<div>
+									<dt>Shop</dt>
+									<dd>{siteConfig.address.display}</dd>
+								</div>
+								<div>
+									<dt>License</dt>
+									<dd>{`CSLB #${siteConfig.licenseNumber} (${siteConfig.licenseClassifications
+										.map((item) => item.code)
+										.join(" and ")})`}</dd>
+								</div>
+								<div>
+									<dt>Pricing</dt>
+									<dd>
+										Flat-rate quotes, set before work starts. No sales pressure.
+									</dd>
+								</div>
+							</dl>
+						</aside>
 					</div>
 
 					<div className="craft-closeups mt-[var(--space-grid)] lg:mt-6">
@@ -137,7 +160,7 @@ export function HomeBelowFold() {
 									href={group.href as Route}
 								>
 									<div className="service-index-media">
-										<div className="photo-frame aspect-4/5">
+										<div className="photo-frame aspect-16/10">
 											<LocalImage
 												alt=""
 												className="object-cover"
@@ -341,7 +364,7 @@ export function HomeBelowFold() {
 						<p className="text-on-dark-subtle text-xs">Call the office</p>
 						<ProtectedContactLink
 							ariaLabel={`Call ${contactInfo.phoneDisplay}`}
-							className="font-display text-primary-bright hover:text-on-dark spec-nums mt-3 inline-flex min-h-11 items-center text-[clamp(2.25rem,7vw,3.75rem)] leading-none font-semibold tracking-[-0.04em] [overflow-wrap:anywhere] transition-colors"
+							className="close-phone text-primary-bright hover:text-on-dark spec-nums mt-3"
 							kind="phone"
 						>
 							{contactInfo.phoneDisplay}

@@ -439,6 +439,13 @@
 		scroll-padding-top: calc(var(--header-h) + 0.75rem);
 		text-rendering: optimizeLegibility;
 		-webkit-text-size-adjust: 100%;
+		overflow-wrap: anywhere;
+	}
+
+	body,
+	#main-content {
+		min-width: 0;
+		max-width: 100%;
 	}
 
 	html:has(.on-this-page) {
@@ -519,6 +526,8 @@
 	/* Layout */
 	.container-shell {
 		width: min(100% - (var(--space-page-x) * 2), var(--content-max));
+		max-width: 100%;
+		min-width: 0;
 		margin-inline: auto;
 	}
 
@@ -1359,7 +1368,8 @@
 		align-items: stretch;
 		gap: 0.75rem;
 		margin-top: 1rem;
-		max-width: 22rem;
+		min-width: 0;
+		max-width: min(22rem, 100%);
 	}
 
 	@media (width >= 40rem) {
@@ -1871,6 +1881,23 @@
 		overflow-wrap: anywhere;
 	}
 
+	/*
+	  Closing phone. 10vw caps the rem minimum so 200% text on a 390px
+	  phone cannot blow past the column. Desktop still reaches 3.75rem.
+	*/
+	.close-phone {
+		display: block;
+		min-width: 0;
+		max-width: 100%;
+		overflow-wrap: anywhere;
+		font-family: var(--font-display);
+		font-size: clamp(min(2.25rem, 10vw), 7vw, 3.75rem);
+		font-weight: 600;
+		letter-spacing: -0.04em;
+		line-height: 1.05;
+		transition: color var(--motion-fast) var(--ease-out);
+	}
+
 	.type-meta {
 		font-size: var(--type-meta);
 		line-height: 1.5;
@@ -1884,8 +1911,11 @@
 	*/
 	.spec-label {
 		display: flex;
+		min-width: 0;
+		max-width: 100%;
 		align-items: center;
 		gap: 0.5rem;
+		overflow-wrap: anywhere;
 		font-size: var(--type-label);
 		font-weight: 500;
 		line-height: 1.45;
@@ -2844,6 +2874,7 @@
 
 	.problem-link {
 		display: flex;
+		min-width: 0;
 		min-height: 2.75rem;
 		width: 100%;
 		align-items: center;
@@ -2987,8 +3018,14 @@
 		background: var(--dark-1);
 	}
 
+	.photo-frame img {
+		object-fit: cover;
+	}
+
 	.photo-caption {
 		margin-top: 0.7rem;
+		min-width: 0;
+		overflow-wrap: anywhere;
 		color: var(--muted-foreground);
 		font-size: 0.8125rem;
 		font-weight: 500;
@@ -3004,7 +3041,7 @@
 	.craft-details,
 	.craft-closeups {
 		display: grid;
-		grid-template-columns: 1fr 1fr;
+		grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
 		gap: 1rem;
 	}
 
@@ -3023,10 +3060,45 @@
 		.craft-closeups {
 			gap: 1.25rem;
 		}
+	}
 
+	.craft-crew {
+		display: grid;
+		gap: var(--space-block);
+		align-items: start;
+		min-width: 0;
+	}
+
+	@media (width >= 64rem) {
 		.craft-crew {
-			max-width: 48rem;
+			grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+			gap: 3rem;
+			align-items: center;
 		}
+	}
+
+	.craft-crew-note {
+		min-width: 0;
+	}
+
+	.craft-crew-note dl {
+		display: grid;
+		gap: 1.25rem;
+		margin-top: 1.25rem;
+	}
+
+	.craft-crew-note dt {
+		color: var(--on-dark-subtle);
+		font-size: 0.75rem;
+		font-weight: 500;
+	}
+
+	.craft-crew-note dd {
+		margin-top: 0.3rem;
+		overflow-wrap: anywhere;
+		color: var(--on-dark);
+		font-size: 1.0625rem;
+		line-height: 1.45;
 	}
 
 	.service-index {
@@ -3038,6 +3110,7 @@
 		display: grid;
 		gap: 1.5rem;
 		align-items: start;
+		min-width: 0;
 		outline: none;
 	}
 
@@ -3063,9 +3136,12 @@
 
 	.service-index-link {
 		display: inline-flex;
+		min-width: 0;
+		max-width: 100%;
 		align-items: center;
 		gap: 0.4rem;
 		min-height: 2.75rem;
+		overflow-wrap: anywhere;
 		margin-top: 1rem;
 		font-size: 0.9375rem;
 		font-weight: 600;
@@ -3091,12 +3167,12 @@
 
 	@media (width >= 64rem) {
 		.service-index-row {
-			grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.72fr);
+			grid-template-columns: minmax(0, 40rem) minmax(12rem, 1fr);
 			gap: 3rem;
 		}
 
 		.service-index-row-flip {
-			grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.4fr);
+			grid-template-columns: minmax(12rem, 1fr) minmax(0, 40rem);
 		}
 
 		.service-index-copy {
@@ -3211,6 +3287,7 @@
 	.btn {
 		display: inline-flex;
 		flex-shrink: 0;
+		max-width: 100%;
 		align-items: center;
 		justify-content: center;
 		gap: 0.5rem;
