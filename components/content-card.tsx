@@ -94,7 +94,7 @@ export function ContentCard({
 					aria-label={
 						variant === "service" ? `View ${item.title}` : `Read ${item.title}`
 					}
-					className="text-primary mt-4 inline-flex items-center gap-2 text-sm font-semibold"
+					className="text-primary mt-4 inline-flex min-h-11 items-center gap-2 text-sm font-semibold"
 					href={item.href as Route}
 				>
 					{variant === "service" ? "View service" : "Read guide"}

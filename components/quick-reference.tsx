@@ -14,7 +14,7 @@ export function QuickReference({
 	return (
 		<section
 			aria-labelledby={`${block.id}-heading`}
-			className="border-border bg-card border-b"
+			className="surface-paper border-border border-b"
 		>
 			<div className="container-shell py-8 sm:py-10">
 				<Heading className={headingClass} id={`${block.id}-heading`}>
@@ -48,7 +48,7 @@ export function QuickReferenceStack({
 	return (
 		<section
 			aria-labelledby="quick-reference-heading"
-			className="border-border bg-card border-b"
+			className="surface-paper border-border border-b"
 		>
 			<div className="container-shell py-8 sm:py-10">
 				<h2 className="spec-label" id="quick-reference-heading">

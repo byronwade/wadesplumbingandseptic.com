@@ -135,7 +135,7 @@ export function CompanyFacts({
 	return (
 		<section
 			aria-labelledby="company-facts-heading"
-			className="border-border bg-card border-b"
+			className="surface-paper border-border border-b"
 		>
 			<div className="container-shell py-8 sm:py-10">
 				<h2 className="spec-label" id="company-facts-heading">
@@ -150,7 +150,7 @@ export function CompanyFacts({
 					{links.map((item) => (
 						<li key={item.href}>
 							<Link
-								className={linkClass}
+								className={`${linkClass} inline-flex min-h-11 items-center`}
 								href={item.href as Route}
 								prefetch={false}
 							>

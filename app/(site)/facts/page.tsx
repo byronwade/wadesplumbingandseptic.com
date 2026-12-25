@@ -76,7 +76,7 @@ export default function FactsPage() {
 			/>
 			<section
 				aria-labelledby="facts-faq-heading"
-				className="border-border bg-card border-b"
+				className="surface-paper border-border border-b"
 			>
 				<div className="container-shell py-8 sm:py-10">
 					<h2 className="spec-label" id="facts-faq-heading">

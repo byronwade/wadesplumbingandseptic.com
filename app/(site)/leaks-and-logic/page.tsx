@@ -127,17 +127,16 @@ export default function LeaksAndLogicPage({
 											<p className="text-muted-foreground text-sm leading-relaxed">
 												{episode.summary}
 											</p>
-											<p className="mt-auto text-sm">
+											<p className="mt-auto flex flex-wrap items-center gap-x-3 gap-y-1 text-sm">
 												<Link
 													prefetch={false}
-													className="text-link font-semibold"
+													className="text-link inline-flex min-h-11 items-center font-semibold"
 													href={articleHref}
 												>
 													Read the guide
 												</Link>
-												<span aria-hidden="true"> · </span>
 												<a
-													className="text-link font-semibold"
+													className="text-link inline-flex min-h-11 items-center font-semibold"
 													href={watchUrl}
 													rel="noreferrer"
 													target="_blank"

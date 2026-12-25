@@ -77,151 +77,153 @@ export function GlossaryTermPage({
 				variant="article"
 			/>
 
-			<article className="surface-paper article-wide-shell section-y space-y-8 [&>*]:max-w-[var(--measure-evidence)]">
-				<section
-					aria-labelledby="definition-heading"
-					className="definition-callout space-y-3"
-				>
-					<p className="spec-label" id="definition-heading">
-						Definition
-					</p>
-					<p className="type-lead text-foreground">{term.shortDefinition}</p>
-					{term.alsoKnownAs?.length ? (
-						<p className="type-meta text-muted-foreground font-semibold">
-							Also called: {term.alsoKnownAs.join(", ")}
-						</p>
-					) : null}
-				</section>
-
-				<section aria-labelledby="meaning-heading" className="space-y-4">
-					<h2 className="type-title" id="meaning-heading">
-						What it means
-					</h2>
-					{paragraphs(term.definition).map((paragraph) => (
-						<p className="type-body" key={paragraph.slice(0, 40)}>
-							{paragraph}
-						</p>
-					))}
-					{extraGuides.map((guide) => (
-						<p className="type-body" key={guide.href}>
-							{guide.lead}{" "}
-							<Link
-								className="text-link"
-								href={guide.href as Route}
-								prefetch={false}
-							>
-								{guide.title}
-							</Link>
-							.
-						</p>
-					))}
-				</section>
-
-				<section aria-labelledby="local-heading" className="space-y-4">
-					<h2 className="type-title" id="local-heading">
-						Why it matters in Santa Cruz County
-					</h2>
-					<p className="type-body">{term.localContext}</p>
-				</section>
-
-				<section
-					aria-labelledby="tip-heading"
-					className="definition-callout space-y-2"
-				>
-					<h2 className="type-card-title" id="tip-heading">
-						Homeowner tip
-					</h2>
-					<p className="type-body">{term.homeownerTip}</p>
-				</section>
-
-				{walkthroughs.length ? (
+			<article className="surface-paper article-wide-shell section-y">
+				<div className="measure-evidence mx-auto space-y-8">
 					<section
-						aria-labelledby="walkthrough-heading"
-						className="border-border rounded-lg border p-5 px-[min(1.25rem,20px)]"
+						aria-labelledby="definition-heading"
+						className="definition-callout space-y-3"
 					>
-						<h2 className="type-card-title mb-2" id="walkthrough-heading">
-							{walkthroughs.length === 1
-								? "Watch the Leaks & Logic walkthrough"
-								: "Related Leaks & Logic walkthroughs"}
+						<p className="spec-label" id="definition-heading">
+							Definition
+						</p>
+						<p className="type-lead text-foreground">{term.shortDefinition}</p>
+						{term.alsoKnownAs?.length ? (
+							<p className="type-meta text-muted-foreground font-semibold">
+								Also called: {term.alsoKnownAs.join(", ")}
+							</p>
+						) : null}
+					</section>
+
+					<section aria-labelledby="meaning-heading" className="space-y-4">
+						<h2 className="type-title" id="meaning-heading">
+							What it means
 						</h2>
-						<ul className="space-y-3">
-							{walkthroughs.map((episode) => (
-								<li key={episode.slug}>
-									<p className="type-body">
+						{paragraphs(term.definition).map((paragraph) => (
+							<p className="type-body" key={paragraph.slice(0, 40)}>
+								{paragraph}
+							</p>
+						))}
+						{extraGuides.map((guide) => (
+							<p className="type-body" key={guide.href}>
+								{guide.lead}{" "}
+								<Link
+									className="text-link"
+									href={guide.href as Route}
+									prefetch={false}
+								>
+									{guide.title}
+								</Link>
+								.
+							</p>
+						))}
+					</section>
+
+					<section aria-labelledby="local-heading" className="space-y-4">
+						<h2 className="type-title" id="local-heading">
+							Why it matters in Santa Cruz County
+						</h2>
+						<p className="type-body">{term.localContext}</p>
+					</section>
+
+					<section
+						aria-labelledby="tip-heading"
+						className="definition-callout space-y-2"
+					>
+						<h2 className="type-card-title" id="tip-heading">
+							Homeowner tip
+						</h2>
+						<p className="type-body">{term.homeownerTip}</p>
+					</section>
+
+					{walkthroughs.length ? (
+						<section
+							aria-labelledby="walkthrough-heading"
+							className="border-border rounded-lg border p-5 px-[min(1.25rem,20px)]"
+						>
+							<h2 className="type-card-title mb-2" id="walkthrough-heading">
+								{walkthroughs.length === 1
+									? "Watch the Leaks & Logic walkthrough"
+									: "Related Leaks & Logic walkthroughs"}
+							</h2>
+							<ul className="space-y-3">
+								{walkthroughs.map((episode) => (
+									<li key={episode.slug}>
+										<p className="type-body">
+											<Link
+												className="text-link font-semibold"
+												href={leaksAndLogicEpisodePath(episode.slug) as Route}
+												prefetch={false}
+											>
+												{episode.articleTitle}
+											</Link>
+											. {episode.summary}
+										</p>
+									</li>
+								))}
+							</ul>
+						</section>
+					) : null}
+
+					{relatedServices.length ? (
+						<section aria-labelledby="services-heading" className="space-y-4">
+							<h2 className="type-title" id="services-heading">
+								Related Wade&apos;s services
+							</h2>
+							<ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+								{relatedServices.map((service) => (
+									<li key={service.slug}>
 										<Link
-											className="text-link font-semibold"
-											href={leaksAndLogicEpisodePath(episode.slug) as Route}
+											className="related-link-card"
+											href={`/service-offerings/${service.slug}` as Route}
 											prefetch={false}
 										>
-											{episode.articleTitle}
+											{service.title}
 										</Link>
-										. {episode.summary}
-									</p>
-								</li>
-							))}
-						</ul>
-					</section>
-				) : null}
+									</li>
+								))}
+							</ul>
+						</section>
+					) : null}
 
-				{relatedServices.length ? (
-					<section aria-labelledby="services-heading" className="space-y-4">
-						<h2 className="type-title" id="services-heading">
-							Related Wade&apos;s services
-						</h2>
-						<ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-							{relatedServices.map((service) => (
-								<li key={service.slug}>
-									<Link
-										className="related-link-card"
-										href={`/service-offerings/${service.slug}` as Route}
-										prefetch={false}
-									>
-										{service.title}
-									</Link>
-								</li>
-							))}
-						</ul>
-					</section>
-				) : null}
+					{relatedTerms.length ? (
+						<section
+							aria-labelledby="related-terms-heading"
+							className="space-y-4"
+						>
+							<h2 className="type-title" id="related-terms-heading">
+								Related glossary terms
+							</h2>
+							<ul className="flex flex-wrap gap-2">
+								{relatedTerms.map((related) => (
+									<li key={related.slug}>
+										<Link
+											className="term-link"
+											href={glossaryTermPath(topic, related.slug) as Route}
+											prefetch={false}
+										>
+											{related.term}
+										</Link>
+									</li>
+								))}
+							</ul>
+						</section>
+					) : null}
 
-				{relatedTerms.length ? (
-					<section
-						aria-labelledby="related-terms-heading"
-						className="space-y-4"
-					>
-						<h2 className="type-title" id="related-terms-heading">
-							Related glossary terms
-						</h2>
-						<ul className="flex flex-wrap gap-2">
-							{relatedTerms.map((related) => (
-								<li key={related.slug}>
-									<Link
-										className="term-link"
-										href={glossaryTermPath(topic, related.slug) as Route}
-										prefetch={false}
-									>
-										{related.term}
-									</Link>
-								</li>
-							))}
-						</ul>
-					</section>
-				) : null}
-
-				<p className="type-body text-muted-foreground">
-					Also explore the{" "}
-					<Link
-						className="text-link"
-						href={glossaryHubPath(otherTopic) as Route}
-						prefetch={false}
-					>
-						{otherTopic === "plumbing"
-							? "Plumbing Glossary"
-							: "Septic Glossary"}
-					</Link>{" "}
-					or call <ProtectedPhoneText className="text-link" /> with questions
-					about your property.
-				</p>
+					<p className="type-body text-muted-foreground">
+						Also explore the{" "}
+						<Link
+							className="text-link"
+							href={glossaryHubPath(otherTopic) as Route}
+							prefetch={false}
+						>
+							{otherTopic === "plumbing"
+								? "Plumbing Glossary"
+								: "Septic Glossary"}
+						</Link>{" "}
+						or call <ProtectedPhoneText className="text-link" /> with questions
+						about your property.
+					</p>
+				</div>
 			</article>
 
 			<ContactCta

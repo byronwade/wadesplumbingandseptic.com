@@ -41,12 +41,12 @@ export function AnswerFirst({
 	return (
 		<section
 			aria-label="Quick answer"
-			className={cn("border-border bg-paper border-b", className)}
+			className={cn("surface-paper border-border border-b", className)}
 		>
 			<div className="container-shell py-6 sm:py-8">
 				<div className="definition-callout">
 					<p className="spec-label">Quick answer</p>
-					<ul className="mt-3 flex flex-wrap gap-[min(0.375rem,6px)]">
+					<ul className="mt-3 flex flex-wrap gap-[min(0.5rem,8px)]">
 						<li>
 							<span className={chipClass}>
 								CSLB #{siteConfig.licenseNumber}
@@ -71,7 +71,7 @@ export function AnswerFirst({
 							</li>
 						)}
 					</ul>
-					<p className="text-muted-foreground mt-3 max-w-3xl text-sm leading-relaxed text-pretty">
+					<p className="type-body text-foreground mt-3 max-w-3xl text-pretty">
 						{lead} Quotes are free. Licensed {siteConfig.licenses}. Call{" "}
 						<a className={tapLinkClass} href={siteConfig.phoneHref}>
 							{siteConfig.phone}
