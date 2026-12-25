@@ -269,10 +269,15 @@ export function ContentPage({
 						isFaq ||
 						document.slug === "contact" ||
 						document.slug === "about-us" ||
+						document.slug === "septic-solutions" ||
 						isSepticWork(document.title)
 					}
 					place={answerPlace}
-					work="plumbing and septic service"
+					work={
+						document.slug === "septic-solutions"
+							? "conventional and engineered septic installation, inspections, and drainfield repairs"
+							: "plumbing and septic service"
+					}
 				/>
 			) : null}
 
@@ -298,7 +303,9 @@ export function ContentPage({
 
 			{document.slug === "about-us" ? <CompanyFacts /> : null}
 
-			{document.slug === "testimonials" ? <GoogleReviewInvite /> : null}
+			{document.slug === "testimonials" ? (
+				<GoogleReviewInvite message="If we recently finished plumbing or septic work at your Santa Cruz County home, leave us a Google review." />
+			) : null}
 			{document.slug === "faq" ? (
 				<GoogleReviewInvite message="If we recently finished plumbing or septic work at your home, leave us a Google review." />
 			) : null}

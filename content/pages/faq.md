@@ -1,11 +1,11 @@
 ---
-title: FAQ
+title: Santa Cruz County Plumbing FAQ
 description: >-
   Plumbing and septic answers for Santa Cruz County homes. Covers selected
   foothill addresses, hours, and what Wade's does not do.
 order: 4
 eyebrow: Helpful Answers
-updated: "2026-12-13"
+updated: "2026-12-22"
 ---
 
 Short answers to common plumbing and septic questions. If yours is not here, [contact us](/contact) or call [831.225.4344](tel:+18312254344).

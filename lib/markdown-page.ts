@@ -59,6 +59,7 @@ import {
 	locationsByCounty,
 	serviceAreaCountyOrder,
 	serviceAreaLocations,
+	serviceAreasHub,
 } from "@/lib/service-areas"
 import {
 	serviceCategories,
@@ -418,7 +419,7 @@ ${countySections}
 
 ${cityServices}
 `
-	return wrapPage("Plumbing & Septic Service Areas", "/service-areas", body)
+	return wrapPage(serviceAreasHub.title, "/service-areas", body)
 }
 
 async function markdownForExpertTips(): Promise<MarkdownPage> {

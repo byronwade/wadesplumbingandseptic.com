@@ -1,14 +1,21 @@
 ---
-title: "Customer Reviews: Wade's Plumbing & Septic"
+title: Santa Cruz County Reviews
 description: >-
-  Read Google reviews for Wade's Plumbing & Septic. Share your experience after
-  plumbing or septic work at your Santa Cruz County home.
+  Santa Cruz County Google reviews for Wade's plumbing and septic work. Leave a
+  review after a completed job. Quotes are free.
 order: 3
 image: /images/team/wades-team.webp
 imageAlt: Wade's Plumbing and Septic team
 eyebrow: Customer Reviews
-updated: "2026-11-27"
+heroTitle: Customer Reviews
+updated: "2026-12-22"
 ---
+
+Wade's Plumbing & Septic does plumbing and septic installation work for Santa Cruz County homes and businesses. We do not pump septic tanks. We do not publish star ratings or review counts on this site.
+
+## Leave a Google review
+
+If we recently finished work at your home, [Leave us a Google review](https://g.page/r/CblD5bImAMZtEAE/review). The short site address `/review` goes to the same Google review form. You can also [read reviews on our Google listing](https://www.google.com/maps?cid=7910009961732981689).
 
 ## Serving Santa Cruz County, CA
 
@@ -19,8 +26,6 @@ California CSLB #1087260 (C-36 Plumbing, C-42 Sanitation System).
 Office hours: Monday to Friday, 9:00 AM to 5:00 PM. Closed Saturday and Sunday.
 
 Call 831.225.4344 during business hours to schedule plumbing or septic service. Quotes are free.
-
-If we recently finished work at your home, [Leave us a Google review](https://g.page/r/CblD5bImAMZtEAE/review). You can also [read reviews on our Google listing](https://www.google.com/maps?cid=7910009961732981689). We do not publish star ratings or review counts on this site. The short site address `/review` goes to the same Google review form.
 
 ## Frequently Asked Questions
 

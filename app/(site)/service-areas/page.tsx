@@ -9,8 +9,6 @@ import { MapPin } from "@/components/icons"
 import { JsonLd } from "@/components/json-ld"
 import { ServiceAreasMapLazy } from "@/components/service-areas-map-lazy"
 import { TownLookup } from "@/components/town-lookup"
-import type { ContentDocument } from "@/lib/content"
-import { normalizeConversion } from "@/lib/content-conversion"
 import {
 	countyCoverageSummary,
 	coverageDependsOnAddress,
@@ -18,26 +16,24 @@ import {
 	locationsByCounty,
 	serviceAreaCountyOrder,
 	serviceAreaLocations,
+	serviceAreasHub,
 	type ServiceAreaCounty,
 } from "@/lib/service-areas"
 import {
 	breadcrumbJsonLd,
 	buildPageMetadata,
 	businessId,
+	collectionPageJsonLd,
 	serviceAreasJsonLd,
-	webPageJsonLd,
 } from "@/lib/seo"
 import { siteConfig } from "@/lib/site"
 
-const description =
-	"Map of Wade's coverage across Santa Cruz County. Selected Los Gatos, Saratoga, and Las Lomas addresses are also on the map."
-const pageHeading = "Plumbing & septic service areas"
-
 export const metadata: Metadata = buildPageMetadata({
-	title: "Plumbing & Septic Service Areas",
-	description,
+	title: serviceAreasHub.title,
+	description: serviceAreasHub.description,
 	pathname: "/service-areas",
 	image: "/images/locations/santa-cruz-redwoods.webp",
+	eyebrow: "Local Coverage",
 })
 
 function countySection(county: ServiceAreaCounty) {
@@ -81,27 +77,23 @@ function TownList({
 }
 
 export default function ServiceAreasPage() {
-	const document: ContentDocument = {
-		title: "Plumbing & Septic Service Areas",
-		description,
-		slug: "service-areas",
-		content: "",
-		conversion: normalizeConversion(null, {
-			title: "Plumbing & Septic Service Areas",
-			description,
-			slug: "service-areas",
-			eyebrow: "Local Coverage",
-		}),
-	}
+	const townPages = serviceAreaLocations.map((location) => ({
+		name: location.name,
+		path: location.href,
+	}))
 
 	return (
 		<main id="main-content">
 			<ContentHero
-				description={description}
+				breadcrumbs={[
+					{ href: "/" as Route, label: "Home" },
+					{ label: serviceAreasHub.heading },
+				]}
+				description={serviceAreasHub.description}
 				eyebrow="Local coverage"
 				image="/images/locations/santa-cruz-redwoods.webp"
 				imageAlt="Coastal redwoods in the Santa Cruz County service area"
-				title={pageHeading}
+				title={serviceAreasHub.heading}
 				variant="page"
 			/>
 
@@ -183,10 +175,15 @@ export default function ServiceAreasPage() {
 			/>
 			<JsonLd
 				data={[
-					webPageJsonLd(document),
+					collectionPageJsonLd({
+						name: serviceAreasHub.title,
+						description: serviceAreasHub.description,
+						pathname: "/service-areas",
+						items: townPages,
+					}),
 					breadcrumbJsonLd([
 						{ name: "Home", path: "/" },
-						{ name: pageHeading, path: "/service-areas" },
+						{ name: serviceAreasHub.heading, path: "/service-areas" },
 					]),
 					{
 						"@context": "https://schema.org",

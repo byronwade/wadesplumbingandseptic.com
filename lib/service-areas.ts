@@ -1,6 +1,14 @@
 export type ServiceAreaCounty =
 	"Santa Cruz County" | "Santa Clara County" | "Monterey County"
 
+/** Shared by the HTML hub, markdown twin, and content frontmatter. */
+export const serviceAreasHub = {
+	title: "Santa Cruz County Service Areas",
+	heading: "Plumbing & septic service areas",
+	description:
+		"Santa Cruz County plumbing and septic coverage map, plus selected Los Gatos, Saratoga, and Las Lomas addresses. Call 831.225.4344.",
+} as const
+
 /** Display order for maps, town lists, and markdown twins. */
 export const serviceAreaCountyOrder = [
 	"Santa Cruz County",
