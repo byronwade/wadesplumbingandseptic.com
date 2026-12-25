@@ -228,6 +228,25 @@ test("lengthAt evaluates nested clamp, min and calc-style subtraction", () => {
 
 const gutter = declarationOf(globals, ":root", "--space-page-x") ?? ""
 
+test("partner logos stay inside their tile when rem sizes double", () => {
+	assert.equal(declarationOf(globals, ".brand-logo-tile", "min-width"), "0")
+	assert.match(
+		declarationOf(globals, ".brand-logo-tile img", "max-width") ?? "",
+		/^min\(7\.5rem,\s*100%\)$/,
+	)
+	assert.match(
+		declarationOf(globals, ".partner-line .brand-logo-tile img", "max-width") ??
+			"",
+		/^min\(7\.5rem,\s*100%\)$/,
+	)
+	const homepage = fs.readFileSync("components/home-below-fold.tsx", "utf8")
+	assert.doesNotMatch(
+		homepage,
+		/max-w-\[7\.5rem\]/,
+		"7.5rem max-width doubles to 240px at 200% text and overflows a 167px cell",
+	)
+})
+
 test("the page gutter is unchanged at normal text on 260px and wider", () => {
 	const before = "clamp(min(1.25rem, 20px), 4vw, 2.5rem)"
 	for (let width = 260; width <= 1600; width += 10) {

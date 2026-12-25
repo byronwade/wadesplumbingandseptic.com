@@ -336,7 +336,7 @@ export function HomeBelowFold() {
 								{/* eslint-disable-next-line @next/next/no-img-element */}
 								<img
 									alt={brand.alt}
-									className="max-h-8 w-auto max-w-[7.5rem] object-contain object-center"
+									className="max-h-8 w-auto max-w-full object-contain object-center"
 									decoding="async"
 									height={brand.height}
 									loading="lazy"

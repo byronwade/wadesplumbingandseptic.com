@@ -649,8 +649,10 @@
 
 	.brand-logo-tile {
 		display: flex;
+		min-width: 0;
 		align-items: center;
 		justify-content: center;
+		overflow: hidden;
 		min-height: 4.5rem;
 		padding: 0.85rem 1rem;
 		border-radius: var(--radius-md);
@@ -659,6 +661,11 @@
 	}
 
 	.brand-logo-tile img {
+		width: auto;
+		max-width: min(7.5rem, 100%);
+		height: auto;
+		max-height: min(2rem, 32px);
+		object-fit: contain;
 		filter: grayscale(1) contrast(0.92);
 		opacity: 0.72;
 	}
@@ -3453,6 +3460,18 @@
 	min-height: 3rem;
 	padding-inline: 0.75rem;
 	font-size: 13px;
+}
+
+/* Partner wordmarks: 7.5rem doubles to 240px at 200% text and overflows a
+   ~167px mobile cell. Unlayered so it beats max-w-full / max-h-8 utilities. */
+.partner-line .brand-logo-tile {
+	min-width: 0;
+	overflow: hidden;
+}
+
+.partner-line .brand-logo-tile img {
+	max-width: min(7.5rem, 100%);
+	max-height: min(2rem, 32px);
 }
 
 /* A link inside a sentence outside Markdown: same look as `.prose a`, so the
