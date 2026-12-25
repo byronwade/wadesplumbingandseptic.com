@@ -1362,17 +1362,6 @@
 		max-width: 22rem;
 	}
 
-	/*
-	  Full-width stacked buttons at 390px have room for "Get a Free Quote"
-	  and "Call 831.225.4344" on one line. Do not let .btn-wrap split the
-	  Call label the way a half-width row did.
-	*/
-	.hero-cinematic-actions .btn,
-	.hero-cinematic-actions .btn-wrap {
-		white-space: nowrap;
-		overflow-wrap: normal;
-	}
-
 	@media (width >= 40rem) {
 		.hero-cinematic-actions {
 			flex-direction: row;
@@ -1530,8 +1519,7 @@
 
 	@media (prefers-reduced-motion: reduce) {
 		.hero-pick:hover,
-		.hero-pick:active,
-		.service-index-row:hover .photo-frame img {
+		.hero-pick:active {
 			transform: none;
 		}
 	}
@@ -3096,14 +3084,6 @@
 	}
 
 	@media (hover: hover) and (pointer: fine) {
-		.service-index-row .photo-frame img {
-			transition: transform 320ms var(--ease-out);
-		}
-
-		.service-index-row:hover .photo-frame img {
-			transform: scale(1.025);
-		}
-
 		.service-index-row:hover .service-index-link {
 			color: var(--primary-hover);
 		}
