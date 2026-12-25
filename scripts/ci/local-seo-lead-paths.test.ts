@@ -240,6 +240,12 @@ test("service and town heroes show Call and Free Quote without JavaScript", () =
 	assert.ok(serviceHero.includes(`href="${siteConfig.phoneHref}"`), serviceHero)
 	assert.ok(serviceHero.includes(`href="${freeQuoteHref}"`), serviceHero)
 	assert.ok(serviceHero.includes(freeQuoteCtaLabel), serviceHero)
+	assert.ok(
+		serviceHero.includes(`CSLB #${siteConfig.licenseNumber}`),
+		serviceHero,
+	)
+	assert.ok(serviceHero.includes("C-36 &amp; C-42"), serviceHero)
+	assert.ok(serviceHero.includes("Mon to Fri 9 to 5"), serviceHero)
 
 	const townHero = renderToStaticMarkup(
 		createElement(ContentHero, {

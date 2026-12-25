@@ -94,7 +94,7 @@ export default function ServiceAreasPage() {
 				image="/images/locations/santa-cruz-redwoods.webp"
 				imageAlt="Coastal redwoods in the Santa Cruz County service area"
 				title={serviceAreasHub.heading}
-				variant="page"
+				variant="service"
 			/>
 
 			<AnswerFirst
@@ -104,7 +104,7 @@ export default function ServiceAreasPage() {
 			/>
 
 			<section className="section-y overflow-x-clip">
-				<div className="container-shell section-head-row reveal">
+				<div className="container-shell section-head-row scene-reveal">
 					<div className="section-head max-w-2xl">
 						<p className="spec-label">Coverage map</p>
 						<h2 className="type-title">
@@ -127,7 +127,7 @@ export default function ServiceAreasPage() {
 
 			<section className="surface-sunken border-border border-y">
 				<div className="container-shell section-y grid grid-cols-1 gap-[var(--space-block)] lg:grid-cols-[minmax(0,1fr)_minmax(0,20rem)] lg:gap-16">
-					<div className="reveal min-w-0">
+					<div className="scene-reveal min-w-0">
 						<div className="section-head max-w-3xl">
 							<p className="spec-label">
 								{santaCruz.locations.length} communities
@@ -138,7 +138,7 @@ export default function ServiceAreasPage() {
 						<TownList locations={santaCruz.locations} />
 					</div>
 
-					<aside className="reveal flex min-w-0 flex-col gap-[var(--space-grid)] lg:sticky lg:top-[calc(var(--header-h)+2rem)] lg:self-start">
+					<aside className="scene-reveal flex min-w-0 flex-col gap-[var(--space-grid)] lg:sticky lg:top-[calc(var(--header-h)+2rem)] lg:self-start">
 						<TownLookup
 							towns={serviceAreaLocations.map(
 								({ slug, name, href, county }) => ({

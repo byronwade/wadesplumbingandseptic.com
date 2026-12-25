@@ -50,7 +50,7 @@ export function QuoteFormMarkup({
 			action="/api/quote"
 			aria-busy={false}
 			aria-label="Free quote request"
-			className="border-border bg-card relative min-w-0 rounded-xl border p-5 shadow-[var(--shadow-panel)] sm:p-7"
+			className="store-form relative min-w-0 p-5 sm:p-7"
 			method="post"
 			noValidate
 		>

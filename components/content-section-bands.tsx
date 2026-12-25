@@ -97,10 +97,7 @@ function BulletPanels({ items }: { items: string[] }) {
 	return (
 		<ul className="panel-grid grid gap-[var(--space-grid)]">
 			{items.map((item) => (
-				<li
-					className="inset-row surface-panel panel-inset text-sm font-semibold"
-					key={item}
-				>
+				<li className="spec-row text-sm font-semibold" key={item}>
 					<span className="bg-accent text-accent-foreground mt-0.5 grid size-[min(2rem,32px)] shrink-0 place-items-center rounded-md">
 						<Check aria-hidden="true" className="size-[min(1rem,16px)]" />
 					</span>
@@ -153,14 +150,14 @@ function SectionBand({
 	return (
 		<section className={cn("section-y", surface)} id={headingAnchor(heading)}>
 			<div className="container-shell band-split">
-				<div className="band-split-head section-head reveal">
+				<div className="band-split-head section-head scene-reveal">
 					<p aria-hidden="true" className="spec-label">
 						{String(number).padStart(2, "0")}
 					</p>
 					<h2 className="type-title">{heading}</h2>
 				</div>
 
-				<div className="reveal min-w-0">
+				<div className="scene-reveal min-w-0">
 					{kind === "bullets" ? <BulletBand body={body} /> : null}
 
 					{kind === "faq" ? <HomeFaq faqs={extractFaqPairs(body)} /> : null}
@@ -233,7 +230,7 @@ function PanelBand({
 	return (
 		<section className={cn("section-y", bandSurface(index))}>
 			<div className="container-shell">
-				<div className="reveal grid grid-cols-1 gap-[var(--space-grid)] md:grid-cols-2">
+				<div className="scene-reveal grid grid-cols-1 gap-[var(--space-grid)] md:grid-cols-2">
 					{sections.map((section) => (
 						<article
 							className="surface-panel panel-inset rounded-lg"
@@ -265,7 +262,7 @@ export function ContentSectionBands({ content }: { content: string }) {
 		return (
 			<section className="section-y">
 				<div className="container-shell">
-					<div className="reveal mx-auto max-w-3xl">
+					<div className="scene-reveal mx-auto max-w-3xl">
 						<MarkdownContent content={content} demoteH1 />
 					</div>
 				</div>
@@ -278,10 +275,10 @@ export function ContentSectionBands({ content }: { content: string }) {
 			{intro ? (
 				<section className="section-y">
 					<div className="container-shell band-split">
-						<div className="band-split-head reveal">
+						<div className="band-split-head scene-reveal">
 							<p className="spec-label">Overview</p>
 						</div>
-						<div className="reveal max-w-3xl min-w-0">
+						<div className="scene-reveal max-w-3xl min-w-0">
 							<MarkdownContent content={intro} demoteH1 />
 						</div>
 					</div>

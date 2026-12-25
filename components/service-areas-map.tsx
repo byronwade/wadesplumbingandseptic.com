@@ -203,10 +203,10 @@ export function ServiceAreasMap() {
 			*/}
 			<div
 				className={cn(
-					"bg-muted/40 relative w-full overflow-hidden",
+					"map-frame relative w-full",
 					"h-[min(62vh,30rem)] min-h-[20rem] sm:h-[min(70vh,36rem)] sm:min-h-[22rem]",
 					"border-border border-y",
-					"md:mx-auto md:w-[min(100%-calc(var(--space-page-x)*2),var(--content-max))] md:rounded-lg md:border md:shadow-[inset_0_0_0_1px_rgba(0,0,0,0.02)]",
+					"md:mx-auto md:w-[min(100%-calc(var(--space-page-x)*2),var(--content-max))] md:rounded-lg md:border-0",
 				)}
 			>
 				<Map

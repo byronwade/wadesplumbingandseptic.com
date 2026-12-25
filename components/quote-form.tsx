@@ -145,7 +145,7 @@ export function QuoteForm({
 		if (!parsed.ok) {
 			setStatus("idle")
 			setErrors(parsed.errors)
-			setFormError("Please fix the highlighted fields and try again.")
+			setFormError(null)
 			focusFirstError(parsed.errors)
 			return
 		}
@@ -174,7 +174,7 @@ export function QuoteForm({
 					Record<QuoteField, string>
 				>
 				setErrors(nextErrors)
-				setFormError("Please fix the highlighted fields and try again.")
+				setFormError(null)
 				setStatus("idle")
 				focusFirstError(nextErrors)
 				return
@@ -200,10 +200,7 @@ export function QuoteForm({
 
 	if (status === "success") {
 		return (
-			<div
-				className="border-border bg-card rounded-xl border p-5 shadow-[var(--shadow-panel)] sm:p-7"
-				role="status"
-			>
+			<div className="store-form p-5 sm:p-7" role="status">
 				<p className="text-primary flex items-center gap-2 text-xs font-medium">
 					<span className="bg-primary/15 text-primary grid size-8 place-items-center rounded-full">
 						<Check aria-hidden="true" className="size-4" />
@@ -245,7 +242,7 @@ export function QuoteForm({
 			action="/api/quote"
 			aria-busy={sending}
 			aria-label="Free quote request"
-			className="border-border bg-card relative min-w-0 rounded-xl border p-5 shadow-[var(--shadow-panel)] sm:p-7"
+			className="store-form relative min-w-0 p-5 sm:p-7"
 			method="post"
 			noValidate
 			onSubmit={onSubmit}

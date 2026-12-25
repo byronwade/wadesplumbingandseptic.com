@@ -205,7 +205,7 @@ test("article heroes put Call and Free Quote above the fold on guides", () => {
 	assert.match(html, /loading="eager"/)
 })
 
-test("page-hero photo wash is hidden on phones so it cannot be the LCP", () => {
+test("editorial page heroes skip decorative photos so type stays the LCP", () => {
 	const html = renderToStaticMarkup(
 		createElement(ContentHero, {
 			description: "Plumbing and septic for Santa Cruz, CA.",
@@ -214,9 +214,10 @@ test("page-hero photo wash is hidden on phones so it cannot be the LCP", () => {
 			variant: "page",
 		}),
 	)
-	assert.match(html, /hidden w-full opacity-35 lg:block/)
+	assert.doesNotMatch(html, /opacity-35/)
 	assert.doesNotMatch(html, /fetchPriority="high"/i)
 	assert.doesNotMatch(html, /rel="preload"/)
+	assert.doesNotMatch(html, /<img\b/)
 	assert.ok(html.includes(`href="${siteConfig.phoneHref}"`), html)
 })
 

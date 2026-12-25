@@ -11,13 +11,13 @@ export function ContentGallery({
 }) {
 	if (variant === "rail") {
 		return (
-			<section className="surface-hero section-y overflow-hidden">
+			<section className="surface-espresso section-y overflow-hidden">
 				<div className="container-shell">
-					<div className="section-head-row reveal">
+					<div className="section-head-row scene-reveal">
 						<div className="section-head max-w-2xl">
-							<p className="spec-label">Project gallery</p>
+							<p className="spec-label">Field work</p>
 							<h2 className="type-title text-on-dark">
-								Work from the Wade&apos;s team
+								Work from the Wade&apos;s crew
 							</h2>
 							<p className="type-lead text-on-dark-muted">
 								Photos from jobs across Santa Cruz County: installs, repairs,
@@ -28,13 +28,13 @@ export function ContentGallery({
 
 					<ul
 						aria-label="Project photos"
-						className="snap-rail reveal mt-[var(--space-block)]"
+						className="snap-rail mt-[var(--space-block)]"
 						tabIndex={0}
 					>
 						{images.map((image) => (
-							<li key={image.src}>
-								<figure className="surface-float overflow-hidden rounded-lg">
-									<div className="bg-muted relative aspect-4/3">
+							<li className="scene-reveal" key={image.src}>
+								<figure className="card-cinematic">
+									<div className="card-cinematic-media aspect-4/5">
 										<LocalImage
 											alt={
 												image.alt?.trim() ||
@@ -48,7 +48,7 @@ export function ContentGallery({
 										/>
 									</div>
 									{image.caption ? (
-										<figcaption className="text-on-dark-muted px-4 py-3 text-sm font-semibold">
+										<figcaption className="card-cinematic-caption text-sm font-semibold">
 											{image.caption}
 										</figcaption>
 									) : null}

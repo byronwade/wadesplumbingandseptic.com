@@ -56,21 +56,18 @@ function BulletGrid({
 }) {
 	const Icon = tone === "warning" ? Siren : Check
 	return (
-		<ul className="panel-grid grid gap-[var(--space-grid)]">
+		<ul className="grid">
 			{items.map((item) => (
-				<li
-					className="inset-row surface-panel panel-inset text-sm font-semibold"
-					key={item.text}
-				>
+				<li className="spec-row text-sm font-semibold" key={item.text}>
 					<span
 						className={cn(
-							"mt-0.5 grid size-[min(2rem,32px)] shrink-0 place-items-center rounded-md",
+							"mt-0.5 grid size-[min(1.75rem,28px)] shrink-0 place-items-center rounded-md",
 							tone === "warning"
 								? "bg-primary/15 text-primary"
 								: "bg-accent text-accent-foreground",
 						)}
 					>
-						<Icon aria-hidden="true" className="size-[min(1rem,16px)]" />
+						<Icon aria-hidden="true" className="size-[min(0.875rem,14px)]" />
 					</span>
 					<BulletText item={item} />
 				</li>
@@ -123,7 +120,7 @@ function IntroBand({
 			id={headingAnchor(section.heading) || undefined}
 		>
 			<div className="container-shell">
-				<div className="reveal grid grid-cols-1 items-start gap-[var(--space-block)] lg:grid-cols-[minmax(0,1.2fr)_minmax(16rem,0.8fr)]">
+				<div className="scene-reveal grid grid-cols-1 items-start gap-[var(--space-block)] lg:grid-cols-[minmax(0,1.2fr)_minmax(16rem,0.8fr)]">
 					<div className="max-w-2xl">
 						<p className="spec-label">{section.eyebrow}</p>
 						<div className="[&_.prose_p]:text-foreground/90 [&_.prose_strong]:text-foreground mt-[var(--space-stack)] [&_.prose]:max-w-none [&_.prose_p]:text-[length:var(--type-lead)] [&_.prose_p]:leading-[1.55]">
@@ -170,7 +167,7 @@ function SplitBand({
 			id={section.heading ? headingAnchor(section.heading) : undefined}
 		>
 			<div className="container-shell band-split">
-				<div className="band-split-head section-head reveal">
+				<div className="band-split-head section-head scene-reveal">
 					<p className="spec-label">{section.eyebrow}</p>
 					{section.heading ? (
 						<h2 className="type-title">{section.heading}</h2>
@@ -183,7 +180,7 @@ function SplitBand({
 						/>
 					) : null}
 				</div>
-				<div className="reveal flex min-w-0 flex-col gap-[var(--space-block)]">
+				<div className="scene-reveal flex min-w-0 flex-col gap-[var(--space-block)]">
 					{leadInBody ? (
 						<div className="max-w-3xl">
 							<MarkdownContent content={lead} demoteH1 />
@@ -254,7 +251,7 @@ function TimelineBand({
 			id={headingAnchor(section.heading)}
 		>
 			<div className="container-shell">
-				<div className="reveal grid grid-cols-1 gap-[var(--space-block)] [overflow-wrap:anywhere] lg:grid-cols-[minmax(14rem,0.85fr)_minmax(0,1.15fr)] lg:items-start">
+				<div className="scene-reveal grid grid-cols-1 gap-[var(--space-block)] [overflow-wrap:anywhere] lg:grid-cols-[minmax(14rem,0.85fr)_minmax(0,1.15fr)] lg:items-start">
 					<div className="section-head max-w-md">
 						<p className="spec-label">{section.eyebrow}</p>
 						<h2 className="type-title">{section.heading}</h2>
@@ -307,7 +304,7 @@ function TipsBand({
 			{section.bullets.length ? (
 				<ol className="panel-grid grid gap-[var(--space-grid)]">
 					{section.bullets.map((item, itemIndex) => (
-						<li className="inset-row surface-panel panel-inset" key={item.text}>
+						<li className="spec-row" key={item.text}>
 							<span className="step-idx">
 								{String(itemIndex + 1).padStart(2, "0")}
 							</span>
@@ -404,7 +401,7 @@ export function ServiceContentSections({
 		return (
 			<section className="section-y">
 				<div className="container-shell">
-					<div className="reveal max-w-3xl">
+					<div className="scene-reveal max-w-3xl">
 						<MarkdownContent content={content} demoteH1 />
 					</div>
 				</div>
