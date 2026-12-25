@@ -11,8 +11,9 @@ import { contactInfo } from "@/lib/contact"
  * heroes subtract that token so tiles, photos, and form fields sit above this
  * bar instead of under it.
  *
- * Below 360px the buttons stack so 831.225.4344 stays on one line, and hours
- * stay readable to screen readers here (visible in the footer).
+ * Below 360px the buttons stack so 831.225.4344 stays on one line. From 360px
+ * up they sit side by side, both one line, matched height. Hours stay
+ * readable to screen readers here (visible in the footer).
  */
 export function MobileCallBar() {
 	return (
@@ -23,12 +24,12 @@ export function MobileCallBar() {
 			<div className="container-shell flex flex-col gap-1.5">
 				<div className="grid min-w-0 grid-cols-1 gap-2 min-[22.5rem]:grid-cols-2">
 					<CallButton
-						className="w-full px-3 min-[22.5rem]:px-4"
+						className="w-full px-3 text-[13px] leading-none whitespace-nowrap"
 						desktopLabel={`Call ${contactInfo.phoneDisplay}`}
 						size="lg"
 					/>
 					<FreeQuoteButton
-						className="w-full px-3 text-[0.9375rem] leading-tight min-[22.5rem]:px-4"
+						className="w-full px-3 text-[13px] leading-none whitespace-nowrap"
 						size="lg"
 						variant="inverse"
 					/>

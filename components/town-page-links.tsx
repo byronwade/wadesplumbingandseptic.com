@@ -14,7 +14,7 @@ import {
 } from "@/lib/town-page-links"
 
 const chipClass =
-	"surface-panel inline-flex max-w-full px-[min(1rem,16px)] py-[min(0.5rem,8px)] text-sm font-semibold [overflow-wrap:anywhere]"
+	"surface-panel inline-flex min-h-10 max-w-full items-center px-[min(1rem,16px)] py-[min(0.5rem,8px)] text-sm font-semibold [overflow-wrap:anywhere]"
 
 export function TownPageLinks({ pathname }: { pathname: string }) {
 	const location = locationFromPathname(pathname)

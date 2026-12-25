@@ -407,6 +407,20 @@
 		font-family: var(--font-sans) !important;
 	}
 
+	@media (pointer: coarse) {
+		.maplibregl-ctrl-group button,
+		.maplibregl-ctrl-attrib-button,
+		.map-ctrl-button {
+			display: flex !important;
+			align-items: center !important;
+			justify-content: center !important;
+			width: 40px !important;
+			height: 40px !important;
+			min-width: 40px !important;
+			min-height: 40px !important;
+		}
+	}
+
 	/* Cooperative gestures: one-finger page scroll on mobile; brand the hint. */
 	.maplibregl-cooperative-gesture-screen {
 		background: color-mix(in srgb, var(--ink) 55%, transparent);
@@ -429,6 +443,14 @@
 	html:has(.on-this-page) {
 		--page-jump-h: 60px;
 		scroll-padding-top: calc(var(--header-h) + var(--page-jump-h) + 0.75rem);
+	}
+
+	/* 40px jump pills plus bar padding sit a few pixels over the 60px
+	   desktop token. Keep hash targets clear of the sticky scroller. */
+	@media (width < 48rem) {
+		html:has(.on-this-page) {
+			--page-jump-h: 68px;
+		}
 	}
 
 	/* Posts hide the jump bar on large screens (aside takes over). The bar
@@ -539,6 +561,29 @@
 		transition:
 			border-color var(--motion-fast) var(--ease-out),
 			background-color var(--motion-fast) var(--ease-out);
+	}
+
+	@media (width < 48rem) {
+		.page-jump-pill {
+			min-height: 2.5rem;
+			padding: min(0.4rem, 6px) min(1rem, 16px);
+		}
+
+		/* Clipped jump pills fade at the right edge instead of cutting mid-letter. */
+		.on-this-page-scroller {
+			-webkit-mask-image: linear-gradient(
+				to right,
+				#000 0%,
+				#000 calc(100% - 1.5rem),
+				transparent 100%
+			);
+			mask-image: linear-gradient(
+				to right,
+				#000 0%,
+				#000 calc(100% - 1.5rem),
+				transparent 100%
+			);
+		}
 	}
 
 	.related-link-card {
@@ -2208,6 +2253,12 @@
 		transition: color var(--motion-fast) var(--ease-out);
 	}
 
+	@media (width < 48rem) {
+		.catalog-a {
+			min-height: 2.5rem;
+		}
+	}
+
 	.explore-card {
 		display: flex;
 		flex-direction: column;
@@ -2507,7 +2558,9 @@
 
 	.town-chip {
 		display: inline-flex;
+		min-height: 2.5rem;
 		max-width: 100%;
+		align-items: center;
 		padding: min(0.5rem, 8px) min(1rem, 16px);
 		font-size: 0.875rem;
 		font-weight: 600;
@@ -2920,6 +2973,21 @@
 		text-align: center;
 		white-space: normal;
 		overflow-wrap: anywhere;
+	}
+
+	/* Sticky call bar: keep Call and Quote on one matched line at 390px. */
+	.mobile-call-bar .btn,
+	.mobile-call-bar .btn-wrap {
+		height: 3rem;
+		padding-inline: 0.75rem;
+		font-size: 13px;
+		line-height: 1;
+		white-space: nowrap;
+		overflow-wrap: normal;
+	}
+
+	.mobile-call-bar .btn .min-w-0 {
+		white-space: nowrap;
 	}
 }
 

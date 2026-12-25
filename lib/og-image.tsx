@@ -16,7 +16,6 @@ export type OgRenderOptions = {
 
 const INK = "#0E0C0A"
 const ESPRESSO = "#23140b"
-const COPPER = "#9e511e"
 const COPPER_BRIGHT = "#e18e4c"
 const PAPER = "#fcfaf6"
 const MUTED = "#d6cfc4"
@@ -271,28 +270,45 @@ export async function renderOgImage({
 					style={{
 						display: "flex",
 						marginTop: 32,
-						flexDirection: "row",
-						alignItems: "center",
+						flexDirection: "column",
+						alignItems: "flex-start",
 					}}
 				>
 					<div
 						style={{
 							display: "flex",
-							alignItems: "center",
-							justifyContent: "center",
-							backgroundColor: COPPER,
-							color: PAPER,
+							width: 48,
+							height: 2,
+							backgroundColor: COPPER_BRIGHT,
+						}}
+					/>
+					<div
+						style={{
+							display: "flex",
+							marginTop: 14,
 							fontFamily: "Manrope",
-							fontSize: 22,
+							fontSize: 12,
 							fontWeight: 700,
-							paddingTop: 16,
-							paddingBottom: 16,
-							paddingLeft: 26,
-							paddingRight: 26,
-							borderRadius: 4,
+							letterSpacing: "0.2em",
+							textTransform: "uppercase",
+							color: COPPER_BRIGHT,
 						}}
 					>
-						{`Call now · ${siteConfig.phone}`}
+						Call now
+					</div>
+					<div
+						style={{
+							display: "flex",
+							marginTop: 6,
+							fontFamily: "Archivo",
+							fontSize: 28,
+							fontWeight: 800,
+							letterSpacing: "-0.03em",
+							lineHeight: 1,
+							color: PAPER,
+						}}
+					>
+						{siteConfig.phone}
 					</div>
 				</div>
 

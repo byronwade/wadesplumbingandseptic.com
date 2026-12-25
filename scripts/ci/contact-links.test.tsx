@@ -218,6 +218,56 @@ test("the cinematic hero reserves space for the sticky mobile call bar", () => {
 	assert.doesNotMatch(home, /min-\[23rem\]:grid-cols-2/)
 })
 
+test("mobile touch targets keep jump pills, catalog links, map chrome, and the call bar tappable", () => {
+	const css = fs.readFileSync("app/globals.css", "utf8")
+	assert.match(
+		css,
+		/\.page-jump-pill \{\s*min-height: 2\.5rem;/,
+		"jump pills must be at least 40px on phones",
+	)
+	assert.match(
+		css,
+		/\.on-this-page-scroller \{[\s\S]*?mask-image:\s*linear-gradient/,
+		"the On this page scroller must fade clipped pills on phones",
+	)
+	assert.match(
+		css,
+		/\.catalog-a \{\s*min-height: 2\.5rem;/,
+		"catalog list links must be at least 40px on phones",
+	)
+	assert.match(
+		css,
+		/@media \(pointer: coarse\)/,
+		"MapLibre touch targets must apply on coarse pointers",
+	)
+	assert.match(
+		css,
+		/\.maplibregl-ctrl-group button,\s*\.maplibregl-ctrl-attrib-button,\s*\.map-ctrl-button \{[\s\S]*?min-height: 40px !important;/,
+		"MapLibre controls must be at least 40px on touch devices",
+	)
+	assert.match(
+		css,
+		/\.mobile-call-bar \.btn,\s*\.mobile-call-bar \.btn-wrap \{[\s\S]*?white-space: nowrap;/,
+		"sticky call bar buttons must stay on one line",
+	)
+	assert.match(
+		css,
+		/\.town-chip \{\s*display: inline-flex;\s*min-height: 2\.5rem;/,
+		"town chips must be at least 40px tall",
+	)
+	const footer = fs.readFileSync("components/site-footer.tsx", "utf8")
+	assert.match(
+		footer,
+		/min-h-11 items-center[\s\S]{0,220}kind="email"/,
+		"footer email must keep a 44px tap target",
+	)
+	assert.match(
+		footer,
+		/inline-flex min-h-10 items-center[\s\S]*?byronwade\.com/,
+		"footer byronwade.com credit must keep a 40px tap target on phones",
+	)
+})
+
 test("mobile call bar keeps Call, Get a Free Quote, and hours in its HTML", () => {
 	const html = renderToStaticMarkup(createElement(MobileCallBar))
 	assert.ok(html.includes(`href="${siteConfig.phoneHref}"`), html)
@@ -231,6 +281,8 @@ test("mobile call bar keeps Call, Get a Free Quote, and hours in its HTML", () =
 	assert.ok(html.includes("grid-cols-1"), html)
 	assert.ok(html.includes("min-[22.5rem]:grid-cols-2"), html)
 	assert.ok(html.includes("max-[22.5rem]:sr-only"), html)
+	assert.ok(html.includes("whitespace-nowrap"), html)
+	assert.ok(html.includes("text-[13px]"), html)
 })
 
 test("wrapping call buttons shed side padding only for enlarged text", () => {

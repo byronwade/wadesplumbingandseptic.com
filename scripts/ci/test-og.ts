@@ -1,4 +1,5 @@
 import assert from "node:assert/strict"
+import fs from "node:fs"
 
 import sharp from "sharp"
 
@@ -41,6 +42,22 @@ assert.ok(
 
 assert.equal(defaultOgEyebrow("article"), "Expert Tip")
 assert.equal(defaultOgEyebrow("website"), "Wade's Plumbing & Septic")
+
+const ogSource = fs.readFileSync("lib/og-image.tsx", "utf8")
+assert.match(ogSource, /Call now/)
+assert.match(ogSource, /siteConfig\.phone/)
+assert.match(ogSource, /siteConfig\.brandPromise/)
+assert.match(ogSource, /CSLB #\{siteConfig\.licenseNumber\}/)
+assert.doesNotMatch(
+	ogSource,
+	/backgroundColor:\s*COPPER[^_]/,
+	"OG cards must not paint a fake clickable copper button",
+)
+assert.doesNotMatch(
+	ogSource,
+	/borderRadius:\s*4/,
+	"OG cards must not use a button-shaped rectangle around the phone number",
+)
 
 async function main() {
 	const { loadPublicPhotoBuffer } = await import("../../lib/og-image")

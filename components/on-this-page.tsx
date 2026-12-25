@@ -26,7 +26,7 @@ export function OnThisPage({
 		>
 			<div className="container-shell flex items-center gap-[min(0.75rem,12px)] py-[min(0.625rem,10px)] sm:py-[min(0.75rem,12px)]">
 				<p className="spec-label shrink-0">On this page</p>
-				<ul className="flex min-w-0 [scrollbar-width:none] items-center gap-[min(0.375rem,6px)] overflow-x-auto overscroll-x-contain [&::-webkit-scrollbar]:hidden">
+				<ul className="on-this-page-scroller flex min-w-0 [scrollbar-width:none] items-center gap-[min(0.375rem,6px)] overflow-x-auto overscroll-x-contain [&::-webkit-scrollbar]:hidden">
 					{jumps.map((item) => (
 						<li className="shrink-0" key={item.id}>
 							<a className="page-jump-pill" href={`#${item.id}`}>

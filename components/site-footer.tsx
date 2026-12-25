@@ -201,7 +201,7 @@ export function SiteFooter() {
 							·
 						</span>
 						<a
-							className="hover:text-on-dark transition-colors"
+							className="hover:text-on-dark inline-flex min-h-10 items-center transition-colors md:min-h-0"
 							href="https://byronwade.com"
 							rel="noopener noreferrer"
 							target="_blank"
