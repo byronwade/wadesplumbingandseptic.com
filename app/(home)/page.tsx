@@ -51,49 +51,43 @@ export default async function HomePage() {
 	return (
 		<main id="main-content">
 			{/*
-			  Editorial film-stage. Copy sits on a charcoal-to-espresso studio
-			  canvas so the H1 never fights a stretched photograph. The real
-			  jobsite still carries the first screen, framed as a cinema still
-			  rather than a full-bleed wash.
+			  Full-bleed film-stage. The twilight redwood photograph spans the
+			  entire first screen. Copy sits in the left column on a directional
+			  Charcoal to Espresso scrim so the H1 stays legible while the
+			  jobsite glow, string lights, and trees open up on the right.
 
 			  Title and lead paint immediately. Entrance motion on first-screen
 			  copy delayed LCP under mobile Lighthouse.
 			*/}
 			<section className="hero-cinematic">
+				<div className="hero-cinematic-media">
+					<HomeHeroMedia />
+				</div>
+
 				<div className="container-shell relative flex flex-1 flex-col justify-between gap-4 pt-5 pb-4 sm:gap-6 sm:pt-8 sm:pb-6 lg:pt-10 lg:pb-7">
-					<div className="grid grid-cols-1 items-center gap-5 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:gap-12">
-						<div className="min-w-0">
-							<h1 className="text-on-dark">
-								<span className="spec-label text-primary-bright mb-2.5 block tracking-normal sm:mb-4">
-									Santa Cruz County Plumbing &amp; Septic
-								</span>
-								<span className="type-cinematic block">
-									The Plumbers you can trust and rely on.
-								</span>
-							</h1>
+					<div className="hero-cinematic-copy">
+						<h1 className="text-on-dark">
+							<span className="spec-label text-primary-bright mb-2.5 block tracking-normal sm:mb-4">
+								Santa Cruz County Plumbing &amp; Septic
+							</span>
+							<span className="type-cinematic block">
+								The Plumbers you can trust and rely on.
+							</span>
+						</h1>
 
-							<p className="type-lead text-on-dark-muted mt-4 max-w-md sm:mt-6">
-								Licensed plumbing and septic for Santa Cruz County homes and
-								businesses. No sales pressure. Flat-rate pricing, quoted on site
-								before work begins.
-							</p>
+						<p className="type-lead text-on-dark-muted mt-4 max-w-md sm:mt-6">
+							Licensed plumbing and septic for Santa Cruz County homes and
+							businesses. No sales pressure. Flat-rate pricing, quoted on site
+							before work begins.
+						</p>
 
-							<div className="mt-4 grid min-w-0 grid-cols-1 gap-3 min-[22.5rem]:grid-cols-2 sm:mt-7 sm:flex sm:flex-row sm:items-center">
-								<LeadActions
-									actionClassName="w-full sm:w-auto"
-									quoteArrow
-									size="lg"
-								/>
-							</div>
+						<div className="mt-4 grid min-w-0 grid-cols-1 gap-3 min-[22.5rem]:grid-cols-2 sm:mt-7 sm:flex sm:flex-row sm:items-center">
+							<LeadActions
+								actionClassName="w-full sm:w-auto"
+								quoteArrow
+								size="lg"
+							/>
 						</div>
-
-						<figure className="hero-cinematic-frame">
-							<HomeHeroMedia />
-							<figcaption className="hero-cinematic-caption">
-								Santa Cruz County · Real jobsite, Ben Lomond &amp; surrounding
-								towns
-							</figcaption>
-						</figure>
 					</div>
 
 					{/*

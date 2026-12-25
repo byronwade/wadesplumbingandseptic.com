@@ -30,21 +30,32 @@ assert.equal(
 
 /*
  * The homepage hero is the first-screen LCP image. It must load eagerly, and
- * the framed still must be the 1200px Byron working photograph, never blown
- * past that native width.
+ * the full-bleed still must be the twilight Byron working photograph, with
+ * cinematic-graded 640 / 828 / 1200 / 1600 siblings so a 1440px stage is not
+ * stretching the native 1200px file.
  */
 const hero = renderToStaticMarkup(createElement(HomeHeroMedia))
 const img = hero.match(/<img\b[^>]*>/)?.[0] ?? ""
 
 assert.match(
 	hero,
-	/srcSet="[^"]*byron-working\.webp 1200w/,
+	/srcSet="[^"]*byron-working-1200\.webp 1200w/,
 	`Hero needs the 1200px WebP: ${hero}`,
 )
 assert.match(
 	hero,
-	/srcSet="[^"]*byron-working\.avif 1200w/,
+	/srcSet="[^"]*byron-working-1200\.avif 1200w/,
 	`Hero needs the 1200px AVIF: ${hero}`,
+)
+assert.match(
+	hero,
+	/srcSet="[^"]*byron-working-1600\.webp 1600w/,
+	`Hero needs the 1600px WebP sibling: ${hero}`,
+)
+assert.match(
+	hero,
+	/srcSet="[^"]*byron-working-1600\.avif 1600w/,
+	`Hero needs the 1600px AVIF sibling: ${hero}`,
 )
 assert.match(
 	hero,
@@ -58,7 +69,7 @@ assert.match(
 )
 assert.match(
 	img,
-	/src="[^"]*byron-working\.webp"/,
+	/src="[^"]*byron-working-1200\.webp"/,
 	`Hero <img> fallback must be the 1200px photograph: ${img}`,
 )
 assert.match(img, /loading="eager"/, `Hero <img> must not lazy-load: ${img}`)
@@ -74,17 +85,17 @@ assert.match(
 )
 assert.match(
 	img,
-	/sizes="\(min-width: 64rem\) min\(38rem, 46vw\), min\(76rem, 92vw\)"/,
-	`Hero sizes must match the split card on lg and the full container below: ${img}`,
+	/sizes="100vw"/,
+	`Hero sizes must be 100vw for the full-bleed stage: ${img}`,
 )
 assert.doesNotMatch(
 	hero,
-	/\b(1440|1920|2560|3840)w\b/,
-	`Hero srcset must not request past the 1200px original: ${hero}`,
+	/\b(1920|2560|3840)w\b/,
+	`Hero srcset must not request a 2x retina monster: ${hero}`,
 )
 assert.match(
 	hero,
-	/rel="preload"[^>]*(imageSrcSet|imagesrcset)="[^"]*byron-working\.avif 1200w/,
+	/rel="preload"[^>]*(imageSrcSet|imagesrcset)="[^"]*byron-working-1600\.avif 1600w/,
 	`Homepage hero must preload the LCP AVIF srcset: ${hero}`,
 )
 
@@ -94,8 +105,20 @@ function publicFile(src: string) {
 }
 
 assert.ok(
-	existsSync(publicFile("/images/team/byron-working.avif")),
-	"missing homepage hero AVIF",
+	existsSync(publicFile("/images/team/byron-working-1600.avif")),
+	"missing homepage 1600px AVIF",
+)
+assert.ok(
+	existsSync(publicFile("/images/team/byron-working-1600.webp")),
+	"missing homepage 1600px WebP",
+)
+assert.ok(
+	existsSync(publicFile("/images/team/byron-working-1200.avif")),
+	"missing homepage 1200px AVIF",
+)
+assert.ok(
+	existsSync(publicFile("/images/team/byron-working-1200.webp")),
+	"missing homepage 1200px WebP",
 )
 assert.ok(
 	existsSync(publicFile("/images/team/byron-working-828.avif")),
@@ -110,12 +133,24 @@ const homePage = readFileSync(
 	join(__dirname, "../../app/(home)/page.tsx"),
 	"utf8",
 )
-assert.match(homePage, /hero-cinematic-frame/)
-assert.match(homePage, /Santa Cruz County · Real jobsite, Ben Lomond/)
+assert.match(homePage, /hero-cinematic-media/)
+assert.doesNotMatch(homePage, /hero-cinematic-frame/)
 assert.doesNotMatch(homePage, /hero-desktop|hero-mobile/)
 assert.doesNotMatch(
 	readFileSync(join(__dirname, "../../components/home-hero-media.tsx"), "utf8"),
 	/hero-desktop|hero-mobile/,
+)
+
+const homeCss = readFileSync(join(__dirname, "../../app/globals.css"), "utf8")
+assert.match(
+	homeCss,
+	/\.hero-cinematic-media/,
+	"Homepage hero must keep a full-bleed media plane",
+)
+assert.doesNotMatch(
+	homeCss,
+	/\.hero-cinematic-frame/,
+	"Homepage hero must not keep the boxed cinema frame",
 )
 
 const septicHero = "/images/work/engineered-septic-hero.webp"
@@ -247,5 +282,5 @@ for (const brand of trustedBrands) {
 }
 
 console.log(
-	"Image delivery policy passes: local images bypass /_next/image; homepage and guide heroes load eagerly with async decode, framed 1200px srcset, and an LCP preload.",
+	"Image delivery policy passes: local images bypass /_next/image; homepage and guide heroes load eagerly with async decode, full-bleed 1600px srcset, and an LCP preload.",
 )
