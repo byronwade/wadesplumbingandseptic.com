@@ -39,7 +39,6 @@ export function HeaderToolbar() {
 				<FreeQuoteButton
 					className="hidden @min-[64rem]/header:inline-flex"
 					size="lg"
-					variant="inverse"
 					wrap={false}
 				/>
 				<CallButton
@@ -47,6 +46,7 @@ export function HeaderToolbar() {
 					desktopLabel={contactInfo.phoneDisplay}
 					prefer="dial"
 					size="lg"
+					variant="inverse"
 					wrap={false}
 				/>
 			</div>

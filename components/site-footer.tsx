@@ -1,10 +1,14 @@
 import type { Route } from "next"
 import Link from "next/link"
 
-import { BrandMark } from "@/components/brand-mark"
+import { BrandLockup } from "@/components/brand-mark"
 import { CompanyLogo } from "@/components/company-logos"
 import { FreeQuoteButton } from "@/components/free-quote-button"
 import { GoogleReviewButton } from "@/components/google-reviews"
+import {
+	EmailAddress,
+	ProtectedContactLink,
+} from "@/components/protected-contact"
 import { serviceAreaLocations } from "@/lib/service-areas"
 import { companyNavigation, resourceNavigation, siteConfig } from "@/lib/site"
 
@@ -53,7 +57,7 @@ const socialLinks = [
 
 export function SiteFooter() {
 	return (
-		<footer className="bg-ink text-on-dark">
+		<footer className="bg-ink text-on-dark shadow-[var(--hairline-top)]">
 			{/*
 			  No Call strip here. Page-level ContactCta / conversion bands already
 			  offer Call + hours; stacking another dial bar on the footer reads as
@@ -66,39 +70,37 @@ export function SiteFooter() {
 						<Link
 							prefetch={false}
 							aria-label="Wade's Plumbing & Septic home"
-							className="flex items-center gap-3"
+							className="inline-flex"
 							href="/"
 						>
-							<BrandMark className="size-11 shrink-0 rounded-md" size={44} />
-							<span>
-								<span className="font-display block text-lg leading-tight font-semibold tracking-[-0.03em]">
-									Wade&apos;s Plumbing
-								</span>
-								<span className="text-primary-bright mt-1 block text-xs leading-none font-medium">
-									&amp; Septic
-								</span>
-							</span>
+							<BrandLockup size={64} tagline />
 						</Link>
 						<p className="text-on-dark-muted mt-5 max-w-xs text-sm leading-relaxed">
 							{siteConfig.description}
 						</p>
-						<p className="text-on-dark-muted mt-4 max-w-xs text-sm leading-relaxed">
-							{siteConfig.address.display}
-						</p>
-						<p className="text-on-dark-muted mt-2 max-w-xs text-sm leading-relaxed">
-							<a
-								className="hover:text-on-dark inline-flex min-h-11 items-center whitespace-nowrap underline decoration-white/30 underline-offset-4 outline-none focus-visible:ring-2 focus-visible:ring-white"
-								href={siteConfig.phoneHref}
-							>
-								{siteConfig.phone}
-							</a>
-						</p>
-						<p className="text-on-dark-muted mt-2 max-w-xs text-sm leading-relaxed">
-							{siteConfig.hours}
-						</p>
-						<p className="text-on-dark-subtle mt-4 font-mono text-xs tracking-[0.06em]">
-							{siteConfig.licenses}
-						</p>
+						<address className="text-on-dark-muted mt-5 max-w-xs text-sm leading-relaxed not-italic">
+							<p>{siteConfig.address.display}</p>
+							<p className="mt-2">
+								<ProtectedContactLink
+									className="hover:text-on-dark spec-nums inline-flex min-h-11 items-center whitespace-nowrap underline decoration-white/30 underline-offset-4 outline-none focus-visible:ring-2 focus-visible:ring-white"
+									kind="phone"
+								>
+									{siteConfig.phone}
+								</ProtectedContactLink>
+							</p>
+							<p className="mt-2">
+								<ProtectedContactLink
+									className="hover:text-on-dark inline-flex min-h-11 items-center [overflow-wrap:anywhere] underline decoration-white/30 underline-offset-4 outline-none focus-visible:ring-2 focus-visible:ring-white"
+									kind="email"
+								>
+									<EmailAddress />
+								</ProtectedContactLink>
+							</p>
+							<p className="mt-2">{siteConfig.hours}</p>
+							<p className="text-on-dark-subtle spec-nums mt-4 text-xs tracking-[0.06em]">
+								{siteConfig.licenses}
+							</p>
+						</address>
 						<div className="mt-5 flex flex-col items-start gap-2">
 							<FreeQuoteButton size="lg" />
 							<GoogleReviewButton onDark />
@@ -151,6 +153,19 @@ export function SiteFooter() {
 							href="/terms-of-service"
 						>
 							Terms
+						</Link>
+						<a
+							className="hover:text-on-dark inline-flex min-h-11 items-center transition-colors"
+							href="/llms.txt"
+						>
+							llms.txt
+						</a>
+						<Link
+							prefetch={false}
+							className="hover:text-on-dark inline-flex min-h-11 items-center transition-colors"
+							href="/facts"
+						>
+							Facts
 						</Link>
 						<Link
 							prefetch={false}

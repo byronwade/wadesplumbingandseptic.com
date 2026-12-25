@@ -29,7 +29,7 @@ export function ProblemFinder({
 	return (
 		<section
 			aria-labelledby="problem-finder-title"
-			className="section-y border-border surface-sunken border-b"
+			className="section-y surface-sand"
 		>
 			<div className="container-shell">
 				<div className="section-head mx-auto max-w-2xl text-center">
@@ -53,7 +53,7 @@ export function ProblemFinder({
 								<li key={item.id}>
 									<Link
 										prefetch={false}
-										className="surface-panel problem-link"
+										className="surface-panel problem-link rounded-md"
 										href={problemBestFitPath(item) as Route}
 									>
 										<span className="min-w-0">

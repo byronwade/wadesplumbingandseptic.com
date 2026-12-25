@@ -77,6 +77,11 @@ export const workGallery = [
 		alt: "Advanced septic control panel and system access points",
 		caption: "Advanced septic control system",
 	},
+	{
+		src: "/images/work/precision-valve-installation.webp",
+		alt: "Precision valve installation on a Santa Cruz County plumbing job",
+		caption: "Precision valve installation",
+	},
 ] as const
 
 export const trustedBrands = [
@@ -113,9 +118,15 @@ export const trustedBrands = [
 ] as const
 
 export const heroStats = [
-	{ label: "Licensed", value: "CA CSLB #1087260" },
-	{ label: "Pricing", value: "Flat-rate, quoted on site" },
-	{ label: "Office hours", value: siteConfig.hours },
+	{ label: "License", value: `CSLB #${siteConfig.licenseNumber}` },
+	{
+		label: "Classes",
+		value: siteConfig.licenseClassifications
+			.map((item) => item.code)
+			.join(" & "),
+	},
+	{ label: "Pricing", value: "Flat-rate quotes" },
+	{ label: "Hours", value: "Mon to Fri, 9 to 5" },
 ] as const
 
 /**
@@ -235,7 +246,7 @@ export const faqs = [
 	{
 		question: "What are the signs of a failing septic system?",
 		answer:
-			"Slow drains, gurgling fixtures, sewage odors or backups, soggy spots over the drainfield, and a patch of unusually green grass. Call for an inspection if you see those signs.",
+			"Slow drains, gurgling fixtures, sewage odors or backups, and soggy spots over the drainfield. Call for an inspection if you see those signs.",
 	},
 	{
 		question: "How long does a water heater typically last?",

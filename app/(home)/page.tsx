@@ -3,12 +3,8 @@ import Link from "next/link"
 import {
 	ArrowUpRight,
 	Fire,
-	Handshake,
 	HardHat,
-	Home,
 	Pipe,
-	ShieldCheck,
-	Wallet,
 	Wrench,
 	type IconComponent,
 } from "@/components/icons"
@@ -49,14 +45,6 @@ const quickLinkIcons: Record<
 	hardhat: HardHat,
 }
 
-const proofIcons: Record<(typeof proofPoints)[number]["icon"], IconComponent> =
-	{
-		shield: ShieldCheck,
-		home: Home,
-		wallet: Wallet,
-		handshake: Handshake,
-	}
-
 export default async function HomePage() {
 	const quoteEmailReady = quoteEmailConfigured()
 
@@ -70,8 +58,8 @@ export default async function HomePage() {
 			  minimal chrome, one oversized statement, credentials pinned to the
 			  bottom edge as a hairline bar.
 
-			  The photograph is the argument here, so it is not boxed or reduced to
-			  texture. It holds still: one flat scrim keeps the type legible.
+			  Title and lead paint immediately. Entrance motion on first-screen
+			  copy delayed LCP under mobile Lighthouse.
 			*/}
 			<section className="hero-cinematic">
 				<div className="absolute inset-0 -z-20">
@@ -80,7 +68,6 @@ export default async function HomePage() {
 					</div>
 				</div>
 
-				{/* Top line: where we are. */}
 				<div className="container-shell relative flex items-start justify-between gap-6 pt-5 sm:pt-10">
 					<p className="spec-label text-on-dark-muted">Santa Cruz County, CA</p>
 					<p className="text-on-dark-subtle hidden text-xs sm:block">
@@ -89,13 +76,15 @@ export default async function HomePage() {
 				</div>
 
 				<div className="container-shell relative mt-auto pt-6 pb-4 sm:pt-10 sm:pb-10">
-					{/*
-					  Title and lead paint immediately. Entrance motion on first-screen
-					  copy delayed LCP under mobile Lighthouse (~2s element render delay).
-					*/}
-					<h1 className="type-cinematic text-on-dark">
-						Santa Cruz plumbing <br />
-						<span className="text-primary-bright">and septic</span>
+					<h1 className="text-on-dark">
+						<span className="spec-label text-primary-bright mb-4 block tracking-normal">
+							Santa Cruz County Plumbing &amp; Septic
+						</span>
+						<span className="type-cinematic block">
+							The Plumbers you can
+							<br />
+							trust and rely on.
+						</span>
 					</h1>
 
 					<div className="mt-5 flex flex-col gap-5 sm:mt-8 sm:gap-6 lg:flex-row lg:items-end lg:justify-between">
@@ -113,8 +102,7 @@ export default async function HomePage() {
 					{/*
 					  Intent shortcuts. Most visitors arrive with one job in mind, so
 					  the four common ones are a tap away from the first screen rather
-					  than behind the menu. Solid tint, no backdrop blur: blur over the
-					  photo would repaint every scroll frame.
+					  than behind the menu.
 
 					  One column below 360px so labels such as "Water heaters" do not
 					  wrap mid-word; two columns from 22.5rem (360px) up.
@@ -159,13 +147,13 @@ export default async function HomePage() {
 				  sticky call bar owns that edge, and the proof row under the hero
 				  already repeats licence, pricing, and hours.
 				*/}
-				<div className="relative hidden bg-black/55 shadow-[inset_0_1px_0_oklch(1_0_0/0.1)] lg:block">
+				<div className="bg-dark-0/80 relative hidden shadow-[var(--hairline-top)] lg:block">
 					<div className="container-shell flex items-center justify-between gap-6 py-3.5">
 						<dl className="flex flex-wrap items-center gap-x-7 gap-y-1.5">
 							{heroStats.map(({ label, value }) => (
 								<div className="flex items-baseline gap-2" key={label}>
 									<dt className="text-on-dark-subtle text-xs">{label}</dt>
-									<dd className="text-on-dark text-[0.8125rem] font-medium tabular-nums">
+									<dd className="text-on-dark spec-nums text-[0.8125rem] font-medium">
 										{value}
 									</dd>
 								</div>
@@ -175,41 +163,28 @@ export default async function HomePage() {
 				</div>
 			</section>
 
-			{/*
-			  Proof bar. Four confirmed facts, each with a copper mark and a one-line
-			  detail, so the strip carries evidence rather than a row of slogans.
-			  Spacing separates the columns; there are no dividing lines.
-			*/}
 			<section
 				aria-label="Why homeowners call Wade's"
-				className="bg-card border-border border-b"
+				className="surface-paper"
 			>
 				<ul className="container-shell proof-bar">
-					{proofPoints.map(({ title, detail, icon }) => {
-						const Icon = proofIcons[icon]
-						return (
-							<li className="flex min-w-0 items-start gap-3" key={title}>
-								<Icon
-									aria-hidden="true"
-									className="text-primary mt-0.5 size-5 shrink-0"
-								/>
-								<span className="min-w-0">
-									<span className="block text-[0.9375rem] leading-tight font-semibold tracking-[-0.01em]">
-										{title}
-									</span>
-									<span className="text-muted-foreground mt-1 block text-[0.8125rem] leading-snug">
-										{detail}
-									</span>
-								</span>
-							</li>
-						)
-					})}
+					{proofPoints.map(({ title, detail }) => (
+						<li className="min-w-0" key={title}>
+							<span className="block text-[0.9375rem] leading-tight font-semibold tracking-[-0.01em]">
+								{title}
+							</span>
+							<span className="text-muted-foreground spec-nums mt-1 block text-[0.8125rem] leading-snug">
+								{detail}
+							</span>
+						</li>
+					))}
 				</ul>
 			</section>
 
 			<ProblemFinder problems={finderProblems} towns={finderTowns} />
 
 			<AnswerFirst
+				className="surface-paper border-0"
 				includeSepticNote
 				place={siteConfig.serviceArea}
 				quoteEmailReady={quoteEmailReady}

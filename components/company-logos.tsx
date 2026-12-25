@@ -1,5 +1,7 @@
 // Existing SVGL artwork lives in static files so its paths are not repeated in
 // every page's HTML and RSC payload. The surrounding link supplies the name.
+// Partner wordmarks on the homepage use `.brand-logo-tile` for a quiet
+// monochrome treatment.
 export const companyLogos = {
 	facebook: "/images/brand/social/facebook.svg",
 	instagram: "/images/brand/social/instagram.svg",

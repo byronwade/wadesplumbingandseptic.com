@@ -6,6 +6,7 @@ import { contactInfo } from "@/lib/contact"
 import { freeQuoteHref, weekdayHoursPhrase } from "@/lib/public-facts"
 import { quoteEmailConfigured } from "@/lib/quote-request"
 import { siteConfig } from "@/lib/site"
+import { cn } from "@/lib/utils"
 
 /** Summary links stay in the line. 44px tap targets live on the chips above. */
 const tapLinkClass =
@@ -27,7 +28,8 @@ export function AnswerFirst({
 	includeSepticNote = false,
 	confirmAddress = false,
 	quoteEmailReady = quoteEmailConfigured(),
-}: AnswerFirstInput & { quoteEmailReady?: boolean }) {
+	className,
+}: AnswerFirstInput & { quoteEmailReady?: boolean; className?: string }) {
 	const septic = includeSepticNote
 		? " Septic work is system installation with engineers, not tank pumping."
 		: ""
@@ -39,9 +41,9 @@ export function AnswerFirst({
 	return (
 		<section
 			aria-label="Quick answer"
-			className="border-border bg-card border-b"
+			className={cn("border-border bg-card border-b", className)}
 		>
-			<div className="container-shell py-4 sm:py-5">
+			<div className="container-shell py-6 sm:py-8">
 				<p className="spec-label">Quick answer</p>
 				<ul className="mt-3 flex flex-wrap gap-[min(0.375rem,6px)]">
 					<li>
