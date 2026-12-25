@@ -175,7 +175,7 @@
 	   headline → content + service hero h1
 	   title    → section h2
 	   subtitle → sub-section h2/h3 */
-	/* Split film-stage: sized to the copy column, not a full-bleed title card. */
+	/* Full-bleed film-stage: sized to the left copy column. */
 	--type-cinematic: clamp(2.375rem, 4.6vw + 0.9rem, 4.75rem);
 	--type-display: clamp(2.25rem, 5vw, 4rem);
 	--type-headline: clamp(1.9rem, 3.4vw, 2.85rem);
@@ -1273,10 +1273,10 @@
 	}
 
 	/*
-	  Cinematic hero. Editorial film-stage on a charcoal-to-espresso studio
-	  canvas. Sized to the visible viewport minus the header and the mobile
-	  call bar, so the credential row and shortcut tiles sit above the sticky
-	  Call control instead of under it.
+	  Cinematic hero. Full-bleed twilight photograph sized to the visible
+	  viewport minus the header and the mobile call bar, so the credential
+	  row and shortcut tiles sit above the sticky Call control instead of
+	  under it.
 
 	  svh, not vh or dvh: vh ignores mobile browser chrome and overflows, dvh
 	  changes as the URL bar hides and makes the headline resize while you scroll.
@@ -1321,8 +1321,40 @@
 	}
 
 	/*
-	  Studio canvas. Deep Charcoal into Espresso, with a quiet warm copper
-	  glow at the photograph's side so the framed still feels lit, not pasted.
+	  Full-bleed still. The photograph fills the hero; object-position is
+	  tuned so string lights, blue-hour redwoods, and Byron sit on the
+	  right/center-right stage at 1440px, with a balanced crop on 390px.
+	*/
+	.hero-cinematic-media {
+		position: absolute;
+		inset: 0;
+		z-index: -20;
+		overflow: clip;
+		pointer-events: none;
+	}
+
+	.hero-cinematic-media img {
+		object-position: 55% 46%;
+	}
+
+	@media (width >= 64rem) {
+		.hero-cinematic-media img {
+			object-position: 65% 58%;
+		}
+	}
+
+	.hero-cinematic-copy {
+		max-width: 36rem;
+		min-width: 0;
+	}
+
+	/*
+	  Directional cinema scrims. Deep Charcoal (#0E0C0A) into Espresso
+	  (#1C120B). Phone: a vertical wash so type stays legible over the
+	  full-bleed still. Desktop: left-to-right, ~90% behind the headline
+	  column, tapering through the middle, opening on the right so twilight
+	  sky, redwoods, and warm string lights read. Top and bottom vignettes
+	  melt the header in and hold the tiles plus spec strip.
 	*/
 	.hero-cinematic::before {
 		content: "";
@@ -1331,90 +1363,47 @@
 		z-index: -1;
 		pointer-events: none;
 		background:
-			radial-gradient(
-				68% 58% at 78% 38%,
-				oklch(0.75 0.125 58 / 0.16),
-				transparent 64%
+			linear-gradient(
+				180deg,
+				color-mix(in oklab, var(--dark-0) 78%, transparent) 0%,
+				transparent 20%
 			),
-			linear-gradient(165deg, var(--dark-0) 0%, var(--espresso) 78%);
-	}
-
-	/*
-	  Cinema still. Aspect-locked so the 1200px photograph is never stretched
-	  across a 1440px viewport. Phone stays a touch shorter so the sticky call
-	  bar cannot clip the LCP frame.
-	*/
-	.hero-cinematic-frame {
-		position: relative;
-		isolation: isolate;
-		width: 100%;
-		min-width: 0;
-		overflow: hidden;
-		/*
-		  Phone stays 2 / 1 so the sticky call bar cannot clip the LCP still.
-		  sm is 16 / 10; lg is the 16 / 11 cinema frame.
-		*/
-		aspect-ratio: 2 / 1;
-		border-radius: var(--radius-lg);
-		border: 1px solid oklch(0.97 0.01 84 / 0.1);
-		background: var(--dark-1);
-		box-shadow: var(--shadow-float);
-	}
-
-	@media (width >= 40rem) {
-		.hero-cinematic-frame {
-			aspect-ratio: 16 / 10;
-		}
+			linear-gradient(
+				0deg,
+				color-mix(in oklab, var(--dark-0) 88%, transparent) 0%,
+				color-mix(in oklab, var(--dark-0) 55%, transparent) 20%,
+				transparent 48%
+			),
+			linear-gradient(
+				180deg,
+				color-mix(in oklab, var(--dark-0) 86%, transparent) 0%,
+				color-mix(in oklab, var(--espresso) 68%, transparent) 42%,
+				color-mix(in oklab, var(--espresso) 40%, transparent) 100%
+			);
 	}
 
 	@media (width >= 64rem) {
-		.hero-cinematic-frame {
-			aspect-ratio: 16 / 11;
-		}
-	}
-
-	.hero-cinematic-frame::after {
-		content: "";
-		position: absolute;
-		inset: 0;
-		z-index: 1;
-		pointer-events: none;
-		background:
-			linear-gradient(
-				180deg,
-				transparent 48%,
-				oklch(0.12 0.02 52 / 0.28) 78%,
-				oklch(0.1 0.025 50 / 0.58) 100%
-			),
-			linear-gradient(0deg, oklch(0.75 0.12 58 / 0.08), transparent 42%);
-	}
-
-	.hero-cinematic-caption {
-		position: absolute;
-		z-index: 2;
-		left: 0.55rem;
-		bottom: 0.5rem;
-		max-width: calc(100% - 1.1rem);
-		margin: 0;
-		padding: 0.22rem 0.45rem;
-		overflow-wrap: anywhere;
-		border-radius: 0.25rem;
-		background: oklch(0.1 0.02 52 / 0.62);
-		color: var(--on-dark);
-		font-size: 0.625rem;
-		font-weight: 500;
-		letter-spacing: 0.01em;
-		line-height: 1.3;
-	}
-
-	@media (width >= 40rem) {
-		.hero-cinematic-caption {
-			left: 0.7rem;
-			bottom: 0.65rem;
-			max-width: calc(100% - 1.4rem);
-			padding: 0.28rem 0.55rem;
-			font-size: 0.6875rem;
-			line-height: 1.35;
+		.hero-cinematic::before {
+			background:
+				linear-gradient(
+					180deg,
+					color-mix(in oklab, var(--dark-0) 70%, transparent) 0%,
+					transparent 16%
+				),
+				linear-gradient(
+					0deg,
+					color-mix(in oklab, var(--dark-0) 90%, transparent) 0%,
+					color-mix(in oklab, var(--dark-0) 52%, transparent) 18%,
+					transparent 40%
+				),
+				linear-gradient(
+					90deg,
+					color-mix(in oklab, var(--dark-0) 90%, transparent) 0%,
+					color-mix(in oklab, var(--dark-0) 88%, transparent) 24%,
+					color-mix(in oklab, var(--espresso) 50%, transparent) 48%,
+					color-mix(in oklab, var(--espresso) 22%, transparent) 74%,
+					color-mix(in oklab, var(--espresso) 12%, transparent) 100%
+				);
 		}
 	}
 
@@ -1488,7 +1477,7 @@
 		overflow-wrap: anywhere;
 		padding: 0.65rem 0.75rem;
 		border-radius: var(--radius-lg);
-		background: var(--dark-2);
+		background: color-mix(in oklab, var(--dark-0) 74%, transparent);
 		box-shadow: var(--hairline-all);
 		transition:
 			box-shadow var(--motion-fast) var(--ease-out),
@@ -1505,6 +1494,13 @@
 			transform: scale(1.025);
 			transition-duration: 320ms;
 			transition-timing-function: var(--ease-out);
+		}
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		.hero-pick:hover,
+		.hero-pick:active {
+			transform: none;
 		}
 	}
 

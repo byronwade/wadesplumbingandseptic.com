@@ -41,6 +41,10 @@ export const imageAvif = {
 	"/images/services/water-heater-service.webp":
 		"/images/services/water-heater-service.avif",
 	"/images/team/byron-wade.webp": "/images/team/byron-wade.avif",
+	"/images/team/byron-working-1200.webp":
+		"/images/team/byron-working-1200.avif",
+	"/images/team/byron-working-1600.webp":
+		"/images/team/byron-working-1600.avif",
 	"/images/team/byron-working-640.webp": "/images/team/byron-working-640.avif",
 	"/images/team/byron-working-828.webp": "/images/team/byron-working-828.avif",
 	"/images/team/byron-working.webp": "/images/team/byron-working.avif",

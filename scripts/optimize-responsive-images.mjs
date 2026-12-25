@@ -34,7 +34,7 @@ const dirs = [
 const PHONE_WIDTH = 640
 const TABLET_WIDTH = 828
 const SKIP_NAME =
-	/(?:-640|-828|hero-mobile|hero-desktop|hero-portrait|mark-sm)$/
+	/(?:-640|-828|-1200|-1600|hero-mobile|hero-desktop|hero-portrait|mark-sm)$/
 
 const avif = {}
 const narrow = {}
@@ -64,7 +64,13 @@ async function processFile(absPath) {
 	if (!parsed) return
 	const stem = parsed[1]
 	const baseName = stem.split("/").at(-1)
-	if (SKIP_NAME.test(baseName)) return
+	if (SKIP_NAME.test(baseName)) {
+		const skippedAvif = join(publicRoot, `${stem}.avif`)
+		if (existsSync(skippedAvif)) {
+			avif[publicPath] = `/${stem}.avif`
+		}
+		return
+	}
 
 	const image = sharp(absPath)
 	const meta = await image.metadata()
