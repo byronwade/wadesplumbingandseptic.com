@@ -107,6 +107,7 @@ async function CategoryArchive({
 		category?: string | string[]
 		page?: string | string[]
 		sort?: string | string[]
+		tips?: string | string[]
 	}>
 }) {
 	const data = await getCategoryArchiveData(slug)
@@ -155,6 +156,7 @@ export default async function CategoryPage({
 		category?: string | string[]
 		page?: string | string[]
 		sort?: string | string[]
+		tips?: string | string[]
 	}>
 }) {
 	const { slug } = await params

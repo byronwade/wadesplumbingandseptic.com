@@ -17,6 +17,7 @@ export function YouTubeLiteEmbed({
 	channelName,
 	channelUrl,
 	className,
+	priority = false,
 }: {
 	videoId: string
 	title: string
@@ -24,6 +25,8 @@ export function YouTubeLiteEmbed({
 	channelName: string
 	channelUrl: string
 	className?: string
+	/** Eager LCP load when this facade is the film hero, not an in-body embed. */
+	priority?: boolean
 }) {
 	const [playing, setPlaying] = useState(false)
 	const watchUrl = youtubeWatchUrl(videoId)
@@ -59,8 +62,9 @@ export function YouTubeLiteEmbed({
 							alt=""
 							className="absolute inset-0 h-full w-full object-cover"
 							decoding="async"
+							fetchPriority={priority ? "high" : "low"}
 							height={720}
-							loading="lazy"
+							loading={priority ? "eager" : "lazy"}
 							src={thumbnailUrl}
 							width={1280}
 						/>

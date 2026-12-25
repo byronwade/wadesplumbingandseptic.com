@@ -431,6 +431,15 @@
 		scroll-padding-top: calc(var(--header-h) + var(--page-jump-h) + 0.75rem);
 	}
 
+	/* Posts hide the jump bar on large screens (aside takes over). The bar
+	   stays in the document, so drop the extra 60px once it is display:none. */
+	@media (width >= 64rem) {
+		html:has(.on-this-page-mobile) {
+			--page-jump-h: 0px;
+			scroll-padding-top: calc(var(--header-h) + 0.75rem);
+		}
+	}
+
 	/* Keep keyboard-focused content above the mobile call bar. */
 	@media (width < 64rem) {
 		html:has(.mobile-call-bar) {

@@ -66,17 +66,25 @@ test("the visible form stays hidden when storage is not ready", () => {
 	assert.doesNotMatch(shown, /master plumber/i)
 })
 
-test("no-JS return paths stay on the hub or article pages", () => {
+test("no-JS return paths stay on the hub, articles, or Expert Tips archives", () => {
 	assert.equal(tipsSignupReturnPath("/leaks-and-logic"), "/leaks-and-logic")
 	assert.equal(
 		tipsSignupReturnPath("/why-does-my-sink-smell-like-sewer"),
 		"/why-does-my-sink-smell-like-sewer",
 	)
+	assert.equal(tipsSignupReturnPath("/expert-tips"), "/expert-tips")
+	assert.equal(
+		tipsSignupReturnPath("/expert-tips/popular"),
+		"/expert-tips/popular",
+	)
+	assert.equal(tipsSignupReturnPath("/category/plumbing"), "/category/plumbing")
+	assert.equal(tipsSignupReturnPath("/tag/septic"), "/tag/septic")
 	assert.equal(
 		tipsSignupReturnPath("https://evil.example/"),
 		"/leaks-and-logic",
 	)
 	assert.equal(tipsSignupReturnPath("/contact"), "/leaks-and-logic")
+	assert.equal(tipsSignupReturnPath("/category/../contact"), "/leaks-and-logic")
 	assert.equal(
 		tipsSignupReturnHref("/leaks-and-logic", "saved"),
 		"/leaks-and-logic?tips=saved#tips-signup",

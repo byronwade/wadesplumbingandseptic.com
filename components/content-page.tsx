@@ -274,6 +274,7 @@ export function ContentPage({
 						channelName={document.video.channelName}
 						channelUrl={document.video.channelUrl}
 						className="my-0"
+						priority
 						title={document.video.name}
 						videoId={document.video.id}
 					/>
@@ -281,9 +282,7 @@ export function ContentPage({
 			</ContentHero>
 
 			{document.slug !== "contact" ? (
-				<div className={isPost ? "lg:hidden" : undefined}>
-					<OnThisPage items={pageJumps} />
-				</div>
+				<OnThisPage hiddenOnDesktop={isPost} items={pageJumps} />
 			) : null}
 
 			{document.slug === "contact" && searchParams ? (
@@ -398,7 +397,7 @@ export function ContentPage({
 								/>
 							) : null}
 						</article>
-						<ArticleAside headings={articleHeadings} />
+						<ArticleAside jumps={pageJumps} />
 					</div>
 				</div>
 			) : (

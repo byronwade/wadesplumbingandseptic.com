@@ -30,6 +30,7 @@ export async function ArticleArchive({
 		category?: string | string[]
 		page?: string | string[]
 		sort?: string | string[]
+		tips?: string | string[]
 	}>
 }) {
 	const catalogGuides = await getCollection("posts")
@@ -92,7 +93,7 @@ export async function ArticleArchive({
 					servicesTitle="Related services"
 				/>
 			) : null}
-			<TipsSignupSlot pathname={pathname} />
+			<TipsSignupSlot pathname={pathname} searchParams={searchParams} />
 			<ContactCta title="Need professional help?" />
 		</main>
 	)

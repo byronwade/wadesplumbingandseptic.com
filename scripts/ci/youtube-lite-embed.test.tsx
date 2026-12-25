@@ -39,6 +39,24 @@ test("YouTube lite facade uses a thumbnail and play control with no iframe", () 
 	assert.doesNotMatch(html, /youtube-nocookie/)
 	assert.doesNotMatch(html, /youtube\.com\/iframe_api/)
 	assert.match(html, /Leaks &amp; Logic/)
+	assert.match(html, /loading="lazy"/)
+	assert.match(html, /fetchPriority="low"/i)
+})
+
+test("film-hero lite facade loads the thumbnail as LCP", () => {
+	const html = renderToStaticMarkup(
+		createElement(YouTubeLiteEmbed, {
+			videoId,
+			title,
+			caption: "Watch the full 24 minute walkthrough on",
+			channelName: "Leaks & Logic",
+			channelUrl: "https://www.youtube.com/@LeaksAndLogic",
+			priority: true,
+		}),
+	)
+	assert.match(html, /loading="eager"/)
+	assert.match(html, /fetchPriority="high"/i)
+	assert.doesNotMatch(html, /loading="lazy"/)
 })
 
 test("transcript details stay collapsed and contain the spoken text", () => {

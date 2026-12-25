@@ -7,9 +7,18 @@ export const TIPS_SIGNUP_EMAIL_MAX = 120
 export const TIPS_SIGNUP_PATH = "/api/tips-signup"
 export const TIPS_SIGNUP_HASH = "tips-signup"
 
+const TIPS_SIGNUP_ARCHIVE_PATHS = [
+	"/expert-tips",
+	"/expert-tips/popular",
+	"/expert-tips/trending",
+] as const
+
+const TIPS_SIGNUP_TAXONOMY_PATH = /^\/(category|tag)\/[a-z0-9]+(?:-[a-z0-9]+)*$/
+
 export const tipsSignupAllowedReturnPaths = [
 	LEAKS_AND_LOGIC_PATH,
 	...leaksAndLogicEpisodes.map((episode) => `/${episode.slug}`),
+	...TIPS_SIGNUP_ARCHIVE_PATHS,
 ] as const
 
 export type TipsSignupQueryResult = "saved" | "error" | "invalid" | "wait"
@@ -74,13 +83,15 @@ export const tipsSignupWaitCopy =
 
 export const tipsSignupInvalidCopy = "Enter an email address we can use."
 
-/** Only the hub and the three article pages may receive a no-JS 303. */
+/** Hub, episodes, Expert Tips archives, and taxonomy archives may receive a no-JS 303. */
 export function tipsSignupReturnPath(value: unknown) {
 	const raw = typeof value === "string" ? value.trim() : ""
 	const path = raw.replace(/\/+$/, "") || "/"
-	return (tipsSignupAllowedReturnPaths as readonly string[]).includes(path)
-		? path
-		: LEAKS_AND_LOGIC_PATH
+	if ((tipsSignupAllowedReturnPaths as readonly string[]).includes(path)) {
+		return path
+	}
+	if (TIPS_SIGNUP_TAXONOMY_PATH.test(path)) return path
+	return LEAKS_AND_LOGIC_PATH
 }
 
 export function tipsSignupReturnHref(
