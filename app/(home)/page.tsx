@@ -75,13 +75,13 @@ export default async function HomePage() {
 							</span>
 						</h1>
 
-						<p className="type-lead text-on-dark-muted mt-4 max-w-md sm:mt-6">
+						<p className="type-lead text-on-dark-muted mt-4 max-w-md sm:mt-5">
 							Licensed plumbing and septic for Santa Cruz County homes and
 							businesses. No sales pressure. Flat-rate pricing, quoted on site
 							before work begins.
 						</p>
 
-						<div className="mt-4 grid min-w-0 grid-cols-1 gap-3 min-[22.5rem]:grid-cols-2 sm:mt-7 sm:flex sm:flex-row sm:items-center">
+						<div className="hero-cinematic-actions">
 							<LeadActions
 								actionClassName="w-full sm:w-auto"
 								quoteArrow
@@ -173,7 +173,8 @@ export default async function HomePage() {
 			<ProblemFinder problems={finderProblems} towns={finderTowns} />
 
 			<AnswerFirst
-				className="surface-paper border-0"
+				boxed={false}
+				className="border-0"
 				includeSepticNote
 				place={siteConfig.serviceArea}
 				quoteEmailReady={quoteEmailReady}

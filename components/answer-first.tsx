@@ -28,8 +28,14 @@ export function AnswerFirst({
 	includeSepticNote = false,
 	confirmAddress = false,
 	quoteEmailReady = quoteEmailConfigured(),
+	boxed = true,
 	className,
-}: AnswerFirstInput & { quoteEmailReady?: boolean; className?: string }) {
+}: AnswerFirstInput & {
+	quoteEmailReady?: boolean
+	className?: string
+	/** Framed well for interior pages. Homepage uses an open editorial passage. */
+	boxed?: boolean
+}) {
 	const septic = includeSepticNote
 		? " Septic work is system installation with engineers, not tank pumping."
 		: ""
@@ -44,34 +50,41 @@ export function AnswerFirst({
 			className={cn("surface-paper border-border border-b", className)}
 		>
 			<div className="container-shell py-6 sm:py-8">
-				<div className="definition-callout">
-					<p className="spec-label">Quick answer</p>
-					<ul className="mt-3 flex flex-wrap gap-[min(0.5rem,8px)]">
-						<li>
-							<span className={chipClass}>
-								CSLB #{siteConfig.licenseNumber}
-							</span>
-						</li>
-						<li>
-							<span className={chipClass}>Quotes are free</span>
-						</li>
-						<li>
-							<span className={chipClass}>{weekdayHoursPhrase()}</span>
-						</li>
-						<li>
-							<a className={chipClass} href={siteConfig.phoneHref}>
-								{siteConfig.phone}
-							</a>
-						</li>
-						{quoteEmailReady ? null : (
+				<div className={boxed ? "definition-callout" : "answer-passage"}>
+					{boxed ? <p className="spec-label">Quick answer</p> : null}
+					{boxed ? (
+						<ul className="mt-3 flex flex-wrap gap-[min(0.5rem,8px)]">
 							<li>
-								<a className={chipClass} href={contactInfo.emailHref}>
-									{siteConfig.email}
+								<span className={chipClass}>
+									CSLB #{siteConfig.licenseNumber}
+								</span>
+							</li>
+							<li>
+								<span className={chipClass}>Quotes are free</span>
+							</li>
+							<li>
+								<span className={chipClass}>{weekdayHoursPhrase()}</span>
+							</li>
+							<li>
+								<a className={chipClass} href={siteConfig.phoneHref}>
+									{siteConfig.phone}
 								</a>
 							</li>
+							{quoteEmailReady ? null : (
+								<li>
+									<a className={chipClass} href={contactInfo.emailHref}>
+										{siteConfig.email}
+									</a>
+								</li>
+							)}
+						</ul>
+					) : null}
+					<p
+						className={cn(
+							"type-body text-foreground max-w-3xl text-pretty",
+							boxed ? "mt-3" : null,
 						)}
-					</ul>
-					<p className="type-body text-foreground mt-3 max-w-3xl text-pretty">
+					>
 						{lead} Quotes are free. Licensed {siteConfig.licenses}. Call{" "}
 						<a className={tapLinkClass} href={siteConfig.phoneHref}>
 							{siteConfig.phone}

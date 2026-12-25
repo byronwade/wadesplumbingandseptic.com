@@ -1349,6 +1349,40 @@
 	}
 
 	/*
+	  Stack the hero pair on phones so "Get a Free Quote" and the call number
+	  stay on one line. Row from 40rem, with the 12px gap two rimmed commits
+	  need.
+	*/
+	.hero-cinematic-actions {
+		display: flex;
+		flex-direction: column;
+		align-items: stretch;
+		gap: 0.75rem;
+		margin-top: 1rem;
+		max-width: 22rem;
+	}
+
+	/*
+	  Full-width stacked buttons at 390px have room for "Get a Free Quote"
+	  and "Call 831.225.4344" on one line. Do not let .btn-wrap split the
+	  Call label the way a half-width row did.
+	*/
+	.hero-cinematic-actions .btn,
+	.hero-cinematic-actions .btn-wrap {
+		white-space: nowrap;
+		overflow-wrap: normal;
+	}
+
+	@media (width >= 40rem) {
+		.hero-cinematic-actions {
+			flex-direction: row;
+			align-items: center;
+			max-width: none;
+			margin-top: 1.75rem;
+		}
+	}
+
+	/*
 	  Directional cinema scrims. Deep Charcoal (#0E0C0A) into Espresso
 	  (#1C120B). Phone: a vertical wash so type stays legible over the
 	  full-bleed still. Desktop: left-to-right, ~90% behind the headline
@@ -1491,15 +1525,13 @@
 	@media (hover: hover) and (pointer: fine) {
 		.hero-pick:hover {
 			box-shadow: var(--copper-rim);
-			transform: scale(1.025);
-			transition-duration: 320ms;
-			transition-timing-function: var(--ease-out);
 		}
 	}
 
 	@media (prefers-reduced-motion: reduce) {
 		.hero-pick:hover,
-		.hero-pick:active {
+		.hero-pick:active,
+		.service-index-row:hover .photo-frame img {
 			transform: none;
 		}
 	}
@@ -1556,68 +1588,85 @@
 		}
 	}
 
-	/* Town links on the home service-area band. */
-	.town-grid {
+	/* Town links on the home service-area band. Compact type, not a pill wall. */
+	.town-index {
 		display: grid;
-		grid-template-columns: repeat(auto-fill, minmax(min(10.5rem, 100%), 1fr));
-		gap: min(0.5rem, 8px);
+		gap: 1.75rem;
+	}
+
+	.town-list {
+		display: grid;
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		column-gap: 1rem;
+		list-style: none;
+		margin: 0;
+		padding: 0;
+	}
+
+	@media (width >= 40rem) {
+		.town-list {
+			grid-template-columns: repeat(3, minmax(0, 1fr));
+		}
+	}
+
+	@media (width >= 64rem) {
+		.town-index {
+			grid-template-columns: minmax(0, 1.6fr) minmax(0, 0.7fr) minmax(0, 0.7fr);
+			gap: 2.5rem;
+		}
+
+		.town-list {
+			grid-template-columns: repeat(2, minmax(0, 1fr));
+		}
+
+		.town-index > :first-child .town-list {
+			grid-template-columns: repeat(3, minmax(0, 1fr));
+		}
 	}
 
 	.town-link {
 		display: flex;
 		align-items: center;
-		gap: min(0.5rem, 8px);
-		min-height: min(2.75rem, 44px);
-		padding: min(0.5rem, 8px) min(0.75rem, 12px);
+		min-height: 2.75rem;
+		padding-block: 0.25rem;
 		overflow-wrap: anywhere;
-		border: 1px solid var(--border);
-		border-radius: var(--radius-md);
-		background: var(--card);
-		font-size: 0.875rem;
+		font-size: 0.9375rem;
 		font-weight: 500;
-		line-height: 1.25;
-		transition:
-			border-color var(--motion-fast) var(--ease-out),
-			color var(--motion-fast) var(--ease-out);
+		line-height: 1.3;
+		color: var(--foreground);
+		transition: color var(--motion-fast) var(--ease-out);
+	}
+
+	.town-link:focus-visible {
+		outline: 2px solid var(--ring);
+		outline-offset: 2px;
+		border-radius: 2px;
 	}
 
 	@media (hover: hover) and (pointer: fine) {
 		.town-link:hover {
-			border-color: color-mix(in oklab, var(--primary) 60%, var(--border));
 			color: var(--primary);
 		}
 	}
 
-	/* Proof bar under the home hero. Four facts, hairline columns, no badges. */
+	/* Proof bar under the home hero. Four facts, tone and space, no boxes. */
 	.proof-bar {
 		display: grid;
-		grid-template-columns: repeat(auto-fit, minmax(min(15rem, 100%), 1fr));
-		gap: 0;
+		grid-template-columns: 1fr 1fr;
+		gap: 1.25rem 1.5rem;
 		padding-block: 1.5rem;
 	}
 
 	.proof-bar > li {
-		padding: 0.75rem 0;
+		min-width: 0;
+		padding: 0;
 	}
 
 	@media (width >= 64rem) {
 		.proof-bar {
 			grid-template-columns: repeat(4, minmax(0, 1fr));
-			padding-block: 1.75rem;
-		}
-
-		.proof-bar > li {
-			padding: 0 1.25rem;
-			box-shadow: inset -1px 0 0 0 oklch(0.224 0.014 72 / 0.12);
-		}
-
-		.proof-bar > li:first-child {
-			padding-left: 0;
-		}
-
-		.proof-bar > li:last-child {
-			padding-right: 0;
-			box-shadow: none;
+			gap: 2rem;
+			padding-block: 2rem;
 		}
 	}
 
@@ -2506,9 +2555,10 @@
 		padding: min(1.25rem, 20px);
 		border-radius: var(--radius-lg);
 		background: var(--sand);
-		box-shadow:
-			inset 3px 0 0 0 var(--copper-deep),
-			inset 0 0 0 1px var(--border);
+	}
+
+	.answer-passage {
+		max-width: var(--measure-evidence);
 	}
 
 	.definition-callout .type-lead {
@@ -2788,23 +2838,36 @@
 		color: var(--foreground);
 	}
 
+	.problem-index {
+		display: grid;
+		grid-template-columns: 1fr;
+		gap: 0.125rem;
+		list-style: none;
+		margin: 0;
+		padding: 0;
+	}
+
+	@media (width >= 40rem) {
+		.problem-index {
+			grid-template-columns: 1fr 1fr;
+			column-gap: 1.5rem;
+		}
+	}
+
 	.problem-link {
 		display: flex;
-		min-height: 3rem;
+		min-height: 2.75rem;
 		width: 100%;
 		align-items: center;
 		gap: 0.75rem;
-		padding: 0.75rem 1rem;
+		padding: 0.7rem 0;
 		text-align: left;
-		font-size: 0.875rem;
+		font-size: 0.9375rem;
 		font-weight: 600;
 		overflow-wrap: anywhere;
 		outline: none;
-		background: var(--field);
-		box-shadow: inset 0 1px 1px oklch(0 0 0 / 0.14);
-		transition:
-			box-shadow var(--motion-fast) var(--ease-out),
-			transform var(--motion-press) var(--ease-out);
+		background: transparent;
+		transition: color var(--motion-fast) var(--ease-out);
 	}
 
 	.problem-link:active {
@@ -2813,9 +2876,11 @@
 
 	@media (hover: hover) and (pointer: fine) {
 		.problem-link:hover {
-			box-shadow:
-				inset 0 1px 1px oklch(0 0 0 / 0.14),
-				var(--copper-rim);
+			color: var(--primary);
+		}
+
+		.problem-link:hover svg {
+			color: var(--primary);
 		}
 	}
 
@@ -2920,6 +2985,228 @@
 			color: var(--on-dark);
 			transform: translate(2px, -2px);
 		}
+	}
+
+	/*
+	  Homepage editorial photography. A 1px rim that follows the radius holds
+	  the hole. Captions sit under the work, not over it.
+	*/
+	.photo-frame {
+		position: relative;
+		overflow: hidden;
+		border-radius: var(--radius-lg);
+		border: 1px solid var(--border);
+		background: var(--dark-1);
+	}
+
+	.photo-caption {
+		margin-top: 0.7rem;
+		color: var(--muted-foreground);
+		font-size: 0.8125rem;
+		font-weight: 500;
+		letter-spacing: -0.01em;
+		line-height: 1.4;
+	}
+
+	.craft-stage {
+		display: grid;
+		gap: 1.25rem;
+	}
+
+	.craft-details,
+	.craft-closeups {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		gap: 1rem;
+	}
+
+	@media (width >= 64rem) {
+		.craft-stage {
+			grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+			gap: 1.25rem;
+			align-items: start;
+		}
+
+		.craft-details {
+			grid-template-columns: 1fr;
+			gap: 1.25rem;
+		}
+
+		.craft-closeups {
+			gap: 1.25rem;
+		}
+
+		.craft-crew {
+			max-width: 48rem;
+		}
+	}
+
+	.service-index {
+		display: grid;
+		gap: clamp(2.5rem, 5vw, 4.5rem);
+	}
+
+	.service-index-row {
+		display: grid;
+		gap: 1.5rem;
+		align-items: start;
+		outline: none;
+	}
+
+	.service-index-row:focus-visible .photo-frame {
+		outline: 2px solid var(--ring);
+		outline-offset: 2px;
+	}
+
+	.service-index-copy {
+		min-width: 0;
+	}
+
+	.service-index-offerings {
+		display: grid;
+		gap: 0.45rem;
+		margin-top: 1.25rem;
+		padding: 0;
+		list-style: none;
+		color: var(--muted-foreground);
+		font-size: 0.9375rem;
+		line-height: 1.4;
+	}
+
+	.service-index-link {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.4rem;
+		min-height: 2.75rem;
+		margin-top: 1rem;
+		font-size: 0.9375rem;
+		font-weight: 600;
+		color: var(--primary);
+		transition: color var(--motion-fast) var(--ease-out);
+	}
+
+	.service-index-link:focus-visible {
+		outline: 2px solid var(--ring);
+		outline-offset: 2px;
+		border-radius: 2px;
+	}
+
+	.service-index-media {
+		min-width: 0;
+	}
+
+	@media (hover: hover) and (pointer: fine) {
+		.service-index-row .photo-frame img {
+			transition: transform 320ms var(--ease-out);
+		}
+
+		.service-index-row:hover .photo-frame img {
+			transform: scale(1.025);
+		}
+
+		.service-index-row:hover .service-index-link {
+			color: var(--primary-hover);
+		}
+	}
+
+	@media (width >= 64rem) {
+		.service-index-row {
+			grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.72fr);
+			gap: 3rem;
+		}
+
+		.service-index-row-flip {
+			grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.4fr);
+		}
+
+		.service-index-copy {
+			padding-top: 0.35rem;
+		}
+
+		.service-index-row-flip .service-index-copy {
+			order: -1;
+		}
+	}
+
+	.local-intro {
+		display: grid;
+		gap: var(--space-block);
+		align-items: start;
+	}
+
+	@media (width >= 64rem) {
+		.local-intro {
+			grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+			gap: 3rem;
+		}
+	}
+
+	.local-map {
+		overflow: hidden;
+		border-radius: var(--radius-lg);
+		border: 1px solid var(--border);
+	}
+
+	.problem-note {
+		min-width: 0;
+	}
+
+	.review-note {
+		max-width: var(--measure-evidence);
+	}
+
+	.partner-line {
+		display: grid;
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 0.75rem;
+	}
+
+	.partner-line .brand-logo-tile {
+		min-height: 3.25rem;
+		padding: 0.5rem 0.25rem;
+		background: transparent;
+		box-shadow: none;
+	}
+
+	@media (width >= 40rem) {
+		.partner-line {
+			grid-template-columns: repeat(3, minmax(0, 1fr));
+		}
+	}
+
+	@media (width >= 64rem) {
+		.partner-line {
+			grid-template-columns: repeat(5, minmax(0, 1fr));
+		}
+	}
+
+	.faq-list-editorial {
+		border: 0;
+		border-radius: 0;
+	}
+
+	.faq-list-editorial .faq-item {
+		padding-inline: 0;
+	}
+
+	.faq-list-editorial .faq-item + .faq-item {
+		border-top: 0;
+	}
+
+	.faq-list-editorial .faq-summary {
+		padding-block: 0.65rem;
+	}
+
+	@media (width < 40rem) {
+		.faq-list-editorial .faq-summary {
+			padding-block: 0.5rem;
+			font-size: 0.875rem;
+		}
+	}
+
+	.faq-list-editorial .faq-a {
+		max-width: var(--measure-evidence);
+		padding-bottom: 0.85rem;
 	}
 
 	.inset-row {
