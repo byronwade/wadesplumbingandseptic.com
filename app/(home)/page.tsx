@@ -49,7 +49,7 @@ export default async function HomePage() {
 	const quoteEmailReady = quoteEmailConfigured()
 
 	return (
-		<main id="main-content">
+		<main className="min-w-0" id="main-content">
 			{/*
 			  Full-bleed film-stage. The twilight redwood photograph spans the
 			  entire first screen. Copy sits in the left column on a directional
@@ -64,7 +64,7 @@ export default async function HomePage() {
 					<HomeHeroMedia />
 				</div>
 
-				<div className="container-shell relative flex flex-1 flex-col justify-between gap-4 pt-5 pb-4 sm:gap-6 sm:pt-8 sm:pb-6 lg:pt-10 lg:pb-7">
+				<div className="container-shell relative flex min-w-0 flex-1 flex-col justify-between gap-4 pt-5 pb-4 sm:gap-6 sm:pt-8 sm:pb-6 lg:pt-10 lg:pb-7">
 					<div className="hero-cinematic-copy">
 						<h1 className="text-on-dark">
 							<span className="spec-label text-primary-bright mb-2.5 block tracking-normal sm:mb-4">
@@ -75,13 +75,13 @@ export default async function HomePage() {
 							</span>
 						</h1>
 
-						<p className="type-lead text-on-dark-muted mt-4 max-w-md sm:mt-6">
+						<p className="type-lead text-on-dark-muted mt-4 max-w-md sm:mt-5">
 							Licensed plumbing and septic for Santa Cruz County homes and
 							businesses. No sales pressure. Flat-rate pricing, quoted on site
 							before work begins.
 						</p>
 
-						<div className="mt-4 grid min-w-0 grid-cols-1 gap-3 min-[22.5rem]:grid-cols-2 sm:mt-7 sm:flex sm:flex-row sm:items-center">
+						<div className="hero-cinematic-actions">
 							<LeadActions
 								actionClassName="w-full sm:w-auto"
 								quoteArrow
@@ -173,7 +173,8 @@ export default async function HomePage() {
 			<ProblemFinder problems={finderProblems} towns={finderTowns} />
 
 			<AnswerFirst
-				className="surface-paper border-0"
+				boxed={false}
+				className="border-0"
 				includeSepticNote
 				place={siteConfig.serviceArea}
 				quoteEmailReady={quoteEmailReady}

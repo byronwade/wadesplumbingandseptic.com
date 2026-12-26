@@ -120,6 +120,22 @@ test("the visible answer-first block matches the plain sentence", () => {
 	assert.doesNotMatch(html, /<\/a>\s+\./)
 })
 
+test("the open homepage passage still names Quick answer near the top", () => {
+	const html = renderToStaticMarkup(
+		createElement(AnswerFirst, {
+			boxed: false,
+			includeSepticNote: true,
+			place: siteConfig.serviceArea,
+			work: "plumbing and septic service",
+		}),
+	)
+	assert.ok(html.includes("Quick answer"), html)
+	assert.ok(html.includes("answer-passage"), html)
+	assert.doesNotMatch(html, /definition-callout/)
+	assert.doesNotMatch(html, /quick-answer-chip/)
+	assert.ok(html.includes("1087260"), html)
+})
+
 test("answer-first keeps the quote link and names email when the form is hidden", () => {
 	const html = renderToStaticMarkup(
 		createElement(AnswerFirst, {

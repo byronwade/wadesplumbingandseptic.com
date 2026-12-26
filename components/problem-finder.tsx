@@ -2,7 +2,7 @@ import type { Route } from "next"
 import Link from "next/link"
 
 import { ArrowRight } from "@/components/icons"
-import { LeadActions } from "@/components/lead-actions"
+import { FreeQuoteButton } from "@/components/free-quote-button"
 import {
 	problemBestFitPath,
 	type FinderProblem,
@@ -11,9 +11,8 @@ import {
 
 /**
  * Homepage symptom list. Each row is a real service-page link so crawlers and
- * phones with JS off still reach the job. Call and Get a Free Quote stay in
- * the first screen of this block. Town lookup is the service-areas map, not a
- * client select that blocked the href.
+ * phones with JS off still reach the job. Quote stays the one primary action
+ * in this scene. Town lookup is the service-areas map, not a client select.
  */
 export function ProblemFinder({
 	problems,
@@ -32,8 +31,7 @@ export function ProblemFinder({
 			className="section-y surface-sand"
 		>
 			<div className="container-shell">
-				<div className="section-head mx-auto max-w-2xl text-center">
-					<p className="spec-label spec-label-center">Quick help</p>
+				<div className="section-head max-w-2xl">
 					<h2 className="type-title" id="problem-finder-title">
 						What&apos;s going on?
 					</h2>
@@ -42,18 +40,15 @@ export function ProblemFinder({
 					</p>
 				</div>
 
-				<div className="mt-[var(--space-block)] grid grid-cols-1 gap-[var(--space-grid)] lg:grid-cols-[3fr_2fr]">
-					<ul
-						className="grid grid-cols-1 gap-[min(0.5rem,8px)] sm:grid-cols-2"
-						role="list"
-					>
+				<div className="mt-[var(--space-block)] grid grid-cols-1 gap-[var(--space-block)] lg:grid-cols-[minmax(0,1fr)_minmax(0,18rem)] lg:gap-16">
+					<ul className="problem-index" role="list">
 						{problems.map((item) => {
 							const best = item.services[0]
 							return (
 								<li key={item.id}>
 									<Link
 										prefetch={false}
-										className="surface-panel problem-link rounded-md"
+										className="problem-link"
 										href={problemBestFitPath(item) as Route}
 									>
 										<span className="min-w-0">
@@ -72,12 +67,12 @@ export function ProblemFinder({
 						})}
 					</ul>
 
-					<div className="surface-panel panel-inset flex flex-col gap-[min(1rem,16px)] rounded-lg">
+					<aside className="problem-note">
 						<p className="text-muted-foreground text-sm">
 							Each symptom opens the service page for that job. Quotes are free.
 							Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM.
 						</p>
-						<p className="text-sm">
+						<p className="mt-4 text-sm">
 							<Link
 								prefetch={false}
 								className="inline-flex min-h-11 items-center font-semibold underline underline-offset-4"
@@ -85,19 +80,12 @@ export function ProblemFinder({
 							>
 								See if we serve your town
 							</Link>
-							<span className="text-muted-foreground">
-								{" "}
-								({towns.length} towns on the map).
-							</span>
 						</p>
-						<div className="mt-auto flex min-w-0 flex-wrap gap-[min(0.5rem,8px)]">
-							<LeadActions
-								actionClassName="w-full sm:w-auto sm:grow"
-								callVariantWhenQuotePrimary="outline"
-								size="lg"
-							/>
-						</div>
-					</div>
+						<p className="text-muted-foreground mt-1 text-sm">
+							All {towns.length} towns are listed with the map below.
+						</p>
+						<FreeQuoteButton className="mt-6 w-full" size="lg" />
+					</aside>
 				</div>
 			</div>
 		</section>
