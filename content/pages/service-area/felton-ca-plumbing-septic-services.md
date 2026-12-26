@@ -1,5 +1,5 @@
 ---
-title: "Plumber in Felton, CA: septic inspection, plumbing"
+title: "Plumber in Felton, CA: Septic Inspection, Plumbing"
 heroTitle: "Plumber in Felton, CA"
 description: >-
   Septic inspection, installation with engineers, and plumbing repair for Felton

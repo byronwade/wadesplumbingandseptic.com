@@ -22,6 +22,7 @@ import {
 	faqPageJsonLd,
 	founderPersonJsonLd,
 	serviceAreaJsonLd,
+	serviceAreaWebPageJsonLd,
 	serviceJsonLd,
 	videoObjectJsonLd,
 	webPageJsonLd,
@@ -123,16 +124,22 @@ export function ContentPage({
 		),
 	]
 
+	const cityName = isServiceArea ? cityNameFromServiceArea(document) : ""
+	const pageEntities = isPost
+		? [articleJsonLd(document)]
+		: isServiceArea
+			? [
+					serviceAreaWebPageJsonLd(document, cityName),
+					serviceAreaJsonLd(document, cityName),
+				]
+			: document.slug === "about-us"
+				? [aboutPageJsonLd(document)]
+				: document.slug === "contact"
+					? [contactPageJsonLd(document)]
+					: [webPageJsonLd(document)]
+
 	const jsonLd = [
-		isPost
-			? articleJsonLd(document)
-			: isServiceArea
-				? serviceAreaJsonLd(document, cityNameFromServiceArea(document))
-				: document.slug === "about-us"
-					? aboutPageJsonLd(document)
-					: document.slug === "contact"
-						? contactPageJsonLd(document)
-						: webPageJsonLd(document),
+		...pageEntities,
 		breadcrumbJsonLd(breadcrumbs),
 		...(faqPairs.length ? [faqPageJsonLd(faqPairs)] : []),
 		...(document.slug === "about-us" ? [founderPersonJsonLd()] : []),
@@ -158,9 +165,7 @@ export function ContentPage({
 		document.slug === "maintenance-guide" ||
 		document.slug === "septic-solutions" ||
 		document.slug.startsWith("compare/")
-	const answerPlace = isServiceArea
-		? cityNameFromServiceArea(document)
-		: siteConfig.serviceArea
+	const answerPlace = isServiceArea ? cityName : siteConfig.serviceArea
 	const confirmAddress = townLocation
 		? coverageDependsOnAddress(townLocation)
 		: false

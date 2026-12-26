@@ -59,7 +59,7 @@ export function YouTubeLiteEmbed({
 						{/* Native img: i.ytimg.com thumbnail, no next/image or third-party JS. */}
 						{/* eslint-disable-next-line @next/next/no-img-element */}
 						<img
-							alt=""
+							alt={`${title} video thumbnail`}
 							className="absolute inset-0 h-full w-full object-cover"
 							decoding="async"
 							fetchPriority={priority ? "high" : "low"}

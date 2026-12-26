@@ -55,6 +55,16 @@ test("every town hub has a unique title and meta description", () => {
 			/\bCA\b/,
 			`${location.slug} title should include CA: ${title}`,
 		)
+		assert.match(
+			title,
+			/: [A-Z]/,
+			`${location.slug} title should Title Case the local intent after the colon: ${title}`,
+		)
+		assert.doesNotMatch(
+			title,
+			/: [a-z]/,
+			`${location.slug} title has lowercase after the colon: ${title}`,
+		)
 		assert.ok(
 			title.toLowerCase().includes(location.name.toLowerCase()),
 			location.slug,

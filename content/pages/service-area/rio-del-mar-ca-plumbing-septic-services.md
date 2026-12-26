@@ -1,5 +1,5 @@
 ---
-title: "Plumber in Rio Del Mar, CA: plumbing, laterals, septic"
+title: "Plumber in Rio Del Mar, CA: Plumbing, Laterals, Septic"
 heroTitle: "Plumber in Rio Del Mar, CA"
 description: >-
   Coastal plumbing, sewer laterals, and septic work for Rio Del Mar homes in

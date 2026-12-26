@@ -44,7 +44,7 @@ export function AnswerFirst({
 			className={cn("surface-paper border-border border-b", className)}
 		>
 			<div className="container-shell py-6 sm:py-8">
-				<div className="definition-callout">
+				<div className="definition-callout speakable-summary">
 					<p className="spec-label">Quick answer</p>
 					<ul className="mt-3 flex flex-wrap gap-[min(0.5rem,8px)]">
 						<li>

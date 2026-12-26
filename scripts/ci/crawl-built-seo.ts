@@ -22,6 +22,7 @@ import { quoteEmailConfigured } from "../../lib/quote-request"
 import {
 	META_DESCRIPTION_MAX,
 	OG_DESCRIPTION_MAX,
+	SPEAKABLE_CSS_SELECTORS,
 	TITLE_MAX,
 	areaServedDriftIssues,
 	offerCatalogDriftIssues,
@@ -31,6 +32,11 @@ import {
 	compareGuidePathnames,
 	compareHub,
 } from "../../lib/compare-guides"
+import {
+	LEAKS_AND_LOGIC_PATH,
+	leaksAndLogicEpisodePath,
+	leaksAndLogicEpisodes,
+} from "../../lib/leaks-and-logic"
 import { listedServicePages } from "../../lib/service-listings"
 import { serviceAreaLocations } from "../../lib/service-areas"
 import { jsonLdBusinessFactIssues } from "./business-facts"
@@ -328,6 +334,42 @@ function isAnswerHub(pathname: string) {
 		pathname === "/contact" ||
 		pathname === "/about-us" ||
 		pathname.startsWith("/compare/")
+	)
+}
+
+function htmlHasCssSelector(html: string, selector: string) {
+	if (selector === "h1.speakable-headline")
+		return /<h1\b[^>]*class="[^"]*\bspeakable-headline\b/.test(html)
+	if (selector === ".speakable-summary")
+		return /class="[^"]*\bspeakable-summary\b/.test(html)
+	return false
+}
+
+function speakableSelectors(value: unknown): string[] {
+	if (!value || typeof value !== "object" || Array.isArray(value)) return []
+	const record = value as JsonLdNode
+	if (!schemaTypes(record["@type"]).includes("SpeakableSpecification"))
+		return []
+	const selectors = record.cssSelector
+	if (Array.isArray(selectors))
+		return selectors.filter(
+			(entry): entry is string => typeof entry === "string",
+		)
+	if (typeof selectors === "string") return [selectors]
+	return []
+}
+
+function needsSpeakable(pathname: string, nodes: JsonLdNode[]) {
+	return (
+		pathname === "/facts" ||
+		pathname === "/about-us" ||
+		pathname === LEAKS_AND_LOGIC_PATH ||
+		pathname === COMPARE_HUB_PATH ||
+		pathname.startsWith("/compare/") ||
+		isServicePage(pathname) ||
+		isTownHub(pathname) ||
+		isCityServicePage(pathname) ||
+		nodes.some((node) => nodeHasType(node, "BlogPosting"))
 	)
 }
 
@@ -1187,7 +1229,8 @@ async function main() {
 		}
 		if (
 			pathname === COMPARE_HUB_PATH ||
-			pathname.startsWith("/service-category/")
+			pathname.startsWith("/service-category/") ||
+			pathname === LEAKS_AND_LOGIC_PATH
 		) {
 			const collection = nodes.find((node) =>
 				nodeHasType(node, "CollectionPage"),
@@ -1238,6 +1281,43 @@ async function main() {
 								)
 						}
 					}
+					if (pathname === LEAKS_AND_LOGIC_PATH) {
+						if (urls.length !== leaksAndLogicEpisodes.length)
+							issues.push(
+								`${pathname}: CollectionPage ItemList has ${urls.length} guides, expected ${leaksAndLogicEpisodes.length}`,
+							)
+						for (const episode of leaksAndLogicEpisodes) {
+							const articleUrl = `${expectedUrl}${leaksAndLogicEpisodePath(episode.slug)}`
+							if (!urls.includes(articleUrl))
+								issues.push(
+									`${pathname}: CollectionPage missing ${leaksAndLogicEpisodePath(episode.slug)}`,
+								)
+							const listed = items.find((entry) => {
+								if (!entry || typeof entry !== "object") return false
+								return String((entry as JsonLdNode).url ?? "") === articleUrl
+							}) as JsonLdNode | undefined
+							const listedItem =
+								listed?.item &&
+								typeof listed.item === "object" &&
+								!Array.isArray(listed.item)
+									? (listed.item as JsonLdNode)
+									: undefined
+							if (jsonLdRefId(listedItem) !== `${articleUrl}#article`)
+								issues.push(
+									`${pathname}: CollectionPage item for ${episode.slug} missing Article @id`,
+								)
+							if (
+								jsonLdRefId(
+									listedItem && "video" in listedItem
+										? listedItem.video
+										: undefined,
+								) !== `${articleUrl}#video`
+							)
+								issues.push(
+									`${pathname}: CollectionPage item for ${episode.slug} missing VideoObject @id`,
+								)
+						}
+					}
 				}
 			}
 		}
@@ -1264,6 +1344,16 @@ async function main() {
 				)
 			)
 				issues.push(`${pathname}: missing founder Person node`)
+		}
+		if (pathname === "/facts") {
+			const factsPage = nodes.find(
+				(node) =>
+					nodeHasType(node, "WebPage") &&
+					typeof node["@id"] === "string" &&
+					node["@id"].endsWith("#webpage"),
+			)
+			if (jsonLdRefId(factsPage?.mainEntity) !== `${expectedUrl}/facts#facts`)
+				issues.push(`${pathname}: WebPage mainEntity is not the facts term set`)
 		}
 		if (
 			pathname === "/facts" ||
@@ -1310,6 +1400,68 @@ async function main() {
 				issues.push(
 					`${pathname}: Service provider ${String(jsonLdProviderId(service))} is not the Plumber @id`,
 				)
+			const webPage = nodes.find(
+				(node) =>
+					nodeHasType(node, "WebPage") &&
+					typeof node["@id"] === "string" &&
+					node["@id"].endsWith("#webpage"),
+			)
+			if (!webPage) issues.push(`${pathname}: missing WebPage`)
+			else {
+				if (webPage["@id"] !== `${expectedUrl}${pathname}#webpage`)
+					issues.push(`${pathname}: WebPage @id ${String(webPage["@id"])}`)
+				if (
+					jsonLdRefId(webPage.mainEntity) !==
+					`${expectedUrl}${pathname}#service`
+				)
+					issues.push(`${pathname}: WebPage mainEntity is not #service`)
+				if (jsonLdRefId(webPage.publisher) !== `${expectedUrl}/#business`)
+					issues.push(`${pathname}: WebPage publisher is not LocalBusiness`)
+				if (jsonLdRefId(webPage.isPartOf) !== `${expectedUrl}/#website`)
+					issues.push(`${pathname}: WebPage isPartOf is not WebSite`)
+				if (isTownHub(pathname)) {
+					const location = serviceAreaLocations.find(
+						(item) => item.href === pathname,
+					)
+					if (
+						location &&
+						jsonLdRefId(webPage.about) !== `${expectedUrl}${location.href}#area`
+					)
+						issues.push(`${pathname}: WebPage about is not the town Place`)
+				} else {
+					const citySlug = pathname.split("/")[2]
+					const location = serviceAreaLocations.find(
+						(item) => item.slug === citySlug,
+					)
+					if (
+						location &&
+						jsonLdRefId(webPage.about) !== `${expectedUrl}${location.href}#area`
+					)
+						issues.push(`${pathname}: WebPage about is not the town Place`)
+				}
+			}
+		}
+		if (needsSpeakable(pathname, nodes)) {
+			const host = nodes.find(
+				(node) => speakableSelectors(node.speakable).length,
+			)
+			if (!host) {
+				issues.push(`${pathname}: missing SpeakableSpecification`)
+			} else {
+				const selectors = speakableSelectors(host.speakable)
+				for (const expected of SPEAKABLE_CSS_SELECTORS) {
+					if (!selectors.includes(expected))
+						issues.push(
+							`${pathname}: speakable missing cssSelector ${expected}`,
+						)
+				}
+				for (const selector of selectors) {
+					if (!htmlHasCssSelector(body, selector))
+						issues.push(
+							`${pathname}: speakable cssSelector ${selector} not in DOM`,
+						)
+				}
+			}
 		}
 
 		const title = pageTitle(body)

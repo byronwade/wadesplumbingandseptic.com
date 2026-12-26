@@ -1,5 +1,5 @@
 ---
-title: "Plumber in Paradise Park, CA: septic, plumbing repair"
+title: "Plumber in Paradise Park, CA: Septic, Plumbing Repair"
 heroTitle: "Plumber in Paradise Park, CA"
 description: >-
   Septic inspection, installation with engineers, and plumbing repair in

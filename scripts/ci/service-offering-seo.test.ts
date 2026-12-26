@@ -111,6 +111,14 @@ test("service offering pages emit a WebPage node linked to #service and #busines
 			{ "@id": `${url}#service` },
 			service.slug,
 		)
+		assert.deepEqual(webPage.publisher, { "@id": businessId }, service.slug)
+		assert.equal(
+			webPage.speakable["@type"],
+			"SpeakableSpecification",
+			service.slug,
+		)
+		assert.ok(webPage.speakable.cssSelector.includes("h1.speakable-headline"))
+		assert.ok(webPage.speakable.cssSelector.includes(".speakable-summary"))
 		assert.equal(
 			webPage.about["@id"],
 			`${siteConfig.url}/#business`,

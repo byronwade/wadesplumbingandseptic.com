@@ -1,5 +1,5 @@
 ---
-title: "Plumber in Los Gatos, CA: selected foothill plumbing"
+title: "Plumber in Los Gatos, CA: Selected Foothill Plumbing"
 heroTitle: "Plumber in Los Gatos, CA"
 description: >-
   Plumbing repair and septic work for selected Los Gatos foothill addresses

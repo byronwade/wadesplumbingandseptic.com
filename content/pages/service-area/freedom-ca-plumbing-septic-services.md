@@ -1,5 +1,5 @@
 ---
-title: "Plumber in Freedom, CA: plumbing, laterals, septic"
+title: "Plumber in Freedom, CA: Plumbing, Laterals, Septic"
 heroTitle: "Plumber in Freedom, CA"
 description: >-
   Pajaro Valley plumbing, sewer laterals, and septic work for Freedom homes in

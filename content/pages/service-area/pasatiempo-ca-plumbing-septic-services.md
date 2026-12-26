@@ -1,5 +1,5 @@
 ---
-title: "Plumber in Pasatiempo, CA: plumbing, laterals, septic"
+title: "Plumber in Pasatiempo, CA: Plumbing, Laterals, Septic"
 heroTitle: "Plumber in Pasatiempo, CA"
 description: >-
   Hillside plumbing, sewer laterals, and septic work for Pasatiempo homes in

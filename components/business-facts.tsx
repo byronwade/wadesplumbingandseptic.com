@@ -70,7 +70,7 @@ export function CompactBusinessFacts({
 	const rest = rows.filter((row) => row.term !== "How to book")
 
 	return (
-		<div className="container-shell py-6">
+		<div className="container-shell speakable-summary py-6">
 			<h2 className="spec-label" id="service-facts-heading">
 				At a glance
 			</h2>
@@ -135,7 +135,7 @@ export function CompanyFacts({
 	return (
 		<section
 			aria-labelledby="company-facts-heading"
-			className="surface-paper border-border border-b"
+			className="surface-paper speakable-summary border-border border-b"
 		>
 			<div className="container-shell py-8 sm:py-10">
 				<h2 className="spec-label" id="company-facts-heading">
