@@ -7,7 +7,7 @@ category: Plumbing
 order: 34
 image: >-
   /images/work/precision-valve-installation.webp
-imageAlt: Outdoor plumbing used while smoke-testing a drain line
+imageAlt: Precision valve installation on a Santa Cruz County plumbing job
 updated: "2026-12-18"
 ---
 

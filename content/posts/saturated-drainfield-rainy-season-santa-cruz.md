@@ -14,7 +14,7 @@ tags:
   - leach field
   - septic permit
 image: /images/work/engineered-retaining-wall.webp
-imageAlt: Completed multi-tank septic system on a backfilled Santa Cruz County lot
+imageAlt: Engineered septic retaining wall and control panel in Santa Cruz County
 ---
 
 Wade's Plumbing & Septic installs septic systems in Santa Cruz County alongside the project's engineer. Wade's does not pump tanks. A saturated drainfield in the rainy season is usually a water problem first: rain and a high water table fill the soil so household wastewater has nowhere to go. Quotes are free.

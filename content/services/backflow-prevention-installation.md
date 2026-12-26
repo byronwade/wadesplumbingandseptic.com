@@ -7,7 +7,7 @@ category: Plumbing
 order: 40
 image: >-
   /images/work/commercial-plumbing-installation.webp
-imageAlt: Backflow prevention piping for a Santa Cruz County property
+imageAlt: Commercial plumbing installation on a Santa Cruz County job
 updated: "2026-12-21"
 ---
 

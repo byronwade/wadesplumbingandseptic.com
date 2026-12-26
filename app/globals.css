@@ -2473,19 +2473,9 @@
 		transition: box-shadow var(--motion-fast) var(--ease-out);
 	}
 
-	.card-media img {
-		transition: transform var(--motion-overlay) var(--ease-out);
-	}
-
 	@media (hover: hover) and (pointer: fine) {
 		.explore-tile:hover {
 			box-shadow: var(--copper-rim);
-		}
-
-		@media (prefers-reduced-motion: no-preference) {
-			.explore-tile:hover .card-media img {
-				transform: scale(1.03);
-			}
 		}
 	}
 

@@ -8,7 +8,7 @@ order: 33
 featured: true
 image: >-
   /images/work/engineered-septic-hero.webp
-imageAlt: Water filtration tank system for a Santa Cruz County home
+imageAlt: Engineered septic installation on a Santa Cruz County hillside
 updated: "2026-12-05"
 ---
 

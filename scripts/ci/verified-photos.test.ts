@@ -3,9 +3,14 @@ import { readdirSync, readFileSync } from "node:fs"
 import path from "node:path"
 import { test } from "node:test"
 
+import matter from "gray-matter"
+
 import {
+	altMatchesVerifiedPhoto,
 	isUnverifiedPhoto,
+	looksLikeStockPhotoAlt,
 	nativePhotoSize,
+	photoAlt,
 	resolveVerifiedPhoto,
 	VERIFIED_PHOTOS,
 } from "../../lib/verified-photos"
@@ -66,6 +71,48 @@ test("small native photos are not used as hero or card fills", () => {
 	})
 	assert.equal(detail, VERIFIED_PHOTOS.completedTanks)
 	assert.deepEqual(nativePhotoSize(detail), { width: 480, height: 360 })
+})
+
+test("verified photos do not keep stock-scene alt text", () => {
+	assert.equal(
+		looksLikeStockPhotoAlt("Warning sign on a wooden post"),
+		true,
+	)
+	assert.equal(
+		altMatchesVerifiedPhoto(
+			VERIFIED_PHOTOS.valve,
+			"Warning sign on a wooden post",
+		),
+		false,
+	)
+	assert.equal(
+		altMatchesVerifiedPhoto(
+			VERIFIED_PHOTOS.valve,
+			photoAlt(VERIFIED_PHOTOS.valve) ?? "",
+		),
+		true,
+	)
+
+	const files = walkMarkdown("content")
+	const markdownImage = /!\[([^\]]*)\]\((\/images\/[^)\s]+)\)/g
+	for (const file of files) {
+		const source = readFileSync(file, "utf8")
+		const { data, content } = matter(source)
+		if (typeof data.image === "string" && typeof data.imageAlt === "string") {
+			assert.equal(
+				altMatchesVerifiedPhoto(data.image, data.imageAlt),
+				true,
+				`${file} featured alt still describes a different photo: ${data.imageAlt}`,
+			)
+		}
+		for (const match of content.matchAll(markdownImage)) {
+			assert.equal(
+				altMatchesVerifiedPhoto(match[2]!, match[1] ?? ""),
+				true,
+				`${file} markdown alt still describes a different photo: ${match[1]}`,
+			)
+		}
+	}
 })
 
 test("committed markdown no longer points at stock, AI, or illustrated photos", () => {

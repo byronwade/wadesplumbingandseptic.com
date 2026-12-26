@@ -18,7 +18,7 @@ imageAlt: Residential drain piping during Santa Cruz County holiday plumbing pre
 
 Holiday gatherings put extra load on toilets, kitchen drains, showers and, on septic, the tank and drainfield. A short check the week before, during office hours, is enough for most [Capitola](/service-area/capitola-ca-plumbing-septic-services) homes. Wade's Plumbing & Septic takes those calls Monday to Friday, 9:00 AM to 5:00 PM.
 
-![Stacked concrete pipes ready for installation](/images/work/precision-valve-installation.webp)
+![Precision valve installation on a Santa Cruz County plumbing job](/images/work/precision-valve-installation.webp)
 
 ## Quick answer
 

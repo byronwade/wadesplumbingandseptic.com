@@ -14,10 +14,10 @@ tags:
   - septic issues in Santa Cruz County
   - toilet keeps running plumbing service
 image: /images/work/precision-valve-installation.webp
-imageAlt: "Bathroom with toilet and sink"
+imageAlt: Precision valve installation on a Santa Cruz County plumbing job
 ---
 
-![Modern dual-flush toilet](/images/work/precision-valve-installation.webp)
+![Precision valve installation on a Santa Cruz County plumbing job](/images/work/precision-valve-installation.webp)
 
 **Quick answer:** A toilet that keeps running is almost always leaking water from the tank into the bowl through a worn flapper, or overfilling into the overflow tube because the fill valve or float is set too high. EPA says a running toilet can waste up to 200 gallons of water a day. Find out which it is with EPA's food coloring test, then replace the flapper, adjust the chain or float, or replace the fill valve. On a septic system, fix it quickly, because that extra water goes straight to your drain field.
 

@@ -18,7 +18,7 @@ tags:
   - plumbing preparation
   - santa cruz county homes
 image: /images/work/water-heater-installation.webp
-imageAlt: Prevent Holiday Plumbing Issues in Santa Cruz County Homes
+imageAlt: Water heater installation on a Santa Cruz County residential job
 ---
 
 ## Quick answer
@@ -35,7 +35,7 @@ Holiday clogs and leaks show up in [Santa Cruz](/service-area/santa-cruz-ca-plum
 
 After guests leave, the [New Year plumbing reset](/new-year-plumbing-reset-santa-cruz-homes) is the follow-up checklist for shutoffs, hoses, the water heater, leaks and septic planning.
 
-![Warning sign on a wooden post](/images/work/water-heater-installation.webp)
+![Water heater installation on a Santa Cruz County residential job](/images/work/water-heater-installation.webp)
 
 ## 1. Washing machine hoses
 

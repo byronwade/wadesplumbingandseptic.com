@@ -17,7 +17,7 @@ tags:
   - prevent pipe freezing
   - plumbing tips santa cruz
 image: /images/work/new-construction-rough-in.webp
-imageAlt: Exposed supply piping during winter plumbing work in Santa Cruz County
+imageAlt: New construction plumbing rough-in in a Santa Cruz County home
 ---
 
 ## Quick answer
@@ -30,7 +30,7 @@ Hard freezes are uncommon along the Santa Cruz County coast, but cold snaps do r
 - On the coldest nights, let cold water trickle from faucets served by exposed pipes.
 - Thaw a frozen pipe with a heating pad, hair dryer or warm towels; call a plumber if you cannot find or reach the frozen section. For why a split can show up where there is no ice, and why the leak waits for the thaw, see [frozen pipes: why they burst where there's no ice](/frozen-pipes-why-they-burst-where-theres-no-ice).
 
-![Plumber installing steel pipes](/images/work/new-construction-rough-in.webp)
+![New construction plumbing rough-in in a Santa Cruz County home](/images/work/new-construction-rough-in.webp)
 
 ## Which pipes freeze first
 

@@ -15,7 +15,7 @@ tags:
   - sewer lateral
 image: >-
   /images/work/precision-valve-installation.webp
-imageAlt: Sewer lateral repair and camera inspection for Santa Cruz County homes
+imageAlt: Precision valve installation on a Santa Cruz County plumbing job
 ---
 
 ![Sewer and drain service equipment](/images/work/drain-cleaning-equipment.webp)

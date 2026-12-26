@@ -15,7 +15,7 @@ tags:
   - plumbing advice
   - plumbing repair
 image: /images/work/precision-valve-installation.webp
-imageAlt: "Plumber brazing a copper pipe fitting held in a chain vise"
+imageAlt: Precision valve installation on a Santa Cruz County plumbing job
 ---
 
 When something goes wrong with your plumbing, the first question is usually whether you can fix it yourself. The answer depends on three things: how much you know, how serious the problem is, and whether the work needs a permit. This guide walks through each one, with the Santa Cruz County permit rules and the California contractor license rules that apply when you hire someone.

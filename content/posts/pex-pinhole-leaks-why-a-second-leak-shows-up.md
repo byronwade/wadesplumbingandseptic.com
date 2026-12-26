@@ -14,7 +14,7 @@ tags:
   - leak detection
   - santa cruz
 image: /images/work/new-construction-rough-in.webp
-imageAlt: New water supply piping roughed in during a residential plumbing project
+imageAlt: New construction plumbing rough-in in a Santa Cruz County home
 video:
   id: UlqhvQU4y0o
   name: Why Hot-Water PEX Leaks Keep Coming Back

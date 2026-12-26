@@ -15,7 +15,7 @@ tags:
   - santa cruz
 image: >-
   /images/work/precision-valve-installation.webp
-imageAlt: Outdoor water pipe and garden plumbing on a residential property
+imageAlt: Precision valve installation on a Santa Cruz County plumbing job
 video:
   id: RYx1hHk6wVM
   name: "Why Is This Brass Thing on Your Hose Bibb?"

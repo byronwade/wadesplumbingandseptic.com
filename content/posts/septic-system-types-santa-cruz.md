@@ -13,7 +13,7 @@ tags:
   - enhanced treatment
 image: >-
   /images/work/commercial-plumbing-installation.webp
-imageAlt: Pressure gauge reading psi and kPa on a red pipe
+imageAlt: Commercial plumbing installation on a Santa Cruz County job
 ---
 
 Every septic system has the same job: hold solids in a tank and return treated water to the soil. What changes from one type to another is how much treatment happens before the water reaches the soil and how it is spread out. In Santa Cruz County, the site's soil, groundwater depth and distance from streams decide which types are allowed.

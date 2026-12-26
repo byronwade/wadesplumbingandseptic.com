@@ -8,7 +8,7 @@ order: 48
 featured: true
 image: >-
   /images/work/engineered-septic-hero.webp
-imageAlt: Outdoor water piping during Santa Cruz County water line repair
+imageAlt: Engineered septic installation on a Santa Cruz County hillside
 updated: "2026-12-19"
 ---
 

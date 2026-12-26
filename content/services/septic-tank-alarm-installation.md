@@ -6,7 +6,7 @@ description: >-
 category: Septic
 order: 12
 image: /images/work/engineered-retaining-wall.webp
-imageAlt: Engineered septic equipment with alarm components in Santa Cruz County
+imageAlt: Engineered septic retaining wall and control panel in Santa Cruz County
 updated: "2026-12-11"
 ---
 

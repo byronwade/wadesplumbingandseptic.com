@@ -12,7 +12,7 @@ tags:
   - water-saving toilets
   - toilet installation
 image: /images/work/water-heater-installation.webp
-imageAlt: One-piece toilet with a top-mounted push-button flush beside a freestanding tub in a remodeled bathroom
+imageAlt: Water heater installation on a Santa Cruz County residential job
 ---
 
 Every new toilet sold in California has to meet the same water limit, so the real choices are how it flushes, how it fits the room and who will use it. This guide covers five common types, the rules that apply in California, and what to measure before you buy.

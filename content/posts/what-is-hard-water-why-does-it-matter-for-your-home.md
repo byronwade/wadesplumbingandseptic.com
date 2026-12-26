@@ -15,7 +15,7 @@ tags:
   - water quality
   - calcium magnesium
 image: /images/work/drain-cleaning-equipment.webp
-imageAlt: "Understanding Hard Water: Impact on Santa Cruz County Homes"
+imageAlt: Drain cleaning equipment on a Santa Cruz County service call
 ---
 
 **Quick answer:** Hard water carries dissolved minerals, mainly calcium and magnesium. USGS classifies water as soft up to 60 mg/L (as calcium carbonate), moderately hard at 61 to 120, hard at 121 to 180, and very hard above 180. It is not a health hazard, but it leaves scale in pipes, fixtures and water heaters and makes soap work less well. Soquel Creek Water District describes its water as hard to very hard. If you treat it with a softener and your home is on septic, the county does not allow softener discharge into the septic system.

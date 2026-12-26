@@ -9,7 +9,7 @@ order: 27
 featured: true
 image: >-
   /images/work/precision-valve-installation.webp
-imageAlt: Bathroom faucet during fixture installation in Santa Cruz County
+imageAlt: Precision valve installation on a Santa Cruz County plumbing job
 updated: "2026-12-21"
 ---
 

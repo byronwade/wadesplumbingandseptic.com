@@ -25,7 +25,7 @@ Most single-drain clogs clear with a plunger, a hand snake or hot water, in that
 
 Start with a plunger on one fixture. Recurring clogs in [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services) or [Watsonville](/service-area/watsonville-ca-plumbing-septic-services) often need [drain cleaning](/service-offerings/drain-cleaning) or [hydro jetting](/service-offerings/hydro-jetting).
 
-![Metal drainpipe](/images/work/drain-cleaning-equipment.webp)
+![Drain cleaning equipment on a Santa Cruz County service call](/images/work/drain-cleaning-equipment.webp)
 
 ## Before you start
 

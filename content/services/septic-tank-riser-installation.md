@@ -7,7 +7,7 @@ category: Septic
 order: 4
 image: >-
   /images/work/advanced-septic-control-panel.webp
-imageAlt: Septic installation equipment for riser work in Santa Cruz County
+imageAlt: Advanced septic control panel and system access points
 updated: "2026-12-11"
 ---
 

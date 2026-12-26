@@ -14,7 +14,7 @@ tags:
   - septic tank destruction
   - sewer lateral
 image: /images/work/engineered-retaining-wall.webp
-imageAlt: Excavation around septic tanks during a Santa Cruz County sanitation project
+imageAlt: Engineered septic retaining wall and control panel in Santa Cruz County
 ---
 
 Connecting a Santa Cruz County house from septic to public sewer is two jobs: a sewer connection the sanitation agency permits, and a septic tank destruction Environmental Health permits. The tank has to be emptied, opened, and filled or removed so it cannot collapse or fill with water later. A county-permitted liquid waste hauler pumps the tank. Wade's Plumbing & Septic does not pump tanks. Wade's can install the building sewer and destroy the abandoned tank to the county procedure. Quotes are free.

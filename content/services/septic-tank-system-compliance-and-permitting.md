@@ -6,7 +6,7 @@ description: >-
 category: Septic
 order: 14
 image: /images/work/engineered-retaining-wall.webp
-imageAlt: Completed multi-tank septic system on a permitted Santa Cruz County job
+imageAlt: Engineered septic retaining wall and control panel in Santa Cruz County
 updated: "2026-12-11"
 ---
 

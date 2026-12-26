@@ -8,7 +8,7 @@ order: 31
 featured: true
 image: >-
   /images/work/precision-valve-installation.webp
-imageAlt: Outdoor water pipe repair on a Santa Cruz County home
+imageAlt: Precision valve installation on a Santa Cruz County plumbing job
 updated: "2026-12-20"
 ---
 

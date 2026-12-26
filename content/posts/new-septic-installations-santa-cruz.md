@@ -12,7 +12,7 @@ tags:
   - septic permits
   - septic regulations
 image: /images/work/engineered-septic-hero.webp
-imageAlt: Illustration of hands drafting a system layout on paper plans at a desk
+imageAlt: Engineered septic installation on a Santa Cruz County hillside
 ---
 
 A new septic system in Santa Cruz County follows a set path: a qualified professional evaluates the site, a design is drawn to county standards, Environmental Health issues a sewage disposal permit, a licensed contractor installs the system, and the county inspects the work. Which rules apply depends on whether the parcel is raw land, has a permitted system that is being replaced, or is adding space or a unit. This post walks through each step. For the installer page, quotes, and conventional versus enhanced systems, see [septic system installation](/service-offerings/septic-system-installation).

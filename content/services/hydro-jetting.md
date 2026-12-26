@@ -10,7 +10,7 @@ order: 32
 featured: true
 image: >-
   /images/work/commercial-plumbing-installation.webp
-imageAlt: Pressure equipment used for hydro jetting Santa Cruz County sewer lines
+imageAlt: Commercial plumbing installation on a Santa Cruz County job
 updated: "2026-12-12"
 ---
 

@@ -8,7 +8,7 @@ order: 41
 featured: true
 image: >-
   /images/work/commercial-plumbing-installation.webp
-imageAlt: Pressure gauge used during plumbing leak detection in Santa Cruz County
+imageAlt: Commercial plumbing installation on a Santa Cruz County job
 updated: "2026-12-18"
 ---
 

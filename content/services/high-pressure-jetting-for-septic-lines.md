@@ -7,7 +7,7 @@ category: Septic
 order: 11
 image: >-
   /images/work/commercial-plumbing-installation.webp
-imageAlt: Pressure equipment used for high-pressure septic line jetting
+imageAlt: Commercial plumbing installation on a Santa Cruz County job
 updated: "2026-12-11"
 ---
 

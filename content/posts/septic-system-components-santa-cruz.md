@@ -14,10 +14,10 @@ tags:
   - septic system components septic service
 image: >-
   /images/work/precision-valve-installation.webp
-imageAlt: Septic system components on a Santa Cruz County property
+imageAlt: Precision valve installation on a Santa Cruz County plumbing job
 ---
 
-![Santa Cruz County engineered septic system](/images/work/advanced-septic-control-panel.webp)
+![Advanced septic control panel and system access points](/images/work/advanced-septic-control-panel.webp)
 
 ## Quick answer
 

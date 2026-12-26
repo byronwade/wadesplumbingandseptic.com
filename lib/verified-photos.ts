@@ -86,6 +86,129 @@ const SMALL_DETAIL_ONLY = new Set<string>([
 	VERIFIED_PHOTOS.byronPortrait,
 ])
 
+export const VERIFIED_PHOTO_ALTS: Record<string, string> = {
+	[VERIFIED_PHOTOS.valve]:
+		"Precision valve installation on a Santa Cruz County plumbing job",
+	[VERIFIED_PHOTOS.commercial]:
+		"Commercial plumbing installation on a Santa Cruz County job",
+	[VERIFIED_PHOTOS.construction]:
+		"New construction plumbing rough-in in a Santa Cruz County home",
+	[VERIFIED_PHOTOS.drain]:
+		"Drain cleaning equipment on a Santa Cruz County service call",
+	[VERIFIED_PHOTOS.waterHeater]:
+		"Water heater installation on a Santa Cruz County residential job",
+	[VERIFIED_PHOTOS.tankless]:
+		"Tankless water heater installation on a residential plumbing wall",
+	[VERIFIED_PHOTOS.septicHero]:
+		"Engineered septic installation on a Santa Cruz County hillside",
+	[VERIFIED_PHOTOS.septicWall]:
+		"Engineered septic retaining wall and control panel in Santa Cruz County",
+	[VERIFIED_PHOTOS.septicPanel]:
+		"Advanced septic control panel and system access points",
+	[VERIFIED_PHOTOS.excavation]:
+		"Multi-tank septic excavation on a Santa Cruz County hillside lot",
+	[VERIFIED_PHOTOS.completedTanks]:
+		"Completed multi-tank septic installation with tank lids at grade",
+	[VERIFIED_PHOTOS.redwoods]:
+		"Coastal redwoods in the Santa Cruz County service area",
+	[VERIFIED_PHOTOS.river]: "River and redwoods in Santa Cruz County",
+	[VERIFIED_PHOTOS.crew]: "Wade's Plumbing & Septic crew",
+	[VERIFIED_PHOTOS.byronWorking]:
+		"Byron Wade on a Santa Cruz County plumbing job",
+	[VERIFIED_PHOTOS.byronPortrait]:
+		"Byron Wade, owner of Wade's Plumbing & Septic",
+	[VERIFIED_PHOTOS.dave]: "Dave on the Wade's Plumbing & Septic crew",
+	[VERIFIED_PHOTOS.drainClearing]:
+		"Drain clearing equipment used on Santa Cruz County service calls",
+	[VERIFIED_PHOTOS.commercialService]:
+		"Commercial plumbing work in Santa Cruz County",
+	[VERIFIED_PHOTOS.waterHeaterService]:
+		"Water heater service on a Santa Cruz County job",
+}
+
+const PHOTO_KEYWORDS: Record<string, string[]> = {
+	[VERIFIED_PHOTOS.valve]: ["valve", "piping", "copper", "supply", "precision"],
+	[VERIFIED_PHOTOS.commercial]: ["commercial"],
+	[VERIFIED_PHOTOS.construction]: ["rough-in", "construction", "rough in"],
+	[VERIFIED_PHOTOS.drain]: ["drain", "jet", "sewer", "camera", "equipment"],
+	[VERIFIED_PHOTOS.waterHeater]: ["water heater"],
+	[VERIFIED_PHOTOS.tankless]: ["tankless"],
+	[VERIFIED_PHOTOS.septicHero]: ["septic", "hillside", "engineered"],
+	[VERIFIED_PHOTOS.septicWall]: ["retaining", "wall"],
+	[VERIFIED_PHOTOS.septicPanel]: ["control panel", "treatment", "access"],
+	[VERIFIED_PHOTOS.excavation]: ["excavation"],
+	[VERIFIED_PHOTOS.completedTanks]: ["tank", "completed", "lid", "backfill"],
+	[VERIFIED_PHOTOS.redwoods]: ["redwood", "coastal", "santa cruz"],
+	[VERIFIED_PHOTOS.river]: ["river", "redwood"],
+	[VERIFIED_PHOTOS.crew]: ["crew", "team"],
+	[VERIFIED_PHOTOS.byronWorking]: ["byron"],
+	[VERIFIED_PHOTOS.byronPortrait]: ["byron"],
+	[VERIFIED_PHOTOS.dave]: ["dave"],
+	[VERIFIED_PHOTOS.drainClearing]: ["drain"],
+	[VERIFIED_PHOTOS.commercialService]: ["commercial"],
+	[VERIFIED_PHOTOS.waterHeaterService]: ["water heater"],
+}
+
+const STOCK_ALT_SNIPPETS = [
+	"warning sign",
+	"wooden post",
+	"dual-flush",
+	"chrome bathroom faucet",
+	"chrome shower faucet",
+	"storm drain covered",
+	"psi and kpa",
+	"radiant floor",
+	"illustration of hands",
+	"exploded diagram",
+	"blue sediment",
+	"one-piece toilet",
+	"fiberglass treatment tank being lowered",
+	"corrugated drainage",
+	"brazing a copper",
+	"tree roots pulled",
+	"freestanding tub",
+	"hazard warning",
+	"weathered drain cover",
+	"metal drainpipe",
+	"stacked concrete pipes",
+	"plumber installing steel pipes",
+	"leaking water pipe",
+	"water flowing from a bathroom faucet",
+	"treated wastewater warning",
+	"outdoor plumbing pipe system",
+	"bathroom with toilet and sink",
+	"bathroom toilet and sink",
+	"san francisco",
+] as const
+
+export function photoAlt(src: string): string | undefined {
+	return VERIFIED_PHOTO_ALTS[stripSizeSuffix(normalizePhotoPath(src))]
+}
+
+export function looksLikeStockPhotoAlt(alt: string) {
+	const hay = alt.trim().toLowerCase()
+	if (!hay) return false
+	return STOCK_ALT_SNIPPETS.some((snippet) => hay.includes(snippet))
+}
+
+export function altMatchesVerifiedPhoto(src: string, alt: string) {
+	const path = stripSizeSuffix(normalizePhotoPath(src))
+	const canonical = VERIFIED_PHOTO_ALTS[path]
+	if (!canonical) return true
+	const trimmed = alt.trim()
+	if (!trimmed) return false
+	if (looksLikeStockPhotoAlt(trimmed)) return false
+	if (
+		path === VERIFIED_PHOTOS.redwoods ||
+		path === VERIFIED_PHOTOS.river
+	) {
+		return trimmed.length >= 24
+	}
+	const keywords = PHOTO_KEYWORDS[path] ?? []
+	const hay = trimmed.toLowerCase()
+	return keywords.some((keyword) => hay.includes(keyword))
+}
+
 const PHOTO_PATH_RE =
 	/\/images\/[A-Za-z0-9_./-]+\.(?:webp|avif|jpe?g|png)/gi
 

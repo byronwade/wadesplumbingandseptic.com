@@ -8,7 +8,7 @@ order: 35
 featured: true
 image: >-
   /images/work/commercial-plumbing-installation.webp
-imageAlt: Outdoor piping and gauges during gas line repair in Santa Cruz County
+imageAlt: Commercial plumbing installation on a Santa Cruz County job
 updated: "2026-12-05"
 ---
 

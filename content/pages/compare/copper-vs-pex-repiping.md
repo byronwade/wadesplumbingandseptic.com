@@ -6,7 +6,7 @@ description: >-
 eyebrow: Compare
 order: 44
 image: /images/work/new-construction-rough-in.webp
-imageAlt: New water supply piping roughed in during a residential plumbing project
+imageAlt: New construction plumbing rough-in in a Santa Cruz County home
 updated: "2026-12-20"
 ---
 

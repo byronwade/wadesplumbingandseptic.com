@@ -14,7 +14,7 @@ tags:
   - septic issues in Santa Cruz County
   - septic system issues
 image: /images/work/engineered-retaining-wall.webp
-imageAlt: Backfilled septic tanks on a Santa Cruz County hillside lot
+imageAlt: Engineered septic retaining wall and control panel in Santa Cruz County
 ---
 
 The CZU Lightning Complex burned in Santa Cruz County in 2020. After a wildfire, the septic tank is usually still underground, but the ground around it may have changed: lids and risers can be damaged, ash and extra runoff can reach the drainfield, and systems with pumps may have lost power. Wade's Plumbing & Septic inspects and installs systems alongside engineers. Wade's does not pump tanks. Quotes are free.

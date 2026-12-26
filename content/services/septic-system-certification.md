@@ -6,7 +6,7 @@ description: >-
 category: Septic
 order: 5
 image: /images/work/advanced-septic-control-panel.webp
-imageAlt: Engineered septic system prepared for Santa Cruz County certification
+imageAlt: Advanced septic control panel and system access points
 updated: "2026-12-11"
 ---
 

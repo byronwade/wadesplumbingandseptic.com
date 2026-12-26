@@ -8,7 +8,7 @@ order: 38
 featured: true
 image: >-
   /images/work/commercial-plumbing-installation.webp
-imageAlt: Outdoor piping and gauges on a Santa Cruz County sump pump installation
+imageAlt: Commercial plumbing installation on a Santa Cruz County job
 updated: "2026-12-05"
 ---
 

@@ -70,7 +70,7 @@ A smell of gas or signs of venting problems need attention right away: leave the
 
 ## Pay attention to drains
 
-![Outdoor plumbing pipe system](/images/work/precision-valve-installation.webp)
+![Precision valve installation on a Santa Cruz County plumbing job](/images/work/precision-valve-installation.webp)
 
 One slow sink is usually a local clog of hair, soap or food. Several slow fixtures at once, gurgling, or water coming up in a tub when a toilet flushes point to a problem farther down the main line.
 

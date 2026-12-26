@@ -13,7 +13,7 @@ tags:
   - leach field
   - rainy season
 image: /images/work/engineered-retaining-wall.webp
-imageAlt: Completed multi-tank septic system on a backfilled Santa Cruz County lot
+imageAlt: Engineered septic retaining wall and control panel in Santa Cruz County
 ---
 
 A groundwater sump pump keeps a basement or crawl space dry. It is not a septic tank pump, and it is not a fix for a failing drainfield. The U.S. EPA's septic-care page says extra water from roof drains, sump pumps, and other rainwater drainage slows or stops treatment in the soil. Santa Cruz County Environmental Health says the same: direct water from land and roof drains away from the leach field. Wade's Plumbing & Septic installs [sump pumps](/service-offerings/sump-pump-installation) and [septic systems](/service-offerings/septic-system-installation) in Santa Cruz County. Wade's does not pump tanks. Quotes are free.

@@ -7,7 +7,7 @@ category: Septic
 order: 3
 image: >-
   /images/work/new-construction-rough-in.webp
-imageAlt: Septic abandonment piping work on a Santa Cruz County lot
+imageAlt: New construction plumbing rough-in in a Santa Cruz County home
 updated: "2026-12-11"
 ---
 

@@ -13,10 +13,10 @@ tags:
   - septic issues in Santa Cruz County
   - pipe leak repair
 image: /images/work/commercial-plumbing-installation.webp
-imageAlt: Outdoor supply piping during a Santa Cruz County leak repair
+imageAlt: Commercial plumbing installation on a Santa Cruz County job
 ---
 
-![Leaking water pipe outdoors](/images/work/precision-valve-installation.webp)
+![Precision valve installation on a Santa Cruz County plumbing job](/images/work/precision-valve-installation.webp)
 
 ## Quick answer
 

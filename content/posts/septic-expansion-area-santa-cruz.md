@@ -14,7 +14,7 @@ tags:
   - owts permit
   - engineered septic
 image: /images/work/engineered-retaining-wall.webp
-imageAlt: Completed multi-tank septic installation with lids at grade on a hillside lot
+imageAlt: Engineered septic retaining wall and control panel in Santa Cruz County
 ---
 
 Santa Cruz County requires a reserved expansion area equal to the size of your leach field so a replacement field can be installed later. You cannot put buildings, sheds, permanent pools, driveways, or parking on that reserve. A qualified professional measures setbacks and draws the design. Wade's Plumbing & Septic installs to that permitted plan. Wade's does not pump tanks. Quotes are free.

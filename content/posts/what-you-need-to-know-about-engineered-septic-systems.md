@@ -91,7 +91,7 @@ Bring your property address, any soil report or county letter you already have, 
 
 ## Septic care after installation
 
-![Treated wastewater warning near waterway](/images/work/advanced-septic-control-panel.webp)
+![Advanced septic control panel and system access points](/images/work/advanced-septic-control-panel.webp)
 
 - Inspect at least annually: pumps, floats, blowers, alarms, and distribution.
 - Empty the tank when the inspection says to. EPA's typical interval is three to five years. Wade's does not pump tanks. Book a licensed liquid waste hauler.

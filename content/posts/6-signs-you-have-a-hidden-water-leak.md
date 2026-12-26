@@ -16,7 +16,7 @@ tags:
   - prevent water damage
   - california plumbing services
 image: /images/work/water-heater-installation.webp
-imageAlt: Detect Hidden Water Leaks in Santa Cruz County Homes
+imageAlt: Water heater installation on a Santa Cruz County residential job
 ---
 
 ## Quick answer
@@ -25,7 +25,7 @@ The fastest way to confirm a hidden leak is the water meter test: turn off every
 
 According to EPA WaterSense, the average household's leaks can waste more than 9,300 gallons of water a year, and about 9 percent of homes have leaks wasting 50 gallons or more per day. Many of those leaks are easy fixes, like a worn toilet flapper or a dripping faucet. The ones hidden in walls, ceilings and under floors are the ones that cause damage.
 
-![Warning sign on a wooden post](/images/work/water-heater-installation.webp)
+![Water heater installation on a Santa Cruz County residential job](/images/work/water-heater-installation.webp)
 
 ## 1. A water bill that climbs without a reason
 

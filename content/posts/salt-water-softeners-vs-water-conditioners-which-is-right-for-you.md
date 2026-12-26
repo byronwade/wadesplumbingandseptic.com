@@ -21,7 +21,7 @@ image: >-
 imageAlt: Water treatment tank system
 ---
 
-![Outdoor plumbing pipe system](/images/work/precision-valve-installation.webp)
+![Precision valve installation on a Santa Cruz County plumbing job](/images/work/precision-valve-installation.webp)
 
 ## Quick answer
 

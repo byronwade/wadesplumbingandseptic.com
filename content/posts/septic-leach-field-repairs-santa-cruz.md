@@ -14,10 +14,10 @@ tags:
   - drainfield
 image: >-
   /images/work/engineered-septic-hero.webp
-imageAlt: Warning sign on a wooden post
+imageAlt: Engineered septic installation on a Santa Cruz County hillside
 ---
 
-![Hazard warning sign](/images/work/advanced-septic-control-panel.webp)
+![Advanced septic control panel and system access points](/images/work/advanced-septic-control-panel.webp)
 
 ## Quick answer
 

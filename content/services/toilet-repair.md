@@ -8,7 +8,7 @@ order: 37
 featured: true
 image: >-
   /images/work/precision-valve-installation.webp
-imageAlt: Bathroom toilet and sink during toilet repair in Santa Cruz County
+imageAlt: Precision valve installation on a Santa Cruz County plumbing job
 updated: "2026-12-05"
 ---
 
