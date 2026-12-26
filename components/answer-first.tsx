@@ -33,7 +33,7 @@ export function AnswerFirst({
 }: AnswerFirstInput & {
 	quoteEmailReady?: boolean
 	className?: string
-	/** Framed well for interior pages. Homepage uses an open editorial passage. */
+	/** Framed well for interior pages. Homepage uses an open editorial passage without the copper rail. The Quick answer label stays visible for crawlers. */
 	boxed?: boolean
 }) {
 	const septic = includeSepticNote
@@ -51,7 +51,7 @@ export function AnswerFirst({
 		>
 			<div className="container-shell py-6 sm:py-8">
 				<div className={boxed ? "definition-callout" : "answer-passage"}>
-					{boxed ? <p className="spec-label">Quick answer</p> : null}
+					<p className="spec-label">Quick answer</p>
 					{boxed ? (
 						<ul className="mt-3 flex flex-wrap gap-[min(0.5rem,8px)]">
 							<li>
@@ -79,12 +79,7 @@ export function AnswerFirst({
 							)}
 						</ul>
 					) : null}
-					<p
-						className={cn(
-							"type-body text-foreground max-w-3xl text-pretty",
-							boxed ? "mt-3" : null,
-						)}
-					>
+					<p className="type-body text-foreground mt-3 max-w-3xl text-pretty">
 						{lead} Quotes are free. Licensed {siteConfig.licenses}. Call{" "}
 						<a className={tapLinkClass} href={siteConfig.phoneHref}>
 							{siteConfig.phone}
