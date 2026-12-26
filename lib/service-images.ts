@@ -6,7 +6,11 @@ export const serviceCategoryImages = {
 	Septic: "/images/work/engineered-septic-hero.webp",
 } as const
 
-export function getServiceImage(category?: string, image?: string, slug?: string) {
+export function getServiceImage(
+	category?: string,
+	image?: string,
+	slug?: string,
+) {
 	return resolveVerifiedPhoto(image, {
 		category,
 		slug,

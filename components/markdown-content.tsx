@@ -15,10 +15,7 @@ import { canonicalTelHref } from "@/lib/contact"
 import { headingAnchor } from "@/lib/heading-anchors"
 import { siteConfig } from "@/lib/site"
 import { cn } from "@/lib/utils"
-import {
-	nativePhotoSize,
-	resolveVerifiedPhoto,
-} from "@/lib/verified-photos"
+import { nativePhotoSize, resolveVerifiedPhoto } from "@/lib/verified-photos"
 
 function MarkdownImage({ src, alt }: { src?: string; alt?: string }) {
 	if (!src) return null
@@ -53,7 +50,11 @@ function MarkdownImage({ src, alt }: { src?: string; alt?: string }) {
 		>
 			<LocalImage
 				alt={alt?.trim() || "Wade's Plumbing & Septic project photo"}
-				className={contain ? "h-auto w-full object-contain" : "h-auto w-full object-cover"}
+				className={
+					contain
+						? "h-auto w-full object-contain"
+						: "h-auto w-full object-cover"
+				}
 				height={height}
 				preferNarrow
 				src={photo}

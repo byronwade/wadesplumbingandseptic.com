@@ -78,7 +78,10 @@ const SEPTIC_LARGE = [
 	VERIFIED_PHOTOS.septicPanel,
 ] as const
 
-const LOCATION_LARGE = [VERIFIED_PHOTOS.redwoods, VERIFIED_PHOTOS.river] as const
+const LOCATION_LARGE = [
+	VERIFIED_PHOTOS.redwoods,
+	VERIFIED_PHOTOS.river,
+] as const
 
 const SMALL_DETAIL_ONLY = new Set<string>([
 	VERIFIED_PHOTOS.excavation,
@@ -198,10 +201,7 @@ export function altMatchesVerifiedPhoto(src: string, alt: string) {
 	const trimmed = alt.trim()
 	if (!trimmed) return false
 	if (looksLikeStockPhotoAlt(trimmed)) return false
-	if (
-		path === VERIFIED_PHOTOS.redwoods ||
-		path === VERIFIED_PHOTOS.river
-	) {
+	if (path === VERIFIED_PHOTOS.redwoods || path === VERIFIED_PHOTOS.river) {
 		return trimmed.length >= 24
 	}
 	const keywords = PHOTO_KEYWORDS[path] ?? []
@@ -209,8 +209,7 @@ export function altMatchesVerifiedPhoto(src: string, alt: string) {
 	return keywords.some((keyword) => hay.includes(keyword))
 }
 
-const PHOTO_PATH_RE =
-	/\/images\/[A-Za-z0-9_./-]+\.(?:webp|avif|jpe?g|png)/gi
+const PHOTO_PATH_RE = /\/images\/[A-Za-z0-9_./-]+\.(?:webp|avif|jpe?g|png)/gi
 
 function normalizePhotoPath(src: string) {
 	const trimmed = src.trim()
@@ -225,7 +224,10 @@ function normalizePhotoPath(src: string) {
 }
 
 function stripSizeSuffix(src: string) {
-	return src.replace(/-(?:640|828|1200|1600|mobile|portrait)(?=\.(?:webp|avif)$)/i, "")
+	return src.replace(
+		/-(?:640|828|1200|1600|mobile|portrait)(?=\.(?:webp|avif)$)/i,
+		"",
+	)
 }
 
 export function nativePhotoSize(src: string): NativePhotoSize | undefined {
@@ -270,7 +272,8 @@ function topicKey(context: PhotoContext) {
 }
 
 function defaultForCategory(context: PhotoContext) {
-	const haystack = `${context.category ?? ""} ${context.slug ?? ""} ${context.title ?? ""}`.toLowerCase()
+	const haystack =
+		`${context.category ?? ""} ${context.slug ?? ""} ${context.title ?? ""}`.toLowerCase()
 	if (/\bseptic|leach|drainfield|perc\b/.test(haystack)) {
 		return pick(SEPTIC_LARGE, topicKey(context))
 	}

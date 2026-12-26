@@ -74,10 +74,7 @@ test("small native photos are not used as hero or card fills", () => {
 })
 
 test("verified photos do not keep stock-scene alt text", () => {
-	assert.equal(
-		looksLikeStockPhotoAlt("Warning sign on a wooden post"),
-		true,
-	)
+	assert.equal(looksLikeStockPhotoAlt("Warning sign on a wooden post"), true)
 	assert.equal(
 		altMatchesVerifiedPhoto(
 			VERIFIED_PHOTOS.valve,
@@ -117,7 +114,10 @@ test("verified photos do not keep stock-scene alt text", () => {
 
 test("committed markdown no longer points at stock, AI, or illustrated photos", () => {
 	const files = walkMarkdown("content")
-	assert.ok(files.length > 80, `expected a full content tree, got ${files.length}`)
+	assert.ok(
+		files.length > 80,
+		`expected a full content tree, got ${files.length}`,
+	)
 	for (const file of files) {
 		const source = readFileSync(file, "utf8")
 		assert.equal(

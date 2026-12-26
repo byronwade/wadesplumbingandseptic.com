@@ -220,9 +220,7 @@ export default async function CityServicePage({
 			<section className="section-y surface-paper" id="local-context">
 				<div className="container-shell">
 					<div className="scene-reveal mx-auto max-w-3xl">
-						<h2 className="type-title">
-							Why this matters in {location.name}
-						</h2>
+						<h2 className="type-title">Why this matters in {location.name}</h2>
 						<p className="type-lead mt-4">{page.localAngle}</p>
 						{page.localDetail ? (
 							<MarkdownContent

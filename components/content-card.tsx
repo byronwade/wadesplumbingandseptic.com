@@ -86,11 +86,7 @@ export function ContentCard({
 		<>
 			<CardHeader className="flex-1 pb-[var(--space-card)]">
 				<CardTitle className="group-hover:text-primary transition-colors">
-					<Link
-						className="tap-link"
-						prefetch={false}
-						href={item.href as Route}
-					>
+					<Link className="tap-link" prefetch={false} href={item.href as Route}>
 						{item.title}
 					</Link>
 				</CardTitle>

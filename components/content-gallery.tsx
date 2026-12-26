@@ -40,7 +40,9 @@ function GalleryPhoto({
 	}
 
 	return (
-		<div className={`bg-muted relative overflow-hidden rounded-lg ${ratioClass}`}>
+		<div
+			className={`bg-muted relative overflow-hidden rounded-lg ${ratioClass}`}
+		>
 			<LocalImage
 				alt={alt}
 				className="object-cover"
@@ -84,7 +86,10 @@ export function ContentGallery({
 						{images.map((image) => (
 							<li className="scene-reveal" key={image.src}>
 								<figure className="card-cinematic">
-									<GalleryPhoto image={image} ratioClass="card-cinematic-media aspect-4/5" />
+									<GalleryPhoto
+										image={image}
+										ratioClass="card-cinematic-media aspect-4/5"
+									/>
 									{image.caption ? (
 										<figcaption className="card-cinematic-caption text-sm font-semibold">
 											{image.caption}
