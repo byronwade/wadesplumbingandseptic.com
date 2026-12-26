@@ -40,7 +40,7 @@ These signs do not prove the tank is full. They can mean a tank part failed, the
 - Visible cracks in the tank, a collapsed structure, or groundwater in the tank
 - A bedroom or ADU addition that outgrows the permitted tank
 
-**Repair** is the usual path when the tank is structurally sound and still the size the county permitted: lids, risers, baffles, inlet and outlet tees, and effluent filters. Santa Cruz County Environmental Health lists replacement of sanitary tees, effluent filters, and lids as minor maintenance that does not require a permit.
+**Repair** is the usual path when the tank is structurally sound and still the size the county permitted: lids, risers, baffles, inlet and outlet tees, and effluent filters. Santa Cruz County Environmental Health lists replacement of sanitary tees, effluent filters, and lids as minor maintenance that does not require a permit. Component repair versus a full conventional or engineered replacement is [septic repair versus replacement](/compare/septic-repair-vs-replacement).
 
 **Replacement** is the path when the tank is cracked, collapsed, leaking, or too small, or when an unpermitted tank has to meet current new-development standards. County Environmental Health treats surfacing effluent, graywater discharge, and plumbing backing up into the house as operational problems of the OWTS, not as proof that a hauler visit will fix it.
 

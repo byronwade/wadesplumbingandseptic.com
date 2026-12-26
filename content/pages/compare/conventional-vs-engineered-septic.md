@@ -74,7 +74,7 @@ After an enhanced or alternative system is in, Santa Cruz County requires the ow
 2. Ask what the county is likely to approve for your APN and proposed bedroom count.
 3. Compare ongoing maintenance (inspections, filters, OSSP contracts), not a price comparison on this page.
 4. If you are buying, get a [septic inspection](/service-offerings/septic-tank-inspection-and-assessment) before you commit to a repair path.
-5. If the existing field is wet, odorous, or backing up after a hauler emptied the tank, start with [drainfield repair](/service-offerings/drainfield-repair-and-replacement) or [leach field repair](/service-offerings/septic-tank-leach-field-repair-and-replacement). A failed field that cannot stay is a permitted replacement with your engineer. See [failed septic engineered replacement](/failed-septic-engineered-replacement-santa-cruz).
+5. If the existing field is wet, odorous, or backing up after a hauler emptied the tank, start with [drainfield repair](/service-offerings/drainfield-repair-and-replacement) or [leach field repair](/service-offerings/septic-tank-leach-field-repair-and-replacement). A failed field that cannot stay is a permitted replacement with your engineer. See [failed septic engineered replacement](/failed-septic-engineered-replacement-santa-cruz). Component repair versus a full replacement is [septic repair versus replacement](/compare/septic-repair-vs-replacement).
 
 Wade's installs both conventional and engineered systems to the permitted plan. County Environmental Health, not a preference for one layout, decides what the parcel can support. Design coordination before construction is [septic tank design and engineering](/service-offerings/septic-tank-design-and-engineering). We explain options in plain language and help you avoid paying for a plan the site cannot support.
 
@@ -132,6 +132,7 @@ Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM (closed Saturday and Sund
 ## Related services
 
 - [All comparison guides](/compare)
+- [Septic repair versus replacement](/compare/septic-repair-vs-replacement)
 - [Engineered septic system installation](/service-offerings/engineered-septic-system-installation)
 - [Septic system installation](/service-offerings/septic-system-installation)
 - [Septic tank design and engineering](/service-offerings/septic-tank-design-and-engineering)

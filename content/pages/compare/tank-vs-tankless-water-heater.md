@@ -12,7 +12,7 @@ updated: "2026-12-20"
 
 A tank water heater stores hot water. A tankless (demand) unit heats water as it flows. Tank is often the simpler replacement when the existing gas, vent, and space already fit a storage unit. Tankless fits when simultaneous hot-water demand is the real problem and the house can supply the gas, vent, or electrical the unit needs. Hard water in Soquel Creek territory leaves scale in a tankless heat exchanger. Outdoor cabinets on the Capitola and Aptos coast sit in salt air. Wade's Plumbing & Septic installs both. Quotes are free.
 
-Coastal garages in [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services), [Capitola](/service-area/capitola-ca-plumbing-septic-services), and [Aptos](/service-area/aptos-ca-plumbing-septic-services), and mountain crawlspaces in [Felton](/service-area/felton-ca-plumbing-septic-services), change how long a tank lasts and where a tankless unit can hang. If the tank itself is leaking, start with [repair versus replace a water heater](/compare/repair-vs-replace-water-heater). Homeowner sizing and hardness detail is in [tankless water heaters in Santa Cruz County](/tankless-water-heater-santa-cruz-homes).
+Coastal garages in [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services), [Capitola](/service-area/capitola-ca-plumbing-septic-services), and [Aptos](/service-area/aptos-ca-plumbing-septic-services), and mountain crawlspaces in [Felton](/service-area/felton-ca-plumbing-septic-services), change how long a tank lasts and where a tankless unit can hang. If the tank itself is leaking, start with [repair versus replace a water heater](/compare/repair-vs-replace-water-heater). Heat pump storage versus gas tankless is [heat pump versus gas tankless](/compare/heat-pump-vs-gas-tankless-water-heater). Homeowner sizing and hardness detail is in [tankless water heaters in Santa Cruz County](/tankless-water-heater-santa-cruz-homes).
 
 ## Quick reference
 
@@ -121,6 +121,7 @@ Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM (closed Saturday and Sund
 ## Related services
 
 - [All comparison guides](/compare)
+- [Heat pump versus gas tankless water heater](/compare/heat-pump-vs-gas-tankless-water-heater)
 - [Water heater installation](/service-offerings/water-heater-installation)
 - [Tankless water heater installation](/service-offerings/tankless-water-heater-installation)
 - [Repair versus replace a water heater](/compare/repair-vs-replace-water-heater)

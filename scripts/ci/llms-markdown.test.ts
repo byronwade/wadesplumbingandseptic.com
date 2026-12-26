@@ -195,8 +195,8 @@ test("markdown copies exist for every sitemap HTML page", async () => {
 	)
 	assert.equal(
 		compareGuidePathnames.length,
-		6,
-		"compare hub should list six guides",
+		8,
+		"compare hub should list eight guides",
 	)
 	for (const pathname of compareGuidePathnames) {
 		assert.ok(

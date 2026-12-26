@@ -1,6 +1,6 @@
 /**
  * Homeowner comparison hub. Shared by the `/compare` route, markdown twin,
- * breadcrumbs, sitemap, and llms files so the six guides cannot drift.
+ * breadcrumbs, sitemap, and llms files so the eight guides cannot drift.
  */
 export const COMPARE_HUB_PATH = "/compare"
 
@@ -14,9 +14,11 @@ export const compareHub = {
 
 export const compareGuidePathnames = [
 	"/compare/conventional-vs-engineered-septic",
+	"/compare/septic-repair-vs-replacement",
 	"/compare/hydro-jetting-vs-snaking",
 	"/compare/repair-vs-replace-water-heater",
 	"/compare/tank-vs-tankless-water-heater",
+	"/compare/heat-pump-vs-gas-tankless-water-heater",
 	"/compare/copper-vs-pex-repiping",
 	"/compare/trenchless-vs-open-trench-sewer-replacement",
 ] as const
