@@ -164,6 +164,33 @@ export const leaksAndLogicEpisodes: readonly LeaksAndLogicEpisode[] = [
 			]),
 		},
 	},
+	{
+		slug: "low-water-pressure-vs-low-flow-gauge-and-bucket",
+		articleTitle: "Low Water Pressure vs. Low Flow: Gauge and Bucket",
+		summary:
+			"A 60 psi gauge reading can still leave a weak shower. Pressure is the push. Flow is the water you feel. Check both with a gauge and a bucket.",
+		video: {
+			id: "4yWOBAXPCeM",
+			name: "Low Water Pressure or Low Flow? How to Tell With a Gauge and a Bucket",
+			description:
+				"The gauge on your hose bib says 60 PSI, and the shower still barely runs. Water pressure and water flow are two different things. Plumber Byron Wade shows where the push comes from, why a thumb on a hose does not make more pressure, a hydrant test where less water gave a higher reading, and how to check your house with a gauge and a bucket.",
+			uploadDate: "2026-12-26T14:00:34+00:00",
+			duration: "PT10M58S",
+			...channelFields,
+			clips: clips([
+				["60 PSI and a weak shower", 0, 39],
+				["Pressure is the push, flow is the water", 39, 145],
+				["Where the push comes from", 145, 294],
+				["Your thumb on the hose", 294, 329],
+				["Less water, higher reading", 329, 371],
+				["What the code asks for at the shower", 371, 439],
+				["When somebody flushes", 439, 495],
+				["What's in the way", 495, 547],
+				["If you're on a well", 547, 587],
+				["How to check your own house", 587, 658],
+			]),
+		},
+	},
 ]
 
 export function leaksAndLogicEpisodePath(slug: string) {

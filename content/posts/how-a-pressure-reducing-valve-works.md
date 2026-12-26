@@ -62,7 +62,7 @@ video:
 
 The water main under your street can run at 150 psi, enough to push water 340 ft straight up. Nothing in your house is supposed to see more than 80. What stands in between has no wires, no battery, and no software: a spring, a sheet of rubber, and an idea from a textile mill in the 1800s.
 
-This page follows plumber Byron Wade's [Leaks & Logic](/leaks-and-logic) walkthrough of a [pressure-reducing valve](/glossary/plumbing/prv). General information only. This is not a diagnosis of your house. Plumbing rules vary by location. For Santa Cruz County house-side pressure checks, see [water pressure problems](/water-pressure-problems-santa-cruz-homes).
+This page follows plumber Byron Wade's [Leaks & Logic](/leaks-and-logic) walkthrough of a [pressure-reducing valve](/glossary/plumbing/prv). General information only. This is not a diagnosis of your house. Plumbing rules vary by location. For Santa Cruz County house-side pressure checks, see [water pressure problems](/water-pressure-problems-santa-cruz-homes). A 60 psi reading with a weak shower is often low flow, not low pressure. That split is in [low water pressure vs. low flow](/low-water-pressure-vs-low-flow-gauge-and-bucket).
 
 ## Quick reference
 

@@ -58,6 +58,7 @@ const newPostSlugs = [
 	"pex-pinhole-leaks-why-a-second-leak-shows-up",
 	"how-a-pressure-reducing-valve-works",
 	"how-a-hose-bibb-vacuum-breaker-works",
+	"low-water-pressure-vs-low-flow-gauge-and-bucket",
 	"san-lorenzo-valley-redwood-roots-septic-sewer",
 	"atmospheric-river-drainfield-saturation-santa-cruz",
 	"capitola-aptos-salt-air-tankless-plumbing",

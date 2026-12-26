@@ -38,7 +38,7 @@ test("every Leaks & Logic episode has a Quick Reference block in markdown", () =
 })
 
 test("facts and hub stacks reuse the episode and county blocks", () => {
-	assert.equal(leaksAndLogicHubQuickFacts.length, 5)
+	assert.equal(leaksAndLogicHubQuickFacts.length, 6)
 	assert.equal(factsPageQuickFacts[0], countySepticQuickFacts)
 	assert.ok(factsPageQuickFacts.includes(pexLeakQuickFacts))
 	assert.ok(factsPageQuickFacts.includes(prvQuickFacts))

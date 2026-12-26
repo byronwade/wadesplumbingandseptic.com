@@ -103,6 +103,35 @@ export const hoseBibbVacuumBreakerQuickFacts: QuickReferenceBlock = {
 	],
 }
 
+export const pressureVsFlowQuickFacts: QuickReferenceBlock = {
+	id: "pressure-vs-flow",
+	heading: "Low pressure vs. low flow: key facts",
+	intro:
+		"From plumber Byron Wade's Leaks & Logic walkthrough of pressure versus flow. General information only, not a diagnosis of your house.",
+	rows: [
+		{
+			term: "Pressure versus flow",
+			detail:
+				"Pressure is the push, measured in pounds per square inch. Flow is how much water actually shows up, measured in gallons per minute. That flow number is what you feel standing in the shower. A hose with the nozzle shut can sit hard at pressure and still put out nothing.",
+		},
+		{
+			term: "Static versus residual",
+			detail:
+				"Static is the reading with nothing flowing. Residual is what is left with water running. Pentair, a well pump maker, calls the no-flow reading deadhead pressure. The code does not judge a fixture by a gauge with everything off. It sets what each fixture has to get while it is running.",
+		},
+		{
+			term: "What the code asks for at the shower",
+			detail:
+				"In the 2021 International Plumbing Code, the shower is 2.5 gallons a minute at a flow pressure of 8 psi while it is running, not 60 on a gauge with everything off. A shower with a pressure-balancing valve needs 20. When static pressure in a building goes over 80 psi, the code wants a pressure-reducing valve. Your city may write its own numbers.",
+		},
+		{
+			term: "Gauge and bucket",
+			detail:
+				"DIY is a hose-bib gauge with everything off, the same gauge with the tub spout open, and a timed bucket at the tub and at the problem fixture. Then clean the aerator and make sure every valve is open all the way. If the faucet is clean and the bucket is still slow, call a licensed plumber to look at the pipe itself.",
+		},
+	],
+}
+
 export const prvQuickFacts: QuickReferenceBlock = {
 	id: "prv",
 	heading: "Pressure-reducing valve: key facts",
@@ -370,6 +399,7 @@ export const episodeQuickFacts: Record<string, QuickReferenceBlock> = {
 	"pex-pinhole-leaks-why-a-second-leak-shows-up": pexLeakQuickFacts,
 	"how-a-pressure-reducing-valve-works": prvQuickFacts,
 	"how-a-hose-bibb-vacuum-breaker-works": hoseBibbVacuumBreakerQuickFacts,
+	"low-water-pressure-vs-low-flow-gauge-and-bucket": pressureVsFlowQuickFacts,
 }
 
 export const compareQuickFacts: Record<string, QuickReferenceBlock> = {
@@ -388,6 +418,7 @@ export const leaksAndLogicHubQuickFacts: readonly QuickReferenceBlock[] = [
 	pexLeakQuickFacts,
 	prvQuickFacts,
 	hoseBibbVacuumBreakerQuickFacts,
+	pressureVsFlowQuickFacts,
 ]
 
 export const factsPageQuickFacts: readonly QuickReferenceBlock[] = [
@@ -397,6 +428,7 @@ export const factsPageQuickFacts: readonly QuickReferenceBlock[] = [
 	pexLeakQuickFacts,
 	prvQuickFacts,
 	hoseBibbVacuumBreakerQuickFacts,
+	pressureVsFlowQuickFacts,
 ]
 
 export function quickFactsMarkdown(block: QuickReferenceBlock) {

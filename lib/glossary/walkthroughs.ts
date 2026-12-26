@@ -11,11 +11,17 @@ import {
  */
 export const plumbingWalkthroughSlugs = {
 	"vacuum-breaker": ["how-a-hose-bibb-vacuum-breaker-works"],
-	"hose-bib": ["how-a-hose-bibb-vacuum-breaker-works"],
+	"hose-bib": [
+		"how-a-hose-bibb-vacuum-breaker-works",
+		"low-water-pressure-vs-low-flow-gauge-and-bucket",
+	],
 	"backflow-preventer": ["how-a-hose-bibb-vacuum-breaker-works"],
 	"cross-connection": ["how-a-hose-bibb-vacuum-breaker-works"],
 	"check-valve": ["how-a-hose-bibb-vacuum-breaker-works"],
-	prv: ["how-a-pressure-reducing-valve-works"],
+	prv: [
+		"how-a-pressure-reducing-valve-works",
+		"low-water-pressure-vs-low-flow-gauge-and-bucket",
+	],
 	"expansion-tank": ["how-a-pressure-reducing-valve-works"],
 	"t-and-p-relief-valve": ["how-a-pressure-reducing-valve-works"],
 	"p-trap": ["why-does-my-sink-smell-like-sewer"],
@@ -25,6 +31,10 @@ export const plumbingWalkthroughSlugs = {
 	"copper-pipe": ["frozen-pipes-why-they-burst-where-theres-no-ice"],
 	"water-line": ["frozen-pipes-why-they-burst-where-theres-no-ice"],
 	"supply-line": ["frozen-pipes-why-they-burst-where-theres-no-ice"],
+	"faucet-aerator": ["low-water-pressure-vs-low-flow-gauge-and-bucket"],
+	"shower-valve": ["low-water-pressure-vs-low-flow-gauge-and-bucket"],
+	"mixing-valve": ["low-water-pressure-vs-low-flow-gauge-and-bucket"],
+	"water-softener": ["low-water-pressure-vs-low-flow-gauge-and-bucket"],
 } as const satisfies Record<string, readonly string[]>
 
 const episodeBySlug = new Map(

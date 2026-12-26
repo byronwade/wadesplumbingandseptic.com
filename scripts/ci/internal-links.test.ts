@@ -634,6 +634,22 @@ test("matching service pages link to Leaks & Logic video guides", () => {
 		],
 		["backflow-prevention-testing.md", "/how-a-hose-bibb-vacuum-breaker-works"],
 		["fixture-installation.md", "/how-a-hose-bibb-vacuum-breaker-works"],
+		[
+			"shower-installation-and-repair.md",
+			"/low-water-pressure-vs-low-flow-gauge-and-bucket",
+		],
+		[
+			"fixture-installation.md",
+			"/low-water-pressure-vs-low-flow-gauge-and-bucket",
+		],
+		[
+			"pipe-repair-and-replacement.md",
+			"/low-water-pressure-vs-low-flow-gauge-and-bucket",
+		],
+		[
+			"water-line-repair-and-installation.md",
+			"/low-water-pressure-vs-low-flow-gauge-and-bucket",
+		],
 	]
 	for (const [file, href] of cases) {
 		const body = markdownBody(path.join(servicesDir, file))

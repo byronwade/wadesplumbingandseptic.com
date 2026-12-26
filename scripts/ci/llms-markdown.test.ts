@@ -324,6 +324,29 @@ test("markdown copies exist for every sitemap HTML page", async () => {
 		vacuumBreakerTerm.body.includes("[How a Hose Bibb Vacuum Breaker Works]("),
 		vacuumBreakerTerm.body,
 	)
+
+	const pressureVsFlowPost = await markdownForPathname(
+		"/low-water-pressure-vs-low-flow-gauge-and-bucket",
+	)
+	assert.ok(pressureVsFlowPost)
+	assert.ok(
+		pressureVsFlowPost.body.includes(
+			"https://www.youtube.com/watch?v=4yWOBAXPCeM",
+		),
+	)
+	assert.ok(pressureVsFlowPost.body.includes("[hose bib]("))
+	assert.ok(pressureVsFlowPost.body.includes("[pressure-reducing valve]("))
+
+	const faucetAeratorTerm = await markdownForPathname(
+		"/glossary/plumbing/faucet-aerator",
+	)
+	assert.ok(faucetAeratorTerm)
+	assert.ok(
+		faucetAeratorTerm.body.includes(
+			"[Low Water Pressure vs. Low Flow: Gauge and Bucket](",
+		),
+		faucetAeratorTerm.body,
+	)
 })
 
 test("llms.txt file lists point at markdown copies", async () => {

@@ -37,7 +37,7 @@ The valve body sits in the wall behind the handle. Inside it, a cartridge (or ol
 - **The diverter will not switch** fully between tub and shower.
 - **Stains, soft drywall or mildew** on the other side of the shower wall, which can mean a leak at the valve.
 
-If every fixture in the house is weak, not just the shower, that is a whole-house pressure problem. See [water pressure problems in Santa Cruz County homes](/water-pressure-problems-santa-cruz-homes).
+If every fixture in the house is weak, not just the shower, that is a whole-house pressure problem. See [water pressure problems in Santa Cruz County homes](/water-pressure-problems-santa-cruz-homes). A 60 psi gauge reading can still leave a weak shower. How to tell pressure from flow, and why a flush drops cold pressure at a distant shower, is in the [Leaks & Logic](/leaks-and-logic) guide [low water pressure vs. low flow](/low-water-pressure-vs-low-flow-gauge-and-bucket).
 
 ## Repair or replace?
 
