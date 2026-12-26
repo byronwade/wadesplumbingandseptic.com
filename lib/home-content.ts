@@ -56,32 +56,54 @@ export const serviceGroups = [
 	},
 ]
 
-export const workGallery = [
+export const craftFeature = {
+	src: "/images/work/engineered-septic-hero.webp",
+	alt: "Engineered septic installation on a Santa Cruz County hillside",
+	caption: "Engineered septic installation",
+} as const
+
+export const craftDetails = [
 	{
 		src: "/images/work/engineered-retaining-wall.webp",
 		alt: "Engineered septic retaining wall and control panel in Santa Cruz County",
-		caption: "Engineered retaining wall and control panel",
-	},
-	{
-		src: "/images/work/multi-tank-excavation.webp",
-		alt: "Multi-tank septic excavation underway on a hillside property",
-		caption: "Multi-tank excavation in progress",
-	},
-	{
-		src: "/images/work/completed-multi-tank.webp",
-		alt: "Completed multi-tank engineered septic installation",
-		caption: "Completed multi-tank installation",
+		caption: "Retaining wall and controls",
 	},
 	{
 		src: "/images/work/advanced-septic-control-panel.webp",
 		alt: "Advanced septic control panel and system access points",
 		caption: "Advanced septic control system",
 	},
+] as const
+
+export const craftCloseups = [
 	{
-		src: "/images/work/precision-valve-installation.webp",
-		alt: "Precision valve installation on a Santa Cruz County plumbing job",
-		caption: "Precision valve installation",
+		src: "/images/work/tankless-water-heater-installation.webp",
+		alt: "Tankless water heater installation on a Santa Cruz County plumbing job",
+		caption: "Tankless water heater installation",
 	},
+	{
+		src: "/images/work/drain-cleaning-equipment.webp",
+		alt: "Drain cleaning equipment on a Santa Cruz County job",
+		caption: "Drain cleaning equipment",
+	},
+] as const
+
+export const crewPhoto = {
+	src: "/images/team/wades-team.webp",
+	alt: "The Wade's Plumbing and Septic crew",
+	caption: "The Wade's crew",
+} as const
+
+export const localAtmosphere = {
+	src: "/images/locations/santa-cruz-redwoods.webp",
+	alt: "Redwood forest in Santa Cruz County",
+	caption: "Santa Cruz County redwoods",
+} as const
+
+export const workGallery = [
+	craftFeature,
+	...craftDetails,
+	...craftCloseups,
 ] as const
 
 export const trustedBrands = [
