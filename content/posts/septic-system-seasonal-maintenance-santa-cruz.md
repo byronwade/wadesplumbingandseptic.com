@@ -13,7 +13,7 @@ tags:
   - septic system care
   - rainy season
 image: >-
-  /images/wordpress/water-pipe-system-in-a-park-with-surrounding-greenery-and-autumn-leaves-7552d7.webp
+  /images/work/precision-valve-installation.webp
 imageAlt: Outdoor pipe fittings and a valve in a concrete pit surrounded by fall leaves
 ---
 

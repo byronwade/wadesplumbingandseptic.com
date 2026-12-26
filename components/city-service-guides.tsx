@@ -16,8 +16,7 @@ export function CityServiceGuides({ pathname }: { pathname: string }) {
 	return (
 		<section className="container-shell section-y">
 			<div className="scene-reveal mx-auto max-w-3xl">
-				<p className="spec-label">Local services</p>
-				<h2 className="type-title mt-3">Services in {cityName}</h2>
+				<h2 className="type-title">Services in {cityName}</h2>
 				<ul className="town-grid mt-6">
 					{links.map((link) => (
 						<li key={link.href}>
@@ -44,8 +43,7 @@ export function ServiceCityLinks({ serviceSlug }: { serviceSlug: string }) {
 	return (
 		<section className="container-shell section-y" id="local-pages">
 			<div className="scene-reveal mx-auto max-w-3xl">
-				<p className="spec-label">Local pages</p>
-				<h2 className="type-title mt-3">{links[0]!.title} near you</h2>
+				<h2 className="type-title">{links[0]!.title} near you</h2>
 				<ul className="town-grid mt-6">
 					{links.map((link) => (
 						<li key={link.href}>

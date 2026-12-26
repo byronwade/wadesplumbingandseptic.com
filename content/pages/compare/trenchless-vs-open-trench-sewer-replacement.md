@@ -6,7 +6,7 @@ description: >-
 eyebrow: Compare
 order: 45
 image: >-
-  /images/wordpress/stacked-concrete-pipes-in-an-outdoor-storage-area-surrounded-by-grass-ebc75f-1.webp
+  /images/work/precision-valve-installation.webp
 imageAlt: Underground piping staged for trenchless sewer replacement
 updated: "2026-12-20"
 ---

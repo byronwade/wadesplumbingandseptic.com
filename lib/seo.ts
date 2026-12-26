@@ -374,7 +374,7 @@ export function localBusinessJsonLd(
 		telephone: siteConfig.phoneE164,
 		email: siteConfig.email,
 		logo: absoluteUrl("/images/brand/wades-mark.webp"),
-		image: absoluteUrl("/images/locations/santa-cruz-plumber.webp"),
+		image: absoluteUrl("/images/locations/santa-cruz-redwoods.webp"),
 		description: siteConfig.description,
 		address: {
 			"@type": "PostalAddress",

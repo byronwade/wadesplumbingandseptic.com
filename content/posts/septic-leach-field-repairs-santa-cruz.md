@@ -13,11 +13,11 @@ tags:
   - septic leach field repair
   - drainfield
 image: >-
-  /images/wordpress/close-up-of-a-triangular-warning-sign-indicating-a-slippery-surface-fixed-to-a-wooden-post-f97ba2.webp
-imageAlt: Warning sign on a wooden post
+  /images/work/engineered-septic-hero.webp
+imageAlt: Engineered septic installation on a Santa Cruz County hillside
 ---
 
-![Hazard warning sign](/images/wordpress/close-up-of-a-warning-sign-against-swimming-due-to-deep-holes-surrounded-by-dry-branches-4f88d9.webp)
+![Advanced septic control panel and system access points](/images/work/advanced-septic-control-panel.webp)
 
 ## Quick answer
 

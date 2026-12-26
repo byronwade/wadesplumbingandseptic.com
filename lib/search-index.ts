@@ -365,7 +365,7 @@ export async function getSearchIndex(): Promise<SearchDocument[]> {
 					description: page.localAngle.slice(0, 158),
 					href: cityServicePath(page.citySlug, page.serviceSlug),
 					category: "City Service",
-					image: "/images/locations/santa-cruz-plumber.webp",
+					image: "/images/locations/santa-cruz-redwoods.webp",
 					keywords: keywordsFromText(
 						page.serviceTitle,
 						location.name,

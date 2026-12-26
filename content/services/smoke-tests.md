@@ -6,8 +6,8 @@ description: >-
 category: Plumbing
 order: 34
 image: >-
-  /images/wordpress/a-detailed-view-of-a-leaking-water-pipe-in-a-lush-green-garden-setting-b8ce2d.webp
-imageAlt: Outdoor plumbing used while smoke-testing a drain line
+  /images/work/precision-valve-installation.webp
+imageAlt: Precision valve installation on a Santa Cruz County plumbing job
 updated: "2026-12-18"
 ---
 

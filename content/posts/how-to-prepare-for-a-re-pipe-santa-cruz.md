@@ -14,7 +14,7 @@ tags:
   - galvanized pipes
   - plumbing permits
 image: /images/work/new-construction-rough-in.webp
-imageAlt: New water supply piping roughed in during a residential plumbing project
+imageAlt: New construction plumbing rough-in in a Santa Cruz County home
 ---
 
 A re-pipe replaces the water supply lines inside the house, not one leaky fitting. You prepare by confirming the pipe material, making access to walls, crawl spaces or the attic, lining up a plumbing permit, and planning for the water to be off while the new lines are installed. Wade's Plumbing & Septic looks at the house on site, explains repair versus re-pipe, and quotes a flat rate before work begins. Quotes are free.

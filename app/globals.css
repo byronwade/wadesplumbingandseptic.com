@@ -448,6 +448,12 @@
 		max-width: 100%;
 	}
 
+	@supports (interpolate-size: allow-keywords) {
+		html {
+			interpolate-size: allow-keywords;
+		}
+	}
+
 	html:has(.on-this-page) {
 		--page-jump-h: 60px;
 		scroll-padding-top: calc(var(--header-h) + var(--page-jump-h) + 0.75rem);
@@ -2304,6 +2310,24 @@
 		line-height: 1.625;
 	}
 
+	@supports (interpolate-size: allow-keywords) {
+		@media (prefers-reduced-motion: no-preference) {
+			.faq-item::details-content,
+			.article-transcript::details-content {
+				height: auto;
+				overflow: hidden;
+				transition:
+					height var(--motion-overlay) var(--ease-out),
+					content-visibility var(--motion-overlay) allow-discrete;
+			}
+
+			.faq-item:not([open])::details-content,
+			.article-transcript:not([open])::details-content {
+				height: 0;
+			}
+		}
+	}
+
 	/* Archive filter chips (desktop). */
 	.chip {
 		display: inline-flex;
@@ -2458,6 +2482,33 @@
 		}
 	}
 
+	.catalog-a:focus-visible {
+		outline: 2px solid var(--ring);
+		outline-offset: 2px;
+	}
+
+	.tap-link {
+		display: inline-flex;
+		align-items: center;
+		min-height: 2.5rem;
+		overflow-wrap: anywhere;
+	}
+
+	.tap-link:focus-visible,
+	.prose a:focus-visible {
+		outline: 2px solid var(--ring);
+		outline-offset: 2px;
+	}
+
+	.prose a[href^="mailto:"],
+	.fact-sheet a[href^="mailto:"],
+	.definition-callout a[href^="mailto:"] {
+		display: inline-flex;
+		align-items: center;
+		min-height: 2.5rem;
+		overflow-wrap: anywhere;
+	}
+
 	.explore-card {
 		display: flex;
 		flex-direction: column;
@@ -2577,9 +2628,10 @@
 	}
 
 	.definition-callout {
-		padding: min(1.25rem, 20px);
+		padding: min(1.5rem, 24px);
 		border-radius: var(--radius-lg);
 		background: var(--sand);
+		box-shadow: inset 0 0 0 1px var(--border);
 	}
 
 	.answer-passage {
@@ -2621,13 +2673,16 @@
 		display: grid;
 		grid-template-columns: 1fr;
 		gap: 0;
+		min-width: 0;
 	}
 
 	.fact-sheet > div {
-		display: grid;
-		grid-template-columns: minmax(7rem, 11rem) minmax(0, 1fr);
-		gap: min(0.75rem, 12px) min(1.25rem, 20px);
+		display: flex;
+		min-width: 0;
+		flex-direction: column;
+		gap: min(0.35rem, 6px);
 		padding-block: min(0.85rem, 14px);
+		overflow-wrap: anywhere;
 		box-shadow: inset 0 1px 0 0 var(--border);
 	}
 
@@ -2637,10 +2692,12 @@
 	}
 
 	.fact-sheet dt {
+		min-width: 0;
 		color: var(--muted-foreground);
 		font-size: 0.75rem;
 		font-weight: 600;
 		letter-spacing: 0.01em;
+		overflow-wrap: anywhere;
 	}
 
 	.fact-sheet dd {
@@ -3342,8 +3399,10 @@
 	}
 
 	.btn-sm {
-		height: 2.25rem;
+		min-height: 2.5rem;
+		height: auto;
 		border-radius: var(--radius-md);
+		padding-block: 0.4rem;
 		padding-inline: 0.75rem;
 		font-size: 0.75rem;
 	}

@@ -13,8 +13,8 @@ tags:
   - environmental health
   - rural real estate
   - owts records
-image: /images/work/completed-multi-tank.webp
-imageAlt: Completed septic installation with tank lids at grade on a Santa Cruz County lot
+image: /images/work/advanced-septic-control-panel.webp
+imageAlt: Advanced septic control panel and system access points
 ---
 
 Before you buy, add a bedroom, or replace a failed field, look up the Santa Cruz County Environmental Health file for the parcel. Issued septic permits, plot plans, drawings, and reports are searchable online. The file shows what the system was permitted for (structures, bedrooms, and square footage) and where the tank and leach field sit. Wade's Plumbing & Septic inspects systems and installs to a permitted plan. Wade's does not pump tanks. Quotes are free.

@@ -12,14 +12,14 @@ tags:
   - plumbing repairs
   - home plumbing
 image: /images/work/new-construction-rough-in.webp
-imageAlt: Plumbing maintenance and repair work in a Santa Cruz County home
+imageAlt: New construction plumbing rough-in in a Santa Cruz County home
 ---
 
 Most plumbing work in a Santa Cruz County home is either catching a small problem early or replacing something that has already worn out. A short routine covers the first. A licensed plumber covers the second when the problem is in the pipes, the water heater, the main line or the septic system.
 
 Use this page as a map. Each topic links to a longer guide.
 
-![Plumber installing steel pipes](/images/wordpress/close-up-of-a-plumbers-hands-installing-steel-pipes-indoors-showcasing-skilled-manual-work-5c43ba.webp)
+![New construction plumbing rough-in in a Santa Cruz County home](/images/work/new-construction-rough-in.webp)
 
 ## Find leaks before they damage the house
 

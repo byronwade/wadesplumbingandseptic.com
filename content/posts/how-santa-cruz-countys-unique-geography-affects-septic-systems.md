@@ -12,8 +12,8 @@ tags:
   - septic site evaluation
   - septic regulations
 image: >-
-  /images/wordpress/a-large-machine-is-in-the-background-behind-a-fence-6b3089.webp
-imageAlt: Corrugated drainage pipe in front of a yellow excavator boom with fall leaves
+  /images/work/advanced-septic-control-panel.webp
+imageAlt: Advanced septic control panel and system access points
 ---
 
 Santa Cruz County packs steep hillsides, creeks, sandy soils, clay soils and a wet winter into a small area. Each of those affects where a septic system can go and what kind of system it needs. The county's sewage disposal ordinance (Chapter 7.38 of the County Code) turns those site conditions into specific rules. This post walks through the ones homeowners run into most.

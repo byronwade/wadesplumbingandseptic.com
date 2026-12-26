@@ -14,7 +14,7 @@ tags:
   - water heater replacement
   - home plumbing solutions
   - hot water issues
-image: /images/wordpress/img-1295-1.webp
+image: /images/work/water-heater-installation.webp
 imageAlt: Water heater in a home
 ---
 

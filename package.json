@@ -47,7 +47,7 @@
 		"ci:built-seo": "tsx scripts/ci/crawl-built-seo.ts",
 		"ci:built-seo-server": "node scripts/ci/run-built-seo-with-server.mjs",
 		"ci:og": "tsx scripts/ci/test-og.ts",
-		"ci:images": "tsx scripts/ci/test-image-delivery.ts",
+		"ci:images": "tsx scripts/ci/test-image-delivery.ts && tsx --test scripts/ci/verified-photos.test.ts",
 		"ci:shell-weight": "tsx scripts/ci/test-shell-weight.ts",
 		"ci:icons": "node scripts/generate-icon-data.mjs --check",
 		"ci:markdown": "tsx --test scripts/ci/markdown-content.test.ts scripts/ci/sanitize-content.test.ts scripts/ci/youtube-lite-embed.test.tsx",
