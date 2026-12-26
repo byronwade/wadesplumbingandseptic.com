@@ -109,6 +109,20 @@ const compareGuidePublishedSentences = new Map<string, readonly string[]>([
 		],
 	],
 	[
+		"/compare/septic-repair-vs-replacement",
+		[
+			"Santa Cruz County Environmental Health lists replacement of sanitary tees, effluent filters, and lids as minor maintenance that does not require a permit.",
+			"Wade's does not pump tanks.",
+		],
+	],
+	[
+		"/compare/heat-pump-vs-gas-tankless-water-heater",
+		[
+			"The 2025 California Plumbing Code section 507.2 requires straps in the upper third and lower third of the tank.",
+			"ENERGY STAR says certified heat pump water heaters use less than half the energy of standard electric models.",
+		],
+	],
+	[
 		"/compare/copper-vs-pex-repiping",
 		[
 			"EPA lists galvanized pipe as a source of lead in drinking water.",

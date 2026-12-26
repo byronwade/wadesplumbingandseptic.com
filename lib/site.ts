@@ -86,6 +86,10 @@ export const resourceNavigation = [
 		label: "Septic System Comparison",
 	},
 	{
+		href: "/compare/septic-repair-vs-replacement",
+		label: "Septic Repair vs Replacement",
+	},
+	{
 		href: "/compare/hydro-jetting-vs-snaking",
 		label: "Hydro Jetting vs Snaking",
 	},
@@ -96,6 +100,10 @@ export const resourceNavigation = [
 	{
 		href: "/compare/tank-vs-tankless-water-heater",
 		label: "Tank vs Tankless Water Heater",
+	},
+	{
+		href: "/compare/heat-pump-vs-gas-tankless-water-heater",
+		label: "Heat Pump vs Gas Tankless",
 	},
 	{
 		href: "/compare/copper-vs-pex-repiping",

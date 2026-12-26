@@ -17,11 +17,11 @@ Wade's Plumbing & Septic installs and replaces tank and tankless water heaters f
 
 A replacement can be a like-for-like tank, a tankless (demand) unit, or another efficient option that fits the house. We install what the gas, electrical, venting, and space will actually support.
 
-- **Tank water heaters** store heated water. They fit most garage and closet installs when the existing connections are sound.
+- **Tank water heaters** store heated water, including heat pump (hybrid) storage units when the space, air, and electrical service can support them. They fit most garage and closet installs when the existing connections are sound. A sealed closet is often the wrong location for a heat pump.
 - **Tankless water heaters** heat water as it flows. They need the right gas or electrical supply and a vent path that matches the unit. See [tankless water heater installation](/service-offerings/tankless-water-heater-installation).
 - **Code items on a replacement** include seismic strapping on tank units, a listed temperature and pressure relief valve, venting for gas units, and an expansion tank when the house is on a closed water system.
 
-If you are deciding whether the tank can still be repaired, start with [repair versus replace a water heater](/compare/repair-vs-replace-water-heater). Tank versus tankless is a separate choice: [tank versus tankless water heater](/compare/tank-vs-tankless-water-heater). Homeowner-safe winter checks are in the [winter plumbing checklist](/winter-plumbing-checklist-santa-cruz-homes).
+If you are deciding whether the tank can still be repaired, start with [repair versus replace a water heater](/compare/repair-vs-replace-water-heater). Tank versus tankless is a separate choice: [tank versus tankless water heater](/compare/tank-vs-tankless-water-heater). Heat pump storage versus gas tankless is [heat pump versus gas tankless](/compare/heat-pump-vs-gas-tankless-water-heater). Homeowner-safe winter checks are in the [winter plumbing checklist](/winter-plumbing-checklist-santa-cruz-homes).
 
 ## When a water heater needs replacement
 

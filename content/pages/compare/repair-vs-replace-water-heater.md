@@ -117,6 +117,7 @@ Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM (closed Saturday and Sund
 - [Water heater installation in Santa Cruz](/service-area/santa-cruz/water-heater-installation)
 - [Should you repair or replace your water heater?](/should-you-repair-or-replace-your-water-heater)
 - [Tank versus tankless water heater](/compare/tank-vs-tankless-water-heater)
+- [Heat pump versus gas tankless water heater](/compare/heat-pump-vs-gas-tankless-water-heater)
 - [Maintenance guide](/maintenance-guide)
 
 Call [831.225.4344](tel:+18312254344) Monday to Friday, 9:00 AM to 5:00 PM, or [Get a Free Quote](/contact#quote).

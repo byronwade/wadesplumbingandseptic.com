@@ -24,6 +24,8 @@ export const freshPagePathnames = [
 	"/compare/tank-vs-tankless-water-heater",
 	"/compare/copper-vs-pex-repiping",
 	"/compare/trenchless-vs-open-trench-sewer-replacement",
+	"/compare/septic-repair-vs-replacement",
+	"/compare/heat-pump-vs-gas-tankless-water-heater",
 ] as const
 
 export const minFreshPageInbound = 2
