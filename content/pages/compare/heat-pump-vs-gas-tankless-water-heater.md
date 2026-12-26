@@ -94,7 +94,7 @@ When the electrical panel, condensate drain, and surrounding air can support a s
 
 ### When does a gas tankless conversion make sense?
 
-When overlapping showers or a tight closet are the real problem, and the house can feed the unit. DOE notes that in most cases the in-house gas line serving a tankless unit will need to be 3/4 inch. A heat pump storage tank is the honest option when gas, vent, or electrical will not support a conversion, or when the space cannot give a heat pump enough air.
+When overlapping showers or a tight closet are the real problem, and the house can feed the unit. DOE notes that in most cases the in-house gas line serving a tankless unit will need to be 3/4 inch. A heat pump storage tank is the honest option when gas, vent, or electrical will not support a conversion and the garage or utility space has enough air. A sealed closet that cannot feed a heat pump is a reason to stay with a conventional tank or look at tankless, not to force a heat pump.
 
 ### Do heat pump water heaters work in Santa Cruz Mountains garages?
 
