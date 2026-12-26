@@ -11,6 +11,10 @@ import {
 	type ContentConversion,
 } from "@/lib/content-conversion"
 import { sanitizeArticleContent } from "@/lib/sanitize-content"
+import {
+	replaceUnverifiedPhotoUrls,
+	resolveVerifiedPhoto,
+} from "@/lib/verified-photos"
 import { parsePostVideo, type PostVideo } from "@/lib/video"
 
 export type Collection = "pages" | "services" | "posts"
@@ -114,6 +118,8 @@ function parseDocument(absolutePath: string, slug: string): ContentDocument {
 		{ title, description, slug, eyebrow },
 	)
 	const sourceModified = gitDayForFile(absolutePath)
+	const category = data.category ? String(data.category) : undefined
+	const photoContext = { category, slug, title }
 
 	return {
 		slug,
@@ -122,20 +128,31 @@ function parseDocument(absolutePath: string, slug: string): ContentDocument {
 			? String(data.heroTitle).trim() || undefined
 			: undefined,
 		description,
-		content: articleContent,
+		content: replaceUnverifiedPhotoUrls(articleContent, {
+			...photoContext,
+			role: "detail",
+		}),
 		conversion,
-		category: data.category ? String(data.category) : undefined,
+		category,
 		date: normalizeDate(data.date),
 		updated: normalizeDate(data.updated),
 		sourceModified,
-		image: data.image ? String(data.image) : undefined,
+		image: data.image
+			? resolveVerifiedPhoto(String(data.image), {
+					...photoContext,
+					role: "hero",
+				})
+			: undefined,
 		imageAlt: data.imageAlt ? String(data.imageAlt) : undefined,
 		eyebrow,
 		order: data.order === undefined ? undefined : Number(data.order),
 		featured: Boolean(data.featured),
 		gallery: Array.isArray(data.gallery)
 			? data.gallery.map((image) => ({
-					src: String(image.src),
+					src: resolveVerifiedPhoto(String(image.src), {
+						...photoContext,
+						role: "detail",
+					}),
 					alt: String(image.alt),
 					width: Number(image.width),
 					height: Number(image.height),

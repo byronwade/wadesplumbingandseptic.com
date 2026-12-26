@@ -6,7 +6,7 @@ description: >-
   background.
 eyebrow: Careers
 image: /images/team/byron-working.webp
-imageAlt: Wade's Plumbing & Septic field team at work
+imageAlt: Byron Wade on a Santa Cruz County plumbing job
 updated: "2026-07-31"
 ---
 

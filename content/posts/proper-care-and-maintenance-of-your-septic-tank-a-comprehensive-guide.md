@@ -12,15 +12,15 @@ tags:
   - santa cruz septic
   - septic system upkeep
 image: >-
-  /images/wordpress/stacked-concrete-pipes-in-an-outdoor-storage-area-surrounded-by-grass-ebc75f.webp
-imageAlt: Concrete pipes used in drain and septic work
+  /images/work/precision-valve-installation.webp
+imageAlt: Precision valve installation on a Santa Cruz County plumbing job
 ---
 
 EPA says a typical household septic system should be inspected by a septic professional at least every three years, and systems with pumps, floats or other mechanical parts more often, generally once a year. Tanks are typically pumped every three to five years. Between visits, the work is mostly habits: keep grease and solids out of the drains, protect the drainfield, and fix leaks so extra water does not flood the field.
 
 This page is the short checklist. The full routine, including Santa Cruz County's water-softener rule, is in our [septic system maintenance guide](/the-complete-guide-to-septic-system-maintenance). Wade's Plumbing & Septic inspects systems and installs replacements alongside engineers. Wade's does not pump tanks.
 
-![Stacked concrete pipes ready for installation](/images/wordpress/stacked-concrete-pipes-in-an-outdoor-storage-area-surrounded-by-grass-ebc75f-1.webp)
+![Precision valve installation on a Santa Cruz County plumbing job](/images/work/precision-valve-installation.webp)
 
 ## What the tank is doing
 

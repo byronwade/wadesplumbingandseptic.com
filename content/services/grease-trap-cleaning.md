@@ -7,7 +7,7 @@ category: Commercial
 order: 22
 featured: true
 image: >-
-  /images/wordpress/industrial-building-facade-with-large-machinery-components-and-pipes-visible-314393.webp
+  /images/work/commercial-plumbing-installation.webp
 imageAlt: Commercial plumbing during grease trap cleaning in Santa Cruz County
 updated: "2026-12-05"
 ---

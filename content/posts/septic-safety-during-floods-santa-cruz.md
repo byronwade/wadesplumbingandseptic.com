@@ -11,8 +11,8 @@ tags:
   - septic safety
   - flooding
   - septic system care
-image: /images/work/completed-multi-tank.webp
-imageAlt: Three green septic tank lids at grade on a backfilled hillside lot below a retaining wall
+image: /images/work/advanced-septic-control-panel.webp
+imageAlt: Advanced septic control panel and system access points
 ---
 
 When floodwater or a high water table saturates the soil, a septic drainfield cannot take water and treat it. Wastewater that goes down the drain then has nowhere to go, and sewage can back up into the house. The U.S. EPA's guidance for flooded septic systems comes down to three points: use the system as little as possible while the ground is saturated, do not open or pump the tank until the soil drains, and have the system checked once the water is gone. For getting ready before the storms, see our [rainy season septic and drain prep guide](/rainy-season-septic-and-drain-prep-santa-cruz).

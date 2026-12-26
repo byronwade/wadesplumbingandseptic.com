@@ -5,8 +5,8 @@ description: >-
   County properties. Call 831.225.4344. Quotes are free.
 category: Septic
 order: 14
-image: /images/work/completed-multi-tank.webp
-imageAlt: Completed multi-tank septic system on a permitted Santa Cruz County job
+image: /images/work/engineered-retaining-wall.webp
+imageAlt: Engineered septic retaining wall and control panel in Santa Cruz County
 updated: "2026-12-11"
 ---
 

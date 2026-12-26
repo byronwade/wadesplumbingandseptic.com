@@ -197,11 +197,11 @@ for (const src of [septicHero, aptosHero, drainHero]) {
 	)
 }
 
-const drainfieldPost = "/images/wordpress/img-2109.webp"
+const drainfieldPost = "/images/work/engineered-septic-hero.webp"
 const drainfieldNarrow = narrowFor(drainfieldPost)
 assert.ok(
 	drainfieldNarrow,
-	"Drain-field blog hero needs a phone-width file so phones skip the original WordPress photo",
+	"Drain-field blog hero needs a phone-width file so phones skip the original",
 )
 assert.ok(existsSync(publicFile(drainfieldNarrow)))
 const drainfieldNarrowAvif = avifFor(drainfieldNarrow)
@@ -236,8 +236,8 @@ assert.match(local, /loading="lazy"/)
 const articleHero = renderToStaticMarkup(
 	createElement(ContentHero, {
 		description: "County reserve rules for a second drainfield.",
-		image: "/images/work/completed-multi-tank.webp",
-		imageAlt: "Completed multi-tank septic installation",
+		image: "/images/work/engineered-septic-hero.webp",
+		imageAlt: "Engineered septic installation on a Santa Cruz County hillside",
 		title: "Septic expansion areas",
 		variant: "article",
 	}),

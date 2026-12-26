@@ -16,7 +16,7 @@ image: /images/services/drain-clearing.webp
 imageAlt: Drain clearing service
 ---
 
-![Metal drainpipe](/images/wordpress/a-metal-drainpipe-set-against-a-red-and-beige-striped-textured-wall-352284.webp)
+![Drain cleaning equipment on a Santa Cruz County service call](/images/work/drain-cleaning-equipment.webp)
 
 **Quick answer:** If one sink, tub or shower drains slowly, the blockage is usually close to that fixture: hair, soap scum, grease or a dirty stopper. Clean the stopper, then try a plunger or a hand snake. If several drains are slow at once, the toilet gurgles when a sink drains, or water backs up into the lowest fixture, the problem is further down, in the main line or the septic system, and needs a plumber. Skip chemical drain openers; EPA advises homes on septic to avoid them.
 

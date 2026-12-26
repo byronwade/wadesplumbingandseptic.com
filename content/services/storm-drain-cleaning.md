@@ -6,7 +6,7 @@ description: >-
 category: Plumbing
 order: 29
 image: >-
-  /images/wordpress/close-up-photo-of-a-weathered-drain-cover-embossed-with-san-francisco-showcasing-urban-texture-and-detail-725488.webp
+  /images/work/drain-cleaning-equipment.webp
 imageAlt: Storm drain cover during debris clearing in Santa Cruz County
 updated: "2026-12-11"
 ---

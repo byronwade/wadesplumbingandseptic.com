@@ -7,7 +7,7 @@ category: Plumbing
 order: 44
 featured: true
 image: >-
-  /images/wordpress/close-up-of-a-storm-drain-covered-with-leaves-and-debris-during-rainfall-5ed9d8.webp
+  /images/work/drain-cleaning-equipment.webp
 imageAlt: Outdoor drain during a Santa Cruz County drain line inspection
 updated: "2026-12-05"
 ---

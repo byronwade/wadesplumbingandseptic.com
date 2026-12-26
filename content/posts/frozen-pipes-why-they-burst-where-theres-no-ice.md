@@ -13,7 +13,7 @@ tags:
   - winter plumbing
   - santa cruz
 image: /images/work/new-construction-rough-in.webp
-imageAlt: Exposed residential supply piping during a plumbing project
+imageAlt: New construction plumbing rough-in in a Santa Cruz County home
 video:
   id: 6vpSebms0B0
   name: "Frozen Pipes: Why They Burst Where There's No Ice, and Leak After the Thaw"

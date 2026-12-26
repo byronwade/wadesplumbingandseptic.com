@@ -7,8 +7,8 @@ category: Plumbing
 order: 45
 featured: true
 image: >-
-  /images/wordpress/water-pipe-system-in-a-park-with-surrounding-greenery-and-autumn-leaves-7552d7.webp
-imageAlt: Kitchen plumbing during garbage disposal installation
+  /images/work/precision-valve-installation.webp
+imageAlt: Precision valve installation on a Santa Cruz County plumbing job
 updated: "2026-12-05"
 ---
 

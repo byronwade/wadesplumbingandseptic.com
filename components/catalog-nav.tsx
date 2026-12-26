@@ -50,7 +50,6 @@ export function CatalogNav({
 	return (
 		<nav aria-label={ariaLabel} className="container-shell section-y-tight">
 			<div className="section-head scene-reveal mb-6 max-w-2xl">
-				<p className="spec-label">Full catalog</p>
 				<h2 className="type-title">{title}</h2>
 				<p className="type-lead">{lead}</p>
 			</div>

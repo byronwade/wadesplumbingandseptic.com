@@ -11,7 +11,7 @@ tags:
   - thanksgiving
   - septic
   - kitchen drains
-image: /images/wordpress/detailed-image-of-a-chrome-sink-drain-showcasing-water-droplets-and-a-metallic-finish-6a140e.webp
+image: /images/work/drain-cleaning-equipment.webp
 imageAlt: Kitchen sink drain ready for holiday cooking
 ---
 

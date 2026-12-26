@@ -6,7 +6,7 @@ description: >-
   conventional gravity system. Installed with your engineer. Quotes are free.
 category: Septic
 order: 1
-image: /images/work/completed-multi-tank.webp
+image: /images/work/engineered-septic-hero.webp
 imageAlt: Completed multi-tank engineered septic installation on a hillside
 featured: true
 updated: "2026-12-04"

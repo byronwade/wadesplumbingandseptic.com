@@ -12,7 +12,7 @@ tags:
   - water filtration santa cruz plumbing service
   - private well
 image: /images/work/tankless-water-heater-installation.webp
-imageAlt: Whole-home water filtration equipment for a Santa Cruz County house
+imageAlt: Tankless water heater installation on a residential plumbing wall
 ---
 
 ![Precision plumbing valve installation](/images/work/precision-valve-installation.webp)

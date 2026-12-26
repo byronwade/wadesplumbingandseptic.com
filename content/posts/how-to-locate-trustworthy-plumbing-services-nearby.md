@@ -14,8 +14,8 @@ tags:
   - contractor license
   - local plumbers
 image: >-
-  /images/wordpress/close-up-of-a-storm-drain-covered-with-leaves-and-debris-during-rainfall-5ed9d8.webp
-imageAlt: Storm drain covered with debris
+  /images/work/drain-cleaning-equipment.webp
+imageAlt: Drain cleaning equipment on a Santa Cruz County service call
 ---
 
 Choosing a plumber is easier when you know what to check. In California, the Contractors State License Board (CSLB) publishes a short list of steps for hiring any contractor, and nearly all of them apply to plumbing. This checklist puts those steps in order, with notes on what they mean for plumbing and septic work in Santa Cruz County.

@@ -5,8 +5,8 @@ description: >-
   property transfers and permits. Call 831.225.4344. Quotes are free.
 category: Septic
 order: 5
-image: /images/wordpress/ai-engineered-septic-systems-santa-cruz-county-e7ee4c.webp
-imageAlt: Engineered septic system prepared for Santa Cruz County certification
+image: /images/work/advanced-septic-control-panel.webp
+imageAlt: Advanced septic control panel and system access points
 updated: "2026-12-11"
 ---
 

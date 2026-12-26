@@ -6,7 +6,7 @@ description: >-
 category: Septic
 order: 19
 featured: true
-image: /images/work/multi-tank-excavation.webp
+image: /images/work/engineered-septic-hero.webp
 imageAlt: Multi-tank septic excavation for a Santa Cruz County system upgrade
 updated: "2026-12-05"
 ---
