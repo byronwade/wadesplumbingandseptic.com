@@ -335,6 +335,64 @@ export const copperVsPexRepipingQuickFacts: QuickReferenceBlock = {
 	],
 }
 
+export const septicRepairVsReplacementQuickFacts: QuickReferenceBlock = {
+	id: "septic-repair-vs-replacement",
+	heading: "Quick reference",
+	intro:
+		"When a Santa Cruz County septic part can be repaired, and when the county path is a full conventional or engineered replacement. Wade's installs to the permitted plan. Wade's does not pump tanks.",
+	rows: [
+		{
+			term: "When repair fits",
+			detail:
+				"The tank is structurally sound and still the size the county permitted, and the failure is a part: a baffle or sanitary tee, lid, riser, effluent filter, distribution box, effluent pump, or the sewer line from the house to the tank. Santa Cruz County Environmental Health lists replacement of sanitary tees, effluent filters, and lids as minor maintenance that does not require a permit.",
+		},
+		{
+			term: "When replacement fits",
+			detail:
+				"The tank is cracked, collapsed, leaking, or too small; the drainfield can no longer accept effluent; the house no longer matches the permitted bedroom count or structures; or there is no permitted OWTS on file. Steep San Lorenzo Valley lots and nitrate concern areas often cannot reuse a conventional gravity field. The designer and County Environmental Health decide what the parcel can support.",
+		},
+		{
+			term: "What Wade's inspects first",
+			detail:
+				"Access, lids, risers, baffles, the inlet and outlet, the sewer-to-tank line, the distribution box, and whether the field can still accept effluent. Perc tests and a new design come from your engineer when the county requires them. Wade's reviews the site with that engineer, flags access and plumbing constraints, and installs to the permitted plan. Wade's does not design the system and does not pump tanks.",
+		},
+		{
+			term: "Free on-site quote",
+			detail:
+				"Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM (closed Saturday and Sunday), or email support@wadesinc.io. Quotes are free. Flat-rate pricing, quoted on site before work begins. Have the street address, bedroom count, any county letter or pumping report, and your engineer's name if you already have one.",
+		},
+	],
+}
+
+export const heatPumpVsGasTanklessWaterHeaterQuickFacts: QuickReferenceBlock = {
+	id: "heat-pump-vs-gas-tankless-water-heater",
+	heading: "Quick reference",
+	intro:
+		"When a heat pump storage water heater is enough for a Santa Cruz County home, and when a gas tankless conversion is the path. Space, air, fuel supply, and water quality matter more than the label on the old unit.",
+	rows: [
+		{
+			term: "When a heat pump fits",
+			detail:
+				"The house can give the unit a dedicated electrical circuit, a condensate drain, and enough surrounding air, usually in a garage rather than a sealed closet. Heat pump units are storage tanks, so they still need seismic strapping and, on a closed system, an expansion tank. ENERGY STAR says certified heat pump water heaters use less than half the energy of standard electric models. That comparison is to electric resistance, not to gas tankless.",
+		},
+		{
+			term: "When gas tankless fits",
+			detail:
+				"Simultaneous showers or a tight closet make demand heating worth a look, and the house can feed the unit. DOE's Building America guideline notes that in most cases the in-house gas line serving a tankless unit will need to be 3/4 inch. Outdoor cabinets on the Capitola, Aptos, and Live Oak coast sit in salt air.",
+		},
+		{
+			term: "What Wade's inspects first",
+			detail:
+				"Fuel type, vent path, gas meter and pipe size or electrical panel, cold-water supply, where the unit will sit, ambient air and clearance, condensate handling, and whether the house is on a closed water system. We say whether a heat pump tank or a gas tankless conversion is honest for that layout before the old heater comes out.",
+		},
+		{
+			term: "Free on-site quote",
+			detail:
+				"Call 831.225.4344 Monday to Friday, 9:00 AM to 5:00 PM (closed Saturday and Sunday), or email support@wadesinc.io. Quotes are free. Flat-rate pricing, quoted on site before work begins. Have the street address, fuel type, and photos of the unit and the area around it if it is safe to take them.",
+		},
+	],
+}
+
 export const trenchlessVsOpenTrenchSewerQuickFacts: QuickReferenceBlock = {
 	id: "trenchless-vs-open-trench-sewer-replacement",
 	heading: "Quick reference",
@@ -374,9 +432,12 @@ export const episodeQuickFacts: Record<string, QuickReferenceBlock> = {
 
 export const compareQuickFacts: Record<string, QuickReferenceBlock> = {
 	"conventional-vs-engineered-septic": conventionalVsEngineeredQuickFacts,
+	"septic-repair-vs-replacement": septicRepairVsReplacementQuickFacts,
 	"hydro-jetting-vs-snaking": hydroJettingVsSnakingQuickFacts,
 	"repair-vs-replace-water-heater": repairVsReplaceWaterHeaterQuickFacts,
 	"tank-vs-tankless-water-heater": tankVsTanklessWaterHeaterQuickFacts,
+	"heat-pump-vs-gas-tankless-water-heater":
+		heatPumpVsGasTanklessWaterHeaterQuickFacts,
 	"copper-vs-pex-repiping": copperVsPexRepipingQuickFacts,
 	"trenchless-vs-open-trench-sewer-replacement":
 		trenchlessVsOpenTrenchSewerQuickFacts,

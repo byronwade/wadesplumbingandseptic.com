@@ -56,8 +56,9 @@ export default async function CompareHubPage() {
 						</h2>
 						<p className="type-lead">
 							These guides help Santa Cruz County homeowners weigh two common
-							paths: septic system type, drain clearing, water heater repair or
-							replacement, tank versus tankless, copper versus PEX, and
+							paths: septic system type, septic repair versus replacement, drain
+							clearing, water heater repair or replacement, tank versus
+							tankless, heat pump versus gas tankless, copper versus PEX, and
 							trenchless versus open trench sewer work. Each page stays inside
 							confirmed facts. Quotes are free. Wade&apos;s does not pump tanks.
 						</p>

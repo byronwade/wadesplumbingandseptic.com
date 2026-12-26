@@ -17,7 +17,7 @@ Utilities, manufacturers, air-quality districts, and local programs periodically
 Potential programs may cover:
 
 - High-efficiency tank and tankless water heaters
-- Heat-pump water heaters
+- Heat-pump water heaters. Heat pump storage versus gas tankless is [heat pump versus gas tankless](/compare/heat-pump-vs-gas-tankless-water-heater)
 - Water-saving toilets and fixtures
 - Hot-water recirculation controls
 - Leak detection and automatic shutoff equipment
