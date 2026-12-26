@@ -15,11 +15,11 @@ tags:
   - septic technology upgrades
   - santa cruz septic guide
   - septic system changes
-image: /images/wordpress/image-1.webp
+image: /images/work/advanced-septic-control-panel.webp
 imageAlt: Advanced septic treatment tank on a Santa Cruz County hillside lot
 featured: true
 gallery:
-  - src: /images/wordpress/image.webp
+  - src: /images/work/advanced-septic-control-panel.webp
     alt: "Advanced septic treatment tank on a Santa Cruz County hillside lot"
     width: 1024
     height: 768
@@ -29,7 +29,7 @@ A new or replacement septic system in unincorporated Santa Cruz County is design
 
 Santa Cruz LAFCO has reported that on the order of 22,000 to 24,000 rural homes in the county are served by septic systems ([Santa Cruz LAFCO](https://santacruzlafco.org/wp-content/uploads/2018/07/4a4-CSA-12-Review.pdf)). This guide covers why enhanced treatment is common here, how permitting and sale inspections work, and two treatment units you will see on local designs: MicroSepTec EnviroServer and Orenco AdvanTex. For the step by step install path, start with [new septic installations in Santa Cruz County](/new-septic-installations-santa-cruz). Wade's Plumbing & Septic installs systems alongside the project's engineer. Wade's does not pump tanks.
 
-![Engineered septic systems in Santa Cruz County](/images/wordpress/ai-engineered-septic-systems-santa-cruz-county-612317.webp)
+![Engineered septic systems in Santa Cruz County](/images/work/advanced-septic-control-panel.webp)
 
 ## Why new systems are common here
 

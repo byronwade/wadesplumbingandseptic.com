@@ -14,7 +14,7 @@ tags:
   - plumbing permits
   - plumbing advice
   - plumbing repair
-image: /images/wordpress/img-1669.webp
+image: /images/work/precision-valve-installation.webp
 imageAlt: "Plumber brazing a copper pipe fitting held in a chain vise"
 ---
 

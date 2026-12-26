@@ -30,7 +30,7 @@ Hard freezes are uncommon along the Santa Cruz County coast, but cold snaps do r
 - On the coldest nights, let cold water trickle from faucets served by exposed pipes.
 - Thaw a frozen pipe with a heating pad, hair dryer or warm towels; call a plumber if you cannot find or reach the frozen section. For why a split can show up where there is no ice, and why the leak waits for the thaw, see [frozen pipes: why they burst where there's no ice](/frozen-pipes-why-they-burst-where-theres-no-ice).
 
-![Plumber installing steel pipes](/images/wordpress/close-up-of-a-plumbers-hands-installing-steel-pipes-indoors-showcasing-skilled-manual-work-5c43ba.webp)
+![Plumber installing steel pipes](/images/work/new-construction-rough-in.webp)
 
 ## Which pipes freeze first
 

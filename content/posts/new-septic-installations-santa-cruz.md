@@ -11,7 +11,7 @@ tags:
   - new septic installations
   - septic permits
   - septic regulations
-image: /images/wordpress/ai-engineered-septic-systems-santa-cruz-county-e7ee4c.webp
+image: /images/work/engineered-septic-hero.webp
 imageAlt: Illustration of hands drafting a system layout on paper plans at a desk
 ---
 

@@ -11,7 +11,7 @@ tags:
   - whole-house filtration
   - water softener maintenance
   - hard water
-image: /images/wordpress/img-1206.webp
+image: /images/work/drain-cleaning-equipment.webp
 imageAlt: Whole house water treatment system with a blue sediment prefilter and two stainless steel tanks on a shingled exterior wall
 ---
 

@@ -208,7 +208,7 @@ export async function buildSitemapEntries(): Promise<MetadataRoute.Sitemap> {
 		priority: 1,
 		changeFrequency: "weekly",
 		lastModified: newestContent,
-		images: absoluteImages("/images/locations/santa-cruz-plumber.webp"),
+		images: absoluteImages("/images/team/byron-working.webp"),
 	})
 
 	upsertEntry(entries, {

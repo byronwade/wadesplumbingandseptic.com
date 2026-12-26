@@ -19,7 +19,7 @@ Most plumbing work in a Santa Cruz County home is either catching a small proble
 
 Use this page as a map. Each topic links to a longer guide.
 
-![Plumber installing steel pipes](/images/wordpress/close-up-of-a-plumbers-hands-installing-steel-pipes-indoors-showcasing-skilled-manual-work-5c43ba.webp)
+![Plumber installing steel pipes](/images/work/new-construction-rough-in.webp)
 
 ## Find leaks before they damage the house
 

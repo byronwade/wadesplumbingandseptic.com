@@ -7,7 +7,7 @@ category: Plumbing
 order: 47
 featured: true
 image: >-
-  /images/wordpress/a-detailed-view-of-a-sleek-chrome-shower-faucet-in-a-clean-bathroom-setting-7921d7.webp
+  /images/work/precision-valve-installation.webp
 imageAlt: Bathroom shower faucet during shower installation and repair
 updated: "2026-12-05"
 ---

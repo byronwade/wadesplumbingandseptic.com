@@ -6,7 +6,7 @@ description: >-
 category: Septic
 order: 3
 image: >-
-  /images/wordpress/close-up-of-a-plumbers-hands-installing-steel-pipes-indoors-showcasing-skilled-manual-work-5c43ba.webp
+  /images/work/new-construction-rough-in.webp
 imageAlt: Septic abandonment piping work on a Santa Cruz County lot
 updated: "2026-12-11"
 ---

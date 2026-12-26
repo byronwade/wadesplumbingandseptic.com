@@ -9,7 +9,7 @@ category: Plumbing
 order: 32
 featured: true
 image: >-
-  /images/wordpress/close-up-view-of-an-industrial-plumbing-system-featuring-a-pressure-gauge-and-steel-pipes-040c6c.webp
+  /images/work/commercial-plumbing-installation.webp
 imageAlt: Pressure equipment used for hydro jetting Santa Cruz County sewer lines
 updated: "2026-12-12"
 ---

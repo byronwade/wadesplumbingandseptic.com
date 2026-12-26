@@ -5,7 +5,7 @@ description: >-
   Santa Cruz County. Call 831.225.4344. Quotes are free.
 category: Septic
 order: 12
-image: /images/wordpress/ai-engineered-septic-systems-santa-cruz-county-612317.webp
+image: /images/work/engineered-retaining-wall.webp
 imageAlt: Engineered septic equipment with alarm components in Santa Cruz County
 updated: "2026-12-11"
 ---

@@ -12,7 +12,7 @@ tags:
   - septic system types
   - enhanced treatment
 image: >-
-  /images/wordpress/detailed-view-of-a-pressure-gauge-attached-to-a-red-industrial-pipe-measuring-psi-and-kpa-fab4a1-3.webp
+  /images/work/commercial-plumbing-installation.webp
 imageAlt: Pressure gauge reading psi and kPa on a red pipe
 ---
 

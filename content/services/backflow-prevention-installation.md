@@ -6,7 +6,7 @@ description: >-
 category: Plumbing
 order: 40
 image: >-
-  /images/wordpress/close-up-view-of-an-industrial-plumbing-system-featuring-a-pressure-gauge-and-steel-pipes-040c6c.webp
+  /images/work/commercial-plumbing-installation.webp
 imageAlt: Backflow prevention piping for a Santa Cruz County property
 updated: "2026-12-21"
 ---

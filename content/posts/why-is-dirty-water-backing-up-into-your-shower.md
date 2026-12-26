@@ -16,7 +16,7 @@ tags:
   - main sewer line
   - shower drainage
   - blocked drain repair
-image: /images/wordpress/img-0073.webp
+image: /images/work/precision-valve-installation.webp
 imageAlt: Tree roots pulled from an exposed sewer line next to a drain cleaning machine
 ---
 
@@ -24,7 +24,7 @@ imageAlt: Tree roots pulled from an exposed sewer line next to a drain cleaning 
 
 A shower that fills with dirty water when a toilet flushes is a main-line or vent problem in [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services) and [Capitola](/service-area/capitola-ca-plumbing-septic-services) homes. See [drain cleaning](/service-offerings/drain-cleaning) and [sewer camera inspection](/service-offerings/sewer-camera-inspection).
 
-![Chrome bathroom faucet](/images/wordpress/a-detailed-view-of-a-sleek-chrome-shower-faucet-in-a-clean-bathroom-setting-7921d7.webp)
+![Chrome bathroom faucet](/images/work/precision-valve-installation.webp)
 
 ## Why the shower is where it shows up
 

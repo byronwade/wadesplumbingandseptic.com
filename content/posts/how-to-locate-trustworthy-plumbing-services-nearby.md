@@ -14,7 +14,7 @@ tags:
   - contractor license
   - local plumbers
 image: >-
-  /images/wordpress/close-up-of-a-storm-drain-covered-with-leaves-and-debris-during-rainfall-5ed9d8.webp
+  /images/work/drain-cleaning-equipment.webp
 imageAlt: Storm drain covered with debris
 ---
 

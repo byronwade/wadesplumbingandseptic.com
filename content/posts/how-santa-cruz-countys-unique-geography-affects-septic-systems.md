@@ -12,7 +12,7 @@ tags:
   - septic site evaluation
   - septic regulations
 image: >-
-  /images/wordpress/a-large-machine-is-in-the-background-behind-a-fence-6b3089.webp
+  /images/work/advanced-septic-control-panel.webp
 imageAlt: Corrugated drainage pipe in front of a yellow excavator boom with fall leaves
 ---
 

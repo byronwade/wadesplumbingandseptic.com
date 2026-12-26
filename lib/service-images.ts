@@ -1,14 +1,15 @@
+import { resolveVerifiedPhoto } from "@/lib/verified-photos"
+
 export const serviceCategoryImages = {
-	Plumbing: "/images/services/drain-clearing.webp",
-	Commercial: "/images/services/commercial-plumbing.webp",
+	Plumbing: "/images/work/precision-valve-installation.webp",
+	Commercial: "/images/work/commercial-plumbing-installation.webp",
 	Septic: "/images/work/engineered-septic-hero.webp",
 } as const
 
-export function getServiceImage(category?: string, image?: string) {
-	if (image) return image
-
-	return (
-		serviceCategoryImages[category as keyof typeof serviceCategoryImages] ??
-		"/images/work/precision-valve-installation.webp"
-	)
+export function getServiceImage(category?: string, image?: string, slug?: string) {
+	return resolveVerifiedPhoto(image, {
+		category,
+		slug,
+		role: "hero",
+	})
 }

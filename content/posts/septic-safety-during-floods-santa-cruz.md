@@ -11,7 +11,7 @@ tags:
   - septic safety
   - flooding
   - septic system care
-image: /images/work/completed-multi-tank.webp
+image: /images/work/advanced-septic-control-panel.webp
 imageAlt: Three green septic tank lids at grade on a backfilled hillside lot below a retaining wall
 ---
 

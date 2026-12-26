@@ -17,7 +17,7 @@ tags:
   - wade's plumbing tips
   - toilet repair santa cruz
   - flange replacement guide
-image: /images/wordpress/cozy-rustic-bathroom-with-wooden-design-featuring-toilet-and-sink-under-warm-natural-light-053d81.webp
+image: /images/work/precision-valve-installation.webp
 imageAlt: "Bathroom with toilet and sink"
 ---
 
@@ -25,7 +25,7 @@ imageAlt: "Bathroom with toilet and sink"
 
 A rocking toilet in [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services) or [Capitola](/service-area/capitola-ca-plumbing-septic-services) is often the flange, not the wax ring alone. See [toilet repair](/service-offerings/toilet-repair) when the pipe or subfloor is damaged.
 
-![Modern dual-flush toilet](/images/wordpress/close-up-of-a-modern-dual-flush-toilet-with-a-chrome-button-highlighting-clean-and-contemporary-design-1847bb.webp)
+![Modern dual-flush toilet](/images/work/precision-valve-installation.webp)
 
 ## What a toilet flange does
 

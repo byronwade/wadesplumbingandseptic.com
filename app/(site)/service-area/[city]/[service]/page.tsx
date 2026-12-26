@@ -70,7 +70,8 @@ export async function generateMetadata({
 	const serviceDoc = await getDocument("services", service)
 	const image = getServiceImage(
 		serviceDoc?.category,
-		serviceDoc?.image ?? "/images/locations/santa-cruz-plumber.webp",
+		serviceDoc?.image ?? "/images/locations/santa-cruz-redwoods.webp",
+		service,
 	)
 	return buildPageMetadata({
 		title: `${page.serviceTitle} in ${location.name}, CA`,
@@ -95,7 +96,8 @@ export default async function CityServicePage({
 	const serviceDoc = await getDocument("services", service)
 	const image = getServiceImage(
 		serviceDoc?.category,
-		serviceDoc?.image ?? "/images/locations/santa-cruz-plumber.webp",
+		serviceDoc?.image ?? "/images/locations/santa-cruz-redwoods.webp",
+		service,
 	)
 	const nearby = getNearbyCityLocations(page.nearbySlugs)
 	const serviceHref = `/service-offerings/${service}` as Route
@@ -218,8 +220,7 @@ export default async function CityServicePage({
 			<section className="section-y surface-paper" id="local-context">
 				<div className="container-shell">
 					<div className="scene-reveal mx-auto max-w-3xl">
-						<p className="spec-label">Local context</p>
-						<h2 className="type-title mt-3">
+						<h2 className="type-title">
 							Why this matters in {location.name}
 						</h2>
 						<p className="type-lead mt-4">{page.localAngle}</p>
@@ -250,8 +251,7 @@ export default async function CityServicePage({
 			>
 				<div className="container-shell section-y">
 					<div className="mx-auto max-w-3xl">
-						<p className="spec-label">Common local issues</p>
-						<h2 className="type-title mt-3">
+						<h2 className="type-title">
 							What {location.name} homeowners call about
 						</h2>
 						<ul className="mt-[var(--space-block)] grid">
@@ -278,8 +278,7 @@ export default async function CityServicePage({
 
 			<section className="container-shell section-y" id="service-details">
 				<div className="mx-auto max-w-3xl">
-					<p className="spec-label">Service details</p>
-					<h2 className="type-title mt-3">What the job includes</h2>
+					<h2 className="type-title">What the job includes</h2>
 					<p className="type-lead mt-4">
 						This {location.name} page covers local conditions for{" "}
 						{page.serviceTitle.toLowerCase()}. For the full county-wide scope,
@@ -325,8 +324,7 @@ export default async function CityServicePage({
 				<section className="surface-sunken border-border border-y" id="faq">
 					<div className="container-shell section-y">
 						<div className="mx-auto max-w-3xl">
-							<p className="spec-label">FAQ</p>
-							<h2 className="type-title mt-3">Quick answers</h2>
+							<h2 className="type-title">Quick answers</h2>
 							<dl className="mt-[var(--space-block)] grid min-w-0 gap-6">
 								{faqs.map((item) => (
 									<div className="min-w-0" key={item.question}>
@@ -345,8 +343,7 @@ export default async function CityServicePage({
 			{page.sources?.length ? (
 				<section className="container-shell section-y">
 					<div className="mx-auto max-w-3xl">
-						<p className="spec-label">Citations</p>
-						<h2 className="type-title mt-3">Sources</h2>
+						<h2 className="type-title">Sources</h2>
 						<ul className="type-body text-muted-foreground mt-6 grid gap-2">
 							{page.sources.map((source) => (
 								<li key={source.href}>
@@ -369,8 +366,7 @@ export default async function CityServicePage({
 			{nearby.length ? (
 				<section className="container-shell section-y">
 					<div className="mx-auto max-w-3xl">
-						<p className="spec-label">Nearby</p>
-						<h2 className="type-title mt-3">Other cities we serve</h2>
+						<h2 className="type-title">Other cities we serve</h2>
 						<ul className="mt-6 flex flex-wrap gap-[min(0.75rem,12px)]">
 							{nearby.map((item) => (
 								<li className="max-w-full min-w-0" key={item.slug}>

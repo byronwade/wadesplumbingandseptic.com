@@ -13,7 +13,7 @@ tags:
   - environmental health
   - rural real estate
   - owts records
-image: /images/work/completed-multi-tank.webp
+image: /images/work/advanced-septic-control-panel.webp
 imageAlt: Completed septic installation with tank lids at grade on a Santa Cruz County lot
 ---
 

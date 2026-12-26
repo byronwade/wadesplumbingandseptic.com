@@ -12,7 +12,7 @@ tags:
   - rainy season
   - septic
   - santa cruz county
-image: /images/work/completed-multi-tank.webp
+image: /images/work/engineered-septic-hero.webp
 imageAlt: Completed multi-tank septic system after backfill on a Santa Cruz County drainfield
 ---
 

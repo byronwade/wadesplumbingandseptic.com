@@ -6,7 +6,7 @@ description: >-
   Corralitos homes. Call 831.225.4344. Quotes are free.
 eyebrow: "Corralitos, CA"
 order: 50
-image: /images/locations/santa-cruz-plumber.webp
+image: /images/locations/river-and-redwoods.webp
 imageAlt: Corralitos orchard and hillside countryside in Santa Cruz County
 updated: "2026-12-18"
 ---

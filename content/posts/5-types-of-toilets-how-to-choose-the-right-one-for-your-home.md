@@ -11,7 +11,7 @@ tags:
   - toilet selection
   - water-saving toilets
   - toilet installation
-image: /images/wordpress/img-1315.webp
+image: /images/work/water-heater-installation.webp
 imageAlt: One-piece toilet with a top-mounted push-button flush beside a freestanding tub in a remodeled bathroom
 ---
 

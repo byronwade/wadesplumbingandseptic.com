@@ -13,7 +13,7 @@ tags:
   - sewer connection
   - septic tank destruction
   - sewer lateral
-image: /images/work/multi-tank-excavation.webp
+image: /images/work/engineered-retaining-wall.webp
 imageAlt: Excavation around septic tanks during a Santa Cruz County sanitation project
 ---
 

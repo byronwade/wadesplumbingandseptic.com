@@ -12,7 +12,7 @@ tags:
   - plumbing terms
   - septic glossary
   - homeowner plumbing guide
-image: /images/wordpress/img-1852.webp
+image: /images/work/new-construction-rough-in.webp
 imageAlt: Radiant floor heating tubing laid in grooved floor panels in a room with ocean views
 ---
 

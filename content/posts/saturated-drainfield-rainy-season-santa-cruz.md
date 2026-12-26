@@ -13,7 +13,7 @@ tags:
   - drainfield
   - leach field
   - septic permit
-image: /images/work/completed-multi-tank.webp
+image: /images/work/engineered-retaining-wall.webp
 imageAlt: Completed multi-tank septic system on a backfilled Santa Cruz County lot
 ---
 

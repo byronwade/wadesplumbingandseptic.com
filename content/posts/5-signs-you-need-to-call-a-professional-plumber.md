@@ -13,7 +13,7 @@ tags:
   - hidden leaks
   - main line clog
   - plumbing signs
-image: /images/wordpress/close-up-of-a-triangular-warning-sign-indicating-a-slippery-surface-fixed-to-a-wooden-post-f97ba2.webp
+image: /images/work/precision-valve-installation.webp
 imageAlt: "Warning sign on a wooden post"
 ---
 

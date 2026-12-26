@@ -11,7 +11,7 @@ tags:
   - rainy season
   - septic
   - drainfield
-image: /images/work/completed-multi-tank.webp
+image: /images/work/engineered-retaining-wall.webp
 imageAlt: Completed multi-tank septic system ready for the wet season
 ---
 

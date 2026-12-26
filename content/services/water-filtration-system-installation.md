@@ -7,7 +7,7 @@ category: Plumbing
 order: 33
 featured: true
 image: >-
-  /images/wordpress/four-beige-tanks-in-an-outdoor-water-treatment-setup-with-blue-piping-195954.webp
+  /images/work/engineered-septic-hero.webp
 imageAlt: Water filtration tank system for a Santa Cruz County home
 updated: "2026-12-05"
 ---

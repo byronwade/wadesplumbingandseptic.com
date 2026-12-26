@@ -27,7 +27,7 @@ The planning checklist below covers parcel records, site evaluation, design, per
 
 ## What makes these systems different
 
-![Advanced septic system design](/images/wordpress/ai-engineered-septic-systems-santa-cruz-county-e7ee4c.webp)
+![Advanced septic system design](/images/work/engineered-septic-hero.webp)
 
 An [engineered septic system](/service-offerings/engineered-septic-system-installation) is a customized onsite wastewater treatment system that uses extra treatment beyond a standard septic tank and leach field. These systems are required or chosen where a conventional system would not work: poor soil, high water table, small lot, or steep slopes.
 
@@ -91,7 +91,7 @@ Bring your property address, any soil report or county letter you already have, 
 
 ## Septic care after installation
 
-![Treated wastewater warning near waterway](/images/wordpress/reflective-lake-scene-with-warning-sign-about-treated-wastewater-near-mountainous-landscape-67a3c8.webp)
+![Treated wastewater warning near waterway](/images/work/advanced-septic-control-panel.webp)
 
 - Inspect at least annually: pumps, floats, blowers, alarms, and distribution.
 - Empty the tank when the inspection says to. EPA's typical interval is three to five years. Wade's does not pump tanks. Book a licensed liquid waste hauler.

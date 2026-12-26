@@ -11,7 +11,7 @@ tags:
   - septic tank maintenance
   - septic tank lifespan
   - septic system care
-image: /images/wordpress/imagejpeg-0-1.webp
+image: /images/work/engineered-retaining-wall.webp
 imageAlt: Green fiberglass treatment tank being lowered into an excavation on a wooded hillside lot
 ---
 

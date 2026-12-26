@@ -15,7 +15,7 @@ tags:
   - santa cruz plumbing
   - bathroom plumbing repair
   - shower pressure issues
-image: /images/wordpress/img-1840-1.webp
+image: /images/work/water-heater-installation.webp
 imageAlt: Exploded diagram of a shower valve showing the cartridge, valve body, diverter and handle
 ---
 
@@ -23,7 +23,7 @@ imageAlt: Exploded diagram of a shower valve showing the cartridge, valve body, 
 
 Shower valve work is a frequent remodel item in [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services) and [Capitola](/service-area/capitola-ca-plumbing-septic-services). See [shower installation and repair](/service-offerings/shower-installation-and-repair) and [fixture installation](/service-offerings/fixture-installation).
 
-![Chrome shower faucet](/images/wordpress/a-detailed-view-of-a-sleek-chrome-shower-faucet-in-a-clean-bathroom-setting-7921d7.webp)
+![Chrome shower faucet](/images/work/precision-valve-installation.webp)
 
 ## What a shower valve does
 

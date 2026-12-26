@@ -25,7 +25,7 @@ Septic warning signs rarely fix themselves. Slow drains, gurgling, sewage odors 
 
 Sale-time pumping rules hit [Felton](/service-area/felton-ca-plumbing-septic-services) and [Ben Lomond](/service-area/ben-lomond-ca-plumbing-septic-services) sellers the same as the rest of the county. The emptying and the 250 gallon flow test come from a registered hauler. Wade's [inspects](/service-offerings/septic-tank-inspection-and-assessment) and [quotes repair or replacement](/service-offerings/septic-tank-repair-and-replacement). Wade's does not pump tanks.
 
-![Weathered drain cover](/images/wordpress/close-up-photo-of-a-weathered-drain-cover-embossed-with-san-francisco-showcasing-urban-texture-and-detail-725488.webp)
+![Weathered drain cover](/images/work/drain-cleaning-equipment.webp)
 
 ## The warning signs
 

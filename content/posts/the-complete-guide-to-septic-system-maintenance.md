@@ -22,7 +22,7 @@ imageAlt: Engineered septic system access points
 
 EPA says a typical household septic system should be inspected by a septic professional at least every three years, and systems with pumps, floats or other mechanical parts more often, generally once a year. Tanks are typically pumped every three to five years. Between visits, the job is mostly habits: use water efficiently, flush only human waste and toilet paper, keep grease and chemicals out of the drains, and protect the drainfield. In Santa Cruz County, water softener and drinking water filter discharge must not go to the septic system at all.
 
-![Storm drain covered with debris](/images/wordpress/close-up-of-a-storm-drain-covered-with-leaves-and-debris-during-rainfall-5ed9d8.webp)
+![Storm drain covered with debris](/images/work/drain-cleaning-equipment.webp)
 
 ## How a septic system works
 

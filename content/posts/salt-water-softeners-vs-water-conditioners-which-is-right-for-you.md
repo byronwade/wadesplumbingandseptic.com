@@ -17,11 +17,11 @@ tags:
   - water treatment
   - septic
 image: >-
-  /images/wordpress/four-beige-tanks-in-an-outdoor-water-treatment-setup-with-blue-piping-195954.webp
+  /images/work/advanced-septic-control-panel.webp
 imageAlt: Water treatment tank system
 ---
 
-![Outdoor plumbing pipe system](/images/wordpress/water-pipe-system-in-a-park-with-surrounding-greenery-and-autumn-leaves-7552d7.webp)
+![Outdoor plumbing pipe system](/images/work/precision-valve-installation.webp)
 
 ## Quick answer
 

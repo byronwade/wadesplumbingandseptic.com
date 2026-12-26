@@ -13,7 +13,7 @@ tags:
   - water heater maintenance
   - sewer lateral
   - septic inspection
-image: /images/wordpress/img-0503.webp
+image: /images/work/water-heater-installation.webp
 imageAlt: New pressure regulator and shutoff valve on a copper water line outside a house
 ---
 

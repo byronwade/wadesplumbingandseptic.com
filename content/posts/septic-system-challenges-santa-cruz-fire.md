@@ -13,7 +13,7 @@ tags:
   - plumbing
   - septic issues in Santa Cruz County
   - septic system issues
-image: /images/work/completed-multi-tank.webp
+image: /images/work/engineered-retaining-wall.webp
 imageAlt: Backfilled septic tanks on a Santa Cruz County hillside lot
 ---
 

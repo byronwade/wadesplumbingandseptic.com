@@ -13,11 +13,11 @@ tags:
   - septic leach field repair
   - drainfield
 image: >-
-  /images/wordpress/close-up-of-a-triangular-warning-sign-indicating-a-slippery-surface-fixed-to-a-wooden-post-f97ba2.webp
+  /images/work/engineered-septic-hero.webp
 imageAlt: Warning sign on a wooden post
 ---
 
-![Hazard warning sign](/images/wordpress/close-up-of-a-warning-sign-against-swimming-due-to-deep-holes-surrounded-by-dry-branches-4f88d9.webp)
+![Hazard warning sign](/images/work/advanced-septic-control-panel.webp)
 
 ## Quick answer
 

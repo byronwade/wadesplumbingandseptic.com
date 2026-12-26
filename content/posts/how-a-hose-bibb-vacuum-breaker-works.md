@@ -14,7 +14,7 @@ tags:
   - backflow
   - santa cruz
 image: >-
-  /images/wordpress/a-detailed-view-of-a-leaking-water-pipe-in-a-lush-green-garden-setting-b8ce2d.webp
+  /images/work/precision-valve-installation.webp
 imageAlt: Outdoor water pipe and garden plumbing on a residential property
 video:
   id: RYx1hHk6wVM

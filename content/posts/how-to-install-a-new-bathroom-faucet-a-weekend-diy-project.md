@@ -14,7 +14,7 @@ tags:
   - faucet replacement guide
   - plumbing tools and materials
   - bathroom upgrade ideas
-image: /images/wordpress/a-detailed-view-of-a-sleek-chrome-shower-faucet-in-a-clean-bathroom-setting-7921d7.webp
+image: /images/work/precision-valve-installation.webp
 imageAlt: "Chrome bathroom faucet"
 ---
 
@@ -22,7 +22,7 @@ Replacing a bathroom faucet is one of the more approachable plumbing projects in
 
 A faucet swap is a common weekend job in [Santa Cruz](/service-area/santa-cruz-ca-plumbing-septic-services) and [Aptos](/service-area/aptos-ca-plumbing-septic-services). Call for [fixture installation](/service-offerings/fixture-installation) when the shutoffs will not close or the supply lines are corroded.
 
-![Water flowing from a bathroom faucet](/images/wordpress/close-up-of-water-flowing-from-a-faucet-into-a-bathroom-sink-8aeca7.webp)
+![Water flowing from a bathroom faucet](/images/work/precision-valve-installation.webp)
 
 ## Choose a faucet that fits
 

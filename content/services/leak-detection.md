@@ -7,7 +7,7 @@ category: Plumbing
 order: 41
 featured: true
 image: >-
-  /images/wordpress/detailed-view-of-a-pressure-gauge-attached-to-a-red-industrial-pipe-measuring-psi-and-kpa-fab4a1.webp
+  /images/work/commercial-plumbing-installation.webp
 imageAlt: Pressure gauge used during plumbing leak detection in Santa Cruz County
 updated: "2026-12-18"
 ---

@@ -13,7 +13,7 @@ tags:
   - septic setbacks
   - owts permit
   - engineered septic
-image: /images/work/completed-multi-tank.webp
+image: /images/work/engineered-retaining-wall.webp
 imageAlt: Completed multi-tank septic installation with lids at grade on a hillside lot
 ---
 
