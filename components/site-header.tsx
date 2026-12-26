@@ -28,7 +28,7 @@ export function SiteHeader() {
 			{/* Rem-based container queries let navigation reflow with enlarged text.
 			    The relative shell keeps mega-menu viewports at full header width. */}
 			<div className="@container/header relative">
-				<div className="container-shell flex h-16 items-center justify-between gap-3 sm:h-18">
+				<div className="container-shell flex h-16 min-w-0 items-center justify-between gap-3 sm:h-18">
 					{/*
 					  The brand gets whatever the controls leave. The query is in rem, so
 					  with enlarged text the wordmark steps aside before it can run under

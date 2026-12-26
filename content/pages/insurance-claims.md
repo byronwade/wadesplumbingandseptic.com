@@ -5,7 +5,7 @@ description: >-
   Repair documentation, photos, and a clear scope come with the visit.
 eyebrow: Clear Claim Documentation
 image: /images/work/drain-cleaning-equipment.webp
-imageAlt: Exposed plumbing repair area at a property
+imageAlt: Drain cleaning equipment on a Santa Cruz County service call
 updated: "2026-10-19"
 ---
 

@@ -13,11 +13,11 @@ tags:
   - septic issues in Santa Cruz County
   - septic system components septic service
 image: >-
-  /images/wordpress/water-pipe-system-in-a-park-with-surrounding-greenery-and-autumn-leaves-7552d7-1.webp
-imageAlt: Septic system components on a Santa Cruz County property
+  /images/work/precision-valve-installation.webp
+imageAlt: Precision valve installation on a Santa Cruz County plumbing job
 ---
 
-![Santa Cruz County engineered septic system](/images/wordpress/ai-engineered-septic-systems-santa-cruz-county-612d82.webp)
+![Advanced septic control panel and system access points](/images/work/advanced-septic-control-panel.webp)
 
 ## Quick answer
 

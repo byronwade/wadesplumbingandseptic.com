@@ -6,7 +6,7 @@ description: >-
 category: Septic
 order: 16
 image: /images/work/new-construction-rough-in.webp
-imageAlt: Plumbing access piping during septic inspection and filter care
+imageAlt: New construction plumbing rough-in in a Santa Cruz County home
 updated: "2026-12-12"
 ---
 

@@ -5,7 +5,7 @@ description: >-
   drainfields. Call 831.225.4344. Quotes are free.
 category: Septic
 order: 10
-image: /images/work/completed-multi-tank.webp
+image: /images/work/advanced-septic-control-panel.webp
 imageAlt: Septic tanks after installation, showing filter access points
 updated: "2026-12-11"
 ---

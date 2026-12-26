@@ -14,8 +14,8 @@ tags:
   - sewer line repair
   - sewer lateral
 image: >-
-  /images/wordpress/stacked-concrete-pipes-in-an-outdoor-storage-area-surrounded-by-grass-ebc75f-1.webp
-imageAlt: Sewer lateral repair and camera inspection for Santa Cruz County homes
+  /images/work/precision-valve-installation.webp
+imageAlt: Precision valve installation on a Santa Cruz County plumbing job
 ---
 
 ![Sewer and drain service equipment](/images/work/drain-cleaning-equipment.webp)

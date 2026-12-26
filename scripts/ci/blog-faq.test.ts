@@ -230,9 +230,11 @@ test("about-us FAQPage markdown includes the visible commercial questions", () =
 
 const bestGuidePages = [
 	"content/pages/compare/conventional-vs-engineered-septic.md",
+	"content/pages/compare/septic-repair-vs-replacement.md",
 	"content/pages/compare/hydro-jetting-vs-snaking.md",
 	"content/pages/compare/repair-vs-replace-water-heater.md",
 	"content/pages/compare/tank-vs-tankless-water-heater.md",
+	"content/pages/compare/heat-pump-vs-gas-tankless-water-heater.md",
 	"content/pages/compare/copper-vs-pex-repiping.md",
 	"content/pages/compare/trenchless-vs-open-trench-sewer-replacement.md",
 	"content/pages/maintenance-guide.md",

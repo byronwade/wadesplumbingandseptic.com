@@ -14,8 +14,8 @@ tags:
   - backflow
   - santa cruz
 image: >-
-  /images/wordpress/a-detailed-view-of-a-leaking-water-pipe-in-a-lush-green-garden-setting-b8ce2d.webp
-imageAlt: Outdoor water pipe and garden plumbing on a residential property
+  /images/work/precision-valve-installation.webp
+imageAlt: Precision valve installation on a Santa Cruz County plumbing job
 video:
   id: RYx1hHk6wVM
   name: "Why Is This Brass Thing on Your Hose Bibb?"

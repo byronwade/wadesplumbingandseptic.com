@@ -105,12 +105,10 @@ function ProcessSteps({
 
 function IntroBand({
 	section,
-	category,
 	asideTitle,
 	asideBody,
 }: {
 	section: ServiceSection
-	category?: string
 	asideTitle: string
 	asideBody: string
 }) {
@@ -122,14 +120,12 @@ function IntroBand({
 			<div className="container-shell">
 				<div className="scene-reveal grid grid-cols-1 items-start gap-[var(--space-block)] lg:grid-cols-[minmax(0,1.2fr)_minmax(16rem,0.8fr)]">
 					<div className="max-w-2xl">
-						<p className="spec-label">{section.eyebrow}</p>
-						<div className="[&_.prose_p]:text-foreground/90 [&_.prose_strong]:text-foreground mt-[var(--space-stack)] [&_.prose]:max-w-none [&_.prose_p]:text-[length:var(--type-lead)] [&_.prose_p]:leading-[1.55]">
+						<div className="[&_.prose_p]:text-foreground/90 [&_.prose_strong]:text-foreground [&_.prose]:max-w-none [&_.prose_p]:text-[length:var(--type-lead)] [&_.prose_p]:leading-[1.55]">
 							<MarkdownContent content={section.lead} demoteH1 />
 						</div>
 					</div>
-					<aside className="surface-panel panel-inset border-border self-stretch lg:mt-10">
-						<p className="spec-label">{category?.trim() || "Local service"}</p>
-						<p className="type-subtitle mt-3 text-[1.125rem]">{asideTitle}</p>
+					<aside className="surface-panel panel-inset border-border self-stretch">
+						<p className="type-subtitle text-[1.125rem]">{asideTitle}</p>
 						<p className="text-muted-foreground mt-3 text-sm leading-relaxed">
 							{asideBody}
 						</p>
@@ -144,9 +140,9 @@ function IntroBand({
 const SHORT_LEAD_CHARS = 260
 
 /**
- * Every band shares one composition: eyebrow, heading, and a short lead in a
- * sticky left column, and the list, steps, FAQ, or prose on the right. Wide
- * screens use the full row instead of a heading over a half-empty grid.
+ * Every band shares one composition: heading and a short lead in a sticky
+ * left column, and the list, steps, FAQ, or prose on the right. Wide screens
+ * use the full row instead of a heading over a half-empty grid.
  */
 function SplitBand({
 	section,
@@ -168,7 +164,6 @@ function SplitBand({
 		>
 			<div className="container-shell band-split">
 				<div className="band-split-head section-head scene-reveal">
-					<p className="spec-label">{section.eyebrow}</p>
 					{section.heading ? (
 						<h2 className="type-title">{section.heading}</h2>
 					) : null}
@@ -253,7 +248,6 @@ function TimelineBand({
 			<div className="container-shell">
 				<div className="scene-reveal grid grid-cols-1 gap-[var(--space-block)] [overflow-wrap:anywhere] lg:grid-cols-[minmax(14rem,0.85fr)_minmax(0,1.15fr)] lg:items-start">
 					<div className="section-head max-w-md">
-						<p className="spec-label">{section.eyebrow}</p>
 						<h2 className="type-title">{section.heading}</h2>
 					</div>
 					<div className="surface-float border-border min-w-0 p-[var(--space-card)] px-[min(var(--space-card),24px)] [overflow-wrap:anywhere] sm:p-8 sm:px-[min(2rem,32px)]">
@@ -374,8 +368,12 @@ function renderSection(section: ServiceSection, index: number) {
 		case "overview":
 		case "prose":
 			return <ProseBand index={index} key={section.heading} section={section} />
-		default:
+		case "intro":
 			return null
+		default: {
+			const exhaustive: never = section.kind
+			return exhaustive
+		}
 	}
 }
 
@@ -386,7 +384,6 @@ function renderSection(section: ServiceSection, index: number) {
  */
 export function ServiceContentSections({
 	content,
-	category,
 	asideTitle,
 	asideBody,
 }: {
@@ -420,7 +417,6 @@ export function ServiceContentSections({
 					asideTitle={
 						asideTitle ?? "Licensed local work across Santa Cruz County"
 					}
-					category={category}
 					section={intro}
 				/>
 			) : null}

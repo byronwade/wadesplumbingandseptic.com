@@ -7,7 +7,7 @@ description: >-
 category: Septic
 order: 17
 image: >-
-  /images/wordpress/detailed-image-of-a-chrome-sink-drain-showcasing-water-droplets-and-a-metallic-finish-6a140e.webp
+  /images/work/drain-cleaning-equipment.webp
 imageAlt: Septic drainfield repair for a Santa Cruz County property
 updated: "2026-12-12"
 ---

@@ -11,8 +11,8 @@ tags:
   - whole-house filtration
   - water softener maintenance
   - hard water
-image: /images/wordpress/img-1206.webp
-imageAlt: Whole house water treatment system with a blue sediment prefilter and two stainless steel tanks on a shingled exterior wall
+image: /images/work/drain-cleaning-equipment.webp
+imageAlt: Drain cleaning equipment on a Santa Cruz County service call
 ---
 
 A water softener and a whole house filter solve different problems. A softener deals with hardness minerals that leave scale. A filter removes particles, chlorine taste and odor, or specific contaminants, depending on how it is built. Picking the right one starts with knowing what is actually in your water.

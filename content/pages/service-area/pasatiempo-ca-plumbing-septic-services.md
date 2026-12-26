@@ -6,7 +6,7 @@ description: >-
   Santa Cruz County. Call 831.225.4344. Quotes are free.
 eyebrow: "Pasatiempo, CA"
 order: 50
-image: /images/locations/santa-cruz-plumber.webp
+image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: Pasatiempo hillside homes overlooking the golf course in Santa Cruz County
 updated: "2026-12-18"
 ---

@@ -15,7 +15,7 @@ import { isSepticWork, serviceWorkLabel } from "@/lib/answer-first"
 import type { ContentDocument } from "@/lib/content"
 import type { PageViewStats } from "@/lib/page-views"
 import { getCityServiceLinksForService } from "@/lib/city-service-pages"
-import { workGallery } from "@/lib/home-content"
+import { templateWorkGallery } from "@/lib/verified-photos"
 import { uniqueJumps, jumpsFromServiceSections } from "@/lib/page-jumps"
 import type { RelatedContent } from "@/lib/related-content"
 import { serviceOfferingImageAlt } from "@/lib/page-image-alts"
@@ -95,12 +95,12 @@ export function ServiceLandingPage({
 			/>
 
 			<ContentGallery
-				images={workGallery.map((image) => ({
+				images={templateWorkGallery.map((image) => ({
 					src: image.src,
 					alt: image.alt,
 					caption: image.caption,
-					width: 1200,
-					height: 1500,
+					width: image.width,
+					height: image.height,
 				}))}
 				variant="rail"
 			/>

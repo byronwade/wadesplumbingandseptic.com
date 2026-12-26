@@ -7,8 +7,8 @@ category: Plumbing
 order: 48
 featured: true
 image: >-
-  /images/wordpress/four-beige-tanks-in-an-outdoor-water-treatment-setup-with-blue-piping-195954.webp
-imageAlt: Outdoor water piping during Santa Cruz County water line repair
+  /images/work/engineered-septic-hero.webp
+imageAlt: Engineered septic installation on a Santa Cruz County hillside
 updated: "2026-12-19"
 ---
 

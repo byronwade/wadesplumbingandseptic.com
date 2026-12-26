@@ -11,8 +11,8 @@ tags:
   - rainy season
   - septic
   - drainfield
-image: /images/work/completed-multi-tank.webp
-imageAlt: Completed multi-tank septic system ready for the wet season
+image: /images/work/engineered-retaining-wall.webp
+imageAlt: Engineered septic retaining wall and control panel in Santa Cruz County
 ---
 
 ## Quick answer

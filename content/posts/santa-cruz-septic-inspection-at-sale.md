@@ -12,7 +12,7 @@ tags:
   - point of sale
   - rural real estate
   - owts
-image: /images/work/completed-multi-tank.webp
+image: /images/work/engineered-septic-hero.webp
 imageAlt: Septic tank lids at grade on a Santa Cruz County hillside lot
 ---
 

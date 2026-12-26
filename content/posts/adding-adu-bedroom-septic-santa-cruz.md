@@ -12,7 +12,7 @@ tags:
   - bedroom addition
   - septic upgrade
   - owts permit
-image: /images/work/completed-multi-tank.webp
+image: /images/work/engineered-septic-hero.webp
 imageAlt: Completed multi-tank septic installation on a Santa Cruz County hillside lot
 ---
 

@@ -17,7 +17,7 @@ export const serviceCategories = {
 		contentCategory: "Commercial",
 		description:
 			"Commercial plumbing repairs, drains, grease traps, backflow devices, and water heaters for Santa Cruz County businesses. Quotes are free.",
-		image: "/images/services/commercial-plumbing.webp",
+		image: "/images/work/commercial-plumbing-installation.webp",
 	},
 	septic: {
 		label: "Septic",

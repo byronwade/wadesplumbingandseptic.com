@@ -6,8 +6,8 @@ description: >-
 category: Septic
 order: 11
 image: >-
-  /images/wordpress/close-up-view-of-an-industrial-plumbing-system-featuring-a-pressure-gauge-and-steel-pipes-040c6c.webp
-imageAlt: Pressure equipment used for high-pressure septic line jetting
+  /images/work/commercial-plumbing-installation.webp
+imageAlt: Commercial plumbing installation on a Santa Cruz County job
 updated: "2026-12-11"
 ---
 

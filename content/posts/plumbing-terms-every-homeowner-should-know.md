@@ -12,8 +12,8 @@ tags:
   - plumbing terms
   - septic glossary
   - homeowner plumbing guide
-image: /images/wordpress/img-1852.webp
-imageAlt: Radiant floor heating tubing laid in grooved floor panels in a room with ocean views
+image: /images/work/new-construction-rough-in.webp
+imageAlt: New construction plumbing rough-in in a Santa Cruz County home
 ---
 
 Knowing a few plumbing words makes it easier to describe a problem on the phone, follow what a plumber recommends, and compare written bids. These are the terms homeowners hear most, grouped by the part of the house they belong to. For a longer A to Z reference, see the [plumbing glossary](/glossary/plumbing) and [septic glossary](/glossary/septic).

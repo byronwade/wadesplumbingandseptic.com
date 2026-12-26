@@ -274,10 +274,7 @@ export function ContentSectionBands({ content }: { content: string }) {
 		<>
 			{intro ? (
 				<section className="section-y">
-					<div className="container-shell band-split">
-						<div className="band-split-head scene-reveal">
-							<p className="spec-label">Overview</p>
-						</div>
+					<div className="container-shell">
 						<div className="scene-reveal max-w-3xl min-w-0">
 							<MarkdownContent content={intro} demoteH1 />
 						</div>

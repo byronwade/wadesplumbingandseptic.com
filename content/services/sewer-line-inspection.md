@@ -6,7 +6,7 @@ description: >-
 category: Plumbing
 order: 43
 image: >-
-  /images/wordpress/stacked-concrete-pipes-in-an-outdoor-storage-area-surrounded-by-grass-ebc75f-1.webp
+  /images/work/precision-valve-installation.webp
 imageAlt: Underground piping staged for a Santa Cruz County sewer line inspection
 updated: "2026-12-05"
 ---

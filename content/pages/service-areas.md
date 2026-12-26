@@ -18,7 +18,7 @@ gallery:
     width: 1800
     height: 1242
     caption: Serving mountain and rural properties
-  - src: /images/locations/santa-cruz-plumber.webp
+  - src: /images/locations/river-and-redwoods.webp
     alt: Wade's Plumbing and Septic Santa Cruz service graphic
     width: 1280
     height: 720

@@ -6,7 +6,7 @@ description: >-
   Santa Cruz County. Call 831.225.4344. Quotes are free.
 eyebrow: "Twin Lakes, CA"
 order: 50
-image: /images/locations/santa-cruz-plumber.webp
+image: /images/locations/santa-cruz-redwoods.webp
 imageAlt: Twin Lakes coastal neighborhood along Santa Cruz County's mid-county shore
 updated: "2026-12-18"
 ---

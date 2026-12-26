@@ -7,8 +7,8 @@ category: Plumbing
 order: 37
 featured: true
 image: >-
-  /images/wordpress/cozy-rustic-bathroom-with-wooden-design-featuring-toilet-and-sink-under-warm-natural-light-053d81.webp
-imageAlt: Bathroom toilet and sink during toilet repair in Santa Cruz County
+  /images/work/precision-valve-installation.webp
+imageAlt: Precision valve installation on a Santa Cruz County plumbing job
 updated: "2026-12-05"
 ---
 

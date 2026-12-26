@@ -13,6 +13,7 @@ import { descriptiveCardImageAlt } from "@/lib/page-image-alts"
 import { cardImageSrc, pictureSources } from "@/lib/responsive-image"
 import { getServiceImage } from "@/lib/service-images"
 import { cn } from "@/lib/utils"
+import { resolveVerifiedPhoto } from "@/lib/verified-photos"
 
 function formatCardDate(date: string) {
 	return new Intl.DateTimeFormat("en-US", {
@@ -37,8 +38,12 @@ export function ContentCard({
 }) {
 	const image =
 		variant === "service"
-			? getServiceImage(item.category, item.image)
-			: (item.image ?? "/images/work/precision-valve-installation.webp")
+			? getServiceImage(item.category, item.image, item.slug)
+			: resolveVerifiedPhoto(item.image, {
+					slug: item.slug,
+					title: item.title,
+					role: "hero",
+				})
 
 	const showDate = variant === "tip" && Boolean(item.date)
 
@@ -80,9 +85,8 @@ export function ContentCard({
 	const copy = (
 		<>
 			<CardHeader className="flex-1 pb-[var(--space-card)]">
-				<p className="spec-tag">{item.category}</p>
-				<CardTitle className="group-hover:text-primary mt-2 transition-colors">
-					<Link prefetch={false} href={item.href as Route}>
+				<CardTitle className="group-hover:text-primary transition-colors">
+					<Link className="tap-link" prefetch={false} href={item.href as Route}>
 						{item.title}
 					</Link>
 				</CardTitle>

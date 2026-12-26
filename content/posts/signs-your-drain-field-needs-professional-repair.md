@@ -15,7 +15,7 @@ tags:
   - septic repair santa cruz
   - septic solutions
   - local septic repair
-image: /images/wordpress/img-2109.webp
+image: /images/work/engineered-septic-hero.webp
 imageAlt: Open trench dug along a wooded hillside yard
 ---
 

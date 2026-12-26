@@ -13,8 +13,8 @@ tags:
   - hidden leaks
   - main line clog
   - plumbing signs
-image: /images/wordpress/close-up-of-a-triangular-warning-sign-indicating-a-slippery-surface-fixed-to-a-wooden-post-f97ba2.webp
-imageAlt: "Warning sign on a wooden post"
+image: /images/work/precision-valve-installation.webp
+imageAlt: Precision valve installation on a Santa Cruz County plumbing job
 ---
 
 Some plumbing problems stay small: one slow sink, one drippy faucet. Others are symptoms of something bigger that a plunger or a new washer will not fix. These five signs usually mean the problem is in the pipes, the main line or the water heater rather than a single fixture. Each one includes a quick check you can do first, so you know what to tell a plumber when you call. If you are still deciding whether a job is DIY, see [plumber or DIY](/should-you-call-a-plumber-or-fix-it-yourself), including Santa Cruz County permit rules.

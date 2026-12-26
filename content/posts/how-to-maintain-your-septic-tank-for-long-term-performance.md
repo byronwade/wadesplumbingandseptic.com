@@ -11,8 +11,8 @@ tags:
   - septic tank maintenance
   - septic tank lifespan
   - septic system care
-image: /images/wordpress/imagejpeg-0-1.webp
-imageAlt: Green fiberglass treatment tank being lowered into an excavation on a wooded hillside lot
+image: /images/work/engineered-retaining-wall.webp
+imageAlt: Engineered septic retaining wall and control panel in Santa Cruz County
 ---
 
 A septic tank lasts longest when solids stay in the tank, liquid reaches the drainfield at a steady rate, and the parts that wear out get checked before they fail. For the full routine maintenance schedule, see our [septic system maintenance guide](/the-complete-guide-to-septic-system-maintenance). This post focuses on what shortens a tank's life and what helps it last.

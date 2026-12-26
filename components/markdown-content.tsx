@@ -15,6 +15,7 @@ import { canonicalTelHref } from "@/lib/contact"
 import { headingAnchor } from "@/lib/heading-anchors"
 import { siteConfig } from "@/lib/site"
 import { cn } from "@/lib/utils"
+import { nativePhotoSize, resolveVerifiedPhoto } from "@/lib/verified-photos"
 
 function MarkdownImage({ src, alt }: { src?: string; alt?: string }) {
 	if (!src) return null
@@ -34,17 +35,30 @@ function MarkdownImage({ src, alt }: { src?: string; alt?: string }) {
 		)
 	}
 
+	const photo = resolveVerifiedPhoto(src, { role: "detail" })
+	const size = nativePhotoSize(photo)
+	const width = size?.width ?? 1600
+	const height = size?.height ?? 900
+	const contain = Boolean(size && size.width < 640)
+
 	return (
 		// Markdown images can occur inside paragraphs, links, and emphasis.
 		// Keep the wrapper phrasing content so HTML parsing preserves the tree.
-		<span className="bg-muted my-8 block overflow-hidden rounded-lg">
+		<span
+			className="bg-muted my-8 block overflow-hidden rounded-lg"
+			style={contain ? { maxWidth: width } : undefined}
+		>
 			<LocalImage
 				alt={alt?.trim() || "Wade's Plumbing & Septic project photo"}
-				className="h-auto w-full object-cover"
-				height={900}
+				className={
+					contain
+						? "h-auto w-full object-contain"
+						: "h-auto w-full object-cover"
+				}
+				height={height}
 				preferNarrow
-				src={src}
-				width={1600}
+				src={photo}
+				width={width}
 			/>
 		</span>
 	)
@@ -85,7 +99,11 @@ function MarkdownLink({
 
 	if (href.startsWith("mailto:")) {
 		return (
-			<ProtectedContactLink kind="email" {...props}>
+			<ProtectedContactLink
+				kind="email"
+				{...props}
+				className={cn("tap-link", props.className)}
+			>
 				{children === siteConfig.email ? <EmailAddress /> : children}
 			</ProtectedContactLink>
 		)

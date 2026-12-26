@@ -27,12 +27,11 @@ function RelatedGroup({
 		<div>
 			<div className="section-head-row mb-8">
 				<div className="section-head">
-					<p className="spec-label">Keep exploring</p>
 					<h2 className="type-title">{title}</h2>
 				</div>
 				<Link
 					prefetch={false}
-					className="text-primary inline-flex items-center gap-2 text-sm font-semibold"
+					className="text-primary tap-link gap-2 text-sm font-semibold"
 					href={viewAllHref}
 				>
 					{viewAllLabel}
@@ -85,12 +84,11 @@ export function RelatedContentSections({
 					<div>
 						<div className="section-head-row mb-8">
 							<div className="section-head">
-								<p className="spec-label">Keep exploring</p>
 								<h2 className="type-title">Towns we serve</h2>
 							</div>
 							<Link
 								prefetch={false}
-								className="text-primary inline-flex items-center gap-2 text-sm font-semibold"
+								className="text-primary tap-link gap-2 text-sm font-semibold"
 								href={"/service-areas" as Route}
 							>
 								Browse all towns

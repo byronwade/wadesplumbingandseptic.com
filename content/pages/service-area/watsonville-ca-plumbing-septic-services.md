@@ -6,7 +6,7 @@ description: >-
   Santa Cruz County. Call 831.225.4344. Quotes are free.
 eyebrow: "Watsonville, CA"
 order: 50
-image: /images/locations/santa-cruz-plumber.webp
+image: /images/locations/river-and-redwoods.webp
 imageAlt: Watsonville Pajaro Valley area homes served by Wade's Plumbing and Septic
 updated: "2026-12-18"
 ---

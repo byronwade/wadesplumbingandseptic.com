@@ -13,7 +13,7 @@ tags:
   - septic site evaluation
   - percolation
   - owts permit
-image: /images/work/multi-tank-excavation.webp
+image: /images/work/engineered-septic-hero.webp
 imageAlt: Septic excavation and soil work on a Santa Cruz County lot
 ---
 

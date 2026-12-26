@@ -1,5 +1,58 @@
 import { LocalImage } from "@/components/local-image"
 import type { ContentImage } from "@/lib/content"
+import {
+	isDetailOnlyPhoto,
+	nativePhotoSize,
+	resolveVerifiedPhoto,
+} from "@/lib/verified-photos"
+
+function GalleryPhoto({
+	image,
+	ratioClass,
+}: {
+	image: ContentImage
+	ratioClass: string
+}) {
+	const src = resolveVerifiedPhoto(image.src, { role: "detail" })
+	const size = nativePhotoSize(src)
+	const alt =
+		image.alt?.trim() ||
+		image.caption?.trim() ||
+		"Wade's Plumbing & Septic project photo"
+	const contain = isDetailOnlyPhoto(src)
+
+	if (contain && size) {
+		return (
+			<div
+				className="bg-muted flex items-center justify-center overflow-hidden rounded-lg"
+				style={{ maxWidth: size.width, maxHeight: size.height }}
+			>
+				<LocalImage
+					alt={alt}
+					className="h-auto w-full object-contain"
+					height={size.height}
+					preferNarrow
+					src={src}
+					width={size.width}
+				/>
+			</div>
+		)
+	}
+
+	return (
+		<div
+			className={`bg-muted relative overflow-hidden rounded-lg ${ratioClass}`}
+		>
+			<LocalImage
+				alt={alt}
+				className="object-cover"
+				fill
+				preferNarrow
+				src={src}
+			/>
+		</div>
+	)
+}
 
 export function ContentGallery({
 	images,
@@ -15,7 +68,6 @@ export function ContentGallery({
 				<div className="container-shell">
 					<div className="section-head-row scene-reveal">
 						<div className="section-head max-w-2xl">
-							<p className="spec-label">Field work</p>
 							<h2 className="type-title text-on-dark">
 								Work from the Wade&apos;s crew
 							</h2>
@@ -34,19 +86,10 @@ export function ContentGallery({
 						{images.map((image) => (
 							<li className="scene-reveal" key={image.src}>
 								<figure className="card-cinematic">
-									<div className="card-cinematic-media aspect-4/5">
-										<LocalImage
-											alt={
-												image.alt?.trim() ||
-												image.caption?.trim() ||
-												"Wade's Plumbing & Septic project photo"
-											}
-											className="object-cover"
-											fill
-											preferNarrow
-											src={image.src}
-										/>
-									</div>
+									<GalleryPhoto
+										image={image}
+										ratioClass="card-cinematic-media aspect-4/5"
+									/>
 									{image.caption ? (
 										<figcaption className="card-cinematic-caption text-sm font-semibold">
 											{image.caption}
@@ -70,19 +113,7 @@ export function ContentGallery({
 					}
 					key={image.src}
 				>
-					<div className="bg-muted relative aspect-4/3 overflow-hidden rounded-lg">
-						<LocalImage
-							alt={
-								image.alt?.trim() ||
-								image.caption?.trim() ||
-								"Wade's Plumbing & Septic project photo"
-							}
-							className="object-cover"
-							fill
-							preferNarrow
-							src={image.src}
-						/>
-					</div>
+					<GalleryPhoto image={image} ratioClass="aspect-4/3" />
 					{image.caption ? (
 						<figcaption className="type-meta mt-2.5">
 							{image.caption}

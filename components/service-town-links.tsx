@@ -9,8 +9,7 @@ export function ServiceTownLinks() {
 	return (
 		<section className="container-shell section-y" id="towns-we-serve">
 			<div className="scene-reveal mx-auto max-w-3xl">
-				<p className="spec-label">Service area</p>
-				<h2 className="type-title mt-3">Towns we serve</h2>
+				<h2 className="type-title">Towns we serve</h2>
 				<p className="type-lead mt-4">
 					This service is available in Santa Cruz County and selected Santa
 					Clara County foothill communities. Confirm your address when you

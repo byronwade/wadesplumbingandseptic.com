@@ -14,11 +14,11 @@ tags:
   - drain cleaning
   - sewer line
   - grease
-image: /images/wordpress/close-up-view-of-an-industrial-plumbing-system-featuring-a-pressure-gauge-and-steel-pipes-040c6c.webp
-imageAlt: Hydro jetting equipment used on Santa Cruz County drain lines
+image: /images/work/commercial-plumbing-installation.webp
+imageAlt: Commercial plumbing installation on a Santa Cruz County job
 ---
 
-![Stacked concrete pipes for underground systems](/images/wordpress/stacked-concrete-pipes-in-an-outdoor-storage-area-surrounded-by-grass-ebc75f.webp)
+![Precision valve installation on a Santa Cruz County plumbing job](/images/work/precision-valve-installation.webp)
 
 ## Quick answer
 

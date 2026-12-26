@@ -5,7 +5,7 @@ description: >-
   Santa Cruz County. Two years of experience required. Apply today.
 eyebrow: Careers
 image: /images/team/byron-working.webp
-imageAlt: Wade's Plumbing & Septic field team at work
+imageAlt: Byron Wade on a Santa Cruz County plumbing job
 updated: "2026-10-19"
 ---
 

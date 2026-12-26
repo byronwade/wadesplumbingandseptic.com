@@ -13,7 +13,7 @@ tags:
   - engineered septic
   - sewage disposal permit
   - qualified professional
-image: /images/work/multi-tank-excavation.webp
+image: /images/work/engineered-septic-hero.webp
 imageAlt: Multi-tank septic excavation in progress on a Santa Cruz County lot
 ---
 
