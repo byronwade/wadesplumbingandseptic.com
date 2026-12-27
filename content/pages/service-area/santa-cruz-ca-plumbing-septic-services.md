@@ -1,5 +1,5 @@
 ---
-title: "Plumber in Santa Cruz, CA: plumbing repair, heaters"
+title: "Plumber in Santa Cruz, CA: Plumbing Repair, Heaters"
 heroTitle: "Plumber in Santa Cruz, CA"
 description: >-
   Plumbing repair, water heaters, and sewer laterals for Santa Cruz homes in

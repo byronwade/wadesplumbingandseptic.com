@@ -1,5 +1,5 @@
 ---
-title: "Plumber in Live Oak, CA: plumbing repair, heaters"
+title: "Plumber in Live Oak, CA: Plumbing Repair, Heaters"
 heroTitle: "Plumber in Live Oak, CA"
 description: >-
   Unincorporated plumbing, water heaters, and sewer laterals for Live Oak homes

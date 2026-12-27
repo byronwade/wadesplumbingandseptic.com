@@ -1,5 +1,5 @@
 ---
-title: "Plumber in Davenport, CA: septic and plumbing repair"
+title: "Plumber in Davenport, CA: Septic and Plumbing Repair"
 heroTitle: "Plumber in Davenport, CA"
 description: >-
   Septic inspection, installation with engineers, and plumbing repair for

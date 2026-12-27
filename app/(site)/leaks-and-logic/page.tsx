@@ -18,6 +18,7 @@ import {
 } from "@/lib/leaks-and-logic"
 import { leaksAndLogicHubQuickFacts } from "@/lib/quick-reference"
 import {
+	absoluteUrl,
 	breadcrumbJsonLd,
 	buildPageMetadata,
 	collectionPageJsonLd,
@@ -94,7 +95,7 @@ export default function LeaksAndLogicPage({
 											{/* Native img: i.ytimg.com thumbnail, no next/image or third-party JS. */}
 											{/* eslint-disable-next-line @next/next/no-img-element */}
 											<img
-												alt=""
+												alt={`${episode.video.name} video thumbnail`}
 												className="absolute inset-0 h-full w-full object-cover"
 												decoding="async"
 												height={720}
@@ -109,9 +110,6 @@ export default function LeaksAndLogicPage({
 												<span className="youtube-lite-play">
 													<span className="youtube-lite-play-icon" />
 												</span>
-											</span>
-											<span className="sr-only">
-												Watch on YouTube: {episode.video.name}
 											</span>
 										</a>
 										<div className="flex min-w-0 flex-1 flex-col gap-3 p-[min(1.25rem,20px)]">
@@ -171,10 +169,20 @@ export default function LeaksAndLogicPage({
 						description: leaksAndLogicHub.description,
 						pathname: LEAKS_AND_LOGIC_PATH,
 						creator: { "@id": founderPersonId },
-						items: leaksAndLogicEpisodes.map((episode) => ({
-							name: episode.articleTitle,
-							path: leaksAndLogicEpisodePath(episode.slug),
-						})),
+						items: leaksAndLogicEpisodes.map((episode) => {
+							const path = leaksAndLogicEpisodePath(episode.slug)
+							const articleUrl = absoluteUrl(path)
+							return {
+								name: episode.articleTitle,
+								path,
+								item: {
+									"@id": `${articleUrl}#article`,
+									url: articleUrl,
+									name: episode.articleTitle,
+									video: { "@id": `${articleUrl}#video` },
+								},
+							}
+						}),
 					}),
 					breadcrumbJsonLd([
 						{ name: "Home", path: "/" },

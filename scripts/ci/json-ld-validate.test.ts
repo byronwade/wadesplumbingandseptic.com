@@ -43,6 +43,8 @@ import {
 	serviceJsonLd,
 	servicePageBreadcrumbs,
 	sitewideJsonLd,
+	SPEAKABLE_CSS_SELECTORS,
+	speakableSpecificationJsonLd,
 	videoObjectJsonLd,
 } from "../../lib/seo"
 import {
@@ -183,7 +185,75 @@ test("site JSON-LD generators include the required fields", () => {
 			[],
 			JSON.stringify(node["@type"]),
 		)
+		assert.deepEqual(jsonLdTypeIssues(node), [], JSON.stringify(node["@type"]))
 	}
+})
+
+test("SpeakableSpecification uses live hero and summary cssSelectors", () => {
+	const speakable = speakableSpecificationJsonLd()
+	assert.equal(speakable["@type"], "SpeakableSpecification")
+	assert.deepEqual(speakable.cssSelector, [...SPEAKABLE_CSS_SELECTORS])
+	assert.ok(speakable.cssSelector.includes("h1.speakable-headline"))
+	assert.ok(speakable.cssSelector.includes(".speakable-summary"))
+	assert.deepEqual(jsonLdTypeIssues({ speakable }), [])
+	assert.deepEqual(jsonLdRequiredFieldIssues({ speakable }), [])
+	assert.ok(
+		jsonLdRequiredFieldIssues({
+			"@type": "SpeakableSpecification",
+		}).some((issue) => issue.includes("cssSelector")),
+	)
+	assert.equal(
+		articleJsonLd(document).speakable["@type"],
+		"SpeakableSpecification",
+	)
+	assert.equal(
+		aboutPageJsonLd({ ...document, slug: "about-us", title: "About Us" })
+			.speakable["@type"],
+		"SpeakableSpecification",
+	)
+})
+
+test("Leaks & Logic CollectionPage ItemList points at each article and video", () => {
+	const items = leaksAndLogicEpisodes.map((episode) => {
+		const path = `/${episode.slug}`
+		const articleUrl = `${siteConfig.url}${path}`
+		return {
+			name: episode.articleTitle,
+			path,
+			item: {
+				"@id": `${articleUrl}#article`,
+				url: articleUrl,
+				name: episode.articleTitle,
+				video: { "@id": `${articleUrl}#video` },
+			},
+		}
+	})
+	const node = collectionPageJsonLd({
+		name: "Leaks & Logic",
+		description: "Video walkthroughs.",
+		pathname: "/leaks-and-logic",
+		items,
+	})
+	assert.equal(node.speakable["@type"], "SpeakableSpecification")
+	assert.deepEqual(node.publisher, { "@id": businessId })
+	assert.equal(node.mainEntity.numberOfItems, leaksAndLogicEpisodes.length)
+	assert.equal(
+		node.mainEntity.itemListElement.length,
+		leaksAndLogicEpisodes.length,
+	)
+	for (const [index, episode] of leaksAndLogicEpisodes.entries()) {
+		const listed = node.mainEntity.itemListElement[index]
+		const articleUrl = `${siteConfig.url}/${episode.slug}`
+		assert.ok(listed)
+		assert.ok(listed.item)
+		assert.ok(listed.item.video)
+		assert.equal(listed.name, episode.articleTitle)
+		assert.equal(listed.url, articleUrl)
+		assert.equal(listed.item["@id"], `${articleUrl}#article`)
+		assert.equal(listed.item.video["@id"], `${articleUrl}#video`)
+	}
+	assert.deepEqual(jsonLdTypeIssues(node), [])
+	assert.deepEqual(jsonLdRequiredFieldIssues(node), [])
 })
 
 test("required-field checks fail closed on empty FAQ, breadcrumb, and plumber nodes", () => {

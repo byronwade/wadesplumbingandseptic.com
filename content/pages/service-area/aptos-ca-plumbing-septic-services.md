@@ -1,5 +1,5 @@
 ---
-title: "Plumber in Aptos, CA: plumbing, laterals, and septic"
+title: "Plumber in Aptos, CA: Plumbing, Laterals, and Septic"
 heroTitle: "Plumber in Aptos, CA"
 description: >-
   Plumbing repair, sewer laterals, and septic work for Aptos homes in Santa Cruz

@@ -65,6 +65,24 @@ export const businessId = `${siteConfig.url}/#business`
 export const websiteId = `${siteConfig.url}/#website`
 export const offerCatalogId = `${siteConfig.url}/#offer-catalog`
 export const santaCruzCountyId = `${siteConfig.url}/#santa-cruz-county`
+
+/**
+ * SpeakableSpecification cssSelector values. These classes are on the page
+ * h1 (ContentHero) and the Quick-answer / fact block (AnswerFirst and the
+ * hero dek). Google and voice assistants use them to extract a short answer.
+ */
+export const SPEAKABLE_CSS_SELECTORS = [
+	"h1.speakable-headline",
+	".speakable-summary",
+] as const
+
+export function speakableSpecificationJsonLd() {
+	return {
+		"@type": "SpeakableSpecification",
+		cssSelector: [...SPEAKABLE_CSS_SELECTORS],
+	}
+}
+
 /** Byron Wade as founder. YouTube lives here, not on LocalBusiness sameAs. */
 export const founderPersonId = `${siteConfig.url}/#byron-wade`
 /** One CSLB organization node. License credentials point here instead of repeating it. */
@@ -470,6 +488,7 @@ export function articleJsonLd(document: ContentDocument) {
 		about: {
 			"@id": businessId,
 		},
+		speakable: speakableSpecificationJsonLd(),
 		inLanguage: "en-US",
 		...(document.video ? { video: { "@id": `${url}#video` } } : {}),
 	}
@@ -683,6 +702,7 @@ export function webPageJsonLd(document: ContentDocument) {
 	return {
 		"@context": "https://schema.org",
 		"@type": "WebPage",
+		"@id": `${url}#webpage`,
 		name: document.title,
 		description: document.description,
 		url,
@@ -692,6 +712,16 @@ export function webPageJsonLd(document: ContentDocument) {
 		about: {
 			"@id": businessId,
 		},
+		publisher: { "@id": businessId },
+		speakable: speakableSpecificationJsonLd(),
+		...(document.image
+			? {
+					primaryImageOfPage: {
+						"@type": "ImageObject",
+						url: absoluteUrl(document.image),
+					},
+				}
+			: {}),
 	}
 }
 
@@ -717,9 +747,11 @@ export function aboutPageJsonLd(document: ContentDocument) {
 		mainEntity: {
 			"@id": businessId,
 		},
+		publisher: { "@id": businessId },
 		mentions: {
 			"@id": founderPersonId,
 		},
+		speakable: speakableSpecificationJsonLd(),
 	}
 }
 
@@ -785,7 +817,16 @@ export function collectionPageJsonLd({
 	name: string
 	description: string
 	pathname: string
-	items: Array<{ name: string; path: string }>
+	items: Array<{
+		name: string
+		path: string
+		item?: {
+			"@id": string
+			url?: string
+			name?: string
+			video?: { "@id": string }
+		}
+	}>
 	creator?: { "@id": string }
 }) {
 	const url = absoluteUrl(pathname)
@@ -798,16 +839,19 @@ export function collectionPageJsonLd({
 		url,
 		isPartOf: { "@id": websiteId },
 		about: { "@id": businessId },
+		publisher: { "@id": businessId },
+		speakable: speakableSpecificationJsonLd(),
 		...(creator ? { creator } : {}),
 		inLanguage: "en-US",
 		mainEntity: {
 			"@type": "ItemList",
 			numberOfItems: items.length,
-			itemListElement: items.map((item, index) => ({
+			itemListElement: items.map((entry, index) => ({
 				"@type": "ListItem",
 				position: index + 1,
-				name: item.name,
-				url: absoluteUrl(item.path),
+				name: entry.name,
+				url: absoluteUrl(entry.path),
+				...(entry.item ? { item: entry.item } : {}),
 			})),
 		},
 	}
@@ -1099,6 +1143,43 @@ export function serviceAreaJsonLd(document: ContentDocument, cityName: string) {
 			? serviceAreaPlaceJsonLd(location)
 			: { "@type": "Place", name: cityName },
 		hoursAvailable: openingHoursJsonLd(),
+	}
+}
+
+/**
+ * WebPage node for a town hub. Connects `${url}#webpage` to the town
+ * Service, the mapped Place, the sitewide LocalBusiness, and the WebSite.
+ */
+export function serviceAreaWebPageJsonLd(
+	document: ContentDocument,
+	cityName: string,
+) {
+	const location = serviceAreaLocations.find(
+		(area) => area.href === `/${document.slug}`,
+	)
+	const url = absoluteUrl(`/${document.slug}`)
+	return {
+		"@context": "https://schema.org",
+		"@type": "WebPage",
+		"@id": `${url}#webpage`,
+		url,
+		name: document.title,
+		description: document.description,
+		isPartOf: { "@id": websiteId },
+		about: location
+			? { "@id": `${absoluteUrl(location.href)}#area` }
+			: { "@type": "Place", name: cityName },
+		mainEntity: { "@id": `${url}#service` },
+		publisher: { "@id": businessId },
+		speakable: speakableSpecificationJsonLd(),
+		...(document.image
+			? {
+					primaryImageOfPage: {
+						"@type": "ImageObject",
+						url: absoluteUrl(document.image),
+					},
+				}
+			: {}),
 	}
 }
 

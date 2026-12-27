@@ -1,5 +1,5 @@
 ---
-title: "Plumber in Lompico, CA: septic and plumbing repair"
+title: "Plumber in Lompico, CA: Septic and Plumbing Repair"
 heroTitle: "Plumber in Lompico, CA"
 description: >-
   Septic inspection, installation with engineers, and plumbing repair for

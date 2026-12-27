@@ -1,5 +1,5 @@
 ---
-title: "Plumber in Zayante, CA: septic and plumbing repair"
+title: "Plumber in Zayante, CA: Septic and Plumbing Repair"
 heroTitle: "Plumber in Zayante, CA"
 description: >-
   Septic inspection, installation with engineers, and plumbing repair for

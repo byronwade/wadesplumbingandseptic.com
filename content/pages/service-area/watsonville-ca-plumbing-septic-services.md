@@ -1,5 +1,5 @@
 ---
-title: "Plumber in Watsonville, CA: plumbing repair, laterals"
+title: "Plumber in Watsonville, CA: Plumbing Repair, Laterals"
 heroTitle: "Plumber in Watsonville, CA"
 description: >-
   City plumbing, water heaters, and sewer laterals for Watsonville homes in

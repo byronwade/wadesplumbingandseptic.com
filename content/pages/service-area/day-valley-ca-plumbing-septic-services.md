@@ -1,5 +1,5 @@
 ---
-title: "Plumber in Day Valley, CA: septic and plumbing repair"
+title: "Plumber in Day Valley, CA: Septic and Plumbing Repair"
 heroTitle: "Plumber in Day Valley, CA"
 description: >-
   Septic inspection, installation with engineers, and plumbing repair for Day

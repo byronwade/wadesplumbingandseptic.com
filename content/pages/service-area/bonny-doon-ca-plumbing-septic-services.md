@@ -1,5 +1,5 @@
 ---
-title: "Plumber in Bonny Doon, CA: septic inspection, plumbing"
+title: "Plumber in Bonny Doon, CA: Septic Inspection, Plumbing"
 heroTitle: "Plumber in Bonny Doon, CA"
 description: >-
   Septic inspection, installation with engineers, and plumbing repair for Bonny

@@ -1,5 +1,5 @@
 ---
-title: "Plumber in Amesti, CA: plumbing, laterals, septic"
+title: "Plumber in Amesti, CA: Plumbing, Laterals, Septic"
 heroTitle: "Plumber in Amesti, CA"
 description: >-
   Pinto Lake plumbing, sewer laterals, and septic work for Amesti homes in Santa

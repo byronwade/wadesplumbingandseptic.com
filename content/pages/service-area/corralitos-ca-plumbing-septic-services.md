@@ -1,5 +1,5 @@
 ---
-title: "Plumber in Corralitos, CA: septic and plumbing repair"
+title: "Plumber in Corralitos, CA: Septic and Plumbing Repair"
 heroTitle: "Plumber in Corralitos, CA"
 description: >-
   Septic inspection, installation with engineers, and plumbing repair for

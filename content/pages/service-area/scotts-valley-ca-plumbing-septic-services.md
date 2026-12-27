@@ -1,5 +1,5 @@
 ---
-title: "Plumber in Scotts Valley, CA: plumbing repair, heaters"
+title: "Plumber in Scotts Valley, CA: Plumbing Repair, Heaters"
 heroTitle: "Plumber in Scotts Valley, CA"
 description: >-
   Hillside plumbing, water heaters, and sewer laterals for Scotts Valley homes

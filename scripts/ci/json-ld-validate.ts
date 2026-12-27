@@ -58,6 +58,7 @@ export const allowedJsonLdTypes = new Set([
 	"Question",
 	"Service",
 	"ServiceChannel",
+	"SpeakableSpecification",
 	"Thing",
 	"VideoObject",
 	"WebPage",
@@ -705,6 +706,18 @@ export function jsonLdRequiredFieldIssues(
 				if (typeof value === "string" && !/^\d{4}-\d{2}-\d{2}$/.test(value))
 					issues.push(`${here}: ${field} must be a calendar day`)
 			}
+		}
+
+		if (types.includes("SpeakableSpecification")) {
+			const selectors = node.cssSelector
+			const list = Array.isArray(selectors)
+				? selectors.filter(
+						(entry): entry is string => typeof entry === "string",
+					)
+				: typeof selectors === "string"
+					? [selectors]
+					: []
+			if (list.length === 0) issues.push(`${here}: missing cssSelector`)
 		}
 
 		if (types.includes("BreadcrumbList")) {

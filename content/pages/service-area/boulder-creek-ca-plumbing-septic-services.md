@@ -1,5 +1,5 @@
 ---
-title: "Plumber in Boulder Creek, CA: septic, plumbing repair"
+title: "Plumber in Boulder Creek, CA: Septic, Plumbing Repair"
 heroTitle: "Plumber in Boulder Creek, CA"
 description: >-
   Septic inspection, installation with engineers, and plumbing repair in

@@ -1,6 +1,11 @@
 import type { ContentDocument } from "@/lib/content"
 import { getServiceImage } from "@/lib/service-images"
-import { absoluteUrl, businessId, websiteId } from "@/lib/seo"
+import {
+	absoluteUrl,
+	businessId,
+	speakableSpecificationJsonLd,
+	websiteId,
+} from "@/lib/seo"
 
 export function serviceOfferingPathname(slug: string) {
 	return `/service-offerings/${slug}`
@@ -29,6 +34,8 @@ export function serviceOfferingWebPageJsonLd(
 		isPartOf: { "@id": websiteId },
 		about: { "@id": businessId },
 		mainEntity: { "@id": `${url}#service` },
+		publisher: { "@id": businessId },
+		speakable: speakableSpecificationJsonLd(),
 		primaryImageOfPage: {
 			"@type": "ImageObject",
 			url: absoluteUrl(image),

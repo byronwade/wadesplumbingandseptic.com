@@ -37,6 +37,7 @@ import {
 	openingHoursJsonLd,
 	serviceAreaPlaceJsonLd,
 	serviceFaqJsonLd,
+	speakableSpecificationJsonLd,
 	websiteId,
 } from "@/lib/seo"
 import { coverageDependsOnAddress } from "@/lib/service-areas"
@@ -146,8 +147,10 @@ export default async function CityServicePage({
 		name: pageName,
 		description: pageDescription,
 		isPartOf: { "@id": websiteId },
-		about: { "@id": businessId },
+		about: { "@id": `${absoluteUrl(location.href)}#area` },
 		mainEntity: { "@id": `${pageUrl}#service` },
+		publisher: { "@id": businessId },
+		speakable: speakableSpecificationJsonLd(),
 		primaryImageOfPage: {
 			"@type": "ImageObject",
 			url: absoluteUrl(image),

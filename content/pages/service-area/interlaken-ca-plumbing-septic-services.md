@@ -1,5 +1,5 @@
 ---
-title: "Plumber in Interlaken, CA: plumbing, laterals, septic"
+title: "Plumber in Interlaken, CA: Plumbing, Laterals, Septic"
 heroTitle: "Plumber in Interlaken, CA"
 description: >-
   Pajaro Valley plumbing, sewer laterals, and septic work for Interlaken homes

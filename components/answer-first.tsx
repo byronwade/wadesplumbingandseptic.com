@@ -50,7 +50,13 @@ export function AnswerFirst({
 			className={cn("surface-paper border-border border-b", className)}
 		>
 			<div className="container-shell py-6 sm:py-8">
-				<div className={boxed ? "definition-callout" : "answer-passage"}>
+				<div
+					className={
+						boxed
+							? "definition-callout speakable-summary"
+							: "answer-passage speakable-summary"
+					}
+				>
 					<p className="spec-label">Quick answer</p>
 					{boxed ? (
 						<ul className="mt-3 flex flex-wrap gap-[min(0.5rem,8px)]">

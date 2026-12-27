@@ -1,5 +1,5 @@
 ---
-title: "Plumber in Capitola, CA: plumbing repair, laterals"
+title: "Plumber in Capitola, CA: Plumbing Repair, Laterals"
 heroTitle: "Plumber in Capitola, CA"
 description: >-
   Village plumbing, water heaters, and sewer laterals for Capitola homes in

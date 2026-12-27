@@ -1,5 +1,5 @@
 ---
-title: "Plumber in Mount Hermon, CA: septic, plumbing repair"
+title: "Plumber in Mount Hermon, CA: Septic, Plumbing Repair"
 heroTitle: "Plumber in Mount Hermon, CA"
 description: >-
   Septic inspection, installation with engineers, and plumbing repair in

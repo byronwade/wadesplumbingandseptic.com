@@ -1,5 +1,5 @@
 ---
-title: "Plumber in Soquel, CA: plumbing, laterals, septic"
+title: "Plumber in Soquel, CA: Plumbing, Laterals, Septic"
 heroTitle: "Plumber in Soquel, CA"
 description: >-
   Village plumbing, sewer laterals, and septic work for Soquel homes in Santa
