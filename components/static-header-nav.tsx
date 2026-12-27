@@ -1,5 +1,4 @@
-import type { Route } from "next"
-import Link from "next/link"
+import Link from "@/components/app-link"
 
 import { midNavLinks } from "@/lib/navigation"
 
@@ -18,36 +17,24 @@ export function StaticHeaderNav() {
 		>
 			<ul className="flex flex-1 list-none items-center justify-center gap-1">
 				<li>
-					<Link prefetch={false} className={linkClassName} href={"/" as Route}>
+					<Link prefetch={false} className={linkClassName} href={"/"}>
 						Home
 					</Link>
 				</li>
 				<li>
-					<Link
-						prefetch={false}
-						className={linkClassName}
-						href={"/services" as Route}
-					>
+					<Link prefetch={false} className={linkClassName} href={"/services"}>
 						Services
 					</Link>
 				</li>
 				{midNavLinks.map((item) => (
 					<li key={item.href}>
-						<Link
-							prefetch={false}
-							className={linkClassName}
-							href={item.href as Route}
-						>
+						<Link prefetch={false} className={linkClassName} href={item.href}>
 							{item.label}
 						</Link>
 					</li>
 				))}
 				<li>
-					<Link
-						prefetch={false}
-						className={linkClassName}
-						href={"/about-us" as Route}
-					>
+					<Link prefetch={false} className={linkClassName} href={"/about-us"}>
 						Company
 					</Link>
 				</li>

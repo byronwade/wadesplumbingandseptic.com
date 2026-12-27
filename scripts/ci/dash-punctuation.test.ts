@@ -104,8 +104,8 @@ function files(root: string, pattern: RegExp) {
 		.map((entry) => path.join(entry.parentPath, entry.name))
 }
 
-test("UI copy in app, components and lib has no dash punctuation", () => {
-	const sources = ["app", "components", "lib"].flatMap((root) =>
+test("UI copy in src, components and lib has no dash punctuation", () => {
+	const sources = ["src", "components", "lib"].flatMap((root) =>
 		files(root, /\.[cm]?[jt]sx?$/),
 	)
 	assert.ok(sources.length > 100, `only ${sources.length} source files found`)
@@ -127,11 +127,11 @@ test("GeoJSON labels have no dash punctuation", () => {
 })
 
 test("generated llms.txt and llms-full.txt have no dash punctuation", async () => {
-	const { GET } = await import("../../app/llms.txt/route")
+	const { llmsTxtResponse } = await import("../../lib/llms-txt-body")
 	const { buildLlmsFullCorpus } = await import("../../lib/llms-full-body")
 	const corpus = await buildLlmsFullCorpus()
 	const bodies: Array<[string, string]> = [
-		["llms.txt", await (await GET()).text()],
+		["llms.txt", await (await llmsTxtResponse()).text()],
 		...corpus.files.map((file) => [file.path, file.body] as [string, string]),
 	]
 	for (const [route, body] of bodies) {

@@ -1,4 +1,4 @@
-import Link from "next/link"
+import Link from "@/components/app-link"
 
 import { BrandLockup } from "@/components/brand-mark"
 import { DeferredHeaderNav } from "@/components/deferred-header-nav"

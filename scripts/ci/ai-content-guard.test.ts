@@ -63,7 +63,7 @@ function recordIssues(errors: string[], label: string, issues: string[]) {
 }
 
 test("llms.txt lists each URL once, keeping the featured copy", async () => {
-	const { GET } = await import("../../app/llms.txt/route")
+	const { llmsTxtResponse } = await import("../../lib/llms-txt-body")
 	const {
 		duplicateLlmsListingHrefs,
 		markdownPageUrl,
@@ -73,7 +73,7 @@ test("llms.txt lists each URL once, keeping the featured copy", async () => {
 	const { bestGuideHrefs, keyPages } = await import("../../lib/public-facts")
 	const { getAllRoutes } = await import("../../lib/content")
 
-	const body = await (await GET()).text()
+	const body = await (await llmsTxtResponse()).text()
 	assert.deepEqual(duplicateLlmsListingHrefs(body), [])
 
 	assert.ok(body.includes("## Best guides"))
@@ -124,7 +124,7 @@ test("llms.txt lists each URL once, keeping the featured copy", async () => {
 
 test("llms.txt, llms-full.txt, markdown twins, and JSON-LD have no banned claims", async () => {
 	const errors: string[] = []
-	const { GET: llmsGet } = await import("../../app/llms.txt/route")
+	const { llmsTxtResponse: llmsGet } = await import("../../lib/llms-txt-body")
 	const { buildLlmsFullCorpus } = await import("../../lib/llms-full-body")
 	const { markdownForPathname } = await import("../../lib/markdown-page")
 	const { htmlPathnameFromMarkdown } = await import("../../lib/llms")

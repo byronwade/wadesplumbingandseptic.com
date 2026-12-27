@@ -7,7 +7,9 @@ const GTAG_HOST = "www.googletagmanager.com"
  * Hardcoded production ID, optionally overridden by NEXT_PUBLIC_GA_ID.
  * Production does not require an env var; an empty override is ignored.
  */
-export function resolveGaMeasurementId(envId = process.env.NEXT_PUBLIC_GA_ID) {
+export function resolveGaMeasurementId(
+	envId = process.env.VITE_GA_ID ?? process.env.NEXT_PUBLIC_GA_ID,
+) {
 	const trimmed = envId?.trim()
 	return trimmed || DEFAULT_GA_MEASUREMENT_ID
 }

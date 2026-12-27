@@ -1,6 +1,9 @@
 import assert from "node:assert/strict"
 import { existsSync, readFileSync } from "node:fs"
 import { dirname, join, relative, resolve } from "node:path"
+import { fileURLToPath } from "node:url"
+
+const __dirname = dirname(fileURLToPath(import.meta.url))
 
 /*
  * Every page ships whatever the root and route-group layouts import
@@ -13,11 +16,11 @@ import { dirname, join, relative, resolve } from "node:path"
  */
 const root = resolve(__dirname, "../..")
 const entries = [
-	"app/layout.tsx",
-	"app/(home)/layout.tsx",
-	"app/(home)/page.tsx",
-	"app/(site)/layout.tsx",
-	"app/(site)/[...slug]/page.tsx",
+	"src/routes/__root.tsx",
+	"src/routes/_site.tsx",
+	"src/routes/_site/index.tsx",
+	"src/routes/_site.tsx",
+	"src/routes/_site/$.tsx",
 	"components/virtual-business-card.tsx",
 	"components/contact-lead.tsx",
 ]
@@ -144,11 +147,11 @@ assert.doesNotMatch(
 assert.match(
 	readFileSync(join(root, "components/page-view-tracker.tsx"), "utf8"),
 	/^["']use client["']/,
-	"Page-view beacons must stay a client effect so Next Link navigations still count.",
+	"Page-view beacons must stay a client effect so client navigations still count.",
 )
 assert.match(
-	readFileSync(join(root, "app/layout.tsx"), "utf8"),
-	/rel="preload"[\s\S]*href="\/fonts\/inter-latin\.woff2"[\s\S]*as="font"|href="\/fonts\/inter-latin\.woff2"[\s\S]*as="font"[\s\S]*rel="preload"/,
+	readFileSync(join(root, "src/routes/__root.tsx"), "utf8"),
+	/rel:\s*"preload"[\s\S]*href:\s*"\/fonts\/inter-latin\.woff2"[\s\S]*as:\s*"font"|rel="preload"[\s\S]*href="\/fonts\/inter-latin\.woff2"[\s\S]*as="font"|href="\/fonts\/inter-latin\.woff2"[\s\S]*as="font"[\s\S]*rel="preload"/,
 	"Root layout must preload Inter from /fonts so LCP type is not gated on the CSS file.",
 )
 assert.doesNotMatch(
@@ -182,14 +185,9 @@ assert.ok(
 	"Chrome icons must use /icons.svg, not inlined path data.",
 )
 assert.match(
-	readFileSync(join(root, "components/json-ld-insert.tsx"), "utf8"),
-	/useServerInsertedHTML/,
-	"JSON-LD must insert via useServerInsertedHTML so crawlers see a script without a second React child.",
-)
-assert.match(
-	readFileSync(join(root, "components/json-ld-insert.tsx"), "utf8"),
-	/FLUSH_WINDOW_MS/,
-	"JSON-LD flush keys must expire so a later request or ISR rebuild of the same path can insert again.",
+	readFileSync(join(root, "components/json-ld.tsx"), "utf8"),
+	/type="application\/ld\+json"/,
+	"JSON-LD must be a real script tag so crawlers see the graph in HTML.",
 )
 assert.match(
 	readFileSync(join(root, "lib/icon-sprite-id.ts"), "utf8"),
@@ -207,11 +205,11 @@ assert.doesNotMatch(
 )
 assert.match(
 	readFileSync(join(root, "components/json-ld.tsx"), "utf8"),
-	/stashJsonLd/,
-	"Server JsonLd must stash graphs so they are not copied into the RSC payload as client props.",
+	/serializeJsonLd/,
+	"Server JsonLd must serialize graphs in the HTML script, not as client props.",
 )
 assert.match(
-	readFileSync(join(root, "app/layout.tsx"), "utf8"),
+	readFileSync(join(root, "src/routes/__root.tsx"), "utf8"),
 	/<SiteJsonLd\s*\/>/,
 	"Root layout must mount SiteJsonLd so every page has NAP structured data.",
 )

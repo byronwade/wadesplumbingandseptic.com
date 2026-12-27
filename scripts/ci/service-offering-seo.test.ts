@@ -47,7 +47,7 @@ const landingSource = fs.readFileSync(
 	"utf8",
 )
 const categorySource = fs.readFileSync(
-	"app/(site)/category/[slug]/page.tsx",
+	"src/routes/_site/category/$slug.tsx",
 	"utf8",
 )
 

@@ -478,13 +478,13 @@ test("technical audit reflects the root quality gates and detects suppression in
 
 	const fixtureRoot = mkdtempSync(join(tmpdir(), "wades-seo-technical-audit-"));
 	try {
-		mkdirSync(join(fixtureRoot, "app"), { recursive: true });
+		mkdirSync(join(fixtureRoot, "src", "routes"), { recursive: true });
 		writeFileSync(
-			join(fixtureRoot, "next.config.js"),
-			"module.exports = { typescript: { ignoreBuildErrors: true }, eslint: { ignoreDuringBuilds: true } };\n",
+			join(fixtureRoot, "vite.config.ts"),
+			"export default { typescript: { ignoreBuildErrors: true }, eslint: { ignoreDuringBuilds: true } };\n",
 		);
 		writeFileSync(
-			join(fixtureRoot, "app", "page.tsx"),
+			join(fixtureRoot, "src", "routes", "index.tsx"),
 			'export const metadata = { verification: { google: "YOUR_GOOGLE_VERIFICATION" } };\n',
 		);
 		const suppressionReport = buildTechnicalSeoReport({

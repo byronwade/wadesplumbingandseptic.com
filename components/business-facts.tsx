@@ -1,5 +1,4 @@
-import type { Route } from "next"
-import Link from "next/link"
+import Link from "@/components/app-link"
 
 import { contactInfo } from "@/lib/contact"
 import {
@@ -42,7 +41,7 @@ function FactRows({ rows }: { rows: Array<{ term: string; detail: string }> }) {
 								. Written guides:{" "}
 								<Link
 									className={linkClass}
-									href={LEAKS_AND_LOGIC_PATH as Route}
+									href={LEAKS_AND_LOGIC_PATH}
 									prefetch={false}
 								>
 									Leaks &amp; Logic
@@ -96,7 +95,7 @@ export function CompactBusinessFacts({
 							or{" "}
 							<Link
 								className={tapLinkClass}
-								href={freeQuoteHref as Route}
+								href={freeQuoteHref}
 								prefetch={false}
 							>
 								request a free quote
@@ -151,7 +150,7 @@ export function CompanyFacts({
 						<li key={item.href}>
 							<Link
 								className={`${linkClass} inline-flex min-h-11 items-center`}
-								href={item.href as Route}
+								href={item.href}
 								prefetch={false}
 							>
 								{item.title}

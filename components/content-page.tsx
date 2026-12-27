@@ -1,4 +1,4 @@
-import dynamic from "next/dynamic"
+import { lazyOnClient } from "@/lib/client-only"
 
 import { isSepticWork } from "@/lib/answer-first"
 import type { ContentDocument } from "@/lib/content"
@@ -64,13 +64,13 @@ import { OnThisPage } from "@/components/on-this-page"
 import { RelatedContentSectionsWithStats } from "@/components/related-content-with-stats"
 import { TipsSignupSlot } from "@/components/tips-signup-slot"
 
-const ContactLeadSlot = dynamic(() =>
+const ContactLeadSlot = lazyOnClient(() =>
 	import("@/components/contact-lead").then((mod) => mod.ContactLeadSlot),
 )
-const PageViewTracker = dynamic(() =>
+const PageViewTracker = lazyOnClient(() =>
 	import("@/components/page-view-tracker").then((mod) => mod.PageViewTracker),
 )
-const YouTubeLiteEmbed = dynamic(() =>
+const YouTubeLiteEmbed = lazyOnClient(() =>
 	import("@/components/youtube-lite-embed").then((mod) => mod.YouTubeLiteEmbed),
 )
 
@@ -94,10 +94,10 @@ export function ContentPage({
 	related?: RelatedContent
 	/** Kept on the public API; view counts are no longer shown on the page. */
 	viewStats?: PageViewStats
-	searchParams?: Promise<{
+	searchParams?: {
 		quote?: string | string[]
 		tips?: string | string[]
-	}>
+	}
 }) {
 	const isServiceArea = document.slug.startsWith("service-area/")
 	const isFaq = document.slug === "faq"

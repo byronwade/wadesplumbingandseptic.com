@@ -1,5 +1,3 @@
-import type { Route } from "next"
-
 import { CatalogNav } from "@/components/catalog-nav"
 import {
 	catalogSlugForGuide,
@@ -33,7 +31,7 @@ export function GuideDirectory({ guides }: { guides: DirectoryGuide[] }) {
 			.sort((left, right) => left.title.localeCompare(right.title))
 			.map((guide) => ({
 				key: guide.slug,
-				href: `/${guide.slug}` as Route,
+				href: `/${guide.slug}`,
 				title: guide.title,
 			})),
 	}))
@@ -46,7 +44,7 @@ export function GuideDirectory({ guides }: { guides: DirectoryGuide[] }) {
 		.sort((left, right) => left.title.localeCompare(right.title))
 		.map((guide) => ({
 			key: guide.slug,
-			href: `/${guide.slug}` as Route,
+			href: `/${guide.slug}`,
 			title: guide.title,
 		}))
 	const sections = [

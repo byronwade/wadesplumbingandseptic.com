@@ -1,10 +1,13 @@
-import type { NextConfig } from "next"
-
 import { siteConfig } from "../lib/site"
 
-type SiteRedirect = Awaited<
-	ReturnType<NonNullable<NextConfig["redirects"]>>
->[number]
+export type SiteRedirect = {
+	source: string
+	destination: string
+	permanent?: boolean
+	statusCode?: 301 | 302 | 307 | 308
+	has?: Array<{ type: "host"; value: string }>
+	missing?: Array<{ type: "host"; value: string }>
+}
 
 /** Short city URLs from WordPress content → canonical service-area pages. */
 const SERVICE_AREA_CITIES = [
@@ -76,8 +79,8 @@ const RETIRED_SERVICE_SLUGS = [
 ] as const
 
 /**
- * Former brand domain attached to this Vercel project. Requests must 301 to
- * the www origin with the same path (query is forwarded by Next).
+ * Former brand domain. Requests must 301 to the www origin with the same
+ * path. Query strings are forwarded in `redirectLocationUrl`.
  */
 export const LEGACY_SITE_HOSTS = ["wadesinc.io", "www.wadesinc.io"] as const
 

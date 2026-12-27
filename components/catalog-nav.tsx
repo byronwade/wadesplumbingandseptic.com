@@ -1,9 +1,8 @@
-import type { Route } from "next"
-import Link from "next/link"
+import Link from "@/components/app-link"
 
 export type CatalogNavItem = {
 	key: string
-	href: Route
+	href: string
 	title: string
 }
 

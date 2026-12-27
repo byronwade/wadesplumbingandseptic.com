@@ -71,7 +71,7 @@ test("trust and directory hub SERP titles name Santa Cruz County and fit 60 char
 })
 
 test("/service-areas JSON-LD is a CollectionPage ItemList of every town hub", () => {
-	const source = fs.readFileSync("app/(site)/service-areas/page.tsx", "utf8")
+	const source = fs.readFileSync("src/routes/_site/service-areas.tsx", "utf8")
 	assert.match(source, /collectionPageJsonLd/)
 	assert.doesNotMatch(source, /webPageJsonLd/)
 	assert.match(source, /title: serviceAreasHub.title/)
@@ -125,7 +125,7 @@ test("/service-areas.md twin uses the same Santa Cruz County hub title as HTML",
 	)
 
 	const pageSource = fs.readFileSync(
-		"app/(site)/service-areas/page.tsx",
+		"src/routes/_site/service-areas.tsx",
 		"utf8",
 	)
 	assert.match(pageSource, /title: serviceAreasHub.title/)

@@ -1,7 +1,6 @@
 "use client"
 
-import type { Route } from "next"
-import Link from "next/link"
+import Link from "@/components/app-link"
 import {
 	ArrowRight,
 	BadgeCheck,
@@ -70,7 +69,7 @@ function MegaLink({ href, label, description, icon }: MegaNavItem) {
 				<Link
 					prefetch={false}
 					className="focus-visible:ring-ring group relative flex items-start gap-3.5 rounded-lg p-3 transition-colors outline-none hover:bg-white/[0.05] focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--ring-offset)]"
-					href={href as Route}
+					href={href}
 				>
 					<span className="text-primary-bright grid size-9 shrink-0 place-items-center rounded-md bg-white/[0.04] shadow-[var(--hairline-all)] transition-[box-shadow] group-hover:shadow-[var(--copper-rim)]">
 						<Icon className="size-[1.125rem]" aria-hidden="true" />
@@ -97,7 +96,7 @@ function MegaFooter({
 	action,
 	actionLabel,
 }: {
-	action: Route
+	action: string
 	actionLabel: string
 }) {
 	return (
@@ -162,7 +161,7 @@ function ServicesMegaMenu() {
 									<Link
 										prefetch={false}
 										className="focus-visible:ring-ring group block rounded-md p-2.5 transition-colors outline-none hover:bg-white/[0.05] focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--ring-offset)]"
-										href={item.href as Route}
+										href={item.href}
 									>
 										<span className="group-hover:text-primary-bright text-on-dark flex items-center justify-between gap-3 text-sm font-semibold tracking-[-0.01em] transition-colors">
 											{item.label}
@@ -182,7 +181,7 @@ function ServicesMegaMenu() {
 				</div>
 			</div>
 
-			<MegaFooter action={"/services" as Route} actionLabel="All services" />
+			<MegaFooter action={"/services"} actionLabel="All services" />
 		</div>
 	)
 }
@@ -206,7 +205,7 @@ function CompanyMegaMenu() {
 					<Link
 						prefetch={false}
 						className="focus-visible:ring-ring group surface-raised relative block overflow-hidden rounded-lg outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--ring-offset)]"
-						href={"/service-areas" as Route}
+						href={"/service-areas"}
 					>
 						<div className="relative aspect-16/10 lg:aspect-auto lg:h-full lg:min-h-56">
 							<LocalImage
@@ -232,10 +231,7 @@ function CompanyMegaMenu() {
 				</NavigationMenuLink>
 			</div>
 
-			<MegaFooter
-				action={freeQuoteHref as Route}
-				actionLabel={freeQuoteCtaLabel}
-			/>
+			<MegaFooter action={freeQuoteHref} actionLabel={freeQuoteCtaLabel} />
 		</div>
 	)
 }
@@ -252,7 +248,7 @@ export function SiteHeaderNav() {
 						<Link
 							prefetch={false}
 							className={cn(navigationMenuTriggerStyle(), triggerClassName)}
-							href={"/" as Route}
+							href={"/"}
 						>
 							Home
 						</Link>
@@ -274,7 +270,7 @@ export function SiteHeaderNav() {
 							<Link
 								prefetch={false}
 								className={cn(navigationMenuTriggerStyle(), triggerClassName)}
-								href={item.href as Route}
+								href={item.href}
 							>
 								{item.label}
 							</Link>

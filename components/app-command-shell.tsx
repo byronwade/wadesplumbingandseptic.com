@@ -1,8 +1,9 @@
 "use client"
 
-import dynamic from "next/dynamic"
-import { usePathname } from "next/navigation"
 import { useCallback, useEffect, useRef, useState } from "react"
+
+import { useAppPathname } from "@/lib/app-router"
+import { lazyOnClient } from "@/lib/client-only"
 
 import { freeQuoteHash, freeQuoteHref } from "@/lib/public-facts"
 import { isModifiedClick, scrollToQuoteForm } from "@/lib/quote-nav"
@@ -14,10 +15,10 @@ import { OPEN_GLOBAL_SEARCH_EVENT } from "@/lib/search-events"
   time someone opens search. Shipping it statically cost every page about
   80 KB of JavaScript (25 KB compressed) that most visitors never use.
 */
-const CommandMenuDialog = dynamic(
+const CommandMenuDialog = lazyOnClient(
 	() =>
 		import("@/components/command-menu").then((mod) => mod.CommandMenuDialog),
-	{ ssr: false },
+	null,
 )
 
 /**
@@ -28,7 +29,7 @@ const CommandMenuDialog = dynamic(
 export function AppCommandShell() {
 	const [open, setOpen] = useState(false)
 	const [requested, setRequested] = useState(false)
-	const pathname = usePathname()
+	const pathname = useAppPathname()
 	// Whatever had focus when search opened (usually a header search button).
 	const returnFocusRef = useRef<HTMLElement | null>(null)
 

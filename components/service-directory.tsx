@@ -1,5 +1,3 @@
-import type { Route } from "next"
-
 import { CatalogNav } from "@/components/catalog-nav"
 import {
 	serviceCategories,
@@ -33,7 +31,7 @@ export function ServiceDirectory({
 				.sort((left, right) => left.title.localeCompare(right.title))
 				.map((service) => ({
 					key: service.slug,
-					href: `/service-offerings/${service.slug}` as Route,
+					href: `/service-offerings/${service.slug}`,
 					title: service.title,
 				})),
 		}
@@ -47,7 +45,7 @@ export function ServiceDirectory({
 		.sort((left, right) => left.title.localeCompare(right.title))
 		.map((service) => ({
 			key: service.slug,
-			href: `/service-offerings/${service.slug}` as Route,
+			href: `/service-offerings/${service.slug}`,
 			title: service.title,
 		}))
 	const sections = leftover.length

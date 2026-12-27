@@ -57,7 +57,6 @@ export function YouTubeLiteEmbed({
 						target="_blank"
 					>
 						{/* Native img: i.ytimg.com thumbnail, no next/image or third-party JS. */}
-						{/* eslint-disable-next-line @next/next/no-img-element */}
 						<img
 							alt={`${title} video thumbnail`}
 							className="absolute inset-0 h-full w-full object-cover"

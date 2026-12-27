@@ -18,7 +18,6 @@ export type CompanyLogoProps = {
 export function CompanyLogo({ name, className, alt = "" }: CompanyLogoProps) {
 	return (
 		// Static SVGs. next/image is unoptimized here and still adds client JS.
-		// eslint-disable-next-line @next/next/no-img-element
 		<img
 			alt={alt}
 			className={className}

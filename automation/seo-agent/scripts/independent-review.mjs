@@ -11,7 +11,7 @@ const review = reviewReadiness({
 	rootConfig: readFileSync(
 		resolve(
 			repoRoot,
-			["next.config.ts", "next.config.mjs", "next.config.js"].find((path) =>
+			["vite.config.ts", "wrangler.jsonc", "next.config.ts"].find((path) =>
 				existsSync(resolve(repoRoot, path)),
 			),
 		),

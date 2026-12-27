@@ -1,8 +1,7 @@
 import assert from "node:assert/strict"
 import test from "node:test"
-import { unstable_getResponseFromNextConfig } from "next/experimental/testing/server"
-
 import { catchAllPrefixBypasses, siteRedirects } from "../../config/redirects"
+import { probeUrl } from "./redirect-probe"
 
 function isParameterized(source: string) {
 	return source.includes(":") || source.includes("*")
@@ -38,7 +37,6 @@ test("catch-all prefix bypasses cover every one-segment redirect", () => {
 })
 
 test("WordPress /lp and /expert-tips prefixes land in one hop", async () => {
-	const { default: nextConfig } = await import("../../next.config")
 	const probes = [
 		["/lp/emergency-plumber-santa-cruz-county", "/contact"],
 		["/expert-tips/emergency-plumber-santa-cruz-county", "/contact"],
@@ -73,36 +71,24 @@ test("WordPress /lp and /expert-tips prefixes land in one hop", async () => {
 	] as const
 
 	for (const [from, destination] of probes) {
-		const response = await unstable_getResponseFromNextConfig({
-			url: `https://example.com${from}`,
-			nextConfig,
-		})
+		const response = probeUrl(`https://example.com${from}`)
 		assert.equal(response.status, 308, from)
-		assert.equal(
-			response.headers.get("location"),
-			`https://example.com${destination}`,
-			from,
-		)
+		assert.equal(response.location, `https://example.com${destination}`, from)
 		if (destination.startsWith("http")) continue
-		const second = await unstable_getResponseFromNextConfig({
-			url: `https://example.com${destination}`,
-			nextConfig,
-		})
+		const second = probeUrl(`https://example.com${destination}`)
 		assert.equal(
-			second.headers.get("location"),
+			second.location,
 			null,
-			`${from} still chains through ${destination} -> ${second.headers.get("location")}`,
+			`${from} still chains through ${destination} -> ${second.location}`,
 		)
 	}
 })
 
 test("Google Search Console HTML verification file is not redirected", async () => {
-	const { default: nextConfig } = await import("../../next.config")
-	const response = await unstable_getResponseFromNextConfig({
-		url: "https://www.wadesplumbingandseptic.com/google9923d8f225157eab.html",
-		nextConfig,
-	})
-	assert.equal(response.headers.get("location"), null)
+	const response = probeUrl(
+		"https://www.wadesplumbingandseptic.com/google9923d8f225157eab.html",
+	)
+	assert.equal(response.location, null)
 	assert.ok(
 		response.status < 300 || response.status >= 400,
 		`GSC verification file must not redirect, got ${response.status}`,

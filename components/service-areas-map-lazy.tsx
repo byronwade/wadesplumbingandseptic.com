@@ -1,20 +1,16 @@
 "use client"
 
-import dynamic from "next/dynamic"
 import { useEffect, useRef, useState } from "react"
 
-const ServiceAreasMap = dynamic(
+import { lazyOnClient } from "@/lib/client-only"
+
+const ServiceAreasMap = lazyOnClient(
 	() =>
 		import("@/components/service-areas-map").then((mod) => mod.ServiceAreasMap),
-	{
-		ssr: false,
-		loading: () => (
-			<div
-				aria-hidden="true"
-				className="bg-muted/50 border-border h-[min(62vh,30rem)] w-full animate-pulse rounded-lg border"
-			/>
-		),
-	},
+	<div
+		aria-hidden="true"
+		className="bg-muted/50 border-border h-[min(62vh,30rem)] w-full animate-pulse rounded-lg border"
+	/>,
 )
 
 /**

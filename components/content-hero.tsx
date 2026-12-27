@@ -1,5 +1,4 @@
-import type { Route } from "next"
-import Link from "next/link"
+import Link from "@/components/app-link"
 import type { ReactNode } from "react"
 import { ChevronRight } from "@/components/icons"
 
@@ -109,7 +108,7 @@ const filmCredentials = [
 export type HeroBreadcrumb = {
 	label: string
 	/** Omit on the current page crumb (rendered as plain text). */
-	href?: Route
+	href?: string
 }
 
 export type ContentHeroVariant =
@@ -128,7 +127,7 @@ export function heroCrumbsFromTrail(
 	return items.map((item, index) =>
 		index === items.length - 1
 			? { label: item.name }
-			: { href: item.path as Route, label: item.name },
+			: { href: item.path, label: item.name },
 	)
 }
 
@@ -138,13 +137,13 @@ function buildBreadcrumbs({
 	breadcrumbs,
 }: {
 	title: string
-	parent?: { href: Route; label: string }
+	parent?: { href: string; label: string }
 	breadcrumbs?: HeroBreadcrumb[]
 }): HeroBreadcrumb[] {
 	if (breadcrumbs?.length) return breadcrumbs
 
 	return [
-		{ href: "/" as Route, label: "Home" },
+		{ href: "/", label: "Home" },
 		...(parent ? [{ href: parent.href, label: parent.label }] : []),
 		{ label: title },
 	]
@@ -274,7 +273,7 @@ export function ContentHero({
 	eyebrow?: string
 	image?: string
 	imageAlt?: string
-	parent?: { href: Route; label: string }
+	parent?: { href: string; label: string }
 	breadcrumbs?: HeroBreadcrumb[]
 	variant?: ContentHeroVariant
 	/** Nuance for catalog pages (tips read softer than services). */
@@ -459,7 +458,7 @@ export function ContentHero({
 							<Link
 								prefetch={false}
 								className="text-on-dark inline-flex min-h-11 items-center underline decoration-current/40 underline-offset-4 hover:decoration-current"
-								href={"/service-areas" as Route}
+								href={"/service-areas"}
 							>
 								See if we serve your town
 							</Link>

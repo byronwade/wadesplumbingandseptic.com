@@ -156,6 +156,14 @@ const LEAD_JS_BUDGET_PATHS = new Set([
 	"/service-offerings/septic-tank-inspection-and-assessment",
 	"/service-area/santa-cruz-ca-plumbing-septic-services",
 ])
+function isHashedAppScript(src: string) {
+	const path = (src.split("?")[0] ?? src).replace(/^https?:\/\/[^/]+/, "")
+	return (
+		(path.startsWith("/assets/") && /\.(m?js)$/.test(path)) ||
+		path.startsWith("/_next/static/")
+	)
+}
+
 /** Uncompressed first-load JS. Measured home was about 586KB; maplibre alone is 926KB. */
 const FIRST_LOAD_JS_BUDGET_BYTES = 700_000
 const BANNED_FIRST_LOAD_SCRIPT = /maplibre/i
@@ -421,6 +429,7 @@ function titleNamesServiceOrTown(pathname: string, title: string) {
 function isSkippablePath(pathname: string) {
 	return (
 		pathname.startsWith("/_next/") ||
+		pathname.startsWith("/assets/") ||
 		pathname.startsWith("/api/") ||
 		pathname === "/opengraph-image" ||
 		pathname === "/twitter-image" ||
@@ -1000,7 +1009,7 @@ async function main() {
 			issues.push(`${pathname}: missing crawlable Every guide catalog`)
 		}
 		for (const src of blockingScriptSrcs(body)) {
-			if (!src.startsWith("/_next/static/")) continue
+			if (!isHashedAppScript(src)) continue
 			const assetPath = src.split("?")[0] ?? src
 			assets.add(assetPath)
 			blockingScripts.add(assetPath)
@@ -1011,7 +1020,7 @@ async function main() {
 				BANNED_FIRST_LOAD_SCRIPT.test(src)
 			)
 				issues.push(`${pathname}: first-load script includes maplibre (${src})`)
-			if (!src.startsWith("/_next/static/")) continue
+			if (!isHashedAppScript(src)) continue
 			const assetPath = src.split("?")[0] ?? src
 			assets.add(assetPath)
 			if (!LEAD_JS_BUDGET_PATHS.has(pathname)) continue

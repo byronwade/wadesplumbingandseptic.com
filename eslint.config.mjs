@@ -1,22 +1,36 @@
+import eslint from "@eslint/js"
 import { defineConfig, globalIgnores } from "eslint/config"
-import nextVitals from "eslint-config-next/core-web-vitals"
-import nextTypescript from "eslint-config-next/typescript"
+import reactHooks from "eslint-plugin-react-hooks"
+import globals from "globals"
+import tseslint from "typescript-eslint"
 
 export default defineConfig([
-	...nextVitals,
-	...nextTypescript,
-	// public/maplibre-gl/* is the vendored, minified MapLibre worker bundle synced
-	// by scripts/sync-maplibre-worker.mjs. Linting it produced ~1k warnings and
-	// failed the --max-warnings=0 gate.
+	eslint.configs.recommended,
+	...tseslint.configs.recommended,
+	{
+		languageOptions: {
+			globals: {
+				...globals.browser,
+				...globals.node,
+			},
+		},
+		plugins: {
+			"react-hooks": reactHooks,
+		},
+		rules: {
+			...reactHooks.configs.recommended.rules,
+		},
+	},
 	globalIgnores([
-		".next/**",
-		"out/**",
-		"next-env.d.ts",
+		"dist/**",
+		".output/**",
+		".wrangler/**",
+		"src/routeTree.gen.ts",
+		"lib/generated/**",
 		"public/maplibre-gl/**",
 		"automation/seo-agent/**",
 	]),
 	{
-		// mapcn-generated MapLibre wrapper updates callback refs during render.
 		files: ["components/ui/map.tsx"],
 		rules: {
 			"react-hooks/refs": "off",

@@ -1,7 +1,4 @@
-import "server-only"
-
-import type { MetadataRoute } from "next"
-import { cacheLife, cacheTag } from "next/cache"
+import type { SitemapEntry } from "@/lib/sitemap-types"
 
 import { cityServicePages, cityServicePath } from "@/lib/city-service-pages"
 import { getAllRoutes, taxonomySlug, type ContentDocument } from "@/lib/content"
@@ -20,7 +17,6 @@ import { siteConfig } from "@/lib/site"
 
 export const SITEMAP_CHUNK_SIZE = 250
 
-type SitemapEntry = MetadataRoute.Sitemap[number]
 type ChangeFrequency = NonNullable<SitemapEntry["changeFrequency"]>
 
 type EntryInput = {
@@ -179,11 +175,7 @@ function isIndexable(document: ContentDocument) {
  * Full sitemap inventory, sorted so the first chunk is the money pages.
  * Deduped by absolute URL; noindex and utility paths are omitted.
  */
-export async function buildSitemapEntries(): Promise<MetadataRoute.Sitemap> {
-	"use cache"
-	cacheTag("content:sitemap", "content:routes", "content:city-service")
-	cacheLife("max")
-
+export async function buildSitemapEntries(): Promise<SitemapEntry[]> {
 	const { pages, services, posts } = await getAllRoutes()
 	const indexablePages = pages.filter(isIndexable)
 	const indexableServices = services.filter(isIndexable)
@@ -398,9 +390,7 @@ export async function getSitemapChunkCount() {
 	return Math.max(1, Math.ceil(entries.length / SITEMAP_CHUNK_SIZE))
 }
 
-export async function getSitemapChunk(
-	id: number,
-): Promise<MetadataRoute.Sitemap> {
+export async function getSitemapChunk(id: number): Promise<SitemapEntry[]> {
 	const entries = await buildSitemapEntries()
 	const start = id * SITEMAP_CHUNK_SIZE
 	return entries.slice(start, start + SITEMAP_CHUNK_SIZE)

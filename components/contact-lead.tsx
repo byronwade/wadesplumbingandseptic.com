@@ -1,5 +1,3 @@
-import { Suspense } from "react"
-
 import { ProtectedContactLink } from "@/components/protected-contact"
 import { QuoteCallEmail } from "@/components/quote-call-email"
 import { QuoteFormEnhance } from "@/components/quote-form-enhance"
@@ -94,24 +92,13 @@ export function ContactLead({
 	)
 }
 
-async function ContactLeadFromSearch({
-	searchParams,
-}: {
-	searchParams: Promise<{ quote?: string | string[] | undefined }>
-}) {
-	const params = await searchParams
-	return <ContactLead initialError={quoteFormErrorFromQuery(params.quote)} />
-}
-
-/** Reads `?quote=` outside the static shell so /contact still prerenders. */
+/** Reads `?quote=` from the route search object. */
 export function ContactLeadSlot({
 	searchParams,
 }: {
-	searchParams: Promise<{ quote?: string | string[] | undefined }>
+	searchParams?: { quote?: string | string[] }
 }) {
 	return (
-		<Suspense fallback={<ContactLead />}>
-			<ContactLeadFromSearch searchParams={searchParams} />
-		</Suspense>
+		<ContactLead initialError={quoteFormErrorFromQuery(searchParams?.quote)} />
 	)
 }

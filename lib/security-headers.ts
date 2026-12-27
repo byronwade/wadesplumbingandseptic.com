@@ -6,8 +6,7 @@ import { YOUTUBE_IMG_ORIGIN, YOUTUBE_NOCOOKIE_ORIGIN } from "./video"
  * i.ytimg.com, and vercel.live / vercel.com so the lite embed and the
  * Vercel preview toolbar can load without a third-party script on first paint.
  *
- * next.config.ts loads this file, so imports must be relative. The `@/`
- * alias is not resolved while Next compiles the config.
+ * Keep this file free of `@/` aliases so Worker and Vite config can import it.
  */
 export const CONTENT_SECURITY_POLICY = [
 	"object-src 'none'",

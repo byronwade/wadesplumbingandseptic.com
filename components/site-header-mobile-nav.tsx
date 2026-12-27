@@ -1,5 +1,4 @@
-import type { Route } from "next"
-import Link from "next/link"
+import Link from "@/components/app-link"
 
 import { BrandLockup } from "@/components/brand-mark"
 import { CallButton } from "@/components/call-button"
@@ -26,7 +25,7 @@ function MobileNavLink({
 		<Link
 			prefetch={false}
 			className={cn("mobile-nav-link", compact && "mobile-nav-link-compact")}
-			href={href as Route}
+			href={href}
 		>
 			<span
 				className={cn(
@@ -116,7 +115,7 @@ export function SiteHeaderMobileNav() {
 								<Link
 									prefetch={false}
 									className="text-primary hover:bg-muted focus-visible:ring-ring flex min-h-11 w-full items-center rounded-md px-3 py-2 text-left text-[0.9375rem] font-semibold outline-none focus-visible:ring-2"
-									href={"/services" as Route}
+									href={"/services"}
 								>
 									Browse all services
 								</Link>

@@ -1,5 +1,3 @@
-import "server-only"
-
 import type { RelatedContent } from "@/lib/related-content"
 import { withRelatedViewStatsCached } from "@/lib/page-views/live"
 

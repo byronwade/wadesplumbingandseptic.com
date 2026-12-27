@@ -193,7 +193,10 @@ test("/glossary CollectionPage JSON-LD lists hubs and points at DefinedTermSet n
 	assert.deepEqual(linked.about, { "@id": businessId })
 	assert.deepEqual(linked.publisher, { "@id": businessId })
 
-	const indexSource = fs.readFileSync("app/(site)/glossary/page.tsx", "utf8")
+	const indexSource = fs.readFileSync(
+		"src/routes/_site/glossary/index.tsx",
+		"utf8",
+	)
 	assert.match(indexSource, /glossaryIndexCollectionJsonLd/)
 	assert.match(indexSource, /breadcrumbs=\{/)
 	assert.match(indexSource, /GLOSSARY_INDEX_IMAGE_ALT/)

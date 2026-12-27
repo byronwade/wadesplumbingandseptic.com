@@ -20,7 +20,7 @@ async function main() {
 	const { getSearchIndex } = await import("../../lib/search-index")
 	const { searchDocuments } = await import("../../lib/search")
 	const { freeQuoteHref } = await import("../../lib/public-facts")
-	const { default: config } = await import("../../next.config")
+	const { siteRedirects } = await import("../../config/redirects")
 	const index = await getSearchIndex()
 	const paths = new Set(index.map(({ href }) => href))
 	let passed = 0
@@ -33,7 +33,7 @@ async function main() {
 		!paths.has("/engineered-septic-systems-santa-cruz-county"),
 		"Retired engineered septic landing page must not appear in search",
 	)
-	for (const redirect of (await config.redirects?.()) ?? []) {
+	for (const redirect of siteRedirects) {
 		// Parameterized and host-only rules do not occupy a search URL.
 		if (redirect.source.includes(":")) continue
 		if (redirect.has?.some((condition) => condition.type === "host")) continue

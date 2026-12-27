@@ -1,7 +1,11 @@
-import type { MetadataRoute } from "next"
+export type RobotsRule = {
+	userAgent: string | string[]
+	allow?: string | string[]
+	disallow?: string | string[]
+}
 
 /**
- * Private or utility paths no crawler needs. `/_next/` stays crawlable: it
+ * Private or utility paths no crawler needs. `/assets/` stays crawlable: it
  * serves the CSS, JavaScript and fonts Google needs to render each page.
  */
 export const crawlerDisallow = [
@@ -34,7 +38,7 @@ export const welcomedCrawlers = [
 	"CCBot",
 ]
 
-export function robotsRules(): MetadataRoute.Robots["rules"] {
+export function robotsRules(): RobotsRule[] {
 	return [
 		{ userAgent: "*", allow: "/", disallow: [...crawlerDisallow] },
 		{

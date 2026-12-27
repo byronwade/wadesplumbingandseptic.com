@@ -21,7 +21,6 @@ export function BrandMark({
 		<span className={cn("brand-mark-frame", className)}>
 			{/* Local files skip `/_next/image` (that route 404s here). next/image
 			    still ships a client runtime, so the mark stays a native img. */}
-			{/* eslint-disable-next-line @next/next/no-img-element */}
 			<img
 				alt="Wade's Plumbing & Septic logo"
 				decoding="async"

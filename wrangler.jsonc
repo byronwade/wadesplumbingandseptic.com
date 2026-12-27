@@ -1,0 +1,17 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "wades-plumbing-and-septic",
+	"compatibility_date": "2026-12-24",
+	"compatibility_flags": ["nodejs_compat"],
+	"main": "@tanstack/react-start/server-entry",
+	"workers_dev": true,
+	"preview_urls": true,
+	"observability": {
+		"enabled": true,
+	},
+	"assets": {
+		"html_handling": "drop-trailing-slash",
+		"not_found_handling": "none",
+		"run_worker_first": ["/google9923d8f225157eab.html", "/api/*"],
+	},
+}

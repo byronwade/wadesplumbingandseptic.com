@@ -1,5 +1,4 @@
-import type { Route } from "next"
-import Link from "next/link"
+import Link from "@/components/app-link"
 
 import { ContactCta } from "@/components/contact-cta"
 import { ContentHero } from "@/components/content-hero"
@@ -60,9 +59,9 @@ export function GlossaryTermPage({
 		<main id="main-content">
 			<ContentHero
 				breadcrumbs={[
-					{ href: "/" as Route, label: "Home" },
-					{ href: "/glossary" as Route, label: "Glossary" },
-					{ href: hubPath as Route, label: hubLabel },
+					{ href: "/", label: "Home" },
+					{ href: "/glossary", label: "Glossary" },
+					{ href: hubPath, label: hubLabel },
 					{ label: term.term },
 				]}
 				description={term.shortDefinition}
@@ -106,11 +105,7 @@ export function GlossaryTermPage({
 						{extraGuides.map((guide) => (
 							<p className="type-body" key={guide.href}>
 								{guide.lead}{" "}
-								<Link
-									className="text-link"
-									href={guide.href as Route}
-									prefetch={false}
-								>
+								<Link className="text-link" href={guide.href} prefetch={false}>
 									{guide.title}
 								</Link>
 								.
@@ -151,7 +146,7 @@ export function GlossaryTermPage({
 										<p className="type-body">
 											<Link
 												className="text-link font-semibold"
-												href={leaksAndLogicEpisodePath(episode.slug) as Route}
+												href={leaksAndLogicEpisodePath(episode.slug)}
 												prefetch={false}
 											>
 												{episode.articleTitle}
@@ -174,7 +169,7 @@ export function GlossaryTermPage({
 									<li key={service.slug}>
 										<Link
 											className="related-link-card"
-											href={`/service-offerings/${service.slug}` as Route}
+											href={`/service-offerings/${service.slug}`}
 											prefetch={false}
 										>
 											{service.title}
@@ -198,7 +193,7 @@ export function GlossaryTermPage({
 									<li key={related.slug}>
 										<Link
 											className="term-link"
-											href={glossaryTermPath(topic, related.slug) as Route}
+											href={glossaryTermPath(topic, related.slug)}
 											prefetch={false}
 										>
 											{related.term}
@@ -213,7 +208,7 @@ export function GlossaryTermPage({
 						Also explore the{" "}
 						<Link
 							className="text-link"
-							href={glossaryHubPath(otherTopic) as Route}
+							href={glossaryHubPath(otherTopic)}
 							prefetch={false}
 						>
 							{otherTopic === "plumbing"

@@ -1,6 +1,4 @@
-import fs from "node:fs"
-import path from "node:path"
-import matter from "gray-matter"
+import serviceListingsJson from "./generated/service-listings.json"
 
 import { coreServiceSlugs } from "@/lib/public-facts"
 
@@ -10,32 +8,19 @@ export type ListedService = {
 	description: string
 }
 
-const SERVICES_DIR = path.join(process.cwd(), "content/services")
-
 /**
- * Live service pages from committed Markdown. Layout JSON-LD and homepage
- * catalogs read this so a new or retired service cannot drift from schema.
+ * Live service pages from the generated listings index (slug, title,
+ * description only). Layout JSON-LD and homepage catalogs read this so a
+ * new or retired service cannot drift from schema.
  */
 export function listedServicePages(): ListedService[] {
-	return fs
-		.readdirSync(SERVICES_DIR)
-		.filter((name) => name.endsWith(".md"))
-		.flatMap((name) => {
-			const slug = name.slice(0, -3)
-			const { data } = matter(
-				fs.readFileSync(path.join(SERVICES_DIR, name), "utf8"),
-			)
-			if (data.noindex) return []
-			return [
-				{
-					slug,
-					title: String(data.title ?? slug).trim(),
-					description: String(data.description ?? "")
-						.replace(/\s+/g, " ")
-						.trim(),
-				},
-			]
-		})
+	return serviceListingsJson.map((service) => ({
+		slug: service.slug,
+		title: String(service.title ?? service.slug).trim(),
+		description: String(service.description ?? "")
+			.replace(/\s+/g, " ")
+			.trim(),
+	}))
 }
 
 /** Core services first (same order as llms.txt), then the rest by title. */

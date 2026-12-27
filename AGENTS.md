@@ -15,7 +15,7 @@ Banned characters and patterns:
 This includes:
 
 - Markdown under `content/` (pages, posts, services)
-- UI copy in `app/`, `components/`, and `lib/`
+- UI copy in `src/`, `components/`, and `lib/`
 - Meta descriptions, titles, alt text, and JSON-LD strings
 - GeoJSON / data strings shown to users
 
@@ -39,17 +39,11 @@ This includes:
 - Frontmatter fences: `---`
 - Mathematical minus in code: `a - b`
 
-CI validates markdown under `content/` and fails if banned dash punctuation is present. `npm run ci:dashes` (part of `seo:check`) does the same for string literals and JSX text in `app/`, `components/` and `lib/`, GeoJSON under `public/`, the generated `llms.txt` / `llms-full.txt`, and the site JSON-LD. Code comments, regex sources and console messages are not copy and are skipped.
+CI validates markdown under `content/` and fails if banned dash punctuation is present. `npm run ci:dashes` (part of `seo:check`) does the same for string literals and JSX text in `src/`, `components/` and `lib/`, GeoJSON under `public/`, the generated `llms.txt` / `llms-full.txt`, and the site JSON-LD. Code comments, regex sources and console messages are not copy and are skipped.
 
-<!-- BEGIN:nextjs-agent-rules -->
+## TanStack Start
 
-# This is NOT the Next.js you know
-
-This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
-
-This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
-
-<!-- END:nextjs-agent-rules -->
+This is a TanStack Start app on Vite, React, TanStack Router, and a single Cloudflare Worker. File routes live in `src/routes/`. Fetch data in route loaders; page components are synchronous. Do not import `next`, `next/navigation`, `next/image`, or App Router APIs. Prefer `createFileRoute`, `Route.useLoaderData()`, and `Route.useSearch()`. Read `node_modules/@tanstack/react-start/` and `node_modules/@tanstack/react-router/` docs when unsure of an API. Heed deprecation notices.
 
 ## Eve SEO Agent
 

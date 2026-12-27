@@ -1,6 +1,6 @@
 "use client"
 
-import { useRouter } from "next/navigation"
+import { useAppRouter } from "@/lib/app-router"
 import * as React from "react"
 import {
 	ArrowUpRight,
@@ -188,7 +188,7 @@ export function GlobalSearch({
 	open: boolean
 	onOpenChange: (open: boolean) => void
 }) {
-	const router = useRouter()
+	const router = useAppRouter()
 	const inputRef = React.useRef<HTMLInputElement>(null)
 	const pendingQuote = React.useRef(false)
 	const [query, setQuery] = React.useState("")

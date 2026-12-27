@@ -1,7 +1,6 @@
 "use client"
 
-import type { Route } from "next"
-import { usePathname, useRouter } from "next/navigation"
+import { useAppPathname, useAppRouter } from "@/lib/app-router"
 import { startTransition, type ReactNode } from "react"
 
 import { archiveSearchHref, type ArchiveQueryInput } from "@/lib/archive"
@@ -25,8 +24,8 @@ export function ArchiveQuerySelect({
 	query: ArchiveQueryInput
 	children: ReactNode
 }) {
-	const pathname = usePathname()
-	const router = useRouter()
+	const pathname = useAppPathname()
+	const router = useAppRouter()
 
 	return (
 		<label className="grid gap-1.5" htmlFor={id}>
@@ -41,7 +40,7 @@ export function ArchiveQuerySelect({
 						if (name === "category") next.category = nextValue
 						else next.sort = nextValue
 						startTransition(() => {
-							router.replace(archiveSearchHref(pathname, next) as Route, {
+							router.replace(archiveSearchHref(pathname, next), {
 								scroll: false,
 							})
 						})

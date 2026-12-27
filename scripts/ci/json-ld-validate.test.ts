@@ -1046,16 +1046,11 @@ test("JSON-LD @id reuse is a conflict only when types or scalars disagree", () =
 	)
 })
 
-test("JsonLd inserts graphs through useServerInsertedHTML and returns null", () => {
-	const insert = readFileSync("components/json-ld-insert.tsx", "utf8")
+test("JsonLd emits a real application/ld+json script", () => {
 	const wrapper = readFileSync("components/json-ld.tsx", "utf8")
-	assert.match(insert, /useServerInsertedHTML/)
-	assert.match(insert, /return null/)
-	assert.match(insert, /application\/ld\+json/)
-	assert.match(wrapper, /stashJsonLd/)
-	assert.match(wrapper, /JsonLdInsert/)
-	assert.match(insert, /usePathname/)
-	assert.match(insert, /FLUSH_WINDOW_MS/)
+	assert.match(wrapper, /type="application\/ld\+json"/)
+	assert.match(wrapper, /serializeJsonLd/)
+	assert.match(wrapper, /dangerouslySetInnerHTML/)
 })
 
 test("homepage JSON-LD parses, names the canonical business, and stays under 15 KB", () => {

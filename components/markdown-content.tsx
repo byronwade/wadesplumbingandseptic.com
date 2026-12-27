@@ -1,5 +1,4 @@
-import type { Route } from "next"
-import Link from "next/link"
+import Link from "@/components/app-link"
 import ReactMarkdown, {
 	defaultUrlTransform,
 	type ExtraProps,
@@ -82,7 +81,7 @@ function MarkdownLink({
 	const props = withoutNode(rest)
 	if (href.startsWith("/")) {
 		return (
-			<Link prefetch={false} href={href as Route} {...props}>
+			<Link prefetch={false} href={href} {...props}>
 				{children}
 			</Link>
 		)

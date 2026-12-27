@@ -1,7 +1,6 @@
 "use client"
 
-import type { Route } from "next"
-import Link from "next/link"
+import Link from "@/components/app-link"
 import { useId, useState } from "react"
 
 import { CallButton } from "@/components/call-button"
@@ -58,11 +57,7 @@ export function TownLookup({ towns }: { towns: Town[] }) {
 						<ul className="flex flex-col gap-[min(0.5rem,8px)]">
 							{matches.map((town) => (
 								<li key={town.slug}>
-									<Link
-										prefetch={false}
-										className="town-link"
-										href={town.href as Route}
-									>
+									<Link prefetch={false} className="town-link" href={town.href}>
 										<MapPin
 											aria-hidden="true"
 											className="text-primary size-4 shrink-0"

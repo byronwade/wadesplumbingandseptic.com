@@ -198,7 +198,7 @@ test("coverage polygon includes every mapped town and names selected Las Lomas",
 	}
 	const mapSource = fs.readFileSync("components/service-areas-map.tsx", "utf8")
 	assert.match(mapSource, /selected Las Lomas/)
-	const home = fs.readFileSync("app/(home)/page.tsx", "utf8")
+	const home = fs.readFileSync("src/routes/_site/index.tsx", "utf8")
 	assert.match(home, /faqPageJsonLd/)
 	assert.equal(home.includes("listedServicesJsonLd"), false)
 	assert.equal(home.includes("offerCatalogJsonLd"), false)
@@ -306,7 +306,7 @@ test("all 55 published /service-area/* URLs map to areaServed Place #area ids", 
 test("only the sitewide business node is typed as a Plumber", () => {
 	// Other nodes reference it by @id. A second typed Plumber without an
 	// address or phone is reported as a LocalBusiness markup error.
-	const offenders = ["app", "lib", "components"]
+	const offenders = ["src", "lib", "components"]
 		.flatMap((root) =>
 			fs
 				.readdirSync(root, { recursive: true, withFileTypes: true })

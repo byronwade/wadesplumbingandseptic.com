@@ -21,6 +21,7 @@ function firstHop(value: string | null) {
 
 export function quoteClientIp(headers: Headers) {
 	return (
+		firstHop(headers.get("cf-connecting-ip")) ||
 		firstHop(headers.get("x-vercel-forwarded-for")) ||
 		headers.get("x-real-ip")?.trim() ||
 		firstHop(headers.get("x-forwarded-for")) ||

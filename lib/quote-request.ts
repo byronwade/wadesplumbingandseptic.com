@@ -169,20 +169,25 @@ export function quoteFormErrorFromQuery(
 	return null
 }
 
-/** Vercel Production is the only place a missing mailer should fail closed. */
-export function canAcceptWithoutMailer(vercelEnv = process.env.VERCEL_ENV) {
-	return vercelEnv !== "production"
+/**
+ * Production is the only place a missing mailer should fail closed.
+ * Cloudflare sets ENVIRONMENT=production; Vercel set VERCEL_ENV.
+ */
+export function canAcceptWithoutMailer(
+	env = process.env.ENVIRONMENT ?? process.env.VERCEL_ENV,
+) {
+	return env !== "production"
 }
 
 /**
- * True when quote email can be delivered, or when this is not Vercel
- * Production (same preview/local exception as canAcceptWithoutMailer).
+ * True when quote email can be delivered, or when this is not Production
+ * (same preview/local exception as canAcceptWithoutMailer).
  * Checks only whether RESEND_API_KEY is set. Never logs or returns the value.
  */
 export function quoteEmailConfigured(
 	apiKey = process.env.RESEND_API_KEY,
-	vercelEnv = process.env.VERCEL_ENV,
+	env = process.env.ENVIRONMENT ?? process.env.VERCEL_ENV,
 ) {
 	if (typeof apiKey === "string" && apiKey.length > 0) return true
-	return canAcceptWithoutMailer(vercelEnv)
+	return canAcceptWithoutMailer(env)
 }

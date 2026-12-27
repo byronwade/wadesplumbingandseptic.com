@@ -42,7 +42,7 @@ test("ignores commented-out declarations and other selectors", () => {
 	assert.equal(overflowWrapOf(css, ".type-title"), undefined)
 })
 
-const globals = fs.readFileSync("app/globals.css", "utf8")
+const globals = fs.readFileSync("src/styles/globals.css", "utf8")
 
 test("enlarged text on the document can wrap instead of widening the page", () => {
 	assert.equal(overflowWrapOf(globals, "html"), "anywhere")
@@ -129,7 +129,7 @@ for (const source of [
 	})
 }
 
-const sourceFiles = ["app", "components", "lib"].flatMap((root) =>
+const sourceFiles = ["src", "components", "lib"].flatMap((root) =>
 	fs
 		.readdirSync(root, { recursive: true, withFileTypes: true })
 		.filter((entry) => entry.isFile() && /\.[cm]?[jt]sx?$/.test(entry.name))

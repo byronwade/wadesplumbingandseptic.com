@@ -1,5 +1,4 @@
-import type { Route } from "next"
-import Link from "next/link"
+import Link from "@/components/app-link"
 
 import { postCategoryAliases } from "@/lib/post-categories"
 
@@ -22,7 +21,7 @@ export function TipTopicLinks() {
 						<Link
 							prefetch={false}
 							className="surface-panel inline-flex min-h-11 max-w-full items-center px-[min(1rem,16px)] py-[min(0.5rem,8px)] text-sm font-semibold [overflow-wrap:anywhere]"
-							href={topic.href as Route}
+							href={topic.href}
 						>
 							{topic.label}
 						</Link>

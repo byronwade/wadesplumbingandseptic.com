@@ -37,7 +37,7 @@ for (const root of [
 	"content/pages",
 	"content/posts",
 	"content/services",
-	"app",
+	"src",
 	"components",
 	"lib",
 ]) {

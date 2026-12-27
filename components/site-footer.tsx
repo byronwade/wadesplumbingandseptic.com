@@ -1,5 +1,4 @@
-import type { Route } from "next"
-import Link from "next/link"
+import Link from "@/components/app-link"
 
 import { BrandLockup } from "@/components/brand-mark"
 import { CompanyLogo } from "@/components/company-logos"
@@ -228,11 +227,7 @@ function FooterColumn({
 			<ul className="text-on-dark-muted mt-3 text-sm">
 				{links.map((link) => (
 					<li key={link.href}>
-						<Link
-							prefetch={false}
-							className="footer-a"
-							href={link.href as Route}
-						>
+						<Link prefetch={false} className="footer-a" href={link.href}>
 							{link.label}
 						</Link>
 					</li>

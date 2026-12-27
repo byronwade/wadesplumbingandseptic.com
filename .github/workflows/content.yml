@@ -8,7 +8,7 @@ on:
       - "lib/content.ts"
       - "lib/city-service-pages.ts"
       - "lib/glossary/**"
-      - "app/**"
+      - "src/**"
       - "scripts/ci/**"
       - ".github/workflows/content.yml"
   pull_request:
@@ -18,7 +18,7 @@ on:
       - "lib/content.ts"
       - "lib/city-service-pages.ts"
       - "lib/glossary/**"
-      - "app/**"
+      - "src/**"
       - "scripts/ci/**"
       - ".github/workflows/content.yml"
   workflow_dispatch:
@@ -64,8 +64,6 @@ jobs:
 
       - name: Build for route generation
         run: npm run build
-        env:
-          NEXT_TELEMETRY_DISABLED: "1"
 
       - name: Assert expected content collections exist
         run: node scripts/ci/assert-content-collections.mjs

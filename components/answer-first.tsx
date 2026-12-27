@@ -1,5 +1,4 @@
-import type { Route } from "next"
-import Link from "next/link"
+import Link from "@/components/app-link"
 
 import { type AnswerFirstInput } from "@/lib/answer-first"
 import { contactInfo } from "@/lib/contact"
@@ -95,7 +94,7 @@ export function AnswerFirst({
 							<span className="whitespace-nowrap">
 								<Link
 									className={tapLinkClass}
-									href={freeQuoteHref as Route}
+									href={freeQuoteHref}
 									prefetch={false}
 								>
 									request a free quote
@@ -106,7 +105,7 @@ export function AnswerFirst({
 							<>
 								<Link
 									className={tapLinkClass}
-									href={freeQuoteHref as Route}
+									href={freeQuoteHref}
 									prefetch={false}
 								>
 									request a free quote

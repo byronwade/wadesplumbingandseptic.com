@@ -19,7 +19,6 @@ permissions:
 
 env:
   FORCE_COLOR: "1"
-  NEXT_TELEMETRY_DISABLED: "1"
 
 jobs:
   shadscan:

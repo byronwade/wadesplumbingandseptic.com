@@ -1,9 +1,9 @@
 "use client"
 
-import dynamic from "next/dynamic"
 import { useEffect, useState } from "react"
 
 import { StaticHeaderNav } from "@/components/static-header-nav"
+import { lazyOnClient } from "@/lib/client-only"
 
 /**
  * Static fallback + idle hydration for the Radix mega-menu. Keeping that
@@ -13,16 +13,9 @@ import { StaticHeaderNav } from "@/components/static-header-nav"
  * Phones never download the mega-menu chunk: the hamburger in HeaderToolbar
  * covers navigation there.
  */
-const SiteHeaderNav = dynamic(
+const SiteHeaderNav = lazyOnClient(
 	() => import("@/components/site-header-nav").then((mod) => mod.SiteHeaderNav),
-	{
-		ssr: false,
-		/*
-		  Keep the server links on screen while the mega-menu chunk downloads.
-		  Flipping `ready` without a fallback unmounted the static nav first.
-		*/
-		loading: () => <StaticHeaderNav />,
-	},
+	<StaticHeaderNav />,
 )
 
 export function DeferredHeaderNav() {

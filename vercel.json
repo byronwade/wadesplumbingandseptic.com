@@ -31,12 +31,6 @@
 		}
 	],
 	"services": {
-		"site": {
-			"root": ".",
-			"framework": "nextjs",
-			"installCommand": "npm ci --ignore-scripts --omit=peer",
-			"buildCommand": "npm run build"
-		},
 		"eve_seo_agent": {
 			"root": "automation/seo-agent",
 			"installCommand": "npm ci --ignore-scripts --omit=peer",
@@ -68,12 +62,6 @@
 			"destination": {
 				"service": "eve_seo_agent",
 				"path": "/$1"
-			}
-		},
-		{
-			"source": "/(.*)",
-			"destination": {
-				"service": "site"
 			}
 		}
 	]

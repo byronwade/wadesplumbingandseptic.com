@@ -1,5 +1,4 @@
-import type { Route } from "next"
-import Link from "next/link"
+import Link from "@/components/app-link"
 
 import { ArchiveQuerySelect } from "@/components/archive-query-select"
 import { ContentCard } from "@/components/content-card"
@@ -64,7 +63,7 @@ function FilterChip({
 		<Link
 			aria-current={selected ? "page" : undefined}
 			className={cn("chip", selected && "chip-on")}
-			href={href as Route}
+			href={href}
 			prefetch={false}
 			scroll={false}
 		>
@@ -87,7 +86,7 @@ function SortChip({
 		<Link
 			aria-current={selected ? "page" : undefined}
 			className={cn("sort-chip", selected && "sort-chip-on")}
-			href={href as Route}
+			href={href}
 			prefetch={false}
 			scroll={false}
 		>
@@ -311,13 +310,11 @@ export function ArchiveList({
 							) : (
 								<Link
 									className="btn btn-outline btn-sm min-w-0 flex-1 sm:min-w-28 sm:flex-none"
-									href={
-										archiveSearchHref(pathname, {
-											category: activeCategory,
-											sort: sortVisible ? activeSort : null,
-											page: page - 1,
-										}) as Route
-									}
+									href={archiveSearchHref(pathname, {
+										category: activeCategory,
+										sort: sortVisible ? activeSort : null,
+										page: page - 1,
+									})}
 									prefetch={false}
 								>
 									<ArrowLeft />
@@ -332,13 +329,11 @@ export function ArchiveList({
 							) : (
 								<Link
 									className="btn btn-outline btn-sm min-w-0 flex-1 sm:min-w-28 sm:flex-none"
-									href={
-										archiveSearchHref(pathname, {
-											category: activeCategory,
-											sort: sortVisible ? activeSort : null,
-											page: page + 1,
-										}) as Route
-									}
+									href={archiveSearchHref(pathname, {
+										category: activeCategory,
+										sort: sortVisible ? activeSort : null,
+										page: page + 1,
+									})}
 									prefetch={false}
 								>
 									Next

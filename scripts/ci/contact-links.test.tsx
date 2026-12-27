@@ -171,7 +171,7 @@ test("header call buttons can keep their fixed one-line size", () => {
 })
 
 test("the cinematic hero reserves space for the sticky mobile call bar", () => {
-	const css = fs.readFileSync("app/globals.css", "utf8")
+	const css = fs.readFileSync("src/styles/globals.css", "utf8")
 	assert.match(css, /--call-bar-h/)
 	assert.match(
 		css,
@@ -213,13 +213,13 @@ test("the cinematic hero reserves space for the sticky mobile call bar", () => {
 		/@media \(width < 24rem\) \{[\s\S]*--call-bar-h: 8\.25rem;/,
 		"stacked 360px call bar needs a taller reserved height",
 	)
-	const home = fs.readFileSync("app/(home)/page.tsx", "utf8")
+	const home = fs.readFileSync("src/routes/_site/index.tsx", "utf8")
 	assert.match(home, /min-\[22\.5rem\]:grid-cols-2/)
 	assert.doesNotMatch(home, /min-\[23rem\]:grid-cols-2/)
 })
 
 test("mobile touch targets keep jump pills, catalog links, map chrome, and the call bar tappable", () => {
-	const css = fs.readFileSync("app/globals.css", "utf8")
+	const css = fs.readFileSync("src/styles/globals.css", "utf8")
 	assert.match(
 		css,
 		/\.page-jump-pill \{\s*min-height: min\(2\.5rem, 40px\);/,
@@ -323,7 +323,7 @@ test("email CTA is a mailto button with an accessible name", () => {
 
 test("call labels in app and components use CallLabel", () => {
 	const offenders: string[] = []
-	for (const dir of ["app", "components"]) {
+	for (const dir of ["src", "components"]) {
 		for (const file of fs.readdirSync(dir, { recursive: true }) as string[]) {
 			if (!/\.tsx$/.test(file)) continue
 			const source = fs.readFileSync(path.join(dir, file), "utf8")

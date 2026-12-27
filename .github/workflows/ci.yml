@@ -16,7 +16,7 @@ permissions:
 
 env:
   FORCE_COLOR: "1"
-  NEXT_TELEMETRY_DISABLED: "1"
+  VITE_CJS_IGNORE_WARNING: "1"
 
 jobs:
   # Hard rule: never use GitHub-hosted labels (ubuntu-latest, windows-latest, macos-*).
@@ -99,7 +99,7 @@ jobs:
       - name: Setup Node
         uses: ./.github/actions/setup-node
 
-      - name: Next.js production build
+      - name: TanStack Start production build
         run: npm run build
 
       - name: Crawl built pages for broken links and JSON-LD
@@ -108,9 +108,9 @@ jobs:
       - name: Upload build artifacts
         uses: actions/upload-artifact@v4
         with:
-          name: next-build-${{ github.sha }}
+          name: start-build-${{ github.sha }}
           path: |
-            .next
+            dist
             public
           retention-days: 3
           if-no-files-found: error

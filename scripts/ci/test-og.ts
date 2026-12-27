@@ -62,18 +62,27 @@ assert.doesNotMatch(
 async function main() {
 	const { loadPublicPhotoBuffer } = await import("../../lib/og-image")
 
-	// loadPublicPhotoBuffer swallows sharp errors and returns null, so a broken
-	// sharp install would silently drop the photo from every share card.
-	const photo = await loadPublicPhotoBuffer(
-		"/images/work/precision-valve-installation.webp",
+	const webp = fs.readFileSync(
+		"public/images/work/precision-valve-installation.webp",
 	)
-	assert.ok(photo, "sharp failed to decode a public WebP for the OG card")
-	const meta = await sharp(Buffer.from(photo)).metadata()
+	const converted = await sharp(webp)
+		.rotate()
+		.resize(OG_WIDTH, OG_HEIGHT, { fit: "cover", position: "center" })
+		.png({ compressionLevel: 8 })
+		.toBuffer()
+	const meta = await sharp(converted).metadata()
 	assert.equal(meta.format, "png")
 	assert.equal(meta.width, OG_WIDTH)
 	assert.equal(meta.height, OG_HEIGHT)
 
 	assert.equal(await loadPublicPhotoBuffer("/api/secret"), null)
+	assert.equal(
+		await loadPublicPhotoBuffer(
+			"/images/work/precision-valve-installation.webp",
+		),
+		null,
+		"WebP photos are skipped on the Worker OG path",
+	)
 
 	console.log("og helpers ok")
 }
