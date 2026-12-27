@@ -110,7 +110,7 @@ Content lives in:
 
 ## Cloudflare Workers deployment
 
-Worker name: `wades-plumbing-and-septic` (Byron's Cloudflare account).
+Worker name: `wadesplumbingandseptic-com` (Byron's Cloudflare account). Wrangler `name` is the deploy target, not a rename of an existing script. `npm run deploy` uploads `wadesplumbingandseptic-com`. Secrets and custom domains on `wades-plumbing-and-septic` stay there until you move them.
 
 ```bash
 npx wrangler login
@@ -123,14 +123,14 @@ D1 is bound in `wrangler.jsonc` as `DB` (`wadesplumbingandseptic-com`). Schema l
 npx wrangler d1 execute wadesplumbingandseptic-com --local --file=db/schema.sql
 ```
 
-Secrets for production:
+Put secrets on `wadesplumbingandseptic-com` before pointing the public hostnames at it:
 
 ```bash
-npx wrangler secret put RESEND_API_KEY
-npx wrangler secret put ENVIRONMENT
+npx wrangler secret put RESEND_API_KEY --name wadesplumbingandseptic-com
+npx wrangler secret put ENVIRONMENT --name wadesplumbingandseptic-com
 ```
 
-Set `ENVIRONMENT` to `production`. Point `wadesplumbingandseptic.com` and `www.wadesplumbingandseptic.com` at the Worker. Apex requests 308 to `www`.
+Set `ENVIRONMENT` to `production`. Then point `wadesplumbingandseptic.com` and `www.wadesplumbingandseptic.com` at `wadesplumbingandseptic-com`. Apex requests 308 to `www`. Do not move the domains first: the new Worker would serve production without those secrets.
 
 HTML, host redirects, `.md` twins, `llms*.txt`, and the Google Search Console file run through the Worker first (`run_worker_first`: `/*`). Hashed `/assets/*`, images, fonts, MapLibre, and GeoJSON stay asset-first so they skip a Worker invocation. `src/server.ts` then sets CSP and short `Cache-Control` on HTML and text. `public/_headers` covers the immutable static files.
 

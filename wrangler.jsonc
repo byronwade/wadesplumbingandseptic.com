@@ -1,6 +1,6 @@
 {
 	"$schema": "node_modules/wrangler/config-schema.json",
-	"name": "wades-plumbing-and-septic",
+	"name": "wadesplumbingandseptic-com",
 	"compatibility_date": "2026-12-24",
 	"compatibility_flags": ["nodejs_compat"],
 	"main": "src/server.ts",
