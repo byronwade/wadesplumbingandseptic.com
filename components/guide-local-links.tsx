@@ -1,5 +1,4 @@
-import type { Route } from "next"
-import Link from "next/link"
+import Link from "@/components/app-link"
 
 import type { ArchiveItem } from "@/lib/archive"
 
@@ -34,22 +33,14 @@ export function GuideLocalLinks({
 			<ul className="mt-4 grid grid-cols-1 gap-[min(0.5rem,8px)] sm:grid-cols-2">
 				{serviceLinks.map((item) => (
 					<li key={item.href}>
-						<Link
-							className={linkClass}
-							href={item.href as Route}
-							prefetch={false}
-						>
+						<Link className={linkClass} href={item.href} prefetch={false}>
 							{item.title}
 						</Link>
 					</li>
 				))}
 				{townLinks.map((item) => (
 					<li key={item.href}>
-						<Link
-							className={linkClass}
-							href={item.href as Route}
-							prefetch={false}
-						>
+						<Link className={linkClass} href={item.href} prefetch={false}>
 							{item.title}
 						</Link>
 					</li>

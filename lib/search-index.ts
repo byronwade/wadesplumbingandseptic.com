@@ -1,7 +1,3 @@
-import "server-only"
-
-import { cacheLife, cacheTag } from "next/cache"
-
 import { redirectSourcePaths } from "@/config/redirects"
 import {
 	cityServicePages,
@@ -108,10 +104,6 @@ function serviceBoostKeywords(title: string, category?: string) {
 }
 
 export async function getSearchIndex(): Promise<SearchDocument[]> {
-	"use cache"
-	cacheTag("content:search-index")
-	cacheLife("max")
-
 	const [services, posts, pages, glossaryEntries] = await Promise.all([
 		getCollection("services"),
 		getCollection("posts"),

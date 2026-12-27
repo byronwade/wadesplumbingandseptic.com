@@ -2,7 +2,7 @@ import ts from "typescript"
 
 /**
  * Dash punctuation is banned in user-facing copy (see AGENTS.md). Markdown is
- * checked by validate-content.mjs; this guard covers UI strings in app/,
+ * checked by validate-content.mjs; this guard covers UI strings in src/,
  * components/ and lib/, generated text such as llms.txt and JSON-LD, and
  * GeoJSON labels.
  */

@@ -1,6 +1,6 @@
 "use client"
 
-import { useRouter } from "next/navigation"
+import { useAppRouter } from "@/lib/app-router"
 import * as React from "react"
 
 import {
@@ -48,7 +48,7 @@ export function CommandMenuDialog({
 	onOpenChange,
 	onCloseAutoFocus,
 }: CommandMenuDialogProps) {
-	const router = useRouter()
+	const router = useAppRouter()
 	const pendingQuote = React.useRef(false)
 	const [query, setQuery] = React.useState("")
 	const [index, setIndex] = React.useState(() => getCachedSearchIndex())

@@ -1,17 +1,23 @@
 import { readFile } from "node:fs/promises"
 import { join } from "node:path"
 
-import { ImageResponse } from "next/og"
-import sharp from "sharp"
+import { initWasm, Resvg } from "@resvg/resvg-wasm"
+import resvgWasm from "@resvg/resvg-wasm/index_bg.wasm"
+import satori from "satori"
 
-import { OG_HEIGHT, OG_WIDTH, sanitizeOgImagePath } from "@/lib/og"
+import { OG_HEIGHT, OG_WIDTH } from "@/lib/og"
+import { loadPublicPhotoBuffer } from "@/lib/og-photo"
 import { siteConfig } from "@/lib/site"
+
+export { loadPublicPhotoBuffer } from "@/lib/og-photo"
 
 export type OgRenderOptions = {
 	title: string
 	eyebrow?: string
 	/** Site-relative /images/… path for the full-bleed photo. */
 	image?: string | null
+	/** Request origin so the Worker can fetch public PNG/JPEG without Node fs. */
+	origin?: string
 }
 
 const INK = "#0E0C0A"
@@ -20,16 +26,43 @@ const COPPER_BRIGHT = "#e18e4c"
 const PAPER = "#fcfaf6"
 const MUTED = "#d6cfc4"
 
+type OgAssetPack = {
+	archivo: string
+	manropeBold: string
+	manropeMedium: string
+	mark: string
+}
+
+async function loadOgAssetPack(): Promise<OgAssetPack | null> {
+	try {
+		const generated = await import("@/lib/generated/og-assets.json")
+		return generated.default as OgAssetPack
+	} catch {
+		return null
+	}
+}
+
 async function loadOgAsset(filename: string) {
 	return readFile(join(process.cwd(), "assets/og", filename))
 }
 
+function bufferFromBase64(value: string) {
+	return Buffer.from(value, "base64")
+}
+
 export async function loadOgFonts() {
-	const [archivo, manropeBold, manropeMedium] = await Promise.all([
-		loadOgAsset("Archivo-ExtraBold.woff"),
-		loadOgAsset("Manrope-Bold.woff"),
-		loadOgAsset("Manrope-Medium.woff"),
-	])
+	const pack = await loadOgAssetPack()
+	const [archivo, manropeBold, manropeMedium] = pack
+		? [
+				bufferFromBase64(pack.archivo),
+				bufferFromBase64(pack.manropeBold),
+				bufferFromBase64(pack.manropeMedium),
+			]
+		: await Promise.all([
+				loadOgAsset("Archivo-ExtraBold.woff"),
+				loadOgAsset("Manrope-Bold.woff"),
+				loadOgAsset("Manrope-Medium.woff"),
+			])
 
 	return [
 		{
@@ -54,31 +87,19 @@ export async function loadOgFonts() {
 }
 
 export async function loadOgMarkDataUrl() {
+	const pack = await loadOgAssetPack()
+	if (pack) return `data:image/png;base64,${pack.mark}`
 	const mark = await loadOgAsset("wades-mark.png")
 	return `data:image/png;base64,${mark.toString("base64")}`
 }
 
-/** Load a public image as PNG bytes for Satori's ArrayBuffer img src. */
-export async function loadPublicPhotoBuffer(
-	image: string | null | undefined,
-): Promise<ArrayBuffer | null> {
-	const path = sanitizeOgImagePath(image ?? undefined)
-	if (!path) return null
+let resvgReady: Promise<void> | null = null
 
-	try {
-		const file = await readFile(join(process.cwd(), "public", path))
-		const png = await sharp(file)
-			.rotate()
-			.resize(OG_WIDTH, OG_HEIGHT, { fit: "cover", position: "center" })
-			.png({ compressionLevel: 8 })
-			.toBuffer()
-		return png.buffer.slice(
-			png.byteOffset,
-			png.byteOffset + png.byteLength,
-		) as ArrayBuffer
-	} catch {
-		return null
+async function ensureResvg() {
+	if (!resvgReady) {
+		resvgReady = initWasm(resvgWasm)
 	}
+	await resvgReady
 }
 
 function titleFontSize(title: string) {
@@ -92,11 +113,12 @@ export async function renderOgImage({
 	title,
 	eyebrow,
 	image,
+	origin,
 }: OgRenderOptions) {
 	const [fonts, markSrc, photoBuffer] = await Promise.all([
 		loadOgFonts(),
 		loadOgMarkDataUrl(),
-		loadPublicPhotoBuffer(image),
+		loadPublicPhotoBuffer(image, origin),
 	])
 
 	const displayTitle = title.trim() || siteConfig.name
@@ -104,7 +126,7 @@ export async function renderOgImage({
 	const size = titleFontSize(displayTitle)
 	const hasPhoto = Boolean(photoBuffer)
 
-	return new ImageResponse(
+	const svg = await satori(
 		<div
 			style={{
 				width: OG_WIDTH,
@@ -127,7 +149,6 @@ export async function renderOgImage({
 						display: "flex",
 					}}
 				>
-					{/* eslint-disable-next-line @next/next/no-img-element */}
 					<img
 						alt=""
 						height={OG_HEIGHT}
@@ -164,7 +185,6 @@ export async function renderOgImage({
 						opacity: 0.1,
 					}}
 				>
-					{/* eslint-disable-next-line @next/next/no-img-element */}
 					<img alt="" height={360} src={markSrc} width={360} />
 				</div>
 			) : null}
@@ -191,7 +211,6 @@ export async function renderOgImage({
 						alignItems: "center",
 					}}
 				>
-					{/* eslint-disable-next-line @next/next/no-img-element */}
 					<img
 						alt=""
 						height={64}
@@ -358,4 +377,15 @@ export async function renderOgImage({
 			fonts,
 		},
 	)
+
+	await ensureResvg()
+	const png = new Resvg(svg, {
+		fitTo: { mode: "width", value: OG_WIDTH },
+	})
+		.render()
+		.asPng()
+
+	return new Response(Uint8Array.from(png), {
+		headers: { "Content-Type": "image/png" },
+	})
 }

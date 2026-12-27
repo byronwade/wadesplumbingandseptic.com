@@ -1,5 +1,4 @@
-import type { Route } from "next"
-import Link from "next/link"
+import Link from "@/components/app-link"
 
 import { CallButton } from "@/components/call-button"
 import { FreeQuoteButton } from "@/components/free-quote-button"
@@ -41,7 +40,7 @@ export function TownPageLinks({ pathname }: { pathname: string }) {
 							<li className="max-w-full min-w-0" key={service.href}>
 								<Link
 									className={chipClass}
-									href={service.href as Route}
+									href={service.href}
 									prefetch={false}
 								>
 									{service.title}
@@ -55,11 +54,7 @@ export function TownPageLinks({ pathname }: { pathname: string }) {
 					<ul className="mt-6 flex flex-wrap gap-[min(0.75rem,12px)]">
 						{nearby.map((town) => (
 							<li className="max-w-full min-w-0" key={town.slug}>
-								<Link
-									className={chipClass}
-									href={town.href as Route}
-									prefetch={false}
-								>
+								<Link className={chipClass} href={town.href} prefetch={false}>
 									{town.name} plumbing and septic
 								</Link>
 							</li>
@@ -67,7 +62,7 @@ export function TownPageLinks({ pathname }: { pathname: string }) {
 						<li className="max-w-full min-w-0">
 							<Link
 								className={chipClass}
-								href={"/service-areas" as Route}
+								href={"/service-areas"}
 								prefetch={false}
 							>
 								All service areas
@@ -81,7 +76,7 @@ export function TownPageLinks({ pathname }: { pathname: string }) {
 							<li key={guide.href}>
 								<Link
 									className="related-link-card"
-									href={guide.href as Route}
+									href={guide.href}
 									prefetch={false}
 								>
 									{guide.title}

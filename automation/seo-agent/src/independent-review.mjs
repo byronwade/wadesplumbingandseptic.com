@@ -39,7 +39,7 @@ export function reviewReadiness({
 		completionBlockers.push(
 			block(
 				"PUBLIC_TYPESCRIPT_BUILD_SUPPRESSED",
-				"next.config.js suppresses TypeScript build errors.",
+				"Root Vite/Wrangler config suppresses TypeScript build errors.",
 			),
 		);
 	}
@@ -47,7 +47,7 @@ export function reviewReadiness({
 		completionBlockers.push(
 			block(
 				"PUBLIC_ESLINT_BUILD_SUPPRESSED",
-				"next.config.js suppresses ESLint build errors.",
+				"Root Vite/Wrangler config suppresses ESLint build errors.",
 			),
 		);
 	}

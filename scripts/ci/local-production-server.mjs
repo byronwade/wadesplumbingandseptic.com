@@ -39,20 +39,19 @@ export function resolveTsxCli() {
 	}
 }
 
-export function resolveNextBin() {
+export function resolveViteBin() {
 	try {
-		return require.resolve("next/dist/bin/next")
+		return require.resolve("vite/bin/vite.js")
 	} catch {
 		const candidate = join(
 			process.cwd(),
 			"node_modules",
-			"next",
-			"dist",
+			"vite",
 			"bin",
-			"next",
+			"vite.js",
 		)
 		if (existsSync(candidate)) return candidate
-		throw new Error("next binary is unavailable; run npm ci in the repo root")
+		throw new Error("vite binary is unavailable; run npm ci in the repo root")
 	}
 }
 
@@ -152,10 +151,18 @@ export async function startProductionServer({
 	readyTimeoutMs = 45_000,
 } = {}) {
 	const listenPort = port ?? (await pickFreePort(host))
-	const nextBin = resolveNextBin()
+	const viteBin = resolveViteBin()
 	const child = spawn(
 		process.execPath,
-		[nextBin, "start", "-H", host, "-p", String(listenPort)],
+		[
+			viteBin,
+			"preview",
+			"--host",
+			host,
+			"--port",
+			String(listenPort),
+			"--bypass-lock",
+		],
 		{
 			cwd: process.cwd(),
 			env: {
@@ -164,14 +171,12 @@ export async function startProductionServer({
 				HOSTNAME: host,
 			},
 			stdio: "inherit",
-			// Stay in the job process group so GitHub Actions cancellation
-			// (SIGTERM/SIGKILL of the step) also stops next start and workers.
 			detached: false,
 			windowsHide: true,
 		},
 	)
 	if (child.pid == null) {
-		throw new Error("failed to spawn Next.js production server")
+		throw new Error("failed to spawn Vite production preview")
 	}
 	const url = `http://${host}:${listenPort}`
 	try {

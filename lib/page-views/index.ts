@@ -1,7 +1,3 @@
-import "server-only"
-
-import { cacheLife, cacheTag } from "next/cache"
-
 import { pageViewKey } from "@/lib/page-views/keys"
 import {
 	attachViewStats,
@@ -19,9 +15,6 @@ import type {
 } from "@/lib/page-views/types"
 
 export async function getPageViewStoreCached(): Promise<PageViewStore> {
-	"use cache"
-	cacheTag("page-views")
-	cacheLife("minutes")
 	return readPageViewStore()
 }
 

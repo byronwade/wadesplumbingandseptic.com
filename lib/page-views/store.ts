@@ -1,5 +1,3 @@
-import "server-only"
-
 import { get, put } from "@vercel/blob"
 import { promises as fs } from "node:fs"
 import path from "node:path"

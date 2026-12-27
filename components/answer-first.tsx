@@ -1,10 +1,8 @@
-import type { Route } from "next"
-import Link from "next/link"
+import Link from "@/components/app-link"
 
 import { type AnswerFirstInput } from "@/lib/answer-first"
 import { contactInfo } from "@/lib/contact"
 import { freeQuoteHref, weekdayHoursPhrase } from "@/lib/public-facts"
-import { quoteEmailConfigured } from "@/lib/quote-request"
 import { siteConfig } from "@/lib/site"
 import { cn } from "@/lib/utils"
 
@@ -27,7 +25,7 @@ export function AnswerFirst({
 	place,
 	includeSepticNote = false,
 	confirmAddress = false,
-	quoteEmailReady = quoteEmailConfigured(),
+	quoteEmailReady = true,
 	boxed = true,
 	className,
 }: AnswerFirstInput & {
@@ -95,7 +93,7 @@ export function AnswerFirst({
 							<span className="whitespace-nowrap">
 								<Link
 									className={tapLinkClass}
-									href={freeQuoteHref as Route}
+									href={freeQuoteHref}
 									prefetch={false}
 								>
 									request a free quote
@@ -106,7 +104,7 @@ export function AnswerFirst({
 							<>
 								<Link
 									className={tapLinkClass}
-									href={freeQuoteHref as Route}
+									href={freeQuoteHref}
 									prefetch={false}
 								>
 									request a free quote

@@ -1,5 +1,4 @@
-import type { Route } from "next"
-import Link from "next/link"
+import Link from "@/components/app-link"
 import { ArrowRight } from "@/components/icons"
 
 import { ContentCard } from "@/components/content-card"
@@ -18,7 +17,7 @@ function RelatedGroup({
 	title: string
 	items: ArchiveItem[]
 	variant: "service" | "tip"
-	viewAllHref: Route
+	viewAllHref: string
 	viewAllLabel: string
 }) {
 	if (!items.length) return null
@@ -70,14 +69,14 @@ export function RelatedContentSections({
 					items={related.services}
 					title={servicesTitle}
 					variant="service"
-					viewAllHref={"/services" as Route}
+					viewAllHref={"/services"}
 					viewAllLabel="Browse all services"
 				/>
 				<RelatedGroup
 					items={related.posts}
 					title={postsTitle}
 					variant="tip"
-					viewAllHref={"/expert-tips" as Route}
+					viewAllHref={"/expert-tips"}
 					viewAllLabel="Browse all guides"
 				/>
 				{related.towns.length ? (
@@ -89,7 +88,7 @@ export function RelatedContentSections({
 							<Link
 								prefetch={false}
 								className="text-primary tap-link gap-2 text-sm font-semibold"
-								href={"/service-areas" as Route}
+								href={"/service-areas"}
 							>
 								Browse all towns
 								<ArrowRight aria-hidden="true" className="size-4" />
@@ -98,11 +97,7 @@ export function RelatedContentSections({
 						<ul className="flex flex-wrap gap-[min(0.75rem,12px)]">
 							{related.towns.map((item) => (
 								<li className="town-chip-wrap" key={item.href}>
-									<Link
-										className={chipClass}
-										href={item.href as Route}
-										prefetch={false}
-									>
+									<Link className={chipClass} href={item.href} prefetch={false}>
 										{item.title}
 									</Link>
 								</li>

@@ -15,7 +15,7 @@ import { businessFactIssues } from "./business-facts"
 import { jsonLdRequiredFieldIssues, jsonLdTypeIssues } from "./json-ld-validate"
 
 const pageSource = fs.readFileSync(
-	"app/(site)/service-area/[city]/[service]/page.tsx",
+	"src/routes/_site/service-area/$city/$service.tsx",
 	"utf8",
 )
 
@@ -120,8 +120,8 @@ test("city × service page emits a WebPage node linked to #service and #business
 	assert.match(pageSource, /primaryImageOfPage/)
 	assert.match(
 		pageSource,
-		/getDocument\("services", service\)/,
-		"generateMetadata must resolve the service document for the OG image",
+		/getDocument\("services"/,
+		"the city-service loader must resolve the service document for the OG image",
 	)
 	assert.match(pageSource, /getServiceImage\(/)
 	assert.doesNotMatch(

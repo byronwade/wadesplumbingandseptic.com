@@ -1,5 +1,4 @@
-import type { Route } from "next"
-import Link from "next/link"
+import Link from "@/components/app-link"
 
 import { featuredTownLinks } from "@/lib/town-page-links"
 
@@ -18,11 +17,7 @@ export function ServiceTownLinks() {
 				<ul className="town-grid mt-6">
 					{towns.map((town) => (
 						<li key={town.slug}>
-							<Link
-								className="town-link"
-								href={town.href as Route}
-								prefetch={false}
-							>
+							<Link className="town-link" href={town.href} prefetch={false}>
 								{town.name} plumbing and septic
 							</Link>
 						</li>
@@ -30,7 +25,7 @@ export function ServiceTownLinks() {
 					<li>
 						<Link
 							className="town-link"
-							href={"/service-areas" as Route}
+							href={"/service-areas"}
 							prefetch={false}
 						>
 							All service areas

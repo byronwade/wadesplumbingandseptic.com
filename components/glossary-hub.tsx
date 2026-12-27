@@ -1,5 +1,4 @@
-import type { Route } from "next"
-import Link from "next/link"
+import Link from "@/components/app-link"
 
 import { ContactCta } from "@/components/contact-cta"
 import { ContentHero } from "@/components/content-hero"
@@ -38,8 +37,8 @@ export function GlossaryTopicHub({
 		<main id="main-content">
 			<ContentHero
 				breadcrumbs={[
-					{ href: "/" as Route, label: "Home" },
-					{ href: "/glossary" as Route, label: "Glossary" },
+					{ href: "/", label: "Home" },
+					{ href: "/glossary", label: "Glossary" },
 					{ label: hub.title },
 				]}
 				description={hub.description}
@@ -60,7 +59,7 @@ export function GlossaryTopicHub({
 							Looking for the other glossary? Browse the{" "}
 							<Link
 								className="text-link"
-								href={glossaryHubPath(otherTopic.topic) as Route}
+								href={glossaryHubPath(otherTopic.topic)}
 								prefetch={false}
 							>
 								{otherTopic.label}

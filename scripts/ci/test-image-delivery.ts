@@ -1,6 +1,9 @@
 import assert from "node:assert/strict"
 import { existsSync, readFileSync } from "node:fs"
-import { join } from "node:path"
+import { dirname, join } from "node:path"
+import { fileURLToPath } from "node:url"
+
+const __dirname = dirname(fileURLToPath(import.meta.url))
 import { createElement } from "react"
 import { renderToStaticMarkup } from "react-dom/server"
 
@@ -14,20 +17,6 @@ import {
 	lcpPreloads,
 	narrowFor,
 } from "../../lib/responsive-image"
-import nextConfig from "../../next.config"
-
-const images = nextConfig.images
-
-assert.ok(
-	images && typeof images === "object",
-	"Next image configuration is required",
-)
-assert.equal(
-	images.unoptimized,
-	true,
-	"Vercel Services must serve local images directly until its Next image optimizer route is available",
-)
-
 /*
  * The homepage hero is the first-screen LCP image. It must load eagerly, and
  * the full-bleed still must be the twilight Byron working photograph, with
@@ -130,7 +119,7 @@ assert.ok(
 )
 
 const homePage = readFileSync(
-	join(__dirname, "../../app/(home)/page.tsx"),
+	join(__dirname, "../../src/routes/_site/index.tsx"),
 	"utf8",
 )
 assert.match(homePage, /hero-cinematic-media/)
@@ -141,7 +130,10 @@ assert.doesNotMatch(
 	/hero-desktop|hero-mobile/,
 )
 
-const homeCss = readFileSync(join(__dirname, "../../app/globals.css"), "utf8")
+const homeCss = readFileSync(
+	join(__dirname, "../../src/styles/globals.css"),
+	"utf8",
+)
 assert.match(
 	homeCss,
 	/\.hero-cinematic-media/,

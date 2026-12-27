@@ -3,7 +3,7 @@ import fs from "node:fs"
 import path from "node:path"
 import test from "node:test"
 
-// Surface fills from app/globals.css. Each pairs with a `-foreground` (or is a
+// Surface fills from src/styles/globals.css. Each pairs with a `-foreground` (or is a
 // panel background), so as a text color it nearly vanishes on the page behind it.
 const SURFACE_TOKENS = [
 	"accent",
@@ -55,7 +55,7 @@ for (const source of [
 }
 
 test("app, components and lib never use a surface fill as text color", () => {
-	const sources = ["app", "components", "lib"].flatMap((root) =>
+	const sources = ["src", "components", "lib"].flatMap((root) =>
 		fs
 			.readdirSync(root, { recursive: true, withFileTypes: true })
 			.filter(

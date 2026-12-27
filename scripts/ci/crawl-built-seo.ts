@@ -17,8 +17,13 @@ import {
 	selectIndexableGuides,
 	selectRecentGuides,
 } from "../../lib/llms"
+import { HTML_CACHE_CONTROL } from "../../lib/http"
 import { freeQuoteHref, weekdayHoursPhrase } from "../../lib/public-facts"
-import { quoteEmailConfigured } from "../../lib/quote-request"
+import {
+	quoteEmailConfigured,
+	quoteUnavailableCopy,
+} from "../../lib/quote-request"
+import { CONTENT_SECURITY_POLICY } from "../../lib/security-headers"
 import {
 	META_DESCRIPTION_MAX,
 	OG_DESCRIPTION_MAX,
@@ -156,6 +161,14 @@ const LEAD_JS_BUDGET_PATHS = new Set([
 	"/service-offerings/septic-tank-inspection-and-assessment",
 	"/service-area/santa-cruz-ca-plumbing-septic-services",
 ])
+function isHashedAppScript(src: string) {
+	const path = (src.split("?")[0] ?? src).replace(/^https?:\/\/[^/]+/, "")
+	return (
+		(path.startsWith("/assets/") && /\.(m?js)$/.test(path)) ||
+		path.startsWith("/_next/static/")
+	)
+}
+
 /** Uncompressed first-load JS. Measured home was about 586KB; maplibre alone is 926KB. */
 const FIRST_LOAD_JS_BUDGET_BYTES = 700_000
 const BANNED_FIRST_LOAD_SCRIPT = /maplibre/i
@@ -421,6 +434,7 @@ function titleNamesServiceOrTown(pathname: string, title: string) {
 function isSkippablePath(pathname: string) {
 	return (
 		pathname.startsWith("/_next/") ||
+		pathname.startsWith("/assets/") ||
 		pathname.startsWith("/api/") ||
 		pathname === "/opengraph-image" ||
 		pathname === "/twitter-image" ||
@@ -593,6 +607,49 @@ async function main() {
 		/<html/i,
 		"GSC HTML verification file must not be HTML-wrapped",
 	)
+
+	function workerHtmlHeaderIssues(pathname: string, response: Response) {
+		const found: string[] = []
+		if (
+			response.headers.get("content-security-policy") !==
+			CONTENT_SECURITY_POLICY
+		)
+			found.push(`${pathname}: missing Worker Content-Security-Policy`)
+		if (response.headers.get("x-content-type-options") !== "nosniff")
+			found.push(`${pathname}: missing X-Content-Type-Options`)
+		if (response.headers.get("cache-control") !== HTML_CACHE_CONTROL)
+			found.push(
+				`${pathname}: expected HTML Cache-Control, got ${response.headers.get("cache-control") || "missing"}`,
+			)
+		return found
+	}
+
+	const homeHeaders = await fetchOnce("/", "manual")
+	assert.equal(homeHeaders.response.status, 200, "homepage must be 200")
+	issues.push(...workerHtmlHeaderIssues("/", homeHeaders.response))
+
+	const quoteErrorPage = await fetchOnce("/contact?quote=error", "manual")
+	assert.equal(
+		quoteErrorPage.response.status,
+		200,
+		"/contact?quote=error must be 200 (query string must reach the Worker)",
+	)
+	issues.push(
+		...workerHtmlHeaderIssues("/contact?quote=error", quoteErrorPage.response),
+	)
+	if (!quoteErrorPage.body.includes(quoteUnavailableCopy))
+		issues.push("/contact?quote=error: missing quote failure copy")
+
+	const popularTips = await fetchOnce("/expert-tips?sort=popular", "manual")
+	assert.equal(
+		popularTips.response.status,
+		200,
+		"/expert-tips?sort=popular must be 200",
+	)
+	if (!/sort-chip-on[^>]*>Most popular/.test(popularTips.body))
+		issues.push(
+			"/expert-tips?sort=popular: Worker must SSR the popular sort (not prerendered default HTML)",
+		)
 
 	assertSitemapParser()
 
@@ -1000,7 +1057,7 @@ async function main() {
 			issues.push(`${pathname}: missing crawlable Every guide catalog`)
 		}
 		for (const src of blockingScriptSrcs(body)) {
-			if (!src.startsWith("/_next/static/")) continue
+			if (!isHashedAppScript(src)) continue
 			const assetPath = src.split("?")[0] ?? src
 			assets.add(assetPath)
 			blockingScripts.add(assetPath)
@@ -1011,7 +1068,7 @@ async function main() {
 				BANNED_FIRST_LOAD_SCRIPT.test(src)
 			)
 				issues.push(`${pathname}: first-load script includes maplibre (${src})`)
-			if (!src.startsWith("/_next/static/")) continue
+			if (!isHashedAppScript(src)) continue
 			const assetPath = src.split("?")[0] ?? src
 			assets.add(assetPath)
 			if (!LEAD_JS_BUDGET_PATHS.has(pathname)) continue

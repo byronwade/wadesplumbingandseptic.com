@@ -1,5 +1,4 @@
-import type { Route } from "next"
-import Link from "next/link"
+import Link from "@/components/app-link"
 
 import { ArrowRight } from "@/components/icons"
 import { FreeQuoteButton } from "@/components/free-quote-button"
@@ -49,7 +48,7 @@ export function ProblemFinder({
 									<Link
 										prefetch={false}
 										className="problem-link"
-										href={problemBestFitPath(item) as Route}
+										href={problemBestFitPath(item)}
 									>
 										<span className="min-w-0">
 											<span className="block">{item.label}</span>
@@ -76,7 +75,7 @@ export function ProblemFinder({
 							<Link
 								prefetch={false}
 								className="inline-flex min-h-11 items-center font-semibold underline underline-offset-4"
-								href={"/service-areas" as Route}
+								href={"/service-areas"}
 							>
 								See if we serve your town
 							</Link>

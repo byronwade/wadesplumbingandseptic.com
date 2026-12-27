@@ -122,13 +122,13 @@ test("hasOfferCatalog and service ItemList match live service pages", () => {
 })
 
 test("llms.txt lists every live service, town, and guide once with the current summary", async () => {
-	const { GET } = await import("../../app/llms.txt/route")
+	const { llmsTxtResponse } = await import("../../lib/llms-txt-body")
 	const { duplicateLlmsListingHrefs, markdownPageUrl } =
 		await import("../../lib/llms")
 	const { getAllRoutes } = await import("../../lib/content")
 	const { selectIndexableGuides } = await import("../../lib/llms")
 
-	const body = await (await GET()).text()
+	const body = await (await llmsTxtResponse()).text()
 	assert.deepEqual(duplicateLlmsListingHrefs(body), [])
 	assert.ok(body.includes(`Service area: ${siteConfig.serviceArea}`))
 	assert.ok(body.includes("Las Lomas"))

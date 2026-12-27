@@ -1,16 +1,16 @@
 import { readFileSync, readdirSync, statSync } from "node:fs";
 import { join, relative, sep } from "node:path";
 
-function nextConfigSource(repoRoot) {
+function siteConfigSource(repoRoot) {
 	for (const candidate of [
-		"next.config.ts",
-		"next.config.mjs",
-		"next.config.js",
+		"vite.config.ts",
+		"wrangler.jsonc",
+		"wrangler.toml",
 	]) {
 		const path = join(repoRoot, candidate);
 		if (statSync(path, { throwIfNoEntry: false })?.isFile()) return candidate;
 	}
-	throw new Error("No supported Next configuration file was found.");
+	throw new Error("No supported site configuration file was found.");
 }
 
 function walk(directory) {
@@ -20,10 +20,36 @@ function walk(directory) {
 	});
 }
 
+function tanstackFileSegments(fileBase) {
+	return fileBase.split(/_\./).flatMap((part) => {
+		if (part === "index") return [];
+		if (part === "$") return ["*"];
+		if (part.startsWith("$")) return [`:${part.slice(1)}`];
+		return [part];
+	});
+}
+
 export function routeFromPagePath(appRoot, sourcePath) {
-	const segments = relative(appRoot, sourcePath).split(sep);
-	segments.pop();
-	const visible = segments.filter((segment) => !/^\(.+\)$/.test(segment));
+	const relativePath = relative(appRoot, sourcePath);
+	const parts = relativePath.split(sep);
+	const file = parts.pop();
+	if (!file) return null;
+	if (file === "routeTree.gen.ts" || file === "__root.tsx") return null;
+	if (file.startsWith("_")) return null;
+	const fileBase = file.replace(/\.(tsx|ts|jsx|js)$/, "");
+	if (fileBase === "$") return null;
+
+	const visible = [];
+	for (const part of [...parts, ...tanstackFileSegments(fileBase)]) {
+		if (!part) continue;
+		if (/^\(.+\)$/.test(part)) continue;
+		if (part.startsWith("_")) continue;
+		if (part.startsWith("$")) {
+			visible.push(`:${part.slice(1)}`);
+			continue;
+		}
+		visible.push(part);
+	}
 	if (visible[0] === "api") return null;
 	return `/${visible.join("/")}`.replace(/\/$/, "") || "/";
 }
@@ -32,9 +58,12 @@ export function collectPageInventory({
 	repoRoot,
 	siteOrigin = "https://www.wadesplumbingandseptic.com",
 }) {
-	const appRoot = join(repoRoot, "app");
-	const pageFiles = walk(appRoot).filter((path) =>
-		/[\\/]page\.(?:tsx|ts|jsx|js)$/.test(path),
+	const appRoot = join(repoRoot, "src", "routes");
+	const pageFiles = walk(appRoot).filter(
+		(path) =>
+			/\.(?:tsx|ts)$/.test(path) &&
+			!/[\\/]api[\\/]/.test(path) &&
+			!path.endsWith("routeTree.gen.ts"),
 	);
 	const applicationPages = pageFiles
 		.map((sourcePath) => ({
@@ -113,9 +142,13 @@ export function collectPageInventory({
 }
 
 function routeParameters(route) {
-	return [...route.matchAll(/\[(?:\.\.\.)?([A-Za-z][A-Za-z0-9_]*)\]/g)].map(
+	const nextParams = [
+		...route.matchAll(/\[(?:\.\.\.)?([A-Za-z][A-Za-z0-9_]*)\]/g),
+	].map((match) => match[1]);
+	const startParams = [...route.matchAll(/:([A-Za-z][A-Za-z0-9_]*)/g)].map(
 		(match) => match[1],
 	);
+	return [...nextParams, ...startParams];
 }
 
 function actionSourcePaths({ repoRoot, sourcePath }) {
@@ -172,15 +205,11 @@ export function buildRouteMap({ repoRoot, inventory }) {
 }
 
 export function buildTechnicalSeoReport({ repoRoot, inventory }) {
-	const appRoot = join(repoRoot, "app");
+	const appRoot = join(repoRoot, "src", "routes");
 	const allFiles = walk(appRoot);
-	const sitemapFiles = allFiles.filter((path) =>
-		/[\\/]sitemap\.(?:ts|tsx|js|jsx)$/.test(path),
-	);
-	const robotsFiles = allFiles.filter((path) =>
-		/[\\/]robots(?:\.txt)?\.(?:ts|tsx|js|jsx|txt)$/.test(path),
-	);
-	const configSource = nextConfigSource(repoRoot);
+	const sitemapFiles = allFiles.filter((path) => /[\\/]sitemap/.test(path));
+	const robotsFiles = allFiles.filter((path) => /[\\/]robots/.test(path));
+	const configSource = siteConfigSource(repoRoot);
 	const nextConfigPath = join(repoRoot, configSource);
 	const nextConfig = readFileSync(nextConfigPath, "utf8");
 	const findings = [];
@@ -221,7 +250,10 @@ export function buildTechnicalSeoReport({ repoRoot, inventory }) {
 				source_path: relative(repoRoot, path).replaceAll("\\", "/"),
 			});
 	}
-	if (!/redirects\s*:\s*async/.test(nextConfig))
+	const redirectMap = join(repoRoot, "config", "redirects.ts");
+	const hasRedirectMap =
+		statSync(redirectMap, { throwIfNoEntry: false })?.isFile() === true;
+	if (!hasRedirectMap)
 		findings.push({
 			severity: "info",
 			code: "NO_NEXT_REDIRECT_MAP_DECLARED",
@@ -236,9 +268,7 @@ export function buildTechnicalSeoReport({ repoRoot, inventory }) {
 		robots_sources: robotsFiles.map((path) =>
 			relative(repoRoot, path).replaceAll("\\", "/"),
 		),
-		redirect_sources: /redirects\s*:\s*async/.test(nextConfig)
-			? [configSource]
-			: [],
+		redirect_sources: hasRedirectMap ? ["config/redirects.ts"] : [],
 		pages_with_json_ld: inventory.pages
 			.filter((page) => page.json_ld_blocks > 0)
 			.map((page) => page.url),
@@ -247,9 +277,11 @@ export function buildTechnicalSeoReport({ repoRoot, inventory }) {
 }
 
 export function buildRedirectManifest({ repoRoot }) {
-	const sourcePath = nextConfigSource(repoRoot);
-	const nextConfig = readFileSync(join(repoRoot, sourcePath), "utf8");
-	const hasRedirectFunction = /redirects\s*:\s*async/.test(nextConfig);
+	const sourcePath = "config/redirects.ts";
+	const hasRedirectFunction =
+		statSync(join(repoRoot, sourcePath), {
+			throwIfNoEntry: false,
+		})?.isFile() === true;
 	return {
 		schema_version: "1.0",
 		classification: "MOCK_VERIFIED",

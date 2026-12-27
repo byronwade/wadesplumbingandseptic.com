@@ -28,6 +28,7 @@ import {
 	buildRouteMap,
 	buildTechnicalSeoReport,
 	collectPageInventory,
+	routeFromPagePath,
 } from "../src/inventory.mjs";
 import {
 	mkdirSync,
@@ -45,6 +46,39 @@ test("native Eve eval timeout remains bounded and agrees with its CLI wrapper", 
 	const runner = readFileSync(join(root, "scripts", "run-evals.mjs"), "utf8");
 	assert.match(config, /timeoutMs: 30000/);
 	assert.match(runner, /"--timeout", "30000"/);
+});
+
+test("TanStack Start filenames map to public URLs", () => {
+	const appRoot = resolve(import.meta.dirname, "../../../src/routes");
+	assert.equal(routeFromPagePath(appRoot, join(appRoot, "_site.tsx")), null);
+	assert.equal(routeFromPagePath(appRoot, join(appRoot, "__root.tsx")), null);
+	assert.equal(routeFromPagePath(appRoot, join(appRoot, "_site/$.tsx")), null);
+	assert.equal(
+		routeFromPagePath(appRoot, join(appRoot, "_site/index.tsx")),
+		"/",
+	);
+	assert.equal(
+		routeFromPagePath(appRoot, join(appRoot, "_site/services.tsx")),
+		"/services",
+	);
+	assert.equal(
+		routeFromPagePath(appRoot, join(appRoot, "_site/services_.popular.tsx")),
+		"/services/popular",
+	);
+	assert.equal(
+		routeFromPagePath(
+			appRoot,
+			join(appRoot, "_site/expert-tips_.trending.tsx"),
+		),
+		"/expert-tips/trending",
+	);
+	assert.equal(
+		routeFromPagePath(
+			appRoot,
+			join(appRoot, "_site/service-offerings/$slug.tsx"),
+		),
+		"/service-offerings/:slug",
+	);
 });
 
 test("duplicate canonical routes are rejected", () => {
@@ -78,7 +112,9 @@ test("route map distinguishes Markdown content paths from dynamic fallback patte
 	const service = routeMap.routes.find(
 		(route) => route.route_pattern === "/service-offerings/hydro-jetting",
 	);
-	const fallback = routeMap.routes.find((route) => route.parameters.length > 0);
+	const fallback = routeMap.routes.find(
+		(route) => route.route_pattern === "/service-offerings/:slug",
+	);
 	assert.equal(service.kind, "STATIC_ROUTE");
 	assert.deepEqual(service.materialized_routes, [
 		"/service-offerings/hydro-jetting",
@@ -478,13 +514,13 @@ test("technical audit reflects the root quality gates and detects suppression in
 
 	const fixtureRoot = mkdtempSync(join(tmpdir(), "wades-seo-technical-audit-"));
 	try {
-		mkdirSync(join(fixtureRoot, "app"), { recursive: true });
+		mkdirSync(join(fixtureRoot, "src", "routes"), { recursive: true });
 		writeFileSync(
-			join(fixtureRoot, "next.config.js"),
-			"module.exports = { typescript: { ignoreBuildErrors: true }, eslint: { ignoreDuringBuilds: true } };\n",
+			join(fixtureRoot, "vite.config.ts"),
+			"export default { typescript: { ignoreBuildErrors: true }, eslint: { ignoreDuringBuilds: true } };\n",
 		);
 		writeFileSync(
-			join(fixtureRoot, "app", "page.tsx"),
+			join(fixtureRoot, "src", "routes", "index.tsx"),
 			'export const metadata = { verification: { google: "YOUR_GOOGLE_VERIFICATION" } };\n',
 		);
 		const suppressionReport = buildTechnicalSeoReport({

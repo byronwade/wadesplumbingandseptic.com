@@ -1,7 +1,6 @@
 "use client"
 
-import type { Route } from "next"
-import Link from "next/link"
+import Link from "@/components/app-link"
 import { useId, useMemo, useState } from "react"
 
 import { Search } from "@/components/icons"
@@ -91,7 +90,7 @@ export function GlossaryTermDirectory({
 								<li key={term.slug}>
 									<Link
 										className="term-link h-full w-full flex-col items-start gap-1 py-3"
-										href={glossaryTermPath(topic, term.slug) as Route}
+										href={glossaryTermPath(topic, term.slug)}
 										prefetch={false}
 									>
 										<span className="type-card-title">{term.term}</span>

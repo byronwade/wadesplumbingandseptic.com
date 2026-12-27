@@ -1,5 +1,4 @@
-import type { Route } from "next"
-import Link from "next/link"
+import Link from "@/components/app-link"
 import { ArrowRight, CalendarDays } from "@/components/icons"
 
 import {
@@ -52,7 +51,7 @@ export function ContentCard({
 			prefetch={false}
 			aria-label={`${item.category}: ${variant === "service" ? "View" : "Read"} ${item.title}`}
 			className="card-media bg-muted relative block aspect-16/9 overflow-hidden"
-			href={item.href as Route}
+			href={item.href}
 
 			tabIndex={-1}
 		>
@@ -86,7 +85,7 @@ export function ContentCard({
 		<>
 			<CardHeader className="flex-1 pb-[var(--space-card)]">
 				<CardTitle className="group-hover:text-primary transition-colors">
-					<Link className="tap-link" prefetch={false} href={item.href as Route}>
+					<Link className="tap-link" prefetch={false} href={item.href}>
 						{item.title}
 					</Link>
 				</CardTitle>
@@ -99,7 +98,7 @@ export function ContentCard({
 						variant === "service" ? `View ${item.title}` : `Read ${item.title}`
 					}
 					className="text-primary mt-4 inline-flex min-h-11 items-center gap-2 text-sm font-semibold"
-					href={item.href as Route}
+					href={item.href}
 				>
 					{variant === "service" ? "View service" : "Read guide"}
 					<ArrowRight

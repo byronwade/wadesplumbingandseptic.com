@@ -1,4 +1,4 @@
-import type { Metadata } from "next"
+import type { PageMetadata } from "@/lib/page-metadata"
 
 import type { ContentDocument } from "@/lib/content"
 import {
@@ -54,7 +54,7 @@ export const TITLE_SUFFIX = ` | ${siteConfig.name}`
  * names the business) the page title stands alone, so the words people search
  * for are not the part that gets cut off.
  */
-export function documentTitle(title: string): Metadata["title"] {
+export function documentTitle(title: string): PageMetadata["title"] {
 	if (title.includes(siteConfig.name)) return { absolute: title }
 	if (title.length + TITLE_SUFFIX.length > TITLE_MAX) return { absolute: title }
 	return title
@@ -167,7 +167,7 @@ export function buildPageMetadata({
 	eyebrow?: string
 	type?: "website" | "article"
 	noindex?: boolean
-}): Metadata {
+}): PageMetadata {
 	const url = absoluteUrl(pathname)
 	const metaDescription = clampDescription(description, META_DESCRIPTION_MAX)
 	const socialDescription = clampDescription(description, OG_DESCRIPTION_MAX)
@@ -621,7 +621,7 @@ export function rankedArchiveMetadata({
 	description: string
 	pathname: (typeof RANKED_ARCHIVE_PATHNAMES)[number]
 	image: string
-}): Metadata {
+}): PageMetadata {
 	return {
 		...buildPageMetadata({
 			title,

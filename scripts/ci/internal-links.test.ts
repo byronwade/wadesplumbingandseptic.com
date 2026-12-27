@@ -135,7 +135,7 @@ test("related town chips use capped overflow wrap", () => {
 			},
 		}),
 	)
-	const css = fs.readFileSync("app/globals.css", "utf8")
+	const css = fs.readFileSync("src/styles/globals.css", "utf8")
 	assert.ok(html.includes("town-chip-wrap"), html)
 	assert.ok(html.includes("town-chip"), html)
 	assert.ok(
@@ -305,7 +305,7 @@ test("ranked tip archives keep cards in the static shell and add the catalog out
 	assert.match(ranked, /DefaultFilterableArchive/)
 	assert.equal(ranked.includes("Loading"), false)
 	const expertTips = fs.readFileSync(
-		path.join("app", "(site)", "expert-tips", "page.tsx"),
+		path.join("src", "routes", "_site", "expert-tips.tsx"),
 		"utf8",
 	)
 	assert.match(expertTips, /<GuideDirectory/)

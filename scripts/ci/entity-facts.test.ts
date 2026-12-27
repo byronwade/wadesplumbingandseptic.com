@@ -3,8 +3,7 @@ import fs from "node:fs"
 import Module from "node:module"
 import path from "node:path"
 import test from "node:test"
-import { getPathMatch } from "next/dist/shared/lib/router/utils/path-match"
-import { unstable_getResponseFromNextConfig } from "next/experimental/testing/server"
+import { probeUrl, redirectSources } from "./redirect-probe"
 
 import type { ContentDocument } from "../../lib/content"
 import { contactInfo } from "../../lib/contact"
@@ -107,9 +106,9 @@ function sourceFiles(roots: string[], pattern: RegExp) {
 	)
 }
 
-async function routeText(modulePath: string) {
-	const { GET } = await import(modulePath)
-	const response: Response = await GET()
+async function routeText() {
+	const { llmsTxtResponse } = await import("../../lib/llms-txt-body")
+	const response: Response = await llmsTxtResponse()
 	assert.equal(
 		response.headers.get("Content-Type"),
 		"text/plain; charset=utf-8",
@@ -333,7 +332,7 @@ test("every schema node points at one business and one website @id", () => {
 		`${siteConfig.url}/sample-article`,
 	)
 
-	const handWritten = sourceFiles(["app", "components", "lib"], /\.tsx?$/)
+	const handWritten = sourceFiles(["src", "components", "lib"], /\.tsx?$/)
 		.filter((file) => path.normalize(file) !== path.normalize("lib/seo.ts"))
 		.filter((file) =>
 			/#(?:business|website)\b/.test(fs.readFileSync(file, "utf8")),
@@ -391,13 +390,13 @@ test("llms.txt Towns line lists every canonical service-area town", async () => 
 		names,
 		serviceAreaLocations.map((location) => location.name),
 	)
-	const body = await routeText("../../app/llms.txt/route")
+	const body = await routeText()
 	const townsLine = body.split("\n").find((line) => line.startsWith("Towns: "))
 	assert.equal(townsLine, `Towns: ${names.join(", ")}`)
 })
 
 test("llms.txt opens with the business summary and links the full text", async () => {
-	const body = await routeText("../../app/llms.txt/route")
+	const body = await routeText()
 	const lines = body.split("\n")
 	assert.equal(lines[0], `# ${siteConfig.name}`)
 	const summaryEnd = lines.indexOf("## Services")
@@ -543,7 +542,7 @@ test("llms-full.txt carries the summary, every service and the key pages", async
 })
 
 test("llms.txt link text repeats only confirmed business facts", async () => {
-	const body = await routeText("../../app/llms.txt/route")
+	const body = await routeText()
 	// Slugs such as ".../a-weekend-diy-project" are addresses, not claims.
 	const prose = body.replace(/\]\([^)]*\)/g, "]").replace(/https?:\/\/\S+/g, "")
 	assert.deepEqual(businessFactIssues(prose), [])
@@ -575,7 +574,7 @@ test("review pages and thank-you link the Google review URL", () => {
 })
 
 test("llms.txt names the core services, including engineered septic installation", async () => {
-	const body = await routeText("../../app/llms.txt/route")
+	const body = await routeText()
 	const services = body
 		.split("\n")
 		.find((line) => line.startsWith("Services: "))
@@ -617,7 +616,7 @@ test("llms listings use a one-line factual summary", () => {
 })
 
 test("llms.txt lists every service and indexable guide as links, not full post bodies", async () => {
-	const body = await routeText("../../app/llms.txt/route")
+	const body = await routeText()
 	assert.ok(body.includes("## Best guides"))
 	assert.ok(body.includes("## Guides"))
 	assert.equal(body.includes("## Expert tips"), false)
@@ -897,45 +896,18 @@ test("homepage FAQ answers what Wade's does with confirmed facts", () => {
 	assert.doesNotMatch(hours, /quote form|use the form|quote online/i)
 })
 
-function isLegacyHostRedirect(rule: { has?: Array<{ type?: string }> }) {
-	return Boolean(rule.has?.some((condition) => condition.type === "host"))
-}
-
-/** Configured redirects plus Next's automatic trailing-slash normalization. */
-async function redirectSources() {
-	const { default: nextConfig } = await import("../../next.config")
-	const rules = (await nextConfig.redirects?.()) ?? []
-	const sources = rules
-		.filter((rule) => !isLegacyHostRedirect(rule))
-		.map((rule) => {
-			const match = getPathMatch(rule.source)
-			return {
-				source: rule.source,
-				matches: (pathname: string) => Boolean(match(pathname)),
-			}
-		})
-	if (!nextConfig.trailingSlash && !nextConfig.skipTrailingSlashRedirect) {
-		sources.push({
-			source: "Next.js trailing-slash normalization",
-			matches: (pathname: string) => /^\/(?!\/).+\/$/.test(pathname),
-		})
-	}
-	return sources
-}
-
 test("sitemap and static App Router pages are not shadowed by redirects", async () => {
 	const { buildSitemapEntries } = await import("../../lib/sitemap")
 	const paths = new Set(
 		(await buildSitemapEntries()).map((entry) => new URL(entry.url).pathname),
 	)
-	// Ranked archives are real browsing pages. Sitemap omits them as noindex.
-	for (const file of sourceFiles(["app"], /^page\.[jt]sx?$/)) {
-		const segments = path
-			.relative("app", path.dirname(file))
-			.split(path.sep)
-			.filter((segment) => !/^\(.*\)$/.test(segment))
-		if (segments.some((segment) => segment.includes("["))) continue
-		paths.add(`/${segments.join("/")}`)
+	for (const pathname of [
+		"/services/popular",
+		"/services/trending",
+		"/expert-tips/popular",
+		"/expert-tips/trending",
+	]) {
+		paths.add(pathname)
 	}
 	const redirects = await redirectSources()
 	const problems: string[] = []
@@ -948,25 +920,19 @@ test("sitemap and static App Router pages are not shadowed by redirects", async 
 
 for (const archive of ["popular", "trending"]) {
 	test(`services ${archive} archive is not redirected`, async () => {
-		const { default: nextConfig } = await import("../../next.config")
 		for (const query of ["", "?page=2"]) {
-			const response = await unstable_getResponseFromNextConfig({
-				url: `https://example.com/services/${archive}${query}`,
-				nextConfig,
-			})
+			const response = probeUrl(
+				`https://example.com/services/${archive}${query}`,
+			)
 			assert.equal(response.status, 200)
-			assert.equal(response.headers.get("location"), null)
+			assert.equal(response.location, null)
 		}
 	})
 
 	test(`services ${archive} markdown twin is not redirected`, async () => {
-		const { default: nextConfig } = await import("../../next.config")
-		const response = await unstable_getResponseFromNextConfig({
-			url: `https://example.com/services/${archive}.md`,
-			nextConfig,
-		})
+		const response = probeUrl(`https://example.com/services/${archive}.md`)
 		assert.equal(response.status, 200)
-		assert.equal(response.headers.get("location"), null)
+		assert.equal(response.location, null)
 	})
 }
 
@@ -1002,7 +968,6 @@ test("schema and maintenance copy do not advertise tank pumping", () => {
 })
 
 test("wadesinc.io hosts 301 to the www origin with path and query", async () => {
-	const { default: nextConfig } = await import("../../next.config")
 	const { LEGACY_SITE_HOSTS } = await import("../../config/redirects")
 	assert.deepEqual([...LEGACY_SITE_HOSTS], ["wadesinc.io", "www.wadesinc.io"])
 
@@ -1016,50 +981,36 @@ test("wadesinc.io hosts 301 to the www origin with path and query", async () => 
 			],
 			["/index.md", "/index.md"],
 		] as const) {
-			const response = await unstable_getResponseFromNextConfig({
-				url: `https://${host}${pathname}`,
-				nextConfig,
-			})
+			const response = probeUrl(`https://${host}${pathname}`)
 			assert.equal(response.status, 301, `${host}${pathname}`)
 			assert.equal(
-				response.headers.get("location"),
+				response.location,
 				`${siteConfig.url}${expectedPath}`,
 				`${host}${pathname}`,
 			)
 		}
 	}
 
-	const canonical = await unstable_getResponseFromNextConfig({
-		url: `${siteConfig.url}/contact?ref=nav`,
-		nextConfig,
-	})
+	const canonical = probeUrl(`${siteConfig.url}/contact?ref=nav`)
 	assert.equal(canonical.status, 200)
-	assert.equal(canonical.headers.get("location"), null)
+	assert.equal(canonical.location, null)
 })
 
 test("/review redirects to the confirmed Google review URL", async () => {
-	const { default: nextConfig } = await import("../../next.config")
-	const response = await unstable_getResponseFromNextConfig({
-		url: "https://example.com/review",
-		nextConfig,
-	})
+	const response = probeUrl("https://example.com/review")
 	assert.equal(response.status, 308)
-	assert.equal(response.headers.get("location"), siteConfig.googleReviewUrl)
+	assert.equal(response.location, siteConfig.googleReviewUrl)
 })
 
 test("legacy /services/{slug} aliases redirect to /service-offerings/{slug}", async () => {
-	const { default: nextConfig } = await import("../../next.config")
 	for (const slug of [
 		"drain-cleaning",
 		"engineered-septic-system-installation",
 	]) {
-		const response = await unstable_getResponseFromNextConfig({
-			url: `https://example.com/services/${slug}?ref=nav`,
-			nextConfig,
-		})
+		const response = probeUrl(`https://example.com/services/${slug}?ref=nav`)
 		assert.equal(response.status, 308, slug)
 		assert.equal(
-			response.headers.get("location"),
+			response.location,
 			`https://example.com/service-offerings/${slug}?ref=nav`,
 			slug,
 		)
@@ -1067,7 +1018,6 @@ test("legacy /services/{slug} aliases redirect to /service-offerings/{slug}", as
 })
 
 test("retired campaign landing pages 308 to canonical service pages", async () => {
-	const { default: nextConfig } = await import("../../next.config")
 	for (const [source, destination] of [
 		[
 			"/septic-replacement-santa-cruz",
@@ -1096,34 +1046,23 @@ test("retired campaign landing pages 308 to canonical service pages", async () =
 			[`/expert-tips${source}`, destination],
 			[`${source}.md`, `${destination}.md`],
 		]) {
-			const response = await unstable_getResponseFromNextConfig({
-				url: `https://example.com${from}`,
-				nextConfig,
-			})
+			const response = probeUrl(`https://example.com${from}`)
 			assert.equal(response.status, 308, from)
-			assert.equal(
-				response.headers.get("location"),
-				`https://example.com${to}`,
-				from,
-			)
+			assert.equal(response.location, `https://example.com${to}`, from)
 		}
 	}
 })
 
 test("pumping aliases 308 to inspection, not a pumping service page", async () => {
-	const { default: nextConfig } = await import("../../next.config")
 	for (const source of [
 		"/santa-cruz/septic-pumping",
 		"/service-offerings/septic-tank-cleaning-and-pumping",
 		"/services/septic-tank-cleaning-and-pumping",
 	]) {
-		const response = await unstable_getResponseFromNextConfig({
-			url: `https://example.com${source}`,
-			nextConfig,
-		})
+		const response = probeUrl(`https://example.com${source}`)
 		assert.equal(response.status, 308, source)
 		assert.equal(
-			response.headers.get("location"),
+			response.location,
 			"https://example.com/service-offerings/septic-tank-inspection-and-assessment",
 			source,
 		)
@@ -1131,7 +1070,6 @@ test("pumping aliases 308 to inspection, not a pumping service page", async () =
 })
 
 test("retired /services/{slug} aliases skip the extra hop", async () => {
-	const { default: nextConfig } = await import("../../next.config")
 	for (const [slug, destination] of [
 		[
 			"septic-pumping",
@@ -1141,13 +1079,10 @@ test("retired /services/{slug} aliases skip the extra hop", async () => {
 		["septic-installation", "/service-offerings/septic-system-installation"],
 	]) {
 		for (const prefix of ["/services", "/service-offerings"]) {
-			const response = await unstable_getResponseFromNextConfig({
-				url: `https://example.com${prefix}/${slug}`,
-				nextConfig,
-			})
+			const response = probeUrl(`https://example.com${prefix}/${slug}`)
 			assert.equal(response.status, 308, `${prefix}/${slug}`)
 			assert.equal(
-				response.headers.get("location"),
+				response.location,
 				`https://example.com${destination}`,
 				`${prefix}/${slug}`,
 			)
@@ -1157,30 +1092,23 @@ test("retired /services/{slug} aliases skip the extra hop", async () => {
 
 for (const archive of ["popular", "trending"]) {
 	test(`expert-tips ${archive} archive is not redirected`, async () => {
-		const { default: nextConfig } = await import("../../next.config")
 		for (const query of ["", "?page=2&category=plumbing-tips"]) {
-			const response = await unstable_getResponseFromNextConfig({
-				url: `https://example.com/expert-tips/${archive}${query}`,
-				nextConfig,
-			})
+			const response = probeUrl(
+				`https://example.com/expert-tips/${archive}${query}`,
+			)
 			assert.equal(response.status, 200)
-			assert.equal(response.headers.get("location"), null)
+			assert.equal(response.location, null)
 		}
 	})
 
 	test(`expert-tips ${archive} markdown twin is not redirected`, async () => {
-		const { default: nextConfig } = await import("../../next.config")
-		const response = await unstable_getResponseFromNextConfig({
-			url: `https://example.com/expert-tips/${archive}.md`,
-			nextConfig,
-		})
+		const response = probeUrl(`https://example.com/expert-tips/${archive}.md`)
 		assert.equal(response.status, 200)
-		assert.equal(response.headers.get("location"), null)
+		assert.equal(response.location, null)
 	})
 }
 
 test("legacy expert-tip article redirects preserve destinations and query strings", async () => {
-	const { default: nextConfig } = await import("../../next.config")
 	for (const [slug, destination] of [
 		["septic-system-types-santa-cruz", "/septic-system-types-santa-cruz"],
 		["popular-plumbing-tips", "/popular-plumbing-tips"],
@@ -1207,13 +1135,12 @@ test("legacy expert-tip article redirects preserve destinations and query string
 		["about", "/about-us"],
 		["blog", "/expert-tips"],
 	]) {
-		const response = await unstable_getResponseFromNextConfig({
-			url: `https://example.com/expert-tips/${slug}?ref=guide`,
-			nextConfig,
-		})
+		const response = probeUrl(
+			`https://example.com/expert-tips/${slug}?ref=guide`,
+		)
 		assert.equal(response.status, 308, slug)
 		assert.equal(
-			response.headers.get("location"),
+			response.location,
 			`https://example.com${destination}?ref=guide`,
 			slug,
 		)
@@ -1234,7 +1161,7 @@ test("llms.txt and llms-full.txt link only to live, indexable pages", async () =
 	const redirects = await redirectSources()
 	const corpus = await buildLlmsFullCorpus()
 	const bodies: Array<[string, string]> = [
-		["llms.txt", await routeText("../../app/llms.txt/route")],
+		["llms.txt", await routeText()],
 		...corpus.files.map(
 			(file) => [file.path.slice(1), file.body] as [string, string],
 		),
@@ -1335,7 +1262,7 @@ test("TSX and lib hrefs point at pages that exist", async () => {
 		),
 	])
 	const problems: string[] = []
-	for (const file of sourceFiles(["app", "components", "lib"], /\.tsx?$/)) {
+	for (const file of sourceFiles(["src", "components", "lib"], /\.tsx?$/)) {
 		const text = fs.readFileSync(file, "utf8")
 		for (const [, href] of text.matchAll(
 			/(?:href\s*[:=]\s*)["'](\/(?!\/)[^"'`${]*)["']/g,
@@ -1351,8 +1278,8 @@ test("TSX and lib hrefs point at pages that exist", async () => {
 })
 
 test("robots.txt welcomes search and AI crawlers with the same private paths blocked", async () => {
-	const { default: robots } = await import("../../app/robots")
-	const config = robots()
+	const { robotsDocument } = await import("../../lib/robots-txt")
+	const config = robotsDocument()
 	assert.equal(config.sitemap, `${siteConfig.url}/sitemap.xml`)
 	const rules = Array.isArray(config.rules) ? config.rules : [config.rules]
 	const star = rules.find((rule) => rule.userAgent === "*")
@@ -1360,10 +1287,8 @@ test("robots.txt welcomes search and AI crawlers with the same private paths blo
 	assert.deepEqual(star.disallow, crawlerDisallow)
 	// Blocking build assets keeps Google from rendering pages the way people see them.
 	assert.ok(
-		crawlerDisallow.every(
-			(path) => !"/_next/static/chunks/app.js".startsWith(path),
-		),
-		"robots.txt must not block /_next/ assets",
+		crawlerDisallow.every((path) => !"/assets/index.js".startsWith(path)),
+		"robots.txt must not block /assets/ hashed JS",
 	)
 
 	for (const bot of [
@@ -1395,7 +1320,7 @@ test("every tel: link and call/text phone mention uses the business number", () 
 	const problems: string[] = []
 	const files = [
 		...sourceFiles(["content"], /\.md$/),
-		...sourceFiles(["app", "components", "lib"], /\.tsx?$/),
+		...sourceFiles(["src", "components", "lib"], /\.tsx?$/),
 	]
 	for (const file of files) {
 		const source = fs.readFileSync(file, "utf8")

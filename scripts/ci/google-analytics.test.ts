@@ -1,6 +1,7 @@
 import assert from "node:assert/strict"
 import { readFileSync } from "node:fs"
-import { join } from "node:path"
+import { dirname, join } from "node:path"
+import { fileURLToPath } from "node:url"
 import test from "node:test"
 import { createElement } from "react"
 import { renderToStaticMarkup } from "react-dom/server"
@@ -24,6 +25,7 @@ import {
 import { freeQuoteHref } from "../../lib/public-facts"
 import { siteConfig } from "../../lib/site"
 
+const __dirname = dirname(fileURLToPath(import.meta.url))
 const root = join(__dirname, "../..")
 
 test("production measurement ID is hardcoded and env override is optional", () => {
@@ -39,7 +41,7 @@ test("production measurement ID is hardcoded and env override is optional", () =
 })
 
 test("root layout mounts GoogleAnalytics", () => {
-	const layout = readFileSync(join(root, "app/layout.tsx"), "utf8")
+	const layout = readFileSync(join(root, "src/routes/__root.tsx"), "utf8")
 	assert.match(layout, /from "@\/components\/google-analytics"/)
 	assert.match(layout, /<GoogleAnalytics\s*\/>/)
 })

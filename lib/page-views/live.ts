@@ -1,7 +1,3 @@
-import "server-only"
-
-import { cacheLife, cacheTag } from "next/cache"
-
 import type { ArchiveItem } from "@/lib/archive"
 import {
 	attachViewStats,
@@ -25,10 +21,6 @@ export async function getLiveViewStats(
 	kind: PageViewKind,
 	slug: string,
 ): Promise<PageViewStats> {
-	"use cache"
-	cacheTag("page-views")
-	cacheLife("minutes")
-
 	const today = utcDayNow()
 	const store = await getPageViewStoreCached()
 	return getStatsForSlug(store, kind, slug, today)
@@ -38,10 +30,6 @@ export async function rankItemsWithLiveStats(
 	items: ArchiveItem[],
 	kind: PageViewKind,
 ): Promise<RankedArchiveItem[]> {
-	"use cache"
-	cacheTag("page-views")
-	cacheLife("minutes")
-
 	const today = utcDayNow()
 	const store = await getPageViewStoreCached()
 	return attachViewStats(items, store, kind, today)
@@ -50,10 +38,6 @@ export async function rankItemsWithLiveStats(
 export async function withRelatedViewStatsCached(
 	related: RelatedContent,
 ): Promise<RelatedContent> {
-	"use cache"
-	cacheTag("page-views")
-	cacheLife("minutes")
-
 	const today = utcDayNow()
 	const store = await getPageViewStoreCached()
 	return {

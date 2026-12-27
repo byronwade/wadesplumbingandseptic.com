@@ -1,42 +1,22 @@
-import { Suspense } from "react"
-
 import { TipsSignupForm } from "@/components/tips-signup"
-import {
-	tipsSignupResultFromQuery,
-	tipsSignupStorageReady,
-} from "@/lib/tips-signup"
+import { tipsSignupResultFromQuery } from "@/lib/tips-signup"
+import { useSiteFlags } from "@/lib/use-site-flags"
 
-async function TipsSignupFromSearch({
-	pathname,
-	searchParams,
-}: {
-	pathname: string
-	searchParams: Promise<{ tips?: string | string[] }>
-}) {
-	const params = await searchParams
-	return (
-		<TipsSignupForm
-			enabled
-			initialResult={tipsSignupResultFromQuery(params.tips)}
-			pathname={pathname}
-		/>
-	)
-}
-
-/** Reads `?tips=` outside the static shell so the hub still prerenders. */
+/** Reads `?tips=` from the route search object. */
 export function TipsSignupSlot({
 	pathname,
 	searchParams,
 }: {
 	pathname: string
-	searchParams?: Promise<{ tips?: string | string[] }>
+	searchParams?: { tips?: string | string[] }
 }) {
-	if (!tipsSignupStorageReady()) return null
-	const form = <TipsSignupForm enabled pathname={pathname} />
-	if (!searchParams) return form
+	const { tipsSignupReady } = useSiteFlags()
+	if (!tipsSignupReady) return null
 	return (
-		<Suspense fallback={form}>
-			<TipsSignupFromSearch pathname={pathname} searchParams={searchParams} />
-		</Suspense>
+		<TipsSignupForm
+			enabled
+			initialResult={tipsSignupResultFromQuery(searchParams?.tips)}
+			pathname={pathname}
+		/>
 	)
 }

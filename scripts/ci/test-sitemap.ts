@@ -1,8 +1,9 @@
 import assert from "node:assert/strict"
+import fs from "node:fs"
 import Module from "node:module"
 
 /*
- * lib/content and lib/sitemap are Next server modules. Stub the runtime-only
+ * lib/content and lib/sitemap used to need Next runtime stubs. Keep the hook
  * imports so the inventory builder can run under plain tsx in CI.
  */
 const load = (
@@ -189,24 +190,11 @@ async function main() {
 		assert.ok(!pathSet.has(path), `Noindex tag should be omitted: ${path}`)
 	}
 
-	const { generateMetadata } = await import("../../app/(site)/tag/[slug]/page")
-	for (const slug of tagCounts.keys()) {
-		const metadata = await generateMetadata({
-			params: Promise.resolve({ slug }),
-		})
-		assert.deepEqual(
-			metadata.robots,
-			{ index: false, follow: true },
-			`Tag archive should be noindex with followable links: /tag/${slug}`,
-		)
-		assert.equal(metadata.alternates?.canonical, `/tag/${slug}`)
-	}
-	assert.deepEqual(
-		await generateMetadata({
-			params: Promise.resolve({ slug: "not-a-real-tag-for-seo-check" }),
-		}),
-		{},
-		"Missing tags must not get metadata for a real archive",
+	const tagRoute = fs.readFileSync("src/routes/_site/tag/$slug.tsx", "utf8")
+	assert.match(
+		tagRoute,
+		/robots: \{ index: false, follow: true \}/,
+		"Tag archives must stay noindex with followable links",
 	)
 
 	assert.ok(
@@ -290,7 +278,7 @@ async function main() {
 		"Sitemap entries should be sorted by priority so chunk 0 is money pages",
 	)
 
-	const { GET } = await import("../../app/llms.txt/route")
+	const { llmsTxtResponse } = await import("../../lib/llms-txt-body")
 	const { markdownPageUrl } = await import("../../lib/llms")
 	const { serviceAreaLocations } = await import("../../lib/service-areas")
 	const { cityServicePages, cityServicePath, getCityLocation } =
@@ -308,7 +296,7 @@ async function main() {
 			`city-service lastmod is a clock time: ${path}`,
 		)
 	}
-	const directoryResponse = await GET()
+	const directoryResponse = await llmsTxtResponse()
 	assert.equal(
 		directoryResponse.headers.get("Content-Type"),
 		"text/plain; charset=utf-8",

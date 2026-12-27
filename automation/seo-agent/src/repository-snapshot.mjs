@@ -17,12 +17,12 @@ export const REPOSITORY_SNAPSHOT_SCHEMA_VERSION = "1.0";
 
 const SNAPSHOT_DIRECTORIES = Object.freeze([
 	"actions",
-	"app",
+	"src",
 	"content",
 	"seo",
 ]);
 const REQUIRED_SNAPSHOT_PATHS = Object.freeze([
-	"app",
+	"src",
 	"content",
 	"seo/manifests/pages.json",
 	"seo/manifests/approved-facts.json",
@@ -38,12 +38,12 @@ function isFile(path) {
 	return statSync(path, { throwIfNoEntry: false })?.isFile() === true;
 }
 
-function resolveNextConfig(sourceRoot) {
-	for (const name of ["next.config.ts", "next.config.mjs", "next.config.js"]) {
+function resolveSiteConfig(sourceRoot) {
+	for (const name of ["vite.config.ts", "wrangler.jsonc", "wrangler.toml"]) {
 		if (isFile(join(sourceRoot, name))) return name;
 	}
 	throw new Error(
-		"Repository snapshot requires a supported Next configuration file.",
+		"Repository snapshot requires a TanStack Start or Cloudflare Worker config file.",
 	);
 }
 
@@ -90,7 +90,7 @@ export function isRepositoryRoot(root) {
 		typeof root === "string" &&
 		isDirectory(root) &&
 		REQUIRED_SNAPSHOT_PATHS.every((path) => existsSync(join(root, path))) &&
-		["next.config.ts", "next.config.mjs", "next.config.js"].some((name) =>
+		["vite.config.ts", "wrangler.jsonc", "wrangler.toml"].some((name) =>
 			isFile(join(root, name)),
 		)
 	);
@@ -141,17 +141,17 @@ export function stageRepositorySnapshot({
 			},
 		);
 	}
-	const nextConfig = resolveNextConfig(normalizedSource);
+	const siteConfig = resolveSiteConfig(normalizedSource);
 	cpSync(
-		join(normalizedSource, nextConfig),
-		join(normalizedDestination, nextConfig),
+		join(normalizedSource, siteConfig),
+		join(normalizedDestination, siteConfig),
 	);
 	const contentSha256 = snapshotDigest(normalizedDestination);
 	const metadata = Object.freeze({
 		schema_version: REPOSITORY_SNAPSHOT_SCHEMA_VERSION,
 		commit_sha: commitSha,
 		content_sha256: contentSha256,
-		included_roots: Object.freeze([...includedDirectories, nextConfig]),
+		included_roots: Object.freeze([...includedDirectories, siteConfig]),
 	});
 	writeFileSync(
 		join(normalizedDestination, REPOSITORY_SNAPSHOT_FILE),

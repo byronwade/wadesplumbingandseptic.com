@@ -205,16 +205,24 @@ if (process.argv.includes("--check")) {
 	let spriteIdCurrent = ""
 	try {
 		current = readFileSync(outFile, "utf8")
-	} catch {}
+	} catch {
+		/* generated file may not exist yet */
+	}
 	try {
 		chromeCurrent = readFileSync(chromeOutFile, "utf8")
-	} catch {}
+	} catch {
+		/* generated file may not exist yet */
+	}
 	try {
 		spriteCurrent = readFileSync(spriteOutFile, "utf8")
-	} catch {}
+	} catch {
+		/* generated file may not exist yet */
+	}
 	try {
 		spriteIdCurrent = readFileSync(spriteIdFile, "utf8")
-	} catch {}
+	} catch {
+		/* generated file may not exist yet */
+	}
 	if (
 		current !== formatted ||
 		chromeCurrent !== chromeFormatted ||

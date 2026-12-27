@@ -38,10 +38,10 @@ test("a build-time repository snapshot supplies a bounded, attributable audit ro
 		assert.equal(metadata?.commit_sha, "a".repeat(40));
 		assert.match(metadata?.content_sha256 ?? "", /^[a-f0-9]{64}$/);
 		assert.deepEqual(metadata?.included_roots, [
-			"app",
+			"src",
 			"content",
 			"seo",
-			"next.config.ts",
+			"vite.config.ts",
 		]);
 		assert.deepEqual(
 			resolveRepositoryState({ SEO_AGENT_REPOSITORY_ROOT: snapshot.root }),

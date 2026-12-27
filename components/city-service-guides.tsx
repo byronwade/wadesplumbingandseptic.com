@@ -1,5 +1,4 @@
-import type { Route } from "next"
-import Link from "next/link"
+import Link from "@/components/app-link"
 
 import {
 	getCityServiceLinksForHub,
@@ -20,11 +19,7 @@ export function CityServiceGuides({ pathname }: { pathname: string }) {
 				<ul className="town-grid mt-6">
 					{links.map((link) => (
 						<li key={link.href}>
-							<Link
-								prefetch={false}
-								className="town-link"
-								href={link.href as Route}
-							>
+							<Link prefetch={false} className="town-link" href={link.href}>
 								{link.title} in {cityName}
 							</Link>
 						</li>
@@ -47,11 +42,7 @@ export function ServiceCityLinks({ serviceSlug }: { serviceSlug: string }) {
 				<ul className="town-grid mt-6">
 					{links.map((link) => (
 						<li key={link.href}>
-							<Link
-								prefetch={false}
-								className="town-link"
-								href={link.href as Route}
-							>
+							<Link prefetch={false} className="town-link" href={link.href}>
 								{link.title} in {link.cityName}
 							</Link>
 						</li>

@@ -44,6 +44,12 @@ assert.equal(defaultOgEyebrow("article"), "Expert Tip")
 assert.equal(defaultOgEyebrow("website"), "Wade's Plumbing & Septic")
 
 const ogSource = fs.readFileSync("lib/og-image.tsx", "utf8")
+assert.match(
+	ogSource,
+	/from "@resvg\/resvg-wasm\/index_bg\.wasm"/,
+	"Resvg wasm must load as a Vite/Worker module, not new URL(import.meta.url)",
+)
+assert.doesNotMatch(ogSource, /new URL\(\s*"@resvg\/resvg-wasm/)
 assert.match(ogSource, /Call now/)
 assert.match(ogSource, /siteConfig\.phone/)
 assert.match(ogSource, /siteConfig\.brandPromise/)
@@ -60,20 +66,29 @@ assert.doesNotMatch(
 )
 
 async function main() {
-	const { loadPublicPhotoBuffer } = await import("../../lib/og-image")
+	const { loadPublicPhotoBuffer } = await import("../../lib/og-photo")
 
-	// loadPublicPhotoBuffer swallows sharp errors and returns null, so a broken
-	// sharp install would silently drop the photo from every share card.
-	const photo = await loadPublicPhotoBuffer(
-		"/images/work/precision-valve-installation.webp",
+	const webp = fs.readFileSync(
+		"public/images/work/precision-valve-installation.webp",
 	)
-	assert.ok(photo, "sharp failed to decode a public WebP for the OG card")
-	const meta = await sharp(Buffer.from(photo)).metadata()
+	const converted = await sharp(webp)
+		.rotate()
+		.resize(OG_WIDTH, OG_HEIGHT, { fit: "cover", position: "center" })
+		.png({ compressionLevel: 8 })
+		.toBuffer()
+	const meta = await sharp(converted).metadata()
 	assert.equal(meta.format, "png")
 	assert.equal(meta.width, OG_WIDTH)
 	assert.equal(meta.height, OG_HEIGHT)
 
 	assert.equal(await loadPublicPhotoBuffer("/api/secret"), null)
+	assert.equal(
+		await loadPublicPhotoBuffer(
+			"/images/work/precision-valve-installation.webp",
+		),
+		null,
+		"WebP photos are skipped on the Worker OG path",
+	)
 
 	console.log("og helpers ok")
 }

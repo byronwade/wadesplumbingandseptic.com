@@ -1,5 +1,4 @@
-import type { Route } from "next"
-import Link from "next/link"
+import Link from "@/components/app-link"
 
 import { ArrowRight } from "@/components/icons"
 import { buttonVariants } from "@/components/ui/button-variants"
@@ -31,7 +30,7 @@ export function FreeQuoteButton({
 		<Link
 			prefetch={false}
 			className={cn(buttonVariants({ variant, size, wrap }), className)}
-			href={freeQuoteHref as Route}
+			href={freeQuoteHref}
 		>
 			{freeQuoteCtaLabel}
 			{arrow ? <ArrowRight aria-hidden="true" /> : null}

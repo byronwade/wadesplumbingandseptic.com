@@ -1,5 +1,3 @@
-import { Suspense } from "react"
-
 import { ProtectedContactLink } from "@/components/protected-contact"
 import { QuoteCallEmail } from "@/components/quote-call-email"
 import { QuoteFormEnhance } from "@/components/quote-form-enhance"
@@ -8,10 +6,10 @@ import { VirtualBusinessCard } from "@/components/virtual-business-card"
 import { contactInfo } from "@/lib/contact"
 import { callForFreeQuoteLabel, freeQuoteHash } from "@/lib/public-facts"
 import {
-	quoteEmailConfigured,
 	quoteFormErrorFromQuery,
 	type QuoteTownOption,
 } from "@/lib/quote-request"
+import { useSiteFlags } from "@/lib/use-site-flags"
 import { serviceAreaLocations } from "@/lib/service-areas"
 
 const towns: QuoteTownOption[] = serviceAreaLocations.map((location) => ({
@@ -21,7 +19,7 @@ const towns: QuoteTownOption[] = serviceAreaLocations.map((location) => ({
 
 export function ContactLead({
 	initialError = null,
-	quoteEmailReady = quoteEmailConfigured(),
+	quoteEmailReady = false,
 }: {
 	initialError?: string | null
 	quoteEmailReady?: boolean
@@ -94,24 +92,17 @@ export function ContactLead({
 	)
 }
 
-async function ContactLeadFromSearch({
-	searchParams,
-}: {
-	searchParams: Promise<{ quote?: string | string[] | undefined }>
-}) {
-	const params = await searchParams
-	return <ContactLead initialError={quoteFormErrorFromQuery(params.quote)} />
-}
-
-/** Reads `?quote=` outside the static shell so /contact still prerenders. */
+/** Reads `?quote=` from the route search object. */
 export function ContactLeadSlot({
 	searchParams,
 }: {
-	searchParams: Promise<{ quote?: string | string[] | undefined }>
+	searchParams?: { quote?: string | string[] }
 }) {
+	const { quoteEmailReady } = useSiteFlags()
 	return (
-		<Suspense fallback={<ContactLead />}>
-			<ContactLeadFromSearch searchParams={searchParams} />
-		</Suspense>
+		<ContactLead
+			initialError={quoteFormErrorFromQuery(searchParams?.quote)}
+			quoteEmailReady={quoteEmailReady}
+		/>
 	)
 }

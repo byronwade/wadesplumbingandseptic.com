@@ -1,6 +1,3 @@
-import { Suspense } from "react"
-
-import { ArchivePending } from "@/components/archive-pending"
 import { ContactCta } from "@/components/contact-cta"
 import { ContentHero } from "@/components/content-hero"
 import { DefaultFilterableArchive } from "@/components/filterable-archive"
@@ -11,28 +8,17 @@ import { TipsSignupSlot } from "@/components/tips-signup-slot"
 import { toArchiveItem } from "@/lib/archive"
 import { getCollection, type ContentDocument } from "@/lib/content"
 import { rankItemsWithLiveStats } from "@/lib/page-views/live"
+import type { RankedArchiveItem } from "@/lib/page-views/ranking"
 import type { RelatedContent } from "@/lib/related-content"
 
-export async function ArticleArchive({
-	title,
-	description,
-	pathname,
-	posts,
-	related,
-	searchParams,
-}: {
-	title: string
-	description: string
-	pathname: string
-	posts: ContentDocument[]
-	related?: RelatedContent
-	searchParams?: Promise<{
-		category?: string | string[]
-		page?: string | string[]
-		sort?: string | string[]
-		tips?: string | string[]
-	}>
-}) {
+export type ArchiveSearch = {
+	category?: string | string[]
+	page?: string | string[]
+	sort?: string | string[]
+	tips?: string | string[]
+}
+
+export async function loadArticleArchive(posts: ContentDocument[]) {
 	const catalogGuides = await getCollection("posts")
 	const items = await rankItemsWithLiveStats(
 		posts.map((post) =>
@@ -40,6 +26,28 @@ export async function ArticleArchive({
 		),
 		"tip",
 	)
+	return { catalogGuides, items }
+}
+
+export function ArticleArchive({
+	title,
+	description,
+	pathname,
+	posts,
+	related,
+	searchParams,
+	catalogGuides,
+	items,
+}: {
+	title: string
+	description: string
+	pathname: string
+	posts: ContentDocument[]
+	related?: RelatedContent
+	searchParams?: ArchiveSearch
+	catalogGuides: ContentDocument[]
+	items: RankedArchiveItem[]
+}) {
 	const archive = {
 		allLabel: title,
 		emptyLabel: "No guides in this category.",
@@ -72,17 +80,7 @@ export async function ArticleArchive({
 				}))}
 			/>
 			{searchParams ? (
-				<Suspense
-					fallback={
-						<ArchivePending
-							count={items.length}
-							label={title}
-							noun={archive.noun}
-						/>
-					}
-				>
-					<RequestArchive {...archive} searchParams={searchParams} />
-				</Suspense>
+				<RequestArchive {...archive} searchParams={searchParams} />
 			) : (
 				<DefaultFilterableArchive {...archive} />
 			)}

@@ -1,5 +1,3 @@
-import "server-only"
-
 import { put } from "@vercel/blob"
 
 import type { TipsSignupRequest } from "@/lib/tips-signup"

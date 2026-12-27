@@ -1,6 +1,6 @@
 "use client"
 
-import Link from "next/link"
+import Link from "@/components/app-link"
 import { useId, useState, type FormEvent } from "react"
 
 import { buttonVariants } from "@/components/ui/button-variants"

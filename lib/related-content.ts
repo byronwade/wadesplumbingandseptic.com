@@ -1,5 +1,3 @@
-import "server-only"
-
 import { toArchiveItem, type ArchiveItem } from "@/lib/archive"
 import { getCollection, type ContentDocument } from "@/lib/content"
 import {

@@ -1,5 +1,4 @@
-import type { Route } from "next"
-import Link from "next/link"
+import Link from "@/components/app-link"
 import { ArrowRight, Clock, Mail, MapPinned } from "@/components/icons"
 
 import { FreeQuoteButton } from "@/components/free-quote-button"
@@ -157,7 +156,7 @@ export function HomeBelowFold() {
 										"service-index-row",
 										index % 2 === 1 && "service-index-row-flip",
 									)}
-									href={group.href as Route}
+									href={group.href}
 								>
 									<div className="service-index-media">
 										<div className="photo-frame aspect-16/10">
@@ -271,7 +270,7 @@ export function HomeBelowFold() {
 											<Link
 												prefetch={false}
 												className="town-link"
-												href={town.href as Route}
+												href={town.href}
 											>
 												{town.name}
 											</Link>
@@ -333,7 +332,6 @@ export function HomeBelowFold() {
 						{trustedBrands.map((brand) => (
 							<div className="brand-logo-tile" key={brand.src}>
 								{/* Brand wordmarks are already small SVGs/PNGs. */}
-								{/* eslint-disable-next-line @next/next/no-img-element */}
 								<img
 									alt={brand.alt}
 									className="max-h-8 w-auto max-w-full object-contain object-center"

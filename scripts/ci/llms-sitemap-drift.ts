@@ -75,7 +75,7 @@ Source: ${siteConfig.url}/service-offerings/drain-cleaning`,
 	const { getAllGlossaryEntries, glossaryTermPath } =
 		await import("../../lib/glossary")
 	const { guideCategorySlugs } = await import("../../lib/guide-categories")
-	const { GET: llmsGet } = await import("../../app/llms.txt/route")
+	const { llmsTxtResponse: llmsGet } = await import("../../lib/llms-txt-body")
 	const { siteRedirects } = await import("../../config/redirects")
 
 	const { services, posts } = await getAllRoutes()

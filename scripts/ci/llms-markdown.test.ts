@@ -350,11 +350,11 @@ test("markdown copies exist for every sitemap HTML page", async () => {
 })
 
 test("llms.txt file lists point at markdown copies", async () => {
-	const { GET } = await import("../../app/llms.txt/route")
+	const { llmsTxtResponse } = await import("../../lib/llms-txt-body")
 	const { LLMS_FULL_PATH, llmsFullSectionFiles, markdownPageUrl } =
 		await import("../../lib/llms")
 	const { siteConfig } = await import("../../lib/site")
-	const response: Response = await GET()
+	const response: Response = await llmsTxtResponse()
 	const body = await response.text()
 	assert.ok(body.includes(`Base URL: ${siteConfig.url}/`))
 	assert.ok(body.includes(markdownPageUrl("/service-offerings/drain-cleaning")))
