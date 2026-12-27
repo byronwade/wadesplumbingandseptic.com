@@ -6,8 +6,8 @@ const WORKER_ENV_KEYS = [
 ] as const
 
 /**
- * Copy Cloudflare Worker secrets and vars onto `process.env` so existing
- * Node-style readers (Blob, Resend, quote fail-closed) keep working.
+ * Copy Cloudflare Worker secrets and vars onto `process.env` per request.
+ * Worker env is injected at request time, so module-scope reads stay empty.
  */
 export function applyWorkerBindings(
 	bindings: Record<string, unknown> | undefined,
@@ -16,7 +16,7 @@ export function applyWorkerBindings(
 	for (const key of WORKER_ENV_KEYS) {
 		const value = bindings[key]
 		if (typeof value === "string" && value.length > 0) {
-			process.env[key] ??= value
+			process.env[key] = value
 		}
 	}
 }

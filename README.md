@@ -127,9 +127,9 @@ npx wrangler secret put ENVIRONMENT
 
 Set `ENVIRONMENT` to `production`. Point `wadesplumbingandseptic.com` and `www.wadesplumbingandseptic.com` at the Worker. Apex requests 308 to `www`.
 
-Hashed `/assets/*` files are immutable. HTML, SSR, `.md`, and `llms*.txt` use short `Cache-Control` from `src/server.ts`. `public/_headers` covers static images, fonts, and MapLibre.
+HTML, host redirects, `.md` twins, `llms*.txt`, and the Google Search Console file run through the Worker first (`run_worker_first`: `/*`). Hashed `/assets/*`, images, fonts, MapLibre, and GeoJSON stay asset-first so they skip a Worker invocation. `src/server.ts` then sets CSP and short `Cache-Control` on HTML and text. `public/_headers` covers the immutable static files.
 
-Prerendered HTML is stored as `path/index.html`. Wrangler uses `html_handling: drop-trailing-slash` so `/about-us` is 200 (matching the sitemap) and `/about-us/` 307s to `/about-us`. The Google Search Console file is Worker-first so Cloudflare does not strip `.html`.
+Pretty URLs stay slashless: Wrangler `html_handling: drop-trailing-slash` keeps `/about-us` at HTTP 200 (matching the sitemap). `/about-us/` 307s to `/about-us`. The GSC file is Worker-first so Cloudflare does not strip `.html`.
 
 ## Project structure
 

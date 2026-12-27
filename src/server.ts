@@ -1,21 +1,37 @@
 import { env } from "cloudflare:workers"
-import handler, { createServerEntry } from "@tanstack/react-start/server-entry"
+import {
+	createServerEntry,
+	createStartHandler,
+	defaultStreamHandler,
+} from "@tanstack/react-start/server"
 
 import { applyDefaultCacheControl, applySecurityHeaders } from "@/lib/http"
-import { handleSpecialRequest } from "@/lib/site-request"
 import { applyWorkerBindings } from "@/lib/worker-env"
 
-applyWorkerBindings(env as Record<string, unknown>)
+const startFetch = createStartHandler(defaultStreamHandler)
+
+function withSiteHeaders(response: Response, pathname: string) {
+	return applySecurityHeaders(applyDefaultCacheControl(response, pathname))
+}
+
+function isHtmlResponse(response: Response) {
+	const type = response.headers.get("content-type") ?? ""
+	return type.includes("text/html")
+}
 
 export default createServerEntry({
 	async fetch(request, opts) {
-		const url = new URL(request.url)
-		const special = await handleSpecialRequest(request)
-		if (special) return applySecurityHeaders(special)
+		applyWorkerBindings(env as Record<string, unknown>)
 
-		const response = await handler.fetch(request, opts)
-		return applySecurityHeaders(
-			applyDefaultCacheControl(response, url.pathname),
-		)
+		const url = new URL(request.url)
+		const response = await startFetch(request, opts)
+		if (response.status === 404 && env.ASSETS) {
+			const asset = await env.ASSETS.fetch(request)
+			if (asset.ok && !isHtmlResponse(asset)) {
+				return withSiteHeaders(asset, url.pathname)
+			}
+		}
+
+		return withSiteHeaders(response, url.pathname)
 	},
 })

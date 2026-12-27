@@ -17,8 +17,13 @@ import {
 	selectIndexableGuides,
 	selectRecentGuides,
 } from "../../lib/llms"
+import { HTML_CACHE_CONTROL } from "../../lib/http"
 import { freeQuoteHref, weekdayHoursPhrase } from "../../lib/public-facts"
-import { quoteEmailConfigured } from "../../lib/quote-request"
+import {
+	quoteEmailConfigured,
+	quoteUnavailableCopy,
+} from "../../lib/quote-request"
+import { CONTENT_SECURITY_POLICY } from "../../lib/security-headers"
 import {
 	META_DESCRIPTION_MAX,
 	OG_DESCRIPTION_MAX,
@@ -602,6 +607,49 @@ async function main() {
 		/<html/i,
 		"GSC HTML verification file must not be HTML-wrapped",
 	)
+
+	function workerHtmlHeaderIssues(pathname: string, response: Response) {
+		const found: string[] = []
+		if (
+			response.headers.get("content-security-policy") !==
+			CONTENT_SECURITY_POLICY
+		)
+			found.push(`${pathname}: missing Worker Content-Security-Policy`)
+		if (response.headers.get("x-content-type-options") !== "nosniff")
+			found.push(`${pathname}: missing X-Content-Type-Options`)
+		if (response.headers.get("cache-control") !== HTML_CACHE_CONTROL)
+			found.push(
+				`${pathname}: expected HTML Cache-Control, got ${response.headers.get("cache-control") || "missing"}`,
+			)
+		return found
+	}
+
+	const homeHeaders = await fetchOnce("/", "manual")
+	assert.equal(homeHeaders.response.status, 200, "homepage must be 200")
+	issues.push(...workerHtmlHeaderIssues("/", homeHeaders.response))
+
+	const quoteErrorPage = await fetchOnce("/contact?quote=error", "manual")
+	assert.equal(
+		quoteErrorPage.response.status,
+		200,
+		"/contact?quote=error must be 200 (query string must reach the Worker)",
+	)
+	issues.push(
+		...workerHtmlHeaderIssues("/contact?quote=error", quoteErrorPage.response),
+	)
+	if (!quoteErrorPage.body.includes(quoteUnavailableCopy))
+		issues.push("/contact?quote=error: missing quote failure copy")
+
+	const popularTips = await fetchOnce("/expert-tips?sort=popular", "manual")
+	assert.equal(
+		popularTips.response.status,
+		200,
+		"/expert-tips?sort=popular must be 200",
+	)
+	if (!/sort-chip-on[^>]*>Most popular/.test(popularTips.body))
+		issues.push(
+			"/expert-tips?sort=popular: Worker must SSR the popular sort (not prerendered default HTML)",
+		)
 
 	assertSitemapParser()
 
