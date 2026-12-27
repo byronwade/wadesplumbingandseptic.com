@@ -20,10 +20,36 @@ function walk(directory) {
 	});
 }
 
+function tanstackFileSegments(fileBase) {
+	return fileBase.split(/_\./).flatMap((part) => {
+		if (part === "index") return [];
+		if (part === "$") return ["*"];
+		if (part.startsWith("$")) return [`:${part.slice(1)}`];
+		return [part];
+	});
+}
+
 export function routeFromPagePath(appRoot, sourcePath) {
-	const segments = relative(appRoot, sourcePath).split(sep);
-	segments.pop();
-	const visible = segments.filter((segment) => !/^\(.+\)$/.test(segment));
+	const relativePath = relative(appRoot, sourcePath);
+	const parts = relativePath.split(sep);
+	const file = parts.pop();
+	if (!file) return null;
+	if (file === "routeTree.gen.ts" || file === "__root.tsx") return null;
+	if (file.startsWith("_")) return null;
+	const fileBase = file.replace(/\.(tsx|ts|jsx|js)$/, "");
+	if (fileBase === "$") return null;
+
+	const visible = [];
+	for (const part of [...parts, ...tanstackFileSegments(fileBase)]) {
+		if (!part) continue;
+		if (/^\(.+\)$/.test(part)) continue;
+		if (part.startsWith("_")) continue;
+		if (part.startsWith("$")) {
+			visible.push(`:${part.slice(1)}`);
+			continue;
+		}
+		visible.push(part);
+	}
 	if (visible[0] === "api") return null;
 	return `/${visible.join("/")}`.replace(/\/$/, "") || "/";
 }
@@ -116,9 +142,13 @@ export function collectPageInventory({
 }
 
 function routeParameters(route) {
-	return [...route.matchAll(/\[(?:\.\.\.)?([A-Za-z][A-Za-z0-9_]*)\]/g)].map(
+	const nextParams = [
+		...route.matchAll(/\[(?:\.\.\.)?([A-Za-z][A-Za-z0-9_]*)\]/g),
+	].map((match) => match[1]);
+	const startParams = [...route.matchAll(/:([A-Za-z][A-Za-z0-9_]*)/g)].map(
 		(match) => match[1],
 	);
+	return [...nextParams, ...startParams];
 }
 
 function actionSourcePaths({ repoRoot, sourcePath }) {

@@ -1,45 +1,16 @@
-import { createFileRoute, notFound } from "@tanstack/react-router"
+import { createFileRoute } from "@tanstack/react-router"
 
-import {
-	ArticleArchive,
-	loadArticleArchive,
-} from "@/components/article-archive"
+import { ArticleArchive } from "@/components/article-archive"
 import { JsonLd } from "@/components/json-ld"
-import { getCollection, taxonomySlug } from "@/lib/content"
 import { seoHead } from "@/lib/head"
 import { asSearchString } from "@/lib/http"
-import {
-	postCategoryAliases,
-	postCategoryArchiveDescription,
-	postCategoryArchiveImage,
-	postCategoryArchiveLabel,
-	postCategoryArchiveTitle,
-} from "@/lib/post-categories"
-import { getRelatedForTopic } from "@/lib/related-content"
+import { postCategoryArchiveImage } from "@/lib/post-categories"
 import {
 	breadcrumbJsonLd,
 	buildPageMetadata,
 	collectionPageJsonLd,
 } from "@/lib/seo"
-
-async function postsForCategory(slug: string) {
-	const posts = await getCollection("posts")
-	const aliasLabels = postCategoryAliases[slug] ?? []
-
-	return posts.filter((post) => {
-		const category = post.category ?? "Expert Tips"
-		return taxonomySlug(category) === slug || aliasLabels.includes(category)
-	})
-}
-
-function categoryCopy(slug: string, fallbackLabel: string) {
-	const label = postCategoryArchiveLabel(slug, fallbackLabel)
-	return {
-		label,
-		title: postCategoryArchiveTitle(slug, label),
-		description: postCategoryArchiveDescription(slug, label),
-	}
-}
+import { loadCategoryArchive } from "@/lib/site-data.functions"
 
 export const Route = createFileRoute("/_site/category/$slug")({
 	validateSearch: (search: Record<string, unknown>) => ({
@@ -48,25 +19,7 @@ export const Route = createFileRoute("/_site/category/$slug")({
 		sort: asSearchString(search.sort),
 		tips: asSearchString(search.tips),
 	}),
-	loader: async ({ params }) => {
-		const posts = await postsForCategory(params.slug)
-		if (!posts.length) throw notFound()
-		const copy = categoryCopy(params.slug, posts[0]?.category ?? "Expert Tips")
-		const [related, archive] = await Promise.all([
-			getRelatedForTopic(
-				{
-					label: copy.label,
-					description: copy.description,
-					categories: postCategoryAliases[params.slug] ?? [copy.label],
-					keywords: [copy.label, params.slug.replaceAll("-", " ")],
-					excludeSlugs: posts.map((post) => post.slug),
-				},
-				{ posts: 3, services: 3 },
-			),
-			loadArticleArchive(posts),
-		])
-		return { posts, related, copy, archive }
-	},
+	loader: ({ params }) => loadCategoryArchive({ data: { slug: params.slug } }),
 	head: ({ loaderData, params }) => {
 		if (!loaderData) return {}
 		return seoHead(

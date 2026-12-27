@@ -44,6 +44,12 @@ assert.equal(defaultOgEyebrow("article"), "Expert Tip")
 assert.equal(defaultOgEyebrow("website"), "Wade's Plumbing & Septic")
 
 const ogSource = fs.readFileSync("lib/og-image.tsx", "utf8")
+assert.match(
+	ogSource,
+	/from "@resvg\/resvg-wasm\/index_bg\.wasm"/,
+	"Resvg wasm must load as a Vite/Worker module, not new URL(import.meta.url)",
+)
+assert.doesNotMatch(ogSource, /new URL\(\s*"@resvg\/resvg-wasm/)
 assert.match(ogSource, /Call now/)
 assert.match(ogSource, /siteConfig\.phone/)
 assert.match(ogSource, /siteConfig\.brandPromise/)
@@ -60,7 +66,7 @@ assert.doesNotMatch(
 )
 
 async function main() {
-	const { loadPublicPhotoBuffer } = await import("../../lib/og-image")
+	const { loadPublicPhotoBuffer } = await import("../../lib/og-photo")
 
 	const webp = fs.readFileSync(
 		"public/images/work/precision-valve-installation.webp",

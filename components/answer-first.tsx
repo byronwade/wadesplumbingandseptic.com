@@ -3,7 +3,6 @@ import Link from "@/components/app-link"
 import { type AnswerFirstInput } from "@/lib/answer-first"
 import { contactInfo } from "@/lib/contact"
 import { freeQuoteHref, weekdayHoursPhrase } from "@/lib/public-facts"
-import { quoteEmailConfigured } from "@/lib/quote-request"
 import { siteConfig } from "@/lib/site"
 import { cn } from "@/lib/utils"
 
@@ -26,7 +25,7 @@ export function AnswerFirst({
 	place,
 	includeSepticNote = false,
 	confirmAddress = false,
-	quoteEmailReady = quoteEmailConfigured(),
+	quoteEmailReady = true,
 	boxed = true,
 	className,
 }: AnswerFirstInput & {

@@ -6,7 +6,7 @@ import { createFileRoute } from "@tanstack/react-router"
 import { seoHead } from "@/lib/head"
 import { asSearchString } from "@/lib/http"
 
-export const Route = createFileRoute("/_site/expert-tips/popular")({
+export const Route = createFileRoute("/_site/expert-tips_/popular")({
 	head: () => seoHead(metadata),
 
 	validateSearch: (search: Record<string, unknown>) => ({
@@ -16,11 +16,7 @@ export const Route = createFileRoute("/_site/expert-tips/popular")({
 		tips: asSearchString(search.tips),
 		quote: asSearchString(search.quote),
 	}),
-	loader: async () => {
-		const ranked = await loadRankedArchiveItems("tip", "popular", true)
-		const guides = await getCollection("posts")
-		return { ranked, guides }
-	},
+	loader: () => loadRankedTipsArchive({ data: { sort: "popular" } }),
 	component: PopularTipsPage,
 })
 
@@ -28,13 +24,10 @@ import { ContactCta } from "@/components/contact-cta"
 import { ContentHero, heroCrumbsFromTrail } from "@/components/content-hero"
 import { GuideDirectory } from "@/components/guide-directory"
 import { JsonLd } from "@/components/json-ld"
-import {
-	loadRankedArchiveItems,
-	RankedContentArchive,
-} from "@/components/ranked-content-archive"
+import { RankedContentArchive } from "@/components/ranked-content-archive"
 import { TipsSignupSlot } from "@/components/tips-signup-slot"
 import { buttonVariants } from "@/components/ui/button-variants"
-import { getCollection } from "@/lib/content"
+import { loadRankedTipsArchive } from "@/lib/site-data.functions"
 import {
 	breadcrumbJsonLd,
 	rankedArchiveBreadcrumbs,

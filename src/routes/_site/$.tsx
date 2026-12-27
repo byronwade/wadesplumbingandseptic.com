@@ -1,39 +1,13 @@
-import { createFileRoute, notFound } from "@tanstack/react-router"
+import { createFileRoute } from "@tanstack/react-router"
 
 import { ContentPage } from "@/components/content-page"
-import { resolvePageOrPost, type ContentDocument } from "@/lib/content"
 import { seoHead } from "@/lib/head"
 import { asSearchString } from "@/lib/http"
-import { getLiveViewStats } from "@/lib/page-views/live"
-import { getRelatedForPost, getRelatedForTopic } from "@/lib/related-content"
 import { buildPageMetadata } from "@/lib/seo"
+import { loadMarkdownPage } from "@/lib/site-data.functions"
 
 function splatToSlug(splat: string | undefined) {
 	return (splat ?? "").replace(/^\/+|\/+$/g, "")
-}
-
-async function getRelatedForDocument(
-	document: ContentDocument,
-	isPost: boolean,
-) {
-	if (isPost) return getRelatedForPost(document)
-	if (document.slug.startsWith("service-area/")) {
-		return getRelatedForTopic(
-			{
-				label: document.title,
-				description: document.description,
-				keywords: [
-					document.slug.replaceAll("-", " "),
-					"plumbing",
-					"septic",
-					...(document.slug.includes("santa-cruz") ? ["santa cruz"] : []),
-				],
-				excludeSlugs: [document.slug],
-			},
-			{ posts: 4, services: 3 },
-		)
-	}
-	return undefined
 }
 
 export const Route = createFileRoute("/_site/$")({
@@ -41,19 +15,8 @@ export const Route = createFileRoute("/_site/$")({
 		quote: asSearchString(search.quote),
 		tips: asSearchString(search.tips),
 	}),
-	loader: async ({ params }) => {
-		const slug = splatToSlug(params._splat)
-		const resolved = await resolvePageOrPost(slug)
-		if (!resolved) throw notFound()
-		const related = await getRelatedForDocument(
-			resolved.document,
-			resolved.isPost,
-		)
-		const viewStats = resolved.isPost
-			? await getLiveViewStats("tip", resolved.document.slug)
-			: undefined
-		return { resolved, related, viewStats }
-	},
+	loader: ({ params }) =>
+		loadMarkdownPage({ data: splatToSlug(params._splat) }),
 	head: ({ loaderData }) => {
 		if (!loaderData) return {}
 		const { resolved } = loaderData

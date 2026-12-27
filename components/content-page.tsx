@@ -63,6 +63,7 @@ import { MarkdownContent } from "@/components/markdown-content"
 import { OnThisPage } from "@/components/on-this-page"
 import { RelatedContentSectionsWithStats } from "@/components/related-content-with-stats"
 import { TipsSignupSlot } from "@/components/tips-signup-slot"
+import { useSiteFlags } from "@/lib/use-site-flags"
 
 const ContactLeadSlot = lazyOnClient(() =>
 	import("@/components/contact-lead").then((mod) => mod.ContactLeadSlot),
@@ -99,6 +100,7 @@ export function ContentPage({
 		tips?: string | string[]
 	}
 }) {
+	const { quoteEmailReady } = useSiteFlags()
 	const isServiceArea = document.slug.startsWith("service-area/")
 	const isFaq = document.slug === "faq"
 	const layout = resolveContentLayout(document, { isPost })
@@ -306,6 +308,7 @@ export function ContentPage({
 						isSepticWork(document.title)
 					}
 					place={answerPlace}
+					quoteEmailReady={quoteEmailReady}
 					work={
 						document.slug === "septic-solutions"
 							? "conventional and engineered septic installation, inspections, and drainfield repairs"
@@ -334,7 +337,9 @@ export function ContentPage({
 				</section>
 			) : null}
 
-			{document.slug === "about-us" ? <CompanyFacts /> : null}
+			{document.slug === "about-us" ? (
+				<CompanyFacts quoteEmailReady={quoteEmailReady} />
+			) : null}
 
 			{document.slug === "testimonials" ? (
 				<GoogleReviewInvite message="If we recently finished plumbing or septic work at your Santa Cruz County home, leave us a Google review." />

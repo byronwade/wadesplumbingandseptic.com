@@ -2,10 +2,14 @@ import { readFile } from "node:fs/promises"
 import { join } from "node:path"
 
 import { initWasm, Resvg } from "@resvg/resvg-wasm"
+import resvgWasm from "@resvg/resvg-wasm/index_bg.wasm"
 import satori from "satori"
 
-import { OG_HEIGHT, OG_WIDTH, sanitizeOgImagePath } from "@/lib/og"
+import { OG_HEIGHT, OG_WIDTH } from "@/lib/og"
+import { loadPublicPhotoBuffer } from "@/lib/og-photo"
 import { siteConfig } from "@/lib/site"
+
+export { loadPublicPhotoBuffer } from "@/lib/og-photo"
 
 export type OgRenderOptions = {
 	title: string
@@ -89,53 +93,11 @@ export async function loadOgMarkDataUrl() {
 	return `data:image/png;base64,${mark.toString("base64")}`
 }
 
-function isPngOrJpeg(path: string) {
-	return /\.(png|jpe?g)$/i.test(path)
-}
-
-/** Load a public PNG/JPEG for Satori. WebP needs a decoder Workers do not ship. */
-export async function loadPublicPhotoBuffer(
-	image: string | null | undefined,
-	origin?: string,
-): Promise<ArrayBuffer | null> {
-	const path = sanitizeOgImagePath(image ?? undefined)
-	if (!path || !isPngOrJpeg(path)) return null
-
-	if (origin) {
-		try {
-			const response = await fetch(new URL(path, origin))
-			if (!response.ok) return null
-			return response.arrayBuffer()
-		} catch {
-			return null
-		}
-	}
-
-	try {
-		const file = await readFile(join(process.cwd(), "public", path))
-		return file.buffer.slice(
-			file.byteOffset,
-			file.byteOffset + file.byteLength,
-		) as ArrayBuffer
-	} catch {
-		return null
-	}
-}
-
 let resvgReady: Promise<void> | null = null
 
 async function ensureResvg() {
 	if (!resvgReady) {
-		resvgReady = (async () => {
-			const wasmUrl = new URL(
-				"@resvg/resvg-wasm/index_bg.wasm",
-				import.meta.url,
-			)
-			const wasm = await fetch(wasmUrl).then((response) =>
-				response.arrayBuffer(),
-			)
-			await initWasm(wasm)
-		})()
+		resvgReady = initWasm(resvgWasm)
 	}
 	await resvgReady
 }

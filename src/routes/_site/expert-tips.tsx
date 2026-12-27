@@ -14,11 +14,7 @@ export const Route = createFileRoute("/_site/expert-tips")({
 		sort: asSearchString(search.sort),
 		tips: asSearchString(search.tips),
 	}),
-	loader: async () => {
-		const posts = await getCollection("posts")
-		const ranked = await loadRankedArchiveItems("tip")
-		return { posts, ranked }
-	},
+	loader: () => loadExpertTipsHub(),
 	component: ExpertTipsPage,
 })
 
@@ -26,13 +22,10 @@ import { ContactCta } from "@/components/contact-cta"
 import { ContentHero } from "@/components/content-hero"
 import { GuideDirectory } from "@/components/guide-directory"
 import { JsonLd } from "@/components/json-ld"
-import {
-	loadRankedArchiveItems,
-	RankedContentArchive,
-} from "@/components/ranked-content-archive"
+import { RankedContentArchive } from "@/components/ranked-content-archive"
 import { TipsSignupSlot } from "@/components/tips-signup-slot"
 import { TipTopicLinks } from "@/components/tip-topic-links"
-import { getCollection } from "@/lib/content"
+import { loadExpertTipsHub } from "@/lib/site-data.functions"
 import {
 	breadcrumbJsonLd,
 	buildPageMetadata,

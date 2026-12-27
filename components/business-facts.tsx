@@ -11,7 +11,6 @@ import {
 	freeQuoteHref,
 	publicFactRows,
 } from "@/lib/public-facts"
-import { quoteEmailConfigured } from "@/lib/quote-request"
 import { siteConfig } from "@/lib/site"
 
 const linkClass =
@@ -60,11 +59,11 @@ function FactRows({ rows }: { rows: Array<{ term: string; detail: string }> }) {
 
 /** Glance strip on service pages: license, area, hours, pricing, how to book. */
 export function CompactBusinessFacts({
-	quoteEmailReady = quoteEmailConfigured(),
+	quoteEmailReady = true,
 }: {
 	quoteEmailReady?: boolean
 }) {
-	const rows = compactFactRows()
+	const rows = compactFactRows(quoteEmailReady)
 	const booking = rows.find((row) => row.term === "How to book")
 	const rest = rows.filter((row) => row.term !== "How to book")
 
@@ -126,8 +125,10 @@ export function CompactBusinessFacts({
  */
 export function CompanyFacts({
 	currentPath,
+	quoteEmailReady = true,
 }: {
 	currentPath?: string
+	quoteEmailReady?: boolean
 } = {}) {
 	const links = factLinks.filter((item) => item.href !== currentPath)
 
@@ -144,7 +145,7 @@ export function CompanyFacts({
 					Plain facts about {siteConfig.name}. Quotes are free. Pricing is
 					flat-rate and quoted on site before work begins.
 				</p>
-				<FactRows rows={publicFactRows()} />
+				<FactRows rows={publicFactRows(quoteEmailReady)} />
 				<ul className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm font-semibold">
 					{links.map((item) => (
 						<li key={item.href}>

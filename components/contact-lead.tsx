@@ -6,10 +6,10 @@ import { VirtualBusinessCard } from "@/components/virtual-business-card"
 import { contactInfo } from "@/lib/contact"
 import { callForFreeQuoteLabel, freeQuoteHash } from "@/lib/public-facts"
 import {
-	quoteEmailConfigured,
 	quoteFormErrorFromQuery,
 	type QuoteTownOption,
 } from "@/lib/quote-request"
+import { useSiteFlags } from "@/lib/use-site-flags"
 import { serviceAreaLocations } from "@/lib/service-areas"
 
 const towns: QuoteTownOption[] = serviceAreaLocations.map((location) => ({
@@ -19,7 +19,7 @@ const towns: QuoteTownOption[] = serviceAreaLocations.map((location) => ({
 
 export function ContactLead({
 	initialError = null,
-	quoteEmailReady = quoteEmailConfigured(),
+	quoteEmailReady = false,
 }: {
 	initialError?: string | null
 	quoteEmailReady?: boolean
@@ -98,7 +98,11 @@ export function ContactLeadSlot({
 }: {
 	searchParams?: { quote?: string | string[] }
 }) {
+	const { quoteEmailReady } = useSiteFlags()
 	return (
-		<ContactLead initialError={quoteFormErrorFromQuery(searchParams?.quote)} />
+		<ContactLead
+			initialError={quoteFormErrorFromQuery(searchParams?.quote)}
+			quoteEmailReady={quoteEmailReady}
+		/>
 	)
 }

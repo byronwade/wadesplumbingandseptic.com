@@ -6,7 +6,7 @@ import { createFileRoute } from "@tanstack/react-router"
 import { seoHead } from "@/lib/head"
 import { asSearchString } from "@/lib/http"
 
-export const Route = createFileRoute("/_site/services/trending")({
+export const Route = createFileRoute("/_site/expert-tips_/trending")({
 	head: () => seoHead(metadata),
 
 	validateSearch: (search: Record<string, unknown>) => ({
@@ -16,22 +16,18 @@ export const Route = createFileRoute("/_site/services/trending")({
 		tips: asSearchString(search.tips),
 		quote: asSearchString(search.quote),
 	}),
-	loader: async () => {
-		const ranked = await loadRankedArchiveItems("service", "trending", true)
-
-		return { ranked }
-	},
-	component: TrendingServicesPage,
+	loader: () => loadRankedTipsArchive({ data: { sort: "trending" } }),
+	component: TrendingTipsPage,
 })
 
 import { ContactCta } from "@/components/contact-cta"
 import { ContentHero, heroCrumbsFromTrail } from "@/components/content-hero"
+import { GuideDirectory } from "@/components/guide-directory"
 import { JsonLd } from "@/components/json-ld"
-import {
-	loadRankedArchiveItems,
-	RankedContentArchive,
-} from "@/components/ranked-content-archive"
+import { RankedContentArchive } from "@/components/ranked-content-archive"
+import { TipsSignupSlot } from "@/components/tips-signup-slot"
 import { buttonVariants } from "@/components/ui/button-variants"
+import { loadRankedTipsArchive } from "@/lib/site-data.functions"
 import { PAGE_VIEW_TREND_DAYS } from "@/lib/page-views/types"
 import {
 	breadcrumbJsonLd,
@@ -41,29 +37,29 @@ import {
 } from "@/lib/seo"
 import { cn } from "@/lib/utils"
 
-const archiveTitle = rankedArchiveTitle("services", "trending")
-const breadcrumbs = rankedArchiveBreadcrumbs("services", "trending")
+const archiveTitle = rankedArchiveTitle("tips", "trending")
+const breadcrumbs = rankedArchiveBreadcrumbs("tips", "trending")
 
 export const metadata: PageMetadata = rankedArchiveMetadata({
-	title: "Trending Plumbing & Septic Services",
+	title: "Trending Expert Tips",
 	description:
-		"Santa Cruz County plumbing and septic services homeowners are looking up most this week. Quotes are free.",
-	pathname: "/services/trending",
-	image: "/images/work/commercial-plumbing-installation.webp",
+		"Santa Cruz County plumbing and septic guides homeowners are reading most this week. Quotes are free.",
+	pathname: "/expert-tips/trending",
+	image: "/images/team/byron-working.webp",
 })
 
-function TrendingServicesPage() {
+function TrendingTipsPage() {
 	const searchParams = Route.useSearch()
-	const { ranked } = Route.useLoaderData()
+	const { ranked, guides } = Route.useLoaderData()
 
 	return (
 		<main id="main-content">
 			<ContentHero
-				description={`Ranked by recent reader interest over the last ${PAGE_VIEW_TREND_DAYS} days. Useful when seasonal issues start stacking up.`}
+				description={`Ranked by unique readers in the last ${PAGE_VIEW_TREND_DAYS} days. A fast way to see what neighbors are researching this week.`}
 				eyebrow="Trending now"
-				image="/images/work/drain-cleaning-equipment.webp"
-				imageAlt="Drain cleaning equipment on a job site"
-				indexKind="service"
+				image="/images/team/byron-working.webp"
+				imageAlt="Professional plumbing maintenance"
+				indexKind="tip"
 				breadcrumbs={heroCrumbsFromTrail(breadcrumbs)}
 				title={archiveTitle}
 				variant="index"
@@ -74,40 +70,53 @@ function TrendingServicesPage() {
 					<Link
 						prefetch={false}
 						className={cn(buttonVariants({ variant: "outline", size: "sm" }))}
-						href={"/services/popular"}
+						href={"/expert-tips/popular"}
 					>
 						Most popular
 					</Link>
 					<Link
 						prefetch={false}
 						className={cn(buttonVariants({ size: "sm" }))}
-						href={"/services/trending"}
+						href={"/expert-tips/trending"}
 					>
 						Trending now
 					</Link>
 					<Link
 						prefetch={false}
 						className={cn(buttonVariants({ variant: "outline", size: "sm" }))}
-						href={"/services"}
+						href={"/expert-tips"}
 					>
-						All services
+						All guides
 					</Link>
 				</div>
 			</section>
 
-			<RankedContentArchive
-				items={ranked}
-				allLabel="Trending services"
-				emptyLabel="No services in this category."
-				lockedSort
-				noun={{ singular: "service", plural: "services" }}
-				pageSize={13}
-				pathname="/services/trending"
-				searchParams={searchParams}
-				variant="service"
+			<GuideDirectory
+				guides={guides.map((guide) => ({
+					slug: guide.slug,
+					title: guide.title,
+					category: guide.category,
+					noindex: guide.noindex,
+				}))}
 			/>
 
-			<ContactCta title="Seeing the same problem at your place?" />
+			<RankedContentArchive
+				items={ranked}
+				allLabel="Trending guides"
+				emptyLabel="No guides in this category."
+				lockedSort
+				noun={{ singular: "guide", plural: "guides" }}
+				pageSize={10}
+				pathname="/expert-tips/trending"
+				searchParams={searchParams}
+				variant="tip"
+			/>
+
+			<TipsSignupSlot
+				pathname="/expert-tips/trending"
+				searchParams={searchParams}
+			/>
+			<ContactCta title="Have a plumbing or septic question?" />
 			<JsonLd data={[breadcrumbJsonLd(breadcrumbs)]} />
 		</main>
 	)

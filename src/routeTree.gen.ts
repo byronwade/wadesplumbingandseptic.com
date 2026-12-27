@@ -37,13 +37,13 @@ import { Route as ApiQuoteRouteImport } from './routes/api/quote'
 import { Route as ApiSearchIndexRouteImport } from './routes/api/search-index'
 import { Route as ApiTipsSignupRouteImport } from './routes/api/tips-signup'
 import { Route as SiteCategorySlugRouteImport } from './routes/_site/category/$slug'
-import { Route as SiteExpertTipsPopularRouteImport } from './routes/_site/expert-tips.popular'
-import { Route as SiteExpertTipsTrendingRouteImport } from './routes/_site/expert-tips.trending'
+import { Route as SiteExpertTipsPopularRouteImport } from './routes/_site/expert-tips_.popular'
+import { Route as SiteExpertTipsTrendingRouteImport } from './routes/_site/expert-tips_.trending'
 import { Route as SiteGlossaryIndexRouteImport } from './routes/_site/glossary/index'
 import { Route as SiteServiceCategorySlugRouteImport } from './routes/_site/service-category/$slug'
 import { Route as SiteServiceOfferingsSlugRouteImport } from './routes/_site/service-offerings/$slug'
-import { Route as SiteServicesPopularRouteImport } from './routes/_site/services.popular'
-import { Route as SiteServicesTrendingRouteImport } from './routes/_site/services.trending'
+import { Route as SiteServicesPopularRouteImport } from './routes/_site/services_.popular'
+import { Route as SiteServicesTrendingRouteImport } from './routes/_site/services_.trending'
 import { Route as SiteTagSlugRouteImport } from './routes/_site/tag/$slug'
 import { Route as ApiMarkdownSplatRouteImport } from './routes/api/markdown.$'
 import { Route as SiteGlossaryPlumbingIndexRouteImport } from './routes/_site/glossary/plumbing/index'
@@ -192,14 +192,14 @@ const SiteCategorySlugRoute = SiteCategorySlugRouteImport.update({
   getParentRoute: () => SiteRoute,
 } as any)
 const SiteExpertTipsPopularRoute = SiteExpertTipsPopularRouteImport.update({
-  id: '/popular',
-  path: '/popular',
-  getParentRoute: () => SiteExpertTipsRoute,
+  id: '/expert-tips_/popular',
+  path: '/expert-tips/popular',
+  getParentRoute: () => SiteRoute,
 } as any)
 const SiteExpertTipsTrendingRoute = SiteExpertTipsTrendingRouteImport.update({
-  id: '/trending',
-  path: '/trending',
-  getParentRoute: () => SiteExpertTipsRoute,
+  id: '/expert-tips_/trending',
+  path: '/expert-tips/trending',
+  getParentRoute: () => SiteRoute,
 } as any)
 const SiteGlossaryIndexRoute = SiteGlossaryIndexRouteImport.update({
   id: '/glossary/',
@@ -218,14 +218,14 @@ const SiteServiceOfferingsSlugRoute =
     getParentRoute: () => SiteRoute,
   } as any)
 const SiteServicesPopularRoute = SiteServicesPopularRouteImport.update({
-  id: '/popular',
-  path: '/popular',
-  getParentRoute: () => SiteServicesRoute,
+  id: '/services_/popular',
+  path: '/services/popular',
+  getParentRoute: () => SiteRoute,
 } as any)
 const SiteServicesTrendingRoute = SiteServicesTrendingRouteImport.update({
-  id: '/trending',
-  path: '/trending',
-  getParentRoute: () => SiteServicesRoute,
+  id: '/services_/trending',
+  path: '/services/trending',
+  getParentRoute: () => SiteRoute,
 } as any)
 const SiteTagSlugRoute = SiteTagSlugRouteImport.update({
   id: '/tag/$slug',
@@ -282,11 +282,11 @@ export interface FileRoutesByFullPath {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/$': typeof SiteSplatRoute
   '/compare': typeof SiteCompareRoute
-  '/expert-tips': typeof SiteExpertTipsRouteWithChildren
+  '/expert-tips': typeof SiteExpertTipsRoute
   '/facts': typeof SiteFactsRoute
   '/leaks-and-logic': typeof SiteLeaksAndLogicRoute
   '/service-areas': typeof SiteServiceAreasRoute
-  '/services': typeof SiteServicesRouteWithChildren
+  '/services': typeof SiteServicesRoute
   '/api/markdown': typeof ApiMarkdownRouteWithChildren
   '/api/og': typeof ApiOgRoute
   '/api/page-view': typeof ApiPageViewRoute
@@ -324,11 +324,11 @@ export interface FileRoutesByTo {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/$': typeof SiteSplatRoute
   '/compare': typeof SiteCompareRoute
-  '/expert-tips': typeof SiteExpertTipsRouteWithChildren
+  '/expert-tips': typeof SiteExpertTipsRoute
   '/facts': typeof SiteFactsRoute
   '/leaks-and-logic': typeof SiteLeaksAndLogicRoute
   '/service-areas': typeof SiteServiceAreasRoute
-  '/services': typeof SiteServicesRouteWithChildren
+  '/services': typeof SiteServicesRoute
   '/api/markdown': typeof ApiMarkdownRouteWithChildren
   '/api/og': typeof ApiOgRoute
   '/api/page-view': typeof ApiPageViewRoute
@@ -369,11 +369,11 @@ export interface FileRoutesById {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/_site/$': typeof SiteSplatRoute
   '/_site/compare': typeof SiteCompareRoute
-  '/_site/expert-tips': typeof SiteExpertTipsRouteWithChildren
+  '/_site/expert-tips': typeof SiteExpertTipsRoute
   '/_site/facts': typeof SiteFactsRoute
   '/_site/leaks-and-logic': typeof SiteLeaksAndLogicRoute
   '/_site/service-areas': typeof SiteServiceAreasRoute
-  '/_site/services': typeof SiteServicesRouteWithChildren
+  '/_site/services': typeof SiteServicesRoute
   '/api/markdown': typeof ApiMarkdownRouteWithChildren
   '/api/og': typeof ApiOgRoute
   '/api/page-view': typeof ApiPageViewRoute
@@ -382,12 +382,12 @@ export interface FileRoutesById {
   '/api/tips-signup': typeof ApiTipsSignupRoute
   '/_site/': typeof SiteIndexRoute
   '/_site/category/$slug': typeof SiteCategorySlugRoute
-  '/_site/expert-tips/popular': typeof SiteExpertTipsPopularRoute
-  '/_site/expert-tips/trending': typeof SiteExpertTipsTrendingRoute
+  '/_site/expert-tips_/popular': typeof SiteExpertTipsPopularRoute
+  '/_site/expert-tips_/trending': typeof SiteExpertTipsTrendingRoute
   '/_site/service-category/$slug': typeof SiteServiceCategorySlugRoute
   '/_site/service-offerings/$slug': typeof SiteServiceOfferingsSlugRoute
-  '/_site/services/popular': typeof SiteServicesPopularRoute
-  '/_site/services/trending': typeof SiteServicesTrendingRoute
+  '/_site/services_/popular': typeof SiteServicesPopularRoute
+  '/_site/services_/trending': typeof SiteServicesTrendingRoute
   '/_site/tag/$slug': typeof SiteTagSlugRoute
   '/api/markdown/$': typeof ApiMarkdownSplatRoute
   '/_site/glossary/': typeof SiteGlossaryIndexRoute
@@ -514,12 +514,12 @@ export interface FileRouteTypes {
     | '/api/tips-signup'
     | '/_site/'
     | '/_site/category/$slug'
-    | '/_site/expert-tips/popular'
-    | '/_site/expert-tips/trending'
+    | '/_site/expert-tips_/popular'
+    | '/_site/expert-tips_/trending'
     | '/_site/service-category/$slug'
     | '/_site/service-offerings/$slug'
-    | '/_site/services/popular'
-    | '/_site/services/trending'
+    | '/_site/services_/popular'
+    | '/_site/services_/trending'
     | '/_site/tag/$slug'
     | '/api/markdown/$'
     | '/_site/glossary/'
@@ -750,19 +750,19 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SiteCategorySlugRouteImport
       parentRoute: typeof SiteRoute
     }
-    '/_site/expert-tips/popular': {
-      id: '/_site/expert-tips/popular'
-      path: '/popular'
+    '/_site/expert-tips_/popular': {
+      id: '/_site/expert-tips_/popular'
+      path: '/expert-tips/popular'
       fullPath: '/expert-tips/popular'
       preLoaderRoute: typeof SiteExpertTipsPopularRouteImport
-      parentRoute: typeof SiteExpertTipsRoute
+      parentRoute: typeof SiteRoute
     }
-    '/_site/expert-tips/trending': {
-      id: '/_site/expert-tips/trending'
-      path: '/trending'
+    '/_site/expert-tips_/trending': {
+      id: '/_site/expert-tips_/trending'
+      path: '/expert-tips/trending'
       fullPath: '/expert-tips/trending'
       preLoaderRoute: typeof SiteExpertTipsTrendingRouteImport
-      parentRoute: typeof SiteExpertTipsRoute
+      parentRoute: typeof SiteRoute
     }
     '/_site/glossary/': {
       id: '/_site/glossary/'
@@ -785,19 +785,19 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SiteServiceOfferingsSlugRouteImport
       parentRoute: typeof SiteRoute
     }
-    '/_site/services/popular': {
-      id: '/_site/services/popular'
-      path: '/popular'
+    '/_site/services_/popular': {
+      id: '/_site/services_/popular'
+      path: '/services/popular'
       fullPath: '/services/popular'
       preLoaderRoute: typeof SiteServicesPopularRouteImport
-      parentRoute: typeof SiteServicesRoute
+      parentRoute: typeof SiteRoute
     }
-    '/_site/services/trending': {
-      id: '/_site/services/trending'
-      path: '/trending'
+    '/_site/services_/trending': {
+      id: '/_site/services_/trending'
+      path: '/services/trending'
       fullPath: '/services/trending'
       preLoaderRoute: typeof SiteServicesTrendingRouteImport
-      parentRoute: typeof SiteServicesRoute
+      parentRoute: typeof SiteRoute
     }
     '/_site/tag/$slug': {
       id: '/_site/tag/$slug'
@@ -851,46 +851,22 @@ declare module '@tanstack/react-router' {
   }
 }
 
-interface SiteExpertTipsRouteChildren {
-  SiteExpertTipsPopularRoute: typeof SiteExpertTipsPopularRoute
-  SiteExpertTipsTrendingRoute: typeof SiteExpertTipsTrendingRoute
-}
-
-const SiteExpertTipsRouteChildren: SiteExpertTipsRouteChildren = {
-  SiteExpertTipsPopularRoute: SiteExpertTipsPopularRoute,
-  SiteExpertTipsTrendingRoute: SiteExpertTipsTrendingRoute,
-}
-
-const SiteExpertTipsRouteWithChildren = SiteExpertTipsRoute._addFileChildren(
-  SiteExpertTipsRouteChildren,
-)
-
-interface SiteServicesRouteChildren {
-  SiteServicesPopularRoute: typeof SiteServicesPopularRoute
-  SiteServicesTrendingRoute: typeof SiteServicesTrendingRoute
-}
-
-const SiteServicesRouteChildren: SiteServicesRouteChildren = {
-  SiteServicesPopularRoute: SiteServicesPopularRoute,
-  SiteServicesTrendingRoute: SiteServicesTrendingRoute,
-}
-
-const SiteServicesRouteWithChildren = SiteServicesRoute._addFileChildren(
-  SiteServicesRouteChildren,
-)
-
 interface SiteRouteChildren {
   SiteSplatRoute: typeof SiteSplatRoute
   SiteCompareRoute: typeof SiteCompareRoute
-  SiteExpertTipsRoute: typeof SiteExpertTipsRouteWithChildren
+  SiteExpertTipsRoute: typeof SiteExpertTipsRoute
   SiteFactsRoute: typeof SiteFactsRoute
   SiteLeaksAndLogicRoute: typeof SiteLeaksAndLogicRoute
   SiteServiceAreasRoute: typeof SiteServiceAreasRoute
-  SiteServicesRoute: typeof SiteServicesRouteWithChildren
+  SiteServicesRoute: typeof SiteServicesRoute
   SiteIndexRoute: typeof SiteIndexRoute
   SiteCategorySlugRoute: typeof SiteCategorySlugRoute
+  SiteExpertTipsPopularRoute: typeof SiteExpertTipsPopularRoute
+  SiteExpertTipsTrendingRoute: typeof SiteExpertTipsTrendingRoute
   SiteServiceCategorySlugRoute: typeof SiteServiceCategorySlugRoute
   SiteServiceOfferingsSlugRoute: typeof SiteServiceOfferingsSlugRoute
+  SiteServicesPopularRoute: typeof SiteServicesPopularRoute
+  SiteServicesTrendingRoute: typeof SiteServicesTrendingRoute
   SiteTagSlugRoute: typeof SiteTagSlugRoute
   SiteGlossaryIndexRoute: typeof SiteGlossaryIndexRoute
   SiteGlossaryPlumbingSlugRoute: typeof SiteGlossaryPlumbingSlugRoute
@@ -903,15 +879,19 @@ interface SiteRouteChildren {
 const SiteRouteChildren: SiteRouteChildren = {
   SiteSplatRoute: SiteSplatRoute,
   SiteCompareRoute: SiteCompareRoute,
-  SiteExpertTipsRoute: SiteExpertTipsRouteWithChildren,
+  SiteExpertTipsRoute: SiteExpertTipsRoute,
   SiteFactsRoute: SiteFactsRoute,
   SiteLeaksAndLogicRoute: SiteLeaksAndLogicRoute,
   SiteServiceAreasRoute: SiteServiceAreasRoute,
-  SiteServicesRoute: SiteServicesRouteWithChildren,
+  SiteServicesRoute: SiteServicesRoute,
   SiteIndexRoute: SiteIndexRoute,
   SiteCategorySlugRoute: SiteCategorySlugRoute,
+  SiteExpertTipsPopularRoute: SiteExpertTipsPopularRoute,
+  SiteExpertTipsTrendingRoute: SiteExpertTipsTrendingRoute,
   SiteServiceCategorySlugRoute: SiteServiceCategorySlugRoute,
   SiteServiceOfferingsSlugRoute: SiteServiceOfferingsSlugRoute,
+  SiteServicesPopularRoute: SiteServicesPopularRoute,
+  SiteServicesTrendingRoute: SiteServicesTrendingRoute,
   SiteTagSlugRoute: SiteTagSlugRoute,
   SiteGlossaryIndexRoute: SiteGlossaryIndexRoute,
   SiteGlossaryPlumbingSlugRoute: SiteGlossaryPlumbingSlugRoute,

@@ -7,7 +7,7 @@ import { seoHead } from "@/lib/head"
 
 export const Route = createFileRoute("/_site/compare")({
 	head: () => seoHead(metadata),
-	loader: () => getCollection("pages"),
+	loader: () => fetchCollection({ data: "pages" }),
 	component: CompareHubPage,
 })
 
@@ -19,7 +19,7 @@ import {
 	compareHub,
 	selectCompareGuides,
 } from "@/lib/compare-guides"
-import { getCollection } from "@/lib/content"
+import { fetchCollection } from "@/lib/site-data.functions"
 import { factsPagePath } from "@/lib/public-facts"
 import {
 	breadcrumbJsonLd,

@@ -6,7 +6,7 @@ import { createFileRoute } from "@tanstack/react-router"
 import { seoHead } from "@/lib/head"
 import { asSearchString } from "@/lib/http"
 
-export const Route = createFileRoute("/_site/services/popular")({
+export const Route = createFileRoute("/_site/services_/popular")({
 	head: () => seoHead(metadata),
 
 	validateSearch: (search: Record<string, unknown>) => ({
@@ -16,21 +16,15 @@ export const Route = createFileRoute("/_site/services/popular")({
 		tips: asSearchString(search.tips),
 		quote: asSearchString(search.quote),
 	}),
-	loader: async () => {
-		const ranked = await loadRankedArchiveItems("service", "popular", true)
-
-		return { ranked }
-	},
+	loader: () => loadRankedServicesArchive({ data: { sort: "popular" } }),
 	component: PopularServicesPage,
 })
 
 import { ContactCta } from "@/components/contact-cta"
 import { ContentHero, heroCrumbsFromTrail } from "@/components/content-hero"
 import { JsonLd } from "@/components/json-ld"
-import {
-	loadRankedArchiveItems,
-	RankedContentArchive,
-} from "@/components/ranked-content-archive"
+import { RankedContentArchive } from "@/components/ranked-content-archive"
+import { loadRankedServicesArchive } from "@/lib/site-data.functions"
 import { buttonVariants } from "@/components/ui/button-variants"
 import {
 	breadcrumbJsonLd,

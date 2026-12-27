@@ -11,7 +11,9 @@ export const Route = createFileRoute("/_site/service-area/$city/$service")({
 		const page = getCityServicePage(params.city, params.service)
 		const location = getCityLocation(params.city)
 		if (!page || !location) throw notFound()
-		const serviceDoc = await getDocument("services", params.service)
+		const serviceDoc = await fetchDocument({
+			data: { collection: "services", slug: params.service },
+		})
 		return { page, location, serviceDoc }
 	},
 	head: async ({ params, loaderData }) =>
@@ -38,8 +40,9 @@ import {
 	getNearbyCityLocations,
 } from "@/lib/city-service-pages"
 import { weekdayHoursPhrase } from "@/lib/public-facts"
-import { quoteEmailConfigured } from "@/lib/quote-request"
-import { getDocument } from "@/lib/content"
+import { useSiteFlags } from "@/lib/use-site-flags"
+import { fetchDocument } from "@/lib/site-data.functions"
+import type { ContentDocument } from "@/lib/content"
 import { gbpServiceType } from "@/lib/gbp-services"
 import { cityServiceImageAlt } from "@/lib/page-image-alts"
 import { getServiceImage } from "@/lib/service-images"
@@ -65,7 +68,7 @@ async function pageHead({
 	serviceDoc,
 }: {
 	params: { city: string; service: string }
-	serviceDoc?: Awaited<ReturnType<typeof getDocument>>
+	serviceDoc?: ContentDocument | null
 }): Promise<PageMetadata> {
 	const { city, service } = params
 	const page = getCityServicePage(city, service)
@@ -97,7 +100,7 @@ function CityServicePage() {
 	const { city, service } = Route.useParams()
 	const { page, location, serviceDoc } = Route.useLoaderData()
 
-	const quoteEmailReady = quoteEmailConfigured()
+	const { quoteEmailReady } = useSiteFlags()
 	const image = getServiceImage(
 		serviceDoc?.category,
 		serviceDoc?.image ?? "/images/locations/santa-cruz-redwoods.webp",
@@ -213,6 +216,7 @@ function CityServicePage() {
 				confirmAddress={coverageDependsOnAddress(location)}
 				includeSepticNote={isSepticWork(page.serviceTitle)}
 				place={`${location.name}, ${location.county}`}
+				quoteEmailReady={quoteEmailReady}
 				work={page.serviceTitle.toLowerCase()}
 			/>
 
@@ -220,7 +224,7 @@ function CityServicePage() {
 				aria-labelledby="service-facts-heading"
 				className="border-border bg-card scene-reveal border-b"
 			>
-				<CompactBusinessFacts />
+				<CompactBusinessFacts quoteEmailReady={quoteEmailReady} />
 			</section>
 
 			<section className="section-y surface-paper" id="local-context">

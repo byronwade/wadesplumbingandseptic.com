@@ -31,7 +31,7 @@ import {
 	proofPoints,
 } from "@/lib/home-content"
 import { finderProblems, finderTowns } from "@/lib/problem-finder"
-import { quoteEmailConfigured } from "@/lib/quote-request"
+import { useSiteFlags } from "@/lib/use-site-flags"
 import { breadcrumbJsonLd, buildPageMetadata, faqPageJsonLd } from "@/lib/seo"
 import { siteConfig } from "@/lib/site"
 
@@ -55,7 +55,7 @@ const quickLinkIcons: Record<
 }
 
 function HomePage() {
-	const quoteEmailReady = quoteEmailConfigured()
+	const { quoteEmailReady } = useSiteFlags()
 
 	return (
 		<main className="min-w-0" id="main-content">

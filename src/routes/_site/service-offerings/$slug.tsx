@@ -1,23 +1,13 @@
-import { createFileRoute, notFound } from "@tanstack/react-router"
+import { createFileRoute } from "@tanstack/react-router"
 
 import { ServiceLandingPage } from "@/components/service-landing-page"
-import { getDocument } from "@/lib/content"
 import { seoHead } from "@/lib/head"
-import { getLiveViewStats } from "@/lib/page-views/live"
-import { getRelatedForService } from "@/lib/related-content"
 import { getServiceImage } from "@/lib/service-images"
 import { buildPageMetadata } from "@/lib/seo"
+import { loadServiceOffering } from "@/lib/site-data.functions"
 
 export const Route = createFileRoute("/_site/service-offerings/$slug")({
-	loader: async ({ params }) => {
-		const service = await getDocument("services", params.slug)
-		if (!service) throw notFound()
-		const [related, viewStats] = await Promise.all([
-			getRelatedForService(service),
-			getLiveViewStats("service", service.slug),
-		])
-		return { service, related, viewStats }
-	},
+	loader: ({ params }) => loadServiceOffering({ data: { slug: params.slug } }),
 	head: ({ loaderData }) => {
 		if (!loaderData) return {}
 		const { service } = loaderData

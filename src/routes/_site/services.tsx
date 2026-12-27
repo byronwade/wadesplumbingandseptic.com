@@ -14,11 +14,7 @@ export const Route = createFileRoute("/_site/services")({
 		page: asSearchString(search.page),
 		sort: asSearchString(search.sort),
 	}),
-	loader: async () => {
-		const services = await getCollection("services")
-		const ranked = await loadRankedArchiveItems("service")
-		return { services, ranked }
-	},
+	loader: () => loadServicesHub(),
 	component: ServicesPage,
 })
 
@@ -26,12 +22,9 @@ import { AnswerFirst } from "@/components/answer-first"
 import { ContactCta } from "@/components/contact-cta"
 import { ContentHero } from "@/components/content-hero"
 import { JsonLd } from "@/components/json-ld"
-import {
-	loadRankedArchiveItems,
-	RankedContentArchive,
-} from "@/components/ranked-content-archive"
+import { RankedContentArchive } from "@/components/ranked-content-archive"
 import { ServiceDirectory } from "@/components/service-directory"
-import { getCollection } from "@/lib/content"
+import { loadServicesHub } from "@/lib/site-data.functions"
 import {
 	breadcrumbJsonLd,
 	buildPageMetadata,

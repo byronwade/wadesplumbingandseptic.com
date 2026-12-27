@@ -1,31 +1,10 @@
-import { createFileRoute, notFound } from "@tanstack/react-router"
+import { createFileRoute } from "@tanstack/react-router"
 
-import {
-	ArticleArchive,
-	loadArticleArchive,
-} from "@/components/article-archive"
-import { getCollection, taxonomySlug } from "@/lib/content"
+import { ArticleArchive } from "@/components/article-archive"
 import { seoHead } from "@/lib/head"
 import { asSearchString } from "@/lib/http"
-import { getRelatedForTopic } from "@/lib/related-content"
 import { buildPageMetadata } from "@/lib/seo"
-
-async function postsForTag(slug: string) {
-	const posts = await getCollection("posts")
-	return posts.filter((post) =>
-		post.tags?.some((tag) => taxonomySlug(tag) === slug),
-	)
-}
-
-function labelForTag(
-	slug: string,
-	matched: Awaited<ReturnType<typeof postsForTag>>,
-) {
-	return (
-		matched[0]?.tags?.find((tag) => taxonomySlug(tag) === slug) ??
-		slug.replaceAll("-", " ")
-	)
-}
+import { loadTagArchive } from "@/lib/site-data.functions"
 
 export const Route = createFileRoute("/_site/tag/$slug")({
 	validateSearch: (search: Record<string, unknown>) => ({
@@ -34,25 +13,7 @@ export const Route = createFileRoute("/_site/tag/$slug")({
 		sort: asSearchString(search.sort),
 		tips: asSearchString(search.tips),
 	}),
-	loader: async ({ params }) => {
-		const matched = await postsForTag(params.slug)
-		if (!matched.length) throw notFound()
-		const label = labelForTag(params.slug, matched)
-		const [related, archive] = await Promise.all([
-			getRelatedForTopic(
-				{
-					label,
-					description: `Helpful Wade's articles filed under ${label}.`,
-					tags: [label],
-					keywords: [label, params.slug.replaceAll("-", " ")],
-					excludeSlugs: matched.map((post) => post.slug),
-				},
-				{ posts: 3, services: 3 },
-			),
-			loadArticleArchive(matched),
-		])
-		return { matched, label, related, archive }
-	},
+	loader: ({ params }) => loadTagArchive({ data: { slug: params.slug } }),
 	head: ({ loaderData, params }) => {
 		if (!loaderData) return {}
 		return seoHead({

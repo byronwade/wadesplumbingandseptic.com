@@ -36,6 +36,7 @@ import {
 	founderPersonJsonLd,
 	webPageJsonLd,
 } from "@/lib/seo"
+import { useSiteFlags } from "@/lib/use-site-flags"
 import { siteConfig } from "@/lib/site"
 
 export const metadata: PageMetadata = buildPageMetadata({
@@ -47,6 +48,7 @@ export const metadata: PageMetadata = buildPageMetadata({
 })
 
 function FactsPage() {
+	const { quoteEmailReady } = useSiteFlags()
 	const faqs = factsFaqs()
 	const document: ContentDocument = {
 		title: factsPageTitle,
@@ -73,9 +75,13 @@ function FactsPage() {
 			<AnswerFirst
 				includeSepticNote
 				place={siteConfig.serviceArea}
+				quoteEmailReady={quoteEmailReady}
 				work="plumbing and septic service"
 			/>
-			<CompanyFacts currentPath={factsPagePath} />
+			<CompanyFacts
+				currentPath={factsPagePath}
+				quoteEmailReady={quoteEmailReady}
+			/>
 			<QuickReferenceStack
 				blocks={factsPageQuickFacts}
 				heading="Key facts"

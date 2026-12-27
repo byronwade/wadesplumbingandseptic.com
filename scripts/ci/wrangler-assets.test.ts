@@ -61,6 +61,14 @@ test("Worker runs first for HTML, redirects, and query-string pages", () => {
 	)
 })
 
+test("ranked archive routes are siblings, not nested under the hub", () => {
+	const tree = fs.readFileSync("src/routeTree.gen.ts", "utf8")
+	assert.match(tree, /SiteServicesPopularRoute/)
+	assert.match(tree, /SiteExpertTipsPopularRoute/)
+	assert.doesNotMatch(tree, /interface SiteServicesRouteChildren/)
+	assert.doesNotMatch(tree, /interface SiteExpertTipsRouteChildren/)
+})
+
 test("custom Worker entry wraps Start instead of importing the default server-entry", () => {
 	const source = fs.readFileSync("src/server.ts", "utf8")
 	assert.match(source, /createStartHandler/)
