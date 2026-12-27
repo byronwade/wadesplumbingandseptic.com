@@ -102,6 +102,12 @@ function dailyFromRows(
 	return daily
 }
 
+function d1ResultRows<T extends Record<string, unknown>>(value: unknown): T[] {
+	if (!value || typeof value !== "object") return []
+	const results = (value as { results?: unknown }).results
+	return Array.isArray(results) ? (results as T[]) : []
+}
+
 async function readD1Store(db: D1DatabaseLike): Promise<PageViewStore> {
 	const cutoff = dailyCutoffDay(utcDayNow())
 	const pagesResult = await db
@@ -182,23 +188,27 @@ ON CONFLICT(key, day) DO UPDATE SET count = count + 1`,
 		)
 	}
 
-	await db.batch(writes)
+	writes.push(
+		db
+			.prepare("SELECT unique_views, views FROM page_views WHERE key = ?")
+			.bind(key),
+		db
+			.prepare(
+				"SELECT day, count FROM page_views_daily WHERE key = ? AND day >= ?",
+			)
+			.bind(key, cutoff),
+	)
 
-	const row = await db
-		.prepare("SELECT unique_views, views FROM page_views WHERE key = ?")
-		.bind(key)
-		.first<{ unique_views: number; views: number }>()
-	const dailyResult = await db
-		.prepare(
-			"SELECT day, count FROM page_views_daily WHERE key = ? AND day >= ?",
-		)
-		.bind(key, cutoff)
-		.all<{ day: string; count: number }>()
+	const results = await db.batch(writes)
+	const row = d1ResultRows<{ unique_views: number; views: number }>(
+		results.at(-2),
+	)[0]
+	const dailyRows = d1ResultRows<{ day: string; count: number }>(results.at(-1))
 
 	return {
 		unique: asCount(row?.unique_views),
 		views: asCount(row?.views),
-		daily: dailyFromRows(dailyResult.results),
+		daily: dailyFromRows(dailyRows),
 	}
 }
 

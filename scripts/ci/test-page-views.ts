@@ -159,6 +159,12 @@ console.log("page view helpers ok")
 		assert.equal(store.pages["tip:d1"]?.daily[today], 2)
 		assert.equal(store.pages["tip:d1"]?.daily["2020-01-01"], undefined)
 		assert.ok(today >= dailyCutoffDay(today))
+
+		db.failNext = true
+		const retried = await incrementPageView("tip:retry", { unique: true })
+		assert.equal(retried.unique, 1)
+		assert.equal(retried.views, 1)
+		assert.equal(db.pages.get("tip:retry")?.views, 1)
 	} finally {
 		setWorkerDb(null)
 	}

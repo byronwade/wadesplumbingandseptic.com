@@ -169,10 +169,29 @@ export class MemoryD1Database implements D1DatabaseLike {
 	}
 
 	async batch<T = unknown>(statements: D1PreparedStatementLike[]) {
-		const results: Array<D1ResultLike<T> | unknown> = []
-		for (const statement of statements) {
-			results.push(await statement.run())
+		const snapshot = {
+			pages: new Map(this.pages),
+			daily: new Map(this.daily),
+			tips: [...this.tips],
+			tipsByEmail: new Set(this.tipsByEmail),
+			quotes: [...this.quotes],
 		}
-		return results
+		try {
+			const results: Array<D1ResultLike<T> | unknown> = []
+			for (const statement of statements) {
+				results.push(await statement.run())
+			}
+			return results
+		} catch (error) {
+			this.pages.clear()
+			for (const [key, row] of snapshot.pages) this.pages.set(key, row)
+			this.daily.clear()
+			for (const [key, count] of snapshot.daily) this.daily.set(key, count)
+			this.tips.splice(0, this.tips.length, ...snapshot.tips)
+			this.tipsByEmail.clear()
+			for (const email of snapshot.tipsByEmail) this.tipsByEmail.add(email)
+			this.quotes.splice(0, this.quotes.length, ...snapshot.quotes)
+			throw error
+		}
 	}
 }

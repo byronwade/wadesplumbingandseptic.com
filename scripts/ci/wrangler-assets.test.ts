@@ -92,3 +92,10 @@ test("custom Worker entry wraps Start instead of importing the default server-en
 	assert.match(source, /env\.ASSETS/)
 	assert.doesNotMatch(source, /@tanstack\/react-start\/server-entry/)
 })
+
+test("Start request middleware applies Worker D1 bindings before loaders", () => {
+	const source = fs.readFileSync("src/start.ts", "utf8")
+	assert.match(source, /from "cloudflare:workers"/)
+	assert.match(source, /applyWorkerBindings/)
+	assert.match(source, /requestMiddleware/)
+})
