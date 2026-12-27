@@ -110,7 +110,7 @@ Content lives in:
 
 ## Cloudflare Workers deployment
 
-Worker name: `wades-plumbing-and-septic` (Byron's Cloudflare account).
+Worker name: `wadesplumbingandseptic-com` (Byron's Cloudflare account).
 
 ```bash
 npx wrangler login
