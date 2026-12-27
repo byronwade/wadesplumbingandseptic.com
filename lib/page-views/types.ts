@@ -27,7 +27,6 @@ export type PageViewStats = {
 export const PAGE_VIEW_STORE_VERSION = 1 as const
 export const PAGE_VIEW_TREND_DAYS = 7
 export const PAGE_VIEW_DAILY_RETENTION_DAYS = 30
-export const PAGE_VIEW_BLOB_PATHNAME = "analytics/page-views.json"
 export const PAGE_VIEW_COOKIE_NAME = "wps_seen"
 export const PAGE_VIEW_COOKIE_MAX_ENTRIES = 80
 export const PAGE_VIEW_COOKIE_MAX_AGE = 60 * 60 * 24 * 365

@@ -15,6 +15,11 @@ function parseJsonc(source: string) {
 			not_found_handling?: string
 			run_worker_first?: boolean | string[]
 		}
+		d1_databases?: Array<{
+			binding?: string
+			database_name?: string
+			database_id?: string
+		}>
 	}
 }
 
@@ -67,6 +72,17 @@ test("ranked archive routes are siblings, not nested under the hub", () => {
 	assert.match(tree, /SiteExpertTipsPopularRoute/)
 	assert.doesNotMatch(tree, /interface SiteServicesRouteChildren/)
 	assert.doesNotMatch(tree, /interface SiteExpertTipsRouteChildren/)
+})
+
+test("Worker binds Cloudflare D1 as DB", () => {
+	const config = parseJsonc(fs.readFileSync("wrangler.jsonc", "utf8"))
+	assert.deepEqual(config.d1_databases, [
+		{
+			binding: "DB",
+			database_name: "wadesplumbingandseptic-com",
+			database_id: "12c24f2c-ebd4-42e3-93b1-ca06e4fa9c64",
+		},
+	])
 })
 
 test("custom Worker entry wraps Start instead of importing the default server-entry", () => {

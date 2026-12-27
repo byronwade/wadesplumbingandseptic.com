@@ -1,5 +1,3 @@
-import { put } from "@vercel/blob"
-
 import {
 	canAcceptWithoutMailer,
 	formatQuoteEmail,
@@ -7,6 +5,7 @@ import {
 	type QuoteRequest,
 } from "@/lib/quote-request"
 import { siteConfig } from "@/lib/site"
+import { getWorkerDb } from "@/lib/worker-env"
 
 export type QuoteDelivery =
 	| { ok: true; channel: "email" | "dev" }
@@ -17,22 +16,24 @@ function quoteFromAddress() {
 	return override || quoteDefaultFrom
 }
 
-async function storeQuoteBackup(request: QuoteRequest) {
-	if (!process.env.BLOB_READ_WRITE_TOKEN) return false
+export async function storeQuoteBackup(request: QuoteRequest) {
+	const db = getWorkerDb()
+	if (!db) return false
 
-	const stamp = new Date().toISOString().replaceAll(":", "-")
-	await put(
-		`quotes/${stamp}.json`,
-		JSON.stringify({
-			receivedAt: new Date().toISOString(),
-			...request,
-		}),
-		{
-			access: "private",
-			addRandomSuffix: true,
-			contentType: "application/json",
-		},
-	)
+	const createdAt = new Date().toISOString()
+	await db
+		.prepare(
+			"INSERT INTO quote_leads (id, created_at, payload) VALUES (?, ?, ?)",
+		)
+		.bind(
+			crypto.randomUUID(),
+			createdAt,
+			JSON.stringify({
+				receivedAt: createdAt,
+				...request,
+			}),
+		)
+		.run()
 	return true
 }
 
@@ -87,12 +88,11 @@ export async function deliverQuoteRequest(
 	}
 
 	/*
-	  Next can compile route handlers with NODE_ENV=production even during
-	  `next dev`. Only Vercel Production must require a mailer; local and
-	  preview keep a working success path so the form can be tested.
+	  Only Production must require a mailer. Local and preview keep a
+	  working success path so the form can be tested.
 	*/
 	if (canAcceptWithoutMailer()) {
-		console.info("[quote] accepted without email (not Vercel Production)")
+		console.info("[quote] accepted without email (not Production)")
 		return { ok: true, channel: "dev" }
 	}
 

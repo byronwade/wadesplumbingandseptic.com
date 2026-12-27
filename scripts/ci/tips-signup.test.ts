@@ -5,6 +5,7 @@ import { renderToStaticMarkup } from "react-dom/server"
 
 import { TipsSignupForm } from "../../components/tips-signup"
 import { LEAKS_AND_LOGIC_PATH } from "../../lib/leaks-and-logic"
+import { storeTipsSignup } from "../../lib/tips-signup-store"
 import {
 	parseTipsSignup,
 	tipsSignupResultFromQuery,
@@ -14,6 +15,8 @@ import {
 	tipsSignupSuccessCopy,
 	tipsSignupUnavailableCopy,
 } from "../../lib/tips-signup"
+import { applyWorkerBindings, setWorkerDb } from "../../lib/worker-env"
+import { MemoryD1Database } from "./mock-d1"
 
 test("email-only signup accepts a valid address", () => {
 	const parsed = parseTipsSignup({ email: "  Alex@Example.com  " })
@@ -40,10 +43,8 @@ test("missing or invalid email returns an error", () => {
 })
 
 test("the visible form stays hidden when storage is not ready", () => {
-	assert.equal(
-		tipsSignupStorageReady(),
-		Boolean(process.env.BLOB_READ_WRITE_TOKEN?.trim()),
-	)
+	setWorkerDb(null)
+	assert.equal(tipsSignupStorageReady(), false)
 	const hidden = renderToStaticMarkup(
 		createElement(TipsSignupForm, {
 			enabled: false,
@@ -91,6 +92,62 @@ test("no-JS return paths stay on the hub, articles, or Expert Tips archives", ()
 	)
 	assert.equal(tipsSignupResultFromQuery("saved"), "saved")
 	assert.equal(tipsSignupResultFromQuery("nope"), null)
+})
+
+test("D1 stores a signup and ignores a duplicate email", async () => {
+	const db = new MemoryD1Database()
+	setWorkerDb(db)
+	try {
+		assert.equal(tipsSignupStorageReady(), true)
+		const first = await storeTipsSignup({ email: "alex@example.com" })
+		assert.deepEqual(first, { ok: true })
+		assert.equal(db.tips.length, 1)
+		assert.equal(db.tips[0]?.email, "alex@example.com")
+		const payload = JSON.parse(db.tips[0]?.payload ?? "{}") as {
+			email?: string
+			receivedAt?: string
+		}
+		assert.equal(payload.email, "alex@example.com")
+		assert.equal(typeof payload.receivedAt, "string")
+
+		const duplicate = await storeTipsSignup({ email: "alex@example.com" })
+		assert.deepEqual(duplicate, { ok: true })
+		assert.equal(db.tips.length, 1)
+	} finally {
+		setWorkerDb(null)
+	}
+})
+
+test("tips signup is unavailable without D1 and upstream on D1 errors", async () => {
+	setWorkerDb(null)
+	assert.deepEqual(await storeTipsSignup({ email: "alex@example.com" }), {
+		ok: false,
+		reason: "unavailable",
+	})
+
+	const db = new MemoryD1Database()
+	db.failNext = true
+	setWorkerDb(db)
+	try {
+		assert.deepEqual(await storeTipsSignup({ email: "alex@example.com" }), {
+			ok: false,
+			reason: "upstream",
+		})
+	} finally {
+		setWorkerDb(null)
+	}
+})
+
+test("applyWorkerBindings stores the D1 binding for later requests", () => {
+	const db = new MemoryD1Database()
+	applyWorkerBindings({ DB: db })
+	try {
+		assert.equal(tipsSignupStorageReady(), true)
+	} finally {
+		setWorkerDb(null)
+	}
+	applyWorkerBindings({ DB: undefined })
+	assert.equal(tipsSignupStorageReady(), false)
 })
 
 test("a redirected signup result is visible in server HTML without JavaScript", () => {

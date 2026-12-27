@@ -13,12 +13,20 @@ import {
 	parseSeenCookie,
 } from "../../lib/page-views/seen-cookie"
 import {
+	dailyCutoffDay,
 	pruneDaily,
 	statsForRecord,
 	trendingScore,
 	utcDay,
+	utcDayNow,
 } from "../../lib/page-views/stats"
+import {
+	incrementPageView,
+	readPageViewStore,
+} from "../../lib/page-views/store"
 import type { PageViewStore } from "../../lib/page-views/types"
+import { setWorkerDb } from "../../lib/worker-env"
+import { MemoryD1Database } from "./mock-d1"
 
 assert.equal(pageViewKey("service", "drain-cleaning"), "service:drain-cleaning")
 assert.equal(parseArchiveSort("popular"), "popular")
@@ -121,3 +129,39 @@ for (const file of [
 }
 
 console.log("page view helpers ok")
+
+{
+	const db = new MemoryD1Database()
+	setWorkerDb(db)
+	try {
+		const uniqueFirst = await incrementPageView("tip:d1", { unique: true })
+		assert.equal(uniqueFirst.unique, 1)
+		assert.equal(uniqueFirst.views, 1)
+		const today = utcDayNow()
+		assert.equal(uniqueFirst.daily[today], 1)
+
+		const returnVisit = await incrementPageView("tip:d1", { unique: false })
+		assert.equal(returnVisit.unique, 1)
+		assert.equal(returnVisit.views, 2)
+		assert.equal(returnVisit.daily[today], 1)
+
+		const uniqueSecond = await incrementPageView("tip:d1", { unique: true })
+		assert.equal(uniqueSecond.unique, 2)
+		assert.equal(uniqueSecond.views, 3)
+		assert.equal(uniqueSecond.daily[today], 2)
+
+		db.daily.set("tip:d1\t2020-01-01", 99)
+		const store = await readPageViewStore()
+		assert.equal(store.version, 1)
+		assert.equal(typeof store.updatedAt, "string")
+		assert.equal(store.pages["tip:d1"]?.unique, 2)
+		assert.equal(store.pages["tip:d1"]?.views, 3)
+		assert.equal(store.pages["tip:d1"]?.daily[today], 2)
+		assert.equal(store.pages["tip:d1"]?.daily["2020-01-01"], undefined)
+		assert.ok(today >= dailyCutoffDay(today))
+	} finally {
+		setWorkerDb(null)
+	}
+}
+
+console.log("page view D1 store ok")

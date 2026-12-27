@@ -8,7 +8,7 @@ import { defineConfig, type Plugin } from "vite"
 import { isPrerenderRedirectPath } from "./lib/redirects-runtime"
 
 /**
- * Markdown and the Blob/fs page-view store belong on the server. Keep them
+ * Markdown and the D1/fs page-view store belong on the server. Keep them
  * off the hydrating client bundle (the content index is ~1.9 MiB of bodies).
  * Route loaders read that data through createServerFn in lib/site-data.functions.ts.
  */
