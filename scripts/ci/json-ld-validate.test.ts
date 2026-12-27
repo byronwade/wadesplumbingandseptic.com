@@ -625,6 +625,36 @@ test("PRV VideoObject uses PT14M8S, exact uploadDate, and ten chapter Clips", ()
 	)
 })
 
+test("pressure vs flow VideoObject uses PT10M58S, exact uploadDate, and ten chapter Clips", () => {
+	const episode = leaksAndLogicEpisodes.find(
+		(item) => item.slug === "low-water-pressure-vs-low-flow-gauge-and-bucket",
+	)
+	assert.ok(episode)
+	const jsonLd = videoObjectJsonLd({ slug: episode.slug }, episode.video)
+	assert.equal(jsonLd.duration, "PT10M58S")
+	assert.equal(jsonLd.uploadDate, "2026-12-26T14:00:34+00:00")
+	assert.equal(jsonLd.contentUrl, "https://www.youtube.com/watch?v=4yWOBAXPCeM")
+	assert.equal(jsonLd.embedUrl, "https://www.youtube.com/embed/4yWOBAXPCeM")
+	assert.equal(
+		jsonLd.thumbnailUrl[0],
+		"https://i.ytimg.com/vi/4yWOBAXPCeM/maxresdefault.jpg",
+	)
+	assert.equal(jsonLd.publisher["@id"], businessId)
+	assert.deepEqual(jsonLdRequiredFieldIssues(jsonLd), [])
+	assert.deepEqual(jsonLdTypeIssues(jsonLd), [])
+	assert.equal(jsonLd.hasPart.length, 10)
+	assert.equal(jsonLd.hasPart[0]?.name, "60 PSI and a weak shower")
+	assert.equal(jsonLd.hasPart[0]?.startOffset, 0)
+	assert.equal(jsonLd.hasPart[0]?.endOffset, 39)
+	assert.equal(jsonLd.hasPart[9]?.name, "How to check your own house")
+	assert.equal(jsonLd.hasPart[9]?.startOffset, 587)
+	assert.equal(jsonLd.hasPart[9]?.endOffset, 658)
+	assert.equal(
+		jsonLd.hasPart[9]?.url,
+		"https://www.youtube.com/watch?v=4yWOBAXPCeM&t=587s",
+	)
+})
+
 test("hose bibb vacuum breaker VideoObject uses PT10M44S, exact uploadDate, and ten chapter Clips", () => {
 	const episode = leaksAndLogicEpisodes.find(
 		(item) => item.slug === "how-a-hose-bibb-vacuum-breaker-works",
@@ -656,7 +686,7 @@ test("hose bibb vacuum breaker VideoObject uses PT10M44S, exact uploadDate, and 
 })
 
 test("Leaks & Logic VideoObjects share /#business and required video fields", () => {
-	assert.equal(leaksAndLogicEpisodes.length, 5)
+	assert.equal(leaksAndLogicEpisodes.length, 6)
 	for (const episode of leaksAndLogicEpisodes) {
 		const jsonLd = videoObjectJsonLd({ slug: episode.slug }, episode.video)
 		assert.equal(jsonLd["@type"], "VideoObject")
@@ -734,6 +764,22 @@ test("Leaks & Logic VideoObjects share /#business and required video fields", ()
 		"2026-12-21T02:00:20+00:00",
 	)
 	assert.equal(bySlug["how-a-hose-bibb-vacuum-breaker-works"]?.clips.length, 10)
+	assert.equal(
+		bySlug["low-water-pressure-vs-low-flow-gauge-and-bucket"]?.id,
+		"4yWOBAXPCeM",
+	)
+	assert.equal(
+		bySlug["low-water-pressure-vs-low-flow-gauge-and-bucket"]?.duration,
+		"PT10M58S",
+	)
+	assert.equal(
+		bySlug["low-water-pressure-vs-low-flow-gauge-and-bucket"]?.uploadDate,
+		"2026-12-26T14:00:34+00:00",
+	)
+	assert.equal(
+		bySlug["low-water-pressure-vs-low-flow-gauge-and-bucket"]?.clips.length,
+		10,
+	)
 })
 
 test("Leaks & Logic episode catalog matches post video frontmatter", () => {

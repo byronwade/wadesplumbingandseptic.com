@@ -294,9 +294,17 @@ test("glossary to Leaks & Logic cross-links match published episodes", () => {
 	])
 	assert.deepEqual(plumbingWalkthroughSlugs["hose-bib"], [
 		"how-a-hose-bibb-vacuum-breaker-works",
+		"low-water-pressure-vs-low-flow-gauge-and-bucket",
 	])
 	assert.deepEqual(plumbingWalkthroughSlugs.prv, [
 		"how-a-pressure-reducing-valve-works",
+		"low-water-pressure-vs-low-flow-gauge-and-bucket",
+	])
+	assert.deepEqual(plumbingWalkthroughSlugs["faucet-aerator"], [
+		"low-water-pressure-vs-low-flow-gauge-and-bucket",
+	])
+	assert.deepEqual(plumbingWalkthroughSlugs["shower-valve"], [
+		"low-water-pressure-vs-low-flow-gauge-and-bucket",
 	])
 	assert.deepEqual(plumbingWalkthroughSlugs["p-trap"], [
 		"why-does-my-sink-smell-like-sewer",

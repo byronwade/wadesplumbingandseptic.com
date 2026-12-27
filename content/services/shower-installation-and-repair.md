@@ -26,7 +26,7 @@ Typical shower work includes:
 - A new shower assembly on existing rough-in during a bath remodel
 - Mineral scale at the head that cleaning does not restore
 
-Fixture-only swaps (a faucet or toilet without opening the shower wall) are [fixture installation](/service-offerings/fixture-installation). A clogged drain that is not the shower valve is [drain cleaning](/service-offerings/drain-cleaning). Hidden supply leaks behind the wall are [leak detection](/service-offerings/leak-detection). Whole-house pressure problems are in the [water pressure guide](/water-pressure-problems-santa-cruz-homes).
+Fixture-only swaps (a faucet or toilet without opening the shower wall) are [fixture installation](/service-offerings/fixture-installation). A clogged drain that is not the shower valve is [drain cleaning](/service-offerings/drain-cleaning). Hidden supply leaks behind the wall are [leak detection](/service-offerings/leak-detection). Whole-house pressure problems are in the [water pressure guide](/water-pressure-problems-santa-cruz-homes). A 60 psi gauge reading can still leave a weak shower. How to tell pressure from flow with a gauge and a bucket is in the [Leaks & Logic](/leaks-and-logic) guide [low water pressure vs. low flow](/low-water-pressure-vs-low-flow-gauge-and-bucket).
 
 ## When repair is enough, and when replacement is the path
 

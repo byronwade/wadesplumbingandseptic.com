@@ -308,6 +308,13 @@ export const plumbingTerms: GlossaryTerm[] = [
 			"Coastal and mountain homes in Santa Cruz County with harder water see aerators clog faster, especially on well systems in Bonny Doon and the San Lorenzo Valley. Low-flow aerators help drought-conscious households meet local conservation habits.",
 		homeownerTip:
 			"Clean aerators every few months if your faucet spray feels uneven or weak on both hot and cold.",
+		relatedGuides: [
+			{
+				href: "/low-water-pressure-vs-low-flow-gauge-and-bucket",
+				title: "Low Water Pressure vs. Low Flow: Gauge and Bucket",
+				lead: "A clogged aerator is one of the easy flow restrictions. How to tell pressure from flow with a gauge and a bucket is in",
+			},
+		],
 		relatedServiceSlugs: ["fixture-installation", "toilet-repair"],
 		relatedTermSlugs: [
 			"water-softener",
@@ -512,6 +519,11 @@ export const plumbingTerms: GlossaryTerm[] = [
 				title: "How a Hose Bibb Vacuum Breaker Works",
 				lead: "The brass fitting on an outdoor faucet is a hose connection vacuum breaker. How it breaks a siphon is in",
 			},
+			{
+				href: "/low-water-pressure-vs-low-flow-gauge-and-bucket",
+				title: "Low Water Pressure vs. Low Flow: Gauge and Bucket",
+				lead: "A hose-bib gauge is also how you read static pressure. How to tell that number from flow is in",
+			},
 		],
 		relatedServiceSlugs: [
 			"fixture-installation",
@@ -611,6 +623,13 @@ export const plumbingTerms: GlossaryTerm[] = [
 			"Santa Cruz County hotels, gyms, and senior housing near the coast install thermostatic mixing valves to meet safety standards. Older single-handle showers in beach rentals benefit from upgrades when inconsistent temperature surprises guests.",
 		homeownerTip:
 			"If shower temperature swings when a toilet flushes, ask about pressure balance or thermostatic mixing valves.",
+		relatedGuides: [
+			{
+				href: "/low-water-pressure-vs-low-flow-gauge-and-bucket",
+				title: "Low Water Pressure vs. Low Flow: Gauge and Bucket",
+				lead: "A flush can drop cold pressure at a distant shower. Why that happens, and how a pressure-balancing valve makes up the difference, is in",
+			},
+		],
 		relatedServiceSlugs: [
 			"shower-installation-and-repair",
 			"fixture-installation",
@@ -797,6 +816,11 @@ export const plumbingTerms: GlossaryTerm[] = [
 				title: "How a Pressure-Reducing Valve Works",
 				lead: "For how the valve works, why code lets it fail open, and the overnight gauge test, see",
 			},
+			{
+				href: "/low-water-pressure-vs-low-flow-gauge-and-bucket",
+				title: "Low Water Pressure vs. Low Flow: Gauge and Bucket",
+				lead: "A failed PRV is one restriction that can leave 60 on the gauge and a weak shower. How to tell pressure from flow is in",
+			},
 		],
 		relatedServiceSlugs: [
 			"water-line-repair-and-installation",
@@ -908,6 +932,13 @@ export const plumbingTerms: GlossaryTerm[] = [
 			"Salt air and hard water in coastal Santa Cruz showers shorten cartridge life in ocean-facing condos. Mountain homes with fluctuating well pressure benefit from pressure-balance valves to prevent scalding surprises.",
 		homeownerTip:
 			"Dripping behind the handle or sudden temperature swings mean the valve needs service, not just a new shower head.",
+		relatedGuides: [
+			{
+				href: "/low-water-pressure-vs-low-flow-gauge-and-bucket",
+				title: "Low Water Pressure vs. Low Flow: Gauge and Bucket",
+				lead: "Code asks for running pressure at the shower, not 60 on a gauge with everything off. That walkthrough is in",
+			},
+		],
 		relatedServiceSlugs: [
 			"shower-installation-and-repair",
 			"leak-detection",
@@ -1248,6 +1279,13 @@ export const plumbingTerms: GlossaryTerm[] = [
 			"Well-powered homes in the Santa Cruz Mountains commonly install softeners in garages alongside pressure tanks. Pairing softeners with filtration is typical where iron and manganese accompany hardness.",
 		homeownerTip:
 			"Check salt level monthly and schedule annual service so the resin bed regenerates on time.",
+		relatedGuides: [
+			{
+				href: "/low-water-pressure-vs-low-flow-gauge-and-bucket",
+				title: "Low Water Pressure vs. Low Flow: Gauge and Bucket",
+				lead: "A water softener that needs service is one of the pressure losses the code counts. How to sort that from low flow is in",
+			},
+		],
 		relatedServiceSlugs: [
 			"water-softener-maintenance",
 			"water-filtration-system-installation",
