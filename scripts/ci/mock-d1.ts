@@ -65,6 +65,10 @@ class MemoryStatement implements D1PreparedStatementLike {
 		}
 
 		const sql = compactSql(this.sql)
+		if (this.db.failNextRead && sql.startsWith("select ")) {
+			this.db.failNextRead = false
+			throw new Error("D1 mock read failure")
+		}
 		const values = this.values
 
 		if (sql.includes("insert") && sql.includes("page_views_daily")) {
@@ -163,6 +167,7 @@ export class MemoryD1Database implements D1DatabaseLike {
 	readonly tipsByEmail = new Set<string>()
 	readonly quotes: QuoteRow[] = []
 	failNext = false
+	failNextRead = false
 
 	prepare(query: string) {
 		return new MemoryStatement(this, query)

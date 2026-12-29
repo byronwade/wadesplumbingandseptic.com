@@ -165,6 +165,17 @@ console.log("page view helpers ok")
 		assert.equal(retried.unique, 1)
 		assert.equal(retried.views, 1)
 		assert.equal(db.pages.get("tip:retry")?.views, 1)
+
+		// Fail a SELECT after both increments. Retrying must count one visit.
+		db.failNextRead = true
+		const key = "tip:read-retry"
+		const recovered = await incrementPageView(key, { unique: true })
+		assert.equal(db.failNextRead, false)
+		assert.equal(recovered.views, 1)
+		assert.equal(recovered.unique, 1)
+		assert.equal(recovered.daily[today], 1)
+		assert.equal(db.pages.get(key)?.views, 1)
+		assert.equal(db.daily.get(`${key}\t${today}`), 1)
 	} finally {
 		setWorkerDb(null)
 	}
