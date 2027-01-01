@@ -2,6 +2,7 @@ import {
 	LEAKS_AND_LOGIC_PATH,
 	leaksAndLogicEpisodes,
 } from "@/lib/leaks-and-logic"
+import { getWorkerDb } from "@/lib/worker-env"
 
 export const TIPS_SIGNUP_EMAIL_MAX = 120
 export const TIPS_SIGNUP_PATH = "/api/tips-signup"
@@ -41,9 +42,9 @@ function collapseSpace(value: string) {
 	return value.replace(/\s+/g, " ").trim()
 }
 
-/** True when Vercel Blob is configured so signups can be stored. */
+/** True when Cloudflare D1 is bound so signups can be stored. */
 export function tipsSignupStorageReady() {
-	return Boolean(process.env.BLOB_READ_WRITE_TOKEN?.trim())
+	return Boolean(getWorkerDb())
 }
 
 /**

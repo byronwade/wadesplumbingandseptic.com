@@ -2,7 +2,7 @@
 
 Public site for [www.wadesplumbingandseptic.com](https://www.wadesplumbingandseptic.com): licensed plumbing and septic work for Santa Cruz County.
 
-TanStack Start (Vite, React 19, TanStack Router) on a single Cloudflare Worker. Markdown under `content/` is the source of record. There is no public CMS or application database.
+TanStack Start (Vite, React 19, TanStack Router) on a single Cloudflare Worker. Markdown under `content/` is the source of record. There is no public CMS. Cloudflare D1 holds page-view counts, tip signups, and quote-lead backups.
 
 ## Architecture
 
@@ -26,7 +26,7 @@ Eve, the private SEO operations sidecar, stays at `automation/seo-agent`. The pu
 - Lazy MapLibre service-area map and lazy YouTube facades (Leaks & Logic)
 - GA4 `G-0XZEMVRJF1` after `window.load` plus idle time on every visit
 - Quote form with call/email fallback when Resend is unset (`/contact#quote`)
-- Tip signup and page-view ranking via Vercel Blob when `BLOB_READ_WRITE_TOKEN` is set
+- Tip signup, page-view ranking, and quote-lead backup via Cloudflare D1 (`DB` binding)
 - Google Search Console file `public/google9923d8f225157eab.html` (never remove it)
 
 ## Tech stack
@@ -62,13 +62,13 @@ Preview uses the production Worker bundle. `npm start` is `vite preview` on port
 
 Copy `.env.example` to `.env.local` for Node preview. On Cloudflare, set Worker secrets with `wrangler secret put`.
 
-| Name                    | Required          | Purpose                                                                                                                                                                    |
-| ----------------------- | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `BLOB_READ_WRITE_TOKEN` | No                | Durable page-view counts and tip-signup storage (Vercel Blob). Without it, ranking falls back to local `data/page-views.json` in development and skip-store in production. |
-| `RESEND_API_KEY`        | No                | Quote form email. Unset: the public form asks visitors to call `831-225-4344` or email `support@wadesinc.io`.                                                              |
-| `QUOTE_FROM_EMAIL`      | No                | Resend From address. Defaults to the public support inbox.                                                                                                                 |
-| `ENVIRONMENT`           | Production Worker | Set to `production` so the quote form fail-closes when Resend is missing.                                                                                                  |
-| `VITE_GA_ID`            | No                | Override GA4 measurement ID. Default is `G-0XZEMVRJF1`.                                                                                                                    |
+| Name                 | Required          | Purpose                                                                                                                                                           |
+| -------------------- | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cloudflare D1 (`DB`) | Production Worker | Durable page-view counts, tip signups, and quote-lead backups. Bound in `wrangler.jsonc`. Ranking falls back to `data/page-views.json` when the binding is unset. |
+| `RESEND_API_KEY`     | No                | Quote form email. Unset: the public form asks visitors to call `831-225-4344` or email `support@wadesinc.io`.                                                     |
+| `QUOTE_FROM_EMAIL`   | No                | Resend From address. Defaults to the public support inbox.                                                                                                        |
+| `ENVIRONMENT`        | Production Worker | Set to `production` so the quote form fail-closes when Resend is missing.                                                                                         |
+| `VITE_GA_ID`         | No                | Override GA4 measurement ID. Default is `G-0XZEMVRJF1`.                                                                                                           |
 
 Do not add paid lead services or fake leads.
 
@@ -117,10 +117,15 @@ npx wrangler login
 npm run deploy
 ```
 
+D1 is bound in `wrangler.jsonc` as `DB` (`wadesplumbingandseptic-com`). Schema lives in `db/schema.sql`. Apply it to a local D1 before testing writes:
+
+```bash
+npx wrangler d1 execute wadesplumbingandseptic-com --local --file=db/schema.sql
+```
+
 Put secrets on `wadesplumbingandseptic-com` before pointing the public hostnames at it:
 
 ```bash
-npx wrangler secret put BLOB_READ_WRITE_TOKEN --name wadesplumbingandseptic-com
 npx wrangler secret put RESEND_API_KEY --name wadesplumbingandseptic-com
 npx wrangler secret put ENVIRONMENT --name wadesplumbingandseptic-com
 ```

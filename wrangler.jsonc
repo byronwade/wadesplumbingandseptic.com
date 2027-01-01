@@ -24,4 +24,11 @@
 			"!/icons.svg",
 		],
 	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "wadesplumbingandseptic-com",
+			"database_id": "12c24f2c-ebd4-42e3-93b1-ca06e4fa9c64",
+		},
+	],
 }

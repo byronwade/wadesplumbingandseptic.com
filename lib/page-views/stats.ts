@@ -24,14 +24,21 @@ export function emptyPageViewRecord(): PageViewRecord {
 	return { unique: 0, views: 0, daily: {} }
 }
 
+export function dailyCutoffDay(
+	today: string,
+	retainDays = PAGE_VIEW_DAILY_RETENTION_DAYS,
+) {
+	const cutoff = new Date(`${today}T00:00:00.000Z`)
+	cutoff.setUTCDate(cutoff.getUTCDate() - (retainDays - 1))
+	return cutoff.toISOString().slice(0, 10)
+}
+
 export function pruneDaily(
 	daily: PageViewDaily,
 	today: string,
 	retainDays = PAGE_VIEW_DAILY_RETENTION_DAYS,
 ): PageViewDaily {
-	const cutoff = new Date(`${today}T00:00:00.000Z`)
-	cutoff.setUTCDate(cutoff.getUTCDate() - (retainDays - 1))
-	const cutoffDay = cutoff.toISOString().slice(0, 10)
+	const cutoffDay = dailyCutoffDay(today, retainDays)
 
 	const next: PageViewDaily = {}
 	for (const [day, count] of Object.entries(daily)) {

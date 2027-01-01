@@ -1,6 +1,5 @@
-import { put } from "@vercel/blob"
-
 import type { TipsSignupRequest } from "@/lib/tips-signup"
+import { getWorkerDb } from "@/lib/worker-env"
 
 export type TipsSignupStoreResult =
 	{ ok: true } | { ok: false; reason: "unavailable" | "upstream" }
@@ -8,24 +7,30 @@ export type TipsSignupStoreResult =
 export async function storeTipsSignup(
 	signup: TipsSignupRequest,
 ): Promise<TipsSignupStoreResult> {
-	if (!process.env.BLOB_READ_WRITE_TOKEN?.trim()) {
+	const db = getWorkerDb()
+	if (!db) {
 		return { ok: false, reason: "unavailable" }
 	}
 
-	const stamp = new Date().toISOString().replaceAll(":", "-")
+	const createdAt = new Date().toISOString()
 	try {
-		await put(
-			`tips-signups/${stamp}.json`,
-			JSON.stringify({
-				receivedAt: new Date().toISOString(),
-				email: signup.email,
-			}),
-			{
-				access: "private",
-				addRandomSuffix: true,
-				contentType: "application/json",
-			},
-		)
+		await db
+			.prepare(
+				`INSERT OR IGNORE INTO tips_signups (id, email, source, path, created_at, payload)
+VALUES (?, ?, ?, ?, ?, ?)`,
+			)
+			.bind(
+				crypto.randomUUID(),
+				signup.email,
+				null,
+				null,
+				createdAt,
+				JSON.stringify({
+					receivedAt: createdAt,
+					email: signup.email,
+				}),
+			)
+			.run()
 		return { ok: true }
 	} catch (error) {
 		console.error("tips-signup: store failed", error)
